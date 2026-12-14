@@ -15,7 +15,8 @@
 
   const SKALER_ALANLAR = [
     'yeniLimit', 'hedef', 'sesOto', 'yeniSira', 'dikte', 'onceGoster',
-    'kuralTur', 'yukKoruma', 'ilerlemeHedefi', 'tahminYeniGunluk', 'calismaGunleri',
+    'kuralTur', 'yukKoruma', 'ciftAsama', 'kisiselProgram',
+    'ilerlemeHedefi', 'tahminYeniGunluk', 'calismaGunleri',
   ];
 
   const VARSAYILAN_AYAR = {
@@ -665,11 +666,28 @@
       if (u === '/api/tekrarlar') return pwaVeriTopla().tekrarlar;
       if (u === '/api/ayarlar') return pwaVeriTopla().ayarlar;
       if (u === '/api/yazilar') return [];
+      if (u === '/api/yz/durum') {
+        return {
+          yapilandirildi: false,
+          saglayici: 'yok',
+          model: '',
+          yerelYedek: true,
+          neden: 'Statik PWA sürümünde yerel yapay zekâ sunucusu yok; yerel mod kullanılır.',
+        };
+      }
       if (u === '/api/yedek') {
         const { tekrarlar, ayarlar } = pwaVeriTopla();
         return { surum: 1, uygulama: UYGULAMA, tekrarlar, ayarlar };
       }
       throw new Error('Bilinmeyen adres: ' + u);
+    }
+
+    if (u === '/api/yz/istek') {
+      return {
+        ok: false,
+        kod: 'pwa_yerel',
+        neden: 'Statik PWA sürümünde yerel yapay zekâ sunucusu yok; yerel mod kullanılır.',
+      };
     }
 
     const ps = pwaDurum || bosPwaDurum();

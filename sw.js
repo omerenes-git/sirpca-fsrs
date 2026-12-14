@@ -1,7 +1,7 @@
 // Otomatik üretildi — Sırpça FSRS PWA Service Worker
 const CACHE_PREFIX = "sirpca-pwa-";
-const CACHE_NAME = CACHE_PREFIX + "91eff1135492";
-const ASSETS = ["./", "./index.html", "./icerik.json", "./ilerleme.js", "./senkron.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
+const CACHE_NAME = CACHE_PREFIX + "d6c185bf2f1c";
+const ASSETS = ["./", "./index.html", "./icerik.json", "./ses.js", "./baglam.json", "./beceri-haritasi.json", "./beceri.js", "./planlayici.js", "./sinav_performans.js", "./yz.js", "./sozluk.js", "./calisma.js", "./okuma.js", "./yazma.js", "./studyo.js", "./ilerleme.js", "./senkron.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./gunluk/akis.js", "./gunluk/ders.html", "./gunluk/dersler.js", "./gunluk/stil.css"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -24,7 +24,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
   if (url.pathname.includes("/api/")) return;
 
-  if (req.mode === "navigate") {
+  if (req.mode === "navigate" && !url.pathname.endsWith("/gunluk/ders.html")) {
     event.respondWith(
       fetch(req)
         .then((res) => {

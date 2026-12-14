@@ -1,0 +1,1700 @@
+{
+  "surum": 1,
+  "beceriTurleri": [
+    {
+      "id": "tanima",
+      "ad": "Tanıma & Anlama",
+      "aciklama": "Sırpça biçimi veya metni anlayıp doğru anlamı seçme."
+    },
+    {
+      "id": "hatirlama",
+      "ad": "Kelime & Biçim Hatırlama",
+      "aciklama": "Kelime, cinsiyet (moj/moja/moje) veya kısa çekim biçimini doğrudan geri çağırma."
+    },
+    {
+      "id": "yazili_uretim",
+      "ad": "Yazılı Cümle Üretimi",
+      "aciklama": "Dil bilgisi yapısını Sırpça cümlede, klitik sırasıyla ve padež uyumuyla doğru kurma."
+    },
+    {
+      "id": "dinleme",
+      "ad": "Dinleme & Dikte",
+      "aciklama": "Seslendirilen Sırpça ifadeyi anlayıp doğru işaretlerle yazma."
+    },
+    {
+      "id": "konusma_oz",
+      "ad": "Konuşma (Öz Değerlendirme)",
+      "aciklama": "Sözlü üretimde kullanıcının kendi değerlendirmesi."
+    },
+    {
+      "id": "aktarim",
+      "ad": "Yeni Bağlamda Aktarım",
+      "aciklama": "Farklı kişi, zaman veya bağlamda yapıyı bağımsız uygulayabilme."
+    }
+  ],
+  "konular": [
+    {
+      "id": "alfabe_yazim",
+      "ad": "Alfabe, İşaretli Harfler ve Temel İletişim",
+      "seviye": "A1",
+      "onKosullar": [],
+      "ilkAdimUnite": "unite-00",
+      "aciklama": "30 harfli Sırpça Latin alfabesi, č/ć/š/ž/đ ayrımı ve iletişim soruları."
+    },
+    {
+      "id": "biti_klitik",
+      "ad": "biti Fiili ve Wackernagel Klitik Sırası",
+      "seviye": "A1",
+      "onKosullar": [
+        "alfabe_yazim"
+      ],
+      "ilkAdimUnite": "unite-01",
+      "aciklama": "sam/si/je/smo/ste/su, birleşik nisam ve klitiklerin 2. konum kuralı."
+    },
+    {
+      "id": "cinsiyet_iyelik",
+      "ad": "İsim Cinsiyeti, İyelik ve Sıfat Uyumu",
+      "seviye": "A1",
+      "onKosullar": [
+        "biti_klitik"
+      ],
+      "ilkAdimUnite": "unite-02",
+      "aciklama": "Eril, dişil, nötr cinsiyet, moj/moja/moje iyelik ve sıfat çoğulu."
+    },
+    {
+      "id": "sayilar_saat",
+      "ad": "Sayılar, Saat ve 1 / 2–4 / 5+ İsim Uyumu",
+      "seviye": "A1",
+      "onKosullar": [
+        "cinsiyet_iyelik"
+      ],
+      "ilkAdimUnite": "unite-03",
+      "aciklama": "Sayıdan sonra isim/yaş uyumu, 11–14 istisnası, saat ve takvim ifadeleri."
+    },
+    {
+      "id": "prezent_donuslu",
+      "ad": "Şimdiki Zaman (-am/-im/-em) ve Dönüşlü se",
+      "seviye": "A1",
+      "onKosullar": [
+        "biti_klitik"
+      ],
+      "ilkAdimUnite": "unite-04",
+      "aciklama": "Üç şimdiki zaman grubu, se klitik konumu ve çift olumsuzluk (nikad ne)."
+    },
+    {
+      "id": "lokativ_yer",
+      "ad": "Lokativ (-u/-i), k→c Yumuşaması ve u/na",
+      "seviye": "A1",
+      "onKosullar": [
+        "cinsiyet_iyelik",
+        "prezent_donuslu"
+      ],
+      "ilkAdimUnite": "unite-05",
+      "aciklama": "Gde? sorusunda u/na + Lokativ seçimi ve ünsüz yumuşaması."
+    },
+    {
+      "id": "genitiv_edat",
+      "ad": "Genitiv Edatları, Miktar ve nema",
+      "seviye": "A1",
+      "onKosullar": [
+        "cinsiyet_iyelik"
+      ],
+      "ilkAdimUnite": "unite-05",
+      "aciklama": "iz, od, do, bez, kod, ispred/iza/pored/pre/posle + Genitiv ve yokluk."
+    },
+    {
+      "id": "akuzativ_nesne",
+      "ad": "Akuzativ (Doğrudan Nesne, Canlı -a ve Yön)",
+      "seviye": "A1",
+      "onKosullar": [
+        "cinsiyet_iyelik",
+        "prezent_donuslu"
+      ],
+      "ilkAdimUnite": "unite-07",
+      "aciklama": "Dişil -a→-u, eril canlı -a değişimi ve Kuda? yönünde u/na + Akuzativ."
+    },
+    {
+      "id": "sifat_isaret",
+      "ad": "İşaret Sıfatları, Fiyat ve Sıfatlı Nesne",
+      "seviye": "A1",
+      "onKosullar": [
+        "akuzativ_nesne"
+      ],
+      "ilkAdimUnite": "unite-08",
+      "aciklama": "ovaj/ova/ovo uyumu, košta/koštaju ve sıfatlı Akuzativ."
+    },
+    {
+      "id": "instrumental_arac",
+      "ad": "Instrumental (Araç ve sa + -om/-em)",
+      "seviye": "A1",
+      "onKosullar": [
+        "prezent_donuslu"
+      ],
+      "ilkAdimUnite": "unite-09",
+      "aciklama": "Ulaşımda edatsız Instrumental (autobusom), peške ve birliktelikte sa."
+    },
+    {
+      "id": "boli_treba_modal",
+      "ad": "Boli me / Treba mi ve Modal + da + Prezent",
+      "seviye": "A1",
+      "onKosullar": [
+        "prezent_donuslu",
+        "akuzativ_nesne"
+      ],
+      "ilkAdimUnite": "unite-10",
+      "aciklama": "Kısa Akuzativ/Dativ zamirleri ve morati/moći/želeti + da + prezent."
+    },
+    {
+      "id": "emir_kipi",
+      "ad": "Emir Kipi (Imperativ ve Nemoj da)",
+      "seviye": "A1",
+      "onKosullar": [
+        "prezent_donuslu"
+      ],
+      "ilkAdimUnite": "unite-09",
+      "aciklama": "ti/vi emir çekimleri (Idite/Pijte/Odmorite se) ve olumsuz emir."
+    },
+    {
+      "id": "hava_karsilastirma",
+      "ad": "Hava Durumu, Kişisiz Zarflar ve Karşılaştırma",
+      "seviye": "A1",
+      "onKosullar": [
+        "cinsiyet_iyelik",
+        "akuzativ_nesne"
+      ],
+      "ilkAdimUnite": "unite-11",
+      "aciklama": "Kişisiz hava yapıları, sıfat ses değişimleri (topao/topla) ve -iji/nego."
+    },
+    {
+      "id": "perfekat",
+      "ad": "Geçmiş Zaman (Perfekat: biti + -o/-la/-lo)",
+      "seviye": "A2",
+      "onKosullar": [
+        "biti_klitik",
+        "cinsiyet_iyelik",
+        "prezent_donuslu"
+      ],
+      "ilkAdimUnite": "unite-13",
+      "aciklama": "Düzenli/düzensiz -l ortaçları, cinsiyet uyumu ve Wackernagel klitik sırası."
+    },
+    {
+      "id": "futur_i",
+      "ad": "Gelecek Zaman (Futur I: -ti Bitişik vs -ći Ayrı)",
+      "seviye": "A2",
+      "onKosullar": [
+        "prezent_donuslu",
+        "biti_klitik"
+      ],
+      "ilkAdimUnite": "unite-16",
+      "aciklama": "radiću vs ići ću yazımı, neću ve Futur II (Ako budem…) girişi."
+    },
+    {
+      "id": "duygu_sebep",
+      "ad": "Duygu Kalıpları ve Sebep Bağlaçları",
+      "seviye": "A2",
+      "onKosullar": [
+        "boli_treba_modal",
+        "genitiv_edat"
+      ],
+      "ilkAdimUnite": "unite-19",
+      "aciklama": "osećam se + zarf, mi je/me je, bojim se + Genitiv ve zato što/jer."
+    },
+    {
+      "id": "sikayet_iletisim",
+      "ad": "Telefon, Şikâyet ve Sosyal Etkileşim",
+      "seviye": "A2",
+      "onKosullar": [
+        "instrumental_arac",
+        "akuzativ_nesne",
+        "futur_i"
+      ],
+      "ilkAdimUnite": "unite-22",
+      "aciklama": "Telefonda zamir klitikleri, problem sa + Inst ve žaliti se na + Aku."
+    },
+    {
+      "id": "potencijal_kosul",
+      "ad": "Koşul Kipi (Potencijal: bih/bi) ve Tavsiye",
+      "seviye": "A2",
+      "onKosullar": [
+        "perfekat",
+        "emir_kipi"
+      ],
+      "ilkAdimUnite": "unite-23",
+      "aciklama": "bih/bi/bismo/biste ile kibar tavsiye ve Da sam na tvom mestu."
+    },
+    {
+      "id": "fiil_gorunusu",
+      "ad": "Fiil Görünüşü (Vid: nesvršeni ↔ svršeni)",
+      "seviye": "B1",
+      "onKosullar": [
+        "perfekat",
+        "futur_i"
+      ],
+      "ilkAdimUnite": "unite-25",
+      "aciklama": "Süreç bildiren (nesvršeni) ve tamamlanmış sonuç bildiren (svršeni) fiil çiftleri."
+    },
+    {
+      "id": "pasif_yapi",
+      "ad": "Edilgen Yapı (Pasiv) ve Anonim Pasif",
+      "seviye": "B1",
+      "onKosullar": [
+        "perfekat",
+        "fiil_gorunusu"
+      ],
+      "ilkAdimUnite": "unite-25",
+      "aciklama": "trpni pridev (-n/-t) çekimi, smatra se / govori se da ve bankacılık/medya pasifi."
+    },
+    {
+      "id": "ilgi_zamirleri",
+      "ad": "İlgi Zamirleri (koji/koja/koje ve Edatlı Hâller)",
+      "seviye": "B1",
+      "onKosullar": [
+        "akuzativ_nesne",
+        "lokativ_yer",
+        "instrumental_arac"
+      ],
+      "ilkAdimUnite": "unite-26",
+      "aciklama": "koji/koja/koje Nom/Aku ve u kojoj / sa kojom / od kojeg edatlı yapılar."
+    },
+    {
+      "id": "dolayli_anlatim",
+      "ad": "Bilgi Kaynağı ve Dolaylı Anlatım",
+      "seviye": "B1",
+      "onKosullar": [
+        "perfekat",
+        "futur_i"
+      ],
+      "ilkAdimUnite": "unite-26",
+      "aciklama": "prema + Dativ, po + Lokativ ve rekao je / pitao je da aktarımları."
+    },
+    {
+      "id": "baglaclar_soylem",
+      "ad": "Bağlaçlar, Tartışma Kalıpları ve Što se tiče",
+      "seviye": "B1",
+      "onKosullar": [
+        "duygu_sebep",
+        "genitiv_edat"
+      ],
+      "ilkAdimUnite": "unite-28",
+      "aciklama": "iako/mada/pošto/dok, što se tiče + Genitiv, slagati se sa + Inst, uzeti u obzir."
+    },
+    {
+      "id": "sart_orantili",
+      "ad": "II. Tip Şart, Orantısal Yapı ve Soyut İfade",
+      "seviye": "B1",
+      "onKosullar": [
+        "potencijal_kosul",
+        "baglaclar_soylem"
+      ],
+      "ilkAdimUnite": "unite-27",
+      "aciklama": "Da …, bih …, što više …, to …, pripadati + Dativ ve sve veći broj."
+    },
+    {
+      "id": "pluskvamperfekat",
+      "ad": "Uzak Geçmiş (Pluskvamperfekat) ve Hikâye Akışı",
+      "seviye": "B1",
+      "onKosullar": [
+        "perfekat",
+        "dolayli_anlatim"
+      ],
+      "ilkAdimUnite": "unite-35",
+      "aciklama": "bio/bila sam + ortaç ile önceki geçmiş ve anlatı bağlaçları."
+    },
+    {
+      "id": "kisisel_hatalar",
+      "ad": "Kişisel Hata Tekrarları",
+      "seviye": "Kişisel",
+      "onKosullar": [],
+      "ilkAdimUnite": "hatalarim",
+      "aciklama": "Kullanıcının tekrarlayan hatalarından ve yazılarından üretilen kişisel kartlar."
+    }
+  ],
+  "erkenKarsilasma": [
+    {
+      "uniteId": "unite-01",
+      "konuId": "genitiv_edat",
+      "asilUniteId": "unite-05",
+      "not": "Ünite 1’de köken bildirirken iz + Genitiv (iz Turske, iz Beograda) kalıp olarak kullanılır; Genitiv edatları Ünite 5 ve 7’de ayrıntılanır."
+    },
+    {
+      "uniteId": "unite-02",
+      "konuId": "akuzativ_nesne",
+      "asilUniteId": "unite-07",
+      "not": "Ünite 2’de imati + aile nesnesi (brata/sestru) erken tanıtılır; Akuzativ sistemi Ünite 7’de bütüncül işlenir."
+    },
+    {
+      "uniteId": "unite-13",
+      "konuId": "perfekat",
+      "asilUniteId": "unite-20",
+      "not": "Ünite 13’te iş yerinde kısa Perfekat kalıpları başlar; düzensiz biçimler ve sıra bağlaçları Ünite 20’de tamamlanır."
+    },
+    {
+      "uniteId": "unite-16",
+      "konuId": "futur_i",
+      "asilUniteId": "unite-21",
+      "not": "Ünite 16’da siparişte uzeću/daću kullanılır; -ti bitişik vs -ći ayrı kuralı ve Futur II Ünite 21’de derinleşir."
+    }
+  ],
+  "uniteler": {
+    "hatalarim": {
+      "seviye": "Kişisel",
+      "anaKonu": "kisisel_hatalar",
+      "konular": [
+        "kisisel_hatalar"
+      ]
+    },
+    "unite-00": {
+      "seviye": "A1",
+      "anaKonu": "alfabe_yazim",
+      "konular": [
+        "alfabe_yazim"
+      ]
+    },
+    "unite-01": {
+      "seviye": "A1",
+      "anaKonu": "biti_klitik",
+      "konular": [
+        "biti_klitik",
+        "genitiv_edat"
+      ]
+    },
+    "unite-02": {
+      "seviye": "A1",
+      "anaKonu": "cinsiyet_iyelik",
+      "konular": [
+        "cinsiyet_iyelik",
+        "akuzativ_nesne"
+      ]
+    },
+    "unite-03": {
+      "seviye": "A1",
+      "anaKonu": "sayilar_saat",
+      "konular": [
+        "sayilar_saat"
+      ]
+    },
+    "unite-04": {
+      "seviye": "A1",
+      "anaKonu": "prezent_donuslu",
+      "konular": [
+        "prezent_donuslu",
+        "biti_klitik"
+      ]
+    },
+    "unite-05": {
+      "seviye": "A1",
+      "anaKonu": "lokativ_yer",
+      "konular": [
+        "lokativ_yer",
+        "genitiv_edat",
+        "cinsiyet_iyelik"
+      ]
+    },
+    "unite-06": {
+      "seviye": "A1",
+      "anaKonu": "biti_klitik",
+      "konular": [
+        "biti_klitik",
+        "cinsiyet_iyelik",
+        "sayilar_saat",
+        "prezent_donuslu",
+        "lokativ_yer",
+        "genitiv_edat"
+      ]
+    },
+    "unite-07": {
+      "seviye": "A1",
+      "anaKonu": "akuzativ_nesne",
+      "konular": [
+        "akuzativ_nesne",
+        "genitiv_edat",
+        "instrumental_arac"
+      ]
+    },
+    "unite-08": {
+      "seviye": "A1",
+      "anaKonu": "sifat_isaret",
+      "konular": [
+        "sifat_isaret",
+        "akuzativ_nesne",
+        "instrumental_arac",
+        "sayilar_saat"
+      ]
+    },
+    "unite-09": {
+      "seviye": "A1",
+      "anaKonu": "instrumental_arac",
+      "konular": [
+        "instrumental_arac",
+        "lokativ_yer",
+        "akuzativ_nesne",
+        "emir_kipi"
+      ]
+    },
+    "unite-10": {
+      "seviye": "A1",
+      "anaKonu": "boli_treba_modal",
+      "konular": [
+        "boli_treba_modal",
+        "emir_kipi"
+      ]
+    },
+    "unite-11": {
+      "seviye": "A1",
+      "anaKonu": "hava_karsilastirma",
+      "konular": [
+        "hava_karsilastirma",
+        "akuzativ_nesne",
+        "sayilar_saat"
+      ]
+    },
+    "unite-12": {
+      "seviye": "A1",
+      "anaKonu": "akuzativ_nesne",
+      "konular": [
+        "biti_klitik",
+        "cinsiyet_iyelik",
+        "prezent_donuslu",
+        "lokativ_yer",
+        "akuzativ_nesne",
+        "instrumental_arac",
+        "boli_treba_modal"
+      ]
+    },
+    "unite-13": {
+      "seviye": "A2",
+      "anaKonu": "perfekat",
+      "konular": [
+        "perfekat",
+        "instrumental_arac",
+        "boli_treba_modal",
+        "lokativ_yer"
+      ]
+    },
+    "unite-14": {
+      "seviye": "A2",
+      "anaKonu": "instrumental_arac",
+      "konular": [
+        "instrumental_arac",
+        "hava_karsilastirma",
+        "prezent_donuslu"
+      ]
+    },
+    "unite-15": {
+      "seviye": "A2",
+      "anaKonu": "perfekat",
+      "konular": [
+        "perfekat",
+        "akuzativ_nesne",
+        "lokativ_yer",
+        "instrumental_arac",
+        "sayilar_saat"
+      ]
+    },
+    "unite-16": {
+      "seviye": "A2",
+      "anaKonu": "futur_i",
+      "konular": [
+        "futur_i",
+        "instrumental_arac",
+        "genitiv_edat",
+        "akuzativ_nesne"
+      ]
+    },
+    "unite-17": {
+      "seviye": "A2",
+      "anaKonu": "sikayet_iletisim",
+      "konular": [
+        "sikayet_iletisim",
+        "biti_klitik",
+        "futur_i"
+      ]
+    },
+    "unite-18": {
+      "seviye": "A2",
+      "anaKonu": "perfekat",
+      "konular": [
+        "perfekat",
+        "futur_i",
+        "instrumental_arac",
+        "genitiv_edat",
+        "akuzativ_nesne",
+        "lokativ_yer"
+      ]
+    },
+    "unite-19": {
+      "seviye": "A2",
+      "anaKonu": "duygu_sebep",
+      "konular": [
+        "duygu_sebep",
+        "cinsiyet_iyelik",
+        "genitiv_edat"
+      ]
+    },
+    "unite-20": {
+      "seviye": "A2",
+      "anaKonu": "perfekat",
+      "konular": [
+        "perfekat",
+        "biti_klitik",
+        "genitiv_edat"
+      ]
+    },
+    "unite-21": {
+      "seviye": "A2",
+      "anaKonu": "futur_i",
+      "konular": [
+        "futur_i",
+        "lokativ_yer",
+        "boli_treba_modal"
+      ]
+    },
+    "unite-22": {
+      "seviye": "A2",
+      "anaKonu": "sikayet_iletisim",
+      "konular": [
+        "sikayet_iletisim",
+        "instrumental_arac",
+        "akuzativ_nesne",
+        "cinsiyet_iyelik"
+      ]
+    },
+    "unite-23": {
+      "seviye": "A2",
+      "anaKonu": "potencijal_kosul",
+      "konular": [
+        "potencijal_kosul",
+        "emir_kipi",
+        "boli_treba_modal"
+      ]
+    },
+    "unite-24": {
+      "seviye": "A2",
+      "anaKonu": "potencijal_kosul",
+      "konular": [
+        "perfekat",
+        "futur_i",
+        "potencijal_kosul",
+        "akuzativ_nesne",
+        "instrumental_arac",
+        "lokativ_yer"
+      ]
+    },
+    "unite-25": {
+      "seviye": "B1",
+      "anaKonu": "pasif_yapi",
+      "konular": [
+        "fiil_gorunusu",
+        "pasif_yapi",
+        "potencijal_kosul",
+        "baglaclar_soylem"
+      ]
+    },
+    "unite-26": {
+      "seviye": "B1",
+      "anaKonu": "ilgi_zamirleri",
+      "konular": [
+        "ilgi_zamirleri",
+        "dolayli_anlatim",
+        "pasif_yapi"
+      ]
+    },
+    "unite-27": {
+      "seviye": "B1",
+      "anaKonu": "sart_orantili",
+      "konular": [
+        "sart_orantili",
+        "potencijal_kosul",
+        "baglaclar_soylem"
+      ]
+    },
+    "unite-28": {
+      "seviye": "B1",
+      "anaKonu": "baglaclar_soylem",
+      "konular": [
+        "baglaclar_soylem",
+        "pasif_yapi",
+        "potencijal_kosul"
+      ]
+    },
+    "unite-29": {
+      "seviye": "B1",
+      "anaKonu": "ilgi_zamirleri",
+      "konular": [
+        "ilgi_zamirleri",
+        "baglaclar_soylem"
+      ]
+    },
+    "unite-30": {
+      "seviye": "B1",
+      "anaKonu": "pasif_yapi",
+      "konular": [
+        "pasif_yapi",
+        "sart_orantili",
+        "ilgi_zamirleri",
+        "baglaclar_soylem"
+      ]
+    },
+    "unite-31": {
+      "seviye": "B1",
+      "anaKonu": "fiil_gorunusu",
+      "konular": [
+        "fiil_gorunusu",
+        "lokativ_yer",
+        "baglaclar_soylem",
+        "ilgi_zamirleri"
+      ]
+    },
+    "unite-32": {
+      "seviye": "B1",
+      "anaKonu": "sart_orantili",
+      "konular": [
+        "fiil_gorunusu",
+        "pasif_yapi",
+        "sart_orantili",
+        "sayilar_saat"
+      ]
+    },
+    "unite-33": {
+      "seviye": "B1",
+      "anaKonu": "sart_orantili",
+      "konular": [
+        "sart_orantili",
+        "pasif_yapi",
+        "cinsiyet_iyelik"
+      ]
+    },
+    "unite-34": {
+      "seviye": "B1",
+      "anaKonu": "baglaclar_soylem",
+      "konular": [
+        "baglaclar_soylem",
+        "sikayet_iletisim"
+      ]
+    },
+    "unite-35": {
+      "seviye": "B1",
+      "anaKonu": "pluskvamperfekat",
+      "konular": [
+        "pluskvamperfekat",
+        "dolayli_anlatim",
+        "baglaclar_soylem"
+      ]
+    },
+    "unite-36": {
+      "seviye": "B1",
+      "anaKonu": "pluskvamperfekat",
+      "konular": [
+        "pluskvamperfekat",
+        "sart_orantili",
+        "ilgi_zamirleri",
+        "pasif_yapi",
+        "baglaclar_soylem",
+        "dolayli_anlatim",
+        "biti_klitik"
+      ]
+    }
+  },
+  "kurallar": {
+    "unite-00:r:t0vq18": {
+      "konuId": "alfabe_yazim"
+    },
+    "unite-00:r:msfz39": {
+      "konuId": "alfabe_yazim"
+    },
+    "unite-00:r:zhmgpq": {
+      "konuId": "alfabe_yazim"
+    },
+    "unite-01:r:13xlz3n": {
+      "konuId": "biti_klitik"
+    },
+    "unite-01:r:26tj4": {
+      "konuId": "genitiv_edat",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-01:r:vk1wc9": {
+      "konuId": "biti_klitik"
+    },
+    "unite-01:r:4zilal": {
+      "konuId": "prezent_donuslu",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-02:r:101w3em": {
+      "konuId": "cinsiyet_iyelik"
+    },
+    "unite-02:r:1qcfeog": {
+      "konuId": "cinsiyet_iyelik"
+    },
+    "unite-02:r:vjvdvi": {
+      "konuId": "akuzativ_nesne",
+      "ikincilKonular": [
+        "cinsiyet_iyelik"
+      ]
+    },
+    "unite-02:r:1lf1ed4": {
+      "konuId": "cinsiyet_iyelik"
+    },
+    "unite-03:r:18ejzfk": {
+      "konuId": "sayilar_saat"
+    },
+    "unite-03:r:1duukxh": {
+      "konuId": "sayilar_saat"
+    },
+    "unite-03:r:1527gxu": {
+      "konuId": "sayilar_saat"
+    },
+    "unite-03:r:1t5e0vt": {
+      "konuId": "sayilar_saat"
+    },
+    "unite-04:r:vtyh9y": {
+      "konuId": "prezent_donuslu",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-04:r:1a5e1eq": {
+      "konuId": "prezent_donuslu",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-04:r:1a8f8k3": {
+      "konuId": "prezent_donuslu",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-04:r:ukh5gy": {
+      "konuId": "prezent_donuslu",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-05:r:1p9shdq": {
+      "konuId": "lokativ_yer"
+    },
+    "unite-05:r:1q64l6c": {
+      "konuId": "lokativ_yer"
+    },
+    "unite-05:r:169jv6u": {
+      "konuId": "genitiv_edat"
+    },
+    "unite-05:r:19dgi35": {
+      "konuId": "cinsiyet_iyelik",
+      "ikincilKonular": [
+        "lokativ_yer"
+      ]
+    },
+    "unite-06:r:i5e805": {
+      "konuId": "biti_klitik",
+      "cokluKonu": true
+    },
+    "unite-06:r:1mnuvkn": {
+      "konuId": "biti_klitik",
+      "cokluKonu": true
+    },
+    "unite-06:r:gng2t0": {
+      "konuId": "biti_klitik",
+      "cokluKonu": true
+    },
+    "unite-06:r:158q575": {
+      "konuId": "biti_klitik",
+      "cokluKonu": true
+    },
+    "unite-07:r:17dr6ee": {
+      "konuId": "akuzativ_nesne"
+    },
+    "unite-07:r:fieny5": {
+      "konuId": "akuzativ_nesne"
+    },
+    "unite-07:r:9u2jd2": {
+      "konuId": "genitiv_edat",
+      "ikincilKonular": [
+        "instrumental_arac"
+      ]
+    },
+    "unite-08:r:1f6p2fn": {
+      "konuId": "sayilar_saat",
+      "ikincilKonular": [
+        "genitiv_edat"
+      ]
+    },
+    "unite-08:r:nkua40": {
+      "konuId": "sifat_isaret",
+      "ikincilKonular": [
+        "akuzativ_nesne"
+      ]
+    },
+    "unite-08:r:1nfxnxx": {
+      "konuId": "instrumental_arac",
+      "ikincilKonular": [
+        "boli_treba_modal"
+      ]
+    },
+    "unite-08:r:1w8991e": {
+      "konuId": "sifat_isaret",
+      "ikincilKonular": [
+        "akuzativ_nesne"
+      ]
+    },
+    "unite-09:r:12p43mu": {
+      "konuId": "instrumental_arac"
+    },
+    "unite-09:r:f60db9": {
+      "konuId": "lokativ_yer",
+      "ikincilKonular": [
+        "akuzativ_nesne",
+        "genitiv_edat"
+      ]
+    },
+    "unite-09:r:17cioqp": {
+      "konuId": "fiil_gorunusu",
+      "ikincilKonular": [
+        "prezent_donuslu"
+      ]
+    },
+    "unite-09:r:1sjz4es": {
+      "konuId": "emir_kipi"
+    },
+    "unite-10:r:1ckcjh8": {
+      "konuId": "boli_treba_modal"
+    },
+    "unite-10:r:zm57tw": {
+      "konuId": "boli_treba_modal"
+    },
+    "unite-10:r:e7b5cd": {
+      "konuId": "boli_treba_modal"
+    },
+    "unite-10:r:fizfsy": {
+      "konuId": "emir_kipi",
+      "ikincilKonular": [
+        "boli_treba_modal"
+      ]
+    },
+    "unite-11:r:2pa3wx": {
+      "konuId": "hava_karsilastirma"
+    },
+    "unite-11:r:1jak9oc": {
+      "konuId": "sayilar_saat",
+      "ikincilKonular": [
+        "lokativ_yer"
+      ]
+    },
+    "unite-11:r:zx9gni": {
+      "konuId": "hava_karsilastirma"
+    },
+    "unite-11:r:1mmmb9c": {
+      "konuId": "akuzativ_nesne",
+      "ikincilKonular": [
+        "hava_karsilastirma"
+      ]
+    },
+    "unite-12:r:kjjimr": {
+      "konuId": "akuzativ_nesne",
+      "cokluKonu": true
+    },
+    "unite-12:r:3lcbzs": {
+      "konuId": "akuzativ_nesne",
+      "cokluKonu": true
+    },
+    "unite-12:r:q54q8a": {
+      "konuId": "akuzativ_nesne",
+      "cokluKonu": true
+    },
+    "unite-12:r:1dswyf6": {
+      "konuId": "akuzativ_nesne",
+      "cokluKonu": true
+    },
+    "unite-13:r:1k32dx4": {
+      "konuId": "cinsiyet_iyelik",
+      "ikincilKonular": [
+        "instrumental_arac"
+      ]
+    },
+    "unite-13:r:19t2vq7": {
+      "konuId": "perfekat"
+    },
+    "unite-13:r:1px7a2w": {
+      "konuId": "boli_treba_modal",
+      "ikincilKonular": [
+        "lokativ_yer"
+      ]
+    },
+    "unite-14:r:yrq46q": {
+      "konuId": "prezent_donuslu",
+      "ikincilKonular": [
+        "boli_treba_modal"
+      ]
+    },
+    "unite-14:r:1avko5o": {
+      "konuId": "instrumental_arac"
+    },
+    "unite-14:r:1279i3i": {
+      "konuId": "hava_karsilastirma",
+      "ikincilKonular": [
+        "cinsiyet_iyelik"
+      ]
+    },
+    "unite-14:r:oz8vn1": {
+      "konuId": "prezent_donuslu",
+      "ikincilKonular": [
+        "boli_treba_modal"
+      ]
+    },
+    "unite-15:r:qrynh7": {
+      "konuId": "perfekat"
+    },
+    "unite-15:r:1ygc2ms": {
+      "konuId": "lokativ_yer",
+      "ikincilKonular": [
+        "akuzativ_nesne",
+        "instrumental_arac"
+      ]
+    },
+    "unite-15:r:1bpdome": {
+      "konuId": "sayilar_saat",
+      "ikincilKonular": [
+        "perfekat"
+      ]
+    },
+    "unite-15:r:1k5ldj9": {
+      "konuId": "perfekat"
+    },
+    "unite-16:r:12im8xm": {
+      "konuId": "futur_i",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-16:r:1dukwtp": {
+      "konuId": "instrumental_arac",
+      "ikincilKonular": [
+        "genitiv_edat"
+      ]
+    },
+    "unite-16:r:bk433z": {
+      "konuId": "akuzativ_nesne",
+      "ikincilKonular": [
+        "sayilar_saat"
+      ]
+    },
+    "unite-16:r:xp9qmj": {
+      "konuId": "akuzativ_nesne",
+      "ikincilKonular": [
+        "sayilar_saat"
+      ]
+    },
+    "unite-17:r:hwsf5r": {
+      "konuId": "sikayet_iletisim",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-17:r:1g30gqm": {
+      "konuId": "sikayet_iletisim",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-17:r:2tdn0g": {
+      "konuId": "futur_i",
+      "ikincilKonular": [
+        "sikayet_iletisim"
+      ]
+    },
+    "unite-18:r:10qquts": {
+      "konuId": "perfekat",
+      "cokluKonu": true
+    },
+    "unite-18:r:1ryjxv9": {
+      "konuId": "perfekat",
+      "cokluKonu": true
+    },
+    "unite-18:r:1qfw559": {
+      "konuId": "perfekat",
+      "cokluKonu": true
+    },
+    "unite-18:r:77k4oc": {
+      "konuId": "perfekat",
+      "cokluKonu": true
+    },
+    "unite-19:r:ayphke": {
+      "konuId": "duygu_sebep"
+    },
+    "unite-19:r:qsgn8c": {
+      "konuId": "duygu_sebep"
+    },
+    "unite-19:r:vsaesm": {
+      "konuId": "duygu_sebep"
+    },
+    "unite-19:r:1kav2j6": {
+      "konuId": "duygu_sebep"
+    },
+    "unite-20:r:1ohokva": {
+      "konuId": "perfekat",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-20:r:1a757fk": {
+      "konuId": "perfekat",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-20:r:1qhzq25": {
+      "konuId": "genitiv_edat",
+      "ikincilKonular": [
+        "sayilar_saat"
+      ]
+    },
+    "unite-20:r:1k7vhgo": {
+      "konuId": "perfekat",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-21:r:8b5res": {
+      "konuId": "futur_i"
+    },
+    "unite-21:r:a5pajc": {
+      "konuId": "futur_i"
+    },
+    "unite-21:r:1ljv6v4": {
+      "konuId": "futur_i"
+    },
+    "unite-21:r:bbe4iy": {
+      "konuId": "futur_i"
+    },
+    "unite-22:r:16v8qr1": {
+      "konuId": "sikayet_iletisim",
+      "ikincilKonular": [
+        "instrumental_arac",
+        "akuzativ_nesne"
+      ]
+    },
+    "unite-22:r:14mwnf7": {
+      "konuId": "sikayet_iletisim",
+      "ikincilKonular": [
+        "instrumental_arac",
+        "akuzativ_nesne"
+      ]
+    },
+    "unite-22:r:14h63vr": {
+      "konuId": "cinsiyet_iyelik",
+      "ikincilKonular": [
+        "sikayet_iletisim"
+      ]
+    },
+    "unite-22:r:44lzy4": {
+      "konuId": "sikayet_iletisim",
+      "ikincilKonular": [
+        "instrumental_arac",
+        "akuzativ_nesne"
+      ]
+    },
+    "unite-23:r:19j5cbh": {
+      "konuId": "potencijal_kosul"
+    },
+    "unite-23:r:1ab5ssm": {
+      "konuId": "emir_kipi"
+    },
+    "unite-23:r:3wfav0": {
+      "konuId": "potencijal_kosul"
+    },
+    "unite-23:r:4zhhob": {
+      "konuId": "potencijal_kosul"
+    },
+    "unite-24:r:18ym8d": {
+      "konuId": "potencijal_kosul",
+      "cokluKonu": true
+    },
+    "unite-24:r:143eccf": {
+      "konuId": "potencijal_kosul",
+      "cokluKonu": true
+    },
+    "unite-24:r:1az77g6": {
+      "konuId": "potencijal_kosul",
+      "cokluKonu": true
+    },
+    "unite-24:r:irmaa3": {
+      "konuId": "potencijal_kosul",
+      "cokluKonu": true
+    },
+    "unite-25:r:1ue2gly": {
+      "konuId": "fiil_gorunusu"
+    },
+    "unite-25:r:1hy3zl2": {
+      "konuId": "pasif_yapi"
+    },
+    "unite-25:r:1hbzjc4": {
+      "konuId": "potencijal_kosul",
+      "ikincilKonular": [
+        "pasif_yapi"
+      ]
+    },
+    "unite-25:r:dorcst": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-26:r:w613b0": {
+      "konuId": "ilgi_zamirleri"
+    },
+    "unite-26:r:ywiqft": {
+      "konuId": "dolayli_anlatim"
+    },
+    "unite-26:r:15ti2p4": {
+      "konuId": "pasif_yapi"
+    },
+    "unite-26:r:19l8ect": {
+      "konuId": "dolayli_anlatim"
+    },
+    "unite-27:r:8xjmrh": {
+      "konuId": "sart_orantili"
+    },
+    "unite-27:r:1tdneaj": {
+      "konuId": "sart_orantili"
+    },
+    "unite-27:r:dwz1lv": {
+      "konuId": "potencijal_kosul",
+      "ikincilKonular": [
+        "pasif_yapi"
+      ]
+    },
+    "unite-27:r:1560xss": {
+      "konuId": "baglaclar_soylem",
+      "ikincilKonular": [
+        "genitiv_edat"
+      ]
+    },
+    "unite-28:r:iwc0gu": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-28:r:opd68g": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-28:r:3f1y5c": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-28:r:2mvh4k": {
+      "konuId": "pasif_yapi",
+      "ikincilKonular": [
+        "baglaclar_soylem"
+      ]
+    },
+    "unite-29:r:1go4y7d": {
+      "konuId": "ilgi_zamirleri"
+    },
+    "unite-29:r:5qxrum": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-29:r:1qwp2e1": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-29:r:toduzb": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-30:r:2ag6au": {
+      "konuId": "pasif_yapi",
+      "cokluKonu": true
+    },
+    "unite-30:r:1a1zdwh": {
+      "konuId": "pasif_yapi",
+      "cokluKonu": true
+    },
+    "unite-30:r:wn46y2": {
+      "konuId": "pasif_yapi",
+      "cokluKonu": true
+    },
+    "unite-30:r:9o3d7f": {
+      "konuId": "pasif_yapi",
+      "cokluKonu": true
+    },
+    "unite-31:r:1khn402": {
+      "konuId": "fiil_gorunusu"
+    },
+    "unite-31:r:z4ard5": {
+      "konuId": "lokativ_yer"
+    },
+    "unite-31:r:eo7wn5": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-31:r:1yz56zo": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-32:r:1p2j872": {
+      "konuId": "pasif_yapi",
+      "ikincilKonular": [
+        "fiil_gorunusu"
+      ]
+    },
+    "unite-32:r:134dvts": {
+      "konuId": "sart_orantili",
+      "ikincilKonular": [
+        "sikayet_iletisim"
+      ]
+    },
+    "unite-32:r:1l3ybsz": {
+      "konuId": "sayilar_saat",
+      "ikincilKonular": [
+        "genitiv_edat"
+      ]
+    },
+    "unite-33:r:kodn0": {
+      "konuId": "sart_orantili",
+      "ikincilKonular": [
+        "cinsiyet_iyelik"
+      ]
+    },
+    "unite-33:r:hhj5bp": {
+      "konuId": "sart_orantili",
+      "ikincilKonular": [
+        "cinsiyet_iyelik"
+      ]
+    },
+    "unite-33:r:2o0ioo": {
+      "konuId": "pasif_yapi",
+      "ikincilKonular": [
+        "baglaclar_soylem"
+      ]
+    },
+    "unite-34:r:baosw7": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-34:r:69t6oh": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-34:r:tvt8yc": {
+      "konuId": "baglaclar_soylem"
+    },
+    "unite-35:r:fcra2s": {
+      "konuId": "pluskvamperfekat"
+    },
+    "unite-35:r:ix2q0m": {
+      "konuId": "dolayli_anlatim"
+    },
+    "unite-35:r:1aet9kb": {
+      "konuId": "baglaclar_soylem",
+      "ikincilKonular": [
+        "pluskvamperfekat"
+      ]
+    },
+    "unite-36:r:1sem8n4": {
+      "konuId": "pluskvamperfekat",
+      "cokluKonu": true
+    },
+    "unite-36:r:1tmwb5h": {
+      "konuId": "pluskvamperfekat",
+      "cokluKonu": true
+    },
+    "unite-36:r:1mfy6oq": {
+      "konuId": "pluskvamperfekat",
+      "cokluKonu": true
+    },
+    "unite-36:r:88k7r0": {
+      "konuId": "pluskvamperfekat",
+      "cokluKonu": true
+    }
+  },
+  "ogeler": {
+    "unite-06:r:i5e805#15yq0jj": "perfekat",
+    "unite-06:r:i5e805#12sg8y7": "akuzativ_nesne",
+    "unite-06:r:i5e805#1d8lyts": "biti_klitik",
+    "unite-06:r:i5e805#ueeerm": "sayilar_saat",
+    "unite-06:r:i5e805#12f69kj": "prezent_donuslu",
+    "unite-06:r:i5e805#1aqet3g": "perfekat",
+    "unite-06:r:i5e805#yw8bzj": "perfekat",
+    "unite-06:r:i5e805#swrwcq": "akuzativ_nesne",
+    "unite-06:r:i5e805#1cj0xtp": "perfekat",
+    "unite-06:r:i5e805#103shp7": "genitiv_edat",
+    "unite-06:r:i5e805#1a5eg22": "genitiv_edat",
+    "unite-06:r:i5e805#bsuk66": "sayilar_saat",
+    "unite-06:r:i5e805#1n1ig1q": "genitiv_edat",
+    "unite-06:r:i5e805#7a88x0": "lokativ_yer",
+    "unite-06:r:i5e805#xbx94y": "futur_i",
+    "unite-06:r:1mnuvkn#1moki2x": "genitiv_edat",
+    "unite-06:r:1mnuvkn#8reaqc": "lokativ_yer",
+    "unite-06:r:1mnuvkn#wzqmks": "sayilar_saat",
+    "unite-06:r:1mnuvkn#1qpf396": "prezent_donuslu",
+    "unite-06:r:1mnuvkn#1avdhmr": "prezent_donuslu",
+    "unite-06:r:1mnuvkn#1e9qfeu": "sayilar_saat",
+    "unite-06:r:1mnuvkn#mfl2ip": "perfekat",
+    "unite-06:r:1mnuvkn#wgcqkv": "akuzativ_nesne",
+    "unite-06:r:1mnuvkn#y2uw3t": "lokativ_yer",
+    "unite-06:r:1mnuvkn#1324opm": "perfekat",
+    "unite-06:r:1mnuvkn#err5xe": "lokativ_yer",
+    "unite-06:r:1mnuvkn#1nou017": "futur_i",
+    "unite-06:r:1mnuvkn#17e4s0": "biti_klitik",
+    "unite-06:r:1mnuvkn#9f4ju": "lokativ_yer",
+    "unite-06:r:1mnuvkn#3emp9f": "biti_klitik",
+    "unite-06:r:gng2t0#1krqurs": "genitiv_edat",
+    "unite-06:r:gng2t0#1ivyfhp": "akuzativ_nesne",
+    "unite-06:r:gng2t0#f71xe1": "sayilar_saat",
+    "unite-06:r:gng2t0#i6zpzw": "prezent_donuslu",
+    "unite-06:r:gng2t0#1tm7s8c": "akuzativ_nesne",
+    "unite-06:r:gng2t0#qr9pha": "perfekat",
+    "unite-06:r:gng2t0#waf7f": "cinsiyet_iyelik",
+    "unite-06:r:gng2t0#1ri5joy": "sayilar_saat",
+    "unite-06:r:gng2t0#1xzjm0y": "biti_klitik",
+    "unite-06:r:gng2t0#z2sn9j": "perfekat",
+    "unite-06:r:gng2t0#ru4ff6": "perfekat",
+    "unite-06:r:gng2t0#u8vuhr": "lokativ_yer",
+    "unite-06:r:gng2t0#1hkxlyl": "prezent_donuslu",
+    "unite-06:r:gng2t0#a9dnou": "akuzativ_nesne",
+    "unite-06:r:gng2t0#1dbqxtt": "perfekat",
+    "unite-06:r:gng2t0#1cl86wo": "biti_klitik",
+    "unite-06:r:158q575#1yr8szf": "futur_i",
+    "unite-06:r:158q575#keqkq8": "genitiv_edat",
+    "unite-06:r:158q575#gq935q": "perfekat",
+    "unite-06:r:158q575#1spu5pc": "sayilar_saat",
+    "unite-06:r:158q575#1owmcoi": "prezent_donuslu",
+    "unite-06:r:158q575#7uo69w": "lokativ_yer",
+    "unite-06:r:158q575#1ic9mic": "biti_klitik",
+    "unite-06:r:158q575#18ei3yc": "lokativ_yer",
+    "unite-06:r:158q575#ndktl6": "perfekat",
+    "unite-06:r:158q575#1gqf9jl": "perfekat",
+    "unite-06:r:158q575#ukcbnl": "biti_klitik",
+    "unite-06:r:158q575#1yatqrr": "lokativ_yer",
+    "unite-06:r:158q575#iyvu1x": "futur_i",
+    "unite-06:r:158q575#aip78t": "genitiv_edat",
+    "unite-12:r:kjjimr#fwp6s8": "genitiv_edat",
+    "unite-12:r:kjjimr#1ivyfhp": "akuzativ_nesne",
+    "unite-12:r:kjjimr#f71xe1": "genitiv_edat",
+    "unite-12:r:kjjimr#foagcy": "prezent_donuslu",
+    "unite-12:r:kjjimr#1tm7s8c": "akuzativ_nesne",
+    "unite-12:r:kjjimr#qr9pha": "perfekat",
+    "unite-12:r:kjjimr#157ameh": "futur_i",
+    "unite-12:r:kjjimr#11uex5e": "instrumental_arac",
+    "unite-12:r:kjjimr#z96yh5": "boli_treba_modal",
+    "unite-12:r:kjjimr#i6kdd0": "boli_treba_modal",
+    "unite-12:r:kjjimr#1nik1v8": "lokativ_yer",
+    "unite-12:r:kjjimr#1f7stjn": "genitiv_edat",
+    "unite-12:r:kjjimr#15oi99d": "instrumental_arac",
+    "unite-12:r:kjjimr#ip7rj9": "boli_treba_modal",
+    "unite-12:r:kjjimr#1is58wu": "perfekat",
+    "unite-12:r:3lcbzs#16nxlh0": "perfekat",
+    "unite-12:r:3lcbzs#7q0u6t": "instrumental_arac",
+    "unite-12:r:3lcbzs#1dmed6o": "genitiv_edat",
+    "unite-12:r:3lcbzs#s3b6q8": "genitiv_edat",
+    "unite-12:r:3lcbzs#285cul": "potencijal_kosul",
+    "unite-12:r:3lcbzs#x2hu97": "instrumental_arac",
+    "unite-12:r:3lcbzs#125rq1t": "akuzativ_nesne",
+    "unite-12:r:3lcbzs#1grj14o": "genitiv_edat",
+    "unite-12:r:3lcbzs#1s4208i": "instrumental_arac",
+    "unite-12:r:3lcbzs#lx0x10": "boli_treba_modal",
+    "unite-12:r:3lcbzs#syrrz4": "futur_i",
+    "unite-12:r:3lcbzs#q4y2t2": "perfekat",
+    "unite-12:r:3lcbzs#m4jq50": "instrumental_arac",
+    "unite-12:r:3lcbzs#16i06ke": "genitiv_edat",
+    "unite-12:r:3lcbzs#1kz2u8": "lokativ_yer",
+    "unite-12:r:q54q8a#1aziqyy": "prezent_donuslu",
+    "unite-12:r:q54q8a#1xzor2j": "prezent_donuslu",
+    "unite-12:r:q54q8a#1tjfds8": "boli_treba_modal",
+    "unite-12:r:q54q8a#1reg5o6": "boli_treba_modal",
+    "unite-12:r:q54q8a#nedqmh": "akuzativ_nesne",
+    "unite-12:r:q54q8a#1ht273e": "boli_treba_modal",
+    "unite-12:r:q54q8a#2hlaak": "potencijal_kosul",
+    "unite-12:r:q54q8a#1fudncw": "boli_treba_modal",
+    "unite-12:r:q54q8a#1kwrnxa": "potencijal_kosul",
+    "unite-12:r:q54q8a#1t2uwwj": "prezent_donuslu",
+    "unite-12:r:q54q8a#oy3kd3": "akuzativ_nesne",
+    "unite-12:r:q54q8a#1cuh58u": "boli_treba_modal",
+    "unite-12:r:q54q8a#15e9jb4": "boli_treba_modal",
+    "unite-12:r:q54q8a#bwcxnv": "boli_treba_modal",
+    "unite-12:r:q54q8a#7gbmv1": "perfekat",
+    "unite-12:r:1dswyf6#1hc2gd1": "genitiv_edat",
+    "unite-12:r:1dswyf6#1a9j4rz": "lokativ_yer",
+    "unite-12:r:1dswyf6#18jsddl": "akuzativ_nesne",
+    "unite-12:r:1dswyf6#keynhe": "akuzativ_nesne",
+    "unite-12:r:1dswyf6#1lrhjsc": "lokativ_yer",
+    "unite-12:r:1dswyf6#1xi1zm3": "potencijal_kosul",
+    "unite-12:r:1dswyf6#r9h5vq": "sayilar_saat",
+    "unite-12:r:1dswyf6#1u1j0hx": "perfekat",
+    "unite-12:r:1dswyf6#hdwxao": "instrumental_arac",
+    "unite-12:r:1dswyf6#60bdvf": "instrumental_arac",
+    "unite-12:r:1dswyf6#1bevkuo": "genitiv_edat",
+    "unite-12:r:1dswyf6#6kx6pm": "instrumental_arac",
+    "unite-12:r:1dswyf6#1ksf7mz": "boli_treba_modal",
+    "unite-12:r:1dswyf6#156sdqt": "lokativ_yer",
+    "unite-12:r:1dswyf6#1ohmavr": "perfekat",
+    "unite-18:r:10qquts#mj2c5y": "perfekat",
+    "unite-18:r:10qquts#1ggcepu": "perfekat",
+    "unite-18:r:10qquts#1qqco48": "perfekat",
+    "unite-18:r:10qquts#dj4dqk": "perfekat",
+    "unite-18:r:10qquts#1987d06": "perfekat",
+    "unite-18:r:10qquts#5tsdj9": "perfekat",
+    "unite-18:r:10qquts#1wruy0b": "perfekat",
+    "unite-18:r:10qquts#1elri87": "perfekat",
+    "unite-18:r:10qquts#2g32oq": "perfekat",
+    "unite-18:r:10qquts#al2e2z": "perfekat",
+    "unite-18:r:10qquts#ev9nf7": "perfekat",
+    "unite-18:r:10qquts#st7804": "perfekat",
+    "unite-18:r:10qquts#iztds6": "prezent_donuslu",
+    "unite-18:r:10qquts#1re2ppc": "perfekat",
+    "unite-18:r:10qquts#7pcarz": "perfekat",
+    "unite-18:r:1ryjxv9#q2iic0": "futur_i",
+    "unite-18:r:1ryjxv9#18zd460": "futur_i",
+    "unite-18:r:1ryjxv9#o8yl2e": "pasif_yapi",
+    "unite-18:r:1ryjxv9#1cxuuh2": "perfekat",
+    "unite-18:r:1ryjxv9#18c61h7": "futur_i",
+    "unite-18:r:1ryjxv9#6laxqi": "futur_i",
+    "unite-18:r:1ryjxv9#7ru5ab": "perfekat",
+    "unite-18:r:1ryjxv9#pykh88": "futur_i",
+    "unite-18:r:1ryjxv9#shao1c": "futur_i",
+    "unite-18:r:1ryjxv9#1u42yr4": "futur_i",
+    "unite-18:r:1ryjxv9#1o3zqdu": "akuzativ_nesne",
+    "unite-18:r:1ryjxv9#t67z40": "futur_i",
+    "unite-18:r:1ryjxv9#1jbxmvd": "lokativ_yer",
+    "unite-18:r:1ryjxv9#1s6uz1j": "futur_i",
+    "unite-18:r:1ryjxv9#4idmiv": "futur_i",
+    "unite-18:r:1qfw559#1ky8h0d": "instrumental_arac",
+    "unite-18:r:1qfw559#6h3apn": "instrumental_arac",
+    "unite-18:r:1qfw559#1chvzf1": "perfekat",
+    "unite-18:r:1qfw559#ua9gia": "instrumental_arac",
+    "unite-18:r:1qfw559#tsqnba": "lokativ_yer",
+    "unite-18:r:1qfw559#1xvxdpo": "futur_i",
+    "unite-18:r:1qfw559#1wvtm33": "futur_i",
+    "unite-18:r:1qfw559#122hag9": "akuzativ_nesne",
+    "unite-18:r:1qfw559#uax7gb": "instrumental_arac",
+    "unite-18:r:1qfw559#d0lml8": "futur_i",
+    "unite-18:r:1qfw559#1bl8ogl": "genitiv_edat",
+    "unite-18:r:1qfw559#nm8z8m": "instrumental_arac",
+    "unite-18:r:1qfw559#1hkelzp": "instrumental_arac",
+    "unite-18:r:1qfw559#rfgswv": "pasif_yapi",
+    "unite-18:r:1qfw559#cafrgg": "lokativ_yer",
+    "unite-18:r:77k4oc#13vfw9v": "prezent_donuslu",
+    "unite-18:r:77k4oc#1p9w1qv": "instrumental_arac",
+    "unite-18:r:77k4oc#1rcgqra": "akuzativ_nesne",
+    "unite-18:r:77k4oc#113pgo0": "prezent_donuslu",
+    "unite-18:r:77k4oc#l4mpov": "cinsiyet_iyelik",
+    "unite-18:r:77k4oc#18801rc": "genitiv_edat",
+    "unite-18:r:77k4oc#r2wz2i": "futur_i",
+    "unite-18:r:77k4oc#1n4kptu": "perfekat",
+    "unite-18:r:77k4oc#mux5v4": "lokativ_yer",
+    "unite-18:r:77k4oc#1nkqoo4": "genitiv_edat",
+    "unite-18:r:77k4oc#1y07umb": "akuzativ_nesne",
+    "unite-18:r:77k4oc#1f3x0bd": "lokativ_yer",
+    "unite-18:r:77k4oc#1brsd23": "perfekat",
+    "unite-18:r:77k4oc#1ggubkd": "futur_i",
+    "unite-18:r:77k4oc#1dzqo84": "pasif_yapi",
+    "unite-24:r:18ym8d#q4r34h": "futur_i",
+    "unite-24:r:18ym8d#1kidhbt": "instrumental_arac",
+    "unite-24:r:18ym8d#1l3k7ei": "futur_i",
+    "unite-24:r:18ym8d#3538ni": "perfekat",
+    "unite-24:r:18ym8d#1n7cmq3": "sart_orantili",
+    "unite-24:r:18ym8d#xykm6k": "prezent_donuslu",
+    "unite-24:r:18ym8d#6lt4x9": "futur_i",
+    "unite-24:r:18ym8d#16n8057": "futur_i",
+    "unite-24:r:18ym8d#1bydun": "perfekat",
+    "unite-24:r:18ym8d#3g6fod": "genitiv_edat",
+    "unite-24:r:18ym8d#yybcb0": "sart_orantili",
+    "unite-24:r:18ym8d#1bwakup": "perfekat",
+    "unite-24:r:18ym8d#1ca37dj": "futur_i",
+    "unite-24:r:143eccf#13bxvut": "instrumental_arac",
+    "unite-24:r:143eccf#vu0042": "akuzativ_nesne",
+    "unite-24:r:143eccf#hoh7qd": "genitiv_edat",
+    "unite-24:r:143eccf#14eezgr": "pluskvamperfekat",
+    "unite-24:r:143eccf#1jtfyld": "sart_orantili",
+    "unite-24:r:143eccf#up3j4o": "lokativ_yer",
+    "unite-24:r:143eccf#hbv24i": "genitiv_edat",
+    "unite-24:r:143eccf#1nb1ty9": "potencijal_kosul",
+    "unite-24:r:143eccf#1gtltd": "futur_i",
+    "unite-24:r:143eccf#1v37jon": "instrumental_arac",
+    "unite-24:r:143eccf#r6dhg6": "perfekat",
+    "unite-24:r:143eccf#1ongr6y": "futur_i",
+    "unite-24:r:143eccf#1ccdx72": "futur_i",
+    "unite-24:r:1az77g6#1cr5kki": "biti_klitik",
+    "unite-24:r:1az77g6#13qlcz3": "futur_i",
+    "unite-24:r:1az77g6#whgyh4": "perfekat",
+    "unite-24:r:1az77g6#18n0r41": "perfekat",
+    "unite-24:r:1az77g6#h99t50": "prezent_donuslu",
+    "unite-24:r:1az77g6#1ebx7nc": "futur_i",
+    "unite-24:r:1az77g6#amoza7": "potencijal_kosul",
+    "unite-24:r:1az77g6#7hlz1f": "potencijal_kosul",
+    "unite-24:r:1az77g6#g4dupu": "futur_i",
+    "unite-24:r:1az77g6#1n81etj": "perfekat",
+    "unite-24:r:1az77g6#38teh4": "genitiv_edat",
+    "unite-24:r:1az77g6#hll7to": "potencijal_kosul",
+    "unite-24:r:1az77g6#jindcd": "perfekat",
+    "unite-24:r:1az77g6#1wccxhg": "futur_i",
+    "unite-24:r:1az77g6#c8aurz": "biti_klitik",
+    "unite-24:r:irmaa3#3hdrme": "prezent_donuslu",
+    "unite-24:r:irmaa3#1r8nhax": "perfekat",
+    "unite-24:r:irmaa3#kq4vz4": "prezent_donuslu",
+    "unite-24:r:irmaa3#izhipz": "instrumental_arac",
+    "unite-24:r:irmaa3#7lyz04": "futur_i",
+    "unite-24:r:irmaa3#1rlyril": "sart_orantili",
+    "unite-24:r:irmaa3#tck5k4": "perfekat",
+    "unite-24:r:irmaa3#uc09au": "futur_i",
+    "unite-24:r:irmaa3#1k7xopa": "prezent_donuslu",
+    "unite-24:r:irmaa3#8rf856": "potencijal_kosul",
+    "unite-24:r:irmaa3#vujvti": "prezent_donuslu",
+    "unite-24:r:irmaa3#hh17gt": "baglaclar_soylem",
+    "unite-24:r:irmaa3#1cq8p2x": "futur_i",
+    "unite-24:r:irmaa3#gqcx8g": "futur_i",
+    "unite-30:r:2ag6au#5vxe2v": "pasif_yapi",
+    "unite-30:r:2ag6au#1mw4gqo": "pasif_yapi",
+    "unite-30:r:2ag6au#1hvsed9": "ilgi_zamirleri",
+    "unite-30:r:2ag6au#1bjz0bg": "sart_orantili",
+    "unite-30:r:2ag6au#4ent5y": "pasif_yapi",
+    "unite-30:r:2ag6au#2jkx4g": "potencijal_kosul",
+    "unite-30:r:2ag6au#1k1b4j4": "lokativ_yer",
+    "unite-30:r:2ag6au#vcezbb": "potencijal_kosul",
+    "unite-30:r:2ag6au#1tyf346": "genitiv_edat",
+    "unite-30:r:2ag6au#10u87sc": "sart_orantili",
+    "unite-30:r:2ag6au#16vssdu": "ilgi_zamirleri",
+    "unite-30:r:2ag6au#1y3sw5": "potencijal_kosul",
+    "unite-30:r:2ag6au#16e0pu5": "akuzativ_nesne",
+    "unite-30:r:1a1zdwh#19pg2gb": "potencijal_kosul",
+    "unite-30:r:1a1zdwh#a9u26m": "ilgi_zamirleri",
+    "unite-30:r:1a1zdwh#1rn6xbg": "baglaclar_soylem",
+    "unite-30:r:1a1zdwh#16c5jbd": "genitiv_edat",
+    "unite-30:r:1a1zdwh#1ql9nrc": "perfekat",
+    "unite-30:r:1a1zdwh#1atsj8t": "potencijal_kosul",
+    "unite-30:r:1a1zdwh#10kxc0o": "sart_orantili",
+    "unite-30:r:1a1zdwh#1hqh45j": "pasif_yapi",
+    "unite-30:r:1a1zdwh#bucxn0": "baglaclar_soylem",
+    "unite-30:r:1a1zdwh#cyxd0c": "potencijal_kosul",
+    "unite-30:r:1a1zdwh#n9siex": "ilgi_zamirleri",
+    "unite-30:r:1a1zdwh#12af43k": "baglaclar_soylem",
+    "unite-30:r:1a1zdwh#18kcnhf": "akuzativ_nesne",
+    "unite-30:r:wn46y2#708wdd": "baglaclar_soylem",
+    "unite-30:r:wn46y2#17krp21": "perfekat",
+    "unite-30:r:wn46y2#l4b18r": "dolayli_anlatim",
+    "unite-30:r:wn46y2#5zbe4p": "genitiv_edat",
+    "unite-30:r:wn46y2#139umnv": "baglaclar_soylem",
+    "unite-30:r:wn46y2#14x6ksh": "pasif_yapi",
+    "unite-30:r:wn46y2#hx9npd": "perfekat",
+    "unite-30:r:wn46y2#1k73fu4": "perfekat",
+    "unite-30:r:wn46y2#3kxjnu": "baglaclar_soylem",
+    "unite-30:r:wn46y2#52iu0": "dolayli_anlatim",
+    "unite-30:r:wn46y2#hdmuw7": "prezent_donuslu",
+    "unite-30:r:wn46y2#11i53go": "perfekat",
+    "unite-30:r:wn46y2#1bg0pkx": "perfekat",
+    "unite-30:r:9o3d7f#x9ktl": "pasif_yapi",
+    "unite-30:r:9o3d7f#ywoee7": "potencijal_kosul",
+    "unite-30:r:9o3d7f#1a6v3tr": "ilgi_zamirleri",
+    "unite-30:r:9o3d7f#3worji": "pasif_yapi",
+    "unite-30:r:9o3d7f#18pndm0": "sart_orantili",
+    "unite-30:r:9o3d7f#o9zbdf": "ilgi_zamirleri",
+    "unite-30:r:9o3d7f#2qvya": "baglaclar_soylem",
+    "unite-30:r:9o3d7f#go8e2i": "ilgi_zamirleri",
+    "unite-30:r:9o3d7f#1vi9qat": "pasif_yapi",
+    "unite-30:r:9o3d7f#x9j8qp": "pasif_yapi",
+    "unite-30:r:9o3d7f#4mgvia": "potencijal_kosul",
+    "unite-30:r:9o3d7f#ydrcn1": "prezent_donuslu",
+    "unite-30:r:9o3d7f#1cckqvt": "perfekat",
+    "unite-36:r:1sem8n4#udghtq": "potencijal_kosul",
+    "unite-36:r:1sem8n4#1q64eqo": "potencijal_kosul",
+    "unite-36:r:1sem8n4#1ewvtaa": "sart_orantili",
+    "unite-36:r:1sem8n4#103m788": "pluskvamperfekat",
+    "unite-36:r:1sem8n4#1olvtd5": "sart_orantili",
+    "unite-36:r:1sem8n4#1u5mvnz": "futur_i",
+    "unite-36:r:1sem8n4#1rwklbq": "perfekat",
+    "unite-36:r:1sem8n4#1taej1n": "potencijal_kosul",
+    "unite-36:r:1sem8n4#60glhf": "potencijal_kosul",
+    "unite-36:r:1sem8n4#91npz9": "sart_orantili",
+    "unite-36:r:1sem8n4#c2ssgz": "sart_orantili",
+    "unite-36:r:1sem8n4#vy2g2m": "potencijal_kosul",
+    "unite-36:r:1sem8n4#1fri1d3": "potencijal_kosul",
+    "unite-36:r:1sem8n4#2is5m2": "perfekat",
+    "unite-36:r:1sem8n4#1k39pae": "sart_orantili",
+    "unite-36:r:1tmwb5h#n7ol8o": "pluskvamperfekat",
+    "unite-36:r:1tmwb5h#wlf5ss": "ilgi_zamirleri",
+    "unite-36:r:1tmwb5h#9ye3ru": "ilgi_zamirleri",
+    "unite-36:r:1tmwb5h#ur5ada": "perfekat",
+    "unite-36:r:1tmwb5h#bttfz2": "pasif_yapi",
+    "unite-36:r:1tmwb5h#19v6qy2": "pasif_yapi",
+    "unite-36:r:1tmwb5h#1guoijz": "ilgi_zamirleri",
+    "unite-36:r:1tmwb5h#1kjr27g": "ilgi_zamirleri",
+    "unite-36:r:1tmwb5h#efsmnu": "potencijal_kosul",
+    "unite-36:r:1tmwb5h#eap4n0": "ilgi_zamirleri",
+    "unite-36:r:1tmwb5h#r4mzv3": "pasif_yapi",
+    "unite-36:r:1tmwb5h#1ojxl7d": "ilgi_zamirleri",
+    "unite-36:r:1tmwb5h#pi3uyo": "pasif_yapi",
+    "unite-36:r:1tmwb5h#1gtgtu0": "pasif_yapi",
+    "unite-36:r:1mfy6oq#12cdpjn": "lokativ_yer",
+    "unite-36:r:1mfy6oq#1am8pms": "sart_orantili",
+    "unite-36:r:1mfy6oq#o6a1e4": "instrumental_arac",
+    "unite-36:r:1mfy6oq#139mv3x": "genitiv_edat",
+    "unite-36:r:1mfy6oq#vnhj3u": "perfekat",
+    "unite-36:r:1mfy6oq#b8trmf": "instrumental_arac",
+    "unite-36:r:1mfy6oq#1a819o2": "prezent_donuslu",
+    "unite-36:r:1mfy6oq#1tx61mz": "instrumental_arac",
+    "unite-36:r:1mfy6oq#1bvqjel": "pluskvamperfekat",
+    "unite-36:r:1mfy6oq#9q7v10": "instrumental_arac",
+    "unite-36:r:1mfy6oq#1o6q4dk": "pluskvamperfekat",
+    "unite-36:r:1mfy6oq#1ivjt3z": "baglaclar_soylem",
+    "unite-36:r:1mfy6oq#ij5ypf": "futur_i",
+    "unite-36:r:1mfy6oq#19dlqlu": "baglaclar_soylem",
+    "unite-36:r:1mfy6oq#9c361e": "sart_orantili",
+    "unite-36:r:88k7r0#y8caff": "futur_i",
+    "unite-36:r:88k7r0#r2vkqe": "dolayli_anlatim",
+    "unite-36:r:88k7r0#1ngsh6l": "perfekat",
+    "unite-36:r:88k7r0#lbz56o": "futur_i",
+    "unite-36:r:88k7r0#fj3twu": "dolayli_anlatim",
+    "unite-36:r:88k7r0#a7a7t9": "dolayli_anlatim",
+    "unite-36:r:88k7r0#1bwie6c": "genitiv_edat",
+    "unite-36:r:88k7r0#foagcy": "prezent_donuslu",
+    "unite-36:r:88k7r0#tzic0b": "futur_i",
+    "unite-36:r:88k7r0#11uex5e": "instrumental_arac",
+    "unite-36:r:88k7r0#11y4t8h": "genitiv_edat",
+    "unite-36:r:88k7r0#12vpxzm": "dolayli_anlatim",
+    "unite-36:r:88k7r0#1ml10g": "lokativ_yer",
+    "unite-36:r:88k7r0#dtqxo4": "perfekat",
+    "unite-36:r:88k7r0#qdtj03": "potencijal_kosul"
+  },
+  "hikayeler": {
+    "0": {
+      "ad": "Sabah kahvesi",
+      "seviye": "A1",
+      "konuId": "prezent_donuslu",
+      "yer": "Vračar"
+    },
+    "1": {
+      "ad": "Kalenić pazarı",
+      "seviye": "A1",
+      "konuId": "akuzativ_nesne",
+      "yer": "Kalenić"
+    },
+    "2": {
+      "ad": "Belgrad yolculuğu",
+      "seviye": "A2",
+      "konuId": "perfekat",
+      "yer": "Železnička stanica"
+    },
+    "3": {
+      "ad": "Skadarlija’da akşam yemeği",
+      "seviye": "A2",
+      "konuId": "futur_i",
+      "yer": "Skadarlija"
+    },
+    "4": {
+      "ad": "Doktor randevusu",
+      "seviye": "A2",
+      "konuId": "potencijal_kosul",
+      "yer": "Stari Grad"
+    },
+    "5": {
+      "ad": "Dorćol’da kiralık daire",
+      "seviye": "B1",
+      "konuId": "ilgi_zamirleri",
+      "yer": "Dorćol"
+    },
+    "6": {
+      "ad": "İş görüşmesi",
+      "seviye": "B1",
+      "konuId": "pasif_yapi",
+      "yer": "Novi Beograd"
+    },
+    "7": {
+      "ad": "Tuna kıyısında tartışma",
+      "seviye": "B1",
+      "konuId": "baglaclar_soylem",
+      "yer": "Zemun"
+    }
+  }
+}

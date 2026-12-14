@@ -1,0 +1,600 @@
+{
+  "surum": 1,
+  "kartlar": {
+    "unite-00:k:teaycn": {
+      "c": "Ova srpska reč ima pet slova.",
+      "tr": "Bu Sırpça kelimenin beş harfi var.",
+      "es": "nova reč / naučiti reč"
+    },
+    "unite-00:k:ft4sz0": {
+      "c": "Svako slovo u srpskom jeziku ima jedan glas.",
+      "tr": "Sırpçada her harfin tek bir sesi vardır.",
+      "es": "veliko / malo slovo"
+    },
+    "unite-00:k:23982i": {
+      "c": "Svaka greška pomaže da bolje naučimo pravilo.",
+      "tr": "Her hata kuralı daha iyi öğrenmeye yardımcı olur.",
+      "es": "napraviti grešku"
+    },
+    "unite-00:k:bawlpy": {
+      "c": "Pogledajte ovaj primer pre nego što odgovorite.",
+      "tr": "Cevaplamadan önce bu örneğe bakın.",
+      "es": "na primer / dati primer"
+    },
+    "unite-00:k:kzndfj": {
+      "c": "Ova kratka vežba je odlična za početak dana.",
+      "tr": "Bu kısa alıştırma güne başlamak için harika.",
+      "es": "uraditi vežbu"
+    },
+    "unite-01:k:11fiaei": {
+      "c": "Moje ime je Enes i dolazim iz Istanbula.",
+      "tr": "Benim adım Enes ve İstanbul’dan geliyorum.",
+      "es": "ime i prezime"
+    },
+    "unite-01:k:m20o0x": {
+      "c": "Možete li da napišete svoje prezime ovde?",
+      "tr": "Soyadınızı buraya yazabilir misiniz?",
+      "es": "napisati prezime"
+    },
+    "unite-01:k:10w7o48": {
+      "c": "Turska je prelepa zemlja sa bogatom istorijom.",
+      "tr": "Türkiye zengin tarihe sahip çok güzel bir ülkedir.",
+      "es": "strana / domaća zemlja"
+    },
+    "unite-01:k:18a8ie1": {
+      "c": "Beograd je veliki grad na dve reke.",
+      "tr": "Belgrad iki nehir üzerinde kurulu büyük bir şehirdir.",
+      "es": "glavni grad / centar grada"
+    },
+    "unite-02:k:yg0lw4": {
+      "c": "Moja porodica živi u mirnom delu grada.",
+      "tr": "Ailem şehrin sakin bir bölgesinde yaşıyor.",
+      "es": "velika / mala porodica"
+    },
+    "unite-02:k:razgt4": {
+      "c": "Moj stariji brat radi kao lekar u bolnici.",
+      "tr": "Ağabeyim hastanede doktor olarak çalışıyor.",
+      "es": "stariji / mlađi brat"
+    },
+    "unite-02:k:1f0fayr": {
+      "c": "Imam mlađu sestru koja studira u Novom Sadu.",
+      "tr": "Novi Sad’da okuyan küçük bir kız kardeşim var.",
+      "es": "starija / mlađa sestra"
+    },
+    "unite-02:k:2sz5ca": {
+      "c": "Moj otac svakog jutra pije tursku kafu.",
+      "tr": "Babam her sabah Türk kahvesi içer.",
+      "es": "otac i majka"
+    },
+    "unite-02:k:q4ze0r": {
+      "c": "Njena majka je nastavnica srpskog jezika.",
+      "tr": "Onun annesi Sırpça öğretmenidir.",
+      "es": "majka i otac"
+    },
+    "unite-02:k:1q7cpcd": {
+      "c": "Njihov sin ide u osnovnu školu.",
+      "tr": "Onların oğlu ilkokula gidiyor.",
+      "es": "najstariji sin"
+    },
+    "unite-02:k:1xcpykd": {
+      "c": "Naša ćerka uči dva strana jezika.",
+      "tr": "Kızımız iki yabancı dil öğreniyor.",
+      "es": "jedina ćerka"
+    },
+    "unite-02:k:2eaqqy": {
+      "c": "Marko je moj najbolji prijatelj sa fakulteta.",
+      "tr": "Marko fakülteden en iyi arkadaşım.",
+      "es": "najbolji prijatelj"
+    },
+    "unite-03:k:1nep8t3": {
+      "c": "Imam sastanak za jedan sat u centru.",
+      "tr": "Bir saat sonra merkezde toplantım var.",
+      "es": "za jedan sat / tačno u sat"
+    },
+    "unite-03:k:1vz0ely": {
+      "c": "Autobus stiže za pet minuta na stanicu.",
+      "tr": "Otobüs beş dakika içinde durağa varıyor.",
+      "es": "za pet minuta"
+    },
+    "unite-03:k:1ymf100": {
+      "c": "Sledeće nedelje putujemo na kratak odmor.",
+      "tr": "Gelecek hafta kısa bir tatile çıkıyoruz.",
+      "es": "sledeće nedelje"
+    },
+    "unite-03:k:kvdx7s": {
+      "c": "U junu je vreme u Beogradu veoma prijatno.",
+      "tr": "Haziran ayında Belgrad’da hava çok hoştur.",
+      "es": "svakog meseca"
+    },
+    "unite-03:k:1rik7it": {
+      "c": "Učim srpski jezik već skoro godinu dana.",
+      "tr": "Neredeyse bir yıldır Sırpça öğreniyorum.",
+      "es": "prošle / sledeće godine"
+    },
+    "unite-04:k:398cv8": {
+      "c": "Radim od devet do pet u malom timu.",
+      "tr": "Küçük bir ekipte dokuzdan beşe çalışıyorum.",
+      "es": "raditi na projektu"
+    },
+    "unite-04:k:rdseh2": {
+      "c": "Već tri godine živimo u blizini parka.",
+      "tr": "Üç yıldır parkın yakınında yaşıyoruz.",
+      "es": "živeti u gradu"
+    },
+    "unite-04:k:3pyuyk": {
+      "c": "Radnim danima ustajem rano, oko sedam sati.",
+      "tr": "Hafta içi günlerinde erken, saat yedi civarı kalkarım.",
+      "es": "ustajati rano"
+    },
+    "unite-04:k:1g8n87k": {
+      "c": "Pre posla obično doručkujem kod kuće.",
+      "tr": "İşten önce genellikle evde kahvaltı yaparım.",
+      "es": "doručkovati na miru"
+    },
+    "unite-04:k:1lvifmv": {
+      "c": "Vikendom volim da spavam sat vremena duže.",
+      "tr": "Hafta sonları bir saat daha fazla uyumayı severim.",
+      "es": "spavati mirno"
+    },
+    "unite-04:k:1u620df": {
+      "c": "Pre spavanja uvek čitam nekoliko stranica knjige.",
+      "tr": "Uyumadan önce her zaman kitaptan birkaç sayfa okurum.",
+      "es": "čitati knjigu"
+    },
+    "unite-04:k:7t6fi9": {
+      "c": "Nikad ne pijem kafu kasno uveče.",
+      "tr": "Akşam geç saatte hiç kahve içmem.",
+      "es": "piti čaj / kafu"
+    },
+    "unite-05:k:1pdti6t": {
+      "c": "Naš stan je svetao i ima mali balkon.",
+      "tr": "Dairemiz aydınlık ve küçük bir balkonu var.",
+      "es": "iznajmiti stan"
+    },
+    "unite-05:k:1ow7utp": {
+      "c": "Njihova kuća se nalazi odmah pored reke.",
+      "tr": "Onların evi nehrin hemen yanında bulunuyor.",
+      "es": "kod kuće"
+    },
+    "unite-05:k:khc6pd": {
+      "c": "U kuhinji imamo veliki drveni sto.",
+      "tr": "Mutfakta büyük ahşap bir masamız var.",
+      "es": "moderna kuhinja"
+    },
+    "unite-05:k:1wmi6dm": {
+      "c": "Moja radna soba gleda na mirno dvorište.",
+      "tr": "Çalışma odam sakin bir avluya bakıyor.",
+      "es": "dnevna / spavaća soba"
+    },
+    "unite-05:k:1h2sx5j": {
+      "c": "Ključevi od stana su na stolu u hodniku.",
+      "tr": "Dairenin anahtarları koridordaki masanın üzerinde.",
+      "es": "na stolu / za stolom"
+    },
+    "unite-05:k:1uef2dc": {
+      "c": "Pored prozora stoji jedna udobna stolica.",
+      "tr": "Pencerenin yanında rahat bir sandalye duruyor.",
+      "es": "udobna stolica"
+    },
+    "unite-07:k:1x685ii": {
+      "c": "Kupio sam svež hleb u pekari na uglu.",
+      "tr": "Köşedeki fırından taze ekmek aldım.",
+      "es": "svež hleb"
+    },
+    "unite-07:k:xmnofh": {
+      "c": "Pijem kafu sa malo toplog mleka.",
+      "tr": "Kahvemi biraz sıcak sütle içerim.",
+      "es": "kafa sa mlekom"
+    },
+    "unite-07:k:1ifntx5": {
+      "c": "Domaći beli sir je odličan za doručak.",
+      "tr": "Ev yapımı beyaz peynir kahvaltı için harikadır.",
+      "es": "parče sira"
+    },
+    "unite-07:k:jvu9qx": {
+      "c": "Molim vas jednu čašu hladne vode.",
+      "tr": "Lütfen bir bardak soğuk su rica ediyorum.",
+      "es": "čaša vode"
+    },
+    "unite-07:k:iiqroc": {
+      "c": "Svako jutro pijem jednu šoljicu domaće kafe.",
+      "tr": "Her sabah bir fincan sade kahve içerim.",
+      "es": "šoljica kafe"
+    },
+    "unite-08:k:1864g1w": {
+      "c": "Posle posla svraćam u supermarket po voće.",
+      "tr": "İşten sonra meyve almak için süpermarkete uğruyorum.",
+      "es": "otići u supermarket"
+    },
+    "unite-08:k:1qodg63": {
+      "c": "Subotom ujutru kupujemo sveže povrće na pijaci.",
+      "tr": "Cumartesi sabahları pazardan taze sebze alırız.",
+      "es": "na pijaci"
+    },
+    "unite-08:k:fi7nb4": {
+      "c": "Cena ove jakne je veoma povoljna ove nedelje.",
+      "tr": "Bu ceketin fiyatı bu hafta oldukça uygun.",
+      "es": "povoljna cena"
+    },
+    "unite-08:k:1ezyygk": {
+      "c": "Nemam dovoljno gotovog novca kod sebe.",
+      "tr": "Yanımda yeterli nakit param yok.",
+      "es": "platiti gotovinom"
+    },
+    "unite-08:k:ap11yd": {
+      "c": "Možete platiti karticom na drugoj kasi.",
+      "tr": "İkinci kasada kartla ödeme yapabilirsiniz.",
+      "es": "platiti na kasi"
+    },
+    "unite-09:k:706trc": {
+      "c": "Gradski autobus staje tačno ispred naše zgrade.",
+      "tr": "Belediye otobüsü tam binamızın önünde duruyor.",
+      "es": "ići autobusom"
+    },
+    "unite-09:k:103u320": {
+      "c": "Brzi voz za Novi Sad polazi u devet sati.",
+      "tr": "Novi Sad hızlı treni saat dokuzda kalkıyor.",
+      "es": "putovati vozom"
+    },
+    "unite-09:k:1mgulao": {
+      "c": "Let avionom traje oko sat i po.",
+      "tr": "Uçak yolculuğu yaklaşık bir buçuk saat sürüyor.",
+      "es": "putovati avionom"
+    },
+    "unite-09:k:bnvzgf": {
+      "c": "Kada pada jaka kiša, često uzimam taksi.",
+      "tr": "Şiddetli yağmur yağdığında sık sık taksi tutarım.",
+      "es": "pozvati taksi"
+    },
+    "unite-09:k:16n2ed8": {
+      "c": "Železnička stanica je pet minuta peške odavde.",
+      "tr": "Tren istasyonu buradan yürüyerek beş dakika.",
+      "es": "autobuska / železnička stanica"
+    },
+    "unite-10:k:1w0mggl": {
+      "c": "Dobro zdravlje je najvažnije za miran život.",
+      "tr": "İyi sağlık huzurlu bir yaşam için en önemlisidir.",
+      "es": "čuvati zdravlje"
+    },
+    "unite-10:k:awfs7g": {
+      "c": "Ako imate temperaturu, posetite svog lekara.",
+      "tr": "Ateşiniz varsa doktorunuza görünün.",
+      "es": "otići kod lekara"
+    },
+    "unite-10:k:2esftv": {
+      "c": "Nova gradska bolnica je otvorena prošlog meseca.",
+      "tr": "Yeni şehir hastanesi geçen ay açıldı.",
+      "es": "u bolnici"
+    },
+    "unite-10:k:e9ld1v": {
+      "c": "Ovaj lek treba uzimati posle jela.",
+      "tr": "Bu ilacı yemekten sonra almak gerekir.",
+      "es": "uzeti lek"
+    },
+    "unite-11:k:8i7vhe": {
+      "c": "Vreme u proleće može da se promeni za sat vremena.",
+      "tr": "İlkbaharda hava bir saat içinde değişebilir.",
+      "es": "lepo / loše vreme"
+    },
+    "unite-11:k:dmt8c9": {
+      "c": "Danas sija sunce i nema nijednog oblaka.",
+      "tr": "Bugün güneş parlıyor ve tek bir bulut bile yok.",
+      "es": "sija sunce"
+    },
+    "unite-11:k:1j3gnuz": {
+      "c": "Ponesi kišobran jer večeras pada jaka kiša.",
+      "tr": "Şemsiyeni yanına al çünkü bu akşam şiddetli yağmur yağıyor.",
+      "es": "pada kiša"
+    },
+    "unite-11:k:ddi8ub": {
+      "c": "Hladan vetar duva sa reke celo popodne.",
+      "tr": "Bütün öğleden sonra nehirden soğuk rüzgâr esiyor.",
+      "es": "duva vetar"
+    },
+    "unite-13:k:hkfy6p": {
+      "c": "Radim u međunarodnoj kompaniji već pet godina.",
+      "tr": "Beş yıldır uluslararası bir şirkette çalışıyorum.",
+      "es": "raditi u kompaniji"
+    },
+    "unite-13:k:18wklwa": {
+      "c": "Naša kancelarija se nalazi na četvrtom spratu.",
+      "tr": "Ofisimiz dördüncü katta bulunuyor.",
+      "es": "u kancelariji"
+    },
+    "unite-13:k:10tegh4": {
+      "c": "Moj kolega mi je pomogao oko prezentacije.",
+      "tr": "İş arkadaşım sunum konusunda bana yardımcı oldu.",
+      "es": "raditi sa kolegama"
+    },
+    "unite-13:k:15zkkf7": {
+      "c": "Završili smo novi projekat pre roka.",
+      "tr": "Yeni projeyi son tarihten önce tamamladık.",
+      "es": "završiti projekat"
+    },
+    "unite-14:k:1ldy33p": {
+      "c": "Moj omiljeni hobi u slobodno vreme je fotografija.",
+      "tr": "Boş zamanımdaki en sevdiğim hobi fotoğrafçılıktır.",
+      "es": "baviti se hobijem"
+    },
+    "unite-14:k:d4s4q5": {
+      "c": "Bavim se sportom tri puta nedeljno posle posla.",
+      "tr": "İşten sonra haftada üç kez spor yapıyorum.",
+      "es": "baviti se sportom"
+    },
+    "unite-14:k:1wm7zum": {
+      "c": "U slobodno vreme rado čitam romane i šetam.",
+      "tr": "Boş zamanlarımda severek roman okurum ve yürüyüş yaparım.",
+      "es": "provoditi slobodno vreme"
+    },
+    "unite-15:k:gmcfwl": {
+      "c": "Ovo putovanje po Srbiji ostalo mi je u lepom sećanju.",
+      "tr": "Bu Sırbistan gezisi hafızamda güzel bir anı olarak kaldı.",
+      "es": "krenuti na putovanje"
+    },
+    "unite-15:k:130adzk": {
+      "c": "Planiramo letnji odmor na obali mora.",
+      "tr": "Deniz kıyısında yaz tatili planlıyoruz.",
+      "es": "otići na odmor"
+    },
+    "unite-15:k:yu2gnx": {
+      "c": "Rezervisali smo miran hotel u centru grada.",
+      "tr": "Şehir merkezinde sakin bir otel rezerve ettik.",
+      "es": "rezervisati hotel"
+    },
+    "unite-16:k:qp8rnt": {
+      "c": "Ovaj restoran je poznat po tradicionalnoj hrani.",
+      "tr": "Bu restoran geleneksel yemekleriyle ünlüdür.",
+      "es": "rezervisati sto u restoranu"
+    },
+    "unite-16:k:hdqje4": {
+      "c": "Preporučujem vam domaći specijalitet kuće.",
+      "tr": "Size evin geleneksel spesiyalitesini öneriyorum.",
+      "es": "specijalitet kuće"
+    },
+    "unite-16:k:yxihba": {
+      "c": "Izvinite, možete li da nam donesete meni?",
+      "tr": "Affedersiniz, bize menüyü getirebilir misiniz?",
+      "es": "pogledati meni"
+    },
+    "unite-17:k:xfxuwa": {
+      "c": "Moj mobilni telefon je ostao u kancelariji.",
+      "tr": "Cep telefonum ofiste kaldı.",
+      "es": "pozvati mobilnim telefonom"
+    },
+    "unite-17:k:ink1m1": {
+      "c": "Imate jedan propušteni poziv od direktora.",
+      "tr": "Müdürden bir cevapsız aramanız var.",
+      "es": "propušteni poziv"
+    },
+    "unite-17:k:18mxowl": {
+      "c": "Poslao sam ti kratku poruku pre sastanka.",
+      "tr": "Toplantıdan önce sana kısa bir mesaj gönderdim.",
+      "es": "poslati poruku"
+    },
+    "unite-19:k:4n510h": {
+      "c": "Veoma sam srećan što sam položio ovaj ispit.",
+      "tr": "Bu sınavı geçtiğim için çok mutluyum.",
+      "es": "osećati se srećno"
+    },
+    "unite-19:k:1uaie45": {
+      "c": "Ona je uzbuđena zbog novog posla u Beogradu.",
+      "tr": "Belgrad’daki yeni işi yüzünden heyecanlı.",
+      "es": "biti uzbuđen zbog"
+    },
+    "unite-19:k:1by6udc": {
+      "c": "Nemoj biti zabrinut, sve će se brzo rešiti.",
+      "tr": "Endişelenme, her şey çabucak çözülecek.",
+      "es": "biti zabrinut za"
+    },
+    "unite-20:k:1qpwzvt": {
+      "c": "U prošlosti su ljudi pisali mnogo više pisama.",
+      "tr": "Geçmişte insanlar çok daha fazla mektup yazardı.",
+      "es": "u prošlosti"
+    },
+    "unite-20:k:kels9o": {
+      "c": "Taj događaj je promenio moj pogled na život.",
+      "tr": "O olay hayata bakış açımı değiştirdi.",
+      "es": "važan događaj"
+    },
+    "unite-20:k:167fq67": {
+      "c": "Imam divne uspomene sa tog letovanja.",
+      "tr": "O yaz tatilinden harika hatıralarım var.",
+      "es": "lepa uspomena"
+    },
+    "unite-21:k:7yj50n": {
+      "c": "Moj glavni cilj je da tečno govorim srpski ove godine.",
+      "tr": "Ana hedefim bu yıl akıcı Sırpça konuşmak.",
+      "es": "postići cilj"
+    },
+    "unite-21:k:945wlo": {
+      "c": "U budućnosti želim da radim na međunarodnim projektima.",
+      "tr": "Gelecekte uluslararası projelerde çalışmak istiyorum.",
+      "es": "u budućnosti"
+    },
+    "unite-21:k:10ybllz": {
+      "c": "Imam nameru da uskoro upišem novi kurs.",
+      "tr": "Yakında yeni bir kursa yazılma niyetim var.",
+      "es": "imati nameru da"
+    },
+    "unite-22:k:1gp23mk": {
+      "c": "Imam problem sa ekranom na ovom novom laptopu.",
+      "tr": "Bu yeni dizüstü bilgisayarın ekranıyla sorunum var.",
+      "es": "imati problem sa + Inst"
+    },
+    "unite-22:k:p3rwjv": {
+      "c": "Uređaj je još uvek pod dvogodišnjom garancijom.",
+      "tr": "Cihaz hâlâ iki yıllık garanti kapsamında.",
+      "es": "pod garancijom"
+    },
+    "unite-22:k:7zog4h": {
+      "c": "Podneo sam reklamaciju u prodavnici juče ujutru.",
+      "tr": "Dün sabah mağazada iade/değişim talebinde bulundum.",
+      "es": "podneti reklamaciju"
+    },
+    "unite-23:k:1v7ae0k": {
+      "c": "Hvala ti na korisnom savetu pred razgovor za posao.",
+      "tr": "İş görüşmesi öncesi verdiğin faydalı tavsiye için teşekkürler.",
+      "es": "dati / poslušati savet"
+    },
+    "unite-23:k:1ohxn70": {
+      "c": "Tvoj predlog zvuči veoma razumno i praktično.",
+      "tr": "Önerin çok makul ve pratik geliyor.",
+      "es": "prihvatiti predlog"
+    },
+    "unite-23:k:19ae4dq": {
+      "c": "Po mom mišljenju, treba početi ranije.",
+      "tr": "Benim görüşüme göre daha erken başlamak gerekir.",
+      "es": "po mom mišljenju"
+    },
+    "unite-25:k:awfcxa": {
+      "c": "Naše tržište se brzo menja zbog novih tehnologija.",
+      "tr": "Pazarımız yeni teknolojiler yüzünden hızla değişiyor.",
+      "es": "na tržištu"
+    },
+    "unite-25:k:rp1ghl": {
+      "c": "Tražimo pouzdanog poslovnog partnera u regionu.",
+      "tr": "Bölgede güvenilir bir iş ortağı arıyoruz.",
+      "es": "poslovni partner"
+    },
+    "unite-25:k:hzhh96": {
+      "c": "IT industrija otvara mnogo novih radnih mesta.",
+      "tr": "Bilişim sektörü birçok yeni iş imkânı açıyor.",
+      "es": "razvoj industrije"
+    },
+    "unite-26:k:76lg3p": {
+      "c": "Digitalni mediji imaju veliki uticaj na javno mnjenje.",
+      "tr": "Dijital medyanın kamuoyu üzerinde büyük etkisi var.",
+      "es": "društveni mediji"
+    },
+    "unite-26:k:1rvkipf": {
+      "c": "Ova važna vest je objavljena u svim novinama.",
+      "tr": "Bu önemli haber tüm gazetelerde yayımlandı.",
+      "es": "objaviti vest"
+    },
+    "unite-26:k:rz0p0a": {
+      "c": "Moj deda svako jutro čita dnevne novine uz kafu.",
+      "tr": "Dedem her sabah kahve eşliğinde günlük gazete okur.",
+      "es": "čitati novine"
+    },
+    "unite-27:k:11z9ake": {
+      "c": "Svako od nas treba da čuva životnu sredinu.",
+      "tr": "Her birimiz çevreyi korumalıyız.",
+      "es": "zaštita životne sredine"
+    },
+    "unite-27:k:1l213qd": {
+      "c": "Javni prevoz smanjuje zagađenje vazduha u gradu.",
+      "tr": "Toplu taşıma şehirdeki hava kirliliğini azaltır.",
+      "es": "smanjiti zagađenje"
+    },
+    "unite-27:k:1nwh1n7": {
+      "c": "Ujutru je planinski vazduh svež i čist.",
+      "tr": "Sabahları dağ havası taze ve temizdir.",
+      "es": "čist vazduh"
+    },
+    "unite-28:k:swtes2": {
+      "c": "Zdravstveno osiguranje pokriva osnovne preglede.",
+      "tr": "Sağlık sigortası temel muayeneleri kapsar.",
+      "es": "zdravstveno osiguranje"
+    },
+    "unite-28:k:4wow71": {
+      "c": "Pregled možete zakazati u lokalnom domu zdravlja.",
+      "tr": "Randevuyu yerel sağlık ocağından alabilirsiniz.",
+      "es": "otići u dom zdravlja"
+    },
+    "unite-28:k:kbuflj": {
+      "c": "Za ovog specijalistu je potreban uput od lekara.",
+      "tr": "Bu uzman doktor için hekim sevki gerekiyor.",
+      "es": "pregled kod specijaliste"
+    },
+    "unite-29:k:10v95wl": {
+      "c": "Beograd ima veoma živu pozorišnu i muzičku kulturu.",
+      "tr": "Belgrad’ın oldukça canlı bir tiyatro ve müzik kültürü vardır.",
+      "es": "upoznati kulturu"
+    },
+    "unite-29:k:1qni0aw": {
+      "c": "Poštujemo lokalnu tradiciju i stare običaje.",
+      "tr": "Yerel geleneğe ve eski âdetlere saygı duyuyoruz.",
+      "es": "duga tradicija"
+    },
+    "unite-29:k:64hqd": {
+      "c": "Ovaj lepi običaj se prenosi sa generacije na generaciju.",
+      "tr": "Bu güzel âdet nesilden nesle aktarılıyor.",
+      "es": "stari običaj"
+    },
+    "unite-31:k:1uq50lu": {
+      "c": "Kvalitetno obrazovanje otvara vrata boljim prilikama.",
+      "tr": "Nitelikli eğitim daha iyi fırsatların kapısını açar.",
+      "es": "visoko obrazovanje"
+    },
+    "unite-31:k:1gzljrs": {
+      "c": "Beogradski univerzitet ima dugu i bogatu tradiciju.",
+      "tr": "Belgrad Üniversitesi’nin uzun ve zengin bir geleneği vardır.",
+      "es": "studirati na univerzitetu"
+    },
+    "unite-31:k:1my39bu": {
+      "c": "Posle osnovne škole upisuje se srednja škola.",
+      "tr": "İlkokuldan sonra liseye kayıt olunur.",
+      "es": "završiti srednju školu"
+    },
+    "unite-32:k:1sey5qo": {
+      "c": "Kreditna kartica olakšava plaćanje na putovanju.",
+      "tr": "Kredi kartı seyahatte ödemeyi kolaylaştırır.",
+      "es": "platiti kreditnom karticom"
+    },
+    "unite-32:k:wckrjo": {
+      "c": "Redovna štednja donosi veću finansijsku sigurnost.",
+      "tr": "Düzenli tasarruf daha fazla finansal güvence getirir.",
+      "es": "račun za štednju"
+    },
+    "unite-32:k:1rvbj0v": {
+      "c": "Cilj nam je da vratimo ceo dug do kraja godine.",
+      "tr": "Hedefimiz yıl sonuna kadar tüm borcu geri ödemek.",
+      "es": "vratiti dug"
+    },
+    "unite-33:k:3vexwk": {
+      "c": "Pravedno društvo brine o svim svojim građanima.",
+      "tr": "Adil bir toplum tüm yurttaşlarını gözetir.",
+      "es": "savremeno društvo"
+    },
+    "unite-33:k:1271r0u": {
+      "c": "Svaki građanin ima pravo na tačne informacije.",
+      "tr": "Her vatandaşın doğru bilgiye erişim hakkı vardır.",
+      "es": "prava građana"
+    },
+    "unite-33:k:wb55om": {
+      "c": "Lokalna zajednica je organizovala akciju čišćenja.",
+      "tr": "Yerel topluluk bir temizlik kampanyası düzenledi.",
+      "es": "lokalna zajednica"
+    },
+    "unite-34:k:1tssc73": {
+      "c": "Ova konstruktivna rasprava je donela novo rešenje.",
+      "tr": "Bu yapıcı tartışma yeni bir çözüm getirdi.",
+      "es": "voditi raspravu"
+    },
+    "unite-34:k:1suceuu": {
+      "c": "Iznela je veoma ubedljiv argument tokom debate.",
+      "tr": "Münazara sırasında çok ikna edici bir argüman sundu.",
+      "es": "jak argument"
+    },
+    "unite-34:k:1k6k5q8": {
+      "c": "Važno je razumeti i drugu tačku gledišta.",
+      "tr": "Karşı bakış açısını da anlamak önemlidir.",
+      "es": "sa moje tačke gledišta"
+    },
+    "unite-35:k:1yhgejw": {
+      "c": "Ispričala nam je zanimljivu priču sa putovanja.",
+      "tr": "Bize yolculuktan ilginç bir hikâye anlattı.",
+      "es": "ispričati priču"
+    },
+    "unite-35:k:yitccw": {
+      "c": "Susret na železničkoj stanici bio je neobičan doživljaj.",
+      "tr": "Tren istasyonundaki karşılaşma sıra dışı bir deneyimdi.",
+      "es": "nezaboravan doživljaj"
+    },
+    "unite-35:k:137xeer": {
+      "c": "Njegov iznenadni dolazak bio je pravo iznenađenje.",
+      "tr": "Onun ani gelişi tam bir sürpriz oldu.",
+      "es": "prijatno iznenađenje"
+    }
+  }
+}
