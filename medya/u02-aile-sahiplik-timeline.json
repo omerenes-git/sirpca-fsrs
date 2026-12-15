@@ -1,0 +1,293 @@
+{
+  "id": "u02-aile-sahiplik",
+  "unite": "unite-02",
+  "baslik": "Aile, Arkadaşlar ve İnsanlar: imati, Cinsiyet İstisnaları, İyelik ve Akuzativ",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 128967,
+  "durationInFrames": 3870,
+  "sahneler": [
+    {
+      "id": "imati_tablo",
+      "baslik": "1. imati & nemati",
+      "altyaziBaslik": "Sahiplik Fiili: imati (Var) ve nemati (Yok)",
+      "ornekSr": "Imam sestru, nemam brata.",
+      "startMs": 220,
+      "endMs": 27223,
+      "startFrame": 7,
+      "endFrame": 817,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "imati_tablo",
+          "lang": "tr",
+          "text": "Sırpçada sahip olmak imati fiiliyle kurulur: ja imam, ti imaš, on ona ono ima, mi imamo, vi imate, oni imaju!",
+          "startMs": 220,
+          "endMs": 14627,
+          "startFrame": 7,
+          "endFrame": 439
+        },
+        {
+          "index": 2,
+          "sahneId": "imati_tablo",
+          "lang": "tr",
+          "text": "Olumsuz hâli ne imam değil, kaynaşık tek kelime nemam olur: Imam sestru, Nemam brata, Oni nemaju dete!",
+          "startMs": 14867,
+          "endMs": 26863,
+          "startFrame": 446,
+          "endFrame": 806
+        }
+      ]
+    },
+    {
+      "id": "cinsiyet_iyelik_donusum",
+      "baslik": "2. Cinsiyet & İyelik",
+      "altyaziBaslik": "İsim Cinsiyeti, -a Eril İstisnaları ve İyelik Uyumu",
+      "ornekSr": "Ovo je moj tata.",
+      "startMs": 27223,
+      "endMs": 54100,
+      "startFrame": 817,
+      "endFrame": 1623,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "cinsiyet_iyelik_donusum",
+          "lang": "tr",
+          "text": "Ünsüzle biten brat eril, a ile biten sestra dişil, e ile biten dete nötrdür; ama tata, deda, komšija erildir: moj tata!",
+          "startMs": 27223,
+          "endMs": 40939,
+          "startFrame": 817,
+          "endFrame": 1228
+        },
+        {
+          "index": 4,
+          "sahneId": "cinsiyet_iyelik_donusum",
+          "lang": "tr",
+          "text": "İyelik sıfatı sahip olunan isme uyar: moj brat, moja sestra, moje dete! Tanıtma açılışı sabittir: Ovo je moja majka!",
+          "startMs": 41179,
+          "endMs": 53740,
+          "startFrame": 1235,
+          "endFrame": 1612
+        }
+      ]
+    },
+    {
+      "id": "njegov_njen_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Onun — njegov / njen Ayrımı (Aktif Tahmin)",
+      "ornekSr": "Njen brat je student.",
+      "startMs": 54100,
+      "endMs": 83005,
+      "startFrame": 1623,
+      "endFrame": 2490,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "njegov_njen_tahmin",
+          "lang": "tr",
+          "text": "Onun derken sahip erkekse njegov, kadınsa njen kullanılır; bitiş eki ise isme uyar.",
+          "startMs": 54100,
+          "endMs": 62260,
+          "startFrame": 1623,
+          "endFrame": 1868
+        },
+        {
+          "index": 6,
+          "sahneId": "njegov_njen_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Ana'nın erkek kardeşi' hangisi doğru? Njegov brat mı, yoksa Njen brat mı? Düşün!",
+          "startMs": 62480,
+          "endMs": 72029,
+          "startFrame": 1874,
+          "endFrame": 2161
+        },
+        {
+          "index": 7,
+          "sahneId": "njegov_njen_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Njen brat! Ana kadın olduğu için njen seçilir, brat eril olduğu için ek almaz!",
+          "startMs": 73579,
+          "endMs": 82645,
+          "startFrame": 2207,
+          "endFrame": 2479
+        }
+      ]
+    },
+    {
+      "id": "akuzativ_sandvic",
+      "baslik": "4. Akuzativ Nesne",
+      "altyaziBaslik": "imati / nemati + Akuzativ Nesne ve dete / deca",
+      "ornekSr": "Imam brata i sestru.",
+      "startMs": 83005,
+      "endMs": 104952,
+      "startFrame": 2490,
+      "endFrame": 3149,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "akuzativ_sandvic",
+          "lang": "tr",
+          "text": "imati sonrası dişil isim u, canlı eril isim a alır: Imam sestru, Imam brata, Imamo sina i ćerku!",
+          "startMs": 83005,
+          "endMs": 94155,
+          "startFrame": 2490,
+          "endFrame": 2825
+        },
+        {
+          "index": 9,
+          "sahneId": "akuzativ_sandvic",
+          "lang": "tr",
+          "text": "Nötr dete değişmez, deca ise decu olur: Imam dete, Imate decu! Deda ise dedu biçimine döner.",
+          "startMs": 94395,
+          "endMs": 104592,
+          "startFrame": 2832,
+          "endFrame": 3138
+        }
+      ]
+    },
+    {
+      "id": "sifat_cogul_ozet",
+      "baslik": "5. Sıfat & Çoğul",
+      "altyaziBaslik": "Sıfat Uyumu, Yaş Karşılaştırması ve Altın Özet",
+      "ornekSr": "Moja sestra je mlađa od mene.",
+      "startMs": 104952,
+      "endMs": 128967,
+      "startFrame": 3149,
+      "endFrame": 3870,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "sifat_cogul_ozet",
+          "lang": "tr",
+          "text": "Sıfat da isme uyar: Moj brat je mlad, Moje sestre su mlade! Yaş imati ile sorulur: Koliko imaš godina?",
+          "startMs": 104952,
+          "endMs": 116916,
+          "startFrame": 3149,
+          "endFrame": 3507
+        },
+        {
+          "index": 11,
+          "sahneId": "sifat_cogul_ozet",
+          "lang": "tr",
+          "text": "Özet: nemam kaynaşıktır, tata ve deda erildir, iyelik isme uyar, canlı eril nesne a, dişil nesne u alır!",
+          "startMs": 117156,
+          "endMs": 128567,
+          "startFrame": 3515,
+          "endFrame": 3857
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "imati_tablo",
+      "lang": "tr",
+      "text": "Sırpçada sahip olmak imati fiiliyle kurulur: ja imam, ti imaš, on ona ono ima, mi imamo, vi imate, oni imaju!",
+      "startMs": 220,
+      "endMs": 14627,
+      "startFrame": 7,
+      "endFrame": 439
+    },
+    {
+      "index": 2,
+      "sahneId": "imati_tablo",
+      "lang": "tr",
+      "text": "Olumsuz hâli ne imam değil, kaynaşık tek kelime nemam olur: Imam sestru, Nemam brata, Oni nemaju dete!",
+      "startMs": 14867,
+      "endMs": 26863,
+      "startFrame": 446,
+      "endFrame": 806
+    },
+    {
+      "index": 3,
+      "sahneId": "cinsiyet_iyelik_donusum",
+      "lang": "tr",
+      "text": "Ünsüzle biten brat eril, a ile biten sestra dişil, e ile biten dete nötrdür; ama tata, deda, komšija erildir: moj tata!",
+      "startMs": 27223,
+      "endMs": 40939,
+      "startFrame": 817,
+      "endFrame": 1228
+    },
+    {
+      "index": 4,
+      "sahneId": "cinsiyet_iyelik_donusum",
+      "lang": "tr",
+      "text": "İyelik sıfatı sahip olunan isme uyar: moj brat, moja sestra, moje dete! Tanıtma açılışı sabittir: Ovo je moja majka!",
+      "startMs": 41179,
+      "endMs": 53740,
+      "startFrame": 1235,
+      "endFrame": 1612
+    },
+    {
+      "index": 5,
+      "sahneId": "njegov_njen_tahmin",
+      "lang": "tr",
+      "text": "Onun derken sahip erkekse njegov, kadınsa njen kullanılır; bitiş eki ise isme uyar.",
+      "startMs": 54100,
+      "endMs": 62260,
+      "startFrame": 1623,
+      "endFrame": 1868
+    },
+    {
+      "index": 6,
+      "sahneId": "njegov_njen_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Ana'nın erkek kardeşi' hangisi doğru? Njegov brat mı, yoksa Njen brat mı? Düşün!",
+      "startMs": 62480,
+      "endMs": 72029,
+      "startFrame": 1874,
+      "endFrame": 2161
+    },
+    {
+      "index": 7,
+      "sahneId": "njegov_njen_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Njen brat! Ana kadın olduğu için njen seçilir, brat eril olduğu için ek almaz!",
+      "startMs": 73579,
+      "endMs": 82645,
+      "startFrame": 2207,
+      "endFrame": 2479
+    },
+    {
+      "index": 8,
+      "sahneId": "akuzativ_sandvic",
+      "lang": "tr",
+      "text": "imati sonrası dişil isim u, canlı eril isim a alır: Imam sestru, Imam brata, Imamo sina i ćerku!",
+      "startMs": 83005,
+      "endMs": 94155,
+      "startFrame": 2490,
+      "endFrame": 2825
+    },
+    {
+      "index": 9,
+      "sahneId": "akuzativ_sandvic",
+      "lang": "tr",
+      "text": "Nötr dete değişmez, deca ise decu olur: Imam dete, Imate decu! Deda ise dedu biçimine döner.",
+      "startMs": 94395,
+      "endMs": 104592,
+      "startFrame": 2832,
+      "endFrame": 3138
+    },
+    {
+      "index": 10,
+      "sahneId": "sifat_cogul_ozet",
+      "lang": "tr",
+      "text": "Sıfat da isme uyar: Moj brat je mlad, Moje sestre su mlade! Yaş imati ile sorulur: Koliko imaš godina?",
+      "startMs": 104952,
+      "endMs": 116916,
+      "startFrame": 3149,
+      "endFrame": 3507
+    },
+    {
+      "index": 11,
+      "sahneId": "sifat_cogul_ozet",
+      "lang": "tr",
+      "text": "Özet: nemam kaynaşıktır, tata ve deda erildir, iyelik isme uyar, canlı eril nesne a, dişil nesne u alır!",
+      "startMs": 117156,
+      "endMs": 128567,
+      "startFrame": 3515,
+      "endFrame": 3857
+    }
+  ]
+}

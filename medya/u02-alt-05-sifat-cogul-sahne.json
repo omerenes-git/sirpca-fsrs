@@ -1,0 +1,233 @@
+{
+  "surum": 3,
+  "id": "u02-alt-05-sifat-cogul",
+  "unite": "unite-02",
+  "sahneler": [
+    {
+      "id": "sifat_donusum",
+      "baslik": "1. Sıfat & Çoğul FLIP",
+      "altyaziBaslik": "Tekil (mlad / mlada / malo) ve Çoğul (su + -e / -i)",
+      "ornekSr": "Moje sestre su mlade.",
+      "startMs": 220,
+      "endMs": 21452,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Sıfat Uyumu (Tekil → Çoğul FLIP)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Eril Tekil (je + mlad)",
+            "aciklama": "Eril tekil isimde sıfat yalın biter (mlad, velik, star).",
+            "parcalar": [
+              { "id": "ozne", "metin": "Moj brat", "alt": "eril tekil", "rol": "acc" },
+              { "id": "fiil", "metin": "je", "alt": "3. tekil", "rol": "warn" },
+              { "id": "sifat", "metin": "mlad.", "alt": "ek yok", "rol": "ok" }
+            ]
+          },
+          {
+            "ms": 5000,
+            "etiket": "Dişil & Nötr Tekil (-a / -o)",
+            "aciklama": "Dişilde sıfat -a (mlada), nötrde -o (malo) alır.",
+            "parcalar": [
+              { "id": "ozne", "metin": "Moja sestra", "alt": "dişil tekil", "rol": "bad" },
+              { "id": "fiil", "metin": "je", "alt": "3. tekil", "rol": "warn" },
+              { "id": "sifat", "metin": "mlada.", "alt": "-a eki", "rol": "ok" }
+            ]
+          },
+          {
+            "ms": 10149,
+            "etiket": "Dişil Çoğul (su + -e)",
+            "aciklama": "Dişil çoğulda fiil su olur, iyelik ve sıfat -e alır: Moje sestre su mlade!",
+            "parcalar": [
+              { "id": "ozne", "metin": "Moje sestre", "alt": "dişil çoğul", "rol": "bad" },
+              { "id": "fiil", "metin": "su", "alt": "3. çoğul", "rol": "warn" },
+              { "id": "sifat", "metin": "mlade.", "alt": "dişil çoğul -e", "rol": "ok" }
+            ]
+          },
+          {
+            "ms": 15800,
+            "etiket": "Eril / Karma Çoğul (su + -i)",
+            "aciklama": "Eril/karma çoğulda zamir, isim ve sıfat -i alır: Moji roditelji su iz Turske.",
+            "parcalar": [
+              { "id": "ozne", "metin": "Moji roditelji", "alt": "eril/karma çoğul", "rol": "acc" },
+              { "id": "fiil", "metin": "su", "alt": "3. çoğul", "rol": "warn" },
+              { "id": "sifat", "metin": "iz Turske.", "alt": "köken", "rol": "ok" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yas_cogul_tahmin",
+      "baslik": "2. Çoğul Uyum Tuzağı",
+      "altyaziBaslik": "Çoğul Öznede Sıfat Tekil Kalmaz (Aktif Tahmin)",
+      "ornekSr": "Moje sestre su mlade.",
+      "startMs": 21452,
+      "endMs": 51178,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Çoğulda Tekil Sıfat Kalmaz",
+            "rol": "bad",
+            "gosterMs": 21800,
+            "parcalar": [
+              { "metin": "✗ Moje sestre su ", "rol": "bad" },
+              { "metin": "mlad", "rol": "bad", "altCizgi": true },
+              { "metin": " · ✗ Mi ", "rol": "notr" },
+              { "metin": "su", "rol": "bad", "altCizgi": true },
+              { "metin": " srećni", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "✓ Hem Fiil Hem Sıfat Uyar",
+            "rol": "ok",
+            "gosterMs": 24800,
+            "parcalar": [
+              { "metin": "✓ Moje sestre ", "rol": "ok" },
+              { "metin": "su", "rol": "warn" },
+              { "metin": " ", "rol": "notr" },
+              { "metin": "mlade", "rol": "ok", "altCizgi": true },
+              { "metin": ". · ✓ Moji prijatelji ", "rol": "notr" },
+              { "metin": "su dobri", "rol": "acc" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Kız kardeşlerim genç' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Moje sestre su mlad." },
+            { "id": "dogru", "metin": "Moje sestre su mlade." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sestre dişil çoğuldur; bu yüzden sıfat -e eki alır: Moje sestre su mlade.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sestre çoğul olduğu için mlad tekil kalamaz; doğrusu: Moje sestre su mlade.",
+          "kilitDurum": "Cevap: Moje sestre su mlade.",
+          "kilitMesaj": "Doğru cevap: Moje sestre su mlade. (dişil çoğul sıfat -e alır).",
+          "soruBasMs": 28177,
+          "geriSayimBasMs": 40571,
+          "geriSayimBitMs": 42121,
+          "cevapBasMs": 42121
+        }
+      }
+    },
+    {
+      "id": "yas_sifat_ozet",
+      "baslik": "3. Yaş & Özet",
+      "altyaziBaslik": "Yaş Sorma (imati godina), Karşılaştırma ve deca",
+      "ornekSr": "Moj brat je stariji od mene.",
+      "startMs": 51178,
+      "endMs": 66244,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Yaş Sorma & Karşılaştırma",
+            "rol": "acc",
+            "gosterMs": 51600,
+            "parcalar": [
+              { "metin": "Koliko imaš godina?", "rol": "acc" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "stariji / mlađa od mene", "rol": "warn" }
+            ]
+          },
+          {
+            "baslik": "deca → su mala",
+            "rol": "ok",
+            "gosterMs": 56500,
+            "parcalar": [
+              { "metin": "Deca ", "rol": "notr" },
+              { "metin": "su mala", "rol": "ok" },
+              { "metin": ". · ", "rol": "notr" },
+              { "metin": "Ovo ime je lepo.", "rol": "acc" }
+            ]
+          }
+        ],
+        "ozetBaslik": "SIFAT & ÇOĞUL ÖZETİ",
+        "ozetGosterMs": 61200,
+        "ozetParcalar": [
+          { "metin": "mlad / mlada / malo", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "dişil çoğul -e · eril çoğul -i", "rol": "ok" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "Deca su mala", "rol": "warn" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "sifat_donusum", "lang": "tr", "text": "Sırpçada sıfat ismin cinsiyetine uyar: Moj brat je mlad, Moja sestra je mlada, Moje dete je malo!", "startMs": 220, "endMs": 9909 },
+    { "index": 2, "sahneId": "sifat_donusum", "lang": "tr", "text": "Çoğulda biti fiili su olur; dişil çoğul sıfat e, eril ve karma çoğul ise i alır: Moji roditelji su iz Turske!", "startMs": 10149, "endMs": 21092 },
+    { "index": 3, "sahneId": "yas_cogul_tahmin", "lang": "tr", "text": "Özne çoğulsa hem fiil hem sıfat birlikte çoğula uyar; sıfatta tekil biçim kalmaz.", "startMs": 21452, "endMs": 27957 },
+    { "index": 4, "sahneId": "yas_cogul_tahmin", "lang": "tr", "text": "Tahmin et: 'Kız kardeşlerim genç' hangisi doğru? Moje sestre su mlad mı, yoksa Moje sestre su mlade mi? Düşün!", "startMs": 28177, "endMs": 40571 },
+    { "index": 5, "sahneId": "yas_cogul_tahmin", "lang": "tr", "text": "Doğru cevap: Moje sestre su mlade! sestre dişil çoğul olduğu için sıfat e alır: mlade!", "startMs": 42121, "endMs": 50818 },
+    { "index": 6, "sahneId": "yas_sifat_ozet", "lang": "tr", "text": "Yaş sormada imati kullanılır: Koliko imaš godina? Imam trideset godina! Karşılaştırmada stariji veya mlađa od mene, deca ile de Deca su mala!", "startMs": 51178, "endMs": 65844 }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Sıfat & Çoğul Uyum FLIP Laboratuvarı",
+    "aciklama": "Tekil, çoğul ve yaş karşılaştırması durumlarını değiştirerek özne, fiil ve sıfat uyumunu canlı izle.",
+    "durumlar": [
+      {
+        "id": "eril_tekil",
+        "etiket": "Eril Tekil (brat)",
+        "kural": "Eril tekilde moj + brat + je + mlad (ek almaz).",
+        "parcalar": [
+          { "id": "iyelik", "metin": "Moj", "alt": "Eril iyelik", "rol": "acc" },
+          { "id": "isim", "metin": "brat", "alt": "Eril tekil", "rol": "notr" },
+          { "id": "fiil", "metin": "je", "alt": "3. tekil", "rol": "warn" },
+          { "id": "sifat", "metin": "mlad.", "alt": "Eril sıfat", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "disil_tekil",
+        "etiket": "Dişil Tekil (sestra)",
+        "kural": "Dişil tekilde moja + sestra + je + mlada (-a uyumu).",
+        "parcalar": [
+          { "id": "iyelik", "metin": "Moja", "alt": "Dişil iyelik", "rol": "bad" },
+          { "id": "isim", "metin": "sestra", "alt": "Dişil tekil", "rol": "notr" },
+          { "id": "fiil", "metin": "je", "alt": "3. tekil", "rol": "warn" },
+          { "id": "sifat", "metin": "mlada.", "alt": "Dişil -a", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "disil_cogul",
+        "etiket": "Dişil Çoğul (sestre)",
+        "kural": "Dişil çoğulda moje + sestre + su + mlade (-e uyumu).",
+        "parcalar": [
+          { "id": "iyelik", "metin": "Moje", "alt": "Dişil çoğul", "rol": "bad" },
+          { "id": "isim", "metin": "sestre", "alt": "Çoğul -e", "rol": "notr" },
+          { "id": "fiil", "metin": "su", "alt": "3. çoğul", "rol": "warn" },
+          { "id": "sifat", "metin": "mlade.", "alt": "Sıfat -e", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "yas_karsilastirma",
+        "etiket": "Yaş (stariji od mene)",
+        "kural": "Yaşça büyük: stariji (eril) / starija (dişil) + od mene.",
+        "parcalar": [
+          { "id": "iyelik", "metin": "Moj", "alt": "Eril iyelik", "rol": "acc" },
+          { "id": "isim", "metin": "brat", "alt": "Eril tekil", "rol": "notr" },
+          { "id": "fiil", "metin": "je", "alt": "2. konum", "rol": "warn" },
+          { "id": "sifat", "metin": "stariji", "alt": "Daha büyük", "rol": "ok" },
+          { "id": "ek", "metin": "od mene.", "alt": "Benden", "rol": "acc" }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Çocuklar küçük.",
+        "kelimeler": ["Deca", "su", "mala."],
+        "kural": "deca topluluk çoğuludur: su + mala."
+      },
+      {
+        "tr": "Kız kardeşim benden küçük.",
+        "kelimeler": ["Moja", "sestra", "je", "mlađa", "od", "mene."],
+        "kural": "sestra dişil → Moja sestra + mlađa od mene."
+      }
+    ]
+  }
+}

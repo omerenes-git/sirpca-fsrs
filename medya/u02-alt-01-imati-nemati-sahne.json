@@ -1,0 +1,231 @@
+{
+  "surum": 3,
+  "id": "u02-alt-01-imati-nemati",
+  "unite": "unite-02",
+  "sahneler": [
+    {
+      "id": "imati_tablo",
+      "baslik": "1. imati Çekimi",
+      "altyaziBaslik": "6 Şahıs: imam · imaš · ima · imamo · imate · imaju",
+      "ornekSr": "Imam sestru.",
+      "startMs": 220,
+      "endMs": 20884,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "imati (Sahip Olmak) Fiili — 6 Kişi Çekimi",
+        "etiket": "Özne Düşebilir",
+        "sutunlar": ["Kişi", "imati", "Örnek"],
+        "satirlar": [
+          {
+            "gosterMs": 600,
+            "odakBasMs": 1200,
+            "odakBitMs": 9902,
+            "rol": "acc",
+            "hucreler": [
+              "ja · ti · on/ona/ono",
+              { "metin": "imam · imaš · ima", "rol": "acc" },
+              {
+                "parcalar": [
+                  { "metin": "Ja ", "rol": "notr" },
+                  { "metin": "imam", "rol": "acc" },
+                  { "metin": " sestru. · Ana ", "rol": "notr" },
+                  { "metin": "ima", "rol": "acc" },
+                  { "metin": " brata.", "rol": "notr" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 10142,
+            "odakBasMs": 10142,
+            "odakBitMs": 20524,
+            "rol": "ok",
+            "hucreler": [
+              "mi · vi · oni/one/ona",
+              { "metin": "imamo · imate · imaju", "rol": "ok" },
+              {
+                "parcalar": [
+                  { "metin": "Mi ", "rol": "notr" },
+                  { "metin": "imamo", "rol": "ok" },
+                  { "metin": " porodicu. · Oni ", "rol": "notr" },
+                  { "metin": "imaju", "rol": "ok" },
+                  { "metin": " decu.", "rol": "notr" }
+                ]
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 15800,
+          "rol": "ok",
+          "parcalar": [
+            { "metin": "Günlük konuşma: ", "rol": "notr" },
+            { "metin": "Imam sestru.", "rol": "acc" },
+            { "metin": " (zamir düşebilir)", "rol": "notr" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nemam_tahmin",
+      "baslik": "2. nemam Tuzağı",
+      "altyaziBaslik": "Olumsuz nemati Tek Kelimedir (Aktif Tahmin)",
+      "ornekSr": "Nemam brata.",
+      "startMs": 20884,
+      "endMs": 53792,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Ayrı ne YASAK!",
+            "rol": "bad",
+            "gosterMs": 21300,
+            "parcalar": [
+              { "metin": "✗ Ja ", "rol": "bad" },
+              { "metin": "ne imam", "rol": "bad", "altCizgi": true },
+              { "metin": " brata. · ✗ imam ne", "rol": "bad" }
+            ]
+          },
+          {
+            "baslik": "✓ Kaynaşık Tek Kelime",
+            "rol": "ok",
+            "gosterMs": 25200,
+            "parcalar": [
+              { "metin": "✓ ", "rol": "ok" },
+              { "metin": "nemam · nemaš · nema", "rol": "ok", "altCizgi": true },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "nemaju", "rol": "warn" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Erkek kardeşim yok' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Ja ne imam brata." },
+            { "id": "dogru", "metin": "Nemam brata." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! ne + imam kaynaşarak tek kelime olur: Nemam brata. (Ja nemam brata.).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! imati olumsuzunda ne ayrı yazılmaz; doğrusu: Nemam brata.",
+          "kilitDurum": "Cevap: Nemam brata.",
+          "kilitMesaj": "Doğru cevap: Nemam brata. | Ja nemam brata. (tek kelime nemam).",
+          "soruBasMs": 29594,
+          "geriSayimBasMs": 38574,
+          "geriSayimBitMs": 40124,
+          "cevapBasMs": 40124
+        }
+      }
+    },
+    {
+      "id": "imati_soru_ozet",
+      "baslik": "3. Soru & Özet",
+      "altyaziBaslik": "Soru Kalıpları (Da li imaš…? / Imaš li…?) ve Özet",
+      "ornekSr": "Da li imaš decu?",
+      "startMs": 53792,
+      "endMs": 68395,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Da li + imati (Soru)",
+            "rol": "acc",
+            "gosterMs": 54200,
+            "parcalar": [
+              { "metin": "Da li ", "rol": "acc" },
+              { "metin": "imaš", "rol": "warn" },
+              { "metin": " brata? · Da li ", "rol": "notr" },
+              { "metin": "imate", "rol": "acc" },
+              { "metin": " decu?", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Fiil + li (Kısa Soru)",
+            "rol": "ok",
+            "gosterMs": 58500,
+            "parcalar": [
+              { "metin": "Imaš ", "rol": "ok" },
+              { "metin": "li", "rol": "warn" },
+              { "metin": " sestru? · ", "rol": "notr" },
+              { "metin": "Imate ", "rol": "ok" },
+              { "metin": "li", "rol": "warn" },
+              { "metin": " dete?", "rol": "notr" }
+            ]
+          }
+        ],
+        "ozetBaslik": "İMATİ / NEMATİ ÖZETİ",
+        "ozetGosterMs": 62500,
+        "ozetParcalar": [
+          { "metin": "imam / imaš / ima", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "nemam (tek kelime!)", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "Da li imaš…?", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "imati_tablo", "lang": "tr", "text": "Sırpçada sahip olmak için imati fiili kişiyle çekilir: ja imam, ti imaš, on ona ima!", "startMs": 220, "endMs": 9902 },
+    { "index": 2, "sahneId": "imati_tablo", "lang": "tr", "text": "Çoğulda mi imamo, vi imate, oni imaju kullanılır: Ana ima brata, Imam sestru!", "startMs": 10142, "endMs": 20524 },
+    { "index": 3, "sahneId": "nemam_tahmin", "lang": "tr", "text": "Olumsuzda imati önüne ayrı ne gelmez; ne ile imati kaynaşarak nemam, nemaš, nema olur.", "startMs": 20884, "endMs": 29374 },
+    { "index": 4, "sahneId": "nemam_tahmin", "lang": "tr", "text": "Tahmin et: 'Erkek kardeşim yok' hangisi doğru? Ja ne imam brata mı, yoksa Nemam brata mı? Düşün!", "startMs": 29594, "endMs": 38574 },
+    { "index": 5, "sahneId": "nemam_tahmin", "lang": "tr", "text": "Doğru cevap: Nemam brata! Asla ne imam denmez; tek kelime nemam, nemaš, nema, nemamo, nemate, nemaju kullanılır.", "startMs": 40124, "endMs": 53432 },
+    { "index": 6, "sahneId": "imati_soru_ozet", "lang": "tr", "text": "Soru için Da li imaš veya Imaš li kalıbını kullan: Da li imate decu? Özet: olumlu imam, olumsuz tek kelime nemam!", "startMs": 53792, "endMs": 67995 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Zamir × imati (Var) / nemati (Yok) Çekici",
+    "aciklama": "Zamir ve olumlu/olumsuz durumu seç; kaynaşık nemam biçimlerini ve canlı nesne çekimini gör.",
+    "gruplar": [
+      {
+        "etiket": "Zamir",
+        "secenekler": [
+          { "id": "ja", "etiket": "ja" },
+          { "id": "ti", "etiket": "ti" },
+          { "id": "on", "etiket": "on / ona" },
+          { "id": "mi", "etiket": "mi" },
+          { "id": "vi", "etiket": "vi" },
+          { "id": "oni", "etiket": "oni" }
+        ]
+      },
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          { "id": "var", "etiket": "Var (imati)" },
+          { "id": "yok", "etiket": "Yok (nemati)" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|var": { "sr": "Ja imam sestru.", "vurgu": "imam", "tr": "Kız kardeşim var.", "kural": "1. tekil imati: imam; dişil nesne sestra → sestru." },
+      "ja|yok": { "sr": "Ja nemam brata.", "vurgu": "nemam", "tr": "Erkek kardeşim yok.", "kural": "ne + imam → tek kelime nemam (asla *ne imam değil)." },
+      "ti|var": { "sr": "Da li imaš brata?", "vurgu": "imaš", "tr": "Erkek kardeşin var mı? (samimi)", "kural": "2. tekil samimi imati: imaš." },
+      "ti|yok": { "sr": "Ti nemaš sestru.", "vurgu": "nemaš", "tr": "Senin kız kardeşin yok.", "kural": "2. tekil olumsuz nemati: nemaš." },
+      "on|var": { "sr": "Ana ima brata.", "vurgu": "ima", "tr": "Ana'nın erkek kardeşi var.", "kural": "3. tekil imati: ima." },
+      "on|yok": { "sr": "On nema dete.", "vurgu": "nema", "tr": "Onun çocuğu yok.", "kural": "3. tekil olumsuz nemati: nema; nötr dete değişmez." },
+      "mi|var": { "sr": "Mi imamo porodicu.", "vurgu": "imamo", "tr": "Bizim ailemiz var.", "kural": "1. çoğul imati: imamo." },
+      "mi|yok": { "sr": "Mi nemamo dedu.", "vurgu": "nemamo", "tr": "Dedemiz yok.", "kural": "1. çoğul nemati: nemamo; deda → dedu." },
+      "vi|var": { "sr": "Da li imate decu?", "vurgu": "imate", "tr": "Çocuklarınız var mı?", "kural": "2. çoğul/resmî imati: imate." },
+      "vi|yok": { "sr": "Vi nemate sina.", "vurgu": "nemate", "tr": "Oğlunuz yok.", "kural": "2. çoğul/resmî nemati: nemate." },
+      "oni|var": { "sr": "Oni imaju dvoje dece.", "vurgu": "imaju", "tr": "Onların iki çocuğu var.", "kural": "3. çoğul imati: imaju." },
+      "oni|yok": { "sr": "Oni nemaju dete.", "vurgu": "nemaju", "tr": "Onların çocuğu yok.", "kural": "3. çoğul olumsuz nemati: nemaju." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Erkek kardeşim yok.",
+        "kelimeler": ["Nemam", "brata."],
+        "alternatifler": ["Ja nemam brata."],
+        "kural": "ne + imam kaynaşır → Nemam brata."
+      },
+      {
+        "tr": "Çocukların var mı? (samimi)",
+        "kelimeler": ["Da", "li", "imaš", "decu?"],
+        "alternatifler": ["Imaš li decu?"],
+        "kural": "2. tekil samimi soru: Da li imaš decu? | Imaš li decu?"
+      }
+    ]
+  }
+}

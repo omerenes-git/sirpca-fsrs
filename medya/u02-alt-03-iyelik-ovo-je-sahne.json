@@ -1,0 +1,203 @@
+{
+  "surum": 3,
+  "id": "u02-alt-03-iyelik-ovo-je",
+  "unite": "unite-02",
+  "sahneler": [
+    {
+      "id": "iyelik_donusum",
+      "baslik": "1. İyelik & Ovo je",
+      "altyaziBaslik": "İyelik Sıfatı Sahip Olunan İsme Uyar",
+      "ornekSr": "Ovo je moja majka.",
+      "startMs": 220,
+      "endMs": 18337,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "İyelik Sıfatı Sahip Olunan İsme Uyar",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "benim (moj / moja / moje)",
+            "aciklama": "Ek daima sağdaki sahip olunan ismin cinsiyetine göre belirlenir.",
+            "parcalar": [
+              { "id": "eril", "metin": "moj brat", "alt": "eril (ek yok)", "rol": "acc" },
+              { "id": "disil", "metin": "moja sestra", "alt": "dişil (-a)", "rol": "bad" },
+              { "id": "notr", "metin": "moje dete", "alt": "nötr (-e)", "rol": "ok" }
+            ]
+          },
+          {
+            "ms": 8659,
+            "etiket": "senin · bizim · sizin · onların",
+            "aciklama": "tvoj/-a/-e, naš/-a/-e, vaš/-a/-e ve njihov/-a/-o aynı kurala uyar.",
+            "parcalar": [
+              { "id": "eril", "metin": "vaš prijatelj", "alt": "eril", "rol": "acc" },
+              { "id": "disil", "metin": "naša porodica", "alt": "dişil (-a)", "rol": "bad" },
+              { "id": "notr", "metin": "tvoje dete", "alt": "nötr (-e)", "rol": "ok" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "njegov_njen_tahmin",
+      "baslik": "2. njegov vs njen",
+      "altyaziBaslik": "Sahip Erkek (njegov-) vs Kadın (njen-) (Aktif Tahmin)",
+      "ornekSr": "Marko i njegova sestra.",
+      "startMs": 18337,
+      "endMs": 47370,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "1) Sahip Kim? → Kök Seç",
+            "rol": "acc",
+            "gosterMs": 18700,
+            "parcalar": [
+              { "metin": "Marko (e.) → ", "rol": "notr" },
+              { "metin": "njegov-", "rol": "acc", "altCizgi": true },
+              { "metin": " · Ana (k.) → ", "rol": "notr" },
+              { "metin": "njen-", "rol": "warn", "altCizgi": true }
+            ]
+          },
+          {
+            "baslik": "2) İsim Cinsiyeti? → Ek Seç",
+            "rol": "ok",
+            "gosterMs": 22200,
+            "parcalar": [
+              { "metin": "brat → ", "rol": "notr" },
+              { "metin": "njen brat", "cins": "eril" },
+              { "metin": " · sestra → ", "rol": "notr" },
+              { "metin": "njegova sestra", "cins": "disil" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Marko'nun kız kardeşi' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Njena sestra" },
+            { "id": "dogru", "metin": "Njegova sestra" }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Sahip Marko (erkek) → njegov-, isim sestra (dişil) → -a: Njegova sestra.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! njen- kadın sahip içindir; sahip Marko erkek olduğu için doğrusu: Njegova sestra.",
+          "kilitDurum": "Cevap: Njegova sestra",
+          "kilitMesaj": "Doğru cevap: Njegova sestra (erkek sahip → njegov-, dişil sestra → -a).",
+          "soruBasMs": 26427,
+          "geriSayimBasMs": 35752,
+          "geriSayimBitMs": 37302,
+          "cevapBasMs": 37302
+        }
+      }
+    },
+    {
+      "id": "ovo_iyelik_ozet",
+      "baslik": "3. Ovo je & Özet",
+      "altyaziBaslik": "Sabit Tanıtma Açılışı: Ovo je … vs ovaj / ova / ovo",
+      "ornekSr": "Ovo je moja porodica.",
+      "startMs": 47370,
+      "endMs": 69263,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sabit Tanıtma Açılışı (Ovo je)",
+            "rol": "warn",
+            "gosterMs": 47800,
+            "parcalar": [
+              { "metin": "Ovo je", "rol": "warn", "altCizgi": true },
+              { "metin": " moja majka. · ", "rol": "ok" },
+              { "metin": "✗ Ova je majka", "rol": "bad" }
+            ]
+          },
+          {
+            "baslik": "Doğrudan İsmin Önünde (ovaj / ova / ovo)",
+            "rol": "acc",
+            "gosterMs": 53500,
+            "parcalar": [
+              { "metin": "ovaj brat", "cins": "eril" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "ova sestra", "cins": "disil" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "ovo dete", "cins": "notr" }
+            ]
+          }
+        ],
+        "ozetBaslik": "İYELİK & OVO JE ÖZETİ",
+        "ozetGosterMs": 59576,
+        "ozetParcalar": [
+          { "metin": "Ovo je … değişmez", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "erkek → njegov- / kadın → njen-", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "ek isme uyar", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "iyelik_donusum", "lang": "tr", "text": "İyelik sıfatı sahibine değil, sahip olunan isme uyar: moj brat, moja sestra, moje dete!", "startMs": 220, "endMs": 8419 },
+    { "index": 2, "sahneId": "iyelik_donusum", "lang": "tr", "text": "Aynı kural tvoj, naš, vaš ve njihov için de geçerlidir: naša porodica, vaš prijatelj!", "startMs": 8659, "endMs": 17977 },
+    { "index": 3, "sahneId": "njegov_njen_tahmin", "lang": "tr", "text": "Üçüncü tekilde sahip erkekse njegov, kadınsa njen seçilir; sonra ek isme göre değişir.", "startMs": 18337, "endMs": 26207 },
+    { "index": 4, "sahneId": "njegov_njen_tahmin", "lang": "tr", "text": "Tahmin et: 'Marko'nun kız kardeşi' hangisi doğru? Njena sestra mı, yoksa Njegova sestra mı? Düşün!", "startMs": 26427, "endMs": 35752 },
+    { "index": 5, "sahneId": "njegov_njen_tahmin", "lang": "tr", "text": "Doğru cevap: Njegova sestra! Sahip Marko erkek olduğu için njegov, sestra dişil olduğu için a eki gelir!", "startMs": 37302, "endMs": 47010 },
+    { "index": 6, "sahneId": "ovo_iyelik_ozet", "lang": "tr", "text": "Tanıtırken Ovo je değişmez: Ovo je moja majka! İşaret sıfatı olarak ovaj brat, ova sestra, ovo dete uyar.", "startMs": 47370, "endMs": 59356 },
+    { "index": 7, "sahneId": "ovo_iyelik_ozet", "lang": "tr", "text": "Özet: sahip erkekse njegov, kadınsa njen; ek isme uyar ve tanıtma hep Ovo je ile başlar!", "startMs": 59576, "endMs": 68863 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sahip × İsim İyelik Uyum Laboratuvarı",
+    "aciklama": "Sahip olan kişiyi ve sahip olunan ismi seç; kök (njegov/njen) ve son ek uyumunu canlı izle.",
+    "gruplar": [
+      {
+        "etiket": "Sahip",
+        "secenekler": [
+          { "id": "ja", "etiket": "benim" },
+          { "id": "ti", "etiket": "senin" },
+          { "id": "marko", "etiket": "Marko'nun" },
+          { "id": "ana", "etiket": "Ana'nın" },
+          { "id": "mi", "etiket": "bizim" }
+        ]
+      },
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          { "id": "brat", "etiket": "brat (eril)" },
+          { "id": "sestra", "etiket": "sestra (dişil)" },
+          { "id": "dete", "etiket": "dete (nötr)" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|brat": { "sr": "moj brat", "cins": "eril", "vurgu": "moj", "tr": "benim erkek kardeşim", "kural": "brat eril → moj." },
+      "ja|sestra": { "sr": "moja sestra", "cins": "disil", "vurgu": "moja", "tr": "benim kız kardeşim", "kural": "sestra dişil → moja." },
+      "ja|dete": { "sr": "moje dete", "cins": "notr", "vurgu": "moje", "tr": "benim çocuğum", "kural": "dete nötr → moje." },
+      "ti|brat": { "sr": "tvoj brat", "cins": "eril", "vurgu": "tvoj", "tr": "senin erkek kardeşin", "kural": "brat eril → tvoj." },
+      "ti|sestra": { "sr": "tvoja sestra", "cins": "disil", "vurgu": "tvoja", "tr": "senin kız kardeşin", "kural": "sestra dişil → tvoja." },
+      "ti|dete": { "sr": "tvoje dete", "cins": "notr", "vurgu": "tvoje", "tr": "senin çocuğun", "kural": "dete nötr → tvoje." },
+      "marko|brat": { "sr": "njegov brat", "cins": "eril", "vurgu": "njegov", "tr": "onun (Marko'nun) erkek kardeşi", "kural": "Erkek sahip → njegov-, eril isim → ek yok." },
+      "marko|sestra": { "sr": "njegova sestra", "cins": "disil", "vurgu": "njegova", "tr": "onun (Marko'nun) kız kardeşi", "kural": "Erkek sahip → njegov-, dişil isim → njegova." },
+      "marko|dete": { "sr": "njegovo dete", "cins": "notr", "vurgu": "njegovo", "tr": "onun (Marko'nun) çocuğu", "kural": "Erkek sahip → njegov-, nötr isim → njegovo." },
+      "ana|brat": { "sr": "njen brat", "cins": "eril", "vurgu": "njen", "tr": "onun (Ana'nın) erkek kardeşi", "kural": "Kadın sahip → njen- (njezin-), eril isim → ek yok." },
+      "ana|sestra": { "sr": "njena sestra", "cins": "disil", "vurgu": "njena", "tr": "onun (Ana'nın) kız kardeşi", "kural": "Kadın sahip → njen-, dişil isim → njena." },
+      "ana|dete": { "sr": "njeno dete", "cins": "notr", "vurgu": "njeno", "tr": "onun (Ana'nın) çocuğu", "kural": "Kadın sahip → njen-, nötr isim → njeno." },
+      "mi|brat": { "sr": "naš brat", "cins": "eril", "vurgu": "naš", "tr": "bizim erkek kardeşimiz", "kural": "brat eril → naš." },
+      "mi|sestra": { "sr": "naša sestra", "cins": "disil", "vurgu": "naša", "tr": "bizim kız kardeşimiz", "kural": "sestra dişil → naša." },
+      "mi|dete": { "sr": "naše dete", "cins": "notr", "vurgu": "naše", "tr": "bizim çocuğumuz", "kural": "dete nötr → naše." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu benim ailem.",
+        "kelimeler": ["Ovo", "je", "moja", "porodica."],
+        "kural": "Ovo je sabit kalır; porodica dişil olduğu için moja."
+      },
+      {
+        "tr": "Onun (Ana'nın) kocası burada.",
+        "kelimeler": ["Njen", "muž", "je", "ovde."],
+        "alternatifler": ["Njezin muž je ovde."],
+        "kural": "Ana kadın → njen-; muž eril olduğu için Njen muž."
+      }
+    ]
+  }
+}

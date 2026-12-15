@@ -1,0 +1,169 @@
+{
+  "id": "u02-alt-05-sifat-cogul",
+  "unite": "unite-02",
+  "baslik": "Sıfat Uyumu, Yaş Karşılaştırması ve Çoğul (su + -e / -i)",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 66244,
+  "durationInFrames": 1988,
+  "sahneler": [
+    {
+      "id": "sifat_donusum",
+      "baslik": "1. Sıfat & Çoğul FLIP",
+      "altyaziBaslik": "Tekil (mlad / mlada / malo) ve Çoğul (su + -e / -i)",
+      "ornekSr": "Moje sestre su mlade.",
+      "startMs": 220,
+      "endMs": 21452,
+      "startFrame": 7,
+      "endFrame": 644,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "sifat_donusum",
+          "lang": "tr",
+          "text": "Sırpçada sıfat ismin cinsiyetine uyar: Moj brat je mlad, Moja sestra je mlada, Moje dete je malo!",
+          "startMs": 220,
+          "endMs": 9909,
+          "startFrame": 7,
+          "endFrame": 297
+        },
+        {
+          "index": 2,
+          "sahneId": "sifat_donusum",
+          "lang": "tr",
+          "text": "Çoğulda biti fiili su olur; dişil çoğul sıfat e, eril ve karma çoğul ise i alır: Moji roditelji su iz Turske!",
+          "startMs": 10149,
+          "endMs": 21092,
+          "startFrame": 304,
+          "endFrame": 633
+        }
+      ]
+    },
+    {
+      "id": "yas_cogul_tahmin",
+      "baslik": "2. Çoğul Uyum Tuzağı",
+      "altyaziBaslik": "Çoğul Öznede Sıfat Tekil Kalmaz (Aktif Tahmin)",
+      "ornekSr": "Moje sestre su mlade.",
+      "startMs": 21452,
+      "endMs": 51178,
+      "startFrame": 644,
+      "endFrame": 1535,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "yas_cogul_tahmin",
+          "lang": "tr",
+          "text": "Özne çoğulsa hem fiil hem sıfat birlikte çoğula uyar; sıfatta tekil biçim kalmaz.",
+          "startMs": 21452,
+          "endMs": 27957,
+          "startFrame": 644,
+          "endFrame": 839
+        },
+        {
+          "index": 4,
+          "sahneId": "yas_cogul_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Kız kardeşlerim genç' hangisi doğru? Moje sestre su mlad mı, yoksa Moje sestre su mlade mi? Düşün!",
+          "startMs": 28177,
+          "endMs": 40571,
+          "startFrame": 845,
+          "endFrame": 1217
+        },
+        {
+          "index": 5,
+          "sahneId": "yas_cogul_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Moje sestre su mlade! sestre dişil çoğul olduğu için sıfat e alır: mlade!",
+          "startMs": 42121,
+          "endMs": 50818,
+          "startFrame": 1264,
+          "endFrame": 1525
+        }
+      ]
+    },
+    {
+      "id": "yas_sifat_ozet",
+      "baslik": "3. Yaş & Özet",
+      "altyaziBaslik": "Yaş Sorma (imati godina), Karşılaştırma ve deca",
+      "ornekSr": "Moj brat je stariji od mene.",
+      "startMs": 51178,
+      "endMs": 66244,
+      "startFrame": 1535,
+      "endFrame": 1988,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "yas_sifat_ozet",
+          "lang": "tr",
+          "text": "Yaş sormada imati kullanılır: Koliko imaš godina? Imam trideset godina! Karşılaştırmada stariji veya mlađa od mene, deca ile de Deca su mala!",
+          "startMs": 51178,
+          "endMs": 65844,
+          "startFrame": 1535,
+          "endFrame": 1975
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "sifat_donusum",
+      "lang": "tr",
+      "text": "Sırpçada sıfat ismin cinsiyetine uyar: Moj brat je mlad, Moja sestra je mlada, Moje dete je malo!",
+      "startMs": 220,
+      "endMs": 9909,
+      "startFrame": 7,
+      "endFrame": 297
+    },
+    {
+      "index": 2,
+      "sahneId": "sifat_donusum",
+      "lang": "tr",
+      "text": "Çoğulda biti fiili su olur; dişil çoğul sıfat e, eril ve karma çoğul ise i alır: Moji roditelji su iz Turske!",
+      "startMs": 10149,
+      "endMs": 21092,
+      "startFrame": 304,
+      "endFrame": 633
+    },
+    {
+      "index": 3,
+      "sahneId": "yas_cogul_tahmin",
+      "lang": "tr",
+      "text": "Özne çoğulsa hem fiil hem sıfat birlikte çoğula uyar; sıfatta tekil biçim kalmaz.",
+      "startMs": 21452,
+      "endMs": 27957,
+      "startFrame": 644,
+      "endFrame": 839
+    },
+    {
+      "index": 4,
+      "sahneId": "yas_cogul_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Kız kardeşlerim genç' hangisi doğru? Moje sestre su mlad mı, yoksa Moje sestre su mlade mi? Düşün!",
+      "startMs": 28177,
+      "endMs": 40571,
+      "startFrame": 845,
+      "endFrame": 1217
+    },
+    {
+      "index": 5,
+      "sahneId": "yas_cogul_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Moje sestre su mlade! sestre dişil çoğul olduğu için sıfat e alır: mlade!",
+      "startMs": 42121,
+      "endMs": 50818,
+      "startFrame": 1264,
+      "endFrame": 1525
+    },
+    {
+      "index": 6,
+      "sahneId": "yas_sifat_ozet",
+      "lang": "tr",
+      "text": "Yaş sormada imati kullanılır: Koliko imaš godina? Imam trideset godina! Karşılaştırmada stariji veya mlađa od mene, deca ile de Deca su mala!",
+      "startMs": 51178,
+      "endMs": 65844,
+      "startFrame": 1535,
+      "endFrame": 1975
+    }
+  ]
+}

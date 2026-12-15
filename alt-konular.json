@@ -234,6 +234,123 @@
           { "id": "fiil_ozet", "baslik": "3. Olumlu & Olumsuz", "startMs": 47859, "endMs": 58667, "ornekSr": "Učim srpski." }
         ]
       }
+    ],
+    "unite-02": [
+      {
+        "id": "u02-alt-01-imati-nemati",
+        "unite": "unite-02",
+        "sira": 1,
+        "kisaBaslik": "1. imati & nemati",
+        "baslik": "Sahiplik Fiili: imati (Var) ve Kaynaşık nemati (Yok)",
+        "altBaslik": "imam · imaš · ima · tek kelime nemam (✗ ne imam) · Da li imaš…?",
+        "sureMs": 68395,
+        "mp3": "./medya/u02-alt-01-imati-nemati.mp3",
+        "timelineUrl": "./medya/u02-alt-01-imati-nemati-timeline.json",
+        "veriUrl": "./medya/u02-alt-01-imati-nemati-sahne.json",
+        "mp3Bayt": 547629,
+        "konuBaslikEs": ["sahiplik fiili", "imati (var)", "nemati (yok)"],
+        "kuralEs": ["imati / nemati ve canlı nesne", "imati / nemati"],
+        "kuralYedekEs": [],
+        "ogeOncelik": 3,
+        "ogeDesen": "(imam ne|ne imam|\\(imati\\)|\\(nemati\\)|olumsuz yap|tek kelime nemam|kaynaşır → nemam)",
+        "bolumler": [
+          { "id": "imati_tablo", "baslik": "1. imati Çekimi", "startMs": 220, "endMs": 20884, "ornekSr": "Imam sestru." },
+          { "id": "nemam_tahmin", "baslik": "2. nemam Tuzağı", "startMs": 20884, "endMs": 53792, "ornekSr": "Nemam brata." },
+          { "id": "imati_soru_ozet", "baslik": "3. Soru & Özet", "startMs": 53792, "endMs": 68395, "ornekSr": "Da li imaš decu?" }
+        ]
+      },
+      {
+        "id": "u02-alt-02-cinsiyet-istisnalar",
+        "unite": "unite-02",
+        "sira": 2,
+        "kisaBaslik": "2. Cinsiyet & İstisnalar",
+        "baslik": "İsmin Cinsiyeti (Rod) ve -a Bitişli Eril İstisnaları",
+        "altBaslik": "ünsüz eril · -a dişil · -o/-e nötr · ama tata / deda / komšija ERİL!",
+        "sureMs": 65713,
+        "mp3": "./medya/u02-alt-02-cinsiyet-istisnalar.mp3",
+        "timelineUrl": "./medya/u02-alt-02-cinsiyet-istisnalar-timeline.json",
+        "veriUrl": "./medya/u02-alt-02-cinsiyet-istisnalar-sahne.json",
+        "mp3Bayt": 526317,
+        "konuBaslikEs": ["ismin cinsiyeti", "önemli istisnalar", "(rod)"],
+        "kuralEs": ["isim cinsiyeti ve iyelik uyumu"],
+        "kuralYedekEs": [],
+        "ogeOncelik": 3,
+        "ogeDesen": "(\\b(tata|deda|komšija)\\b|eril istisnası|moja brat|tvoj sestra)",
+        "bolumler": [
+          { "id": "rod_kopru", "baslik": "1. 3 Cinsiyet", "startMs": 220, "endMs": 20958, "ornekSr": "brat · sestra · dete" },
+          { "id": "tata_istisna_tahmin", "baslik": "2. -a Eril İstisnası", "startMs": 20958, "endMs": 49884, "ornekSr": "Moj tata je nastavnik." },
+          { "id": "rod_ozet", "baslik": "3. İstisnalar & Özet", "startMs": 49884, "endMs": 65713, "ornekSr": "Ovo je naš novi komšija." }
+        ]
+      },
+      {
+        "id": "u02-alt-03-iyelik-ovo-je",
+        "unite": "unite-02",
+        "sira": 3,
+        "kisaBaslik": "3. İyelik & Ovo je",
+        "baslik": "İyelik Sıfatları, njegov/njena ve Tanıtma Kalıbı (Ovo je …)",
+        "altBaslik": "moj/moja/moje · njegov- vs njen- · ek isme uyar · sabit Ovo je …",
+        "sureMs": 69263,
+        "mp3": "./medya/u02-alt-03-iyelik-ovo-je.mp3",
+        "timelineUrl": "./medya/u02-alt-03-iyelik-ovo-je-timeline.json",
+        "veriUrl": "./medya/u02-alt-03-iyelik-ovo-je-sahne.json",
+        "mp3Bayt": 554541,
+        "konuBaslikEs": ["iyelik sıfatları", "tanıtma kalıbı", "ovo je"],
+        "kuralEs": ["isim cinsiyeti ve iyelik uyumu", "njegov / njena", "onun — njegov"],
+        "kuralYedekEs": [],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(moj|moja|moje|tvoj|tvoja|tvoje|naš|naša|naše|vaš|vaša|vaše|njegov|njegova|njegovo|njen|njena|njeno|njezin|njihov|njihova|ovo je)\\b",
+        "bolumler": [
+          { "id": "iyelik_donusum", "baslik": "1. İyelik & Ovo je", "startMs": 220, "endMs": 18337, "ornekSr": "Ovo je moja majka." },
+          { "id": "njegov_njen_tahmin", "baslik": "2. njegov vs njen", "startMs": 18337, "endMs": 47370, "ornekSr": "Marko i njegova sestra." },
+          { "id": "ovo_iyelik_ozet", "baslik": "3. Ovo je & Özet", "startMs": 47370, "endMs": 69263, "ornekSr": "Ovo je moja porodica." }
+        ]
+      },
+      {
+        "id": "u02-alt-04-aile-akuzativ",
+        "unite": "unite-02",
+        "sira": 4,
+        "kisaBaslik": "4. Aile & Akuzativ",
+        "baslik": "Aile Nesneleri (imati / nemati + Akuzativ) ve dete / deca",
+        "altBaslik": "dişil -a → -u (sestru) · canlı eril + -a (brata) · deda → dedu · deca → decu",
+        "sureMs": 65027,
+        "mp3": "./medya/u02-alt-04-aile-akuzativ.mp3",
+        "timelineUrl": "./medya/u02-alt-04-aile-akuzativ-timeline.json",
+        "veriUrl": "./medya/u02-alt-04-aile-akuzativ-sahne.json",
+        "mp3Bayt": 520749,
+        "konuBaslikEs": ["aile nesneleri", "akuzativ", "dete / deca"],
+        "kuralEs": ["imati / nemati ve canlı nesne", "imati / nemati"],
+        "kuralYedekEs": [],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(sestru|brata|sina|ćerku|decu|dedu|komšiju|majku|babu|ženu|nesne)\\b",
+        "bolumler": [
+          { "id": "akuzativ_sandvic", "baslik": "1. Akuzativ Ekleri", "startMs": 220, "endMs": 21796, "ornekSr": "Imam sina i ćerku." },
+          { "id": "canli_eril_tahmin", "baslik": "2. Canlı Nesne Tuzağı", "startMs": 21796, "endMs": 52673, "ornekSr": "Imamo sina i ćerku." },
+          { "id": "deca_ozet", "baslik": "3. dete / deca Özet", "startMs": 52673, "endMs": 65027, "ornekSr": "Imam dvoje dece." }
+        ]
+      },
+      {
+        "id": "u02-alt-05-sifat-cogul",
+        "unite": "unite-02",
+        "sira": 5,
+        "kisaBaslik": "5. Sıfat & Çoğul",
+        "baslik": "Sıfat Uyumu, Yaş Karşılaştırması ve Çoğul (su + -e / -i)",
+        "altBaslik": "mlad/mlada/malo · dişil çoğul -e · Koliko imaš godina? · stariji/mlađa od mene",
+        "sureMs": 66244,
+        "mp3": "./medya/u02-alt-05-sifat-cogul.mp3",
+        "timelineUrl": "./medya/u02-alt-05-sifat-cogul-timeline.json",
+        "veriUrl": "./medya/u02-alt-05-sifat-cogul-sahne.json",
+        "mp3Bayt": 530541,
+        "konuBaslikEs": ["sıfat uyumu", "yaş karşılaştırması"],
+        "kuralEs": ["sıfat uyumu ve çoğul"],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(mlad|mlada|mlado|mlade|velik|velika|mali|mala|malo|stariji|starija|mlađi|mlađa|roditelji|godina)\\b",
+        "bolumler": [
+          { "id": "sifat_donusum", "baslik": "1. Sıfat & Çoğul FLIP", "startMs": 220, "endMs": 21452, "ornekSr": "Moje sestre su mlade." },
+          { "id": "yas_cogul_tahmin", "baslik": "2. Çoğul Uyum Tuzağı", "startMs": 21452, "endMs": 51178, "ornekSr": "Moje sestre su mlade." },
+          { "id": "yas_sifat_ozet", "baslik": "3. Yaş & Özet", "startMs": 51178, "endMs": 66244, "ornekSr": "Moj brat je stariji od mene." }
+        ]
+      }
     ]
   }
 }

@@ -1,0 +1,189 @@
+{
+  "id": "u02-alt-03-iyelik-ovo-je",
+  "unite": "unite-02",
+  "baslik": "İyelik Sıfatları, njegov/njena ve Tanıtma Kalıbı (Ovo je …)",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 69263,
+  "durationInFrames": 2078,
+  "sahneler": [
+    {
+      "id": "iyelik_donusum",
+      "baslik": "1. İyelik & Ovo je",
+      "altyaziBaslik": "İyelik Sıfatı Sahip Olunan İsme Uyar",
+      "ornekSr": "Ovo je moja majka.",
+      "startMs": 220,
+      "endMs": 18337,
+      "startFrame": 7,
+      "endFrame": 550,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "iyelik_donusum",
+          "lang": "tr",
+          "text": "İyelik sıfatı sahibine değil, sahip olunan isme uyar: moj brat, moja sestra, moje dete!",
+          "startMs": 220,
+          "endMs": 8419,
+          "startFrame": 7,
+          "endFrame": 253
+        },
+        {
+          "index": 2,
+          "sahneId": "iyelik_donusum",
+          "lang": "tr",
+          "text": "Aynı kural tvoj, naš, vaš ve njihov için de geçerlidir: naša porodica, vaš prijatelj!",
+          "startMs": 8659,
+          "endMs": 17977,
+          "startFrame": 260,
+          "endFrame": 539
+        }
+      ]
+    },
+    {
+      "id": "njegov_njen_tahmin",
+      "baslik": "2. njegov vs njen",
+      "altyaziBaslik": "Sahip Erkek (njegov-) vs Kadın (njen-) (Aktif Tahmin)",
+      "ornekSr": "Marko i njegova sestra.",
+      "startMs": 18337,
+      "endMs": 47370,
+      "startFrame": 550,
+      "endFrame": 1421,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "njegov_njen_tahmin",
+          "lang": "tr",
+          "text": "Üçüncü tekilde sahip erkekse njegov, kadınsa njen seçilir; sonra ek isme göre değişir.",
+          "startMs": 18337,
+          "endMs": 26207,
+          "startFrame": 550,
+          "endFrame": 786
+        },
+        {
+          "index": 4,
+          "sahneId": "njegov_njen_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Marko'nun kız kardeşi' hangisi doğru? Njena sestra mı, yoksa Njegova sestra mı? Düşün!",
+          "startMs": 26427,
+          "endMs": 35752,
+          "startFrame": 793,
+          "endFrame": 1073
+        },
+        {
+          "index": 5,
+          "sahneId": "njegov_njen_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Njegova sestra! Sahip Marko erkek olduğu için njegov, sestra dişil olduğu için a eki gelir!",
+          "startMs": 37302,
+          "endMs": 47010,
+          "startFrame": 1119,
+          "endFrame": 1410
+        }
+      ]
+    },
+    {
+      "id": "ovo_iyelik_ozet",
+      "baslik": "3. Ovo je & Özet",
+      "altyaziBaslik": "Sabit Tanıtma Açılışı: Ovo je … vs ovaj / ova / ovo",
+      "ornekSr": "Ovo je moja porodica.",
+      "startMs": 47370,
+      "endMs": 69263,
+      "startFrame": 1421,
+      "endFrame": 2078,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "ovo_iyelik_ozet",
+          "lang": "tr",
+          "text": "Tanıtırken Ovo je değişmez: Ovo je moja majka! İşaret sıfatı olarak ovaj brat, ova sestra, ovo dete uyar.",
+          "startMs": 47370,
+          "endMs": 59356,
+          "startFrame": 1421,
+          "endFrame": 1781
+        },
+        {
+          "index": 7,
+          "sahneId": "ovo_iyelik_ozet",
+          "lang": "tr",
+          "text": "Özet: sahip erkekse njegov, kadınsa njen; ek isme uyar ve tanıtma hep Ovo je ile başlar!",
+          "startMs": 59576,
+          "endMs": 68863,
+          "startFrame": 1787,
+          "endFrame": 2066
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "iyelik_donusum",
+      "lang": "tr",
+      "text": "İyelik sıfatı sahibine değil, sahip olunan isme uyar: moj brat, moja sestra, moje dete!",
+      "startMs": 220,
+      "endMs": 8419,
+      "startFrame": 7,
+      "endFrame": 253
+    },
+    {
+      "index": 2,
+      "sahneId": "iyelik_donusum",
+      "lang": "tr",
+      "text": "Aynı kural tvoj, naš, vaš ve njihov için de geçerlidir: naša porodica, vaš prijatelj!",
+      "startMs": 8659,
+      "endMs": 17977,
+      "startFrame": 260,
+      "endFrame": 539
+    },
+    {
+      "index": 3,
+      "sahneId": "njegov_njen_tahmin",
+      "lang": "tr",
+      "text": "Üçüncü tekilde sahip erkekse njegov, kadınsa njen seçilir; sonra ek isme göre değişir.",
+      "startMs": 18337,
+      "endMs": 26207,
+      "startFrame": 550,
+      "endFrame": 786
+    },
+    {
+      "index": 4,
+      "sahneId": "njegov_njen_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Marko'nun kız kardeşi' hangisi doğru? Njena sestra mı, yoksa Njegova sestra mı? Düşün!",
+      "startMs": 26427,
+      "endMs": 35752,
+      "startFrame": 793,
+      "endFrame": 1073
+    },
+    {
+      "index": 5,
+      "sahneId": "njegov_njen_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Njegova sestra! Sahip Marko erkek olduğu için njegov, sestra dişil olduğu için a eki gelir!",
+      "startMs": 37302,
+      "endMs": 47010,
+      "startFrame": 1119,
+      "endFrame": 1410
+    },
+    {
+      "index": 6,
+      "sahneId": "ovo_iyelik_ozet",
+      "lang": "tr",
+      "text": "Tanıtırken Ovo je değişmez: Ovo je moja majka! İşaret sıfatı olarak ovaj brat, ova sestra, ovo dete uyar.",
+      "startMs": 47370,
+      "endMs": 59356,
+      "startFrame": 1421,
+      "endFrame": 1781
+    },
+    {
+      "index": 7,
+      "sahneId": "ovo_iyelik_ozet",
+      "lang": "tr",
+      "text": "Özet: sahip erkekse njegov, kadınsa njen; ek isme uyar ve tanıtma hep Ovo je ile başlar!",
+      "startMs": 59576,
+      "endMs": 68863,
+      "startFrame": 1787,
+      "endFrame": 2066
+    }
+  ]
+}

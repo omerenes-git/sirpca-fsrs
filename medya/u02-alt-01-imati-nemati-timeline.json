@@ -1,0 +1,169 @@
+{
+  "id": "u02-alt-01-imati-nemati",
+  "unite": "unite-02",
+  "baslik": "Sahiplik Fiili: imati (Var) ve Kaynaşık nemati (Yok)",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 68395,
+  "durationInFrames": 2052,
+  "sahneler": [
+    {
+      "id": "imati_tablo",
+      "baslik": "1. imati Çekimi",
+      "altyaziBaslik": "6 Şahıs: imam · imaš · ima · imamo · imate · imaju",
+      "ornekSr": "Imam sestru.",
+      "startMs": 220,
+      "endMs": 20884,
+      "startFrame": 7,
+      "endFrame": 627,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "imati_tablo",
+          "lang": "tr",
+          "text": "Sırpçada sahip olmak için imati fiili kişiyle çekilir: ja imam, ti imaš, on ona ima!",
+          "startMs": 220,
+          "endMs": 9902,
+          "startFrame": 7,
+          "endFrame": 297
+        },
+        {
+          "index": 2,
+          "sahneId": "imati_tablo",
+          "lang": "tr",
+          "text": "Çoğulda mi imamo, vi imate, oni imaju kullanılır: Ana ima brata, Imam sestru!",
+          "startMs": 10142,
+          "endMs": 20524,
+          "startFrame": 304,
+          "endFrame": 616
+        }
+      ]
+    },
+    {
+      "id": "nemam_tahmin",
+      "baslik": "2. nemam Tuzağı",
+      "altyaziBaslik": "Olumsuz nemati Tek Kelimedir (Aktif Tahmin)",
+      "ornekSr": "Nemam brata.",
+      "startMs": 20884,
+      "endMs": 53792,
+      "startFrame": 627,
+      "endFrame": 1614,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "nemam_tahmin",
+          "lang": "tr",
+          "text": "Olumsuzda imati önüne ayrı ne gelmez; ne ile imati kaynaşarak nemam, nemaš, nema olur.",
+          "startMs": 20884,
+          "endMs": 29374,
+          "startFrame": 627,
+          "endFrame": 881
+        },
+        {
+          "index": 4,
+          "sahneId": "nemam_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Erkek kardeşim yok' hangisi doğru? Ja ne imam brata mı, yoksa Nemam brata mı? Düşün!",
+          "startMs": 29594,
+          "endMs": 38574,
+          "startFrame": 888,
+          "endFrame": 1157
+        },
+        {
+          "index": 5,
+          "sahneId": "nemam_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Nemam brata! Asla ne imam denmez; tek kelime nemam, nemaš, nema, nemamo, nemate, nemaju kullanılır.",
+          "startMs": 40124,
+          "endMs": 53432,
+          "startFrame": 1204,
+          "endFrame": 1603
+        }
+      ]
+    },
+    {
+      "id": "imati_soru_ozet",
+      "baslik": "3. Soru & Özet",
+      "altyaziBaslik": "Soru Kalıpları (Da li imaš…? / Imaš li…?) ve Özet",
+      "ornekSr": "Da li imaš decu?",
+      "startMs": 53792,
+      "endMs": 68395,
+      "startFrame": 1614,
+      "endFrame": 2052,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "imati_soru_ozet",
+          "lang": "tr",
+          "text": "Soru için Da li imaš veya Imaš li kalıbını kullan: Da li imate decu? Özet: olumlu imam, olumsuz tek kelime nemam!",
+          "startMs": 53792,
+          "endMs": 67995,
+          "startFrame": 1614,
+          "endFrame": 2040
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "imati_tablo",
+      "lang": "tr",
+      "text": "Sırpçada sahip olmak için imati fiili kişiyle çekilir: ja imam, ti imaš, on ona ima!",
+      "startMs": 220,
+      "endMs": 9902,
+      "startFrame": 7,
+      "endFrame": 297
+    },
+    {
+      "index": 2,
+      "sahneId": "imati_tablo",
+      "lang": "tr",
+      "text": "Çoğulda mi imamo, vi imate, oni imaju kullanılır: Ana ima brata, Imam sestru!",
+      "startMs": 10142,
+      "endMs": 20524,
+      "startFrame": 304,
+      "endFrame": 616
+    },
+    {
+      "index": 3,
+      "sahneId": "nemam_tahmin",
+      "lang": "tr",
+      "text": "Olumsuzda imati önüne ayrı ne gelmez; ne ile imati kaynaşarak nemam, nemaš, nema olur.",
+      "startMs": 20884,
+      "endMs": 29374,
+      "startFrame": 627,
+      "endFrame": 881
+    },
+    {
+      "index": 4,
+      "sahneId": "nemam_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Erkek kardeşim yok' hangisi doğru? Ja ne imam brata mı, yoksa Nemam brata mı? Düşün!",
+      "startMs": 29594,
+      "endMs": 38574,
+      "startFrame": 888,
+      "endFrame": 1157
+    },
+    {
+      "index": 5,
+      "sahneId": "nemam_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Nemam brata! Asla ne imam denmez; tek kelime nemam, nemaš, nema, nemamo, nemate, nemaju kullanılır.",
+      "startMs": 40124,
+      "endMs": 53432,
+      "startFrame": 1204,
+      "endFrame": 1603
+    },
+    {
+      "index": 6,
+      "sahneId": "imati_soru_ozet",
+      "lang": "tr",
+      "text": "Soru için Da li imaš veya Imaš li kalıbını kullan: Da li imate decu? Özet: olumlu imam, olumsuz tek kelime nemam!",
+      "startMs": 53792,
+      "endMs": 67995,
+      "startFrame": 1614,
+      "endFrame": 2040
+    }
+  ]
+}

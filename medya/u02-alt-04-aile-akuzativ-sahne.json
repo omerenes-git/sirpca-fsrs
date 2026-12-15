@@ -1,0 +1,198 @@
+{
+  "surum": 3,
+  "id": "u02-alt-04-aile-akuzativ",
+  "unite": "unite-02",
+  "sahneler": [
+    {
+      "id": "akuzativ_sandvic",
+      "baslik": "1. Akuzativ Ekleri",
+      "altyaziBaslik": "imati / nemati + Nesne: Dişil -u · Canlı Eril -a",
+      "ornekSr": "Imam sina i ćerku.",
+      "startMs": 220,
+      "endMs": 21796,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "imati / nemati + Akuzativ Nesne Ekleri",
+        "etiket": "Yalın Kalmaz!",
+        "parcalar": [
+          { "metin": "imam / nemam", "alt": "Fiil", "rol": "acc", "gosterMs": 600 },
+          { "metin": "sestra → -u", "alt": "Dişil (-a → -u)", "rol": "warn", "gosterMs": 3500 },
+          { "metin": "brat / sin + -a", "alt": "Canlı eril (+ -a)", "rol": "ok", "gosterMs": 9717 }
+        ],
+        "sonuc": { "metin": "Imam sina i ćerku.", "alt": "Oğlum ve kızım var", "gosterMs": 12800 },
+        "ornekler": [
+          { "on": "ćerka → ", "vurgulu": "ćerku", "gosterMs": 5800 },
+          { "on": "prijatelj → ", "vurgulu": "prijatelja", "gosterMs": 15200 },
+          { "on": "deda → ", "vurgulu": "dedu", "gosterMs": 17500 }
+        ],
+        "istisna": {
+          "kural": "-a'lı Eril Nesne: ",
+          "aciklama": "deda ve komšija da dişil gibi -u alır: ",
+          "ornekler": "Imamo dedu · komšiju",
+          "gosterMs": 18200
+        }
+      }
+    },
+    {
+      "id": "canli_eril_tahmin",
+      "baslik": "2. Canlı Nesne Tuzağı",
+      "altyaziBaslik": "imati Sonrası İsim Yalın Kalmaz (Aktif Tahmin)",
+      "ornekSr": "Imamo sina i ćerku.",
+      "startMs": 21796,
+      "endMs": 52673,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yalın Hâlde Bırakma!",
+            "rol": "bad",
+            "gosterMs": 22200,
+            "parcalar": [
+              { "metin": "✗ Imam ", "rol": "bad" },
+              { "metin": "sin", "rol": "bad", "altCizgi": true },
+              { "metin": " i ", "rol": "notr" },
+              { "metin": "ćerka", "rol": "bad", "altCizgi": true }
+            ]
+          },
+          {
+            "baslik": "✓ Akuzativ Nesne Eki",
+            "rol": "ok",
+            "gosterMs": 26000,
+            "parcalar": [
+              { "metin": "✓ Imam ", "rol": "ok" },
+              { "metin": "sina", "rol": "acc", "altCizgi": true },
+              { "metin": " i ", "rol": "notr" },
+              { "metin": "ćerku", "rol": "warn", "altCizgi": true },
+              { "metin": ".", "rol": "notr" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bir oğlum ve bir kızım var' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Imam sin i ćerka." },
+            { "id": "dogru", "metin": "Imam sina i ćerku." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Canlı eril sin → sina (-a), dişil ćerka → ćerku (-u) olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! imati sonrası canlı nesneler yalın kalmaz; doğrusu: Imam sina i ćerku.",
+          "kilitDurum": "Cevap: Imam sina i ćerku.",
+          "kilitMesaj": "Doğru cevap: Imam sina i ćerku. (sin → sina, ćerka → ćerku).",
+          "soruBasMs": 30410,
+          "geriSayimBasMs": 40282,
+          "geriSayimBitMs": 41832,
+          "cevapBasMs": 41832
+        }
+      }
+    },
+    {
+      "id": "deca_ozet",
+      "baslik": "3. dete / deca Özet",
+      "altyaziBaslik": "Nötr dete Değişmez · Topluluk Çoğulu deca → decu",
+      "ornekSr": "Imam dvoje dece.",
+      "startMs": 52673,
+      "endMs": 65027,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Nötr dete (Değişmez)",
+            "rol": "ok",
+            "gosterMs": 53100,
+            "parcalar": [
+              { "metin": "Imam ", "rol": "notr" },
+              { "metin": "dete", "cins": "notr" },
+              { "metin": ". · Oni nemaju ", "rol": "notr" },
+              { "metin": "dete", "cins": "notr" },
+              { "metin": ".", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Topluluk Çoğulu deca (Nesne & Sayı)",
+            "rol": "warn",
+            "gosterMs": 57200,
+            "parcalar": [
+              { "metin": "Imate li ", "rol": "notr" },
+              { "metin": "decu", "rol": "warn" },
+              { "metin": "? · Imam ", "rol": "notr" },
+              { "metin": "dvoje dece", "rol": "acc" },
+              { "metin": ".", "rol": "notr" }
+            ]
+          }
+        ],
+        "ozetBaslik": "AKUZATİV NESNE ÖZETİ",
+        "ozetGosterMs": 60800,
+        "ozetParcalar": [
+          { "metin": "dişil -a → -u (sestru)", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "canlı eril + -a (brata)", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "dete / decu", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "akuzativ_sandvic", "lang": "tr", "text": "imati ve nemati sonrasında dişil isim u alır: sestra sestru, ćerka ćerku, majka majku!", "startMs": 220, "endMs": 9477 },
+    { "index": 2, "sahneId": "akuzativ_sandvic", "lang": "tr", "text": "Canlı eril isim ise a alır: brat brata, sin sina, prijatelj prijatelja! A ile biten eril deda ise dedu olur!", "startMs": 9717, "endMs": 21436 },
+    { "index": 3, "sahneId": "canli_eril_tahmin", "lang": "tr", "text": "Türkçede nesne ekini bazen unuturuz ama Sırpçada imati sonrası canlı isim mutlaka Akuzativ alır.", "startMs": 21796, "endMs": 30190 },
+    { "index": 4, "sahneId": "canli_eril_tahmin", "lang": "tr", "text": "Tahmin et: 'Bir oğlum ve bir kızım var' hangisi doğru? Imam sin i ćerka mı, yoksa Imam sina i ćerku mu? Düşün!", "startMs": 30410, "endMs": 40282 },
+    { "index": 5, "sahneId": "canli_eril_tahmin", "lang": "tr", "text": "Doğru cevap: Imam sina i ćerku! Canlı eril sin, sina olur; dişil ćerka ise ćerku biçimine geçer.", "startMs": 41832, "endMs": 52313 },
+    { "index": 6, "sahneId": "deca_ozet", "lang": "tr", "text": "Özet: nötr dete değişmez, Imam dete! Çoğul deca nesnede decu, sayıyla dvoje dece olur: Imate li decu?", "startMs": 52673, "endMs": 64627 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "imati / nemati + Akuzativ Nesne Dönüştürücüsü",
+    "aciklama": "Fiili (Imam / Nemam) ve aile üyesini seç; ismin Akuzativ nesne ekini canlı gör ve dinle.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          { "id": "imam", "etiket": "Imam (Var)" },
+          { "id": "nemam", "etiket": "Nemam (Yok)" }
+        ]
+      },
+      {
+        "etiket": "Nesne",
+        "secenekler": [
+          { "id": "brat", "etiket": "brat" },
+          { "id": "sestra", "etiket": "sestra" },
+          { "id": "sin", "etiket": "sin" },
+          { "id": "cerka", "etiket": "ćerka" },
+          { "id": "deda", "etiket": "deda" },
+          { "id": "deca", "etiket": "deca" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "imam|brat": { "sr": "Imam brata.", "cins": "eril", "vurgu": "brata", "tr": "Erkek kardeşim var.", "kural": "Canlı eril isim imati sonrası -a alır: brat → brata." },
+      "nemam|brat": { "sr": "Nemam brata.", "cins": "eril", "vurgu": "brata", "tr": "Erkek kardeşim yok.", "kural": "nemam sonrasında da canlı eril nesne -a korur: brata." },
+      "imam|sestra": { "sr": "Imam sestru.", "cins": "disil", "vurgu": "sestru", "tr": "Kız kardeşim var.", "kural": "Dişil -a bitişi Akuzativde -u olur: sestra → sestru." },
+      "nemam|sestra": { "sr": "Nemam sestru.", "cins": "disil", "vurgu": "sestru", "tr": "Kız kardeşim yok.", "kural": "Dişil nesne -a → -u: Nemam sestru." },
+      "imam|sin": { "sr": "Imam sina.", "cins": "eril", "vurgu": "sina", "tr": "Oğlum var.", "kural": "Canlı eril sin → sina." },
+      "nemam|sin": { "sr": "Nemam sina.", "cins": "eril", "vurgu": "sina", "tr": "Oğlum yok.", "kural": "Canlı eril sin → sina." },
+      "imam|cerka": { "sr": "Imam ćerku.", "cins": "disil", "vurgu": "ćerku", "tr": "Kızım var.", "kural": "Dişil ćerka → ćerku." },
+      "nemam|cerka": { "sr": "Nemam ćerku.", "cins": "disil", "vurgu": "ćerku", "tr": "Kızım yok.", "kural": "Dişil ćerka → ćerku." },
+      "imam|deda": { "sr": "Imamo dedu.", "cins": "eril", "vurgu": "dedu", "tr": "Dedemiz var.", "kural": "-a ile biten eril deda/komšija nesnede -u alır: deda → dedu." },
+      "nemam|deda": { "sr": "Ana nema dedu.", "cins": "eril", "vurgu": "dedu", "tr": "Ana'nın dedesi yok.", "kural": "deda Akuzativde dedu olur: Ana nema dedu." },
+      "imam|deca": { "sr": "Imam decu.", "cins": "notr", "vurgu": "decu", "tr": "Çocuklarım var.", "kural": "Topluluk çoğulu deca nesnede decu olur (sayıyla: dvoje dece)." },
+      "nemam|deca": { "sr": "Nemam decu.", "cins": "notr", "vurgu": "decu", "tr": "Çocuklarım yok.", "kural": "deca → decu (tekil nötr dete ise değişmez: Nemam dete.)." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bizim bir oğlumuz ve bir kızımız var.",
+        "kelimeler": ["Imamo", "sina", "i", "ćerku."],
+        "alternatifler": ["Mi imamo sina i ćerku."],
+        "kural": "mi → imamo; canlı eril sin → sina, dişil ćerka → ćerku."
+      },
+      {
+        "tr": "Ana'nın dedesi yok.",
+        "kelimeler": ["Ana", "nema", "dedu."],
+        "kural": "3. tekil olumsuz nema; deda Akuzativde dedu olur."
+      }
+    ]
+  }
+}

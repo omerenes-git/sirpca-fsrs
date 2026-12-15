@@ -1,0 +1,189 @@
+{
+  "surum": 3,
+  "id": "u02-alt-02-cinsiyet-istisnalar",
+  "unite": "unite-02",
+  "sahneler": [
+    {
+      "id": "rod_kopru",
+      "baslik": "1. 3 Cinsiyet",
+      "altyaziBaslik": "Eril (Ünsüz), Dişil (-a) ve Nötr (-o / -e)",
+      "ornekSr": "brat · sestra · dete",
+      "startMs": 220,
+      "endMs": 20958,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Sırpçada İsmin 3 Dilbilgisel Cinsiyeti (Rod)",
+        "etiket": "Son Harften Tanı",
+        "trParca": "Her isim bir sınıfa girer →",
+        "trFiil": "3 Cinsiyet",
+        "slotlar": [
+          { "metin": "brat · otac · sin", "alt": "Eril (ünsüz)", "rol": "acc", "gosterMs": 800, "odakBitMs": 8093 },
+          { "metin": "majka · sestra", "alt": "Dişil (-a)", "rol": "bad", "gosterMs": 8333, "odakBitMs": 14000 },
+          { "metin": "dete · ime", "alt": "Nötr (-o / -e)", "rol": "ok", "gosterMs": 14200, "odakBitMs": 20598 }
+        ],
+        "parantezBaslik": "Sıfat ve iyelik isim cinsiyetine uyar",
+        "parantezBasMs": 16200,
+        "parantezBitMs": 20200
+      }
+    },
+    {
+      "id": "tata_istisna_tahmin",
+      "baslik": "2. -a Eril İstisnası",
+      "altyaziBaslik": "tata, deda, komšija Sonu -a Olsa da Erildir!",
+      "ornekSr": "Moj tata je nastavnik.",
+      "startMs": 20958,
+      "endMs": 49884,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ -a Görünce Yanılma!",
+            "rol": "bad",
+            "gosterMs": 21300,
+            "parcalar": [
+              { "metin": "✗ ", "rol": "bad" },
+              { "metin": "moja tata", "rol": "bad", "altCizgi": true },
+              { "metin": " · ✗ ", "rol": "notr" },
+              { "metin": "moja deda", "rol": "bad", "altCizgi": true }
+            ]
+          },
+          {
+            "baslik": "✓ Doğal Eril Anlam Kazanır",
+            "rol": "ok",
+            "gosterMs": 25000,
+            "parcalar": [
+              { "metin": "✓ ", "rol": "ok" },
+              { "metin": "moj tata", "cins": "eril" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "moj deda", "cins": "eril" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "novi komšija", "cins": "eril" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Benim babam' (tata) hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Moja tata" },
+            { "id": "dogru", "metin": "Moj tata" }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! tata sonu -a ile bitse de erkek bireydir ve eril uyum alır: moj tata.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! tata, deda ve komšija -a istisnasıdır, eril uyum alır: moj tata.",
+          "kilitDurum": "Cevap: Moj tata.",
+          "kilitMesaj": "Doğru cevap: Moj tata (tata, deda, komšija sonu -a olsa da erildir).",
+          "soruBasMs": 29590,
+          "geriSayimBasMs": 38602,
+          "geriSayimBitMs": 40152,
+          "cevapBasMs": 40152
+        }
+      }
+    },
+    {
+      "id": "rod_ozet",
+      "baslik": "3. İstisnalar & Özet",
+      "altyaziBaslik": "3 Altın İstisna: moj tata · moj deda · novi komšija",
+      "ornekSr": "Ovo je naš novi komšija.",
+      "startMs": 49884,
+      "endMs": 65713,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Genel Cinsiyet Kalıbı",
+            "rol": "acc",
+            "gosterMs": 50300,
+            "parcalar": [
+              { "metin": "brat", "cins": "eril" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "sestra", "cins": "disil" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "dete", "cins": "notr" }
+            ]
+          },
+          {
+            "baslik": "-a Bitişli 3 Eril İstisna",
+            "rol": "warn",
+            "gosterMs": 55500,
+            "parcalar": [
+              { "metin": "moj tata", "cins": "eril" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "moj deda", "cins": "eril" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "naš novi komšija", "cins": "eril" }
+            ]
+          }
+        ],
+        "ozetBaslik": "CİNSİYET & İSTİSNA ÖZETİ",
+        "ozetGosterMs": 60000,
+        "ozetParcalar": [
+          { "metin": "ünsüz = eril · -a = dişil · -o/-e = nötr", "rol": "acc" },
+          { "metin": " | ", "rol": "notr" },
+          { "metin": "tata · deda · komšija = ERİL", "rol": "warn" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "rod_kopru", "lang": "tr", "text": "Sırpçada her ismin cinsiyeti vardır: çoğu ünsüzle biten brat, otac, sin erildir.", "startMs": 220, "endMs": 8093 },
+    { "index": 2, "sahneId": "rod_kopru", "lang": "tr", "text": "Çoğu a ile biten majka, sestra, porodica dişil; o veya e ile biten dete, ime, prezime nötrdür!", "startMs": 8333, "endMs": 20598 },
+    { "index": 3, "sahneId": "tata_istisna_tahmin", "lang": "tr", "text": "Kritik istisna: tata, deda ve komšija sonu a ile bitse de erkek birey olduğu için erildir.", "startMs": 20958, "endMs": 29370 },
+    { "index": 4, "sahneId": "tata_istisna_tahmin", "lang": "tr", "text": "Tahmin et: 'Benim babam' demek için hangisi doğru? Moja tata mı, yoksa Moj tata mı? Düşün!", "startMs": 29590, "endMs": 38602 },
+    { "index": 5, "sahneId": "tata_istisna_tahmin", "lang": "tr", "text": "Doğru cevap: Moj tata! Sonu a ile bitse de tata, deda ve komšija eril uyum alır: moj deda!", "startMs": 40152, "endMs": 49524 },
+    { "index": 6, "sahneId": "rod_ozet", "lang": "tr", "text": "Özet: ünsüz eril, a dişil, o ve e nötrdür; ama tata, deda ve komšija her zaman erildir: Ovo je naš novi komšija!", "startMs": 49884, "endMs": 65313 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Cinsiyet & -a Eril İstisna Denetleyicisi",
+    "aciklama": "İsmi ve sıfatı seç; gerçek cinsiyet rozetini (eril/dişil/nötr) ve -a istisnalarının nasıl çekildiğini gör.",
+    "gruplar": [
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          { "id": "brat", "etiket": "brat" },
+          { "id": "sestra", "etiket": "sestra" },
+          { "id": "dete", "etiket": "dete" },
+          { "id": "tata", "etiket": "tata (-a)" },
+          { "id": "deda", "etiket": "deda (-a)" },
+          { "id": "komsija", "etiket": "komšija (-a)" }
+        ]
+      },
+      {
+        "etiket": "Sıfat",
+        "secenekler": [
+          { "id": "moj", "etiket": "benim (moj-)" },
+          { "id": "nov", "etiket": "yeni (nov-)" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "brat|moj": { "sr": "moj brat", "cins": "eril", "vurgu": "moj", "tr": "benim erkek kardeşim", "kural": "Ünsüzle biten brat erildir → moj." },
+      "brat|nov": { "sr": "novi brat", "cins": "eril", "vurgu": "novi", "tr": "yeni erkek kardeş", "kural": "Eril isim önünde belirli sıfat -i alabilir (nov / novi)." },
+      "sestra|moj": { "sr": "moja sestra", "cins": "disil", "vurgu": "moja", "tr": "benim kız kardeşim", "kural": "-a ile biten sestra dişildir → moja." },
+      "sestra|nov": { "sr": "nova sestra", "cins": "disil", "vurgu": "nova", "tr": "yeni kız kardeş", "kural": "Dişil isim önünde sıfat -a alır: nova." },
+      "dete|moj": { "sr": "moje dete", "cins": "notr", "vurgu": "moje", "tr": "benim çocuğum", "kural": "-e ile biten dete nötrdür → moje." },
+      "dete|nov": { "sr": "novo dete", "cins": "notr", "vurgu": "novo", "tr": "yeni çocuk", "kural": "Nötr isim önünde sıfat -o alır: novo." },
+      "tata|moj": { "sr": "moj tata", "cins": "eril", "vurgu": "moj", "tr": "benim babam", "kural": "tata sonu -a olsa da ERİLDİR → moj tata (✗ moja değil)." },
+      "tata|nov": { "sr": "dobar tata", "cins": "eril", "vurgu": "dobar", "tr": "iyi baba (eril uyum)", "kural": "tata eril olduğu için sıfat da eril uyum alır." },
+      "deda|moj": { "sr": "moj deda", "cins": "eril", "vurgu": "moj", "tr": "benim dedem", "kural": "deda sonu -a olsa da ERİLDİR → moj deda." },
+      "deda|nov": { "sr": "star deda", "cins": "eril", "vurgu": "star", "tr": "yaşlı dede", "kural": "deda eril uyum alır (kadın büyükanne: baba → stara baba)." },
+      "komsija|moj": { "sr": "moj komšija", "cins": "eril", "vurgu": "moj", "tr": "benim komşum (erkek)", "kural": "komšija sonu -a olsa da ERİLDİR → moj komšija." },
+      "komsija|nov": { "sr": "novi komšija", "cins": "eril", "vurgu": "novi", "tr": "yeni komşu (erkek)", "kural": "komšija eril uyum alır → novi komšija (kadın komşu: nova komšinica)." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Babam öğretmen. (tata kullan)",
+        "kelimeler": ["Moj", "tata", "je", "nastavnik."],
+        "kural": "tata sonu -a olsa da erildir → Moj tata."
+      },
+      {
+        "tr": "Bu benim dedem.",
+        "kelimeler": ["Ovo", "je", "moj", "deda."],
+        "kural": "Ovo je sabit kalır; deda eril olduğu için moj deda."
+      }
+    ]
+  }
+}

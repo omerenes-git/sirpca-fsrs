@@ -1,0 +1,169 @@
+{
+  "id": "u02-alt-04-aile-akuzativ",
+  "unite": "unite-02",
+  "baslik": "Aile Nesneleri (imati / nemati + Akuzativ) ve dete / deca",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 65027,
+  "durationInFrames": 1951,
+  "sahneler": [
+    {
+      "id": "akuzativ_sandvic",
+      "baslik": "1. Akuzativ Ekleri",
+      "altyaziBaslik": "imati / nemati + Nesne: Dişil -u · Canlı Eril -a",
+      "ornekSr": "Imam sina i ćerku.",
+      "startMs": 220,
+      "endMs": 21796,
+      "startFrame": 7,
+      "endFrame": 654,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "akuzativ_sandvic",
+          "lang": "tr",
+          "text": "imati ve nemati sonrasında dişil isim u alır: sestra sestru, ćerka ćerku, majka majku!",
+          "startMs": 220,
+          "endMs": 9477,
+          "startFrame": 7,
+          "endFrame": 284
+        },
+        {
+          "index": 2,
+          "sahneId": "akuzativ_sandvic",
+          "lang": "tr",
+          "text": "Canlı eril isim ise a alır: brat brata, sin sina, prijatelj prijatelja! A ile biten eril deda ise dedu olur!",
+          "startMs": 9717,
+          "endMs": 21436,
+          "startFrame": 292,
+          "endFrame": 643
+        }
+      ]
+    },
+    {
+      "id": "canli_eril_tahmin",
+      "baslik": "2. Canlı Nesne Tuzağı",
+      "altyaziBaslik": "imati Sonrası İsim Yalın Kalmaz (Aktif Tahmin)",
+      "ornekSr": "Imamo sina i ćerku.",
+      "startMs": 21796,
+      "endMs": 52673,
+      "startFrame": 654,
+      "endFrame": 1580,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "canli_eril_tahmin",
+          "lang": "tr",
+          "text": "Türkçede nesne ekini bazen unuturuz ama Sırpçada imati sonrası canlı isim mutlaka Akuzativ alır.",
+          "startMs": 21796,
+          "endMs": 30190,
+          "startFrame": 654,
+          "endFrame": 906
+        },
+        {
+          "index": 4,
+          "sahneId": "canli_eril_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Bir oğlum ve bir kızım var' hangisi doğru? Imam sin i ćerka mı, yoksa Imam sina i ćerku mu? Düşün!",
+          "startMs": 30410,
+          "endMs": 40282,
+          "startFrame": 912,
+          "endFrame": 1208
+        },
+        {
+          "index": 5,
+          "sahneId": "canli_eril_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Imam sina i ćerku! Canlı eril sin, sina olur; dişil ćerka ise ćerku biçimine geçer.",
+          "startMs": 41832,
+          "endMs": 52313,
+          "startFrame": 1255,
+          "endFrame": 1569
+        }
+      ]
+    },
+    {
+      "id": "deca_ozet",
+      "baslik": "3. dete / deca Özet",
+      "altyaziBaslik": "Nötr dete Değişmez · Topluluk Çoğulu deca → decu",
+      "ornekSr": "Imam dvoje dece.",
+      "startMs": 52673,
+      "endMs": 65027,
+      "startFrame": 1580,
+      "endFrame": 1951,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "deca_ozet",
+          "lang": "tr",
+          "text": "Özet: nötr dete değişmez, Imam dete! Çoğul deca nesnede decu, sayıyla dvoje dece olur: Imate li decu?",
+          "startMs": 52673,
+          "endMs": 64627,
+          "startFrame": 1580,
+          "endFrame": 1939
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "akuzativ_sandvic",
+      "lang": "tr",
+      "text": "imati ve nemati sonrasında dişil isim u alır: sestra sestru, ćerka ćerku, majka majku!",
+      "startMs": 220,
+      "endMs": 9477,
+      "startFrame": 7,
+      "endFrame": 284
+    },
+    {
+      "index": 2,
+      "sahneId": "akuzativ_sandvic",
+      "lang": "tr",
+      "text": "Canlı eril isim ise a alır: brat brata, sin sina, prijatelj prijatelja! A ile biten eril deda ise dedu olur!",
+      "startMs": 9717,
+      "endMs": 21436,
+      "startFrame": 292,
+      "endFrame": 643
+    },
+    {
+      "index": 3,
+      "sahneId": "canli_eril_tahmin",
+      "lang": "tr",
+      "text": "Türkçede nesne ekini bazen unuturuz ama Sırpçada imati sonrası canlı isim mutlaka Akuzativ alır.",
+      "startMs": 21796,
+      "endMs": 30190,
+      "startFrame": 654,
+      "endFrame": 906
+    },
+    {
+      "index": 4,
+      "sahneId": "canli_eril_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Bir oğlum ve bir kızım var' hangisi doğru? Imam sin i ćerka mı, yoksa Imam sina i ćerku mu? Düşün!",
+      "startMs": 30410,
+      "endMs": 40282,
+      "startFrame": 912,
+      "endFrame": 1208
+    },
+    {
+      "index": 5,
+      "sahneId": "canli_eril_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Imam sina i ćerku! Canlı eril sin, sina olur; dişil ćerka ise ćerku biçimine geçer.",
+      "startMs": 41832,
+      "endMs": 52313,
+      "startFrame": 1255,
+      "endFrame": 1569
+    },
+    {
+      "index": 6,
+      "sahneId": "deca_ozet",
+      "lang": "tr",
+      "text": "Özet: nötr dete değişmez, Imam dete! Çoğul deca nesnede decu, sayıyla dvoje dece olur: Imate li decu?",
+      "startMs": 52673,
+      "endMs": 64627,
+      "startFrame": 1580,
+      "endFrame": 1939
+    }
+  ]
+}

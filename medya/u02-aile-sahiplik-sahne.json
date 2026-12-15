@@ -1,0 +1,348 @@
+{
+  "surum": 3,
+  "id": "u02-aile-sahiplik",
+  "unite": "unite-02",
+  "sahneler": [
+    {
+      "id": "imati_tablo",
+      "baslik": "1. imati & nemati",
+      "altyaziBaslik": "Sahiplik Fiili: imati (Var) ve nemati (Yok)",
+      "ornekSr": "Imam sestru, nemam brata.",
+      "startMs": 220,
+      "endMs": 27223,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "imati (Sahip Olmak) ve Kaynaşık nemati",
+        "etiket": "Tek Kelime Olumsuz",
+        "sutunlar": ["Zamir", "imati / nemati", "Örnek"],
+        "satirlar": [
+          {
+            "gosterMs": 600,
+            "odakBasMs": 1200,
+            "odakBitMs": 8600,
+            "rol": "acc",
+            "hucreler": [
+              "ja · ti · on/ona/ono",
+              { "metin": "imam · imaš · ima", "rol": "acc" },
+              {
+                "parcalar": [
+                  { "metin": "Ja ", "rol": "notr" },
+                  { "metin": "imam", "rol": "acc" },
+                  { "metin": " sestru. · Ana ", "rol": "notr" },
+                  { "metin": "ima", "rol": "acc" },
+                  { "metin": " brata.", "rol": "notr" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 8800,
+            "odakBasMs": 8800,
+            "odakBitMs": 14627,
+            "rol": "ok",
+            "hucreler": [
+              "mi · vi · oni/one/ona",
+              { "metin": "imamo · imate · imaju", "rol": "ok" },
+              {
+                "parcalar": [
+                  { "metin": "Mi ", "rol": "notr" },
+                  { "metin": "imamo", "rol": "ok" },
+                  { "metin": " porodicu. · Da li ", "rol": "notr" },
+                  { "metin": "imate", "rol": "ok" },
+                  { "metin": " decu?", "rol": "notr" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 14867,
+            "odakBasMs": 14867,
+            "odakBitMs": 26863,
+            "rol": "warn",
+            "hucreler": [
+              "Olumsuz (ne+imati)",
+              { "metin": "nemam · nemaš · nema…", "rol": "warn" },
+              {
+                "parcalar": [
+                  { "metin": "Nemam", "rol": "warn" },
+                  { "metin": " brata. · ", "rol": "notr" },
+                  { "metin": "✗ ne imam", "rol": "bad" }
+                ]
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 20500,
+          "rol": "warn",
+          "parcalar": [
+            { "metin": "Kaynaşık çoğul: ", "rol": "warn" },
+            { "metin": "nemamo · nemate · nemaju", "rol": "acc" },
+            { "metin": " — ", "rol": "notr" },
+            { "metin": "Oni nemaju dete.", "rol": "ok" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cinsiyet_iyelik_donusum",
+      "baslik": "2. Cinsiyet & İyelik",
+      "altyaziBaslik": "İsim Cinsiyeti, -a Eril İstisnaları ve İyelik Uyumu",
+      "ornekSr": "Ovo je moj tata.",
+      "startMs": 27223,
+      "endMs": 54100,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Cinsiyet, -a Eril İstisnaları ve İyelik Uyumu",
+        "durumlar": [
+          {
+            "ms": 27223,
+            "etiket": "3 Dilbilgisel Cinsiyet (Rod)",
+            "aciklama": "Çoğu ünsüz bitişli isim eril, -a bitişli dişil, -o/-e bitişli nötrdür.",
+            "parcalar": [
+              { "id": "bir", "metin": "brat · otac", "alt": "Eril (ünsüz)", "rol": "acc" },
+              { "id": "iki", "metin": "sestra · majka", "alt": "Dişil (-a)", "rol": "bad" },
+              { "id": "uc", "metin": "dete · ime", "alt": "Nötr (-e/-o)", "rol": "ok" }
+            ]
+          },
+          {
+            "ms": 34500,
+            "etiket": "İstisna: -a İle Biten Eriller!",
+            "aciklama": "tata, deda ve komšija sonu -a olsa da ERİL uyum alır (✗ moja tata değil!).",
+            "parcalar": [
+              { "id": "bir", "metin": "moj tata", "alt": "baba (eril!)", "rol": "warn" },
+              { "id": "iki", "metin": "moj deda", "alt": "dede (eril!)", "rol": "warn" },
+              { "id": "uc", "metin": "novi komšija", "alt": "komşu (eril!)", "rol": "warn" }
+            ]
+          },
+          {
+            "ms": 41179,
+            "etiket": "İyelik İsme Uyar (moj / moja / moje)",
+            "aciklama": "İyelik sıfatı sahibine değil, sahip olunan ismin cinsiyetine göre çekilir.",
+            "parcalar": [
+              { "id": "bir", "metin": "moj brat", "alt": "eril isim", "rol": "acc" },
+              { "id": "iki", "metin": "moja sestra", "alt": "dişil isim", "rol": "bad" },
+              { "id": "uc", "metin": "moje dete", "alt": "nötr isim", "rol": "ok" }
+            ]
+          },
+          {
+            "ms": 47500,
+            "etiket": "Sabit Tanıtma Açılışı: Ovo je …",
+            "aciklama": "Tanıtırken Ovo je sabit kalır (✗ Ova je majka denmez); sıfat olarak ovaj/ova/ovo uyar.",
+            "parcalar": [
+              { "id": "bir", "metin": "Ovo je", "alt": "Sabit kalıp", "rol": "warn" },
+              { "id": "iki", "metin": "moja majka.", "alt": "Dişil uyum", "rol": "ok" },
+              { "id": "uc", "metin": "ovaj brat / ova sestra", "alt": "İşaret sıfatı", "rol": "notr" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "njegov_njen_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Onun — njegov / njen Ayrımı (Aktif Tahmin)",
+      "ornekSr": "Njen brat je student.",
+      "startMs": 54100,
+      "endMs": 83005,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sahip Erkekse → njegov-",
+            "rol": "acc",
+            "gosterMs": 54500,
+            "parcalar": [
+              { "metin": "Marko → ", "rol": "notr" },
+              { "metin": "njegov", "rol": "acc", "altCizgi": true },
+              { "metin": " brat · ", "rol": "notr" },
+              { "metin": "njegova", "rol": "ok", "altCizgi": true },
+              { "metin": " sestra", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Sahip Kadınsa → njen- (njezin-)",
+            "rol": "warn",
+            "gosterMs": 58000,
+            "parcalar": [
+              { "metin": "Ana → ", "rol": "notr" },
+              { "metin": "njen", "rol": "warn", "altCizgi": true },
+              { "metin": " brat · ", "rol": "notr" },
+              { "metin": "njena", "rol": "ok", "altCizgi": true },
+              { "metin": " ćerka", "rol": "notr" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Ana'nın erkek kardeşi' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Njegov brat." },
+            { "id": "dogru", "metin": "Njen brat." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Sahip Ana (kadın) olduğu için njen seçilir; brat eril olduğu için ek almaz: Njen brat.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! njegov erkek sahip (Marko) içindir; Ana'nın kardeşi için doğrusu: Njen brat.",
+          "kilitDurum": "Cevap: Njen brat.",
+          "kilitMesaj": "Doğru cevap: Njen brat. | Njezin brat. (kadın sahip → njen-, eril isim → ek yok).",
+          "soruBasMs": 62480,
+          "geriSayimBasMs": 72029,
+          "geriSayimBitMs": 73579,
+          "cevapBasMs": 73579
+        }
+      }
+    },
+    {
+      "id": "akuzativ_sandvic",
+      "baslik": "4. Akuzativ Nesne",
+      "altyaziBaslik": "imati / nemati + Akuzativ Nesne ve dete / deca",
+      "ornekSr": "Imam brata i sestru.",
+      "startMs": 83005,
+      "endMs": 104952,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "imati / nemati Sonrası Nesne (Akuzativ)",
+        "etiket": "Canlı Eril -a · Dişil -u",
+        "parcalar": [
+          { "metin": "imam / nemam", "alt": "Sahiplik fiili", "rol": "acc", "gosterMs": 83400 },
+          { "metin": "sestra → -u", "alt": "dişil (-a → -u)", "rol": "warn", "gosterMs": 86000 },
+          { "metin": "brat / sin + -a", "alt": "canlı eril (+ -a)", "rol": "ok", "gosterMs": 89500 }
+        ],
+        "sonuc": { "metin": "Imam brata i sestru.", "alt": "Erkek ve kız kardeşim var", "gosterMs": 92000 },
+        "ornekler": [
+          { "on": "dete → ", "vurgulu": "Imam dete", "gosterMs": 94395 },
+          { "on": "deca → ", "vurgulu": "Imate decu", "gosterMs": 97800 },
+          { "on": "deda → ", "vurgulu": "Imamo dedu", "gosterMs": 100500 }
+        ],
+        "istisna": {
+          "kural": "-a'lı Eril & Sayı: ",
+          "aciklama": "deda/komšija → dedu/komšiju; sayı ile ",
+          "ornekler": "Imam dvoje dece.",
+          "gosterMs": 102000
+        }
+      }
+    },
+    {
+      "id": "sifat_cogul_ozet",
+      "baslik": "5. Sıfat & Çoğul",
+      "altyaziBaslik": "Sıfat Uyumu, Yaş Karşılaştırması ve Altın Özet",
+      "ornekSr": "Moja sestra je mlađa od mene.",
+      "startMs": 104952,
+      "endMs": 128967,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sıfat & Çoğul (su + -e / -i)",
+            "rol": "acc",
+            "gosterMs": 105400,
+            "parcalar": [
+              { "metin": "Moj brat je ", "rol": "notr" },
+              { "metin": "mlad", "cins": "eril" },
+              { "metin": ". · Moje sestre ", "rol": "notr" },
+              { "metin": "su mlade", "rol": "ok" },
+              { "metin": ".", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Yaş (imati) & Karşılaştırma",
+            "rol": "warn",
+            "gosterMs": 111000,
+            "parcalar": [
+              { "metin": "Koliko imaš godina?", "rol": "acc" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "stariji / mlađa od mene", "rol": "warn" }
+            ]
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 2 ALTIN ÖZET",
+        "ozetGosterMs": 117156,
+        "ozetParcalar": [
+          { "metin": "nemam tek kelime", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "tata / deda eril", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "njegov / njen → isme uyar", "rol": "ok" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "brata / sestru / decu", "rol": "acc" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "imati_tablo", "lang": "tr", "text": "Sırpçada sahip olmak imati fiiliyle kurulur: ja imam, ti imaš, on ona ono ima, mi imamo, vi imate, oni imaju!", "startMs": 220, "endMs": 14627 },
+    { "index": 2, "sahneId": "imati_tablo", "lang": "tr", "text": "Olumsuz hâli ne imam değil, kaynaşık tek kelime nemam olur: Imam sestru, Nemam brata, Oni nemaju dete!", "startMs": 14867, "endMs": 26863 },
+    { "index": 3, "sahneId": "cinsiyet_iyelik_donusum", "lang": "tr", "text": "Ünsüzle biten brat eril, a ile biten sestra dişil, e ile biten dete nötrdür; ama tata, deda, komšija erildir: moj tata!", "startMs": 27223, "endMs": 40939 },
+    { "index": 4, "sahneId": "cinsiyet_iyelik_donusum", "lang": "tr", "text": "İyelik sıfatı sahip olunan isme uyar: moj brat, moja sestra, moje dete! Tanıtma açılışı sabittir: Ovo je moja majka!", "startMs": 41179, "endMs": 53740 },
+    { "index": 5, "sahneId": "njegov_njen_tahmin", "lang": "tr", "text": "Onun derken sahip erkekse njegov, kadınsa njen kullanılır; bitiş eki ise isme uyar.", "startMs": 54100, "endMs": 62260 },
+    { "index": 6, "sahneId": "njegov_njen_tahmin", "lang": "tr", "text": "Tahmin et: 'Ana'nın erkek kardeşi' hangisi doğru? Njegov brat mı, yoksa Njen brat mı? Düşün!", "startMs": 62480, "endMs": 72029 },
+    { "index": 7, "sahneId": "njegov_njen_tahmin", "lang": "tr", "text": "Doğru cevap: Njen brat! Ana kadın olduğu için njen seçilir, brat eril olduğu için ek almaz!", "startMs": 73579, "endMs": 82645 },
+    { "index": 8, "sahneId": "akuzativ_sandvic", "lang": "tr", "text": "imati sonrası dişil isim u, canlı eril isim a alır: Imam sestru, Imam brata, Imamo sina i ćerku!", "startMs": 83005, "endMs": 94155 },
+    { "index": 9, "sahneId": "akuzativ_sandvic", "lang": "tr", "text": "Nötr dete değişmez, deca ise decu olur: Imam dete, Imate decu! Deda ise dedu biçimine döner.", "startMs": 94395, "endMs": 104592 },
+    { "index": 10, "sahneId": "sifat_cogul_ozet", "lang": "tr", "text": "Sıfat da isme uyar: Moj brat je mlad, Moje sestre su mlade! Yaş imati ile sorulur: Koliko imaš godina?", "startMs": 104952, "endMs": 116916 },
+    { "index": 11, "sahneId": "sifat_cogul_ozet", "lang": "tr", "text": "Özet: nemam kaynaşıktır, tata ve deda erildir, iyelik isme uyar, canlı eril nesne a, dişil nesne u alır!", "startMs": 117156, "endMs": 128567 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Aile İyelik & Cinsiyet Laboratuvarı",
+    "aciklama": "Sahip olan kişiyi ve aile üyesini seç; iyelik sıfatının sahip olunan ismin cinsiyetine nasıl uyduğunu gör.",
+    "gruplar": [
+      {
+        "etiket": "Sahip",
+        "secenekler": [
+          { "id": "moj", "etiket": "benim (moj-)" },
+          { "id": "marko", "etiket": "Marko'nun (njegov-)" },
+          { "id": "ana", "etiket": "Ana'nın (njen-)" },
+          { "id": "nas", "etiket": "bizim (naš-)" }
+        ]
+      },
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          { "id": "brat", "etiket": "brat (eril)" },
+          { "id": "tata", "etiket": "tata (-a eril!)" },
+          { "id": "sestra", "etiket": "sestra (dişil)" },
+          { "id": "dete", "etiket": "dete (nötr)" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "moj|brat": { "sr": "Ovo je moj brat.", "cins": "eril", "vurgu": "moj", "tr": "Bu benim erkek kardeşim.", "kural": "brat eril → moj (ek yok); Ovo je kalıbı sabittir." },
+      "moj|tata": { "sr": "Ovo je moj tata.", "cins": "eril", "vurgu": "moj", "tr": "Bu benim babam.", "kural": "tata sonu -a ile bitse de erildir → moj tata!" },
+      "moj|sestra": { "sr": "Ovo je moja sestra.", "cins": "disil", "vurgu": "moja", "tr": "Bu benim kız kardeşim.", "kural": "sestra dişil (-a) → moja." },
+      "moj|dete": { "sr": "Ovo je moje dete.", "cins": "notr", "vurgu": "moje", "tr": "Bu benim çocuğum.", "kural": "dete nötr (-e) → moje." },
+      "marko|brat": { "sr": "Ovo je njegov brat.", "cins": "eril", "vurgu": "njegov", "tr": "Bu onun (Marko'nun) erkek kardeşi.", "kural": "Sahip erkek → njegov-; brat eril → ek almaz." },
+      "marko|tata": { "sr": "Ovo je njegov tata.", "cins": "eril", "vurgu": "njegov", "tr": "Bu onun (Marko'nun) babası.", "kural": "Sahip erkek → njegov-; tata eril istisnası → ek almaz." },
+      "marko|sestra": { "sr": "Ovo je njegova sestra.", "cins": "disil", "vurgu": "njegova", "tr": "Bu onun (Marko'nun) kız kardeşi.", "kural": "Sahip erkek → njegov-, isim dişil → njegova." },
+      "marko|dete": { "sr": "Ovo je njegovo dete.", "cins": "notr", "vurgu": "njegovo", "tr": "Bu onun (Marko'nun) çocuğu.", "kural": "Sahip erkek → njegov-, isim nötr → njegovo." },
+      "ana|brat": { "sr": "Ovo je njen brat.", "cins": "eril", "vurgu": "njen", "tr": "Bu onun (Ana'nın) erkek kardeşi.", "kural": "Sahip kadın → njen- (njezin-); brat eril → ek yok." },
+      "ana|tata": { "sr": "Ovo je njen tata.", "cins": "eril", "vurgu": "njen", "tr": "Bu onun (Ana'nın) babası.", "kural": "Sahip kadın → njen-; tata eril istisnası → njen tata." },
+      "ana|sestra": { "sr": "Ovo je njena sestra.", "cins": "disil", "vurgu": "njena", "tr": "Bu onun (Ana'nın) kız kardeşi.", "kural": "Sahip kadın → njen-, isim dişil → njena." },
+      "ana|dete": { "sr": "Ovo je njeno dete.", "cins": "notr", "vurgu": "njeno", "tr": "Bu onun (Ana'nın) çocuğu.", "kural": "Sahip kadın → njen-, isim nötr → njeno." },
+      "nas|brat": { "sr": "Ovo je naš brat.", "cins": "eril", "vurgu": "naš", "tr": "Bu bizim erkek kardeşimiz.", "kural": "brat eril → naš." },
+      "nas|tata": { "sr": "Ovo je naš tata.", "cins": "eril", "vurgu": "naš", "tr": "Bu bizim babamız.", "kural": "tata eril istisnası → naš tata." },
+      "nas|sestra": { "sr": "Ovo je naša sestra.", "cins": "disil", "vurgu": "naša", "tr": "Bu bizim kız kardeşimiz.", "kural": "sestra dişil → naša." },
+      "nas|dete": { "sr": "Ovo je naše dete.", "cins": "notr", "vurgu": "naše", "tr": "Bu bizim çocuğumuz.", "kural": "dete nötr → naše." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Erkek kardeşim yok.",
+        "kelimeler": ["Nemam", "brata."],
+        "alternatifler": ["Ja nemam brata."],
+        "kural": "Olumsuz nemam tek kelimedir; canlı eril nesne brat → brata."
+      },
+      {
+        "tr": "Bu bizim yeni komşumuz (erkek).",
+        "kelimeler": ["Ovo", "je", "naš", "novi", "komšija."],
+        "kural": "Ovo je değişmez; komšija -a ile bitse de erildir → naš novi komšija."
+      },
+      {
+        "tr": "Onun (Marko'nun) kız kardeşi genç.",
+        "kelimeler": ["Njegova", "sestra", "je", "mlada."],
+        "kural": "Marko erkek olduğu için njegov-; sestra dişil olduğu için njegova + mlada."
+      }
+    ]
+  }
+}

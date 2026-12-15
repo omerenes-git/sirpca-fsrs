@@ -44,6 +44,24 @@
         { id: 'soru_ne_ozet', baslik: '5. Soru & ne', startMs: 101795, endMs: 129178, ornekSr: 'Ne govorim brzo.' },
       ],
     }],
+    'unite-02': [{
+      id: 'u02-aile-sahiplik',
+      unite: 'unite-02',
+      baslik: 'Aile, Arkadaşlar ve İnsanlar: imati, Cinsiyet İstisnaları, İyelik ve Akuzativ',
+      altBaslik: 'imati / nemam · -a eril istisnaları · njegov / njen · Akuzativ -a/-u · sıfat uyumu',
+      sureMs: 128967,
+      mp3: './medya/u02-aile-sahiplik.mp3',
+      timelineUrl: './medya/u02-aile-sahiplik-timeline.json',
+      veriUrl: './medya/u02-aile-sahiplik-sahne.json',
+      mp3Bayt: 1032237,
+      bolumler: [
+        { id: 'imati_tablo', baslik: '1. imati & nemati', startMs: 220, endMs: 27223, ornekSr: 'Imam sestru, nemam brata.' },
+        { id: 'cinsiyet_iyelik_donusum', baslik: '2. Cinsiyet & İyelik', startMs: 27223, endMs: 54100, ornekSr: 'Ovo je moj tata.' },
+        { id: 'njegov_njen_tahmin', baslik: '3. Tahmin', startMs: 54100, endMs: 83005, ornekSr: 'Njen brat je student.' },
+        { id: 'akuzativ_sandvic', baslik: '4. Akuzativ Nesne', startMs: 83005, endMs: 104952, ornekSr: 'Imam brata i sestru.' },
+        { id: 'sifat_cogul_ozet', baslik: '5. Sıfat & Çoğul', startMs: 104952, endMs: 128967, ornekSr: 'Moja sestra je mlađa od mene.' },
+      ],
+    }],
   };
 
   const ALT_KATALOG_URL = './alt-konular.json';
