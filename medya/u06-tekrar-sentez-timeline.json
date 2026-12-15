@@ -1,0 +1,293 @@
+{
+  "id": "u06-tekrar-sentez",
+  "unite": "unite-06",
+  "baslik": "Ünite 1–5 Tekrar Sentezi: Çekimler, Hâller, Klitikler ve 7 Kritik Türk Hatası",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 117907,
+  "durationInFrames": 3538,
+  "sahneler": [
+    {
+      "id": "biti_imati_donusum",
+      "baslik": "1. biti & imati",
+      "altyaziBaslik": "Kısa Klitik biti vs Kaynaşık nisam / nemam",
+      "ornekSr": "Student sam, ali nemam brata.",
+      "startMs": 220,
+      "endMs": 20360,
+      "startFrame": 7,
+      "endFrame": 611,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "biti_imati_donusum",
+          "lang": "tr",
+          "text": "İlk beş üniteyi birleştiriyoruz! biti kısa biçimde ikinci sıradadır: Student sam; olumsuzda kaynaşır: Nisam student!",
+          "startMs": 220,
+          "endMs": 10450,
+          "startFrame": 7,
+          "endFrame": 314
+        },
+        {
+          "index": 2,
+          "sahneId": "biti_imati_donusum",
+          "lang": "tr",
+          "text": "Sahip olmak imati olumsuzda tek kelime nemam olur: Imam sestru, Nemam brata, Oni nemaju dete!",
+          "startMs": 10690,
+          "endMs": 20000,
+          "startFrame": 321,
+          "endFrame": 600
+        }
+      ]
+    },
+    {
+      "id": "cinsiyet_sayi_sandvic",
+      "baslik": "2. Cinsiyet & Sayı",
+      "altyaziBaslik": "Akuzativ, Lokativ, -a Eril İstisnaları ve 1 / 2–4 / 5+ / 11–14",
+      "ornekSr": "Moj tata ima dvadeset dve godine.",
+      "startMs": 20360,
+      "endMs": 45427,
+      "startFrame": 611,
+      "endFrame": 1363,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "cinsiyet_sayi_sandvic",
+          "lang": "tr",
+          "text": "tata ve deda erildir: moj tata! vrata çoğuldur: Vrata su velika! Nesnede dişil u, canlı eril a alır.",
+          "startMs": 20360,
+          "endMs": 32407,
+          "startFrame": 611,
+          "endFrame": 972
+        },
+        {
+          "index": 4,
+          "sahneId": "cinsiyet_sayi_sandvic",
+          "lang": "tr",
+          "text": "Sayıda bir tekil, iki dört dva brata veya dve godine, beş artı ve on bir on dört arası pet sati, četrnaest godina!",
+          "startMs": 32647,
+          "endMs": 45067,
+          "startFrame": 979,
+          "endFrame": 1352
+        }
+      ]
+    },
+    {
+      "id": "yedi_hata_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "7 Kritik Türk Hatası Karması (Aktif Tahmin)",
+      "ornekSr": "Imam dvadeset osam godina i na poslu sam.",
+      "startMs": 45427,
+      "endMs": 74067,
+      "startFrame": 1363,
+      "endFrame": 2222,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "yedi_hata_tahmin",
+          "lang": "tr",
+          "text": "Şimdi Türk öğrencilerin en sık yaptığı iki hatayı tek cümlede yakalayalım!",
+          "startMs": 45427,
+          "endMs": 50107,
+          "startFrame": 1363,
+          "endFrame": 1503
+        },
+        {
+          "index": 6,
+          "sahneId": "yedi_hata_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Yirmi sekiz yaşındayım ve işteyim hangisi doğru? Imam dvadeset osam godine i ja sam u poslu mu, yoksa Imam dvadeset osam godina i na poslu sam mı? Düşün!",
+          "startMs": 50327,
+          "endMs": 63457,
+          "startFrame": 1510,
+          "endFrame": 1904
+        },
+        {
+          "index": 7,
+          "sahneId": "yedi_hata_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Imam dvadeset osam godina i na poslu sam! Sekizde godina, işte ise daima na poslu gelir!",
+          "startMs": 65007,
+          "endMs": 73707,
+          "startFrame": 1950,
+          "endFrame": 2211
+        }
+      ]
+    },
+    {
+      "id": "prezent_yer_zaman",
+      "baslik": "4. Rutin & Yer",
+      "altyaziBaslik": "Prezent 3 Grup, se 2. Konum, nikad ne, u/na + Lokativ, + Genitiv",
+      "ornekSr": "Živim u Beogradu i radim od devet do pet.",
+      "startMs": 74067,
+      "endMs": 95947,
+      "startFrame": 2222,
+      "endFrame": 2878,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "prezent_yer_zaman",
+          "lang": "tr",
+          "text": "Üçüncü çoğul aju, e, u; se ikinci konumda Mi se tuširamo; nikad çift olumsuz ister: Nikad ne pijem kafu!",
+          "startMs": 74067,
+          "endMs": 84867,
+          "startFrame": 2222,
+          "endFrame": 2546
+        },
+        {
+          "index": 9,
+          "sahneId": "prezent_yer_zaman",
+          "lang": "tr",
+          "text": "Yerde u parku, na poslu ve na stolu Lokativdir; pored stola ve u sobi nema stola ise Genitiv!",
+          "startMs": 85107,
+          "endMs": 95587,
+          "startFrame": 2553,
+          "endFrame": 2868
+        }
+      ]
+    },
+    {
+      "id": "sentez_ozet",
+      "baslik": "5. Sentez Özeti",
+      "altyaziBaslik": "60 Saniyelik Sentez Profili ve Altın Kontrol Listesi",
+      "ornekSr": "Zovem se Enes, iz Turske sam i učim srpski svaki dan.",
+      "startMs": 95947,
+      "endMs": 117907,
+      "startFrame": 2878,
+      "endFrame": 3538,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "sentez_ozet",
+          "lang": "tr",
+          "text": "Sentez profili: Zovem se Enes, iz Turske sam, imam dvadeset osam godina, živim u Beogradu i radim od devet do pet!",
+          "startMs": 95947,
+          "endMs": 106037,
+          "startFrame": 2878,
+          "endFrame": 3181
+        },
+        {
+          "index": 11,
+          "sahneId": "sentez_ozet",
+          "lang": "tr",
+          "text": "Özet: klitik sam ve se ikinci sırada, nemam ve nisam bitişik, nikad ne zorunlu, sve je dobro ve na poslu!",
+          "startMs": 106277,
+          "endMs": 117507,
+          "startFrame": 3188,
+          "endFrame": 3525
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "biti_imati_donusum",
+      "lang": "tr",
+      "text": "İlk beş üniteyi birleştiriyoruz! biti kısa biçimde ikinci sıradadır: Student sam; olumsuzda kaynaşır: Nisam student!",
+      "startMs": 220,
+      "endMs": 10450,
+      "startFrame": 7,
+      "endFrame": 314
+    },
+    {
+      "index": 2,
+      "sahneId": "biti_imati_donusum",
+      "lang": "tr",
+      "text": "Sahip olmak imati olumsuzda tek kelime nemam olur: Imam sestru, Nemam brata, Oni nemaju dete!",
+      "startMs": 10690,
+      "endMs": 20000,
+      "startFrame": 321,
+      "endFrame": 600
+    },
+    {
+      "index": 3,
+      "sahneId": "cinsiyet_sayi_sandvic",
+      "lang": "tr",
+      "text": "tata ve deda erildir: moj tata! vrata çoğuldur: Vrata su velika! Nesnede dişil u, canlı eril a alır.",
+      "startMs": 20360,
+      "endMs": 32407,
+      "startFrame": 611,
+      "endFrame": 972
+    },
+    {
+      "index": 4,
+      "sahneId": "cinsiyet_sayi_sandvic",
+      "lang": "tr",
+      "text": "Sayıda bir tekil, iki dört dva brata veya dve godine, beş artı ve on bir on dört arası pet sati, četrnaest godina!",
+      "startMs": 32647,
+      "endMs": 45067,
+      "startFrame": 979,
+      "endFrame": 1352
+    },
+    {
+      "index": 5,
+      "sahneId": "yedi_hata_tahmin",
+      "lang": "tr",
+      "text": "Şimdi Türk öğrencilerin en sık yaptığı iki hatayı tek cümlede yakalayalım!",
+      "startMs": 45427,
+      "endMs": 50107,
+      "startFrame": 1363,
+      "endFrame": 1503
+    },
+    {
+      "index": 6,
+      "sahneId": "yedi_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Yirmi sekiz yaşındayım ve işteyim hangisi doğru? Imam dvadeset osam godine i ja sam u poslu mu, yoksa Imam dvadeset osam godina i na poslu sam mı? Düşün!",
+      "startMs": 50327,
+      "endMs": 63457,
+      "startFrame": 1510,
+      "endFrame": 1904
+    },
+    {
+      "index": 7,
+      "sahneId": "yedi_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Imam dvadeset osam godina i na poslu sam! Sekizde godina, işte ise daima na poslu gelir!",
+      "startMs": 65007,
+      "endMs": 73707,
+      "startFrame": 1950,
+      "endFrame": 2211
+    },
+    {
+      "index": 8,
+      "sahneId": "prezent_yer_zaman",
+      "lang": "tr",
+      "text": "Üçüncü çoğul aju, e, u; se ikinci konumda Mi se tuširamo; nikad çift olumsuz ister: Nikad ne pijem kafu!",
+      "startMs": 74067,
+      "endMs": 84867,
+      "startFrame": 2222,
+      "endFrame": 2546
+    },
+    {
+      "index": 9,
+      "sahneId": "prezent_yer_zaman",
+      "lang": "tr",
+      "text": "Yerde u parku, na poslu ve na stolu Lokativdir; pored stola ve u sobi nema stola ise Genitiv!",
+      "startMs": 85107,
+      "endMs": 95587,
+      "startFrame": 2553,
+      "endFrame": 2868
+    },
+    {
+      "index": 10,
+      "sahneId": "sentez_ozet",
+      "lang": "tr",
+      "text": "Sentez profili: Zovem se Enes, iz Turske sam, imam dvadeset osam godina, živim u Beogradu i radim od devet do pet!",
+      "startMs": 95947,
+      "endMs": 106037,
+      "startFrame": 2878,
+      "endFrame": 3181
+    },
+    {
+      "index": 11,
+      "sahneId": "sentez_ozet",
+      "lang": "tr",
+      "text": "Özet: klitik sam ve se ikinci sırada, nemam ve nisam bitişik, nikad ne zorunlu, sve je dobro ve na poslu!",
+      "startMs": 106277,
+      "endMs": 117507,
+      "startFrame": 3188,
+      "endFrame": 3525
+    }
+  ]
+}

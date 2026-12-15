@@ -1,0 +1,169 @@
+{
+  "id": "u03-alt-03-saat-sorma",
+  "unite": "unite-03",
+  "baslik": "Saat Sorma ve Söyleme: Koliko je sati? vs U koliko sati?",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 65220,
+  "durationInFrames": 1957,
+  "sahneler": [
+    {
+      "id": "saat_kopru",
+      "baslik": "1. Kaç vs Kaçta?",
+      "altyaziBaslik": "Koliko je sati? (Şimdi) vs U koliko sati? (Randevu)",
+      "ornekSr": "Koliko je sati? · U koliko sati?",
+      "startMs": 220,
+      "endMs": 23810,
+      "startFrame": 7,
+      "endFrame": 714,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "saat_kopru",
+          "lang": "tr",
+          "text": "Şu an saat kaç sorusu Koliko je sati diye sorulur ve cevabı Sada je jedan sat, dva sata, pet sati olur!",
+          "startMs": 220,
+          "endMs": 11040,
+          "startFrame": 7,
+          "endFrame": 331
+        },
+        {
+          "index": 2,
+          "sahneId": "saat_kopru",
+          "lang": "tr",
+          "text": "Randevu veya olay saat kaçta diye sorarken başa u edatı gelir: U koliko sati? Termin je u deset, tačno u sedam!",
+          "startMs": 11280,
+          "endMs": 23450,
+          "startFrame": 338,
+          "endFrame": 704
+        }
+      ]
+    },
+    {
+      "id": "bucuk_tahmin",
+      "baslik": "2. Buçuk Tuzağı",
+      "altyaziBaslik": "i po vs pola Ayrımı (Aktif Tahmin)",
+      "ornekSr": "Sada je pet i po.",
+      "startMs": 23810,
+      "endMs": 52040,
+      "startFrame": 714,
+      "endFrame": 1561,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "bucuk_tahmin",
+          "lang": "tr",
+          "text": "Türk öğrenciler saatte buçuk söylerken yarım anlamına gelen pola kelimesiyle hata yapabiliyor.",
+          "startMs": 23810,
+          "endMs": 31080,
+          "startFrame": 714,
+          "endFrame": 932
+        },
+        {
+          "index": 4,
+          "sahneId": "bucuk_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Saat beş buçuk hangisi doğru? Sada je pet i pola mı, yoksa Sada je pet i po mı? Düşün!",
+          "startMs": 31300,
+          "endMs": 40840,
+          "startFrame": 939,
+          "endFrame": 1225
+        },
+        {
+          "index": 5,
+          "sahneId": "bucuk_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Sada je pet i po! Saatlerde buçuk daima i po ile söylenir: sedam i po, osam i po!",
+          "startMs": 42390,
+          "endMs": 51680,
+          "startFrame": 1272,
+          "endFrame": 1550
+        }
+      ]
+    },
+    {
+      "id": "dakika_ozet",
+      "baslik": "3. Dakika & Özet",
+      "altyaziBaslik": "deset i petnaest · petnaest do šest ve Özet",
+      "ornekSr": "Termin je u deset i petnaest.",
+      "startMs": 52040,
+      "endMs": 65220,
+      "startFrame": 1561,
+      "endFrame": 1957,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "dakika_ozet",
+          "lang": "tr",
+          "text": "Geçiyor için i, var için do kullanılır: deset i petnaest, petnaest do šest! Özet: kaçta için u, buçuk için i po!",
+          "startMs": 52040,
+          "endMs": 64820,
+          "startFrame": 1561,
+          "endFrame": 1945
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "saat_kopru",
+      "lang": "tr",
+      "text": "Şu an saat kaç sorusu Koliko je sati diye sorulur ve cevabı Sada je jedan sat, dva sata, pet sati olur!",
+      "startMs": 220,
+      "endMs": 11040,
+      "startFrame": 7,
+      "endFrame": 331
+    },
+    {
+      "index": 2,
+      "sahneId": "saat_kopru",
+      "lang": "tr",
+      "text": "Randevu veya olay saat kaçta diye sorarken başa u edatı gelir: U koliko sati? Termin je u deset, tačno u sedam!",
+      "startMs": 11280,
+      "endMs": 23450,
+      "startFrame": 338,
+      "endFrame": 704
+    },
+    {
+      "index": 3,
+      "sahneId": "bucuk_tahmin",
+      "lang": "tr",
+      "text": "Türk öğrenciler saatte buçuk söylerken yarım anlamına gelen pola kelimesiyle hata yapabiliyor.",
+      "startMs": 23810,
+      "endMs": 31080,
+      "startFrame": 714,
+      "endFrame": 932
+    },
+    {
+      "index": 4,
+      "sahneId": "bucuk_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Saat beş buçuk hangisi doğru? Sada je pet i pola mı, yoksa Sada je pet i po mı? Düşün!",
+      "startMs": 31300,
+      "endMs": 40840,
+      "startFrame": 939,
+      "endFrame": 1225
+    },
+    {
+      "index": 5,
+      "sahneId": "bucuk_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Sada je pet i po! Saatlerde buçuk daima i po ile söylenir: sedam i po, osam i po!",
+      "startMs": 42390,
+      "endMs": 51680,
+      "startFrame": 1272,
+      "endFrame": 1550
+    },
+    {
+      "index": 6,
+      "sahneId": "dakika_ozet",
+      "lang": "tr",
+      "text": "Geçiyor için i, var için do kullanılır: deset i petnaest, petnaest do šest! Özet: kaçta için u, buçuk için i po!",
+      "startMs": 52040,
+      "endMs": 64820,
+      "startFrame": 1561,
+      "endFrame": 1945
+    }
+  ]
+}

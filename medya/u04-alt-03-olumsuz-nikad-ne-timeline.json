@@ -1,0 +1,169 @@
+{
+  "id": "u04-alt-03-olumsuz-nikad-ne",
+  "unite": "unite-04",
+  "baslik": "Olumsuzluk (ne) ve Çift Olumsuzluk (nikad ne)",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 71240,
+  "durationInFrames": 2138,
+  "sahneler": [
+    {
+      "id": "nikad_araya",
+      "baslik": "1. Ayrı ne ve nikad",
+      "altyaziBaslik": "Normal Fiilde Ayrı ne · nikad İle Zorunlu Çift Olumsuz",
+      "ornekSr": "Nikad ne radim nedeljom.",
+      "startMs": 220,
+      "endMs": 27750,
+      "startFrame": 7,
+      "endFrame": 832,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "nikad_araya",
+          "lang": "tr",
+          "text": "Normal fiilleri olumsuz yaparken önüne ayrı ne konur: Ne radim, Ne čitam, Ne znam! Yalnız nisam ve nemam bitişiktir.",
+          "startMs": 220,
+          "endMs": 12480,
+          "startFrame": 7,
+          "endFrame": 374
+        },
+        {
+          "index": 2,
+          "sahneId": "nikad_araya",
+          "lang": "tr",
+          "text": "Sıklık zarfları uvek, često, obično, ponekad, retko fiil önüne gelir; nikad ise mutlaka ne ister: Nikad ne pijem kafu!",
+          "startMs": 12720,
+          "endMs": 27390,
+          "startFrame": 382,
+          "endFrame": 822
+        }
+      ]
+    },
+    {
+      "id": "cift_olumsuz_tahmin",
+      "baslik": "2. Çift Olumsuz Tuzağı",
+      "altyaziBaslik": "nikad + ne Zorunluluğu (Aktif Tahmin)",
+      "ornekSr": "Nikad ne gledam televiziju.",
+      "startMs": 27750,
+      "endMs": 56920,
+      "startFrame": 832,
+      "endFrame": 1708,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "cift_olumsuz_tahmin",
+          "lang": "tr",
+          "text": "Türkçede tek olumsuzluk yeter, ama Sırpçada tek başına nikad cümleyi olumsuz yapmaz!",
+          "startMs": 27750,
+          "endMs": 34960,
+          "startFrame": 832,
+          "endFrame": 1049
+        },
+        {
+          "index": 4,
+          "sahneId": "cift_olumsuz_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Asla kahve içmem hangisi doğru? Nikad pijem kafu mu, yoksa Nikad ne pijem kafu mu? Düşün!",
+          "startMs": 35180,
+          "endMs": 45690,
+          "startFrame": 1055,
+          "endFrame": 1371
+        },
+        {
+          "index": 5,
+          "sahneId": "cift_olumsuz_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Nikad ne pijem kafu! Nikad gördüğünde fiil mutlaka ne ile olumsuz olur!",
+          "startMs": 47240,
+          "endMs": 56560,
+          "startFrame": 1417,
+          "endFrame": 1697
+        }
+      ]
+    },
+    {
+      "id": "siklik_ozet",
+      "baslik": "3. Sıklık & Özet",
+      "altyaziBaslik": "Sıklık Zarfları Sırası ve Çift Olumsuzluk Özeti",
+      "ornekSr": "Obično radim, ali nikad ne kasnim.",
+      "startMs": 56920,
+      "endMs": 71240,
+      "startFrame": 1708,
+      "endFrame": 2138,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "siklik_ozet",
+          "lang": "tr",
+          "text": "Olumlu sıklıkta Obično čitam veya Često slušam muziku; olumsuzda Nikad ne kasnim! Özetle normal fiilde ne ayrı, nikad ile çift olumsuz şart!",
+          "startMs": 56920,
+          "endMs": 70840,
+          "startFrame": 1708,
+          "endFrame": 2125
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "nikad_araya",
+      "lang": "tr",
+      "text": "Normal fiilleri olumsuz yaparken önüne ayrı ne konur: Ne radim, Ne čitam, Ne znam! Yalnız nisam ve nemam bitişiktir.",
+      "startMs": 220,
+      "endMs": 12480,
+      "startFrame": 7,
+      "endFrame": 374
+    },
+    {
+      "index": 2,
+      "sahneId": "nikad_araya",
+      "lang": "tr",
+      "text": "Sıklık zarfları uvek, često, obično, ponekad, retko fiil önüne gelir; nikad ise mutlaka ne ister: Nikad ne pijem kafu!",
+      "startMs": 12720,
+      "endMs": 27390,
+      "startFrame": 382,
+      "endFrame": 822
+    },
+    {
+      "index": 3,
+      "sahneId": "cift_olumsuz_tahmin",
+      "lang": "tr",
+      "text": "Türkçede tek olumsuzluk yeter, ama Sırpçada tek başına nikad cümleyi olumsuz yapmaz!",
+      "startMs": 27750,
+      "endMs": 34960,
+      "startFrame": 832,
+      "endFrame": 1049
+    },
+    {
+      "index": 4,
+      "sahneId": "cift_olumsuz_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Asla kahve içmem hangisi doğru? Nikad pijem kafu mu, yoksa Nikad ne pijem kafu mu? Düşün!",
+      "startMs": 35180,
+      "endMs": 45690,
+      "startFrame": 1055,
+      "endFrame": 1371
+    },
+    {
+      "index": 5,
+      "sahneId": "cift_olumsuz_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Nikad ne pijem kafu! Nikad gördüğünde fiil mutlaka ne ile olumsuz olur!",
+      "startMs": 47240,
+      "endMs": 56560,
+      "startFrame": 1417,
+      "endFrame": 1697
+    },
+    {
+      "index": 6,
+      "sahneId": "siklik_ozet",
+      "lang": "tr",
+      "text": "Olumlu sıklıkta Obično čitam veya Često slušam muziku; olumsuzda Nikad ne kasnim! Özetle normal fiilde ne ayrı, nikad ile çift olumsuz şart!",
+      "startMs": 56920,
+      "endMs": 70840,
+      "startFrame": 1708,
+      "endFrame": 2125
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "surum": 3,
+  "id": "u07-alt-05-aclik-susuzluk-begeni",
+  "unite": "unite-07",
+  "sahneler": [
+    {
+      "id": "aclik_donusum",
+      "baslik": "1. Cinsiyet Uyumu",
+      "altyaziBaslik": "gladan/gladna · žedan/žedna · gladni · ukusan/ukusna/ukusno",
+      "ornekSr": "Gladan sam. · Gladna sam. · Gladni smo.",
+      "startMs": 220,
+      "endMs": 22300,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Açlık, Susuzluk ve Beğeni Sıfat Uyumu (FLIP)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Konuşan Kişiye Göre: gladan / gladna · gladni",
+            "aciklama": "Erkek gladan/žedan, kadın gladna/žedna, çoğulda gladni/žedni; klitik 2. sırada!",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Gladan sam.",
+                "alt": "Erkek (sam 2.)",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Gladna sam.",
+                "alt": "Kadın (sam 2.)",
+                "rol": "bad"
+              },
+              {
+                "id": "c",
+                "metin": "Gladni smo.",
+                "alt": "Çoğul (smo 2.)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 13190,
+            "etiket": "Yemeğe Göre Beğeni: ukusan / ukusna / ukusno",
+            "aciklama": "Sıfat nitelenen yiyeceğin cinsiyetine uyar; genel yorumda Ukusno je!",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Sendvič je ukusan.",
+                "alt": "eril (ukusan)",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Supa je ukusna.",
+                "alt": "dişil (-a)",
+                "rol": "bad"
+              },
+              {
+                "id": "c",
+                "metin": "Meso je ukusno.",
+                "alt": "nötr (-o)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gladan_klitik_tahmin",
+      "baslik": "2. Klitik & Sıfat Tuzağı",
+      "altyaziBaslik": "sam 2. Konumda + supa Dişil → ukusna (Aktif Tahmin)",
+      "ornekSr": "Gladna sam i supa je ukusna.",
+      "startMs": 22300,
+      "endMs": 53290,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ sam Başta & Dişilde Eril Sıfat",
+            "rol": "bad",
+            "gosterMs": 22600,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Sam",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " gladna i supa je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ukusan",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ sam 2. Sırada · supa → ukusna",
+            "rol": "ok",
+            "gosterMs": 24755,
+            "parcalar": [
+              {
+                "metin": "✓ Gladna ",
+                "rol": "ok"
+              },
+              {
+                "metin": "sam",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " i supa je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ukusna.",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Açım (kadın) ve çorba lezzetli' hangisi?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sam gladna i supa je ukusan."
+            },
+            {
+              "id": "dogru",
+              "metin": "Gladna sam i supa je ukusna."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sam klitiktir (Gladna sam.), supa dişil olduğu için ukusna uyumu alır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sam başa gelemez ve dişil supa için ukusan değil ukusna denir → Gladna sam i supa je ukusna.",
+          "kilitDurum": "Cevap: Gladna sam i supa je ukusna.",
+          "kilitMesaj": "Doğru cevap: Gladna sam i supa je ukusna.",
+          "soruBasMs": 27430,
+          "geriSayimBasMs": 41730,
+          "geriSayimBitMs": 43280,
+          "cevapBasMs": 43280
+        }
+      }
+    },
+    {
+      "id": "begeni_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Öznel Cinsiyet + Yemek Cinsiyeti + 2. Konum",
+      "ornekSr": "Žedan sam, ovaj sok je ukusan.",
+      "startMs": 53290,
+      "endMs": 67770,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Susuzluk & Zamirli Söyleniş",
+            "rol": "acc",
+            "gosterMs": 53640,
+            "parcalar": [
+              {
+                "metin": "Žedan sam. = Ja sam žedan.",
+                "cins": "eril"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Žedna sam.",
+                "cins": "disil"
+              }
+            ]
+          },
+          {
+            "baslik": "Genel Beğeni & Üç Cinsiyet",
+            "rol": "ok",
+            "gosterMs": 59204,
+            "parcalar": [
+              {
+                "metin": "Ukusno je! · ukusan (e.) / ukusna (d.) / ukusno (n.)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "AÇLIK, SUSUZLUK & BEĞENİ ÖZETİ",
+        "ozetGosterMs": 63428,
+        "ozetParcalar": [
+          {
+            "metin": "gladan/a · žedan/a",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ukusan/ukusna/ukusno",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sam/je 2. sırada",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "aclik_donusum",
+      "lang": "tr",
+      "text": "Aç ve susamış konuşana uyar: erkek Gladan sam ve Žedan sam, kadın Gladna sam ve Žedna sam, çoğulda Gladni smo!",
+      "startMs": 220,
+      "endMs": 12950
+    },
+    {
+      "index": 2,
+      "sahneId": "aclik_donusum",
+      "lang": "tr",
+      "text": "Yemek değerlendirmesi isme uyar: Sendvič je ukusan, Supa je ukusna, Meso je ukusno, Ukusno je!",
+      "startMs": 13190,
+      "endMs": 21940
+    },
+    {
+      "index": 3,
+      "sahneId": "gladan_klitik_tahmin",
+      "lang": "tr",
+      "text": "Hem klitik sam sırasını hem de dişil çorba uyumunu kontrol edelim!",
+      "startMs": 22300,
+      "endMs": 27210
+    },
+    {
+      "index": 4,
+      "sahneId": "gladan_klitik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Açım (kadın) ve çorba lezzetli hangisi doğru? Sam gladna i supa je ukusan mı, yoksa Gladna sam i supa je ukusna mı? Düşün!",
+      "startMs": 27430,
+      "endMs": 41730
+    },
+    {
+      "index": 5,
+      "sahneId": "gladan_klitik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Gladna sam i supa je ukusna! Klitik sam başta durmaz, supa dişil olduğu için ukusna alır!",
+      "startMs": 43280,
+      "endMs": 52930
+    },
+    {
+      "index": 6,
+      "sahneId": "begeni_ozet",
+      "lang": "tr",
+      "text": "Özetle: erkek gladan/žedan, kadın gladna/žedna; yemek ukusan/ukusna/ukusno; klitik sam ve je daima ikinci konumdadır!",
+      "startMs": 53290,
+      "endMs": 67370
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Açlık, Susuzluk & Beğeni Sıfat Uyumu Denetleyicisi",
+    "aciklama": "Konuşmacı cinsiyetini veya yiyeceği seç; sıfat ekini ve klitik yerini gör.",
+    "gruplar": [
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "erkek",
+            "etiket": "Erkek (ben)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "Kadın (ben)"
+          },
+          {
+            "id": "biz",
+            "etiket": "Biz (çoğul)"
+          },
+          {
+            "id": "yemek",
+            "etiket": "Yemek Beğenisi"
+          }
+        ]
+      },
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "ac_eril",
+            "etiket": "Aç / Eril Yemek"
+          },
+          {
+            "id": "su_disil",
+            "etiket": "Susamış / Dişil & Nötr"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "erkek|ac_eril": {
+        "sr": "Gladan sam. | Ja sam gladan.",
+        "cins": "eril",
+        "vurgu": "Gladan",
+        "tr": "Açım (erkek).",
+        "kural": "Erkek konuşmacı gladan; kısa sam 2. sıradadır."
+      },
+      "erkek|su_disil": {
+        "sr": "Žedan sam. | Ja sam žedan.",
+        "cins": "eril",
+        "vurgu": "Žedan",
+        "tr": "Susadım (erkek).",
+        "kural": "Erkek konuşmacı žedan (✗ Sam žedan değil!)."
+      },
+      "kadin|ac_eril": {
+        "sr": "Gladna sam. | Ja sam gladna.",
+        "cins": "disil",
+        "vurgu": "Gladna",
+        "tr": "Açım (kadın).",
+        "kural": "Kadın konuşmacı -na alır → Gladna sam."
+      },
+      "kadin|su_disil": {
+        "sr": "Žedna sam. | Ja sam žedna.",
+        "cins": "disil",
+        "vurgu": "Žedna",
+        "tr": "Susadım (kadın).",
+        "kural": "Kadın konuşmacı → Žedna sam."
+      },
+      "biz|ac_eril": {
+        "sr": "Gladni smo. | Mi smo gladni.",
+        "cins": "eril",
+        "vurgu": "Gladni smo",
+        "tr": "Açız.",
+        "kural": "Çoğulda sıfat -i alır, klitik smo 2. konumdadır."
+      },
+      "biz|su_disil": {
+        "sr": "Žedni smo. | Mi smo žedni.",
+        "cins": "eril",
+        "vurgu": "Žedni smo",
+        "tr": "Susadık.",
+        "kural": "Çoğulda žedni + smo 2. konumdadır."
+      },
+      "yemek|ac_eril": {
+        "sr": "Sendvič je veoma ukusan.",
+        "cins": "eril",
+        "vurgu": "ukusan",
+        "tr": "Sandviç çok lezzetli.",
+        "kural": "sendvič eril → ukusan."
+      },
+      "yemek|su_disil": {
+        "sr": "Supa je ukusna. · Meso je ukusno.",
+        "cins": "disil",
+        "vurgu": "ukusna",
+        "tr": "Çorba lezzetli. · Et lezzetli.",
+        "kural": "supa dişil → ukusna; meso nötr → ukusno; genel → Ukusno je!"
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu et çok lezzetli.",
+        "kelimeler": [
+          "Ovo",
+          "meso",
+          "je",
+          "veoma",
+          "ukusno."
+        ],
+        "alternatifler": [
+          "Ovo meso je vrlo ukusno.",
+          "Ovo meso je mnogo ukusno."
+        ],
+        "kural": "meso nötrdür → ovo + meso + je + ukusno."
+      },
+      {
+        "tr": "Açım (erkek) ve sandviç çok lezzetli.",
+        "kelimeler": [
+          "Gladan",
+          "sam",
+          "i",
+          "sendvič",
+          "je",
+          "ukusan."
+        ],
+        "alternatifler": [
+          "Ja sam gladan i sendvič je ukusan."
+        ],
+        "kural": "erkek → gladan; klitik sam 2. sırada; sendvič eril → ukusan."
+      }
+    ]
+  }
+}

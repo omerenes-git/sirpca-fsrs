@@ -1,0 +1,169 @@
+{
+  "id": "u06-alt-06-yedi-kritik-hata",
+  "unite": "unite-06",
+  "baslik": "Bölüm 2 — Türklerin En Sık Yaptığı 7 Hata",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 63114,
+  "durationInFrames": 1894,
+  "sahneler": [
+    {
+      "id": "yedi_hata_donusum",
+      "baslik": "1. İlk 5 Kritik Hata",
+      "altyaziBaslik": "Sam→Student sam · ne imam→nemam · godine→godina · tuširamo se→se tuširamo · nikad ne",
+      "ornekSr": "Student sam, nemam brata i nikad ne kasnim.",
+      "startMs": 220,
+      "endMs": 22210,
+      "startFrame": 7,
+      "endFrame": 666,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "yedi_hata_donusum",
+          "lang": "tr",
+          "text": "Yedi Türk hatasını temizliyoruz! Bir: sam başta olmaz, Student sam! İki: tek kelime Nemam brata!",
+          "startMs": 220,
+          "endMs": 11120,
+          "startFrame": 7,
+          "endFrame": 334
+        },
+        {
+          "index": 2,
+          "sahneId": "yedi_hata_donusum",
+          "lang": "tr",
+          "text": "Üç: yirmi sekizde godina! Dört: Mi se tuširamo! Beş: çift olumsuz şart, Nikad ne pijem kafu!",
+          "startMs": 11360,
+          "endMs": 21850,
+          "startFrame": 341,
+          "endFrame": 656
+        }
+      ]
+    },
+    {
+      "id": "kritik_hata_tahmin",
+      "baslik": "2. Son 2 Kritik Hata",
+      "altyaziBaslik": "na poslu ve Sve je dobro (Aktif Tahmin)",
+      "ornekSr": "Student sam i sve je dobro.",
+      "startMs": 22210,
+      "endMs": 51960,
+      "startFrame": 666,
+      "endFrame": 1559,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "kritik_hata_tahmin",
+          "lang": "tr",
+          "text": "Altıncı hata u poslu yerine na poslu; yedinci hata ise sve kelimesinin cinsiyetidir!",
+          "startMs": 22210,
+          "endMs": 29950,
+          "startFrame": 666,
+          "endFrame": 898
+        },
+        {
+          "index": 4,
+          "sahneId": "kritik_hata_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Öğrenciyim ve her şey iyi hangisi doğru? Sam student i sve je dobre mi, yoksa Student sam i sve je dobro mı? Düşün!",
+          "startMs": 30170,
+          "endMs": 41050,
+          "startFrame": 905,
+          "endFrame": 1232
+        },
+        {
+          "index": 5,
+          "sahneId": "kritik_hata_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Student sam i sve je dobro! Sam başa gelmez, sve ise nötr tekil olduğu için dobro alır!",
+          "startMs": 42600,
+          "endMs": 51600,
+          "startFrame": 1278,
+          "endFrame": 1548
+        }
+      ]
+    },
+    {
+      "id": "yedi_kural_ozet",
+      "baslik": "3. 7 Altın Kural",
+      "altyaziBaslik": "7 Hataya Karşı Refleks Kontrol Listesi",
+      "ornekSr": "Na poslu sam i sve je dobro.",
+      "startMs": 51960,
+      "endMs": 63114,
+      "startFrame": 1559,
+      "endFrame": 1894,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "yedi_kural_ozet",
+          "lang": "tr",
+          "text": "Yedi refleks: klitik ikinci sırada, nemam bitişik, beş artı godina, na poslu ve Sve je dobro!",
+          "startMs": 51960,
+          "endMs": 62714,
+          "startFrame": 1559,
+          "endFrame": 1881
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "yedi_hata_donusum",
+      "lang": "tr",
+      "text": "Yedi Türk hatasını temizliyoruz! Bir: sam başta olmaz, Student sam! İki: tek kelime Nemam brata!",
+      "startMs": 220,
+      "endMs": 11120,
+      "startFrame": 7,
+      "endFrame": 334
+    },
+    {
+      "index": 2,
+      "sahneId": "yedi_hata_donusum",
+      "lang": "tr",
+      "text": "Üç: yirmi sekizde godina! Dört: Mi se tuširamo! Beş: çift olumsuz şart, Nikad ne pijem kafu!",
+      "startMs": 11360,
+      "endMs": 21850,
+      "startFrame": 341,
+      "endFrame": 656
+    },
+    {
+      "index": 3,
+      "sahneId": "kritik_hata_tahmin",
+      "lang": "tr",
+      "text": "Altıncı hata u poslu yerine na poslu; yedinci hata ise sve kelimesinin cinsiyetidir!",
+      "startMs": 22210,
+      "endMs": 29950,
+      "startFrame": 666,
+      "endFrame": 898
+    },
+    {
+      "index": 4,
+      "sahneId": "kritik_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Öğrenciyim ve her şey iyi hangisi doğru? Sam student i sve je dobre mi, yoksa Student sam i sve je dobro mı? Düşün!",
+      "startMs": 30170,
+      "endMs": 41050,
+      "startFrame": 905,
+      "endFrame": 1232
+    },
+    {
+      "index": 5,
+      "sahneId": "kritik_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Student sam i sve je dobro! Sam başa gelmez, sve ise nötr tekil olduğu için dobro alır!",
+      "startMs": 42600,
+      "endMs": 51600,
+      "startFrame": 1278,
+      "endFrame": 1548
+    },
+    {
+      "index": 6,
+      "sahneId": "yedi_kural_ozet",
+      "lang": "tr",
+      "text": "Yedi refleks: klitik ikinci sırada, nemam bitişik, beş artı godina, na poslu ve Sve je dobro!",
+      "startMs": 51960,
+      "endMs": 62714,
+      "startFrame": 1559,
+      "endFrame": 1881
+    }
+  ]
+}

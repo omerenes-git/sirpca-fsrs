@@ -1,0 +1,392 @@
+{
+  "surum": 3,
+  "id": "u05-alt-01-ev-odalar-vrata",
+  "unite": "unite-05",
+  "sahneler": [
+    {
+      "id": "ev_donusum",
+      "baslik": "1. Odalar & Kökler",
+      "altyaziBaslik": "stan / kuća / kupatilo / sto → stol- / stolica",
+      "ornekSr": "U stanu su sto i dve stolice.",
+      "startMs": 220,
+      "endMs": 23390,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Ev, Odalar & İki Önemli Kök Değişimi",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Ev vs Daire · Banyo = kupatilo",
+            "aciklama": "Müstakil ev kuća (d.), daire stan (e.), banyo ise kupatilo (n.) — asla banja değil!",
+            "parcalar": [
+              {
+                "id": "ev",
+                "metin": "stan · kuća",
+                "alt": "daire (e.) / ev (d.)",
+                "rol": "acc"
+              },
+              {
+                "id": "oda",
+                "metin": "dnevna soba",
+                "alt": "oturma odası",
+                "rol": "notr"
+              },
+              {
+                "id": "banyo",
+                "metin": "kupatilo",
+                "alt": "banyo (✗ banja!)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 13190,
+            "etiket": "sto (masa) → kök stol- (dva stola · stolovi)",
+            "aciklama": "Sayı 100 olan sto ile karıştırma: masa sto ek aldığında stol- köküne döner.",
+            "parcalar": [
+              {
+                "id": "ev",
+                "metin": "jedan sto",
+                "alt": "yalın eril",
+                "rol": "acc"
+              },
+              {
+                "id": "oda",
+                "metin": "dva stola",
+                "alt": "2–4 → stola",
+                "rol": "warn"
+              },
+              {
+                "id": "banyo",
+                "metin": "stolovi · stolica",
+                "alt": "masalar / sandalye",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kupatilo_vrata_tahmin",
+      "baslik": "2. vrata Tuzağı",
+      "altyaziBaslik": "vrata Daima Çoğul Sayılır (Aktif Tahmin)",
+      "ornekSr": "Vrata su velika.",
+      "startMs": 23390,
+      "endMs": 49300,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Tekil Fiil ve Sıfat Kullanılmaz",
+            "rol": "bad",
+            "gosterMs": 23690,
+            "parcalar": [
+              {
+                "metin": "✗ Vrata ",
+                "rol": "bad"
+              },
+              {
+                "metin": "je velika",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ". (tek kapı olsa bile!)",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "✓ vrata = Daima Çoğul (plurale tantum)",
+            "rol": "ok",
+            "gosterMs": 26675,
+            "parcalar": [
+              {
+                "metin": "✓ Vrata ",
+                "rol": "ok"
+              },
+              {
+                "metin": "su velika",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ". · Vrata ",
+                "rol": "notr"
+              },
+              {
+                "metin": "su lepa.",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Kapı büyük' nasıl söylenir?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Vrata je velika."
+            },
+            {
+              "id": "dogru",
+              "metin": "Vrata su velika."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! vrata tek kapı için bile dilbilgisel olarak çoğuldur: Vrata su velika.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! vrata tekil je ile kullanılmaz → Vrata su velika.",
+          "kilitDurum": "Cevap: Vrata su velika.",
+          "kilitMesaj": "Doğru cevap: Vrata su velika. (vrata daima çoğul).",
+          "soruBasMs": 30180,
+          "geriSayimBasMs": 38730,
+          "geriSayimBitMs": 40280,
+          "cevapBasMs": 40280
+        }
+      }
+    },
+    {
+      "id": "oda_esya_ozet",
+      "baslik": "3. Eşya Sayısı & Özet",
+      "altyaziBaslik": "U sobi je / su ve Temel Oda Özeti",
+      "ornekSr": "U kuhinji su frižider i sto.",
+      "startMs": 49300,
+      "endMs": 63470,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Varlık: Tekil (je) vs Çoğul (su)",
+            "rol": "acc",
+            "gosterMs": 49650,
+            "parcalar": [
+              {
+                "metin": "U sobi ",
+                "rol": "notr"
+              },
+              {
+                "metin": "je",
+                "rol": "acc"
+              },
+              {
+                "metin": " sto. · U sobi ",
+                "rol": "notr"
+              },
+              {
+                "metin": "su dve stolice",
+                "rol": "ok"
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "3 Altın Kelime Notu",
+            "rol": "warn",
+            "gosterMs": 55083,
+            "parcalar": [
+              {
+                "metin": "kupatilo (banyo) · vrata (çoğul) · stol- (masa kökü)",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "EV, ODALAR & EŞYALAR ÖZETİ",
+        "ozetGosterMs": 59214,
+        "ozetParcalar": [
+          {
+            "metin": "stan (e.) · kuća (d.) · kupatilo (n.)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Vrata su velika",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dva stola",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "ev_donusum",
+      "lang": "tr",
+      "text": "Apartman dairesi stan, müstakil ev kuća, oturma odası dnevna soba, banyo ise asla banja değil kupatilo olur!",
+      "startMs": 220,
+      "endMs": 12950
+    },
+    {
+      "index": 2,
+      "sahneId": "ev_donusum",
+      "lang": "tr",
+      "text": "Masa olan sto kelimesi ek aldığında stol köküne döner: jedan sto, dva stola, u sobi je stolica!",
+      "startMs": 13190,
+      "endMs": 23030
+    },
+    {
+      "index": 3,
+      "sahneId": "kupatilo_vrata_tahmin",
+      "lang": "tr",
+      "text": "Türkçede tek bir kapıda tekil fiil kullanılır; Sırpçada vrata özel bir isimdir!",
+      "startMs": 23390,
+      "endMs": 29960
+    },
+    {
+      "index": 4,
+      "sahneId": "kupatilo_vrata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Kapı büyük hangisi doğru? Vrata je velika mı, yoksa Vrata su velika mı? Düşün!",
+      "startMs": 30180,
+      "endMs": 38730
+    },
+    {
+      "index": 5,
+      "sahneId": "kupatilo_vrata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Vrata su velika! Vrata tek kapıda bile çoğul sayılır ve su ile velika uyumu alır!",
+      "startMs": 40280,
+      "endMs": 48940
+    },
+    {
+      "index": 6,
+      "sahneId": "oda_esya_ozet",
+      "lang": "tr",
+      "text": "Tek eşyada je, iki dört ve çok eşyada su kullanılır: U sobi su dve stolice! Özetle kupatilo, vrata su velika, sto kökünden stol!",
+      "startMs": 49300,
+      "endMs": 63070
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Oda & Eşya Uyumu FLIP Laboratuvarı",
+    "aciklama": "Ögeyi seçerek vrata çoğulunun ve eşya sayısının fiil (je / su) ile sıfatı nasıl değiştirdiğini gör.",
+    "durumlar": [
+      {
+        "id": "vrata",
+        "etiket": "Kapı (vrata — çoğul!)",
+        "kural": "vrata tek kapı için bile nötr çoğul sayılır: su + velika.",
+        "parcalar": [
+          {
+            "id": "ozne",
+            "metin": "Vrata",
+            "alt": "Daima çoğul",
+            "rol": "warn"
+          },
+          {
+            "id": "fiil",
+            "metin": "su",
+            "alt": "3. çoğul",
+            "rol": "acc"
+          },
+          {
+            "id": "sifat",
+            "metin": "velika.",
+            "alt": "Nötr çoğul -a",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "tek_sto",
+        "etiket": "1 Masa (je + jedan sto)",
+        "kural": "Tek eşya söylerken fiil tekil je olur; sto ek almaz.",
+        "parcalar": [
+          {
+            "id": "yer",
+            "metin": "U sobi",
+            "alt": "Odada",
+            "rol": "notr"
+          },
+          {
+            "id": "fiil",
+            "metin": "je",
+            "alt": "3. tekil",
+            "rol": "acc"
+          },
+          {
+            "id": "ozne",
+            "metin": "jedan sto.",
+            "alt": "Eril tekil",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "iki_stolica",
+        "etiket": "2 Sandalye (su + dve stolice)",
+        "kural": "2–4 dişil nesnede fiil su ve stolica → dve stolice (-e).",
+        "parcalar": [
+          {
+            "id": "yer",
+            "metin": "U sobi",
+            "alt": "Odada",
+            "rol": "notr"
+          },
+          {
+            "id": "fiil",
+            "metin": "su",
+            "alt": "3. çoğul",
+            "rol": "warn"
+          },
+          {
+            "id": "ozne",
+            "metin": "dve stolice.",
+            "alt": "2–4 dişil -e",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Kapı büyük ve beyaz.",
+        "kelimeler": [
+          "Vrata",
+          "su",
+          "velika",
+          "i",
+          "bela."
+        ],
+        "alternatifler": [
+          "Vrata su bela i velika."
+        ],
+        "kural": "vrata daima çoğuldur: su + velika + bela."
+      },
+      {
+        "tr": "Dairemde iki oda ve bir banyo var.",
+        "kelimeler": [
+          "U",
+          "stanu",
+          "su",
+          "dve",
+          "sobe",
+          "i",
+          "kupatilo."
+        ],
+        "alternatifler": [
+          "Moj stan ima dve sobe i kupatilo."
+        ],
+        "kural": "banyo = kupatilo; 2 dişil → dve sobe."
+      }
+    ]
+  }
+}

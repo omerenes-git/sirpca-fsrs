@@ -1,0 +1,407 @@
+{
+  "surum": 3,
+  "id": "u04-alt-03-olumsuz-nikad-ne",
+  "unite": "unite-04",
+  "sahneler": [
+    {
+      "id": "nikad_araya",
+      "baslik": "1. Ayrı ne ve nikad",
+      "altyaziBaslik": "Normal Fiilde Ayrı ne · nikad İle Zorunlu Çift Olumsuz",
+      "ornekSr": "Nikad ne radim nedeljom.",
+      "startMs": 220,
+      "endMs": 27750,
+      "sablon": "araya_sikis",
+      "veri": {
+        "ustBaslik": "Çift Olumsuzluk: ",
+        "ustOnEk": "nikad + ne",
+        "ustGovde": " + Fiil",
+        "etiket": "Tek Başına nikad Yetmez!",
+        "onEk": {
+          "metin": "Nikad",
+          "alt": "Asla / hiç"
+        },
+        "ortaEk": {
+          "metin": "ne",
+          "alt": "Zorunlu ne!"
+        },
+        "govdeEk": {
+          "metin": "pijem kafu.",
+          "alt": "Çekimli fiil"
+        },
+        "ayrilmaMs": 12720,
+        "ornekGosterMs": 20348,
+        "sonuc": "Nikad ne pijem kafu.",
+        "ornekler": [
+          {
+            "bas": "Nikad ",
+            "orta": "ne",
+            "son": " radim nedeljom."
+          },
+          {
+            "bas": "Nikad ",
+            "orta": "ne",
+            "son": " kasnim."
+          }
+        ],
+        "cumleGosterMs": 26590,
+        "cumleParcalari": [
+          {
+            "metin": "Normal fiilde ayrı ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ne",
+            "rol": "warn"
+          },
+          {
+            "metin": " (Ne čitam.), yalnız biti/imati birleşir (nisam/nemam).",
+            "rol": "acc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cift_olumsuz_tahmin",
+      "baslik": "2. Çift Olumsuz Tuzağı",
+      "altyaziBaslik": "nikad + ne Zorunluluğu (Aktif Tahmin)",
+      "ornekSr": "Nikad ne gledam televiziju.",
+      "startMs": 27750,
+      "endMs": 56920,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Tek Olumsuzluk Tuzağı",
+            "rol": "bad",
+            "gosterMs": 28050,
+            "parcalar": [
+              {
+                "metin": "✗ Nikad ",
+                "rol": "bad"
+              },
+              {
+                "metin": "pijem",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " kafu. (Türkçe çeviri tuzağı!)",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Zorunlu nikad + ne",
+            "rol": "ok",
+            "gosterMs": 31355,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Nikad ne",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " pijem kafu.",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Asla kahve içmem' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Nikad pijem kafu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Nikad ne pijem kafu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! nikad sözcüğü her zaman fiilin önünde ne ile birlikte gelir: Nikad ne pijem kafu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Sırpçada tek başına nikad cümleyi olumsuz yapmaz → Nikad ne pijem kafu.",
+          "kilitDurum": "Cevap: Nikad ne pijem kafu.",
+          "kilitMesaj": "Doğru cevap: Nikad ne pijem kafu. (çift olumsuzluk şart).",
+          "soruBasMs": 35180,
+          "geriSayimBasMs": 45690,
+          "geriSayimBitMs": 47240,
+          "cevapBasMs": 47240
+        }
+      }
+    },
+    {
+      "id": "siklik_ozet",
+      "baslik": "3. Sıklık & Özet",
+      "altyaziBaslik": "Sıklık Zarfları Sırası ve Çift Olumsuzluk Özeti",
+      "ornekSr": "Obično radim, ali nikad ne kasnim.",
+      "startMs": 56920,
+      "endMs": 71240,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Olumlu Sıklık Zarfları",
+            "rol": "acc",
+            "gosterMs": 57270,
+            "parcalar": [
+              {
+                "metin": "uvek · često · obično · ponekad · retko",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "baslik": "Olumsuz Sıklık (nikad + ne)",
+            "rol": "warn",
+            "gosterMs": 62766,
+            "parcalar": [
+              {
+                "metin": "Nikad ne kasnim.",
+                "rol": "warn"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ne radim.",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "OLUMSUZLUK & SIKLIK ÖZETİ",
+        "ozetGosterMs": 66942,
+        "ozetParcalar": [
+          {
+            "metin": "normal fiil = ayrı ne",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "nikad + ne zorunlu",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "zarf fiil önünde",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "nikad_araya",
+      "lang": "tr",
+      "text": "Normal fiilleri olumsuz yaparken önüne ayrı ne konur: Ne radim, Ne čitam, Ne znam! Yalnız nisam ve nemam bitişiktir.",
+      "startMs": 220,
+      "endMs": 12480
+    },
+    {
+      "index": 2,
+      "sahneId": "nikad_araya",
+      "lang": "tr",
+      "text": "Sıklık zarfları uvek, često, obično, ponekad, retko fiil önüne gelir; nikad ise mutlaka ne ister: Nikad ne pijem kafu!",
+      "startMs": 12720,
+      "endMs": 27390
+    },
+    {
+      "index": 3,
+      "sahneId": "cift_olumsuz_tahmin",
+      "lang": "tr",
+      "text": "Türkçede tek olumsuzluk yeter, ama Sırpçada tek başına nikad cümleyi olumsuz yapmaz!",
+      "startMs": 27750,
+      "endMs": 34960
+    },
+    {
+      "index": 4,
+      "sahneId": "cift_olumsuz_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Asla kahve içmem hangisi doğru? Nikad pijem kafu mu, yoksa Nikad ne pijem kafu mu? Düşün!",
+      "startMs": 35180,
+      "endMs": 45690
+    },
+    {
+      "index": 5,
+      "sahneId": "cift_olumsuz_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Nikad ne pijem kafu! Nikad gördüğünde fiil mutlaka ne ile olumsuz olur!",
+      "startMs": 47240,
+      "endMs": 56560
+    },
+    {
+      "index": 6,
+      "sahneId": "siklik_ozet",
+      "lang": "tr",
+      "text": "Olumlu sıklıkta Obično čitam veya Često slušam muziku; olumsuzda Nikad ne kasnim! Özetle normal fiilde ne ayrı, nikad ile çift olumsuz şart!",
+      "startMs": 56920,
+      "endMs": 70840
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sıklık Zarfı & Olumsuzluk Laboratuvarı",
+    "aciklama": "Sıklık zarfı ile fiili seç; çift olumsuzluk kuralının ne zaman devreye girdiğini gör.",
+    "gruplar": [
+      {
+        "etiket": "Sıklık",
+        "secenekler": [
+          {
+            "id": "obicno",
+            "etiket": "obično (genellikle)"
+          },
+          {
+            "id": "cesto",
+            "etiket": "često (sık sık)"
+          },
+          {
+            "id": "retko",
+            "etiket": "retko (nadiren)"
+          },
+          {
+            "id": "nikad",
+            "etiket": "nikad (asla!)"
+          }
+        ]
+      },
+      {
+        "etiket": "Eylem",
+        "secenekler": [
+          {
+            "id": "kafu",
+            "etiket": "kahve içmek"
+          },
+          {
+            "id": "tv",
+            "etiket": "TV izlemek"
+          },
+          {
+            "id": "kasniti",
+            "etiket": "geç kalmak"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "obicno|kafu": {
+        "sr": "Obično pijem kafu.",
+        "vurgu": "Obično",
+        "tr": "Genellikle kahve içerim.",
+        "kural": "Olumlu sıklık zarfı doğrudan fiilin önüne gelir."
+      },
+      "obicno|tv": {
+        "sr": "Obično gledam televiziju.",
+        "vurgu": "gledam",
+        "tr": "Genellikle televizyon izlerim.",
+        "kural": "televizija dişil nesne → televiziju."
+      },
+      "obicno|kasniti": {
+        "sr": "Obično ne kasnim.",
+        "vurgu": "ne kasnim",
+        "tr": "Genellikle geç kalmam.",
+        "kural": "Normal fiili olumsuz yapmak için önüne ayrı ne gelir."
+      },
+      "cesto|kafu": {
+        "sr": "Često pijem kafu.",
+        "vurgu": "Često",
+        "tr": "Sık sık kahve içerim.",
+        "kural": "često + olumlu fiil (pijem)."
+      },
+      "cesto|tv": {
+        "sr": "Često gledam televiziju.",
+        "vurgu": "Često",
+        "tr": "Sık sık televizyon izlerim.",
+        "kural": "Sıklık zarfı fiilin önünde yer alır."
+      },
+      "cesto|kasniti": {
+        "sr": "Ne kasnim često.",
+        "vurgu": "Ne kasnim",
+        "tr": "Sık sık geç kalmam.",
+        "kural": "Olumsuz cümlede ne fiilin hemen önüne konur."
+      },
+      "retko|kafu": {
+        "sr": "Retko pijem kafu.",
+        "vurgu": "Retko",
+        "tr": "Nadiren kahve içerim.",
+        "kural": "retko olumlu fiil ile kullanılır (ne gelmez)."
+      },
+      "retko|tv": {
+        "sr": "Retko gledam televiziju.",
+        "vurgu": "Retko",
+        "tr": "Nadiren televizyon izlerim.",
+        "kural": "retko çift olumsuz gerektirmez."
+      },
+      "retko|kasniti": {
+        "sr": "Retko kasnim.",
+        "vurgu": "Retko",
+        "tr": "Nadiren geç kalırım.",
+        "kural": "retko = nadiren → tek başına olumlu çekim."
+      },
+      "nikad|kafu": {
+        "sr": "Nikad ne pijem kafu.",
+        "vurgu": "Nikad ne",
+        "tr": "Asla kahve içmem.",
+        "kural": "KRİTİK: nikad kullandığında fiil mutlaka ne alır (çift olumsuzluk)!"
+      },
+      "nikad|tv": {
+        "sr": "Nikad ne gledam televiziju.",
+        "vurgu": "Nikad ne",
+        "tr": "Asla televizyon izlemem.",
+        "kural": "✗ Nikad gledam YANLIŞ; ✓ Nikad ne gledam."
+      },
+      "nikad|kasniti": {
+        "sr": "Nikad ne kasnim.",
+        "vurgu": "Nikad ne",
+        "tr": "Asla geç kalmam.",
+        "kural": "nikad + ne + kasnim (çift olumsuzluk)."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Pazar günleri asla çalışmam.",
+        "kelimeler": [
+          "Nikad",
+          "ne",
+          "radim",
+          "nedeljom."
+        ],
+        "alternatifler": [
+          "Nedeljom nikad ne radim."
+        ],
+        "kural": "nikad + ne çift olumsuzluk zorunludur; pazarları = nedeljom."
+      },
+      {
+        "tr": "Sabah asla televizyon izlemez. (o)",
+        "kelimeler": [
+          "Ujutro",
+          "nikad",
+          "ne",
+          "gleda",
+          "televiziju."
+        ],
+        "alternatifler": [
+          "Nikad ne gleda televiziju ujutro."
+        ],
+        "kural": "3. tekil gleda; nikad + ne + gleda."
+      }
+    ]
+  }
+}

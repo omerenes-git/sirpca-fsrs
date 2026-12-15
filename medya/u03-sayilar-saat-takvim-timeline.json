@@ -1,0 +1,293 @@
+{
+  "id": "u03-sayilar-saat-takvim",
+  "unite": "unite-03",
+  "baslik": "Sayılar, Saat ve Takvim: 1 / 2–4 / 5+ Uyumu, Saatler ve Gün-Ay Kullanımı",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 129766,
+  "durationInFrames": 3893,
+  "sahneler": [
+    {
+      "id": "sayilar_sandvic",
+      "baslik": "1. Sayılar 0–1000",
+      "altyaziBaslik": "Temel Sayılar, -naest ve Onluk-Birlik Sırası",
+      "ornekSr": "dvadeset jedan · šesnaest · dvesta",
+      "startMs": 220,
+      "endMs": 28790,
+      "startFrame": 7,
+      "endFrame": 864,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "sayilar_sandvic",
+          "lang": "tr",
+          "text": "Sırpçada sıfırdan ona kadar nula, jedan, dva, tri, četiri, pet, šest, sedam, osam, devet, deset sayılır!",
+          "startMs": 220,
+          "endMs": 14230,
+          "startFrame": 7,
+          "endFrame": 427
+        },
+        {
+          "index": 2,
+          "sahneId": "sayilar_sandvic",
+          "lang": "tr",
+          "text": "On bir ile on dokuz arası naest ekiyle kurulur: jedanaest, dvanaest! On altıda t düşer: šesnaest, dvesta, trista, hiljada!",
+          "startMs": 14470,
+          "endMs": 28430,
+          "startFrame": 434,
+          "endFrame": 853
+        }
+      ]
+    },
+    {
+      "id": "uyum_donusum",
+      "baslik": "2. Sayı–İsim Uyumu",
+      "altyaziBaslik": "1 (Tekil) · 2–4 (-a/-e) · 5+ ve 11–14 (-a/-i)",
+      "ornekSr": "dve sestre · pet sati · dvanaest godina",
+      "startMs": 28790,
+      "endMs": 51860,
+      "startFrame": 864,
+      "endFrame": 1556,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "uyum_donusum",
+          "lang": "tr",
+          "text": "Sayıdan sonra isim üç gruba ayrılır: birde jedan brat, jedna sestra; ikiden dörde dva brata, dve sestre!",
+          "startMs": 28790,
+          "endMs": 40180,
+          "startFrame": 864,
+          "endFrame": 1205
+        },
+        {
+          "index": 4,
+          "sahneId": "uyum_donusum",
+          "lang": "tr",
+          "text": "Beş ve üzerinde ise Genitiv çoğul gelir: pet sati, pet sestara! Yaş söylerken imati kullanılır: Imam trideset godina!",
+          "startMs": 40420,
+          "endMs": 51500,
+          "startFrame": 1213,
+          "endFrame": 1545
+        }
+      ]
+    },
+    {
+      "id": "oniki_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "11–14 İstisnası ve Saat Uyumu (Aktif Tahmin)",
+      "ornekSr": "Sada je dvanaest sati.",
+      "startMs": 51860,
+      "endMs": 83906,
+      "startFrame": 1556,
+      "endFrame": 2517,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "oniki_tahmin",
+          "lang": "tr",
+          "text": "Dikkat et: on iki, on üç ve on dört sayıları iki ile dörde benzese de beş artı grubundadır!",
+          "startMs": 51860,
+          "endMs": 59440,
+          "startFrame": 1556,
+          "endFrame": 1783
+        },
+        {
+          "index": 6,
+          "sahneId": "oniki_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Şu an saat on iki hangisi doğru? Sada je dvanaest sata mı, yoksa Sada je dvanaest sati mi? Düşün!",
+          "startMs": 59660,
+          "endMs": 70740,
+          "startFrame": 1790,
+          "endFrame": 2122
+        },
+        {
+          "index": 7,
+          "sahneId": "oniki_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Sada je dvanaest sati! On birden on dörde kadar sati ve godina gelir; yirmi ikide ise dvadeset dva sata olur!",
+          "startMs": 72290,
+          "endMs": 83546,
+          "startFrame": 2169,
+          "endFrame": 2506
+        }
+      ]
+    },
+    {
+      "id": "saat_zaman",
+      "baslik": "4. Saat Sorma",
+      "altyaziBaslik": "Koliko je sati? vs U koliko sati? ve Buçuk (i po)",
+      "ornekSr": "Termin je u sedam i po.",
+      "startMs": 83906,
+      "endMs": 102346,
+      "startFrame": 2517,
+      "endFrame": 3070,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "saat_zaman",
+          "lang": "tr",
+          "text": "Şu an saat kaç sorusu Koliko je sati, randevu saat kaçta sorusu ise U koliko sati ile sorulur!",
+          "startMs": 83906,
+          "endMs": 92616,
+          "startFrame": 2517,
+          "endFrame": 2778
+        },
+        {
+          "index": 9,
+          "sahneId": "saat_zaman",
+          "lang": "tr",
+          "text": "Buçuk için i po kullanılır, pola değil: Sada je pet i po, Termin je u deset i petnaest!",
+          "startMs": 92856,
+          "endMs": 101986,
+          "startFrame": 2786,
+          "endFrame": 3060
+        }
+      ]
+    },
+    {
+      "id": "takvim_ozet",
+      "baslik": "5. Gün, Ay & Özet",
+      "altyaziBaslik": "u + Gün / Ay, Sıra Sayıları ve Altın Özet",
+      "ornekSr": "Vidimo se u sredu u maju.",
+      "startMs": 102346,
+      "endMs": 129766,
+      "startFrame": 3070,
+      "endFrame": 3893,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "takvim_ozet",
+          "lang": "tr",
+          "text": "Gün ve ay adları küçük harfle yazılır: u ponedeljak, dişil günde u sredu, u subotu; aylarda u januaru, u maju!",
+          "startMs": 102346,
+          "endMs": 113646,
+          "startFrame": 3070,
+          "endFrame": 3409
+        },
+        {
+          "index": 11,
+          "sahneId": "takvim_ozet",
+          "lang": "tr",
+          "text": "Özet: bir tekil, iki dört dva brata veya dve sestre, beş artı ve on bir on dört sati veya godina, buçuk i po!",
+          "startMs": 113886,
+          "endMs": 129366,
+          "startFrame": 3417,
+          "endFrame": 3881
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "sayilar_sandvic",
+      "lang": "tr",
+      "text": "Sırpçada sıfırdan ona kadar nula, jedan, dva, tri, četiri, pet, šest, sedam, osam, devet, deset sayılır!",
+      "startMs": 220,
+      "endMs": 14230,
+      "startFrame": 7,
+      "endFrame": 427
+    },
+    {
+      "index": 2,
+      "sahneId": "sayilar_sandvic",
+      "lang": "tr",
+      "text": "On bir ile on dokuz arası naest ekiyle kurulur: jedanaest, dvanaest! On altıda t düşer: šesnaest, dvesta, trista, hiljada!",
+      "startMs": 14470,
+      "endMs": 28430,
+      "startFrame": 434,
+      "endFrame": 853
+    },
+    {
+      "index": 3,
+      "sahneId": "uyum_donusum",
+      "lang": "tr",
+      "text": "Sayıdan sonra isim üç gruba ayrılır: birde jedan brat, jedna sestra; ikiden dörde dva brata, dve sestre!",
+      "startMs": 28790,
+      "endMs": 40180,
+      "startFrame": 864,
+      "endFrame": 1205
+    },
+    {
+      "index": 4,
+      "sahneId": "uyum_donusum",
+      "lang": "tr",
+      "text": "Beş ve üzerinde ise Genitiv çoğul gelir: pet sati, pet sestara! Yaş söylerken imati kullanılır: Imam trideset godina!",
+      "startMs": 40420,
+      "endMs": 51500,
+      "startFrame": 1213,
+      "endFrame": 1545
+    },
+    {
+      "index": 5,
+      "sahneId": "oniki_tahmin",
+      "lang": "tr",
+      "text": "Dikkat et: on iki, on üç ve on dört sayıları iki ile dörde benzese de beş artı grubundadır!",
+      "startMs": 51860,
+      "endMs": 59440,
+      "startFrame": 1556,
+      "endFrame": 1783
+    },
+    {
+      "index": 6,
+      "sahneId": "oniki_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Şu an saat on iki hangisi doğru? Sada je dvanaest sata mı, yoksa Sada je dvanaest sati mi? Düşün!",
+      "startMs": 59660,
+      "endMs": 70740,
+      "startFrame": 1790,
+      "endFrame": 2122
+    },
+    {
+      "index": 7,
+      "sahneId": "oniki_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Sada je dvanaest sati! On birden on dörde kadar sati ve godina gelir; yirmi ikide ise dvadeset dva sata olur!",
+      "startMs": 72290,
+      "endMs": 83546,
+      "startFrame": 2169,
+      "endFrame": 2506
+    },
+    {
+      "index": 8,
+      "sahneId": "saat_zaman",
+      "lang": "tr",
+      "text": "Şu an saat kaç sorusu Koliko je sati, randevu saat kaçta sorusu ise U koliko sati ile sorulur!",
+      "startMs": 83906,
+      "endMs": 92616,
+      "startFrame": 2517,
+      "endFrame": 2778
+    },
+    {
+      "index": 9,
+      "sahneId": "saat_zaman",
+      "lang": "tr",
+      "text": "Buçuk için i po kullanılır, pola değil: Sada je pet i po, Termin je u deset i petnaest!",
+      "startMs": 92856,
+      "endMs": 101986,
+      "startFrame": 2786,
+      "endFrame": 3060
+    },
+    {
+      "index": 10,
+      "sahneId": "takvim_ozet",
+      "lang": "tr",
+      "text": "Gün ve ay adları küçük harfle yazılır: u ponedeljak, dişil günde u sredu, u subotu; aylarda u januaru, u maju!",
+      "startMs": 102346,
+      "endMs": 113646,
+      "startFrame": 3070,
+      "endFrame": 3409
+    },
+    {
+      "index": 11,
+      "sahneId": "takvim_ozet",
+      "lang": "tr",
+      "text": "Özet: bir tekil, iki dört dva brata veya dve sestre, beş artı ve on bir on dört sati veya godina, buçuk i po!",
+      "startMs": 113886,
+      "endMs": 129366,
+      "startFrame": 3417,
+      "endFrame": 3881
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "u07-alt-05-aclik-susuzluk-begeni",
+  "unite": "unite-07",
+  "baslik": "Açlık, Susuzluk ve Beğeni Sıfatları (gladan/gladna, žedan/žedna, ukusan)",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 67770,
+  "durationInFrames": 2034,
+  "sahneler": [
+    {
+      "id": "aclik_donusum",
+      "baslik": "1. Cinsiyet Uyumu",
+      "altyaziBaslik": "gladan/gladna · žedan/žedna · gladni · ukusan/ukusna/ukusno",
+      "ornekSr": "Gladan sam. · Gladna sam. · Gladni smo.",
+      "startMs": 220,
+      "endMs": 22300,
+      "startFrame": 7,
+      "endFrame": 669,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "aclik_donusum",
+          "lang": "tr",
+          "text": "Aç ve susamış konuşana uyar: erkek Gladan sam ve Žedan sam, kadın Gladna sam ve Žedna sam, çoğulda Gladni smo!",
+          "startMs": 220,
+          "endMs": 12950,
+          "startFrame": 7,
+          "endFrame": 388
+        },
+        {
+          "index": 2,
+          "sahneId": "aclik_donusum",
+          "lang": "tr",
+          "text": "Yemek değerlendirmesi isme uyar: Sendvič je ukusan, Supa je ukusna, Meso je ukusno, Ukusno je!",
+          "startMs": 13190,
+          "endMs": 21940,
+          "startFrame": 396,
+          "endFrame": 658
+        }
+      ]
+    },
+    {
+      "id": "gladan_klitik_tahmin",
+      "baslik": "2. Klitik & Sıfat Tuzağı",
+      "altyaziBaslik": "sam 2. Konumda + supa Dişil → ukusna (Aktif Tahmin)",
+      "ornekSr": "Gladna sam i supa je ukusna.",
+      "startMs": 22300,
+      "endMs": 53290,
+      "startFrame": 669,
+      "endFrame": 1599,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "gladan_klitik_tahmin",
+          "lang": "tr",
+          "text": "Hem klitik sam sırasını hem de dişil çorba uyumunu kontrol edelim!",
+          "startMs": 22300,
+          "endMs": 27210,
+          "startFrame": 669,
+          "endFrame": 816
+        },
+        {
+          "index": 4,
+          "sahneId": "gladan_klitik_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Açım (kadın) ve çorba lezzetli hangisi doğru? Sam gladna i supa je ukusan mı, yoksa Gladna sam i supa je ukusna mı? Düşün!",
+          "startMs": 27430,
+          "endMs": 41730,
+          "startFrame": 823,
+          "endFrame": 1252
+        },
+        {
+          "index": 5,
+          "sahneId": "gladan_klitik_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Gladna sam i supa je ukusna! Klitik sam başta durmaz, supa dişil olduğu için ukusna alır!",
+          "startMs": 43280,
+          "endMs": 52930,
+          "startFrame": 1298,
+          "endFrame": 1588
+        }
+      ]
+    },
+    {
+      "id": "begeni_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Öznel Cinsiyet + Yemek Cinsiyeti + 2. Konum",
+      "ornekSr": "Žedan sam, ovaj sok je ukusan.",
+      "startMs": 53290,
+      "endMs": 67770,
+      "startFrame": 1599,
+      "endFrame": 2034,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "begeni_ozet",
+          "lang": "tr",
+          "text": "Özetle: erkek gladan/žedan, kadın gladna/žedna; yemek ukusan/ukusna/ukusno; klitik sam ve je daima ikinci konumdadır!",
+          "startMs": 53290,
+          "endMs": 67370,
+          "startFrame": 1599,
+          "endFrame": 2021
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "aclik_donusum",
+      "lang": "tr",
+      "text": "Aç ve susamış konuşana uyar: erkek Gladan sam ve Žedan sam, kadın Gladna sam ve Žedna sam, çoğulda Gladni smo!",
+      "startMs": 220,
+      "endMs": 12950,
+      "startFrame": 7,
+      "endFrame": 388
+    },
+    {
+      "index": 2,
+      "sahneId": "aclik_donusum",
+      "lang": "tr",
+      "text": "Yemek değerlendirmesi isme uyar: Sendvič je ukusan, Supa je ukusna, Meso je ukusno, Ukusno je!",
+      "startMs": 13190,
+      "endMs": 21940,
+      "startFrame": 396,
+      "endFrame": 658
+    },
+    {
+      "index": 3,
+      "sahneId": "gladan_klitik_tahmin",
+      "lang": "tr",
+      "text": "Hem klitik sam sırasını hem de dişil çorba uyumunu kontrol edelim!",
+      "startMs": 22300,
+      "endMs": 27210,
+      "startFrame": 669,
+      "endFrame": 816
+    },
+    {
+      "index": 4,
+      "sahneId": "gladan_klitik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Açım (kadın) ve çorba lezzetli hangisi doğru? Sam gladna i supa je ukusan mı, yoksa Gladna sam i supa je ukusna mı? Düşün!",
+      "startMs": 27430,
+      "endMs": 41730,
+      "startFrame": 823,
+      "endFrame": 1252
+    },
+    {
+      "index": 5,
+      "sahneId": "gladan_klitik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Gladna sam i supa je ukusna! Klitik sam başta durmaz, supa dişil olduğu için ukusna alır!",
+      "startMs": 43280,
+      "endMs": 52930,
+      "startFrame": 1298,
+      "endFrame": 1588
+    },
+    {
+      "index": 6,
+      "sahneId": "begeni_ozet",
+      "lang": "tr",
+      "text": "Özetle: erkek gladan/žedan, kadın gladna/žedna; yemek ukusan/ukusna/ukusno; klitik sam ve je daima ikinci konumdadır!",
+      "startMs": 53290,
+      "endMs": 67370,
+      "startFrame": 1599,
+      "endFrame": 2021
+    }
+  ]
+}

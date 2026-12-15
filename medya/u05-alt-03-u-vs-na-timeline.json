@@ -1,0 +1,169 @@
+{
+  "id": "u05-alt-03-u-vs-na",
+  "unite": "unite-05",
+  "baslik": "Edat Seçimi: u (İçinde) mu, na (Üzerinde / Kat / Etkinlik) mı?",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 71890,
+  "durationInFrames": 2157,
+  "sahneler": [
+    {
+      "id": "u_na_kopru",
+      "baslik": "1. u vs na Mantığı",
+      "altyaziBaslik": "Kapalı Mekân / Şehir (u) vs Yüzey / Kat / Etkinlik (na)",
+      "ornekSr": "u kući / u parku vs na stolu / na balkonu",
+      "startMs": 220,
+      "endMs": 25810,
+      "startFrame": 7,
+      "endFrame": 774,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u_na_kopru",
+          "lang": "tr",
+          "text": "Kapalı alan, oda, bina, şehir ve park için u seçilir: u kući, u sobi, u zgradi, u Beogradu, u parku!",
+          "startMs": 220,
+          "endMs": 12620,
+          "startFrame": 7,
+          "endFrame": 379
+        },
+        {
+          "index": 2,
+          "sahneId": "u_na_kopru",
+          "lang": "tr",
+          "text": "Yüzey, duvar, zemin, balkon ve kat için ise na seçilir: na stolu, na polici, na balkonu, na prvom spratu!",
+          "startMs": 12860,
+          "endMs": 25450,
+          "startFrame": 386,
+          "endFrame": 764
+        }
+      ]
+    },
+    {
+      "id": "posao_fakultet_tahmin",
+      "baslik": "2. İş & Fakülte Tuzağı",
+      "altyaziBaslik": "na poslu ve na fakultetu (Aktif Tahmin)",
+      "ornekSr": "Na fakultetu sam.",
+      "startMs": 25810,
+      "endMs": 56770,
+      "startFrame": 774,
+      "endFrame": 1703,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "posao_fakultet_tahmin",
+          "lang": "tr",
+          "text": "Bina görünse bile iş ve üniversite sözcükleri etkinlik alanı sayıldığı için u almaz!",
+          "startMs": 25810,
+          "endMs": 32330,
+          "startFrame": 774,
+          "endFrame": 970
+        },
+        {
+          "index": 4,
+          "sahneId": "posao_fakultet_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Üniversitedeyim hangisi doğru? Ja sam u fakultetu mu, yoksa Na fakultetu sam mı? Düşün!",
+          "startMs": 32550,
+          "endMs": 43340,
+          "startFrame": 976,
+          "endFrame": 1300
+        },
+        {
+          "index": 5,
+          "sahneId": "posao_fakultet_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Na fakultetu sam! Aynı şekilde işteyim de Na poslu sam olur; asla u poslu veya u fakultetu deme!",
+          "startMs": 44890,
+          "endMs": 56410,
+          "startFrame": 1347,
+          "endFrame": 1692
+        }
+      ]
+    },
+    {
+      "id": "u_na_ozet",
+      "baslik": "3. İstisnalar & Özet",
+      "altyaziBaslik": "u parku vs na balkonu ve u/na Özeti",
+      "ornekSr": "u parku · na balkonu · na poslu",
+      "startMs": 56770,
+      "endMs": 71890,
+      "startFrame": 1703,
+      "endFrame": 2157,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u_na_ozet",
+          "lang": "tr",
+          "text": "Parkta u parku, balkonda na balkonu; işte na poslu, fakültede na fakultetu! Özet: kapalı ve şehir u, yüzey ve etkinlik na!",
+          "startMs": 56770,
+          "endMs": 71490,
+          "startFrame": 1703,
+          "endFrame": 2145
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u_na_kopru",
+      "lang": "tr",
+      "text": "Kapalı alan, oda, bina, şehir ve park için u seçilir: u kući, u sobi, u zgradi, u Beogradu, u parku!",
+      "startMs": 220,
+      "endMs": 12620,
+      "startFrame": 7,
+      "endFrame": 379
+    },
+    {
+      "index": 2,
+      "sahneId": "u_na_kopru",
+      "lang": "tr",
+      "text": "Yüzey, duvar, zemin, balkon ve kat için ise na seçilir: na stolu, na polici, na balkonu, na prvom spratu!",
+      "startMs": 12860,
+      "endMs": 25450,
+      "startFrame": 386,
+      "endFrame": 764
+    },
+    {
+      "index": 3,
+      "sahneId": "posao_fakultet_tahmin",
+      "lang": "tr",
+      "text": "Bina görünse bile iş ve üniversite sözcükleri etkinlik alanı sayıldığı için u almaz!",
+      "startMs": 25810,
+      "endMs": 32330,
+      "startFrame": 774,
+      "endFrame": 970
+    },
+    {
+      "index": 4,
+      "sahneId": "posao_fakultet_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Üniversitedeyim hangisi doğru? Ja sam u fakultetu mu, yoksa Na fakultetu sam mı? Düşün!",
+      "startMs": 32550,
+      "endMs": 43340,
+      "startFrame": 976,
+      "endFrame": 1300
+    },
+    {
+      "index": 5,
+      "sahneId": "posao_fakultet_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Na fakultetu sam! Aynı şekilde işteyim de Na poslu sam olur; asla u poslu veya u fakultetu deme!",
+      "startMs": 44890,
+      "endMs": 56410,
+      "startFrame": 1347,
+      "endFrame": 1692
+    },
+    {
+      "index": 6,
+      "sahneId": "u_na_ozet",
+      "lang": "tr",
+      "text": "Parkta u parku, balkonda na balkonu; işte na poslu, fakültede na fakultetu! Özet: kapalı ve şehir u, yüzey ve etkinlik na!",
+      "startMs": 56770,
+      "endMs": 71490,
+      "startFrame": 1703,
+      "endFrame": 2145
+    }
+  ]
+}

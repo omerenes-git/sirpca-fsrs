@@ -1,0 +1,401 @@
+{
+  "surum": 3,
+  "id": "u07-alt-01-akuzativ-nesne",
+  "unite": "unite-07",
+  "sahneler": [
+    {
+      "id": "akuzativ_sandvic",
+      "baslik": "1. Nesne Ekleri",
+      "altyaziBaslik": "Dişil -a → -u · Cansız Eril & Nötr Ø · Sayı Uyumu jednu",
+      "ornekSr": "Jedem jabuku, pijem čaj i mleko.",
+      "startMs": 220,
+      "endMs": 23750,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Doğrudan Nesne Hâli (Akuzativ): Yiyecek & İçecek",
+        "etiket": "Dişil -u · Cansız Ø",
+        "parcalar": [
+          {
+            "metin": "Dişil (-a → -u)",
+            "alt": "voda → vodu · kafa → kafu",
+            "rol": "bad",
+            "gosterMs": 570
+          },
+          {
+            "metin": "Eril Cansız (Ø)",
+            "alt": "hleb · sir · čaj · sok",
+            "rol": "acc",
+            "gosterMs": 11870
+          },
+          {
+            "metin": "Nötr (-o/-e: Ø)",
+            "alt": "mleko · meso · jaje",
+            "rol": "ok",
+            "gosterMs": 17400
+          }
+        ],
+        "sonuc": {
+          "metin": "Jedem jabuku i sir.",
+          "alt": "Dişil -u + cansız eril Ø",
+          "gosterMs": 20164
+        },
+        "ornekler": [
+          {
+            "on": "sayı → ",
+            "vurgulu": "jednu vodu",
+            "gosterMs": 21662
+          },
+          {
+            "on": "eril → ",
+            "vurgulu": "jedan čaj",
+            "gosterMs": 22584
+          }
+        ],
+        "istisna": {
+          "kural": "Canlı vs Cansız: ",
+          "aciklama": "canlı brata, yiyecek/içecek ",
+          "ornekler": "hleb · čaj · sendvič (Ø)",
+          "gosterMs": 22590
+        }
+      }
+    },
+    {
+      "id": "corba_cay_tahmin",
+      "baslik": "2. Çorba & Çay Tuzağı",
+      "altyaziBaslik": "Jedem supu + Değişmeyen čaj (Aktif Tahmin)",
+      "ornekSr": "Jedem supu i pijem čaj.",
+      "startMs": 23750,
+      "endMs": 53330,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Çifte Hata: Çorba + Eril Cansız",
+            "rol": "bad",
+            "gosterMs": 24050,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Pijem supu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "čaja",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Çorba Yenir (jesti) · čaj Değişmez",
+            "rol": "ok",
+            "gosterMs": 27475,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Jedem supu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " i pijem ",
+                "rol": "notr"
+              },
+              {
+                "metin": "čaj.",
+                "rol": "warn",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Çorba içiyorum ve çay içiyorum' Sırpçada nasıl?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Pijem supu i čaja."
+            },
+            {
+              "id": "dogru",
+              "metin": "Jedem supu i pijem čaj."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Sırpçada çorba jesti ile yenir (Jedem supu); čaj ise cansız eril olduğu için Akuzativ'de değişmez.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Çorbada piti kullanılmaz ve čaj -a eki almaz → Jedem supu i pijem čaj.",
+          "kilitDurum": "Cevap: Jedem supu i pijem čaj.",
+          "kilitMesaj": "Doğru cevap: Jedem supu i pijem čaj.",
+          "soruBasMs": 31420,
+          "geriSayimBasMs": 41940,
+          "geriSayimBitMs": 43490,
+          "cevapBasMs": 43490
+        }
+      }
+    },
+    {
+      "id": "akuzativ_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Canlı vs Cansız Eril ve Akuzativ Özet",
+      "ornekSr": "Jedem ribu i salatu.",
+      "startMs": 53330,
+      "endMs": 66240,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "4 Cinsin Tekil Nesne Biçimi",
+            "rol": "acc",
+            "gosterMs": 53680,
+            "parcalar": [
+              {
+                "metin": "bananu / ribu (-u)",
+                "cins": "disil"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "hleb / sir / mleko (Ø)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "baslik": "Canlı Eril (İnsan / Hayvan)",
+            "rol": "warn",
+            "gosterMs": 58584,
+            "parcalar": [
+              {
+                "metin": "Vidim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "brata / prijatelja",
+                "rol": "warn"
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "AKUZATİV NESNE ÖZETİ",
+        "ozetGosterMs": 62337,
+        "ozetParcalar": [
+          {
+            "metin": "dişil -a → -u",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "cansız eril & nötr değişmez",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Jedem supu",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "akuzativ_sandvic",
+      "lang": "tr",
+      "text": "Doğrudan nesnede dişil isim u alır: jabuka olur jabuku, voda olur vodu, kafa olur kafu!",
+      "startMs": 220,
+      "endMs": 11630
+    },
+    {
+      "index": 2,
+      "sahneId": "akuzativ_sandvic",
+      "lang": "tr",
+      "text": "Cansız eril hleb, čaj, sir ve nötr mleko, meso değişmez; dişil bir sayısı jednu olur: jednu vodu!",
+      "startMs": 11870,
+      "endMs": 23390
+    },
+    {
+      "index": 3,
+      "sahneId": "corba_cay_tahmin",
+      "lang": "tr",
+      "text": "Sırpçada çorba içilmez yenir; çay ise cansız eril olduğu için Akuzativde ek almaz!",
+      "startMs": 23750,
+      "endMs": 31200
+    },
+    {
+      "index": 4,
+      "sahneId": "corba_cay_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Çorba ve çay hangisi doğru? Pijem supu i čaja mı, yoksa Jedem supu i pijem čaj mi? Düşün!",
+      "startMs": 31420,
+      "endMs": 41940
+    },
+    {
+      "index": 5,
+      "sahneId": "corba_cay_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Jedem supu i pijem čaj! supa dişil olduğu için supu, čaj ise cansız eril kalır!",
+      "startMs": 43490,
+      "endMs": 52970
+    },
+    {
+      "index": 6,
+      "sahneId": "akuzativ_ozet",
+      "lang": "tr",
+      "text": "Canlı eril brata a alır ama yiyecek sendvič, čaj değişmez! Özetle dişil u olur, supu yenir, cansız eril ve nötr kalır!",
+      "startMs": 53330,
+      "endMs": 65840
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Akuzativ Nesne Dönüştürücüsü",
+    "aciklama": "Cinsiyeti ve yiyeceği/kişiyi seç; doğrudan nesne biçiminin değişip değişmediğini gör.",
+    "gruplar": [
+      {
+        "etiket": "Tür",
+        "secenekler": [
+          {
+            "id": "disil",
+            "etiket": "Dişil (-a → -u)"
+          },
+          {
+            "id": "eril_c",
+            "etiket": "Eril Cansız (Ø)"
+          },
+          {
+            "id": "notr",
+            "etiket": "Nötr (-o/-e: Ø)"
+          },
+          {
+            "id": "canli",
+            "etiket": "Eril Canlı (-a)"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "a",
+            "etiket": "Örnek 1"
+          },
+          {
+            "id": "b",
+            "etiket": "Örnek 2"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "disil|a": {
+        "sr": "Jedem jabuku i bananu.",
+        "cins": "disil",
+        "vurgu": "jabuku",
+        "tr": "Elma ve muz yiyorum.",
+        "kural": "Dişil -a tekil nesnede daima -u alır."
+      },
+      "disil|b": {
+        "sr": "Jedem supu i pijem kafu.",
+        "cins": "disil",
+        "vurgu": "Jedem supu",
+        "tr": "Çorba yiyorum ve kahve içiyorum.",
+        "kural": "Çorba jesti fiiliyle yenir; supa → supu, kafa → kafu."
+      },
+      "eril_c|a": {
+        "sr": "Jedem hleb i sir.",
+        "cins": "eril",
+        "vurgu": "hleb",
+        "tr": "Ekmek ve peynir yiyorum.",
+        "kural": "Cansız eril isim Akuzativ'de ek almaz (✗ hleba/sira değil)."
+      },
+      "eril_c|b": {
+        "sr": "Ona pije čaj i sok.",
+        "cins": "eril",
+        "vurgu": "čaj",
+        "tr": "O çay ve meyve suyu içiyor.",
+        "kural": "čaj ve sok cansız eril olduğu için yalın kalır."
+      },
+      "notr|a": {
+        "sr": "Ujutro pijem mleko.",
+        "cins": "notr",
+        "vurgu": "mleko",
+        "tr": "Sabah süt içiyorum.",
+        "kural": "Nötr isim (-o/-e) Akuzativ'de değişmez."
+      },
+      "notr|b": {
+        "sr": "Volim meso i voće.",
+        "cins": "notr",
+        "vurgu": "meso",
+        "tr": "Et ve meyve seviyorum.",
+        "kural": "meso ve voće nötrdür → Akuzativde aynı kalır."
+      },
+      "canli|a": {
+        "sr": "Vidim brata u parku.",
+        "cins": "eril",
+        "vurgu": "brata",
+        "tr": "Parkta erkek kardeşimi görüyorum.",
+        "kural": "Canlı eril isim Akuzativ'de -a alır → brata."
+      },
+      "canli|b": {
+        "sr": "Poznajem tvog prijatelja.",
+        "cins": "eril",
+        "vurgu": "prijatelja",
+        "tr": "Arkadaşını tanıyorum.",
+        "kural": "Canlı eril nesne -a alır; sıfatı da tvog olur."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Balık ve salata yiyorum.",
+        "kelimeler": [
+          "Jedem",
+          "ribu",
+          "i",
+          "salatu."
+        ],
+        "alternatifler": [
+          "Ja jedem ribu i salatu."
+        ],
+        "kural": "riba ve salata dişil isimlerdir → ribu, salatu (-u)."
+      },
+      {
+        "tr": "O (erkek) peynirli sandviç yiyor.",
+        "kelimeler": [
+          "On",
+          "jede",
+          "sendvič",
+          "sa",
+          "sirom."
+        ],
+        "kural": "sendvič cansız erildir, Akuzativde değişmez; sa + sirom."
+      }
+    ]
+  }
+}

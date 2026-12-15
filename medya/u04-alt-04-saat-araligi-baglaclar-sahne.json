@@ -1,0 +1,376 @@
+{
+  "surum": 3,
+  "id": "u04-alt-04-saat-araligi-baglaclar",
+  "unite": "unite-04",
+  "sahneler": [
+    {
+      "id": "yon_kopru",
+      "baslik": "1. Vakit, Aralık & Yön",
+      "altyaziBaslik": "od…do… · Idem na posao / u školu · svaki dan",
+      "ornekSr": "Radim od devet do pet.",
+      "startMs": 220,
+      "endMs": 20350,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Saat Aralığı (od…do…), Vakitler ve Yön Kalıpları",
+        "etiket": "od 9 do 5 · svaki dan",
+        "trParca": "Günlük rutin akışı →",
+        "trFiil": "Vakit & Yön",
+        "slotlar": [
+          {
+            "metin": "ujutro · uveče",
+            "alt": "gün vakti + svaki dan",
+            "rol": "acc",
+            "gosterMs": 570,
+            "odakBitMs": 6590
+          },
+          {
+            "metin": "od devet do pet",
+            "alt": "9'dan 5'e kadar",
+            "rol": "warn",
+            "gosterMs": 7227,
+            "odakBitMs": 12960
+          },
+          {
+            "metin": "na posao / u školu",
+            "alt": "işe / okula",
+            "rol": "ok",
+            "gosterMs": 13200,
+            "odakBitMs": 16934
+          },
+          {
+            "metin": "na fakultet",
+            "alt": "üniversiteye",
+            "rol": "acc",
+            "gosterMs": 17274,
+            "odakBitMs": 19990
+          }
+        ],
+        "parantezBaslik": "İşe na, okula u, üniversiteye na!",
+        "parantezBasMs": 13600,
+        "parantezBitMs": 19990
+      }
+    },
+    {
+      "id": "kuci_tahmin",
+      "baslik": "2. Eve Dönüş Tuzağı",
+      "altyaziBaslik": "Vraćam se kući Kalıbı (Aktif Tahmin)",
+      "ornekSr": "Vraćam se kući u šest.",
+      "startMs": 20350,
+      "endMs": 47120,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Sabit Kalıbı Bozma",
+            "rol": "bad",
+            "gosterMs": 20650,
+            "parcalar": [
+              {
+                "metin": "✗ Vraćam se ",
+                "rol": "bad"
+              },
+              {
+                "metin": "kuće",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " (eve yönelmeyi kuće vermez)",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Sabit Yön Zarfı: kući",
+            "rol": "ok",
+            "gosterMs": 23025,
+            "parcalar": [
+              {
+                "metin": "✓ Vraćam ",
+                "rol": "ok"
+              },
+              {
+                "metin": "se",
+                "rol": "warn"
+              },
+              {
+                "metin": " ",
+                "rol": "notr"
+              },
+              {
+                "metin": "kući",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ". · Idem ",
+                "rol": "notr"
+              },
+              {
+                "metin": "kući",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Eve dönüyorum' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Vraćam se kuće."
+            },
+            {
+              "id": "dogru",
+              "metin": "Vraćam se kući."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 'Eve' yönelimi sabit kući sözcüğüyle verilir: Vraćam se kući (ve dolazim = düzenli gelmek).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! kući değişmez yön kalıbıdır → Vraćam se kući.",
+          "kilitDurum": "Cevap: Vraćam se kući.",
+          "kilitMesaj": "Doğru cevap: Vraćam se kući. ('evde' = kod kuće, 'eve' = kući).",
+          "soruBasMs": 25920,
+          "geriSayimBasMs": 35610,
+          "geriSayimBitMs": 37160,
+          "cevapBasMs": 37160
+        }
+      }
+    },
+    {
+      "id": "baglac_ozet",
+      "baslik": "3. Bağlaçlar & Özet",
+      "altyaziBaslik": "i · ali · ili · zato što ve Özet",
+      "ornekSr": "Učim srpski zato što živim u Beogradu.",
+      "startMs": 47120,
+      "endMs": 63640,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "4 Temel Bağlaç",
+            "rol": "acc",
+            "gosterMs": 47470,
+            "parcalar": [
+              {
+                "metin": "i (ve) · ali (ama) · ili (veya) · zato što (çünkü)",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "baslik": "Gün Vakitleri & vikendom",
+            "rol": "warn",
+            "gosterMs": 53890,
+            "parcalar": [
+              {
+                "metin": "ujutro · popodne · uveče · noću · svaki dan",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "ZAMAN ARALIĞI & BAĞLAÇ ÖZETİ",
+        "ozetGosterMs": 58726,
+        "ozetParcalar": [
+          {
+            "metin": "od … do …",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "na posao / u školu",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Vraćam se kući · zato što",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "yon_kopru",
+      "lang": "tr",
+      "text": "Saat aralığı od ve do ile kurulur: Radim od devet do pet! Her gün kalıbı svaki dan, hafta sonları ise vikendom!",
+      "startMs": 220,
+      "endMs": 12960
+    },
+    {
+      "index": 2,
+      "sahneId": "yon_kopru",
+      "lang": "tr",
+      "text": "Günlük yön kalıpları sabittir: Idem na posao, Idem u školu, Idem na fakultet!",
+      "startMs": 13200,
+      "endMs": 19990
+    },
+    {
+      "index": 3,
+      "sahneId": "kuci_tahmin",
+      "lang": "tr",
+      "text": "Eve dönüyorum derken sabit yön zarfına dikkat et, normal isim eki kullanma!",
+      "startMs": 20350,
+      "endMs": 25700
+    },
+    {
+      "index": 4,
+      "sahneId": "kuci_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Eve dönüyorum hangisi doğru? Vraćam se kuće mi, yoksa Vraćam se kući mi? Düşün!",
+      "startMs": 25920,
+      "endMs": 35610
+    },
+    {
+      "index": 5,
+      "sahneId": "kuci_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Vraćam se kući! Eve yönelmeyi her zaman kući karşılar; dolazim ise düzenli gelişi anlatır!",
+      "startMs": 37160,
+      "endMs": 46760
+    },
+    {
+      "index": 6,
+      "sahneId": "baglac_ozet",
+      "lang": "tr",
+      "text": "Cümleleri i, ali, ili ve zato što ile bağla: Čitam knjigu ili slušam muziku! Özet: od do, na posao, eve dönüş kući!",
+      "startMs": 47120,
+      "endMs": 63240
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Yön Kalıpları & Bağlaç Seçici Laboratuvarı",
+    "aciklama": "Hedef veya zamanı seç; Sırpçada edat ve sabit yön zarflarının nasıl eşleştiğini gör.",
+    "gruplar": [
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "posao",
+            "etiket": "İşe gitmek"
+          },
+          {
+            "id": "skola",
+            "etiket": "Okula gitmek"
+          },
+          {
+            "id": "kuca",
+            "etiket": "Eve dönmek"
+          },
+          {
+            "id": "fakultet",
+            "etiket": "Üniversiteye"
+          }
+        ]
+      },
+      {
+        "etiket": "Bağlam",
+        "secenekler": [
+          {
+            "id": "rutin",
+            "etiket": "Düzenli Saat"
+          },
+          {
+            "id": "sebep",
+            "etiket": "Bağlaçlı Cümle"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "posao|rutin": {
+        "sr": "Idem na posao u osam.",
+        "vurgu": "na posao",
+        "tr": "Sekizde işe gidiyorum.",
+        "kural": "İşe gitmek için na + posao kullanılır."
+      },
+      "posao|sebep": {
+        "sr": "Idem na posao i radim od devet do pet.",
+        "vurgu": "od devet do pet",
+        "tr": "İşe gidiyorum ve 9'dan 5'e çalışıyorum.",
+        "kural": "Saat aralığı od … do … ile kurulur."
+      },
+      "skola|rutin": {
+        "sr": "Učenik ide u školu ujutro.",
+        "vurgu": "u školu",
+        "tr": "Öğrenci sabah okula gidiyor.",
+        "kural": "Okula gitmek → u + školu (dişil -a → -u)."
+      },
+      "skola|sebep": {
+        "sr": "Idem u školu zato što učim.",
+        "vurgu": "zato što",
+        "tr": "Öğrendiğim için okula gidiyorum.",
+        "kural": "Sebep bağlacı: zato što."
+      },
+      "kuca|rutin": {
+        "sr": "Vraćam se kući u šest.",
+        "vurgu": "kući",
+        "tr": "Altıda eve dönüyorum.",
+        "kural": "Eve yönelim daima kući olur (✗ kuće değil!)."
+      },
+      "kuca|sebep": {
+        "sr": "Vraćam se kući i odmaram se.",
+        "vurgu": "odmaram se",
+        "tr": "Eve dönüyorum ve dinleniyorum.",
+        "kural": "Bağlaç sonrası yeni cümlede se yine 2. konumda kalır."
+      },
+      "fakultet|rutin": {
+        "sr": "Svaki dan idem na fakultet.",
+        "vurgu": "na fakultet",
+        "tr": "Her gün üniversiteye gidiyorum.",
+        "kural": "Her gün = svaki dan; üniversiteye = na fakultet."
+      },
+      "fakultet|sebep": {
+        "sr": "Vikendom ne idem na fakultet.",
+        "vurgu": "Vikendom",
+        "tr": "Hafta sonları üniversiteye gitmiyorum.",
+        "kural": "Normal fiilde ne ayrı yazılır: ne idem."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Belgrad'da yaşadığım için Sırpça öğreniyorum.",
+        "kelimeler": [
+          "Učim",
+          "srpski",
+          "zato",
+          "što",
+          "živim",
+          "u",
+          "Beogradu."
+        ],
+        "kural": "zato što = çünkü; dil adı srpski küçük harf; u + Lokativ Beograd → Beogradu."
+      },
+      {
+        "tr": "Her gün sekizden dörde kadar çalışırım.",
+        "kelimeler": [
+          "Svaki",
+          "dan",
+          "radim",
+          "od",
+          "osam",
+          "do",
+          "četiri."
+        ],
+        "alternatifler": [
+          "Radim od osam do četiri svaki dan."
+        ],
+        "kural": "dan eril olduğu için svaki dan; aralık od … do …"
+      }
+    ]
+  }
+}

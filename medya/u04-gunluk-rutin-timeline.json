@@ -1,0 +1,293 @@
+{
+  "id": "u04-gunluk-rutin",
+  "unite": "unite-04",
+  "baslik": "Günlük Rutin, İş ve Okul: Prezent (-am/-im/-em), se Klitik Sırası ve Çift Olumsuzluk",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 118860,
+  "durationInFrames": 3566,
+  "sahneler": [
+    {
+      "id": "prezent_tablo",
+      "baslik": "1. Prezent 3 Grup",
+      "altyaziBaslik": "-am (-aju), -im (-e) ve -em (-u) Fiil Çekimleri",
+      "ornekSr": "čitam / čitaju · radim / rade · pišem / pišu",
+      "startMs": 220,
+      "endMs": 21580,
+      "startFrame": 7,
+      "endFrame": 647,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "prezent_tablo",
+          "lang": "tr",
+          "text": "Sırpçada mastar çekimsiz kalmaz! Şimdiki zamanda üç grup vardır: čitam, radim, pišem!",
+          "startMs": 220,
+          "endMs": 8840,
+          "startFrame": 7,
+          "endFrame": 265
+        },
+        {
+          "index": 2,
+          "sahneId": "prezent_tablo",
+          "lang": "tr",
+          "text": "Üçüncü çoğula dikkat: oni čitaju, oni rade, oni pišu! Sık kökler: pijem, jedem, idem, ustajem!",
+          "startMs": 9080,
+          "endMs": 21220,
+          "startFrame": 272,
+          "endFrame": 637
+        }
+      ]
+    },
+    {
+      "id": "se_klitik_donusum",
+      "baslik": "2. Dönüşlü se",
+      "altyaziBaslik": "se Parçacığı Daima İkinci Konumda ve ustajem İstisnası",
+      "ornekSr": "Ujutro se tuširam. · Mi se tuširamo.",
+      "startMs": 21580,
+      "endMs": 42350,
+      "startFrame": 647,
+      "endFrame": 1270,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "se_klitik_donusum",
+          "lang": "tr",
+          "text": "Tuširati se, oblačiti se ve odmarati se fiillerinde se klitiktir; başa gelmez, daima ikinci konumdadır!",
+          "startMs": 21580,
+          "endMs": 32000,
+          "startFrame": 647,
+          "endFrame": 960
+        },
+        {
+          "index": 4,
+          "sahneId": "se_klitik_donusum",
+          "lang": "tr",
+          "text": "Özne varsa hemen özneden sonra: Mi se tuširamo, Ujutro se odmaram! ustajem ve doručkujem se almaz!",
+          "startMs": 32240,
+          "endMs": 41990,
+          "startFrame": 967,
+          "endFrame": 1260
+        }
+      ]
+    },
+    {
+      "id": "nikad_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Çift Olumsuzluk Şartı: nikad + ne + Fiil (Aktif Tahmin)",
+      "ornekSr": "Nikad ne pijem kafu.",
+      "startMs": 42350,
+      "endMs": 73470,
+      "startFrame": 1270,
+      "endFrame": 2204,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "nikad_tahmin",
+          "lang": "tr",
+          "text": "Normal fiillerde ne ayrıdır: Ne radim, Ne gledam! Ama nikad kelimesinde özel kural vardır.",
+          "startMs": 42350,
+          "endMs": 52090,
+          "startFrame": 1270,
+          "endFrame": 1563
+        },
+        {
+          "index": 6,
+          "sahneId": "nikad_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Asla kahve içmem hangisi doğru? Nikad pijem kafu mu, yoksa Nikad ne pijem kafu mu? Düşün!",
+          "startMs": 52310,
+          "endMs": 62220,
+          "startFrame": 1569,
+          "endFrame": 1867
+        },
+        {
+          "index": 7,
+          "sahneId": "nikad_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Nikad ne pijem kafu! Sırpçada çift olumsuzluk zorunludur: nikad ve ne yan yana gelir!",
+          "startMs": 63770,
+          "endMs": 73110,
+          "startFrame": 1913,
+          "endFrame": 2193
+        }
+      ]
+    },
+    {
+      "id": "rutin_zaman",
+      "baslik": "4. Vakit & Yön",
+      "altyaziBaslik": "Gün Vakitleri, od…do… Aralığı ve Sabit Kalıp kući",
+      "ornekSr": "Radim od devet do pet.",
+      "startMs": 73470,
+      "endMs": 96450,
+      "startFrame": 2204,
+      "endFrame": 2894,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "rutin_zaman",
+          "lang": "tr",
+          "text": "Vakitler ujutro, popodne, uveče, noću ve svaki dan! Saat aralığı için Radim od devet do pet denir!",
+          "startMs": 73470,
+          "endMs": 86590,
+          "startFrame": 2204,
+          "endFrame": 2598
+        },
+        {
+          "index": 9,
+          "sahneId": "rutin_zaman",
+          "lang": "tr",
+          "text": "Yön kalıpları: Idem na posao, Idem u školu, eve dönüyorum ise sabit Vraćam se kući!",
+          "startMs": 86830,
+          "endMs": 96090,
+          "startFrame": 2605,
+          "endFrame": 2883
+        }
+      ]
+    },
+    {
+      "id": "baglac_ozet",
+      "baslik": "5. Bağlaç & Özet",
+      "altyaziBaslik": "i / ali / ili / zato što ve Ünite 4 Altın Özet",
+      "ornekSr": "Učim srpski zato što živim u Beogradu.",
+      "startMs": 96450,
+      "endMs": 118860,
+      "startFrame": 2894,
+      "endFrame": 3566,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "baglac_ozet",
+          "lang": "tr",
+          "text": "Cümleleri i, ali, ili ve zato što ile bağla: Učim srpski zato što živim u Beogradu!",
+          "startMs": 96450,
+          "endMs": 106990,
+          "startFrame": 2894,
+          "endFrame": 3210
+        },
+        {
+          "index": 11,
+          "sahneId": "baglac_ozet",
+          "lang": "tr",
+          "text": "Özet: üçüncü çoğul aju, e, u olur; se ikinci konumdadır; nikad ne şarttır ve eve dönüş kući!",
+          "startMs": 107230,
+          "endMs": 118460,
+          "startFrame": 3217,
+          "endFrame": 3554
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "prezent_tablo",
+      "lang": "tr",
+      "text": "Sırpçada mastar çekimsiz kalmaz! Şimdiki zamanda üç grup vardır: čitam, radim, pišem!",
+      "startMs": 220,
+      "endMs": 8840,
+      "startFrame": 7,
+      "endFrame": 265
+    },
+    {
+      "index": 2,
+      "sahneId": "prezent_tablo",
+      "lang": "tr",
+      "text": "Üçüncü çoğula dikkat: oni čitaju, oni rade, oni pišu! Sık kökler: pijem, jedem, idem, ustajem!",
+      "startMs": 9080,
+      "endMs": 21220,
+      "startFrame": 272,
+      "endFrame": 637
+    },
+    {
+      "index": 3,
+      "sahneId": "se_klitik_donusum",
+      "lang": "tr",
+      "text": "Tuširati se, oblačiti se ve odmarati se fiillerinde se klitiktir; başa gelmez, daima ikinci konumdadır!",
+      "startMs": 21580,
+      "endMs": 32000,
+      "startFrame": 647,
+      "endFrame": 960
+    },
+    {
+      "index": 4,
+      "sahneId": "se_klitik_donusum",
+      "lang": "tr",
+      "text": "Özne varsa hemen özneden sonra: Mi se tuširamo, Ujutro se odmaram! ustajem ve doručkujem se almaz!",
+      "startMs": 32240,
+      "endMs": 41990,
+      "startFrame": 967,
+      "endFrame": 1260
+    },
+    {
+      "index": 5,
+      "sahneId": "nikad_tahmin",
+      "lang": "tr",
+      "text": "Normal fiillerde ne ayrıdır: Ne radim, Ne gledam! Ama nikad kelimesinde özel kural vardır.",
+      "startMs": 42350,
+      "endMs": 52090,
+      "startFrame": 1270,
+      "endFrame": 1563
+    },
+    {
+      "index": 6,
+      "sahneId": "nikad_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Asla kahve içmem hangisi doğru? Nikad pijem kafu mu, yoksa Nikad ne pijem kafu mu? Düşün!",
+      "startMs": 52310,
+      "endMs": 62220,
+      "startFrame": 1569,
+      "endFrame": 1867
+    },
+    {
+      "index": 7,
+      "sahneId": "nikad_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Nikad ne pijem kafu! Sırpçada çift olumsuzluk zorunludur: nikad ve ne yan yana gelir!",
+      "startMs": 63770,
+      "endMs": 73110,
+      "startFrame": 1913,
+      "endFrame": 2193
+    },
+    {
+      "index": 8,
+      "sahneId": "rutin_zaman",
+      "lang": "tr",
+      "text": "Vakitler ujutro, popodne, uveče, noću ve svaki dan! Saat aralığı için Radim od devet do pet denir!",
+      "startMs": 73470,
+      "endMs": 86590,
+      "startFrame": 2204,
+      "endFrame": 2598
+    },
+    {
+      "index": 9,
+      "sahneId": "rutin_zaman",
+      "lang": "tr",
+      "text": "Yön kalıpları: Idem na posao, Idem u školu, eve dönüyorum ise sabit Vraćam se kući!",
+      "startMs": 86830,
+      "endMs": 96090,
+      "startFrame": 2605,
+      "endFrame": 2883
+    },
+    {
+      "index": 10,
+      "sahneId": "baglac_ozet",
+      "lang": "tr",
+      "text": "Cümleleri i, ali, ili ve zato što ile bağla: Učim srpski zato što živim u Beogradu!",
+      "startMs": 96450,
+      "endMs": 106990,
+      "startFrame": 2894,
+      "endFrame": 3210
+    },
+    {
+      "index": 11,
+      "sahneId": "baglac_ozet",
+      "lang": "tr",
+      "text": "Özet: üçüncü çoğul aju, e, u olur; se ikinci konumdadır; nikad ne şarttır ve eve dönüş kući!",
+      "startMs": 107230,
+      "endMs": 118460,
+      "startFrame": 3217,
+      "endFrame": 3554
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "u06-alt-05-u-na-genitiv",
+  "unite": "unite-06",
+  "baslik": "Yer Edatları: u / na (+ Lokativ) ve İleri Edatlar (+ Genitiv) Tekrarı",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 69420,
+  "durationInFrames": 2083,
+  "sahneler": [
+    {
+      "id": "yer_sandvic",
+      "baslik": "1. Lokativ vs Genitiv",
+      "altyaziBaslik": "u/na (+ -u / -i) vs ispred/iza/pored/ispod/iznad/blizu (+ -a / -e)",
+      "ornekSr": "Knjiga je na polici, a ključ ispod stola.",
+      "startMs": 220,
+      "endMs": 26510,
+      "startFrame": 7,
+      "endFrame": 795,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "yer_sandvic",
+          "lang": "tr",
+          "text": "u ve na Lokativ ister: eril nötr u, dişil i: u Beogradu, u kuhinji, u apoteci, na stolu!",
+          "startMs": 220,
+          "endMs": 10720,
+          "startFrame": 7,
+          "endFrame": 322
+        },
+        {
+          "index": 2,
+          "sahneId": "yer_sandvic",
+          "lang": "tr",
+          "text": "Pored, ispod, ispred, iza, iznad, blizu ve nema ise Genitiv alır: pored kuhinje, blizu kuće, nema stola!",
+          "startMs": 10960,
+          "endMs": 26150,
+          "startFrame": 329,
+          "endFrame": 784
+        }
+      ]
+    },
+    {
+      "id": "yer_tekrar_tahmin",
+      "baslik": "2. İki Tuzağı Çöz",
+      "altyaziBaslik": "ispod stola + na poslu (Aktif Tahmin)",
+      "ornekSr": "Ključ je ispod stola i radim na poslu.",
+      "startMs": 26510,
+      "endMs": 57640,
+      "startFrame": 795,
+      "endFrame": 1729,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "yer_tekrar_tahmin",
+          "lang": "tr",
+          "text": "Hem Genitiv ekini hem de na poslu istisnasını aynı cümlede kontrol edelim!",
+          "startMs": 26510,
+          "endMs": 32160,
+          "startFrame": 795,
+          "endFrame": 965
+        },
+        {
+          "index": 4,
+          "sahneId": "yer_tekrar_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Anahtar masanın altında ve işte çalışıyorum hangisi doğru? Ispod sto i u poslu mu, yoksa Ispod stola i na poslu mu? Düşün!",
+          "startMs": 32380,
+          "endMs": 45270,
+          "startFrame": 971,
+          "endFrame": 1358
+        },
+        {
+          "index": 5,
+          "sahneId": "yer_tekrar_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Ključ je ispod stola i radim na poslu! Ispod sonrası stola, iş ise na poslu olur!",
+          "startMs": 46820,
+          "endMs": 57280,
+          "startFrame": 1405,
+          "endFrame": 1718
+        }
+      ]
+    },
+    {
+      "id": "yer_tekrar_ozet",
+      "baslik": "3. Var/Yok & Özet",
+      "altyaziBaslik": "u sobi nema stola ve Yer Özeti",
+      "ornekSr": "U sobi je sto, ali nema stolice.",
+      "startMs": 57640,
+      "endMs": 69420,
+      "startFrame": 1729,
+      "endFrame": 2083,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "yer_tekrar_ozet",
+          "lang": "tr",
+          "text": "Parkta u parku, balkonda na balkonu! Özetle u ve na Lokativdir, diğer yer edatları ve nema Genitiv ister!",
+          "startMs": 57640,
+          "endMs": 69020,
+          "startFrame": 1729,
+          "endFrame": 2071
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "yer_sandvic",
+      "lang": "tr",
+      "text": "u ve na Lokativ ister: eril nötr u, dişil i: u Beogradu, u kuhinji, u apoteci, na stolu!",
+      "startMs": 220,
+      "endMs": 10720,
+      "startFrame": 7,
+      "endFrame": 322
+    },
+    {
+      "index": 2,
+      "sahneId": "yer_sandvic",
+      "lang": "tr",
+      "text": "Pored, ispod, ispred, iza, iznad, blizu ve nema ise Genitiv alır: pored kuhinje, blizu kuće, nema stola!",
+      "startMs": 10960,
+      "endMs": 26150,
+      "startFrame": 329,
+      "endFrame": 784
+    },
+    {
+      "index": 3,
+      "sahneId": "yer_tekrar_tahmin",
+      "lang": "tr",
+      "text": "Hem Genitiv ekini hem de na poslu istisnasını aynı cümlede kontrol edelim!",
+      "startMs": 26510,
+      "endMs": 32160,
+      "startFrame": 795,
+      "endFrame": 965
+    },
+    {
+      "index": 4,
+      "sahneId": "yer_tekrar_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Anahtar masanın altında ve işte çalışıyorum hangisi doğru? Ispod sto i u poslu mu, yoksa Ispod stola i na poslu mu? Düşün!",
+      "startMs": 32380,
+      "endMs": 45270,
+      "startFrame": 971,
+      "endFrame": 1358
+    },
+    {
+      "index": 5,
+      "sahneId": "yer_tekrar_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Ključ je ispod stola i radim na poslu! Ispod sonrası stola, iş ise na poslu olur!",
+      "startMs": 46820,
+      "endMs": 57280,
+      "startFrame": 1405,
+      "endFrame": 1718
+    },
+    {
+      "index": 6,
+      "sahneId": "yer_tekrar_ozet",
+      "lang": "tr",
+      "text": "Parkta u parku, balkonda na balkonu! Özetle u ve na Lokativdir, diğer yer edatları ve nema Genitiv ister!",
+      "startMs": 57640,
+      "endMs": 69020,
+      "startFrame": 1729,
+      "endFrame": 2071
+    }
+  ]
+}

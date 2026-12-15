@@ -1,0 +1,169 @@
+{
+  "id": "u07-alt-02-yeme-icme-hteti",
+  "unite": "unite-07",
+  "baslik": "Yeme, İçme, Sevme ve İsteme Fiilleri (jesti, piti, voleti, hteti)",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 69660,
+  "durationInFrames": 2090,
+  "sahneler": [
+    {
+      "id": "fiil_kopru",
+      "baslik": "1. Dört Fiil Çekimi",
+      "altyaziBaslik": "jedem · pijem · volim · hoću (6 Şahıs)",
+      "ornekSr": "Ja jedem, oni jedu · Ja pijem, oni piju",
+      "startMs": 220,
+      "endMs": 26600,
+      "startFrame": 7,
+      "endFrame": 798,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "fiil_kopru",
+          "lang": "tr",
+          "text": "jesti olur jedem, jedeš, jede, jedemo, jedete, jedu; piti olur pijem, piješ, pije, pijemo, pijete, piju!",
+          "startMs": 220,
+          "endMs": 12630,
+          "startFrame": 7,
+          "endFrame": 379
+        },
+        {
+          "index": 2,
+          "sahneId": "fiil_kopru",
+          "lang": "tr",
+          "text": "Sevmek voleti olur volim, voli, oni vole; istemek hteti ise hoću, hoćeš, hoće, hoćemo, hoćete, hoće!",
+          "startMs": 12870,
+          "endMs": 26240,
+          "startFrame": 386,
+          "endFrame": 787
+        }
+      ]
+    },
+    {
+      "id": "necu_tahmin",
+      "baslik": "2. hteti Olumsuzu",
+      "altyaziBaslik": "neću Birleşik Olumsuzu vs Ayrı ne (Aktif Tahmin)",
+      "ornekSr": "Neću sok, hvala.",
+      "startMs": 26600,
+      "endMs": 56060,
+      "startFrame": 798,
+      "endFrame": 1682,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "necu_tahmin",
+          "lang": "tr",
+          "text": "Normal fiilde ne ayrıdır, Ne jedem meso; ama istemek fiili hteti olumsuzda ne ile kaynaşır!",
+          "startMs": 26600,
+          "endMs": 34660,
+          "startFrame": 798,
+          "endFrame": 1040
+        },
+        {
+          "index": 4,
+          "sahneId": "necu_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Meyve suyu istemiyorum hangisi doğru? Ja ne hoću sok mu, yoksa Neću sok mu? Düşün!",
+          "startMs": 34880,
+          "endMs": 42860,
+          "startFrame": 1046,
+          "endFrame": 1286
+        },
+        {
+          "index": 5,
+          "sahneId": "necu_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Neću sok! hteti olumsuzda neću, nećeš, neće, nećemo, nećete biçiminde tek kelime yazılır!",
+          "startMs": 44410,
+          "endMs": 55700,
+          "startFrame": 1332,
+          "endFrame": 1671
+        }
+      ]
+    },
+    {
+      "id": "fiil_olumsuz_ozet",
+      "baslik": "3. Özne & Özet",
+      "altyaziBaslik": "Özne Düşürme ve 4 Fiil Özeti",
+      "ornekSr": "Oni piju sok, mi volimo voće.",
+      "startMs": 56060,
+      "endMs": 69660,
+      "startFrame": 1682,
+      "endFrame": 2090,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "fiil_olumsuz_ozet",
+          "lang": "tr",
+          "text": "Özne isteğe bağlıdır: Jedem hleb veya Ja jedem hleb! Özetle jedu, piju, vole, hoće çekimlerini ve neću kaynaşmasını unutma!",
+          "startMs": 56060,
+          "endMs": 69260,
+          "startFrame": 1682,
+          "endFrame": 2078
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "fiil_kopru",
+      "lang": "tr",
+      "text": "jesti olur jedem, jedeš, jede, jedemo, jedete, jedu; piti olur pijem, piješ, pije, pijemo, pijete, piju!",
+      "startMs": 220,
+      "endMs": 12630,
+      "startFrame": 7,
+      "endFrame": 379
+    },
+    {
+      "index": 2,
+      "sahneId": "fiil_kopru",
+      "lang": "tr",
+      "text": "Sevmek voleti olur volim, voli, oni vole; istemek hteti ise hoću, hoćeš, hoće, hoćemo, hoćete, hoće!",
+      "startMs": 12870,
+      "endMs": 26240,
+      "startFrame": 386,
+      "endFrame": 787
+    },
+    {
+      "index": 3,
+      "sahneId": "necu_tahmin",
+      "lang": "tr",
+      "text": "Normal fiilde ne ayrıdır, Ne jedem meso; ama istemek fiili hteti olumsuzda ne ile kaynaşır!",
+      "startMs": 26600,
+      "endMs": 34660,
+      "startFrame": 798,
+      "endFrame": 1040
+    },
+    {
+      "index": 4,
+      "sahneId": "necu_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Meyve suyu istemiyorum hangisi doğru? Ja ne hoću sok mu, yoksa Neću sok mu? Düşün!",
+      "startMs": 34880,
+      "endMs": 42860,
+      "startFrame": 1046,
+      "endFrame": 1286
+    },
+    {
+      "index": 5,
+      "sahneId": "necu_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Neću sok! hteti olumsuzda neću, nećeš, neće, nećemo, nećete biçiminde tek kelime yazılır!",
+      "startMs": 44410,
+      "endMs": 55700,
+      "startFrame": 1332,
+      "endFrame": 1671
+    },
+    {
+      "index": 6,
+      "sahneId": "fiil_olumsuz_ozet",
+      "lang": "tr",
+      "text": "Özne isteğe bağlıdır: Jedem hleb veya Ja jedem hleb! Özetle jedu, piju, vole, hoće çekimlerini ve neću kaynaşmasını unutma!",
+      "startMs": 56060,
+      "endMs": 69260,
+      "startFrame": 1682,
+      "endFrame": 2078
+    }
+  ]
+}

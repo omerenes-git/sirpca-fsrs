@@ -1,0 +1,169 @@
+{
+  "id": "u05-alt-02-lokativ-ekler",
+  "unite": "unite-05",
+  "baslik": "Lokativ (Bulunma Hâli — Gde? / Nerede?): -u / -i ve k→c",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 72190,
+  "durationInFrames": 2166,
+  "sahneler": [
+    {
+      "id": "lokativ_tablo",
+      "baslik": "1. Lokativ Ekleri",
+      "altyaziBaslik": "Eril / Nötr (-u) · Dişil (-i) · sto→stolu · posao→poslu",
+      "ornekSr": "u stanu · u kupatilu · u sobi · na stolu",
+      "startMs": 220,
+      "endMs": 24080,
+      "startFrame": 7,
+      "endFrame": 722,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "lokativ_tablo",
+          "lang": "tr",
+          "text": "Bulunma hâli Lokativ daima edatla gelir! Eril ve nötr isimler u alır: u stanu, u parku, u kupatilu, na stolu!",
+          "startMs": 220,
+          "endMs": 12870,
+          "startFrame": 7,
+          "endFrame": 386
+        },
+        {
+          "index": 2,
+          "sahneId": "lokativ_tablo",
+          "lang": "tr",
+          "text": "Dişil isimler i ekine geçer: u kući, u sobi, u kuhinji! İş olan posao ise na poslu olur!",
+          "startMs": 13110,
+          "endMs": 23720,
+          "startFrame": 393,
+          "endFrame": 712
+        }
+      ]
+    },
+    {
+      "id": "apoteka_tahmin",
+      "baslik": "2. k→c Yumuşaması",
+      "altyaziBaslik": "apoteka → u apoteci (Aktif Tahmin)",
+      "ornekSr": "Ona je u apoteci.",
+      "startMs": 24080,
+      "endMs": 56770,
+      "startFrame": 722,
+      "endFrame": 1703,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "apoteka_tahmin",
+          "lang": "tr",
+          "text": "Sonu ka ile biten dişil isimlerde i eki gelmeden önce sessiz harfte yumuşama olur!",
+          "startMs": 24080,
+          "endMs": 31160,
+          "startFrame": 722,
+          "endFrame": 935
+        },
+        {
+          "index": 4,
+          "sahneId": "apoteka_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: O eczanede hangisi doğru? Ona je u apoteki mi, yoksa Ona je u apoteci mi? Düşün!",
+          "startMs": 31380,
+          "endMs": 41860,
+          "startFrame": 941,
+          "endFrame": 1256
+        },
+        {
+          "index": 5,
+          "sahneId": "apoteka_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Ona je u apoteci! k harfi i önünde c ye dönüşür: apoteka olur u apoteci, banka olur u banci!",
+          "startMs": 43410,
+          "endMs": 56410,
+          "startFrame": 1302,
+          "endFrame": 1692
+        }
+      ]
+    },
+    {
+      "id": "sifat_lokativ_ozet",
+      "baslik": "3. Sıfatlı & Özet",
+      "altyaziBaslik": "u spavaćoj sobi · u mom stanu · na drugom spratu",
+      "ornekSr": "u spavaćoj sobi · na drugom spratu",
+      "startMs": 56770,
+      "endMs": 72190,
+      "startFrame": 1703,
+      "endFrame": 2166,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "sifat_lokativ_ozet",
+          "lang": "tr",
+          "text": "Sıfatla blok kullan: u spavaćoj sobi, u mom stanu, na drugom spratu! Özet: eril ve nötr u, dişil i, apoteka u apoteci!",
+          "startMs": 56770,
+          "endMs": 71790,
+          "startFrame": 1703,
+          "endFrame": 2154
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "lokativ_tablo",
+      "lang": "tr",
+      "text": "Bulunma hâli Lokativ daima edatla gelir! Eril ve nötr isimler u alır: u stanu, u parku, u kupatilu, na stolu!",
+      "startMs": 220,
+      "endMs": 12870,
+      "startFrame": 7,
+      "endFrame": 386
+    },
+    {
+      "index": 2,
+      "sahneId": "lokativ_tablo",
+      "lang": "tr",
+      "text": "Dişil isimler i ekine geçer: u kući, u sobi, u kuhinji! İş olan posao ise na poslu olur!",
+      "startMs": 13110,
+      "endMs": 23720,
+      "startFrame": 393,
+      "endFrame": 712
+    },
+    {
+      "index": 3,
+      "sahneId": "apoteka_tahmin",
+      "lang": "tr",
+      "text": "Sonu ka ile biten dişil isimlerde i eki gelmeden önce sessiz harfte yumuşama olur!",
+      "startMs": 24080,
+      "endMs": 31160,
+      "startFrame": 722,
+      "endFrame": 935
+    },
+    {
+      "index": 4,
+      "sahneId": "apoteka_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: O eczanede hangisi doğru? Ona je u apoteki mi, yoksa Ona je u apoteci mi? Düşün!",
+      "startMs": 31380,
+      "endMs": 41860,
+      "startFrame": 941,
+      "endFrame": 1256
+    },
+    {
+      "index": 5,
+      "sahneId": "apoteka_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Ona je u apoteci! k harfi i önünde c ye dönüşür: apoteka olur u apoteci, banka olur u banci!",
+      "startMs": 43410,
+      "endMs": 56410,
+      "startFrame": 1302,
+      "endFrame": 1692
+    },
+    {
+      "index": 6,
+      "sahneId": "sifat_lokativ_ozet",
+      "lang": "tr",
+      "text": "Sıfatla blok kullan: u spavaćoj sobi, u mom stanu, na drugom spratu! Özet: eril ve nötr u, dişil i, apoteka u apoteci!",
+      "startMs": 56770,
+      "endMs": 71790,
+      "startFrame": 1703,
+      "endFrame": 2154
+    }
+  ]
+}

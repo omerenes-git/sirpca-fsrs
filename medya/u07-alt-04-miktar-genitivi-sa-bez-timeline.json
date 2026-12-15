@@ -1,0 +1,169 @@
+{
+  "id": "u07-alt-04-miktar-genitivi-sa-bez",
+  "unite": "unite-07",
+  "baslik": "Sayılabilir Ürün (kafu) vs Miktar Genitivi (čaša vode, malo soli) ve sa / bez",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 68250,
+  "durationInFrames": 2048,
+  "sahneler": [
+    {
+      "id": "miktar_araya",
+      "baslik": "1. Ürün vs Miktar",
+      "altyaziBaslik": "jednu kafu (Akuzativ) vs šoljica kafe · malo soli (Genitiv)",
+      "ornekSr": "šoljica kafe · čaša vode · malo soli",
+      "startMs": 220,
+      "endMs": 21850,
+      "startFrame": 7,
+      "endFrame": 656,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "miktar_araya",
+          "lang": "tr",
+          "text": "Ürünü doğrudan sayarsak Akuzativ olur: jednu kafu! Ama kabın içindeki miktar Genitivdir: šoljica kafe, čaša vode!",
+          "startMs": 220,
+          "endMs": 10500,
+          "startFrame": 7,
+          "endFrame": 315
+        },
+        {
+          "index": 2,
+          "sahneId": "miktar_araya",
+          "lang": "tr",
+          "text": "Malo, mnogo, dosta ve biraz anlamında još da Genitiv ister: mnogo vode, malo šećera, malo soli!",
+          "startMs": 10740,
+          "endMs": 21490,
+          "startFrame": 322,
+          "endFrame": 645
+        }
+      ]
+    },
+    {
+      "id": "kafu_kafe_tahmin",
+      "baslik": "2. Fincan mı Kahve mi?",
+      "altyaziBaslik": "šoljicu + Genitiv kafe (Aktif Tahmin)",
+      "ornekSr": "Jednu šoljicu kafe, molim.",
+      "startMs": 21850,
+      "endMs": 53650,
+      "startFrame": 656,
+      "endFrame": 1610,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "kafu_kafe_tahmin",
+          "lang": "tr",
+          "text": "Tuzak soruya dikkat: bir fincan sözü Akuzativ iken içindeki kahve hangi hâle girer?",
+          "startMs": 21850,
+          "endMs": 29180,
+          "startFrame": 656,
+          "endFrame": 875
+        },
+        {
+          "index": 4,
+          "sahneId": "kafu_kafe_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Bir fincan kahve lütfen hangisi doğru? Jednu šoljicu kafu, molim mi, yoksa Jednu šoljicu kafe, molim mi? Düşün!",
+          "startMs": 29400,
+          "endMs": 41460,
+          "startFrame": 882,
+          "endFrame": 1244
+        },
+        {
+          "index": 5,
+          "sahneId": "kafu_kafe_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Jednu šoljicu kafe, molim! Fincan šoljicu nesne, içindeki kafe ise miktar Genitividir!",
+          "startMs": 43010,
+          "endMs": 53290,
+          "startFrame": 1290,
+          "endFrame": 1599
+        }
+      ]
+    },
+    {
+      "id": "sa_bez_ozet",
+      "baslik": "3. sa vs bez & Özet",
+      "altyaziBaslik": "sa + Instrumental (sa mlekom) vs bez + Genitiv (bez šećera)",
+      "ornekSr": "Kafa sa mlekom, bez šećera.",
+      "startMs": 53650,
+      "endMs": 68250,
+      "startFrame": 1610,
+      "endFrame": 2048,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "sa_bez_ozet",
+          "lang": "tr",
+          "text": "Eşlik için sa + Instrumental sa mlekom, sa sirom; yokluk için bez + Genitiv bez šećera, bez soli! Özetle sayılan kafu, içerik kafe!",
+          "startMs": 53650,
+          "endMs": 67850,
+          "startFrame": 1610,
+          "endFrame": 2036
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "miktar_araya",
+      "lang": "tr",
+      "text": "Ürünü doğrudan sayarsak Akuzativ olur: jednu kafu! Ama kabın içindeki miktar Genitivdir: šoljica kafe, čaša vode!",
+      "startMs": 220,
+      "endMs": 10500,
+      "startFrame": 7,
+      "endFrame": 315
+    },
+    {
+      "index": 2,
+      "sahneId": "miktar_araya",
+      "lang": "tr",
+      "text": "Malo, mnogo, dosta ve biraz anlamında još da Genitiv ister: mnogo vode, malo šećera, malo soli!",
+      "startMs": 10740,
+      "endMs": 21490,
+      "startFrame": 322,
+      "endFrame": 645
+    },
+    {
+      "index": 3,
+      "sahneId": "kafu_kafe_tahmin",
+      "lang": "tr",
+      "text": "Tuzak soruya dikkat: bir fincan sözü Akuzativ iken içindeki kahve hangi hâle girer?",
+      "startMs": 21850,
+      "endMs": 29180,
+      "startFrame": 656,
+      "endFrame": 875
+    },
+    {
+      "index": 4,
+      "sahneId": "kafu_kafe_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Bir fincan kahve lütfen hangisi doğru? Jednu šoljicu kafu, molim mi, yoksa Jednu šoljicu kafe, molim mi? Düşün!",
+      "startMs": 29400,
+      "endMs": 41460,
+      "startFrame": 882,
+      "endFrame": 1244
+    },
+    {
+      "index": 5,
+      "sahneId": "kafu_kafe_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Jednu šoljicu kafe, molim! Fincan šoljicu nesne, içindeki kafe ise miktar Genitividir!",
+      "startMs": 43010,
+      "endMs": 53290,
+      "startFrame": 1290,
+      "endFrame": 1599
+    },
+    {
+      "index": 6,
+      "sahneId": "sa_bez_ozet",
+      "lang": "tr",
+      "text": "Eşlik için sa + Instrumental sa mlekom, sa sirom; yokluk için bez + Genitiv bez šećera, bez soli! Özetle sayılan kafu, içerik kafe!",
+      "startMs": 53650,
+      "endMs": 67850,
+      "startFrame": 1610,
+      "endFrame": 2036
+    }
+  ]
+}

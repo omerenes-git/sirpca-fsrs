@@ -1,0 +1,390 @@
+{
+  "surum": 3,
+  "id": "u06-alt-03-sayi-saat-gun",
+  "unite": "unite-06",
+  "sahneler": [
+    {
+      "id": "sayi_saat_kopru",
+      "baslik": "1. Sayı & Saat Bağı",
+      "altyaziBaslik": "1 (Tekil) · 2–4 (-a/-e) · 5+ ve 11–14 (-a/-i) Tekrarı",
+      "ornekSr": "jedan sat · dva sata · pet sati",
+      "startMs": 220,
+      "endMs": 21980,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Sayı–İsim Uyumu + Saat Sorma Tekrarı",
+        "etiket": "1 / 2–4 / 5+ & 11–14",
+        "trParca": "Saat, yaş ve nesnede tek kural →",
+        "trFiil": "3 Sayı Grubu",
+        "slotlar": [
+          {
+            "metin": "jedan sat · jedna godina",
+            "alt": "1 (ve 21): Tekil",
+            "rol": "acc",
+            "gosterMs": 570,
+            "odakBitMs": 5325
+          },
+          {
+            "metin": "dva sata · dve godine",
+            "alt": "2–4 (ve 22–24): -a / -e",
+            "rol": "ok",
+            "gosterMs": 5836,
+            "odakBitMs": 10430
+          },
+          {
+            "metin": "pet / dvanaest sati",
+            "alt": "5+ VE 11–14: sati",
+            "rol": "warn",
+            "gosterMs": 10670,
+            "odakBitMs": 16364
+          },
+          {
+            "metin": "dvadeset osam godina",
+            "alt": "5+ yaşta godina",
+            "rol": "acc",
+            "gosterMs": 16802,
+            "odakBitMs": 21620
+          }
+        ],
+        "parantezBaslik": "11–14 arası asla 2–4 grubuna girmez!",
+        "parantezBasMs": 10970,
+        "parantezBitMs": 21620
+      }
+    },
+    {
+      "id": "yas_gun_tahmin",
+      "baslik": "2. Yaş + Gün Tuzağı",
+      "altyaziBaslik": "22 (dve godine) + u sredu (Aktif Tahmin)",
+      "ornekSr": "Imam dvadeset dve godine u sredu.",
+      "startMs": 21980,
+      "endMs": 49280,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "22 (dve godine) & Dişil Gün (u + -u)",
+            "rol": "ok",
+            "gosterMs": 22280,
+            "parcalar": [
+              {
+                "metin": "22: dvadeset ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dve godine",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · Çarşamba: ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u sredu",
+                "rol": "warn",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✗ Çifte Uyum Tuzağı",
+            "rol": "bad",
+            "gosterMs": 25395,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "dve godina",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u sreda",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: Hangisi hatasız? ('22 yaş · Çarşamba')",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Dvadeset dve godina u sreda."
+            },
+            {
+              "id": "dogru",
+              "metin": "Dvadeset dve godine u sredu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 22 → 2–4 grubunda dve godine (-e); dişil gün sreda u ile u sredu (-u) olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! 22 godina değil godine, u sreda değil u sredu olur.",
+          "kilitDurum": "Cevap: Dvadeset dve godine u sredu.",
+          "kilitMesaj": "Doğru cevap: Dvadeset dve godine u sredu.",
+          "soruBasMs": 29030,
+          "geriSayimBasMs": 39610,
+          "geriSayimBitMs": 41160,
+          "cevapBasMs": 41160
+        }
+      }
+    },
+    {
+      "id": "takvim_tekrar_ozet",
+      "baslik": "3. Saat & Ay Özeti",
+      "altyaziBaslik": "Koliko je sati? / U koliko sati? / u maju Tekrar Özeti",
+      "ornekSr": "U sredu u sedam i po.",
+      "startMs": 49280,
+      "endMs": 69810,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Saat Sorma & Buçuk",
+            "rol": "acc",
+            "gosterMs": 49630,
+            "parcalar": [
+              {
+                "metin": "Koliko je sati?",
+                "rol": "acc"
+              },
+              {
+                "metin": " vs ",
+                "rol": "notr"
+              },
+              {
+                "metin": "U koliko sati?",
+                "rol": "warn"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sedam i po",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "baslik": "Günler & Aylar (Küçük Harf)",
+            "rol": "ok",
+            "gosterMs": 57735,
+            "parcalar": [
+              {
+                "metin": "u ponedeljak · u subotu · u maju",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "SAYI, SAAT & TAKVİM TEKRARI ÖZETİ",
+        "ozetGosterMs": 63774,
+        "ozetParcalar": [
+          {
+            "metin": "11–14 → sati/godina",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "22–24 → sata/godine",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u sredu / i po",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "sayi_saat_kopru",
+      "lang": "tr",
+      "text": "Sayı, yaş ve saat aynı kuralla çalışır: birle jedan sat, jedna godina; iki dörtle dva sata, dve godine!",
+      "startMs": 220,
+      "endMs": 10430
+    },
+    {
+      "index": 2,
+      "sahneId": "sayi_saat_kopru",
+      "lang": "tr",
+      "text": "Beş artı ve on bir on dört arası Genitiv çoğul gelir: dvanaest sati, dvadeset osam godina!",
+      "startMs": 10670,
+      "endMs": 21620
+    },
+    {
+      "index": 3,
+      "sahneId": "yas_gun_tahmin",
+      "lang": "tr",
+      "text": "Yirmi iki ikiden dörde grubuna girer; çarşamba ise dişil gün olduğu için u sredu olur!",
+      "startMs": 21980,
+      "endMs": 28810
+    },
+    {
+      "index": 4,
+      "sahneId": "yas_gun_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Yirmi iki yaşındayım ve çarşamba hangisi doğru? Dvadeset dve godina u sreda mı, yoksa Dvadeset dve godine u sredu mu? Düşün!",
+      "startMs": 29030,
+      "endMs": 39610
+    },
+    {
+      "index": 5,
+      "sahneId": "yas_gun_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: dvadeset dve godine u sredu! Yirmi ikide godine, dişil günde u sredu gelir!",
+      "startMs": 41160,
+      "endMs": 48920
+    },
+    {
+      "index": 6,
+      "sahneId": "takvim_tekrar_ozet",
+      "lang": "tr",
+      "text": "Saat kaç Koliko je sati, kaçta U koliko sati, buçuk i po, aylar u maju! Özetle on bir on dört beş artı, dişil gün u sredu!",
+      "startMs": 49280,
+      "endMs": 69410
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sayı, Saat & Gün Hızlı Denetleyici",
+    "aciklama": "Sayı veya gün/saat kalıbını seç; doğru eki ve uyumu hemen gör.",
+    "gruplar": [
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "14",
+            "etiket": "11–14 İstisnası"
+          },
+          {
+            "id": "22",
+            "etiket": "22–24 Grubu"
+          },
+          {
+            "id": "saat",
+            "etiket": "Saat & Buçuk"
+          },
+          {
+            "id": "gun",
+            "etiket": "Gün & Ay"
+          }
+        ]
+      },
+      {
+        "etiket": "Uygulama",
+        "secenekler": [
+          {
+            "id": "a",
+            "etiket": "Cümle 1"
+          },
+          {
+            "id": "b",
+            "etiket": "Cümle 2"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "14|a": {
+        "sr": "Sada je dvanaest sati.",
+        "vurgu": "dvanaest sati",
+        "tr": "Şu an saat on iki.",
+        "kural": "11–14 arası saatte sati alır (✗ sata değil)."
+      },
+      "14|b": {
+        "sr": "Imam četrnaest godina.",
+        "vurgu": "četrnaest godina",
+        "tr": "On dört yaşındayım.",
+        "kural": "11–14 arası yaşta godina alır (✗ godine değil)."
+      },
+      "22|a": {
+        "sr": "Imam dvadeset dve godine.",
+        "vurgu": "dve godine",
+        "tr": "Yirmi iki yaşındayım.",
+        "kural": "Sonu 2–4 olan 22–24 tekrar 2–4 grubuna girer: dve godine."
+      },
+      "22|b": {
+        "sr": "Imam dvadeset jednu godinu.",
+        "vurgu": "jednu godinu",
+        "tr": "Yirmi bir yaşındayım.",
+        "kural": "21 yaşta nesne biçimiyle jednu godinu."
+      },
+      "saat|a": {
+        "sr": "Koliko je sati? — Sada je pet i po.",
+        "vurgu": "pet i po",
+        "tr": "Saat kaç? — Beş buçuk.",
+        "kural": "Buçuk daima i po ile kurulur (✗ pola değil)."
+      },
+      "saat|b": {
+        "sr": "Vidimo se u sedam i petnaest.",
+        "vurgu": "u sedam",
+        "tr": "Saat 7:15'te görüşürüz.",
+        "kural": "Randevu saatinde u edatı gelir."
+      },
+      "gun|a": {
+        "sr": "Vidimo se u sredu i u subotu.",
+        "vurgu": "u sredu",
+        "tr": "Çarşamba ve cumartesi görüşürüz.",
+        "kural": "Dişil -a bitişli günler u sonrası -u olur."
+      },
+      "gun|b": {
+        "sr": "U ponedeljak u maju.",
+        "vurgu": "u maju",
+        "tr": "Mayısta bir pazartesi.",
+        "kural": "Eril gün (u ponedeljak) değişmez, aylar u + -u alır."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Çarşamba saat yedi buçukta görüşürüz.",
+        "kelimeler": [
+          "Vidimo",
+          "se",
+          "u",
+          "sredu",
+          "u",
+          "sedam",
+          "i",
+          "po."
+        ],
+        "kural": "dişil gün u sredu; saatte u + i po."
+      },
+      {
+        "tr": "Ana yirmi iki yaşında, kız kardeşi ise on dört yaşında.",
+        "kelimeler": [
+          "Ana",
+          "ima",
+          "dvadeset",
+          "dve",
+          "godine,",
+          "a",
+          "sestra",
+          "četrnaest",
+          "godina."
+        ],
+        "kural": "22 → dve godine; 14 → četrnaest godina."
+      }
+    ]
+  }
+}

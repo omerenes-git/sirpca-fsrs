@@ -1,0 +1,169 @@
+{
+  "id": "u06-alt-03-sayi-saat-gun",
+  "unite": "unite-06",
+  "baslik": "Sayı–İsim Uyumu, Saatler ve Günler Tekrarı",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 69810,
+  "durationInFrames": 2095,
+  "sahneler": [
+    {
+      "id": "sayi_saat_kopru",
+      "baslik": "1. Sayı & Saat Bağı",
+      "altyaziBaslik": "1 (Tekil) · 2–4 (-a/-e) · 5+ ve 11–14 (-a/-i) Tekrarı",
+      "ornekSr": "jedan sat · dva sata · pet sati",
+      "startMs": 220,
+      "endMs": 21980,
+      "startFrame": 7,
+      "endFrame": 659,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "sayi_saat_kopru",
+          "lang": "tr",
+          "text": "Sayı, yaş ve saat aynı kuralla çalışır: birle jedan sat, jedna godina; iki dörtle dva sata, dve godine!",
+          "startMs": 220,
+          "endMs": 10430,
+          "startFrame": 7,
+          "endFrame": 313
+        },
+        {
+          "index": 2,
+          "sahneId": "sayi_saat_kopru",
+          "lang": "tr",
+          "text": "Beş artı ve on bir on dört arası Genitiv çoğul gelir: dvanaest sati, dvadeset osam godina!",
+          "startMs": 10670,
+          "endMs": 21620,
+          "startFrame": 320,
+          "endFrame": 649
+        }
+      ]
+    },
+    {
+      "id": "yas_gun_tahmin",
+      "baslik": "2. Yaş + Gün Tuzağı",
+      "altyaziBaslik": "22 (dve godine) + u sredu (Aktif Tahmin)",
+      "ornekSr": "Imam dvadeset dve godine u sredu.",
+      "startMs": 21980,
+      "endMs": 49280,
+      "startFrame": 659,
+      "endFrame": 1478,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "yas_gun_tahmin",
+          "lang": "tr",
+          "text": "Yirmi iki ikiden dörde grubuna girer; çarşamba ise dişil gün olduğu için u sredu olur!",
+          "startMs": 21980,
+          "endMs": 28810,
+          "startFrame": 659,
+          "endFrame": 864
+        },
+        {
+          "index": 4,
+          "sahneId": "yas_gun_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Yirmi iki yaşındayım ve çarşamba hangisi doğru? Dvadeset dve godina u sreda mı, yoksa Dvadeset dve godine u sredu mu? Düşün!",
+          "startMs": 29030,
+          "endMs": 39610,
+          "startFrame": 871,
+          "endFrame": 1188
+        },
+        {
+          "index": 5,
+          "sahneId": "yas_gun_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: dvadeset dve godine u sredu! Yirmi ikide godine, dişil günde u sredu gelir!",
+          "startMs": 41160,
+          "endMs": 48920,
+          "startFrame": 1235,
+          "endFrame": 1468
+        }
+      ]
+    },
+    {
+      "id": "takvim_tekrar_ozet",
+      "baslik": "3. Saat & Ay Özeti",
+      "altyaziBaslik": "Koliko je sati? / U koliko sati? / u maju Tekrar Özeti",
+      "ornekSr": "U sredu u sedam i po.",
+      "startMs": 49280,
+      "endMs": 69810,
+      "startFrame": 1478,
+      "endFrame": 2095,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "takvim_tekrar_ozet",
+          "lang": "tr",
+          "text": "Saat kaç Koliko je sati, kaçta U koliko sati, buçuk i po, aylar u maju! Özetle on bir on dört beş artı, dişil gün u sredu!",
+          "startMs": 49280,
+          "endMs": 69410,
+          "startFrame": 1478,
+          "endFrame": 2082
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "sayi_saat_kopru",
+      "lang": "tr",
+      "text": "Sayı, yaş ve saat aynı kuralla çalışır: birle jedan sat, jedna godina; iki dörtle dva sata, dve godine!",
+      "startMs": 220,
+      "endMs": 10430,
+      "startFrame": 7,
+      "endFrame": 313
+    },
+    {
+      "index": 2,
+      "sahneId": "sayi_saat_kopru",
+      "lang": "tr",
+      "text": "Beş artı ve on bir on dört arası Genitiv çoğul gelir: dvanaest sati, dvadeset osam godina!",
+      "startMs": 10670,
+      "endMs": 21620,
+      "startFrame": 320,
+      "endFrame": 649
+    },
+    {
+      "index": 3,
+      "sahneId": "yas_gun_tahmin",
+      "lang": "tr",
+      "text": "Yirmi iki ikiden dörde grubuna girer; çarşamba ise dişil gün olduğu için u sredu olur!",
+      "startMs": 21980,
+      "endMs": 28810,
+      "startFrame": 659,
+      "endFrame": 864
+    },
+    {
+      "index": 4,
+      "sahneId": "yas_gun_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Yirmi iki yaşındayım ve çarşamba hangisi doğru? Dvadeset dve godina u sreda mı, yoksa Dvadeset dve godine u sredu mu? Düşün!",
+      "startMs": 29030,
+      "endMs": 39610,
+      "startFrame": 871,
+      "endFrame": 1188
+    },
+    {
+      "index": 5,
+      "sahneId": "yas_gun_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: dvadeset dve godine u sredu! Yirmi ikide godine, dişil günde u sredu gelir!",
+      "startMs": 41160,
+      "endMs": 48920,
+      "startFrame": 1235,
+      "endFrame": 1468
+    },
+    {
+      "index": 6,
+      "sahneId": "takvim_tekrar_ozet",
+      "lang": "tr",
+      "text": "Saat kaç Koliko je sati, kaçta U koliko sati, buçuk i po, aylar u maju! Özetle on bir on dört beş artı, dişil gün u sredu!",
+      "startMs": 49280,
+      "endMs": 69410,
+      "startFrame": 1478,
+      "endFrame": 2082
+    }
+  ]
+}

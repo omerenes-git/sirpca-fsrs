@@ -1,0 +1,381 @@
+{
+  "surum": 3,
+  "id": "u05-alt-03-u-vs-na",
+  "unite": "unite-05",
+  "sahneler": [
+    {
+      "id": "u_na_kopru",
+      "baslik": "1. u vs na Mantığı",
+      "altyaziBaslik": "Kapalı Mekân / Şehir (u) vs Yüzey / Kat / Etkinlik (na)",
+      "ornekSr": "u kući / u parku vs na stolu / na balkonu",
+      "startMs": 220,
+      "endMs": 25810,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Edat Seçimi: u (İçinde) vs na (Yüzey / Kat / Etkinlik)",
+        "etiket": "u parku · na balkonu",
+        "trParca": "Hangi mekânda hangi edat? →",
+        "trFiil": "u vs na",
+        "slotlar": [
+          {
+            "metin": "u kući · u zgradi",
+            "alt": "Kapalı oda / bina (u)",
+            "rol": "acc",
+            "gosterMs": 570,
+            "odakBitMs": 6668
+          },
+          {
+            "metin": "u parku · u Beogradu",
+            "alt": "Park & şehir (u)",
+            "rol": "ok",
+            "gosterMs": 7164,
+            "odakBitMs": 12620
+          },
+          {
+            "metin": "na stolu · na balkonu",
+            "alt": "Yüzey & balkon (na)",
+            "rol": "warn",
+            "gosterMs": 12860,
+            "odakBitMs": 19784
+          },
+          {
+            "metin": "na prvom spratu",
+            "alt": "Kat (na)",
+            "rol": "acc",
+            "gosterMs": 20414,
+            "odakBitMs": 25450
+          }
+        ],
+        "parantezBaslik": "Yüzey, duvar, balkon ve kat daima na!",
+        "parantezBasMs": 13160,
+        "parantezBitMs": 25450
+      }
+    },
+    {
+      "id": "posao_fakultet_tahmin",
+      "baslik": "2. İş & Fakülte Tuzağı",
+      "altyaziBaslik": "na poslu ve na fakultetu (Aktif Tahmin)",
+      "ornekSr": "Na fakultetu sam.",
+      "startMs": 25810,
+      "endMs": 56770,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Bina Görünse de u Almaz!",
+            "rol": "bad",
+            "gosterMs": 26110,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "u poslu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u fakultetu",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Etkinlik Alanı: Daima na!",
+            "rol": "ok",
+            "gosterMs": 29070,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Na poslu sam.",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Na fakultetu sam.",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Üniversitedeyim' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ja sam u fakultetu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Na fakultetu sam."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! posao ve fakultet etkinlik alanı olarak na alır: Na poslu sam. / Na fakultetu sam.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Üniversitede/işte asla u kullanılmaz → Na fakultetu sam.",
+          "kilitDurum": "Cevap: Na fakultetu sam.",
+          "kilitMesaj": "Doğru cevap: Na fakultetu sam. (na poslu, na fakultetu).",
+          "soruBasMs": 32550,
+          "geriSayimBasMs": 43340,
+          "geriSayimBitMs": 44890,
+          "cevapBasMs": 44890
+        }
+      }
+    },
+    {
+      "id": "u_na_ozet",
+      "baslik": "3. İstisnalar & Özet",
+      "altyaziBaslik": "u parku vs na balkonu ve u/na Özeti",
+      "ornekSr": "u parku · na balkonu · na poslu",
+      "startMs": 56770,
+      "endMs": 71890,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Açık Alan İstisnaları",
+            "rol": "warn",
+            "gosterMs": 57120,
+            "parcalar": [
+              {
+                "metin": "u parku",
+                "rol": "acc"
+              },
+              {
+                "metin": " (parkta) vs ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na balkonu",
+                "rol": "warn"
+              },
+              {
+                "metin": " (balkonda)",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "İş / Fakülte / Restoran",
+            "rol": "ok",
+            "gosterMs": 62952,
+            "parcalar": [
+              {
+                "metin": "na poslu · na fakultetu · u restoranu · u hotelu",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "u vs na ÖZETİ",
+        "ozetGosterMs": 67368,
+        "ozetParcalar": [
+          {
+            "metin": "kapalı alan / şehir / park = u",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "yüzey / kat / balkon / posao / fakultet = na",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u_na_kopru",
+      "lang": "tr",
+      "text": "Kapalı alan, oda, bina, şehir ve park için u seçilir: u kući, u sobi, u zgradi, u Beogradu, u parku!",
+      "startMs": 220,
+      "endMs": 12620
+    },
+    {
+      "index": 2,
+      "sahneId": "u_na_kopru",
+      "lang": "tr",
+      "text": "Yüzey, duvar, zemin, balkon ve kat için ise na seçilir: na stolu, na polici, na balkonu, na prvom spratu!",
+      "startMs": 12860,
+      "endMs": 25450
+    },
+    {
+      "index": 3,
+      "sahneId": "posao_fakultet_tahmin",
+      "lang": "tr",
+      "text": "Bina görünse bile iş ve üniversite sözcükleri etkinlik alanı sayıldığı için u almaz!",
+      "startMs": 25810,
+      "endMs": 32330
+    },
+    {
+      "index": 4,
+      "sahneId": "posao_fakultet_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Üniversitedeyim hangisi doğru? Ja sam u fakultetu mu, yoksa Na fakultetu sam mı? Düşün!",
+      "startMs": 32550,
+      "endMs": 43340
+    },
+    {
+      "index": 5,
+      "sahneId": "posao_fakultet_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Na fakultetu sam! Aynı şekilde işteyim de Na poslu sam olur; asla u poslu veya u fakultetu deme!",
+      "startMs": 44890,
+      "endMs": 56410
+    },
+    {
+      "index": 6,
+      "sahneId": "u_na_ozet",
+      "lang": "tr",
+      "text": "Parkta u parku, balkonda na balkonu; işte na poslu, fakültede na fakultetu! Özet: kapalı ve şehir u, yüzey ve etkinlik na!",
+      "startMs": 56770,
+      "endMs": 71490
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "u vs na Edat Seçim Laboratuvarı",
+    "aciklama": "Mekân veya yüzeyi seç; doğru edatı (u / na) ve Lokativ biçimini gör.",
+    "gruplar": [
+      {
+        "etiket": "Mekân",
+        "secenekler": [
+          {
+            "id": "oda",
+            "etiket": "Oda / Bina / Şehir"
+          },
+          {
+            "id": "park",
+            "etiket": "Park vs Balkon"
+          },
+          {
+            "id": "yuzey",
+            "etiket": "Masa / Raf / Duvar / Kat"
+          },
+          {
+            "id": "etkinlik",
+            "etiket": "İş & Üniversite"
+          }
+        ]
+      },
+      {
+        "etiket": "Bakış",
+        "secenekler": [
+          {
+            "id": "dogru",
+            "etiket": "Doğru Kullanım"
+          },
+          {
+            "id": "kural",
+            "etiket": "Karşıt Örnek"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "oda|dogru": {
+        "sr": "u kući · u kuhinji · u Beogradu",
+        "vurgu": "u",
+        "tr": "evde · mutfakta · Belgrad'da",
+        "kural": "Kapalı mekânlar ve şehirler u edatı alır."
+      },
+      "oda|kural": {
+        "sr": "u zgradi · u hotelu · u restoranu",
+        "vurgu": "u restoranu",
+        "tr": "binada · otelde · restoranda",
+        "kural": "Bina ve iç mekânlarda daima u + Lokativ kullanılır."
+      },
+      "park|dogru": {
+        "sr": "Deca su u parku.",
+        "vurgu": "u parku",
+        "tr": "Çocuklar parkta.",
+        "kural": "Açık alan olsa da park için u kullanılır (u parku)."
+      },
+      "park|kural": {
+        "sr": "Stolica je na balkonu.",
+        "vurgu": "na balkonu",
+        "tr": "Sandalye balkonda.",
+        "kural": "Balkon yüzey sayıldığı için na balkonu kullanılır."
+      },
+      "yuzey|dogru": {
+        "sr": "na stolu · na polici · na zidu · na podu",
+        "vurgu": "na polici",
+        "tr": "masada · rafta · duvarda · yerde",
+        "kural": "Her türlü yüzey (masa, raf, duvar, zemin) na alır."
+      },
+      "yuzey|kural": {
+        "sr": "na prvom spratu · na drugom spratu",
+        "vurgu": "na prvom",
+        "tr": "birinci katta · ikinci katta",
+        "kural": "Bina katları daima na + spratu ile söylenir."
+      },
+      "etkinlik|dogru": {
+        "sr": "Na poslu sam. · Na fakultetu sam.",
+        "vurgu": "Na poslu",
+        "tr": "İşteyim. · Üniversitedeyim.",
+        "kural": "posao ve fakultet daima na edatını alır (✗ u değil!)."
+      },
+      "etkinlik|kural": {
+        "sr": "Radim u školi, ali sam na fakultetu.",
+        "vurgu": "na fakultetu",
+        "tr": "Okulda çalışırım ama üniversitedeyim.",
+        "kural": "Okul (bina) → u školi; üniversite/fakülte → na fakultetu."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Ben şimdi işteyim, abim ise üniversitede.",
+        "kelimeler": [
+          "Sada",
+          "sam",
+          "na",
+          "poslu,",
+          "a",
+          "brat",
+          "je",
+          "na",
+          "fakultetu."
+        ],
+        "alternatifler": [
+          "Na poslu sam sada, a brat je na fakultetu."
+        ],
+        "kural": "posao ve fakultet etkinlik alanıdır → na poslu / na fakultetu; sam ve je 2. konumda."
+      },
+      {
+        "tr": "Fotoğraf duvarda, masa ise balkonda.",
+        "kelimeler": [
+          "Slika",
+          "je",
+          "na",
+          "zidu,",
+          "a",
+          "sto",
+          "na",
+          "balkonu."
+        ],
+        "kural": "duvar ve balkon yüzeydir → na zidu / na balkonu."
+      }
+    ]
+  }
+}

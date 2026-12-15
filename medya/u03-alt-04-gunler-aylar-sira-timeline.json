@@ -1,0 +1,169 @@
+{
+  "id": "u03-alt-04-gunler-aylar-sira",
+  "unite": "unite-03",
+  "baslik": "Günler, Aylar (u + gün/ay) ve Sıra Sayıları",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 73140,
+  "durationInFrames": 2195,
+  "sahneler": [
+    {
+      "id": "gun_ay_donusum",
+      "baslik": "1. Gün ve Aylar",
+      "altyaziBaslik": "Küçük Harf Yazımı ve u + Gün / Ay Dönüşümü",
+      "ornekSr": "u ponedeljak · u sredu · u maju",
+      "startMs": 220,
+      "endMs": 25170,
+      "startFrame": 7,
+      "endFrame": 755,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "gun_ay_donusum",
+          "lang": "tr",
+          "text": "Sırpçada günler ve aylar cümle içinde küçük harfle yazılır: ponedeljak, utorak, sreda, četvrtak, petak, subota, nedelja!",
+          "startMs": 220,
+          "endMs": 11800,
+          "startFrame": 7,
+          "endFrame": 354
+        },
+        {
+          "index": 2,
+          "sahneId": "gun_ay_donusum",
+          "lang": "tr",
+          "text": "Eril günler u ile değişmez: u ponedeljak, u petak! Aylar ise Lokativ u eki alır: u januaru, u maju, u decembru!",
+          "startMs": 12040,
+          "endMs": 24810,
+          "startFrame": 361,
+          "endFrame": 744
+        }
+      ]
+    },
+    {
+      "id": "carsamba_tahmin",
+      "baslik": "2. Dişil Gün -u",
+      "altyaziBaslik": "u sredu / u subotu / u nedelju (Aktif Tahmin)",
+      "ornekSr": "Vidimo se u sredu.",
+      "startMs": 25170,
+      "endMs": 56160,
+      "startFrame": 755,
+      "endFrame": 1685,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "carsamba_tahmin",
+          "lang": "tr",
+          "text": "Sonu a ile biten dişil günler u edatıyla birlikte -u ekine dönüşür: sreda, subota, nedelja!",
+          "startMs": 25170,
+          "endMs": 35170,
+          "startFrame": 755,
+          "endFrame": 1055
+        },
+        {
+          "index": 4,
+          "sahneId": "carsamba_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Çarşamba görüşürüz hangisi doğru? Vidimo se u sreda mı, yoksa Vidimo se u sredu mu? Düşün!",
+          "startMs": 35390,
+          "endMs": 44360,
+          "startFrame": 1062,
+          "endFrame": 1331
+        },
+        {
+          "index": 5,
+          "sahneId": "carsamba_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Vidimo se u sredu! Aynı şekilde cumartesi u subotu, pazar u nedelju olur!",
+          "startMs": 45910,
+          "endMs": 55800,
+          "startFrame": 1377,
+          "endFrame": 1674
+        }
+      ]
+    },
+    {
+      "id": "sira_sayisi_ozet",
+      "baslik": "3. Sıra Sayıları",
+      "altyaziBaslik": "prvi/prva/prvo · drugi · treći ve Özet",
+      "ornekSr": "prvi dan · druga godina · treće dete",
+      "startMs": 56160,
+      "endMs": 73140,
+      "startFrame": 1685,
+      "endFrame": 2195,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "sira_sayisi_ozet",
+          "lang": "tr",
+          "text": "Sıra sayıları ismin cinsiyetine uyar: prvi dan, druga godina, treće dete! Özet: günler ve aylar küçük harf, dişil gün u sredu, aylar u maju!",
+          "startMs": 56160,
+          "endMs": 72740,
+          "startFrame": 1685,
+          "endFrame": 2182
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "gun_ay_donusum",
+      "lang": "tr",
+      "text": "Sırpçada günler ve aylar cümle içinde küçük harfle yazılır: ponedeljak, utorak, sreda, četvrtak, petak, subota, nedelja!",
+      "startMs": 220,
+      "endMs": 11800,
+      "startFrame": 7,
+      "endFrame": 354
+    },
+    {
+      "index": 2,
+      "sahneId": "gun_ay_donusum",
+      "lang": "tr",
+      "text": "Eril günler u ile değişmez: u ponedeljak, u petak! Aylar ise Lokativ u eki alır: u januaru, u maju, u decembru!",
+      "startMs": 12040,
+      "endMs": 24810,
+      "startFrame": 361,
+      "endFrame": 744
+    },
+    {
+      "index": 3,
+      "sahneId": "carsamba_tahmin",
+      "lang": "tr",
+      "text": "Sonu a ile biten dişil günler u edatıyla birlikte -u ekine dönüşür: sreda, subota, nedelja!",
+      "startMs": 25170,
+      "endMs": 35170,
+      "startFrame": 755,
+      "endFrame": 1055
+    },
+    {
+      "index": 4,
+      "sahneId": "carsamba_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Çarşamba görüşürüz hangisi doğru? Vidimo se u sreda mı, yoksa Vidimo se u sredu mu? Düşün!",
+      "startMs": 35390,
+      "endMs": 44360,
+      "startFrame": 1062,
+      "endFrame": 1331
+    },
+    {
+      "index": 5,
+      "sahneId": "carsamba_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Vidimo se u sredu! Aynı şekilde cumartesi u subotu, pazar u nedelju olur!",
+      "startMs": 45910,
+      "endMs": 55800,
+      "startFrame": 1377,
+      "endFrame": 1674
+    },
+    {
+      "index": 6,
+      "sahneId": "sira_sayisi_ozet",
+      "lang": "tr",
+      "text": "Sıra sayıları ismin cinsiyetine uyar: prvi dan, druga godina, treće dete! Özet: günler ve aylar küçük harf, dişil gün u sredu, aylar u maju!",
+      "startMs": 56160,
+      "endMs": 72740,
+      "startFrame": 1685,
+      "endFrame": 2182
+    }
+  ]
+}

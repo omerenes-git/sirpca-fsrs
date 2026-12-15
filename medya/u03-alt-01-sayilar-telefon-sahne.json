@@ -1,0 +1,393 @@
+{
+  "surum": 3,
+  "id": "u03-alt-01-sayilar-telefon",
+  "unite": "unite-03",
+  "sahneler": [
+    {
+      "id": "sayilar_sandvic",
+      "baslik": "1. Sayı Kuruluşu",
+      "altyaziBaslik": "0–10 · 11–19 (-naest) · 20+ · 100/200/300/1000",
+      "ornekSr": "dvadeset jedan · trista · hiljada",
+      "startMs": 220,
+      "endMs": 27820,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "11–19 (-naest) ve 20+ Sayı Kuruluşu",
+        "etiket": "Onluk + Birlik (i Yok)",
+        "parcalar": [
+          {
+            "metin": "1–9",
+            "alt": "jedan…devet",
+            "rol": "acc",
+            "gosterMs": 570
+          },
+          {
+            "metin": "-naest",
+            "alt": "11–19 ekidir",
+            "rol": "warn",
+            "gosterMs": 5476
+          },
+          {
+            "metin": "dvadeset…",
+            "alt": "onluklar",
+            "rol": "ok",
+            "gosterMs": 12140
+          }
+        ],
+        "sonuc": {
+          "metin": "dvadeset jedan · trideset pet",
+          "alt": "Arada i bağlacı yok",
+          "gosterMs": 19034
+        },
+        "ornekler": [
+          {
+            "on": "100 → ",
+            "vurgulu": "sto",
+            "gosterMs": 22098
+          },
+          {
+            "on": "200 → ",
+            "vurgulu": "dvesta",
+            "gosterMs": 24090
+          },
+          {
+            "on": "300 / 1000 → ",
+            "vurgulu": "trista · hiljada",
+            "gosterMs": 25928
+          }
+        ],
+        "istisna": {
+          "kural": "1 vs 2 Cinsiyet: ",
+          "aciklama": "Tek başına jedan/dva, dişilde ",
+          "ornekler": "jedna · dve",
+          "gosterMs": 26660
+        }
+      }
+    },
+    {
+      "id": "onalti_tahmin",
+      "baslik": "2. Yazım Tuzağı",
+      "altyaziBaslik": "šesnaest / četrdeset / šezdeset Benzeşmesi (Aktif Tahmin)",
+      "ornekSr": "šesnaest · šezdeset · četrdeset",
+      "startMs": 27820,
+      "endMs": 55740,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Harf Düşmesi / Benzeşme Hatası",
+            "rol": "bad",
+            "gosterMs": 28120,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "šestnaest",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "šestdeset",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Doğru Ekavski Yazım",
+            "rol": "ok",
+            "gosterMs": 31030,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "šesnaest",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "četrdeset",
+                "rol": "warn"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "šezdeset",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: Sırpçada '16' nasıl doğru yazılır?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "šestnaest"
+            },
+            {
+              "id": "dogru",
+              "metin": "šesnaest"
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! šesnaest yazılırken t harfi düşer; 40 = četrdeset, 60 = šezdeset (t→d), 90 = devedeset.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! šest kökündeki t harfi 16'da düşer → šesnaest.",
+          "kilitDurum": "Cevap: šesnaest.",
+          "kilitMesaj": "Doğru cevap: šesnaest (16'da t düşer; 60'ta t→d: šezdeset).",
+          "soruBasMs": 34460,
+          "geriSayimBasMs": 42480,
+          "geriSayimBitMs": 44030,
+          "cevapBasMs": 44030
+        }
+      }
+    },
+    {
+      "id": "onluk_telefon_ozet",
+      "baslik": "3. Telefon & Özet",
+      "altyaziBaslik": "Telefon Numarasında Baştaki Sıfır ve Bir Sayısı",
+      "ornekSr": "Moj broj je nula, šest, jedan.",
+      "startMs": 55740,
+      "endMs": 73300,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Telefon Numarası (Baştaki Sıfır)",
+            "rol": "acc",
+            "gosterMs": 56090,
+            "parcalar": [
+              {
+                "metin": "061 → ",
+                "rol": "notr"
+              },
+              {
+                "metin": "nula, šest, jedan",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "baslik": "90 · 200 · 300 · 1000",
+            "rol": "warn",
+            "gosterMs": 63462,
+            "parcalar": [
+              {
+                "metin": "devedeset · dvesta · trista · hiljada",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "SAYILAR ÖZETİ",
+        "ozetGosterMs": 68095,
+        "ozetParcalar": [
+          {
+            "metin": "šesnaest (t yok)",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "četrdeset / šezdeset",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "0 = nula",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "sayilar_sandvic",
+      "lang": "tr",
+      "text": "Sırpçada on bir on dokuz arası temel sayıya naest eklenerek kurulur: jedanaest, dvanaest, trinaest, petnaest!",
+      "startMs": 220,
+      "endMs": 11900
+    },
+    {
+      "index": 2,
+      "sahneId": "sayilar_sandvic",
+      "lang": "tr",
+      "text": "Yirmiden sonra onluk ve birlik arasına i konmaz: dvadeset jedan, trideset pet! Yüz, iki yüz, üç yüz ve bin: sto, dvesta, trista, hiljada!",
+      "startMs": 12140,
+      "endMs": 27460
+    },
+    {
+      "index": 3,
+      "sahneId": "onalti_tahmin",
+      "lang": "tr",
+      "text": "On altı ve altmış sayılarında ünsüz benzeşmesi ve harf düşmesi olur.",
+      "startMs": 27820,
+      "endMs": 34240
+    },
+    {
+      "index": 4,
+      "sahneId": "onalti_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Sırpçada on altı nasıl doğru yazılır? šestnaest mi, yoksa šesnaest mi? Düşün!",
+      "startMs": 34460,
+      "endMs": 42480
+    },
+    {
+      "index": 5,
+      "sahneId": "onalti_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: šesnaest! T harfi düşer! Kırk četrdeset, altmış ise t sesi d ye dönerek šezdeset yazılır!",
+      "startMs": 44030,
+      "endMs": 55380
+    },
+    {
+      "index": 6,
+      "sahneId": "onluk_telefon_ozet",
+      "lang": "tr",
+      "text": "Telefon numarası okunurken baştaki sıfır korunur: nula, šest, jedan, dva, tri! Tek başına bir jedan, dişil önünde jedna olur; özetle šesnaest ve dvesta biçimlerini unutma!",
+      "startMs": 55740,
+      "endMs": 72900
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sırpça Sayı & Yazım Tuzağı Laboratuvarı",
+    "aciklama": "Sayı dilimini seç; düz ve tuzaklı sayıların doğru yazımını karşılaştır.",
+    "gruplar": [
+      {
+        "etiket": "Basamak",
+        "secenekler": [
+          {
+            "id": "teens",
+            "etiket": "11–19 (-naest)"
+          },
+          {
+            "id": "tens",
+            "etiket": "20–90 (Onluklar)"
+          },
+          {
+            "id": "hundreds",
+            "etiket": "100–1000"
+          },
+          {
+            "id": "phone",
+            "etiket": "Telefon 064…"
+          }
+        ]
+      },
+      {
+        "etiket": "Odak",
+        "secenekler": [
+          {
+            "id": "ornek",
+            "etiket": "Doğru Biçim"
+          },
+          {
+            "id": "tuzak",
+            "etiket": "Yazım Tuzağı"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "teens|ornek": {
+        "sr": "jedanaest · dvanaest · petnaest",
+        "vurgu": "dvanaest",
+        "tr": "11 · 12 · 15",
+        "kural": "11–19 arası temel sayının sonuna -naest getirilir."
+      },
+      "teens|tuzak": {
+        "sr": "šesnaest (✗ šestnaest)",
+        "vurgu": "šesnaest",
+        "tr": "16 (t düşer)",
+        "kural": "16'da šest kökündeki t harfi yazılmaz ve okunmaz: šesnaest."
+      },
+      "tens|ornek": {
+        "sr": "dvadeset · trideset · pedeset",
+        "vurgu": "pedeset",
+        "tr": "20 · 30 · 50",
+        "kural": "20+ bileşiklerde onluk ve birlik arasına i konmaz: trideset pet (35)."
+      },
+      "tens|tuzak": {
+        "sr": "četrdeset · šezdeset · devedeset",
+        "vurgu": "šezdeset",
+        "tr": "40 · 60 · 90",
+        "kural": "40 = četrdeset, 60 = šezdeset (t→d), 90 = devedeset."
+      },
+      "hundreds|ornek": {
+        "sr": "sto · dvesta · trista · hiljada",
+        "vurgu": "dvesta",
+        "tr": "100 · 200 · 300 · 1000",
+        "kural": "Yüzler basamağında özel biçimler: sto (100), dvesta (200), trista (300)."
+      },
+      "hundreds|tuzak": {
+        "sr": "dvesta (✗ dvasto değil)",
+        "vurgu": "dvesta",
+        "tr": "200 (Ekavski)",
+        "kural": "Standart Sırpçada 200 için dvesta, 300 için trista kullanılır."
+      },
+      "phone|ornek": {
+        "sr": "nula, šest, četiri, dva, pet",
+        "vurgu": "nula",
+        "tr": "064-25…",
+        "kural": "Telefon numarasında baştaki sıfır (nula) mutlaka söylenir."
+      },
+      "phone|tuzak": {
+        "sr": "nula, šest, jedan (1 = jedan)",
+        "vurgu": "jedan",
+        "tr": "061…",
+        "kural": "Tek başına 1 sayılırken eril biçim jedan kullanılır."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Telefon numaram sıfır, altı, bir, üç.",
+        "kelimeler": [
+          "Moj",
+          "broj",
+          "telefona",
+          "je",
+          "nula,",
+          "šest,",
+          "jedan,",
+          "tri."
+        ],
+        "kural": "Telefon numaralarında baştaki sıfır nula olarak korunur."
+      },
+      {
+        "tr": "On altı ve altmış: šesnaest i šezdeset.",
+        "kelimeler": [
+          "šesnaest",
+          "i",
+          "šezdeset"
+        ],
+        "kural": "16'da t düşer (šesnaest), 60'ta t→d benzeşir (šezdeset)."
+      }
+    ]
+  }
+}

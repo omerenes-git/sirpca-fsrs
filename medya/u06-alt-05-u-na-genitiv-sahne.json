@@ -1,0 +1,422 @@
+{
+  "surum": 3,
+  "id": "u06-alt-05-u-na-genitiv",
+  "unite": "unite-06",
+  "sahneler": [
+    {
+      "id": "yer_sandvic",
+      "baslik": "1. Lokativ vs Genitiv",
+      "altyaziBaslik": "u/na (+ -u / -i) vs ispred/iza/pored/ispod/iznad/blizu (+ -a / -e)",
+      "ornekSr": "Knjiga je na polici, a ključ ispod stola.",
+      "startMs": 220,
+      "endMs": 26510,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "İki Yer Sistemi: Lokativ (u/na) vs Genitiv (Diğer Edatlar)",
+        "etiket": "u/na (-u/-i) · Diğer (+ -a/-e)",
+        "parcalar": [
+          {
+            "metin": "u / na + Lokativ",
+            "alt": "-u (e./n.) · -i (d., k→c)",
+            "rol": "acc",
+            "gosterMs": 570
+          },
+          {
+            "metin": "pored / ispod / blizu",
+            "alt": "ve ispred/iza/iznad",
+            "rol": "warn",
+            "gosterMs": 10960
+          },
+          {
+            "metin": "+ Genitiv (-a / -e)",
+            "alt": "stola · kuhinje · kuće",
+            "rol": "ok",
+            "gosterMs": 17796
+          }
+        ],
+        "sonuc": {
+          "metin": "na polici vs ispod stola",
+          "alt": "Lokativ (-i) vs Genitiv (-a)",
+          "gosterMs": 20834
+        },
+        "ornekler": [
+          {
+            "on": "Lokativ → ",
+            "vurgulu": "u apoteci · u Beogradu",
+            "gosterMs": 22808
+          },
+          {
+            "on": "nema → ",
+            "vurgulu": "U sobi nema stola.",
+            "gosterMs": 24631
+          }
+        ],
+        "istisna": {
+          "kural": "Dikkat çifti: ",
+          "aciklama": "park u, balkon na: ",
+          "ornekler": "u parku · na balkonu",
+          "gosterMs": 25350
+        }
+      }
+    },
+    {
+      "id": "yer_tekrar_tahmin",
+      "baslik": "2. İki Tuzağı Çöz",
+      "altyaziBaslik": "ispod stola + na poslu (Aktif Tahmin)",
+      "ornekSr": "Ključ je ispod stola i radim na poslu.",
+      "startMs": 26510,
+      "endMs": 57640,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Çifte Edat/Hâl Hatası",
+            "rol": "bad",
+            "gosterMs": 26810,
+            "parcalar": [
+              {
+                "metin": "✗ ispod ",
+                "rol": "bad"
+              },
+              {
+                "metin": "sto",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u poslu",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ ispod + stola (Gen) · na + poslu (Lok)",
+            "rol": "ok",
+            "gosterMs": 29335,
+            "parcalar": [
+              {
+                "metin": "✓ ispod ",
+                "rol": "ok"
+              },
+              {
+                "metin": "stola",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✓ radim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na poslu",
+                "rol": "warn",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Anahtar masanın altında ve işte çalışıyorum' hangisi?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ključ je ispod sto i radim u poslu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ključ je ispod stola i radim na poslu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! ispod → Genitiv stola (stol- + -a); iş etkinliği → na poslu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! ispod sonrası stola, posao için ise u değil na poslu kullanılır.",
+          "kilitDurum": "Cevap: Ključ je ispod stola i radim na poslu.",
+          "kilitMesaj": "Doğru cevap: Ključ je ispod stola i radim na poslu.",
+          "soruBasMs": 32380,
+          "geriSayimBasMs": 45270,
+          "geriSayimBitMs": 46820,
+          "cevapBasMs": 46820
+        }
+      }
+    },
+    {
+      "id": "yer_tekrar_ozet",
+      "baslik": "3. Var/Yok & Özet",
+      "altyaziBaslik": "u sobi nema stola ve Yer Özeti",
+      "ornekSr": "U sobi je sto, ali nema stolice.",
+      "startMs": 57640,
+      "endMs": 69420,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Yokluk (nema + Genitiv)",
+            "rol": "warn",
+            "gosterMs": 57990,
+            "parcalar": [
+              {
+                "metin": "U sobi je sto.",
+                "rol": "acc"
+              },
+              {
+                "metin": " → ",
+                "rol": "notr"
+              },
+              {
+                "metin": "U sobi nema stolice / stola.",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "baslik": "iz + Genitiv vs u + Lokativ",
+            "rol": "ok",
+            "gosterMs": 62420,
+            "parcalar": [
+              {
+                "metin": "iz Beograda (köken) vs živim u Beogradu (yer)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "YER EDATLARI TEKRARI ÖZETİ",
+        "ozetGosterMs": 65834,
+        "ozetParcalar": [
+          {
+            "metin": "u/na → Lokativ (-u/-i)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "diğer yer edatları & nema → Genitiv (-a/-e)",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "yer_sandvic",
+      "lang": "tr",
+      "text": "u ve na Lokativ ister: eril nötr u, dişil i: u Beogradu, u kuhinji, u apoteci, na stolu!",
+      "startMs": 220,
+      "endMs": 10720
+    },
+    {
+      "index": 2,
+      "sahneId": "yer_sandvic",
+      "lang": "tr",
+      "text": "Pored, ispod, ispred, iza, iznad, blizu ve nema ise Genitiv alır: pored kuhinje, blizu kuće, nema stola!",
+      "startMs": 10960,
+      "endMs": 26150
+    },
+    {
+      "index": 3,
+      "sahneId": "yer_tekrar_tahmin",
+      "lang": "tr",
+      "text": "Hem Genitiv ekini hem de na poslu istisnasını aynı cümlede kontrol edelim!",
+      "startMs": 26510,
+      "endMs": 32160
+    },
+    {
+      "index": 4,
+      "sahneId": "yer_tekrar_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Anahtar masanın altında ve işte çalışıyorum hangisi doğru? Ispod sto i u poslu mu, yoksa Ispod stola i na poslu mu? Düşün!",
+      "startMs": 32380,
+      "endMs": 45270
+    },
+    {
+      "index": 5,
+      "sahneId": "yer_tekrar_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Ključ je ispod stola i radim na poslu! Ispod sonrası stola, iş ise na poslu olur!",
+      "startMs": 46820,
+      "endMs": 57280
+    },
+    {
+      "index": 6,
+      "sahneId": "yer_tekrar_ozet",
+      "lang": "tr",
+      "text": "Parkta u parku, balkonda na balkonu! Özetle u ve na Lokativdir, diğer yer edatları ve nema Genitiv ister!",
+      "startMs": 57640,
+      "endMs": 69020
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Lokativ vs Genitiv (Ünite 1–5 Yer Karşılaştırması)",
+    "aciklama": "Edat ve yeri seç; aynı şehir/mekânda eklerin nasıl değiştiğini karşılaştır.",
+    "gruplar": [
+      {
+        "etiket": "Edat",
+        "secenekler": [
+          {
+            "id": "u_na",
+            "etiket": "u / na (Lokativ)"
+          },
+          {
+            "id": "iz",
+            "etiket": "iz (Köken Genitiv)"
+          },
+          {
+            "id": "pored",
+            "etiket": "pored / blizu (+ Gen)"
+          },
+          {
+            "id": "nema",
+            "etiket": "nema (Yok + Gen)"
+          }
+        ]
+      },
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "beograd",
+            "etiket": "Beograd (eril)"
+          },
+          {
+            "id": "kuca",
+            "etiket": "kuća (dişil)"
+          },
+          {
+            "id": "sto",
+            "etiket": "sto (masa, stol-)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "u_na|beograd": {
+        "sr": "Živim u Beogradu.",
+        "cins": "eril",
+        "vurgu": "Beogradu",
+        "tr": "Belgrad'da yaşıyorum.",
+        "kural": "u + Lokativ eril → -u: u Beogradu."
+      },
+      "u_na|kuca": {
+        "sr": "Ona je u kući.",
+        "cins": "disil",
+        "vurgu": "kući",
+        "tr": "O evde.",
+        "kural": "u + Lokativ dişil → -i: u kući."
+      },
+      "u_na|sto": {
+        "sr": "Knjiga je na stolu.",
+        "cins": "eril",
+        "vurgu": "na stolu",
+        "tr": "Kitap masada.",
+        "kural": "na + Lokativ (stol- + u) → na stolu."
+      },
+      "iz|beograd": {
+        "sr": "Marko je iz Beograda.",
+        "cins": "eril",
+        "vurgu": "iz Beograda",
+        "tr": "Marko Belgrad'dan.",
+        "kural": "iz + Genitiv eril → -a: iz Beograda (u Beogradu ile karıştırma!)."
+      },
+      "iz|kuca": {
+        "sr": "Izlazi iz kuće.",
+        "cins": "disil",
+        "vurgu": "iz kuće",
+        "tr": "Evden çıkıyor.",
+        "kural": "iz + Genitiv dişil → -e: iz kuće."
+      },
+      "iz|sto": {
+        "sr": "od stola",
+        "cins": "eril",
+        "vurgu": "stola",
+        "tr": "masadan",
+        "kural": "od + eril Genitiv -a → od stola."
+      },
+      "pored|beograd": {
+        "sr": "Zemun je pored Beograda.",
+        "cins": "eril",
+        "vurgu": "Beograda",
+        "tr": "Zemun Belgrad'ın yanında.",
+        "kural": "pored + eril Genitiv -a → Beograda."
+      },
+      "pored|kuca": {
+        "sr": "Prodavnica je blizu kuće.",
+        "cins": "disil",
+        "vurgu": "blizu kuće",
+        "tr": "Mağaza evin yakınında.",
+        "kural": "blizu + dişil Genitiv -e → kuće."
+      },
+      "pored|sto": {
+        "sr": "Stolica je pored stola.",
+        "cins": "eril",
+        "vurgu": "stola",
+        "tr": "Sandalye masanın yanında.",
+        "kural": "pored + stol- + -a → pored stola."
+      },
+      "nema|beograd": {
+        "sr": "Ovde nema velikog grada.",
+        "cins": "eril",
+        "vurgu": "grada",
+        "tr": "Burada büyük şehir yok.",
+        "kural": "nema + eril Genitiv -a."
+      },
+      "nema|kuca": {
+        "sr": "U ovom selu nema nove kuće.",
+        "cins": "disil",
+        "vurgu": "kuće",
+        "tr": "Bu köyde yeni ev yok.",
+        "kural": "nema + dişil Genitiv -e → kuće."
+      },
+      "nema|sto": {
+        "sr": "U sobi nema stola.",
+        "cins": "eril",
+        "vurgu": "nema stola",
+        "tr": "Odada masa yok.",
+        "kural": "nema + Genitiv -a → nema stola."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "O Belgrad'dan ama şimdi İstanbul'da yaşıyor.",
+        "kelimeler": [
+          "On",
+          "je",
+          "iz",
+          "Beograda,",
+          "ali",
+          "sada",
+          "živi",
+          "u",
+          "Istanbulu."
+        ],
+        "kural": "iz Beograda (köken → Genitiv -a) vs u Istanbulu (bulunma → Lokativ -u)."
+      },
+      {
+        "tr": "Eczane sağda, mağaza ise evin yakınında.",
+        "kelimeler": [
+          "Apoteka",
+          "je",
+          "desno,",
+          "a",
+          "prodavnica",
+          "je",
+          "blizu",
+          "kuće."
+        ],
+        "kural": "blizu + Genitiv dişil → blizu kuće."
+      }
+    ]
+  }
+}

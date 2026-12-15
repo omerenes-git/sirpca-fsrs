@@ -1,0 +1,169 @@
+{
+  "id": "u05-alt-04-genitiv-edatlar-nema",
+  "unite": "unite-05",
+  "baslik": "Diğer Yer Edatları (+ Genitiv) ve Yokluk (nema + Genitiv)",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 79260,
+  "durationInFrames": 2378,
+  "sahneler": [
+    {
+      "id": "genitiv_sandvic",
+      "baslik": "1. Edat + Genitiv",
+      "altyaziBaslik": "ispred / iza / pored / ispod / iznad / blizu + -a (e./n.) · -e (d.)",
+      "ornekSr": "ispred kuće · pored prozora · ispod stola",
+      "startMs": 220,
+      "endMs": 29470,
+      "startFrame": 7,
+      "endFrame": 884,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "genitiv_sandvic",
+          "lang": "tr",
+          "text": "Önünde ispred, arkasında iza, yanında pored, altında ispod, üstünde iznad ve yakınında blizu edatları Genitiv ister!",
+          "startMs": 220,
+          "endMs": 17680,
+          "startFrame": 7,
+          "endFrame": 530
+        },
+        {
+          "index": 2,
+          "sahneId": "genitiv_sandvic",
+          "lang": "tr",
+          "text": "Genitivde eril ve nötr a, dişil e alır: pored stola, ispod kreveta, ispred kuće, blizu prodavnice!",
+          "startMs": 17920,
+          "endMs": 29110,
+          "startFrame": 538,
+          "endFrame": 873
+        }
+      ]
+    },
+    {
+      "id": "nema_tahmin",
+      "baslik": "2. nema + Genitiv",
+      "altyaziBaslik": "Yokluk Kalıbı: nema + Genitiv (Aktif Tahmin)",
+      "ornekSr": "U sobi nema stola.",
+      "startMs": 29470,
+      "endMs": 63810,
+      "startFrame": 884,
+      "endFrame": 1914,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "nema_tahmin",
+          "lang": "tr",
+          "text": "Varlık U sobi je sto diye söylenir; ama yok derken nema ismi Genitiv hâline çevirir!",
+          "startMs": 29470,
+          "endMs": 38760,
+          "startFrame": 884,
+          "endFrame": 1163
+        },
+        {
+          "index": 4,
+          "sahneId": "nema_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Odada masa yok hangisi doğru? U sobi nema sto mu, yoksa U sobi nema stola mı? Düşün!",
+          "startMs": 38980,
+          "endMs": 50310,
+          "startFrame": 1169,
+          "endFrame": 1509
+        },
+        {
+          "index": 5,
+          "sahneId": "nema_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: U sobi nema stola! Yokluk bildiren nema sonrası stol köküne a eklenir: stola, nema lampe!",
+          "startMs": 51860,
+          "endMs": 63450,
+          "startFrame": 1556,
+          "endFrame": 1904
+        }
+      ]
+    },
+    {
+      "id": "var_yok_ozet",
+      "baslik": "3. Arasında & Özet",
+      "altyaziBaslik": "između X i Y · Var (je/su) vs Yok (nema + Genitiv)",
+      "ornekSr": "Lampa je između stola i police.",
+      "startMs": 63810,
+      "endMs": 79260,
+      "startFrame": 1914,
+      "endFrame": 2378,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "var_yok_ozet",
+          "lang": "tr",
+          "text": "İki şey arasında između kullanılır: između stola i police! Özetle bu edatlar ve nema daima Genitiv a veya e ister!",
+          "startMs": 63810,
+          "endMs": 78860,
+          "startFrame": 1914,
+          "endFrame": 2366
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "genitiv_sandvic",
+      "lang": "tr",
+      "text": "Önünde ispred, arkasında iza, yanında pored, altında ispod, üstünde iznad ve yakınında blizu edatları Genitiv ister!",
+      "startMs": 220,
+      "endMs": 17680,
+      "startFrame": 7,
+      "endFrame": 530
+    },
+    {
+      "index": 2,
+      "sahneId": "genitiv_sandvic",
+      "lang": "tr",
+      "text": "Genitivde eril ve nötr a, dişil e alır: pored stola, ispod kreveta, ispred kuće, blizu prodavnice!",
+      "startMs": 17920,
+      "endMs": 29110,
+      "startFrame": 538,
+      "endFrame": 873
+    },
+    {
+      "index": 3,
+      "sahneId": "nema_tahmin",
+      "lang": "tr",
+      "text": "Varlık U sobi je sto diye söylenir; ama yok derken nema ismi Genitiv hâline çevirir!",
+      "startMs": 29470,
+      "endMs": 38760,
+      "startFrame": 884,
+      "endFrame": 1163
+    },
+    {
+      "index": 4,
+      "sahneId": "nema_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Odada masa yok hangisi doğru? U sobi nema sto mu, yoksa U sobi nema stola mı? Düşün!",
+      "startMs": 38980,
+      "endMs": 50310,
+      "startFrame": 1169,
+      "endFrame": 1509
+    },
+    {
+      "index": 5,
+      "sahneId": "nema_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: U sobi nema stola! Yokluk bildiren nema sonrası stol köküne a eklenir: stola, nema lampe!",
+      "startMs": 51860,
+      "endMs": 63450,
+      "startFrame": 1556,
+      "endFrame": 1904
+    },
+    {
+      "index": 6,
+      "sahneId": "var_yok_ozet",
+      "lang": "tr",
+      "text": "İki şey arasında između kullanılır: između stola i police! Özetle bu edatlar ve nema daima Genitiv a veya e ister!",
+      "startMs": 63810,
+      "endMs": 78860,
+      "startFrame": 1914,
+      "endFrame": 2366
+    }
+  ]
+}

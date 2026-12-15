@@ -1,0 +1,363 @@
+{
+  "surum": 3,
+  "id": "u06-alt-06-yedi-kritik-hata",
+  "unite": "unite-06",
+  "sahneler": [
+    {
+      "id": "yedi_hata_donusum",
+      "baslik": "1. İlk 5 Kritik Hata",
+      "altyaziBaslik": "Sam→Student sam · ne imam→nemam · godine→godina · tuširamo se→se tuširamo · nikad ne",
+      "ornekSr": "Student sam, nemam brata i nikad ne kasnim.",
+      "startMs": 220,
+      "endMs": 22210,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Türklerin En Sık Yaptığı İlk 5 Kritik Hata (FLIP)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "1. *Sam student → ✓ Student sam. · 2. *imam ne → ✓ nemam",
+            "aciklama": "Kısa biti klitiktir, başta duramaz; nemam tek kelimedir.",
+            "parcalar": [
+              {
+                "id": "h1",
+                "metin": "Student sam.",
+                "alt": "1 · klitik 2. sıra",
+                "rol": "acc"
+              },
+              {
+                "id": "h2",
+                "metin": "Nemam brata.",
+                "alt": "2 · tek kelime nemam",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 11360,
+            "etiket": "3. 28 godina · 4. Mi se tuširamo · 5. Nikad ne pijem",
+            "aciklama": "5+ / 11–14 → godina; se 2. sırada; nikad çift olumsuz ister.",
+            "parcalar": [
+              {
+                "id": "h1",
+                "metin": "Imam 28 godina.",
+                "alt": "3 · 5+ → godina",
+                "rol": "warn"
+              },
+              {
+                "id": "h2",
+                "metin": "Mi se tuširamo.",
+                "alt": "4 · se 2. konumda",
+                "rol": "acc"
+              },
+              {
+                "id": "h3",
+                "metin": "Nikad ne pijem.",
+                "alt": "5 · çift olumsuz!",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kritik_hata_tahmin",
+      "baslik": "2. Son 2 Kritik Hata",
+      "altyaziBaslik": "na poslu ve Sve je dobro (Aktif Tahmin)",
+      "ornekSr": "Student sam i sve je dobro.",
+      "startMs": 22210,
+      "endMs": 51960,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Hata 6: *u poslu → ✓ na poslu",
+            "rol": "warn",
+            "gosterMs": 22510,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "u poslu",
+                "rol": "bad"
+              },
+              {
+                "metin": " → ✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Na poslu sam.",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "Hata 7: *Sve je dobre → ✓ Sve je dobro.",
+            "rol": "ok",
+            "gosterMs": 26080,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Sve je dobre",
+                "rol": "bad"
+              },
+              {
+                "metin": " → ✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Sve je dobro.",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Öğrenciyim ve her şey iyi' hangisi hatasız?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sam student i sve je dobre."
+            },
+            {
+              "id": "dogru",
+              "metin": "Student sam i sve je dobro."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sam klitiktir (Student sam) ve sve daima nötr tekil uyum alır (Sve je dobro.).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Hem sam başa gelmez hem sve je dobro olmalıdır → Student sam i sve je dobro.",
+          "kilitDurum": "Cevap: Student sam i sve je dobro.",
+          "kilitMesaj": "Doğru cevap: Student sam i sve je dobro.",
+          "soruBasMs": 30170,
+          "geriSayimBasMs": 41050,
+          "geriSayimBitMs": 42600,
+          "cevapBasMs": 42600
+        }
+      }
+    },
+    {
+      "id": "yedi_kural_ozet",
+      "baslik": "3. 7 Altın Kural",
+      "altyaziBaslik": "7 Hataya Karşı Refleks Kontrol Listesi",
+      "ornekSr": "Na poslu sam i sve je dobro.",
+      "startMs": 51960,
+      "endMs": 63114,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Hata 1–4 Kontrolü",
+            "rol": "acc",
+            "gosterMs": 52310,
+            "parcalar": [
+              {
+                "metin": "1. Student sam · 2. Nemam · 3. 28 godina · 4. Mi se tuširamo",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "baslik": "Hata 5–7 Kontrolü",
+            "rol": "warn",
+            "gosterMs": 56477,
+            "parcalar": [
+              {
+                "metin": "5. Nikad ne pijem · 6. Na poslu sam · 7. Sve je dobro",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "7 KRİTİK TÜRK HATASI ÖZETİ",
+        "ozetGosterMs": 59703,
+        "ozetParcalar": [
+          {
+            "metin": "klitik 2. sıra",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "nemam & nikad ne",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "na poslu · Sve je dobro",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "yedi_hata_donusum",
+      "lang": "tr",
+      "text": "Yedi Türk hatasını temizliyoruz! Bir: sam başta olmaz, Student sam! İki: tek kelime Nemam brata!",
+      "startMs": 220,
+      "endMs": 11120
+    },
+    {
+      "index": 2,
+      "sahneId": "yedi_hata_donusum",
+      "lang": "tr",
+      "text": "Üç: yirmi sekizde godina! Dört: Mi se tuširamo! Beş: çift olumsuz şart, Nikad ne pijem kafu!",
+      "startMs": 11360,
+      "endMs": 21850
+    },
+    {
+      "index": 3,
+      "sahneId": "kritik_hata_tahmin",
+      "lang": "tr",
+      "text": "Altıncı hata u poslu yerine na poslu; yedinci hata ise sve kelimesinin cinsiyetidir!",
+      "startMs": 22210,
+      "endMs": 29950
+    },
+    {
+      "index": 4,
+      "sahneId": "kritik_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Öğrenciyim ve her şey iyi hangisi doğru? Sam student i sve je dobre mi, yoksa Student sam i sve je dobro mı? Düşün!",
+      "startMs": 30170,
+      "endMs": 41050
+    },
+    {
+      "index": 5,
+      "sahneId": "kritik_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Student sam i sve je dobro! Sam başa gelmez, sve ise nötr tekil olduğu için dobro alır!",
+      "startMs": 42600,
+      "endMs": 51600
+    },
+    {
+      "index": 6,
+      "sahneId": "yedi_kural_ozet",
+      "lang": "tr",
+      "text": "Yedi refleks: klitik ikinci sırada, nemam bitişik, beş artı godina, na poslu ve Sve je dobro!",
+      "startMs": 51960,
+      "endMs": 62714
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "7 Kritik Hatayı Düzeltme FLIP Laboratuvarı",
+    "aciklama": "Durumu seçerek Türk öğrencilerin en sık yaptığı 7 hatanın doğru şeklini canlı gör.",
+    "durumlar": [
+      {
+        "id": "h12",
+        "etiket": "Hata 1–2 (Klitik & nemam)",
+        "kural": "*Sam Enes → Ja sam Enes / Student sam; *Ja imam ne → Nemam brata.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Student sam,",
+            "alt": "1 · sam 2. sırada",
+            "rol": "acc"
+          },
+          {
+            "id": "b",
+            "metin": "nemam brata.",
+            "alt": "2 · tek kelime nemam",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "h345",
+        "etiket": "Hata 3–5 (godina, se, nikad ne)",
+        "kural": "11–14 / 5+ → godina; *Mi tuširamo se → Mi se tuširamo; nikad + ne şart.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Imamo 14 godina,",
+            "alt": "3 · 11–14 → godina",
+            "rol": "warn"
+          },
+          {
+            "id": "b",
+            "metin": "mi se tuširamo",
+            "alt": "4 · se 2. sırada",
+            "rol": "acc"
+          },
+          {
+            "id": "c",
+            "metin": "i nikad ne kasnimo.",
+            "alt": "5 · nikad + ne",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "h67",
+        "etiket": "Hata 6–7 (na poslu & Sve je dobro)",
+        "kural": "*u poslu değil → na poslu; *Sve je dobre değil → Sve je dobro.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Na poslu sam",
+            "alt": "6 · posao → na",
+            "rol": "warn"
+          },
+          {
+            "id": "b",
+            "metin": "i sve je dobro.",
+            "alt": "7 · sve nötr tekil!",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Akşamları asla televizyon izlemem. (hata düzeltmeli)",
+        "kelimeler": [
+          "Nikad",
+          "ne",
+          "gledam",
+          "televiziju",
+          "uveče."
+        ],
+        "alternatifler": [
+          "Uveče nikad ne gledam televiziju."
+        ],
+        "kural": "nikad ile çift olumsuzluk ne zorunludur."
+      },
+      {
+        "tr": "Dairem birinci katta ve şu an işteyim.",
+        "kelimeler": [
+          "Moj",
+          "stan",
+          "je",
+          "na",
+          "prvom",
+          "spratu,",
+          "a",
+          "ja",
+          "sam",
+          "na",
+          "poslu."
+        ],
+        "kural": "katta = na prvom spratu; işte = na poslu."
+      }
+    ]
+  }
+}

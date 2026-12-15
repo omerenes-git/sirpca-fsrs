@@ -1,0 +1,169 @@
+{
+  "id": "u07-alt-01-akuzativ-nesne",
+  "unite": "unite-07",
+  "baslik": "Akuzativ — Doğrudan Nesne Hâli (Yiyecek & İçecek)",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 66240,
+  "durationInFrames": 1988,
+  "sahneler": [
+    {
+      "id": "akuzativ_sandvic",
+      "baslik": "1. Nesne Ekleri",
+      "altyaziBaslik": "Dişil -a → -u · Cansız Eril & Nötr Ø · Sayı Uyumu jednu",
+      "ornekSr": "Jedem jabuku, pijem čaj i mleko.",
+      "startMs": 220,
+      "endMs": 23750,
+      "startFrame": 7,
+      "endFrame": 712,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "akuzativ_sandvic",
+          "lang": "tr",
+          "text": "Doğrudan nesnede dişil isim u alır: jabuka olur jabuku, voda olur vodu, kafa olur kafu!",
+          "startMs": 220,
+          "endMs": 11630,
+          "startFrame": 7,
+          "endFrame": 349
+        },
+        {
+          "index": 2,
+          "sahneId": "akuzativ_sandvic",
+          "lang": "tr",
+          "text": "Cansız eril hleb, čaj, sir ve nötr mleko, meso değişmez; dişil bir sayısı jednu olur: jednu vodu!",
+          "startMs": 11870,
+          "endMs": 23390,
+          "startFrame": 356,
+          "endFrame": 702
+        }
+      ]
+    },
+    {
+      "id": "corba_cay_tahmin",
+      "baslik": "2. Çorba & Çay Tuzağı",
+      "altyaziBaslik": "Jedem supu + Değişmeyen čaj (Aktif Tahmin)",
+      "ornekSr": "Jedem supu i pijem čaj.",
+      "startMs": 23750,
+      "endMs": 53330,
+      "startFrame": 712,
+      "endFrame": 1600,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "corba_cay_tahmin",
+          "lang": "tr",
+          "text": "Sırpçada çorba içilmez yenir; çay ise cansız eril olduğu için Akuzativde ek almaz!",
+          "startMs": 23750,
+          "endMs": 31200,
+          "startFrame": 712,
+          "endFrame": 936
+        },
+        {
+          "index": 4,
+          "sahneId": "corba_cay_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Çorba ve çay hangisi doğru? Pijem supu i čaja mı, yoksa Jedem supu i pijem čaj mi? Düşün!",
+          "startMs": 31420,
+          "endMs": 41940,
+          "startFrame": 943,
+          "endFrame": 1258
+        },
+        {
+          "index": 5,
+          "sahneId": "corba_cay_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Jedem supu i pijem čaj! supa dişil olduğu için supu, čaj ise cansız eril kalır!",
+          "startMs": 43490,
+          "endMs": 52970,
+          "startFrame": 1305,
+          "endFrame": 1589
+        }
+      ]
+    },
+    {
+      "id": "akuzativ_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Canlı vs Cansız Eril ve Akuzativ Özet",
+      "ornekSr": "Jedem ribu i salatu.",
+      "startMs": 53330,
+      "endMs": 66240,
+      "startFrame": 1600,
+      "endFrame": 1988,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "akuzativ_ozet",
+          "lang": "tr",
+          "text": "Canlı eril brata a alır ama yiyecek sendvič, čaj değişmez! Özetle dişil u olur, supu yenir, cansız eril ve nötr kalır!",
+          "startMs": 53330,
+          "endMs": 65840,
+          "startFrame": 1600,
+          "endFrame": 1975
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "akuzativ_sandvic",
+      "lang": "tr",
+      "text": "Doğrudan nesnede dişil isim u alır: jabuka olur jabuku, voda olur vodu, kafa olur kafu!",
+      "startMs": 220,
+      "endMs": 11630,
+      "startFrame": 7,
+      "endFrame": 349
+    },
+    {
+      "index": 2,
+      "sahneId": "akuzativ_sandvic",
+      "lang": "tr",
+      "text": "Cansız eril hleb, čaj, sir ve nötr mleko, meso değişmez; dişil bir sayısı jednu olur: jednu vodu!",
+      "startMs": 11870,
+      "endMs": 23390,
+      "startFrame": 356,
+      "endFrame": 702
+    },
+    {
+      "index": 3,
+      "sahneId": "corba_cay_tahmin",
+      "lang": "tr",
+      "text": "Sırpçada çorba içilmez yenir; çay ise cansız eril olduğu için Akuzativde ek almaz!",
+      "startMs": 23750,
+      "endMs": 31200,
+      "startFrame": 712,
+      "endFrame": 936
+    },
+    {
+      "index": 4,
+      "sahneId": "corba_cay_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Çorba ve çay hangisi doğru? Pijem supu i čaja mı, yoksa Jedem supu i pijem čaj mi? Düşün!",
+      "startMs": 31420,
+      "endMs": 41940,
+      "startFrame": 943,
+      "endFrame": 1258
+    },
+    {
+      "index": 5,
+      "sahneId": "corba_cay_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Jedem supu i pijem čaj! supa dişil olduğu için supu, čaj ise cansız eril kalır!",
+      "startMs": 43490,
+      "endMs": 52970,
+      "startFrame": 1305,
+      "endFrame": 1589
+    },
+    {
+      "index": 6,
+      "sahneId": "akuzativ_ozet",
+      "lang": "tr",
+      "text": "Canlı eril brata a alır ama yiyecek sendvič, čaj değişmez! Özetle dişil u olur, supu yenir, cansız eril ve nötr kalır!",
+      "startMs": 53330,
+      "endMs": 65840,
+      "startFrame": 1600,
+      "endFrame": 1975
+    }
+  ]
+}

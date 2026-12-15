@@ -1,0 +1,536 @@
+{
+  "surum": 3,
+  "id": "u06-tekrar-sentez",
+  "unite": "unite-06",
+  "sahneler": [
+    {
+      "id": "biti_imati_donusum",
+      "baslik": "1. biti & imati",
+      "altyaziBaslik": "Kısa Klitik biti vs Kaynaşık nisam / nemam",
+      "ornekSr": "Student sam, ali nemam brata.",
+      "startMs": 220,
+      "endMs": 20360,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Ünite 1–5 Sentez: biti ve imati (Olumlu ↔ Olumsuz)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "biti (Kısa Klitik ↔ Kaynaşık nisam)",
+            "aciklama": "Olumluda sam/si/je 2. sıradadır; olumsuzda nisam/nisi/nije tek kelimedir.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Student sam.",
+                "alt": "klitik sam 2.",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Nisam student.",
+                "alt": "ne + sam → nisam",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "Iz Turske sam.",
+                "alt": "iz + Genitiv",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 10690,
+            "etiket": "imati (Sahiplik / Yaş ↔ Kaynaşık nemam)",
+            "aciklama": "Olumsuz ne imam olmaz, nemam olur; canlı eril nesne -a, dişil nesne -u alır.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Imam sestru.",
+                "alt": "dişil nesne -u",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Nemam brata.",
+                "alt": "tek kelime nemam!",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "Imaju dete.",
+                "alt": "nötr dete Ø",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cinsiyet_sayi_sandvic",
+      "baslik": "2. Cinsiyet & Sayı",
+      "altyaziBaslik": "Akuzativ, Lokativ, -a Eril İstisnaları ve 1 / 2–4 / 5+ / 11–14",
+      "ornekSr": "Moj tata ima dvadeset dve godine.",
+      "startMs": 20360,
+      "endMs": 45427,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Cinsiyet İstisnaları + Sayı Uyumu (1 / 2–4 / 5+)",
+        "etiket": "Ünite 2–3 Çekirdek",
+        "parcalar": [
+          {
+            "metin": "moj tata / vrata su",
+            "alt": "tata eril · vrata çoğul",
+            "rol": "warn",
+            "gosterMs": 20710
+          },
+          {
+            "metin": "1: jedna · 2–4: dve godine",
+            "alt": "22 → dve godine",
+            "rol": "acc",
+            "gosterMs": 32647
+          },
+          {
+            "metin": "5+ & 11–14: sati / godina",
+            "alt": "14 → četrnaest godina",
+            "rol": "ok",
+            "gosterMs": 38857
+          }
+        ],
+        "sonuc": {
+          "metin": "Moj tata ima dvadeset dve godine.",
+          "alt": "Eril tata + 22 → dve godine",
+          "gosterMs": 41589
+        },
+        "ornekler": [
+          {
+            "on": "saat → ",
+            "vurgulu": "pet i po · u sredu",
+            "gosterMs": 43204
+          }
+        ],
+        "istisna": {
+          "kural": "Nesne vs Nötr: ",
+          "aciklama": "canlı eril -a (brata), ",
+          "ornekler": "sve je dobro (nötr)",
+          "gosterMs": 44267
+        }
+      }
+    },
+    {
+      "id": "yedi_hata_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "7 Kritik Türk Hatası Karması (Aktif Tahmin)",
+      "ornekSr": "Imam dvadeset osam godina i na poslu sam.",
+      "startMs": 45427,
+      "endMs": 74067,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ En Sık 2 Türk Hatası",
+            "rol": "bad",
+            "gosterMs": 45777,
+            "parcalar": [
+              {
+                "metin": "✗ 28 ",
+                "rol": "bad"
+              },
+              {
+                "metin": "godine",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u poslu",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Doğru Sentez Yapısı",
+            "rol": "ok",
+            "gosterMs": 47861,
+            "parcalar": [
+              {
+                "metin": "✓ dvadeset osam ",
+                "rol": "ok"
+              },
+              {
+                "metin": "godina",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na poslu",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam",
+                "rol": "acc"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: '28 yaşındayım ve işteyim' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Imam dvadeset osam godine i ja sam u poslu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Imam dvadeset osam godina i na poslu sam."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 28 → 5+ grubu godina; posao etkinliği → daima na poslu (sam 2. sırada).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! 28 godina alır ve iş için u poslu değil na poslu kullanılır.",
+          "kilitDurum": "Cevap: Imam dvadeset osam godina i na poslu sam.",
+          "kilitMesaj": "Doğru cevap: Imam dvadeset osam godina i na poslu sam.",
+          "soruBasMs": 50327,
+          "geriSayimBasMs": 63457,
+          "geriSayimBitMs": 65007,
+          "cevapBasMs": 65007
+        }
+      }
+    },
+    {
+      "id": "prezent_yer_zaman",
+      "baslik": "4. Rutin & Yer",
+      "altyaziBaslik": "Prezent 3 Grup, se 2. Konum, nikad ne, u/na + Lokativ, + Genitiv",
+      "ornekSr": "Živim u Beogradu i radim od devet do pet.",
+      "startMs": 74067,
+      "endMs": 95947,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Prezent, Klitik se, nikad ne & Lokativ / Genitiv",
+        "etiket": "Ünite 4–5 Akışı",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "se 2. Konum + nikad ne",
+            "ornekSr": "Mi se tuširamo.",
+            "gosterMs": 74467
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "u/na + Lokativ",
+            "ornekSr": "u parku · na poslu",
+            "gosterMs": 85107
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Edat & nema + Gen",
+            "ornekSr": "pored stola · nema stola",
+            "gosterMs": 90871
+          }
+        ]
+      }
+    },
+    {
+      "id": "sentez_ozet",
+      "baslik": "5. Sentez Özeti",
+      "altyaziBaslik": "60 Saniyelik Sentez Profili ve Altın Kontrol Listesi",
+      "ornekSr": "Zovem se Enes, iz Turske sam i učim srpski svaki dan.",
+      "startMs": 95947,
+      "endMs": 117907,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "5 Ünite Çekirdek Profil",
+            "rol": "acc",
+            "gosterMs": 96297,
+            "parcalar": [
+              {
+                "metin": "Zovem se Enes, iz Turske sam, imam 28 godina i radim od 9 do 5.",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "baslik": "Son Kontroller",
+            "rol": "warn",
+            "gosterMs": 101194,
+            "parcalar": [
+              {
+                "metin": "klitik 2. sıra · nemam · nikad ne · Sve je dobro.",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 6 SENTEZ ÖZETİ",
+        "ozetGosterMs": 106277,
+        "ozetParcalar": [
+          {
+            "metin": "Student sam",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Nemam brata",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Nikad ne kasnim",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Na poslu sam",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "biti_imati_donusum",
+      "lang": "tr",
+      "text": "İlk beş üniteyi birleştiriyoruz! biti kısa biçimde ikinci sıradadır: Student sam; olumsuzda kaynaşır: Nisam student!",
+      "startMs": 220,
+      "endMs": 10450
+    },
+    {
+      "index": 2,
+      "sahneId": "biti_imati_donusum",
+      "lang": "tr",
+      "text": "Sahip olmak imati olumsuzda tek kelime nemam olur: Imam sestru, Nemam brata, Oni nemaju dete!",
+      "startMs": 10690,
+      "endMs": 20000
+    },
+    {
+      "index": 3,
+      "sahneId": "cinsiyet_sayi_sandvic",
+      "lang": "tr",
+      "text": "tata ve deda erildir: moj tata! vrata çoğuldur: Vrata su velika! Nesnede dişil u, canlı eril a alır.",
+      "startMs": 20360,
+      "endMs": 32407
+    },
+    {
+      "index": 4,
+      "sahneId": "cinsiyet_sayi_sandvic",
+      "lang": "tr",
+      "text": "Sayıda bir tekil, iki dört dva brata veya dve godine, beş artı ve on bir on dört arası pet sati, četrnaest godina!",
+      "startMs": 32647,
+      "endMs": 45067
+    },
+    {
+      "index": 5,
+      "sahneId": "yedi_hata_tahmin",
+      "lang": "tr",
+      "text": "Şimdi Türk öğrencilerin en sık yaptığı iki hatayı tek cümlede yakalayalım!",
+      "startMs": 45427,
+      "endMs": 50107
+    },
+    {
+      "index": 6,
+      "sahneId": "yedi_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Yirmi sekiz yaşındayım ve işteyim hangisi doğru? Imam dvadeset osam godine i ja sam u poslu mu, yoksa Imam dvadeset osam godina i na poslu sam mı? Düşün!",
+      "startMs": 50327,
+      "endMs": 63457
+    },
+    {
+      "index": 7,
+      "sahneId": "yedi_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Imam dvadeset osam godina i na poslu sam! Sekizde godina, işte ise daima na poslu gelir!",
+      "startMs": 65007,
+      "endMs": 73707
+    },
+    {
+      "index": 8,
+      "sahneId": "prezent_yer_zaman",
+      "lang": "tr",
+      "text": "Üçüncü çoğul aju, e, u; se ikinci konumda Mi se tuširamo; nikad çift olumsuz ister: Nikad ne pijem kafu!",
+      "startMs": 74067,
+      "endMs": 84867
+    },
+    {
+      "index": 9,
+      "sahneId": "prezent_yer_zaman",
+      "lang": "tr",
+      "text": "Yerde u parku, na poslu ve na stolu Lokativdir; pored stola ve u sobi nema stola ise Genitiv!",
+      "startMs": 85107,
+      "endMs": 95587
+    },
+    {
+      "index": 10,
+      "sahneId": "sentez_ozet",
+      "lang": "tr",
+      "text": "Sentez profili: Zovem se Enes, iz Turske sam, imam dvadeset osam godina, živim u Beogradu i radim od devet do pet!",
+      "startMs": 95947,
+      "endMs": 106037
+    },
+    {
+      "index": 11,
+      "sahneId": "sentez_ozet",
+      "lang": "tr",
+      "text": "Özet: klitik sam ve se ikinci sırada, nemam ve nisam bitişik, nikad ne zorunlu, sve je dobro ve na poslu!",
+      "startMs": 106277,
+      "endMs": 117507
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Ünite 1–5 Sentez Hata Düzeltme & Dizilim Laboratuvarı",
+    "aciklama": "Durumları değiştirerek ilk 5 ünitenin tüm altın kurallarını tek cümlede canlı birleştir.",
+    "durumlar": [
+      {
+        "id": "kimlik_koken",
+        "etiket": "Kimlik & Köken",
+        "kural": "se ve sam klitiktir, daima 2. konumdadır; iz + Turska → iz Turske.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Zovem se Enes",
+            "alt": "se 2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "b",
+            "metin": "i iz Turske",
+            "alt": "iz + Genitiv",
+            "rol": "ok"
+          },
+          {
+            "id": "c",
+            "metin": "sam.",
+            "alt": "klitik sam",
+            "rol": "acc"
+          }
+        ]
+      },
+      {
+        "id": "yas_rutin",
+        "etiket": "Yaş & Şehir & İş",
+        "kural": "28 → godina; Belgrad'da → u Beogradu (Lok); dokuzdan beşe → od devet do pet.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Imam 28 godina,",
+            "alt": "5+ → godina",
+            "rol": "warn"
+          },
+          {
+            "id": "b",
+            "metin": "živim u Beogradu",
+            "alt": "u + Lokativ",
+            "rol": "ok"
+          },
+          {
+            "id": "c",
+            "metin": "i radim od 9 do 5.",
+            "alt": "3. tekil -i",
+            "rol": "acc"
+          }
+        ]
+      },
+      {
+        "id": "poslu_se",
+        "etiket": "İş & Dönüşlü & Çift Olumsuz",
+        "kural": "posao → na poslu; ali sonrası se 2. konumda; nikad mutlaka ne alır.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Na poslu sam,",
+            "alt": "na poslu!",
+            "rol": "warn"
+          },
+          {
+            "id": "b",
+            "metin": "ali se uveče odmaram",
+            "alt": "se 2. konumda",
+            "rol": "acc"
+          },
+          {
+            "id": "c",
+            "metin": "i nikad ne kasnim.",
+            "alt": "nikad + ne!",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Adım Enes, Türkiye'denim ve yirmi sekiz yaşındayım.",
+        "kelimeler": [
+          "Zovem",
+          "se",
+          "Enes,",
+          "iz",
+          "Turske",
+          "sam",
+          "i",
+          "imam",
+          "dvadeset",
+          "osam",
+          "godina."
+        ],
+        "kural": "se 2. sırada; iz Turske; 28 → godina."
+      },
+      {
+        "tr": "Anahtar masanın altında ama odada sandalye yok.",
+        "kelimeler": [
+          "Ključ",
+          "je",
+          "ispod",
+          "stola,",
+          "ali",
+          "u",
+          "sobi",
+          "nema",
+          "stolice."
+        ],
+        "kural": "ispod stola (Genitiv); u sobi (Lokativ); nema stolice (Genitiv)."
+      },
+      {
+        "tr": "Kapı büyük, sandalyeler ise küçük.",
+        "kelimeler": [
+          "Vrata",
+          "su",
+          "velika,",
+          "a",
+          "stolice",
+          "su",
+          "male."
+        ],
+        "kural": "vrata daima çoğul (su velika); stolice dişil çoğul (su male)."
+      }
+    ]
+  }
+}

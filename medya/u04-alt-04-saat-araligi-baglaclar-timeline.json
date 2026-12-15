@@ -1,0 +1,169 @@
+{
+  "id": "u04-alt-04-saat-araligi-baglaclar",
+  "unite": "unite-04",
+  "baslik": "Zaman Aralığı (od…do…), Yön Kalıpları ve Bağlaçlar",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 63640,
+  "durationInFrames": 1910,
+  "sahneler": [
+    {
+      "id": "yon_kopru",
+      "baslik": "1. Vakit, Aralık & Yön",
+      "altyaziBaslik": "od…do… · Idem na posao / u školu · svaki dan",
+      "ornekSr": "Radim od devet do pet.",
+      "startMs": 220,
+      "endMs": 20350,
+      "startFrame": 7,
+      "endFrame": 610,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "yon_kopru",
+          "lang": "tr",
+          "text": "Saat aralığı od ve do ile kurulur: Radim od devet do pet! Her gün kalıbı svaki dan, hafta sonları ise vikendom!",
+          "startMs": 220,
+          "endMs": 12960,
+          "startFrame": 7,
+          "endFrame": 389
+        },
+        {
+          "index": 2,
+          "sahneId": "yon_kopru",
+          "lang": "tr",
+          "text": "Günlük yön kalıpları sabittir: Idem na posao, Idem u školu, Idem na fakultet!",
+          "startMs": 13200,
+          "endMs": 19990,
+          "startFrame": 396,
+          "endFrame": 600
+        }
+      ]
+    },
+    {
+      "id": "kuci_tahmin",
+      "baslik": "2. Eve Dönüş Tuzağı",
+      "altyaziBaslik": "Vraćam se kući Kalıbı (Aktif Tahmin)",
+      "ornekSr": "Vraćam se kući u šest.",
+      "startMs": 20350,
+      "endMs": 47120,
+      "startFrame": 610,
+      "endFrame": 1414,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "kuci_tahmin",
+          "lang": "tr",
+          "text": "Eve dönüyorum derken sabit yön zarfına dikkat et, normal isim eki kullanma!",
+          "startMs": 20350,
+          "endMs": 25700,
+          "startFrame": 610,
+          "endFrame": 771
+        },
+        {
+          "index": 4,
+          "sahneId": "kuci_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Eve dönüyorum hangisi doğru? Vraćam se kuće mi, yoksa Vraćam se kući mi? Düşün!",
+          "startMs": 25920,
+          "endMs": 35610,
+          "startFrame": 778,
+          "endFrame": 1068
+        },
+        {
+          "index": 5,
+          "sahneId": "kuci_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Vraćam se kući! Eve yönelmeyi her zaman kući karşılar; dolazim ise düzenli gelişi anlatır!",
+          "startMs": 37160,
+          "endMs": 46760,
+          "startFrame": 1115,
+          "endFrame": 1403
+        }
+      ]
+    },
+    {
+      "id": "baglac_ozet",
+      "baslik": "3. Bağlaçlar & Özet",
+      "altyaziBaslik": "i · ali · ili · zato što ve Özet",
+      "ornekSr": "Učim srpski zato što živim u Beogradu.",
+      "startMs": 47120,
+      "endMs": 63640,
+      "startFrame": 1414,
+      "endFrame": 1910,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "baglac_ozet",
+          "lang": "tr",
+          "text": "Cümleleri i, ali, ili ve zato što ile bağla: Čitam knjigu ili slušam muziku! Özet: od do, na posao, eve dönüş kući!",
+          "startMs": 47120,
+          "endMs": 63240,
+          "startFrame": 1414,
+          "endFrame": 1897
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "yon_kopru",
+      "lang": "tr",
+      "text": "Saat aralığı od ve do ile kurulur: Radim od devet do pet! Her gün kalıbı svaki dan, hafta sonları ise vikendom!",
+      "startMs": 220,
+      "endMs": 12960,
+      "startFrame": 7,
+      "endFrame": 389
+    },
+    {
+      "index": 2,
+      "sahneId": "yon_kopru",
+      "lang": "tr",
+      "text": "Günlük yön kalıpları sabittir: Idem na posao, Idem u školu, Idem na fakultet!",
+      "startMs": 13200,
+      "endMs": 19990,
+      "startFrame": 396,
+      "endFrame": 600
+    },
+    {
+      "index": 3,
+      "sahneId": "kuci_tahmin",
+      "lang": "tr",
+      "text": "Eve dönüyorum derken sabit yön zarfına dikkat et, normal isim eki kullanma!",
+      "startMs": 20350,
+      "endMs": 25700,
+      "startFrame": 610,
+      "endFrame": 771
+    },
+    {
+      "index": 4,
+      "sahneId": "kuci_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Eve dönüyorum hangisi doğru? Vraćam se kuće mi, yoksa Vraćam se kući mi? Düşün!",
+      "startMs": 25920,
+      "endMs": 35610,
+      "startFrame": 778,
+      "endFrame": 1068
+    },
+    {
+      "index": 5,
+      "sahneId": "kuci_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Vraćam se kući! Eve yönelmeyi her zaman kući karşılar; dolazim ise düzenli gelişi anlatır!",
+      "startMs": 37160,
+      "endMs": 46760,
+      "startFrame": 1115,
+      "endFrame": 1403
+    },
+    {
+      "index": 6,
+      "sahneId": "baglac_ozet",
+      "lang": "tr",
+      "text": "Cümleleri i, ali, ili ve zato što ile bağla: Čitam knjigu ili slušam muziku! Özet: od do, na posao, eve dönüş kući!",
+      "startMs": 47120,
+      "endMs": 63240,
+      "startFrame": 1414,
+      "endFrame": 1897
+    }
+  ]
+}

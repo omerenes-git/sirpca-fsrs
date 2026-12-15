@@ -1,0 +1,293 @@
+{
+  "id": "u05-ev-lokativ-cevre",
+  "unite": "unite-05",
+  "baslik": "Ev, Yaşam Alanı ve Yakın Çevre: Lokativ (-u/-i), u vs na ve Genitiv Yer Edatları",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 116493,
+  "durationInFrames": 3495,
+  "sahneler": [
+    {
+      "id": "ev_odalar_kopru",
+      "baslik": "1. Ev, Odalar & İstisna",
+      "altyaziBaslik": "kuća vs stan · kupatilo (nötr) · vrata (daima çoğul) · sto → stol-",
+      "ornekSr": "Vrata su velika. · Kupatilo je pored kuhinje.",
+      "startMs": 220,
+      "endMs": 23260,
+      "startFrame": 7,
+      "endFrame": 698,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "ev_odalar_kopru",
+          "lang": "tr",
+          "text": "Ev kuća, daire stan, banyo ise kupatilo! Tek kapıda bile vrata daima çoğul sayılır: Vrata su velika!",
+          "startMs": 220,
+          "endMs": 12580,
+          "startFrame": 7,
+          "endFrame": 377
+        },
+        {
+          "index": 2,
+          "sahneId": "ev_odalar_kopru",
+          "lang": "tr",
+          "text": "Masa olan sto ek alınca stol köküne döner: dva stola, na stolu! Banyo için banja denmez!",
+          "startMs": 12820,
+          "endMs": 22900,
+          "startFrame": 385,
+          "endFrame": 687
+        }
+      ]
+    },
+    {
+      "id": "lokativ_sandvic",
+      "baslik": "2. Lokativ (-u / -i)",
+      "altyaziBaslik": "Gde? Sorusu İçin Edat + Lokativ ve apoteka → apoteci",
+      "ornekSr": "u stanu · na stolu · u kući · u apoteci",
+      "startMs": 23260,
+      "endMs": 48253,
+      "startFrame": 698,
+      "endFrame": 1448,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "lokativ_sandvic",
+          "lang": "tr",
+          "text": "Nerede sorusu Gde? için edatla Lokativ kurulur: eril ve nötr u, dişil i alır: u stanu, u kupatilu, u sobi!",
+          "startMs": 23260,
+          "endMs": 35290,
+          "startFrame": 698,
+          "endFrame": 1059
+        },
+        {
+          "index": 4,
+          "sahneId": "lokativ_sandvic",
+          "lang": "tr",
+          "text": "Sonu ka olan dişil isimde k yumuşar: apoteka olur u apoteci! Sıfatla: u spavaćoj sobi, na drugom spratu!",
+          "startMs": 35530,
+          "endMs": 47893,
+          "startFrame": 1066,
+          "endFrame": 1437
+        }
+      ]
+    },
+    {
+      "id": "u_na_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "u vs na Edat Seçimi: posao / fakultet (Aktif Tahmin)",
+      "ornekSr": "Na poslu sam.",
+      "startMs": 48253,
+      "endMs": 76443,
+      "startFrame": 1448,
+      "endFrame": 2293,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u_na_tahmin",
+          "lang": "tr",
+          "text": "Kapalı yerlerde u, yüzey ve katlarda na kullanılır; ama iki yer sözcüğü şaşırtıcıdır!",
+          "startMs": 48253,
+          "endMs": 54923,
+          "startFrame": 1448,
+          "endFrame": 1648
+        },
+        {
+          "index": 6,
+          "sahneId": "u_na_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: İşteyim hangisi doğru? Ja sam u poslu mu, yoksa Na poslu sam mı? Düşün!",
+          "startMs": 55143,
+          "endMs": 62493,
+          "startFrame": 1654,
+          "endFrame": 1875
+        },
+        {
+          "index": 7,
+          "sahneId": "u_na_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Na poslu sam! posao ve fakultet daima na alır: na poslu, na fakultetu! Park ise u parku!",
+          "startMs": 64043,
+          "endMs": 76083,
+          "startFrame": 1921,
+          "endFrame": 2282
+        }
+      ]
+    },
+    {
+      "id": "genitiv_donusum",
+      "baslik": "4. Yer Edatı + Genitiv",
+      "altyaziBaslik": "ispred / iza / pored / ispod / iznad / blizu ve nema + Genitiv",
+      "ornekSr": "Ključ je ispod stola. · U sobi nema stola.",
+      "startMs": 76443,
+      "endMs": 97323,
+      "startFrame": 2293,
+      "endFrame": 2920,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "genitiv_donusum",
+          "lang": "tr",
+          "text": "ispred, iza, pored, ispod, iznad ve blizu edatları Genitiv ister: eril a, dişil e: pored stola, blizu kuće!",
+          "startMs": 76443,
+          "endMs": 88863,
+          "startFrame": 2293,
+          "endFrame": 2666
+        },
+        {
+          "index": 9,
+          "sahneId": "genitiv_donusum",
+          "lang": "tr",
+          "text": "Yokluk için nema artı Genitiv gerekir: U sobi su dve stolice, ali u sobi nema stola!",
+          "startMs": 89103,
+          "endMs": 96963,
+          "startFrame": 2673,
+          "endFrame": 2909
+        }
+      ]
+    },
+    {
+      "id": "ev_cevre_ozet",
+      "baslik": "5. Çevre & Özet",
+      "altyaziBaslik": "Yön Tarifleri ve Ünite 5 Altın Özet",
+      "ornekSr": "Apoteka je levo, a prodavnica blizu kuće.",
+      "startMs": 97323,
+      "endMs": 116493,
+      "startFrame": 2920,
+      "endFrame": 3495,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "ev_cevre_ozet",
+          "lang": "tr",
+          "text": "Çevre tarifinde: Apoteka je levo, prodavnica je blizu kuće!",
+          "startMs": 97323,
+          "endMs": 102243,
+          "startFrame": 2920,
+          "endFrame": 3067
+        },
+        {
+          "index": 11,
+          "sahneId": "ev_cevre_ozet",
+          "lang": "tr",
+          "text": "Özet: Lokativde eril nötr u, dişil i ve apoteci; işte na poslu, parkta u parku; diğer yer edatları ve nema Genitiv!",
+          "startMs": 102483,
+          "endMs": 116093,
+          "startFrame": 3074,
+          "endFrame": 3483
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "ev_odalar_kopru",
+      "lang": "tr",
+      "text": "Ev kuća, daire stan, banyo ise kupatilo! Tek kapıda bile vrata daima çoğul sayılır: Vrata su velika!",
+      "startMs": 220,
+      "endMs": 12580,
+      "startFrame": 7,
+      "endFrame": 377
+    },
+    {
+      "index": 2,
+      "sahneId": "ev_odalar_kopru",
+      "lang": "tr",
+      "text": "Masa olan sto ek alınca stol köküne döner: dva stola, na stolu! Banyo için banja denmez!",
+      "startMs": 12820,
+      "endMs": 22900,
+      "startFrame": 385,
+      "endFrame": 687
+    },
+    {
+      "index": 3,
+      "sahneId": "lokativ_sandvic",
+      "lang": "tr",
+      "text": "Nerede sorusu Gde? için edatla Lokativ kurulur: eril ve nötr u, dişil i alır: u stanu, u kupatilu, u sobi!",
+      "startMs": 23260,
+      "endMs": 35290,
+      "startFrame": 698,
+      "endFrame": 1059
+    },
+    {
+      "index": 4,
+      "sahneId": "lokativ_sandvic",
+      "lang": "tr",
+      "text": "Sonu ka olan dişil isimde k yumuşar: apoteka olur u apoteci! Sıfatla: u spavaćoj sobi, na drugom spratu!",
+      "startMs": 35530,
+      "endMs": 47893,
+      "startFrame": 1066,
+      "endFrame": 1437
+    },
+    {
+      "index": 5,
+      "sahneId": "u_na_tahmin",
+      "lang": "tr",
+      "text": "Kapalı yerlerde u, yüzey ve katlarda na kullanılır; ama iki yer sözcüğü şaşırtıcıdır!",
+      "startMs": 48253,
+      "endMs": 54923,
+      "startFrame": 1448,
+      "endFrame": 1648
+    },
+    {
+      "index": 6,
+      "sahneId": "u_na_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: İşteyim hangisi doğru? Ja sam u poslu mu, yoksa Na poslu sam mı? Düşün!",
+      "startMs": 55143,
+      "endMs": 62493,
+      "startFrame": 1654,
+      "endFrame": 1875
+    },
+    {
+      "index": 7,
+      "sahneId": "u_na_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Na poslu sam! posao ve fakultet daima na alır: na poslu, na fakultetu! Park ise u parku!",
+      "startMs": 64043,
+      "endMs": 76083,
+      "startFrame": 1921,
+      "endFrame": 2282
+    },
+    {
+      "index": 8,
+      "sahneId": "genitiv_donusum",
+      "lang": "tr",
+      "text": "ispred, iza, pored, ispod, iznad ve blizu edatları Genitiv ister: eril a, dişil e: pored stola, blizu kuće!",
+      "startMs": 76443,
+      "endMs": 88863,
+      "startFrame": 2293,
+      "endFrame": 2666
+    },
+    {
+      "index": 9,
+      "sahneId": "genitiv_donusum",
+      "lang": "tr",
+      "text": "Yokluk için nema artı Genitiv gerekir: U sobi su dve stolice, ali u sobi nema stola!",
+      "startMs": 89103,
+      "endMs": 96963,
+      "startFrame": 2673,
+      "endFrame": 2909
+    },
+    {
+      "index": 10,
+      "sahneId": "ev_cevre_ozet",
+      "lang": "tr",
+      "text": "Çevre tarifinde: Apoteka je levo, prodavnica je blizu kuće!",
+      "startMs": 97323,
+      "endMs": 102243,
+      "startFrame": 2920,
+      "endFrame": 3067
+    },
+    {
+      "index": 11,
+      "sahneId": "ev_cevre_ozet",
+      "lang": "tr",
+      "text": "Özet: Lokativde eril nötr u, dişil i ve apoteci; işte na poslu, parkta u parku; diğer yer edatları ve nema Genitiv!",
+      "startMs": 102483,
+      "endMs": 116093,
+      "startFrame": 3074,
+      "endFrame": 3483
+    }
+  ]
+}

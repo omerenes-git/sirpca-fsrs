@@ -1,0 +1,389 @@
+{
+  "surum": 3,
+  "id": "u06-alt-04-prezent-se-nikad",
+  "unite": "unite-06",
+  "sahneler": [
+    {
+      "id": "prezent_araya",
+      "baslik": "1. Fiil & se Mekanizması",
+      "altyaziBaslik": "-am/-aju · -im/-e · -em/-u · Klitik se ve Ayrı ne",
+      "ornekSr": "Oni rade do pet, a mi se odmaramo.",
+      "startMs": 220,
+      "endMs": 19120,
+      "sablon": "araya_sikis",
+      "veri": {
+        "ustBaslik": "2. Konum: ",
+        "ustOnEk": "se / ne",
+        "ustGovde": " + Çekimli Fiil",
+        "etiket": "ustajem Fiiline se Eklenmez!",
+        "onEk": {
+          "metin": "Ja / Nikad",
+          "alt": "1 · Özne veya Zarf"
+        },
+        "ortaEk": {
+          "metin": "se / ne",
+          "alt": "2 · Klitik se / ayrı ne"
+        },
+        "govdeEk": {
+          "metin": "vraćam kući.",
+          "alt": "3 · Çekimli fiil"
+        },
+        "ayrilmaMs": 10380,
+        "ornekGosterMs": 14151,
+        "sonuc": "Ja se vraćam kući u šest.",
+        "ornekler": [
+          {
+            "bas": "Oni ",
+            "orta": "rade / čitaju",
+            "son": " svaki dan."
+          },
+          {
+            "bas": "Ustajem ",
+            "orta": "u sedam",
+            "son": " (se yok!)."
+          }
+        ],
+        "cumleGosterMs": 17960,
+        "cumleParcalari": [
+          {
+            "metin": "Çekim: čitaju · rade · pišu · ",
+            "rol": "acc"
+          },
+          {
+            "metin": "Ne radim",
+            "rol": "warn"
+          },
+          {
+            "metin": " (ayrı ne).",
+            "rol": "notr"
+          }
+        ]
+      }
+    },
+    {
+      "id": "se_nikad_tahmin",
+      "baslik": "2. Klitik & nikad Tuzağı",
+      "altyaziBaslik": "se 2. Konum + nikad ne (Aktif Tahmin)",
+      "ornekSr": "Mi se tuširamo i nikad ne pijemo kafu.",
+      "startMs": 19120,
+      "endMs": 51090,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Çifte Hata: Klitik Sonda + Tek Olumsuz",
+            "rol": "bad",
+            "gosterMs": 19420,
+            "parcalar": [
+              {
+                "metin": "✗ Mi tuširamo ",
+                "rol": "bad"
+              },
+              {
+                "metin": "se",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " i nikad ",
+                "rol": "notr"
+              },
+              {
+                "metin": "pijemo",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ se 2. Konumda + nikad ne",
+            "rol": "ok",
+            "gosterMs": 22855,
+            "parcalar": [
+              {
+                "metin": "✓ Mi ",
+                "rol": "ok"
+              },
+              {
+                "metin": "se",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " tuširamo i ",
+                "rol": "ok"
+              },
+              {
+                "metin": "nikad ne",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " pijemo.",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: Hangisi doğru? ('Duş alırız ve asla kahve içmeyiz')",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Mi tuširamo se i nikad pijemo kafu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Mi se tuširamo i nikad ne pijemo kafu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Özneden hemen sonra 2. konumda se (Mi se tuširamo) ve nikad + ne (nikad ne pijemo) gelir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! se 2. konumda kalmalı ve nikad mutlaka ne ile çift olumsuz olmalıdır.",
+          "kilitDurum": "Cevap: Mi se tuširamo i nikad ne pijemo kafu.",
+          "kilitMesaj": "Doğru cevap: Mi se tuširamo i nikad ne pijemo kafu.",
+          "soruBasMs": 26810,
+          "geriSayimBasMs": 39370,
+          "geriSayimBitMs": 40920,
+          "cevapBasMs": 40920
+        }
+      }
+    },
+    {
+      "id": "rutin_tekrar_ozet",
+      "baslik": "3. Rutin Özeti",
+      "altyaziBaslik": "od devet do pet · vraćam se kući · zato što",
+      "ornekSr": "Radim od devet do pet i uveče se odmaram.",
+      "startMs": 51090,
+      "endMs": 65340,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Saat Aralığı & Eve Dönüş",
+            "rol": "acc",
+            "gosterMs": 51440,
+            "parcalar": [
+              {
+                "metin": "Radim od devet do pet · Vraćam se kući",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "baslik": "Bağlaçlar (i / ali / zato što)",
+            "rol": "ok",
+            "gosterMs": 56907,
+            "parcalar": [
+              {
+                "metin": "Učim srpski zato što živim u Beogradu.",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "PREZENT & KLİTİK TEKRARI ÖZETİ",
+        "ozetGosterMs": 61062,
+        "ozetParcalar": [
+          {
+            "metin": "čitaju / rade / pišu",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "se 2. konumda",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "nikad + ne",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "prezent_araya",
+      "lang": "tr",
+      "text": "Şimdiki zamanda üçüncü çoğul čitaju, rade, pišu olur! Mastar bırakma ve ustajem fiiline se ekleme!",
+      "startMs": 220,
+      "endMs": 10140
+    },
+    {
+      "index": 2,
+      "sahneId": "prezent_araya",
+      "lang": "tr",
+      "text": "Normal fiil önünde ayrı ne, dönüşlülerde ikinci konumda se durur: Ja se vraćam kući u šest!",
+      "startMs": 10380,
+      "endMs": 18760
+    },
+    {
+      "index": 3,
+      "sahneId": "se_nikad_tahmin",
+      "lang": "tr",
+      "text": "İki kuralı tek cümlede test edelim: dönüşlü se konumu ve nikad çift olumsuzluğu!",
+      "startMs": 19120,
+      "endMs": 26590
+    },
+    {
+      "index": 4,
+      "sahneId": "se_nikad_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Duş alırız ve asla kahve içmeyiz hangisi doğru? Mi tuširamo se i nikad pijemo kafu mu, yoksa Mi se tuširamo i nikad ne pijemo kafu mu? Düşün!",
+      "startMs": 26810,
+      "endMs": 39370
+    },
+    {
+      "index": 5,
+      "sahneId": "se_nikad_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Mi se tuširamo i nikad ne pijemo kafu! Klitik se ikinci konumdadır, nikad ise ne ister!",
+      "startMs": 40920,
+      "endMs": 50730
+    },
+    {
+      "index": 6,
+      "sahneId": "rutin_tekrar_ozet",
+      "lang": "tr",
+      "text": "Saat aralığı od devet do pet, eve dönüş Vraćam se kući, çünkü zato što! Özetle se ikinci sırada, nikad ile ne yan yana!",
+      "startMs": 51090,
+      "endMs": 64940
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Rutin, Klitik se & nikad ne Dizilim Laboratuvarı",
+    "aciklama": "Durumu seçerek se klitik sırası, ustajem istisnası ve nikad ne çift olumsuzunu canlı izle.",
+    "durumlar": [
+      {
+        "id": "donuslu",
+        "etiket": "Onlar Dönüyor (Oni se…)",
+        "kural": "3. çoğul vraćaju + se özneden hemen sonra 2. konumda + eve = kući.",
+        "parcalar": [
+          {
+            "id": "ozne",
+            "metin": "Oni",
+            "alt": "3. çoğul",
+            "rol": "notr"
+          },
+          {
+            "id": "se",
+            "metin": "se",
+            "alt": "2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "fiil",
+            "metin": "vraćaju",
+            "alt": "-aju",
+            "rol": "acc"
+          },
+          {
+            "id": "yer",
+            "metin": "kući u šest.",
+            "alt": "sabit kući",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "ustajem",
+        "etiket": "Kalkmak (ustajem — se yok!)",
+        "kural": "ustajati fiili se almaz! Zarf öne geldiğinde se olmadığı için sadece Ujutro ustajem.",
+        "parcalar": [
+          {
+            "id": "zaman",
+            "metin": "Ujutro",
+            "alt": "Sabah",
+            "rol": "notr"
+          },
+          {
+            "id": "fiil",
+            "metin": "ustajem",
+            "alt": "se YOK!",
+            "rol": "ok"
+          },
+          {
+            "id": "saat",
+            "metin": "u sedam.",
+            "alt": "Saat 7'de",
+            "rol": "acc"
+          }
+        ]
+      },
+      {
+        "id": "cift_neg",
+        "etiket": "Çift Olumsuz (Nikad ne…)",
+        "kural": "nikad olduğunda fiil önüne mutlaka ne konur.",
+        "parcalar": [
+          {
+            "id": "gun",
+            "metin": "Nedeljom",
+            "alt": "Pazarları",
+            "rol": "notr"
+          },
+          {
+            "id": "nikad",
+            "metin": "nikad",
+            "alt": "Asla",
+            "rol": "warn"
+          },
+          {
+            "id": "ne",
+            "metin": "ne",
+            "alt": "Zorunlu ne",
+            "rol": "bad"
+          },
+          {
+            "id": "fiil",
+            "metin": "radim.",
+            "alt": "Fiil",
+            "rol": "acc"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Pazarları asla çalışmam, sabah geç kalkarım.",
+        "kelimeler": [
+          "Nedeljom",
+          "nikad",
+          "ne",
+          "radim,",
+          "ujutro",
+          "ustajem",
+          "kasno."
+        ],
+        "kural": "nikad ne çift olumsuz; ustajem fiilinde se yok."
+      },
+      {
+        "tr": "İşteyim ama akşam evde dinleniyorum.",
+        "kelimeler": [
+          "Na",
+          "poslu",
+          "sam,",
+          "ali",
+          "se",
+          "uveče",
+          "odmaram",
+          "kod",
+          "kuće."
+        ],
+        "kural": "na poslu; ali sonrası se bağlaç cümlesinde 2. konumda (ali → se)."
+      }
+    ]
+  }
+}

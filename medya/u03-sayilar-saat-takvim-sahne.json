@@ -1,0 +1,621 @@
+{
+  "surum": 3,
+  "id": "u03-sayilar-saat-takvim",
+  "unite": "unite-03",
+  "sahneler": [
+    {
+      "id": "sayilar_sandvic",
+      "baslik": "1. Sayılar 0–1000",
+      "altyaziBaslik": "Temel Sayılar, -naest ve Onluk-Birlik Sırası",
+      "ornekSr": "dvadeset jedan · šesnaest · dvesta",
+      "startMs": 220,
+      "endMs": 28790,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Sırpçada Sayı Kuruluşu: 11–19 ve 20+",
+        "etiket": "Onluk + Birlik (i Yok)",
+        "parcalar": [
+          {
+            "metin": "2–10 / Onluk",
+            "alt": "dvadeset · trideset",
+            "rol": "acc",
+            "gosterMs": 570
+          },
+          {
+            "metin": "+ -naest (11–19)",
+            "alt": "jedanaest · dvanaest",
+            "rol": "warn",
+            "gosterMs": 14470
+          },
+          {
+            "metin": "+ Birlik (20+)",
+            "alt": "dvadeset jedan (21)",
+            "rol": "ok",
+            "gosterMs": 17960
+          }
+        ],
+        "sonuc": {
+          "metin": "dvadeset jedan",
+          "alt": "21 (arada i yok)",
+          "gosterMs": 20054
+        },
+        "ornekler": [
+          {
+            "on": "16 → ",
+            "vurgulu": "šesnaest",
+            "gosterMs": 22148
+          },
+          {
+            "on": "40 / 60 → ",
+            "vurgulu": "četrdeset · šezdeset",
+            "gosterMs": 24521
+          },
+          {
+            "on": "200/300 → ",
+            "vurgulu": "dvesta · trista",
+            "gosterMs": 26476
+          }
+        ],
+        "istisna": {
+          "kural": "Telefon & 1000: ",
+          "aciklama": "Baştaki 0 okunur; 1000 = ",
+          "ornekler": "nula, šest, jedan · hiljada",
+          "gosterMs": 27530
+        }
+      }
+    },
+    {
+      "id": "uyum_donusum",
+      "baslik": "2. Sayı–İsim Uyumu",
+      "altyaziBaslik": "1 (Tekil) · 2–4 (-a/-e) · 5+ ve 11–14 (-a/-i)",
+      "ornekSr": "dve sestre · pet sati · dvanaest godina",
+      "startMs": 28790,
+      "endMs": 51860,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Sayıdan Sonra İsim & Yaş Uyumu (FLIP)",
+        "durumlar": [
+          {
+            "ms": 28790,
+            "etiket": "1 (ve 21, 31…) → Tekil",
+            "aciklama": "Sayı ismin cinsiyetine uyar, isim yalın tekil kalır (yaşta: jednu godinu).",
+            "parcalar": [
+              {
+                "id": "sayi",
+                "metin": "jedan / jedna",
+                "alt": "1 · cinsiyetli",
+                "rol": "acc"
+              },
+              {
+                "id": "isim",
+                "metin": "brat / sestra",
+                "alt": "yalın tekil",
+                "rol": "ok"
+              },
+              {
+                "id": "saat",
+                "metin": "jedan sat",
+                "alt": "1 saat",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "ms": 34713,
+            "etiket": "2–4 (ve 22–24…) → Genitiv Tekil",
+            "aciklama": "2–4 aralığında dva (e./n.) veya dve (d.) + eril -a / dişil -e gelir!",
+            "parcalar": [
+              {
+                "id": "sayi",
+                "metin": "dva / dve / tri",
+                "alt": "2–4 grubu",
+                "rol": "warn"
+              },
+              {
+                "id": "isim",
+                "metin": "brata / sestre",
+                "alt": "eril -a · dişil -e",
+                "rol": "ok"
+              },
+              {
+                "id": "saat",
+                "metin": "dva / tri sata",
+                "alt": "2–4 saat",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "ms": 40420,
+            "etiket": "5+ VE 11–14 → Genitiv Çoğul (-a / -i)",
+            "aciklama": "5 ve üzeri + 11–14 istisnası: sati, godina, sestara! Yaşta daima imati!",
+            "parcalar": [
+              {
+                "id": "sayi",
+                "metin": "pet / dvanaest",
+                "alt": "5+ ve 11–14!",
+                "rol": "warn"
+              },
+              {
+                "id": "isim",
+                "metin": "Imam trideset godina.",
+                "alt": "imati + godina",
+                "rol": "ok"
+              },
+              {
+                "id": "saat",
+                "metin": "pet sati / sestara",
+                "alt": "Genitiv çoğul",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "oniki_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "11–14 İstisnası ve Saat Uyumu (Aktif Tahmin)",
+      "ornekSr": "Sada je dvanaest sati.",
+      "startMs": 51860,
+      "endMs": 83906,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ 11–14 = 2–4 GRUBU DEĞİL!",
+            "rol": "bad",
+            "gosterMs": 52210,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "dvanaest sata",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "četrnaest godine",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ 11–14 → 5+ Grubu (-i / -a)",
+            "rol": "ok",
+            "gosterMs": 55802,
+            "parcalar": [
+              {
+                "metin": "✓ dvanaest ",
+                "rol": "ok"
+              },
+              {
+                "metin": "sati",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✓ četrnaest ",
+                "rol": "ok"
+              },
+              {
+                "metin": "godina",
+                "rol": "warn",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Şu an saat on iki' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sada je dvanaest sata."
+            },
+            {
+              "id": "dogru",
+              "metin": "Sada je dvanaest sati."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 11–14 sayıları 5+ grubuna girer: dvanaest sati, četrnaest godina (22 ise dvadeset dva sata!).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! 12 sonu 2 olsa da 11–14 istisnasıdır ve sati alır: Sada je dvanaest sati.",
+          "kilitDurum": "Cevap: Sada je dvanaest sati.",
+          "kilitMesaj": "Doğru cevap: Sada je dvanaest sati. (11–14 → sati / godina; 22–24 → sata / godine).",
+          "soruBasMs": 59660,
+          "geriSayimBasMs": 70740,
+          "geriSayimBitMs": 72290,
+          "cevapBasMs": 72290
+        }
+      }
+    },
+    {
+      "id": "saat_zaman",
+      "baslik": "4. Saat Sorma",
+      "altyaziBaslik": "Koliko je sati? vs U koliko sati? ve Buçuk (i po)",
+      "ornekSr": "Termin je u sedam i po.",
+      "startMs": 83906,
+      "endMs": 102346,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Saat Sorma ve Söyleme Akışı",
+        "etiket": "i po (✗ i pola!)",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Şimdi Saat Kaç?",
+            "ornekSr": "Koliko je sati?",
+            "gosterMs": 84306
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Saat Kaçta? (u)",
+            "ornekSr": "U koliko sati?",
+            "gosterMs": 88261
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Buçuk (i po)",
+            "ornekSr": "Termin u pet i po.",
+            "gosterMs": 92856
+          }
+        ]
+      }
+    },
+    {
+      "id": "takvim_ozet",
+      "baslik": "5. Gün, Ay & Özet",
+      "altyaziBaslik": "u + Gün / Ay, Sıra Sayıları ve Altın Özet",
+      "ornekSr": "Vidimo se u sredu u maju.",
+      "startMs": 102346,
+      "endMs": 129766,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Günler (Küçük Harf & Dişil -u)",
+            "rol": "acc",
+            "gosterMs": 102696,
+            "parcalar": [
+              {
+                "metin": "u ponedeljak",
+                "rol": "acc"
+              },
+              {
+                "metin": " · u ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sredu / subotu / nedelju",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "baslik": "Aylar (u + -u) & Sıra Sayıları",
+            "rol": "ok",
+            "gosterMs": 108561,
+            "parcalar": [
+              {
+                "metin": "u januaru / u maju",
+                "rol": "ok"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "prvi dan · druga godina",
+                "rol": "acc"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 3 ALTIN ÖZET",
+        "ozetGosterMs": 113886,
+        "ozetParcalar": [
+          {
+            "metin": "1 tekil · 2–4 -a/-e · 5+ ve 11–14 sati/godina",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "buçuk = i po",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u sredu / u maju",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "sayilar_sandvic",
+      "lang": "tr",
+      "text": "Sırpçada sıfırdan ona kadar nula, jedan, dva, tri, četiri, pet, šest, sedam, osam, devet, deset sayılır!",
+      "startMs": 220,
+      "endMs": 14230
+    },
+    {
+      "index": 2,
+      "sahneId": "sayilar_sandvic",
+      "lang": "tr",
+      "text": "On bir ile on dokuz arası naest ekiyle kurulur: jedanaest, dvanaest! On altıda t düşer: šesnaest, dvesta, trista, hiljada!",
+      "startMs": 14470,
+      "endMs": 28430
+    },
+    {
+      "index": 3,
+      "sahneId": "uyum_donusum",
+      "lang": "tr",
+      "text": "Sayıdan sonra isim üç gruba ayrılır: birde jedan brat, jedna sestra; ikiden dörde dva brata, dve sestre!",
+      "startMs": 28790,
+      "endMs": 40180
+    },
+    {
+      "index": 4,
+      "sahneId": "uyum_donusum",
+      "lang": "tr",
+      "text": "Beş ve üzerinde ise Genitiv çoğul gelir: pet sati, pet sestara! Yaş söylerken imati kullanılır: Imam trideset godina!",
+      "startMs": 40420,
+      "endMs": 51500
+    },
+    {
+      "index": 5,
+      "sahneId": "oniki_tahmin",
+      "lang": "tr",
+      "text": "Dikkat et: on iki, on üç ve on dört sayıları iki ile dörde benzese de beş artı grubundadır!",
+      "startMs": 51860,
+      "endMs": 59440
+    },
+    {
+      "index": 6,
+      "sahneId": "oniki_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Şu an saat on iki hangisi doğru? Sada je dvanaest sata mı, yoksa Sada je dvanaest sati mi? Düşün!",
+      "startMs": 59660,
+      "endMs": 70740
+    },
+    {
+      "index": 7,
+      "sahneId": "oniki_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Sada je dvanaest sati! On birden on dörde kadar sati ve godina gelir; yirmi ikide ise dvadeset dva sata olur!",
+      "startMs": 72290,
+      "endMs": 83546
+    },
+    {
+      "index": 8,
+      "sahneId": "saat_zaman",
+      "lang": "tr",
+      "text": "Şu an saat kaç sorusu Koliko je sati, randevu saat kaçta sorusu ise U koliko sati ile sorulur!",
+      "startMs": 83906,
+      "endMs": 92616
+    },
+    {
+      "index": 9,
+      "sahneId": "saat_zaman",
+      "lang": "tr",
+      "text": "Buçuk için i po kullanılır, pola değil: Sada je pet i po, Termin je u deset i petnaest!",
+      "startMs": 92856,
+      "endMs": 101986
+    },
+    {
+      "index": 10,
+      "sahneId": "takvim_ozet",
+      "lang": "tr",
+      "text": "Gün ve ay adları küçük harfle yazılır: u ponedeljak, dişil günde u sredu, u subotu; aylarda u januaru, u maju!",
+      "startMs": 102346,
+      "endMs": 113646
+    },
+    {
+      "index": 11,
+      "sahneId": "takvim_ozet",
+      "lang": "tr",
+      "text": "Özet: bir tekil, iki dört dva brata veya dve sestre, beş artı ve on bir on dört sati veya godina, buçuk i po!",
+      "startMs": 113886,
+      "endMs": 129366
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sayı–İsim, Yaş ve Zaman Uyumu Laboratuvarı",
+    "aciklama": "Sayı grubunu ve ismi seç; Sırpça isim ekinin (1 / 2–4 / 5+ ve 11–14) nasıl değiştiğini gör.",
+    "gruplar": [
+      {
+        "etiket": "Sayı",
+        "secenekler": [
+          {
+            "id": "bir",
+            "etiket": "1 (jedan/a)"
+          },
+          {
+            "id": "uc",
+            "etiket": "3 (tri)"
+          },
+          {
+            "id": "oniki",
+            "etiket": "12 (dvanaest!)"
+          },
+          {
+            "id": "yirmiiki",
+            "etiket": "22 (dvadeset dva/e)"
+          }
+        ]
+      },
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "sat",
+            "etiket": "sat (saat)"
+          },
+          {
+            "id": "godina",
+            "etiket": "godina (yaş/yıl)"
+          },
+          {
+            "id": "sestra",
+            "etiket": "sestra (kız kardeş)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "bir|sat": {
+        "sr": "jedan sat",
+        "cins": "eril",
+        "vurgu": "sat",
+        "tr": "bir saat",
+        "kural": "1 (ve 21): eril sat yalın tekil → jedan sat."
+      },
+      "bir|godina": {
+        "sr": "jedna godina · dvadeset jednu godinu",
+        "cins": "disil",
+        "vurgu": "jedna",
+        "tr": "bir yıl / 21 yaş",
+        "kural": "1 → jedna godina; 'Imam 21 yaş' nesne olarak jednu godinu olur."
+      },
+      "bir|sestra": {
+        "sr": "jedna sestra",
+        "cins": "disil",
+        "vurgu": "jedna",
+        "tr": "bir kız kardeş",
+        "kural": "sestra dişil → jedna sestra (imam ile nesnede: jednu sestru)."
+      },
+      "uc|sat": {
+        "sr": "tri sata",
+        "cins": "eril",
+        "vurgu": "sata",
+        "tr": "üç saat / saat üç",
+        "kural": "2–4 grubu eril sat → Genitiv tekil -a: tri sata."
+      },
+      "uc|godina": {
+        "sr": "tri godine",
+        "cins": "disil",
+        "vurgu": "godine",
+        "tr": "üç yıl / üç yaş",
+        "kural": "2–4 grubu dişil godina → -e: tri godine."
+      },
+      "uc|sestra": {
+        "sr": "tri sestre",
+        "cins": "disil",
+        "vurgu": "sestre",
+        "tr": "üç kız kardeş",
+        "kural": "2–4 grubu dişil sestra → -e: tri sestre."
+      },
+      "oniki|sat": {
+        "sr": "dvanaest sati",
+        "cins": "eril",
+        "vurgu": "sati",
+        "tr": "on iki saat / saat on iki",
+        "kural": "11–14 istisnası 5+ grubuna girer → dvanaest sati (✗ sata değil!)."
+      },
+      "oniki|godina": {
+        "sr": "dvanaest godina",
+        "cins": "disil",
+        "vurgu": "godina",
+        "tr": "on iki yıl / on iki yaş",
+        "kural": "11–14 istisnası 5+ grubundadır → dvanaest godina (✗ godine değil!)."
+      },
+      "oniki|sestra": {
+        "sr": "dvanaest sestara",
+        "cins": "disil",
+        "vurgu": "sestara",
+        "tr": "on iki kız kardeş",
+        "kural": "11–14 grubunda Genitiv çoğul -a gelir → sestara."
+      },
+      "yirmiiki|sat": {
+        "sr": "dvadeset dva sata",
+        "cins": "eril",
+        "vurgu": "sata",
+        "tr": "yirmi iki saat",
+        "kural": "Sonu 2 ile biten 22 tekrar 2–4 grubuna girer → dvadeset dva sata."
+      },
+      "yirmiiki|godina": {
+        "sr": "Imam dvadeset dve godine.",
+        "cins": "disil",
+        "vurgu": "godine",
+        "tr": "Yirmi iki yaşındayım.",
+        "kural": "22–24 dişil godina için dve + -e alır → dvadeset dve godine."
+      },
+      "yirmiiki|sestra": {
+        "sr": "dvadeset dve sestre",
+        "cins": "disil",
+        "vurgu": "sestre",
+        "tr": "yirmi iki kız kardeş",
+        "kural": "22 dişil uyum alır: dve sestre."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Şu an saat yedi buçuk.",
+        "kelimeler": [
+          "Sada",
+          "je",
+          "sedam",
+          "i",
+          "po."
+        ],
+        "kural": "Saatlerde buçuk daima i po ile kurulur (✗ pola değil); je klitik 2. konumda."
+      },
+      {
+        "tr": "Çarşamba günü saat onda görüşürüz.",
+        "kelimeler": [
+          "Vidimo",
+          "se",
+          "u",
+          "sredu",
+          "u",
+          "deset."
+        ],
+        "alternatifler": [
+          "Vidimo se u sredu u deset sati."
+        ],
+        "kural": "sreda dişil gün olduğu için u sredu (-a → -u); saatte u edatı."
+      },
+      {
+        "tr": "On dört yaşındayım ve iki kız kardeşim var.",
+        "kelimeler": [
+          "Imam",
+          "četrnaest",
+          "godina",
+          "i",
+          "imam",
+          "dve",
+          "sestre."
+        ],
+        "alternatifler": [
+          "Imam četrnaest godina, a imam dve sestre."
+        ],
+        "kural": "14 (11–14) → godina; 2 kız kardeş → dve sestre; yaşta biti değil imati."
+      }
+    ]
+  }
+}

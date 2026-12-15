@@ -1,0 +1,169 @@
+{
+  "id": "u04-alt-02-donuslu-se-klitik",
+  "unite": "unite-04",
+  "baslik": "Dönüşlü Fiiller (se) ve Klitik Konumu",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 63960,
+  "durationInFrames": 1919,
+  "sahneler": [
+    {
+      "id": "se_donusum",
+      "baslik": "1. se 2. Konumda",
+      "altyaziBaslik": "Tuširam se · Ujutro se tuširam · Mi se tuširamo",
+      "ornekSr": "Ujutro se tuširam.",
+      "startMs": 220,
+      "endMs": 23340,
+      "startFrame": 7,
+      "endFrame": 700,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "se_donusum",
+          "lang": "tr",
+          "text": "Tuširati se, oblačiti se, vraćati se ve odmarati se fiillerindeki se klitiktir, asla cümle başında duramaz!",
+          "startMs": 220,
+          "endMs": 11980,
+          "startFrame": 7,
+          "endFrame": 359
+        },
+        {
+          "index": 2,
+          "sahneId": "se_donusum",
+          "lang": "tr",
+          "text": "Cümle fiille başlarsa Tuširam se ujutro, özne veya zaman başa gelirse Ja se tuširam, Ujutro se tuširam olur!",
+          "startMs": 12220,
+          "endMs": 22980,
+          "startFrame": 367,
+          "endFrame": 689
+        }
+      ]
+    },
+    {
+      "id": "se_konum_tahmin",
+      "baslik": "2. Klitik Tuzağı",
+      "altyaziBaslik": "Özneden Hemen Sonra 2. Konum (Aktif Tahmin)",
+      "ornekSr": "Mi se tuširamo ujutro.",
+      "startMs": 23340,
+      "endMs": 50160,
+      "startFrame": 700,
+      "endFrame": 1505,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "se_konum_tahmin",
+          "lang": "tr",
+          "text": "İkinci konum kuralında kelimeleri fiilin arkasına itmek büyük tuzaktır!",
+          "startMs": 23340,
+          "endMs": 28430,
+          "startFrame": 700,
+          "endFrame": 853
+        },
+        {
+          "index": 4,
+          "sahneId": "se_konum_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Biz sabah duş alırız hangisi doğru? Mi tuširamo se ujutro mu, yoksa Mi se tuširamo ujutro mu? Düşün!",
+          "startMs": 28650,
+          "endMs": 39280,
+          "startFrame": 860,
+          "endFrame": 1178
+        },
+        {
+          "index": 5,
+          "sahneId": "se_konum_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Mi se tuširamo ujutro! İlk vurgulu öge Mi olduğu için se hemen arkasından ikinci konuma geçer!",
+          "startMs": 40830,
+          "endMs": 49800,
+          "startFrame": 1225,
+          "endFrame": 1494
+        }
+      ]
+    },
+    {
+      "id": "ustajem_ozet",
+      "baslik": "3. ustajem & Özet",
+      "altyaziBaslik": "ustajem Fiilinde se Yoktur (✗ ustajem se)",
+      "ornekSr": "Ustajem u sedam.",
+      "startMs": 50160,
+      "endMs": 63960,
+      "startFrame": 1505,
+      "endFrame": 1919,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "ustajem_ozet",
+          "lang": "tr",
+          "text": "Her günlük fiil dönüşlü değildir! ustajati fiili se almaz: Ustajem u sedam, asla Ustajem se değil! Özetle se daima ikinci konumdadır!",
+          "startMs": 50160,
+          "endMs": 63560,
+          "startFrame": 1505,
+          "endFrame": 1907
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "se_donusum",
+      "lang": "tr",
+      "text": "Tuširati se, oblačiti se, vraćati se ve odmarati se fiillerindeki se klitiktir, asla cümle başında duramaz!",
+      "startMs": 220,
+      "endMs": 11980,
+      "startFrame": 7,
+      "endFrame": 359
+    },
+    {
+      "index": 2,
+      "sahneId": "se_donusum",
+      "lang": "tr",
+      "text": "Cümle fiille başlarsa Tuširam se ujutro, özne veya zaman başa gelirse Ja se tuširam, Ujutro se tuširam olur!",
+      "startMs": 12220,
+      "endMs": 22980,
+      "startFrame": 367,
+      "endFrame": 689
+    },
+    {
+      "index": 3,
+      "sahneId": "se_konum_tahmin",
+      "lang": "tr",
+      "text": "İkinci konum kuralında kelimeleri fiilin arkasına itmek büyük tuzaktır!",
+      "startMs": 23340,
+      "endMs": 28430,
+      "startFrame": 700,
+      "endFrame": 853
+    },
+    {
+      "index": 4,
+      "sahneId": "se_konum_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Biz sabah duş alırız hangisi doğru? Mi tuširamo se ujutro mu, yoksa Mi se tuširamo ujutro mu? Düşün!",
+      "startMs": 28650,
+      "endMs": 39280,
+      "startFrame": 860,
+      "endFrame": 1178
+    },
+    {
+      "index": 5,
+      "sahneId": "se_konum_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Mi se tuširamo ujutro! İlk vurgulu öge Mi olduğu için se hemen arkasından ikinci konuma geçer!",
+      "startMs": 40830,
+      "endMs": 49800,
+      "startFrame": 1225,
+      "endFrame": 1494
+    },
+    {
+      "index": 6,
+      "sahneId": "ustajem_ozet",
+      "lang": "tr",
+      "text": "Her günlük fiil dönüşlü değildir! ustajati fiili se almaz: Ustajem u sedam, asla Ustajem se değil! Özetle se daima ikinci konumdadır!",
+      "startMs": 50160,
+      "endMs": 63560,
+      "startFrame": 1505,
+      "endFrame": 1907
+    }
+  ]
+}

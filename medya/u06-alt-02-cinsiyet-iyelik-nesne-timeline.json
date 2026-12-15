@@ -1,0 +1,169 @@
+{
+  "id": "u06-alt-02-cinsiyet-iyelik-nesne",
+  "unite": "unite-06",
+  "baslik": "İsim Cinsiyeti, İyelik Sıfatları ve Nesne Biçimi Özeti",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 66507,
+  "durationInFrames": 1996,
+  "sahneler": [
+    {
+      "id": "cins_donusum",
+      "baslik": "1. Cinsiyet Zinciri",
+      "altyaziBaslik": "Eril / Dişil / Nötr → İyelik, Sıfat, Akuzativ ve Lokativ",
+      "ornekSr": "moj brat · moja sestra · moje dete",
+      "startMs": 220,
+      "endMs": 21467,
+      "startFrame": 7,
+      "endFrame": 644,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "cins_donusum",
+          "lang": "tr",
+          "text": "Cinsiyet dört yerde ek seçer: iyelik sıfatı, niteleme sıfatı, Akuzativ nesne ve Lokativ bulunma hâli!",
+          "startMs": 220,
+          "endMs": 8527,
+          "startFrame": 7,
+          "endFrame": 256
+        },
+        {
+          "index": 2,
+          "sahneId": "cins_donusum",
+          "lang": "tr",
+          "text": "Eril brat olur moj brat ve brata; dişil sestra olur moja sestra, sestru ve u sobi; nötr dete olur moje dete!",
+          "startMs": 8767,
+          "endMs": 21107,
+          "startFrame": 263,
+          "endFrame": 633
+        }
+      ]
+    },
+    {
+      "id": "cins_nesne_tahmin",
+      "baslik": "2. İstisnalar & sve",
+      "altyaziBaslik": "-a Eril İstisnası (tata/deda/komšija) ve sve je dobro (Aktif Tahmin)",
+      "ornekSr": "Moj tata i sve je dobro.",
+      "startMs": 21467,
+      "endMs": 53447,
+      "startFrame": 644,
+      "endFrame": 1603,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "cins_nesne_tahmin",
+          "lang": "tr",
+          "text": "Sonu a ile biten tata, deda ve komšija eril, her şey anlamına gelen sve ise nötr tekildir!",
+          "startMs": 21467,
+          "endMs": 31047,
+          "startFrame": 644,
+          "endFrame": 931
+        },
+        {
+          "index": 4,
+          "sahneId": "cins_nesne_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Babam ve her şey iyi hangisi doğru? Moja tata i sve je dobre mi, yoksa Moj tata i sve je dobro mı? Düşün!",
+          "startMs": 31267,
+          "endMs": 41987,
+          "startFrame": 938,
+          "endFrame": 1260
+        },
+        {
+          "index": 5,
+          "sahneId": "cins_nesne_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Moj tata i sve je dobro! Tata erkek olduğu için moj, sve ise nötr olduğu için dobro alır!",
+          "startMs": 43537,
+          "endMs": 53087,
+          "startFrame": 1306,
+          "endFrame": 1593
+        }
+      ]
+    },
+    {
+      "id": "ek_haritasi_ozet",
+      "baslik": "3. İstisna Özeti",
+      "altyaziBaslik": "vrata su velika · deca → decu · posao → na poslu",
+      "ornekSr": "Vrata su velika. · Imamo decu.",
+      "startMs": 53447,
+      "endMs": 66507,
+      "startFrame": 1603,
+      "endFrame": 1996,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "ek_haritasi_ozet",
+          "lang": "tr",
+          "text": "Dört kritik istisna: tata erildir, vrata çoğuldur, deca nesnede decu olur, cansız eril stan Akuzativde değişmez!",
+          "startMs": 53447,
+          "endMs": 66107,
+          "startFrame": 1603,
+          "endFrame": 1983
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "cins_donusum",
+      "lang": "tr",
+      "text": "Cinsiyet dört yerde ek seçer: iyelik sıfatı, niteleme sıfatı, Akuzativ nesne ve Lokativ bulunma hâli!",
+      "startMs": 220,
+      "endMs": 8527,
+      "startFrame": 7,
+      "endFrame": 256
+    },
+    {
+      "index": 2,
+      "sahneId": "cins_donusum",
+      "lang": "tr",
+      "text": "Eril brat olur moj brat ve brata; dişil sestra olur moja sestra, sestru ve u sobi; nötr dete olur moje dete!",
+      "startMs": 8767,
+      "endMs": 21107,
+      "startFrame": 263,
+      "endFrame": 633
+    },
+    {
+      "index": 3,
+      "sahneId": "cins_nesne_tahmin",
+      "lang": "tr",
+      "text": "Sonu a ile biten tata, deda ve komšija eril, her şey anlamına gelen sve ise nötr tekildir!",
+      "startMs": 21467,
+      "endMs": 31047,
+      "startFrame": 644,
+      "endFrame": 931
+    },
+    {
+      "index": 4,
+      "sahneId": "cins_nesne_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Babam ve her şey iyi hangisi doğru? Moja tata i sve je dobre mi, yoksa Moj tata i sve je dobro mı? Düşün!",
+      "startMs": 31267,
+      "endMs": 41987,
+      "startFrame": 938,
+      "endFrame": 1260
+    },
+    {
+      "index": 5,
+      "sahneId": "cins_nesne_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Moj tata i sve je dobro! Tata erkek olduğu için moj, sve ise nötr olduğu için dobro alır!",
+      "startMs": 43537,
+      "endMs": 53087,
+      "startFrame": 1306,
+      "endFrame": 1593
+    },
+    {
+      "index": 6,
+      "sahneId": "ek_haritasi_ozet",
+      "lang": "tr",
+      "text": "Dört kritik istisna: tata erildir, vrata çoğuldur, deca nesnede decu olur, cansız eril stan Akuzativde değişmez!",
+      "startMs": 53447,
+      "endMs": 66107,
+      "startFrame": 1603,
+      "endFrame": 1983
+    }
+  ]
+}

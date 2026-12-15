@@ -1,0 +1,446 @@
+{
+  "surum": 3,
+  "id": "u06-alt-02-cinsiyet-iyelik-nesne",
+  "unite": "unite-06",
+  "sahneler": [
+    {
+      "id": "cins_donusum",
+      "baslik": "1. Cinsiyet Zinciri",
+      "altyaziBaslik": "Eril / Dişil / Nötr → İyelik, Sıfat, Akuzativ ve Lokativ",
+      "ornekSr": "moj brat · moja sestra · moje dete",
+      "startMs": 220,
+      "endMs": 21467,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Cinsiyet Zinciri (İyelik · Sıfat · Akuzativ · Lokativ)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Eril (brat / stan): moj · mlad · brata / stan · u stanu",
+            "aciklama": "Erilde canlı nesne -a (brata), cansız nesne ek almaz (stan); Lokativ -u alır.",
+            "parcalar": [
+              {
+                "id": "iyelik",
+                "metin": "moj brat",
+                "alt": "iyelik Ø",
+                "rol": "acc"
+              },
+              {
+                "id": "nesne",
+                "metin": "imam brata / stan",
+                "alt": "canlı -a · cansız Ø",
+                "rol": "warn"
+              },
+              {
+                "id": "lok",
+                "metin": "u stanu",
+                "alt": "Lokativ -u",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 8767,
+            "etiket": "Dişil (sestra / soba): moja · mlada · sestru · u sobi",
+            "aciklama": "Dişilde iyelik/sıfat -a, Akuzativ nesne -u (sestru), Lokativ ise -i (u sobi) alır.",
+            "parcalar": [
+              {
+                "id": "iyelik",
+                "metin": "moja sestra",
+                "alt": "iyelik -a",
+                "rol": "bad"
+              },
+              {
+                "id": "nesne",
+                "metin": "imam sestru",
+                "alt": "Akuzativ -u",
+                "rol": "warn"
+              },
+              {
+                "id": "lok",
+                "metin": "u sobi / apoteci",
+                "alt": "Lokativ -i (k→c)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 15554,
+            "etiket": "Nötr (dete / kupatilo): moje · malo · dete · u kupatilu",
+            "aciklama": "Nötrde iyelik/sıfat -o/-e, Akuzativde değişmez, Lokativde -u olur.",
+            "parcalar": [
+              {
+                "id": "iyelik",
+                "metin": "moje dete",
+                "alt": "iyelik -e",
+                "rol": "ok"
+              },
+              {
+                "id": "nesne",
+                "metin": "imam dete",
+                "alt": "Akuzativ Ø",
+                "rol": "acc"
+              },
+              {
+                "id": "lok",
+                "metin": "u kupatilu",
+                "alt": "Lokativ -u",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cins_nesne_tahmin",
+      "baslik": "2. İstisnalar & sve",
+      "altyaziBaslik": "-a Eril İstisnası (tata/deda/komšija) ve sve je dobro (Aktif Tahmin)",
+      "ornekSr": "Moj tata i sve je dobro.",
+      "startMs": 21467,
+      "endMs": 53447,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ -a Eril & Nötr sve Tuzağı",
+            "rol": "bad",
+            "gosterMs": 21767,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "moja tata",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ Sve je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dobre",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ tata Erildir · sve Nötr Tekildir",
+            "rol": "ok",
+            "gosterMs": 26257,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "moj tata",
+                "cins": "eril"
+              },
+              {
+                "metin": " · ✓ Sve je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dobro",
+                "cins": "notr"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Babam ve her şey iyi' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Moja tata i sve je dobre."
+            },
+            {
+              "id": "dogru",
+              "metin": "Moj tata i sve je dobro."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! tata -a ile bitse de erildir (moj tata); sve daima nötr tekil uyum alır (Sve je dobro.).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! tata eril (moj), sve ise nötr tekildir (dobro) → Moj tata i sve je dobro.",
+          "kilitDurum": "Cevap: Moj tata i sve je dobro.",
+          "kilitMesaj": "Doğru cevap: Moj tata i sve je dobro.",
+          "soruBasMs": 31267,
+          "geriSayimBasMs": 41987,
+          "geriSayimBitMs": 43537,
+          "cevapBasMs": 43537
+        }
+      }
+    },
+    {
+      "id": "ek_haritasi_ozet",
+      "baslik": "3. İstisna Özeti",
+      "altyaziBaslik": "vrata su velika · deca → decu · posao → na poslu",
+      "ornekSr": "Vrata su velika. · Imamo decu.",
+      "startMs": 53447,
+      "endMs": 66507,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "4 Kritik İstisna",
+            "rol": "warn",
+            "gosterMs": 53797,
+            "parcalar": [
+              {
+                "metin": "tata/deda/komšija = eril · vrata = çoğul (su velika)",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "baslik": "deca & Cansız Eril",
+            "rol": "ok",
+            "gosterMs": 58764,
+            "parcalar": [
+              {
+                "metin": "deca → decu · posao → na poslu · imam stan (Ø)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "CİNSİYET & İSTİSNA ÖZETİ",
+        "ozetGosterMs": 62562,
+        "ozetParcalar": [
+          {
+            "metin": "moj/moja/moje · njegov/njen",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "tata eril · vrata çoğul · Sve je dobro",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "cins_donusum",
+      "lang": "tr",
+      "text": "Cinsiyet dört yerde ek seçer: iyelik sıfatı, niteleme sıfatı, Akuzativ nesne ve Lokativ bulunma hâli!",
+      "startMs": 220,
+      "endMs": 8527
+    },
+    {
+      "index": 2,
+      "sahneId": "cins_donusum",
+      "lang": "tr",
+      "text": "Eril brat olur moj brat ve brata; dişil sestra olur moja sestra, sestru ve u sobi; nötr dete olur moje dete!",
+      "startMs": 8767,
+      "endMs": 21107
+    },
+    {
+      "index": 3,
+      "sahneId": "cins_nesne_tahmin",
+      "lang": "tr",
+      "text": "Sonu a ile biten tata, deda ve komšija eril, her şey anlamına gelen sve ise nötr tekildir!",
+      "startMs": 21467,
+      "endMs": 31047
+    },
+    {
+      "index": 4,
+      "sahneId": "cins_nesne_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Babam ve her şey iyi hangisi doğru? Moja tata i sve je dobre mi, yoksa Moj tata i sve je dobro mı? Düşün!",
+      "startMs": 31267,
+      "endMs": 41987
+    },
+    {
+      "index": 5,
+      "sahneId": "cins_nesne_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Moj tata i sve je dobro! Tata erkek olduğu için moj, sve ise nötr olduğu için dobro alır!",
+      "startMs": 43537,
+      "endMs": 53087
+    },
+    {
+      "index": 6,
+      "sahneId": "ek_haritasi_ozet",
+      "lang": "tr",
+      "text": "Dört kritik istisna: tata erildir, vrata çoğuldur, deca nesnede decu olur, cansız eril stan Akuzativde değişmez!",
+      "startMs": 53447,
+      "endMs": 66107
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Cinsiyet, İyelik, Nesne & İstisna Haritası",
+    "aciklama": "İsmi ve hâli seç; aynı kelimenin yalın, iyelik, Akuzativ ve Lokativ biçimlerini gör.",
+    "gruplar": [
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "brat",
+            "etiket": "brat (canlı eril)"
+          },
+          {
+            "id": "tata",
+            "etiket": "tata (-a eril!)"
+          },
+          {
+            "id": "sestra",
+            "etiket": "sestra (dişil)"
+          },
+          {
+            "id": "stan",
+            "etiket": "stan (cansız eril)"
+          }
+        ]
+      },
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "iyelik",
+            "etiket": "İyelik + Sıfat"
+          },
+          {
+            "id": "akuzativ",
+            "etiket": "Akuzativ Nesne"
+          },
+          {
+            "id": "yer",
+            "etiket": "Lokativ / Örnek"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "brat|iyelik": {
+        "sr": "moj mladi brat · njegov brat",
+        "cins": "eril",
+        "vurgu": "moj",
+        "tr": "benim genç kardeşim",
+        "kural": "Eril tekilde iyelik moj/njegov ve sıfat ek almaz."
+      },
+      "brat|akuzativ": {
+        "sr": "Imam brata. · Nemam brata.",
+        "cins": "eril",
+        "vurgu": "brata",
+        "tr": "Erkek kardeşim var / yok.",
+        "kural": "Canlı eril isim Akuzativ'de -a alır → brata."
+      },
+      "brat|yer": {
+        "sr": "Pored mog brata · moj brat",
+        "cins": "eril",
+        "vurgu": "brata",
+        "tr": "Kardeşimin yanında",
+        "kural": "Canlı erilde iyelik ve isim brata olur."
+      },
+      "tata|iyelik": {
+        "sr": "moj tata · dobar tata",
+        "cins": "eril",
+        "vurgu": "moj",
+        "tr": "benim babam · iyi baba",
+        "kural": "tata sonu -a olsa da erildir → moj tata!"
+      },
+      "tata|akuzativ": {
+        "sr": "Vidim mog tatu.",
+        "cins": "eril",
+        "vurgu": "tatu",
+        "tr": "Babamı görüyorum.",
+        "kural": "-a bitişli eril (tata/deda/komšija) nesnede -u alır (tatu / dedu)."
+      },
+      "tata|yer": {
+        "sr": "Moj tata je nastavnik.",
+        "cins": "eril",
+        "vurgu": "Moj tata",
+        "tr": "Babam öğretmen.",
+        "kural": "tata ve deda eril uyumla devam eder."
+      },
+      "sestra|iyelik": {
+        "sr": "moja mlada sestra · njena sestra",
+        "cins": "disil",
+        "vurgu": "moja",
+        "tr": "genç kız kardeşim · onun kız kardeşi",
+        "kural": "Dişil -a isim önünde iyelik ve sıfat -a alır."
+      },
+      "sestra|akuzativ": {
+        "sr": "Imam sestru. · Moja sestra.",
+        "cins": "disil",
+        "vurgu": "sestru",
+        "tr": "Kız kardeşim var.",
+        "kural": "Dişil tekil Akuzativ'de -a → -u olur → sestru."
+      },
+      "sestra|yer": {
+        "sr": "Moje sestre su mlade.",
+        "cins": "disil",
+        "vurgu": "mlade",
+        "tr": "Kız kardeşlerim genç.",
+        "kural": "Dişil çoğulda iyelik, isim ve sıfat -e alır."
+      },
+      "stan|iyelik": {
+        "sr": "moj mali stan",
+        "cins": "eril",
+        "vurgu": "stan",
+        "tr": "benim küçük dairem",
+        "kural": "stan eril tekildir → moj mali stan."
+      },
+      "stan|akuzativ": {
+        "sr": "Imam mali stan.",
+        "cins": "eril",
+        "vurgu": "stan",
+        "tr": "Küçük bir dairem var.",
+        "kural": "Cansız eril isim Akuzativ'de DEĞİŞMEZ (✗ stana değil!)."
+      },
+      "stan|yer": {
+        "sr": "Živim u malom stanu.",
+        "cins": "eril",
+        "vurgu": "stanu",
+        "tr": "Küçük bir dairede yaşıyorum.",
+        "kural": "u + Lokativ eril -u → u stanu."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Babam öğretmen değil ama annem öğretmen.",
+        "kelimeler": [
+          "Moj",
+          "tata",
+          "nije",
+          "nastavnik,",
+          "ali",
+          "moja",
+          "mama",
+          "je",
+          "nastavnica."
+        ],
+        "kural": "tata erildir (Moj tata); mama dişildir (moja mama)."
+      },
+      {
+        "tr": "Her şey iyi ve büyük odamız aydınlık.",
+        "kelimeler": [
+          "Sve",
+          "je",
+          "dobro",
+          "i",
+          "naša",
+          "velika",
+          "soba",
+          "je",
+          "svetla."
+        ],
+        "kural": "sve daima nötr tekil → Sve je dobro; soba dişil → naša velika."
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "u07-alt-03-kibar-siparis-bih",
+  "unite": "unite-07",
+  "baslik": "Kibar Sipariş: Hteo bih / Htela bih …",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 60867,
+  "durationInFrames": 1827,
+  "sahneler": [
+    {
+      "id": "bih_donusum",
+      "baslik": "1. Cinsiyet & Çoğul",
+      "altyaziBaslik": "Erkek Hteo bih · Kadın Htela bih · Biz Hteli bismo",
+      "ornekSr": "Hteo bih jednu kafu, molim.",
+      "startMs": 220,
+      "endMs": 18170,
+      "startFrame": 7,
+      "endFrame": 545,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "bih_donusum",
+          "lang": "tr",
+          "text": "Kafede Hoću kafu sert kaçar! Kibar siparişte erkek Hteo bih, kadın Htela bih, biz Hteli bismo der!",
+          "startMs": 220,
+          "endMs": 11480,
+          "startFrame": 7,
+          "endFrame": 344
+        },
+        {
+          "index": 2,
+          "sahneId": "bih_donusum",
+          "lang": "tr",
+          "text": "Örnek: Hteo bih jednu kafu, molim veya Htela bih čaj sa limunom, molim!",
+          "startMs": 11720,
+          "endMs": 17810,
+          "startFrame": 352,
+          "endFrame": 534
+        }
+      ]
+    },
+    {
+      "id": "bih_klitik_tahmin",
+      "baslik": "2. bih Klitik Tuzağı",
+      "altyaziBaslik": "bih ve bismo Cümle Başında Olamaz (Aktif Tahmin)",
+      "ornekSr": "Hteo bih jednu kafu, molim.",
+      "startMs": 18170,
+      "endMs": 50817,
+      "startFrame": 545,
+      "endFrame": 1525,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "bih_klitik_tahmin",
+          "lang": "tr",
+          "text": "Buradaki bih tıpkı sam ve se gibi bir klitiktir, asla cümlenin ilk kelimesi olamaz!",
+          "startMs": 18170,
+          "endMs": 24818,
+          "startFrame": 545,
+          "endFrame": 745
+        },
+        {
+          "index": 4,
+          "sahneId": "bih_klitik_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Bir kahve istiyorum lütfen (erkek) hangisi doğru? Bih jednu kafu, molim mi, yoksa Hteo bih jednu kafu, molim mi? Düşün!",
+          "startMs": 25038,
+          "endMs": 38568,
+          "startFrame": 751,
+          "endFrame": 1157
+        },
+        {
+          "index": 5,
+          "sahneId": "bih_klitik_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Hteo bih jednu kafu, molim! Özne başa gelirse Ja bih kafu olur, ama tek başına Bih kafu denmez!",
+          "startMs": 40118,
+          "endMs": 50457,
+          "startFrame": 1204,
+          "endFrame": 1514
+        }
+      ]
+    },
+    {
+      "id": "kibar_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Kadın / Erkek / Çoğul Kibar Sipariş Özeti",
+      "ornekSr": "Htela bih čaj, molim. · Hteli bismo večeru.",
+      "startMs": 50817,
+      "endMs": 60867,
+      "startFrame": 1525,
+      "endFrame": 1827,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "kibar_ozet",
+          "lang": "tr",
+          "text": "Özetle: erkek Hteo bih, kadın Htela bih, biz Hteli bismo; ve bih daima ikinci konumda kalır!",
+          "startMs": 50817,
+          "endMs": 60467,
+          "startFrame": 1525,
+          "endFrame": 1814
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "bih_donusum",
+      "lang": "tr",
+      "text": "Kafede Hoću kafu sert kaçar! Kibar siparişte erkek Hteo bih, kadın Htela bih, biz Hteli bismo der!",
+      "startMs": 220,
+      "endMs": 11480,
+      "startFrame": 7,
+      "endFrame": 344
+    },
+    {
+      "index": 2,
+      "sahneId": "bih_donusum",
+      "lang": "tr",
+      "text": "Örnek: Hteo bih jednu kafu, molim veya Htela bih čaj sa limunom, molim!",
+      "startMs": 11720,
+      "endMs": 17810,
+      "startFrame": 352,
+      "endFrame": 534
+    },
+    {
+      "index": 3,
+      "sahneId": "bih_klitik_tahmin",
+      "lang": "tr",
+      "text": "Buradaki bih tıpkı sam ve se gibi bir klitiktir, asla cümlenin ilk kelimesi olamaz!",
+      "startMs": 18170,
+      "endMs": 24818,
+      "startFrame": 545,
+      "endFrame": 745
+    },
+    {
+      "index": 4,
+      "sahneId": "bih_klitik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Bir kahve istiyorum lütfen (erkek) hangisi doğru? Bih jednu kafu, molim mi, yoksa Hteo bih jednu kafu, molim mi? Düşün!",
+      "startMs": 25038,
+      "endMs": 38568,
+      "startFrame": 751,
+      "endFrame": 1157
+    },
+    {
+      "index": 5,
+      "sahneId": "bih_klitik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Hteo bih jednu kafu, molim! Özne başa gelirse Ja bih kafu olur, ama tek başına Bih kafu denmez!",
+      "startMs": 40118,
+      "endMs": 50457,
+      "startFrame": 1204,
+      "endFrame": 1514
+    },
+    {
+      "index": 6,
+      "sahneId": "kibar_ozet",
+      "lang": "tr",
+      "text": "Özetle: erkek Hteo bih, kadın Htela bih, biz Hteli bismo; ve bih daima ikinci konumda kalır!",
+      "startMs": 50817,
+      "endMs": 60467,
+      "startFrame": 1525,
+      "endFrame": 1814
+    }
+  ]
+}

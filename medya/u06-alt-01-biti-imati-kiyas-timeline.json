@@ -1,0 +1,169 @@
+{
+  "id": "u06-alt-01-biti-imati-kiyas",
+  "unite": "unite-06",
+  "baslik": "biti (Olmak) ve imati (Sahip Olmak) — Yan Yana Karşılaştırma",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 66201,
+  "durationInFrames": 1987,
+  "sahneler": [
+    {
+      "id": "biti_imati_tablo",
+      "baslik": "1. İki Temel Fiil",
+      "altyaziBaslik": "sam / nisam vs imam / nemam Tüm Şahıslar",
+      "ornekSr": "Ja sam student i imam stan.",
+      "startMs": 220,
+      "endMs": 23220,
+      "startFrame": 7,
+      "endFrame": 697,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "biti_imati_tablo",
+          "lang": "tr",
+          "text": "Temel tanıtma iki fiile dayanır: biti kimlik ve durum, imati ise sahiplik ve yaş bildirir!",
+          "startMs": 220,
+          "endMs": 7860,
+          "startFrame": 7,
+          "endFrame": 236
+        },
+        {
+          "index": 2,
+          "sahneId": "biti_imati_tablo",
+          "lang": "tr",
+          "text": "Olumluda sam, si, je, smo, ste, su klitiktir; imam, imaš, ima, imamo, imate, imaju ise vurgulu fiildir!",
+          "startMs": 8100,
+          "endMs": 22860,
+          "startFrame": 243,
+          "endFrame": 686
+        }
+      ]
+    },
+    {
+      "id": "biti_imati_tahmin",
+      "baslik": "2. Kaynaşık Olumsuz",
+      "altyaziBaslik": "nisam ve nemam Ayrımı (Aktif Tahmin)",
+      "ornekSr": "Nemam brata.",
+      "startMs": 23220,
+      "endMs": 54201,
+      "startFrame": 697,
+      "endFrame": 1626,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "biti_imati_tahmin",
+          "lang": "tr",
+          "text": "Normal fiillerde ne ayrıdır, ama hem biti hem imati olumsuzda kaynaşarak tek kelime olur!",
+          "startMs": 23220,
+          "endMs": 31541,
+          "startFrame": 697,
+          "endFrame": 946
+        },
+        {
+          "index": 4,
+          "sahneId": "biti_imati_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Erkek kardeşim yok hangisi doğru? Ja imam ne brata mı, yoksa Nemam brata mı? Düşün!",
+          "startMs": 31761,
+          "endMs": 42561,
+          "startFrame": 953,
+          "endFrame": 1277
+        },
+        {
+          "index": 5,
+          "sahneId": "biti_imati_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Nemam brata! Ne ile imam nemam olur; aynı şekilde ne ile sam nisam olur!",
+          "startMs": 44111,
+          "endMs": 53841,
+          "startFrame": 1323,
+          "endFrame": 1615
+        }
+      ]
+    },
+    {
+      "id": "kiyas_ozet",
+      "baslik": "3. Yaş & Özet",
+      "altyaziBaslik": "Yaşta biti Değil imati Kullanılır ve Kıyas Özeti",
+      "ornekSr": "Nisam iz Srbije, ali imam prijatelja.",
+      "startMs": 54201,
+      "endMs": 66201,
+      "startFrame": 1626,
+      "endFrame": 1987,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "kiyas_ozet",
+          "lang": "tr",
+          "text": "Sakın Ja sam trideset godina deme; yaşta daima Imam trideset godina! Özetle sam/nisam vs imam/nemam!",
+          "startMs": 54201,
+          "endMs": 65801,
+          "startFrame": 1626,
+          "endFrame": 1974
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "biti_imati_tablo",
+      "lang": "tr",
+      "text": "Temel tanıtma iki fiile dayanır: biti kimlik ve durum, imati ise sahiplik ve yaş bildirir!",
+      "startMs": 220,
+      "endMs": 7860,
+      "startFrame": 7,
+      "endFrame": 236
+    },
+    {
+      "index": 2,
+      "sahneId": "biti_imati_tablo",
+      "lang": "tr",
+      "text": "Olumluda sam, si, je, smo, ste, su klitiktir; imam, imaš, ima, imamo, imate, imaju ise vurgulu fiildir!",
+      "startMs": 8100,
+      "endMs": 22860,
+      "startFrame": 243,
+      "endFrame": 686
+    },
+    {
+      "index": 3,
+      "sahneId": "biti_imati_tahmin",
+      "lang": "tr",
+      "text": "Normal fiillerde ne ayrıdır, ama hem biti hem imati olumsuzda kaynaşarak tek kelime olur!",
+      "startMs": 23220,
+      "endMs": 31541,
+      "startFrame": 697,
+      "endFrame": 946
+    },
+    {
+      "index": 4,
+      "sahneId": "biti_imati_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Erkek kardeşim yok hangisi doğru? Ja imam ne brata mı, yoksa Nemam brata mı? Düşün!",
+      "startMs": 31761,
+      "endMs": 42561,
+      "startFrame": 953,
+      "endFrame": 1277
+    },
+    {
+      "index": 5,
+      "sahneId": "biti_imati_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Nemam brata! Ne ile imam nemam olur; aynı şekilde ne ile sam nisam olur!",
+      "startMs": 44111,
+      "endMs": 53841,
+      "startFrame": 1323,
+      "endFrame": 1615
+    },
+    {
+      "index": 6,
+      "sahneId": "kiyas_ozet",
+      "lang": "tr",
+      "text": "Sakın Ja sam trideset godina deme; yaşta daima Imam trideset godina! Özetle sam/nisam vs imam/nemam!",
+      "startMs": 54201,
+      "endMs": 65801,
+      "startFrame": 1626,
+      "endFrame": 1974
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "surum": 3,
+  "id": "u03-alt-04-gunler-aylar-sira",
+  "unite": "unite-03",
+  "sahneler": [
+    {
+      "id": "gun_ay_donusum",
+      "baslik": "1. Gün ve Aylar",
+      "altyaziBaslik": "Küçük Harf Yazımı ve u + Gün / Ay Dönüşümü",
+      "ornekSr": "u ponedeljak · u sredu · u maju",
+      "startMs": 220,
+      "endMs": 25170,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Günler & Aylar: Küçük Harf ve u + Gün/Ay",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Günler Küçük Harfle Başlar",
+            "aciklama": "Sırpçada gün ve ay adları cümle başında değilse daima küçük harftir.",
+            "parcalar": [
+              {
+                "id": "gun1",
+                "metin": "ponedeljak · petak",
+                "alt": "Eril günler",
+                "rol": "acc"
+              },
+              {
+                "id": "gun2",
+                "metin": "sreda · subota · nedelja",
+                "alt": "Dişil (-a) günler",
+                "rol": "bad"
+              }
+            ]
+          },
+          {
+            "ms": 12040,
+            "etiket": "u + Eril Gün (Değişmez!)",
+            "aciklama": "Eril günler (ponedeljak, utorak, četvrtak, petak) u sonrası değişmez!",
+            "parcalar": [
+              {
+                "id": "gun1",
+                "metin": "u ponedeljak · u petak",
+                "alt": "Pazartesi / Cuma",
+                "rol": "acc"
+              },
+              {
+                "id": "gun2",
+                "metin": "u utorak · u četvrtak",
+                "alt": "Salı / Perşembe",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 18680,
+            "etiket": "Aylar: u + Lokativ (-u)",
+            "aciklama": "Tüm ay adları (eril) u edatıyla -u alır: u januaru, u maju, u decembru.",
+            "parcalar": [
+              {
+                "id": "gun1",
+                "metin": "u januaru · u martu",
+                "alt": "Ocakta · Martta",
+                "rol": "ok"
+              },
+              {
+                "id": "gun2",
+                "metin": "u maju · u avgustu",
+                "alt": "Mayısta · Ağustosta",
+                "rol": "warn"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "carsamba_tahmin",
+      "baslik": "2. Dişil Gün -u",
+      "altyaziBaslik": "u sredu / u subotu / u nedelju (Aktif Tahmin)",
+      "ornekSr": "Vidimo se u sredu.",
+      "startMs": 25170,
+      "endMs": 56160,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Dişil Günde -a Kalmaz!",
+            "rol": "bad",
+            "gosterMs": 25470,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "u sreda",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u subota",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Dişil Gün: u + -a → -u",
+            "rol": "ok",
+            "gosterMs": 30170,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "u sredu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u subotu",
+                "rol": "warn"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u nedelju",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Çarşamba görüşürüz' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Vidimo se u sreda."
+            },
+            {
+              "id": "dogru",
+              "metin": "Vidimo se u sredu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sreda, subota, nedelja dişil günlerdir; u ile -a → -u olur (u sredu / u subotu / u nedelju).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sreda u edatıyla yalın kalamaz → Vidimo se u sredu.",
+          "kilitDurum": "Cevap: Vidimo se u sredu.",
+          "kilitMesaj": "Doğru cevap: Vidimo se u sredu. (eril gün u petak, dişil gün u sredu).",
+          "soruBasMs": 35390,
+          "geriSayimBasMs": 44360,
+          "geriSayimBitMs": 45910,
+          "cevapBasMs": 45910
+        }
+      }
+    },
+    {
+      "id": "sira_sayisi_ozet",
+      "baslik": "3. Sıra Sayıları",
+      "altyaziBaslik": "prvi/prva/prvo · drugi · treći ve Özet",
+      "ornekSr": "prvi dan · druga godina · treće dete",
+      "startMs": 56160,
+      "endMs": 73140,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sıra Sayıları (İsme Uyar)",
+            "rol": "acc",
+            "gosterMs": 56510,
+            "parcalar": [
+              {
+                "metin": "prvi dan",
+                "cins": "eril"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "druga godina",
+                "cins": "disil"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "treće dete",
+                "cins": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "Yazılı Tarih Biçimi",
+            "rol": "ok",
+            "gosterMs": 63124,
+            "parcalar": [
+              {
+                "metin": "3. 5. 2026.",
+                "rol": "ok"
+              },
+              {
+                "metin": " (gün. ay. yıl.)",
+                "rol": "notr"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "TAKVİM & SIRA SAYILARI ÖZETİ",
+        "ozetGosterMs": 68098,
+        "ozetParcalar": [
+          {
+            "metin": "küçük harf",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u ponedeljak vs u sredu",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u maju · prvi/druga/treće",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "gun_ay_donusum",
+      "lang": "tr",
+      "text": "Sırpçada günler ve aylar cümle içinde küçük harfle yazılır: ponedeljak, utorak, sreda, četvrtak, petak, subota, nedelja!",
+      "startMs": 220,
+      "endMs": 11800
+    },
+    {
+      "index": 2,
+      "sahneId": "gun_ay_donusum",
+      "lang": "tr",
+      "text": "Eril günler u ile değişmez: u ponedeljak, u petak! Aylar ise Lokativ u eki alır: u januaru, u maju, u decembru!",
+      "startMs": 12040,
+      "endMs": 24810
+    },
+    {
+      "index": 3,
+      "sahneId": "carsamba_tahmin",
+      "lang": "tr",
+      "text": "Sonu a ile biten dişil günler u edatıyla birlikte -u ekine dönüşür: sreda, subota, nedelja!",
+      "startMs": 25170,
+      "endMs": 35170
+    },
+    {
+      "index": 4,
+      "sahneId": "carsamba_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Çarşamba görüşürüz hangisi doğru? Vidimo se u sreda mı, yoksa Vidimo se u sredu mu? Düşün!",
+      "startMs": 35390,
+      "endMs": 44360
+    },
+    {
+      "index": 5,
+      "sahneId": "carsamba_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Vidimo se u sredu! Aynı şekilde cumartesi u subotu, pazar u nedelju olur!",
+      "startMs": 45910,
+      "endMs": 55800
+    },
+    {
+      "index": 6,
+      "sahneId": "sira_sayisi_ozet",
+      "lang": "tr",
+      "text": "Sıra sayıları ismin cinsiyetine uyar: prvi dan, druga godina, treće dete! Özet: günler ve aylar küçük harf, dişil gün u sredu, aylar u maju!",
+      "startMs": 56160,
+      "endMs": 72740
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Gün, Ay & Sıra Sayısı Denetleyicisi",
+    "aciklama": "Zaman grubu ile örneği seç; eril/dişil günlerin, ayların ve sıra sayılarının uyumunu gör.",
+    "gruplar": [
+      {
+        "etiket": "Öbek",
+        "secenekler": [
+          {
+            "id": "eril_gun",
+            "etiket": "Eril Gün"
+          },
+          {
+            "id": "disil_gun",
+            "etiket": "Dişil Gün (-a)"
+          },
+          {
+            "id": "ay",
+            "etiket": "Ay (u + ay)"
+          },
+          {
+            "id": "sira",
+            "etiket": "Sıra Sayısı (1.–3.)"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "ornek1",
+            "etiket": "Kullanım 1"
+          },
+          {
+            "id": "ornek2",
+            "etiket": "Kullanım 2"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "eril_gun|ornek1": {
+        "sr": "u ponedeljak · u utorak",
+        "cins": "eril",
+        "vurgu": "ponedeljak",
+        "tr": "pazartesi · salı",
+        "kural": "Eril gün adları u edatından sonra ek almaz."
+      },
+      "eril_gun|ornek2": {
+        "sr": "u četvrtak · u petak",
+        "cins": "eril",
+        "vurgu": "petak",
+        "tr": "perşembe · cuma",
+        "kural": "Gün adları cümle içinde küçük harfle yazılır."
+      },
+      "disil_gun|ornek1": {
+        "sr": "u sredu (sreda → -u)",
+        "cins": "disil",
+        "vurgu": "sredu",
+        "tr": "çarşamba günü",
+        "kural": "Dişil -a bitişli günler u sonrası Akuzativ -u alır."
+      },
+      "disil_gun|ornek2": {
+        "sr": "u subotu · u nedelju",
+        "cins": "disil",
+        "vurgu": "subotu",
+        "tr": "cumartesi · pazar",
+        "kural": "subota → u subotu; nedelja → u nedelju."
+      },
+      "ay|ornek1": {
+        "sr": "u januaru · u martu · u maju",
+        "cins": "eril",
+        "vurgu": "maju",
+        "tr": "ocakta · martta · mayısta",
+        "kural": "Aylar u + Lokativ -u alır ve küçük harfle yazılır."
+      },
+      "ay|ornek2": {
+        "sr": "u septembru · u decembru",
+        "cins": "eril",
+        "vurgu": "decembru",
+        "tr": "eylülde · aralıkta",
+        "kural": "Ay adları değişmez biçimde u + -u kalıbıyla kullanılır."
+      },
+      "sira|ornek1": {
+        "sr": "prvi dan · druga godina",
+        "cins": "eril",
+        "vurgu": "druga",
+        "tr": "birinci gün · ikinci yıl",
+        "kural": "Sıra sayıları ismin cinsiyetine uyar: prvi/a/o, drugi/a/o."
+      },
+      "sira|ornek2": {
+        "sr": "treće dete · treći sprat",
+        "cins": "notr",
+        "vurgu": "treće",
+        "tr": "üçüncü çocuk · üçüncü kat",
+        "kural": "3. sıra sayısı: treći (e.), treća (d.), treće (n.)."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Mayısta Belgrad'dayız.",
+        "kelimeler": [
+          "U",
+          "maju",
+          "smo",
+          "u",
+          "Beogradu."
+        ],
+        "kural": "Ay adı küçük harf ve -u (u maju); kısa smo 2. konumda."
+      },
+      {
+        "tr": "Cumartesi saat beşte görüşürüz.",
+        "kelimeler": [
+          "Vidimo",
+          "se",
+          "u",
+          "subotu",
+          "u",
+          "pet."
+        ],
+        "alternatifler": [
+          "Vidimo se u subotu u pet sati."
+        ],
+        "kural": "subota dişil gün → u subotu."
+      }
+    ]
+  }
+}

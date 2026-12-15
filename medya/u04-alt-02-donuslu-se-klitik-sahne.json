@@ -1,0 +1,425 @@
+{
+  "surum": 3,
+  "id": "u04-alt-02-donuslu-se-klitik",
+  "unite": "unite-04",
+  "sahneler": [
+    {
+      "id": "se_donusum",
+      "baslik": "1. se 2. Konumda",
+      "altyaziBaslik": "Tuširam se · Ujutro se tuširam · Mi se tuširamo",
+      "ornekSr": "Ujutro se tuširam.",
+      "startMs": 220,
+      "endMs": 23340,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Dönüşlü se Klitik Sırası (2. Konum)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Başta Duramaz (✗ Se tuširam.)",
+            "aciklama": "se vurgusuz bir klitiktir, daima 1. vurgulu ögenin ardından gelir.",
+            "parcalar": [
+              {
+                "id": "fiil",
+                "metin": "Tuširam",
+                "alt": "1 · Fiil",
+                "rol": "acc"
+              },
+              {
+                "id": "se",
+                "metin": "se",
+                "alt": "2 · Klitik se",
+                "rol": "warn"
+              },
+              {
+                "id": "vakit",
+                "metin": "ujutro.",
+                "alt": "3 · Vakit",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "ms": 12220,
+            "etiket": "Özne Varsa → Ja se tuširam",
+            "aciklama": "Özne başta ise se hemen özneden sonra 2. konuma yerleşir!",
+            "parcalar": [
+              {
+                "id": "ozne",
+                "metin": "Ja",
+                "alt": "1 · Özne",
+                "rol": "notr"
+              },
+              {
+                "id": "se",
+                "metin": "se",
+                "alt": "2 · Klitik se",
+                "rol": "warn"
+              },
+              {
+                "id": "fiil",
+                "metin": "tuširam",
+                "alt": "3 · Fiil",
+                "rol": "acc"
+              },
+              {
+                "id": "vakit",
+                "metin": "ujutro.",
+                "alt": "4 · Vakit",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "ms": 18138,
+            "etiket": "Vakit Başta → Ujutro se tuširam",
+            "aciklama": "Zaman sözcüğü başa geçerse se yine 2. sırada kalır.",
+            "parcalar": [
+              {
+                "id": "vakit",
+                "metin": "Ujutro",
+                "alt": "1 · Vakit",
+                "rol": "ok"
+              },
+              {
+                "id": "se",
+                "metin": "se",
+                "alt": "2 · Klitik se",
+                "rol": "warn"
+              },
+              {
+                "id": "fiil",
+                "metin": "tuširam.",
+                "alt": "3 · Fiil",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "se_konum_tahmin",
+      "baslik": "2. Klitik Tuzağı",
+      "altyaziBaslik": "Özneden Hemen Sonra 2. Konum (Aktif Tahmin)",
+      "ornekSr": "Mi se tuširamo ujutro.",
+      "startMs": 23340,
+      "endMs": 50160,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Özne Varken Fiil Sonunda Olmaz",
+            "rol": "bad",
+            "gosterMs": 23640,
+            "parcalar": [
+              {
+                "metin": "✗ Mi tuširamo ",
+                "rol": "bad"
+              },
+              {
+                "metin": "se",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ujutro.",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "✓ İlk Ögeden Hemen Sonra (2. Konum)",
+            "rol": "ok",
+            "gosterMs": 25885,
+            "parcalar": [
+              {
+                "metin": "✓ Mi ",
+                "rol": "ok"
+              },
+              {
+                "metin": "se",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " tuširamo ujutro.",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Biz sabah duş alırız' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Mi tuširamo se ujutro."
+            },
+            {
+              "id": "dogru",
+              "metin": "Mi se tuširamo ujutro."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! İlk vurgulu öge Mi olduğu için se hemen arkasından 2. konuma geçer: Mi se tuširamo ujutro.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Özne baştayken se fiil sonuna atılmaz → Mi se tuširamo ujutro.",
+          "kilitDurum": "Cevap: Mi se tuširamo ujutro.",
+          "kilitMesaj": "Doğru cevap: Mi se tuširamo ujutro. (se 2. konumda).",
+          "soruBasMs": 28650,
+          "geriSayimBasMs": 39280,
+          "geriSayimBitMs": 40830,
+          "cevapBasMs": 40830
+        }
+      }
+    },
+    {
+      "id": "ustajem_ozet",
+      "baslik": "3. ustajem & Özet",
+      "altyaziBaslik": "ustajem Fiilinde se Yoktur (✗ ustajem se)",
+      "ornekSr": "Ustajem u sedam.",
+      "startMs": 50160,
+      "endMs": 63960,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Dikkat: ustajem Fiilinde se YOK!",
+            "rol": "warn",
+            "gosterMs": 50510,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Ustajem u sedam.",
+                "rol": "ok"
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ustajem se",
+                "rol": "bad"
+              }
+            ]
+          },
+          {
+            "baslik": "Sık Dönüşlüler (+ se)",
+            "rol": "acc",
+            "gosterMs": 55788,
+            "parcalar": [
+              {
+                "metin": "tuširam se · oblačim se · vraćam se · perem se",
+                "rol": "acc"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "DÖNÜŞLÜ FİİLLER ÖZETİ",
+        "ozetGosterMs": 59808,
+        "ozetParcalar": [
+          {
+            "metin": "se asla 1. sıra değil",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Mi se tuširamo",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Ustajem u sedam (se yok)",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "se_donusum",
+      "lang": "tr",
+      "text": "Tuširati se, oblačiti se, vraćati se ve odmarati se fiillerindeki se klitiktir, asla cümle başında duramaz!",
+      "startMs": 220,
+      "endMs": 11980
+    },
+    {
+      "index": 2,
+      "sahneId": "se_donusum",
+      "lang": "tr",
+      "text": "Cümle fiille başlarsa Tuširam se ujutro, özne veya zaman başa gelirse Ja se tuširam, Ujutro se tuširam olur!",
+      "startMs": 12220,
+      "endMs": 22980
+    },
+    {
+      "index": 3,
+      "sahneId": "se_konum_tahmin",
+      "lang": "tr",
+      "text": "İkinci konum kuralında kelimeleri fiilin arkasına itmek büyük tuzaktır!",
+      "startMs": 23340,
+      "endMs": 28430
+    },
+    {
+      "index": 4,
+      "sahneId": "se_konum_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Biz sabah duş alırız hangisi doğru? Mi tuširamo se ujutro mu, yoksa Mi se tuširamo ujutro mu? Düşün!",
+      "startMs": 28650,
+      "endMs": 39280
+    },
+    {
+      "index": 5,
+      "sahneId": "se_konum_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Mi se tuširamo ujutro! İlk vurgulu öge Mi olduğu için se hemen arkasından ikinci konuma geçer!",
+      "startMs": 40830,
+      "endMs": 49800
+    },
+    {
+      "index": 6,
+      "sahneId": "ustajem_ozet",
+      "lang": "tr",
+      "text": "Her günlük fiil dönüşlü değildir! ustajati fiili se almaz: Ustajem u sedam, asla Ustajem se değil! Özetle se daima ikinci konumdadır!",
+      "startMs": 50160,
+      "endMs": 63560
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "se Klitik Konumu FLIP Laboratuvarı",
+    "aciklama": "Farklı cümle başlangıçları seçerek dönüşlü se'nin nasıl 2. konuma kilitlendiğini izle.",
+    "durumlar": [
+      {
+        "id": "oznesiz",
+        "etiket": "Öznesiz (Oblačim se)",
+        "kural": "Fiil 1. kelime ise se hemen arkasından 2. konuma gelir.",
+        "parcalar": [
+          {
+            "id": "fiil",
+            "metin": "Oblačim",
+            "alt": "1 · Fiil",
+            "rol": "acc"
+          },
+          {
+            "id": "se",
+            "metin": "se",
+            "alt": "2 · Klitik",
+            "rol": "warn"
+          },
+          {
+            "id": "zaman",
+            "metin": "u osam.",
+            "alt": "3 · Saat",
+            "rol": "notr"
+          }
+        ]
+      },
+      {
+        "id": "ozneli",
+        "etiket": "Özneli (Ona se oblači)",
+        "kural": "Özne 1. sırada olduğu için se özneden hemen sonra gelir.",
+        "parcalar": [
+          {
+            "id": "ozne",
+            "metin": "Ona",
+            "alt": "1 · Özne",
+            "rol": "notr"
+          },
+          {
+            "id": "se",
+            "metin": "se",
+            "alt": "2 · Klitik",
+            "rol": "warn"
+          },
+          {
+            "id": "fiil",
+            "metin": "oblači",
+            "alt": "3 · Fiil",
+            "rol": "acc"
+          },
+          {
+            "id": "zaman",
+            "metin": "u osam.",
+            "alt": "4 · Saat",
+            "rol": "notr"
+          }
+        ]
+      },
+      {
+        "id": "zarfli",
+        "etiket": "Zarflı (Obično se…)",
+        "kural": "Sıklık zarfı başa gelirse se yine 2. konumdadır.",
+        "parcalar": [
+          {
+            "id": "zarf",
+            "metin": "Obično",
+            "alt": "1 · Zarf",
+            "rol": "ok"
+          },
+          {
+            "id": "se",
+            "metin": "se",
+            "alt": "2 · Klitik",
+            "rol": "warn"
+          },
+          {
+            "id": "fiil",
+            "metin": "odmaram",
+            "alt": "3 · Fiil",
+            "rol": "acc"
+          },
+          {
+            "id": "zaman",
+            "metin": "uveče.",
+            "alt": "4 · Vakit",
+            "rol": "notr"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Sabah saat yedide kalkarım. (ustajati)",
+        "kelimeler": [
+          "Ustajem",
+          "u",
+          "sedam",
+          "ujutro."
+        ],
+        "alternatifler": [
+          "Ujutro ustajem u sedam."
+        ],
+        "kural": "ustajem fiilinde se parçacığı yoktur."
+      },
+      {
+        "tr": "Biz akşamları evde dinleniyoruz.",
+        "kelimeler": [
+          "Mi",
+          "se",
+          "odmaramo",
+          "uveče",
+          "kod",
+          "kuće."
+        ],
+        "alternatifler": [
+          "Uveče se odmaramo kod kuće."
+        ],
+        "kural": "se ilk vurgulu ögenin hemen ardından 2. konumdadır."
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "id": "u07-yiyecek-siparis",
+  "unite": "unite-07",
+  "baslik": "Yiyecek, İçecek ve Sipariş: Akuzativ, Kibar Sipariş (Hteo bih) ve Miktar Genitivi",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 112092,
+  "durationInFrames": 3363,
+  "sahneler": [
+    {
+      "id": "akuzativ_donusum",
+      "baslik": "1. Akuzativ Nesne",
+      "altyaziBaslik": "Dişil -a → -u (vodu, kafu) · Eril Cansız & Nötr Değişmez",
+      "ornekSr": "Jedem hleb i pijem vodu.",
+      "startMs": 220,
+      "endMs": 23730,
+      "startFrame": 7,
+      "endFrame": 712,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "akuzativ_donusum",
+          "lang": "tr",
+          "text": "Siparişte doğrudan nesne Akuzativ olur! Dişil isim -u alır: voda olur vodu, kafa olur kafu, supa olur supu!",
+          "startMs": 220,
+          "endMs": 12750,
+          "startFrame": 7,
+          "endFrame": 382
+        },
+        {
+          "index": 2,
+          "sahneId": "akuzativ_donusum",
+          "lang": "tr",
+          "text": "Cansız eril hleb, čaj, sir ve nötr mleko, meso değişmez! Çorba içilmez yenir: Jedem supu!",
+          "startMs": 12990,
+          "endMs": 23370,
+          "startFrame": 390,
+          "endFrame": 701
+        }
+      ]
+    },
+    {
+      "id": "fiiller_tablo",
+      "baslik": "2. Yeme İçme Fiilleri",
+      "altyaziBaslik": "jesti · piti · voleti · hteti (neću!) ve Hteo / Htela bih",
+      "ornekSr": "Jedem ribu. · Neću sok. · Hteo bih kafu.",
+      "startMs": 23730,
+      "endMs": 43808,
+      "startFrame": 712,
+      "endFrame": 1314,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "fiiller_tablo",
+          "lang": "tr",
+          "text": "Dört fiil: jedem, pijem, volim ve hoću! hteti olumsuzda birleşir: Neću sok, Nećeš čaj!",
+          "startMs": 23730,
+          "endMs": 32998,
+          "startFrame": 712,
+          "endFrame": 990
+        },
+        {
+          "index": 4,
+          "sahneId": "fiiller_tablo",
+          "lang": "tr",
+          "text": "Kibar siparişte erkek Hteo bih, kadın Htela bih, biz Hteli bismo der; klitik bih başa gelmez!",
+          "startMs": 33238,
+          "endMs": 43448,
+          "startFrame": 997,
+          "endFrame": 1303
+        }
+      ]
+    },
+    {
+      "id": "siparis_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Kibar Sipariş + Miktar Genitivi (Aktif Tahmin)",
+      "ornekSr": "Hteo bih jednu čašu vode.",
+      "startMs": 43808,
+      "endMs": 73690,
+      "startFrame": 1314,
+      "endFrame": 2211,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "siparis_tahmin",
+          "lang": "tr",
+          "text": "Hem kibar sipariş klitik sırasını hem kap artı içerik kuralını birleştirelim!",
+          "startMs": 43808,
+          "endMs": 48975,
+          "startFrame": 1314,
+          "endFrame": 1469
+        },
+        {
+          "index": 6,
+          "sahneId": "siparis_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Bir bardak su istiyorum (erkek, kibar) hangisi doğru? Bih jednu čašu voda mı, yoksa Hteo bih jednu čašu vode mi? Düşün!",
+          "startMs": 49195,
+          "endMs": 60637,
+          "startFrame": 1476,
+          "endFrame": 1819
+        },
+        {
+          "index": 7,
+          "sahneId": "siparis_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Hteo bih jednu čašu vode! Bih ikinci sıradadır, čašu Akuzativ, su ise Genitiv vode olur!",
+          "startMs": 62187,
+          "endMs": 73330,
+          "startFrame": 1866,
+          "endFrame": 2200
+        }
+      ]
+    },
+    {
+      "id": "miktar_sandvic",
+      "baslik": "4. Miktar & Tercih",
+      "altyaziBaslik": "čaša vode · malo soli · sa + Instrumental · bez + Genitiv",
+      "ornekSr": "Kafa sa mlekom, bez šećera.",
+      "startMs": 73690,
+      "endMs": 88959,
+      "startFrame": 2211,
+      "endFrame": 2669,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "miktar_sandvic",
+          "lang": "tr",
+          "text": "Kap ve miktar sonrası içerik Genitivdir: šoljica kafe, malo šećera, malo soli! so → soli olur!",
+          "startMs": 73690,
+          "endMs": 83128,
+          "startFrame": 2211,
+          "endFrame": 2494
+        },
+        {
+          "index": 9,
+          "sahneId": "miktar_sandvic",
+          "lang": "tr",
+          "text": "Sütlü kahve için sa mlekom, şekersiz için bez šećera kullanılır!",
+          "startMs": 83368,
+          "endMs": 88599,
+          "startFrame": 2501,
+          "endFrame": 2658
+        }
+      ]
+    },
+    {
+      "id": "aclik_ozet",
+      "baslik": "5. Açlık & Özet",
+      "altyaziBaslik": "gladan / gladna · žedan / žedna · ukusan ve Altın Özet",
+      "ornekSr": "Gladna sam, supa je ukusna.",
+      "startMs": 88959,
+      "endMs": 112092,
+      "startFrame": 2669,
+      "endFrame": 3363,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "aclik_ozet",
+          "lang": "tr",
+          "text": "Açlık ve beğeni uyumu: Gladan sam, Gladna sam, Sendvič je ukusan, Supa je ukusna, Meso je ukusno!",
+          "startMs": 88959,
+          "endMs": 100447,
+          "startFrame": 2669,
+          "endFrame": 3013
+        },
+        {
+          "index": 11,
+          "sahneId": "aclik_ozet",
+          "lang": "tr",
+          "text": "Özet: dişil nesne kafu, miktar Genitivi šoljica kafe ve malo soli, kibar sipariş Hteo veya Htela bih!",
+          "startMs": 100687,
+          "endMs": 111692,
+          "startFrame": 3021,
+          "endFrame": 3351
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "akuzativ_donusum",
+      "lang": "tr",
+      "text": "Siparişte doğrudan nesne Akuzativ olur! Dişil isim -u alır: voda olur vodu, kafa olur kafu, supa olur supu!",
+      "startMs": 220,
+      "endMs": 12750,
+      "startFrame": 7,
+      "endFrame": 382
+    },
+    {
+      "index": 2,
+      "sahneId": "akuzativ_donusum",
+      "lang": "tr",
+      "text": "Cansız eril hleb, čaj, sir ve nötr mleko, meso değişmez! Çorba içilmez yenir: Jedem supu!",
+      "startMs": 12990,
+      "endMs": 23370,
+      "startFrame": 390,
+      "endFrame": 701
+    },
+    {
+      "index": 3,
+      "sahneId": "fiiller_tablo",
+      "lang": "tr",
+      "text": "Dört fiil: jedem, pijem, volim ve hoću! hteti olumsuzda birleşir: Neću sok, Nećeš čaj!",
+      "startMs": 23730,
+      "endMs": 32998,
+      "startFrame": 712,
+      "endFrame": 990
+    },
+    {
+      "index": 4,
+      "sahneId": "fiiller_tablo",
+      "lang": "tr",
+      "text": "Kibar siparişte erkek Hteo bih, kadın Htela bih, biz Hteli bismo der; klitik bih başa gelmez!",
+      "startMs": 33238,
+      "endMs": 43448,
+      "startFrame": 997,
+      "endFrame": 1303
+    },
+    {
+      "index": 5,
+      "sahneId": "siparis_tahmin",
+      "lang": "tr",
+      "text": "Hem kibar sipariş klitik sırasını hem kap artı içerik kuralını birleştirelim!",
+      "startMs": 43808,
+      "endMs": 48975,
+      "startFrame": 1314,
+      "endFrame": 1469
+    },
+    {
+      "index": 6,
+      "sahneId": "siparis_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Bir bardak su istiyorum (erkek, kibar) hangisi doğru? Bih jednu čašu voda mı, yoksa Hteo bih jednu čašu vode mi? Düşün!",
+      "startMs": 49195,
+      "endMs": 60637,
+      "startFrame": 1476,
+      "endFrame": 1819
+    },
+    {
+      "index": 7,
+      "sahneId": "siparis_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Hteo bih jednu čašu vode! Bih ikinci sıradadır, čašu Akuzativ, su ise Genitiv vode olur!",
+      "startMs": 62187,
+      "endMs": 73330,
+      "startFrame": 1866,
+      "endFrame": 2200
+    },
+    {
+      "index": 8,
+      "sahneId": "miktar_sandvic",
+      "lang": "tr",
+      "text": "Kap ve miktar sonrası içerik Genitivdir: šoljica kafe, malo šećera, malo soli! so → soli olur!",
+      "startMs": 73690,
+      "endMs": 83128,
+      "startFrame": 2211,
+      "endFrame": 2494
+    },
+    {
+      "index": 9,
+      "sahneId": "miktar_sandvic",
+      "lang": "tr",
+      "text": "Sütlü kahve için sa mlekom, şekersiz için bez šećera kullanılır!",
+      "startMs": 83368,
+      "endMs": 88599,
+      "startFrame": 2501,
+      "endFrame": 2658
+    },
+    {
+      "index": 10,
+      "sahneId": "aclik_ozet",
+      "lang": "tr",
+      "text": "Açlık ve beğeni uyumu: Gladan sam, Gladna sam, Sendvič je ukusan, Supa je ukusna, Meso je ukusno!",
+      "startMs": 88959,
+      "endMs": 100447,
+      "startFrame": 2669,
+      "endFrame": 3013
+    },
+    {
+      "index": 11,
+      "sahneId": "aclik_ozet",
+      "lang": "tr",
+      "text": "Özet: dişil nesne kafu, miktar Genitivi šoljica kafe ve malo soli, kibar sipariş Hteo veya Htela bih!",
+      "startMs": 100687,
+      "endMs": 111692,
+      "startFrame": 3021,
+      "endFrame": 3351
+    }
+  ]
+}

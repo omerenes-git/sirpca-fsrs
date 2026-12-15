@@ -14,15 +14,38 @@
         "timelineUrl": "./medya/u00-alt-01-alfabe-digraflar-timeline.json",
         "veriUrl": "./medya/u00-alt-01-alfabe-digraflar-sahne.json",
         "mp3Bayt": 709869,
-        "konuBaslikEs": ["sırpça latin alfabesi", "30 harf"],
-        "kuralEs": ["sırpça harfler, digraflar ve ünsüz kümeleri"],
+        "konuBaslikEs": [
+          "sırpça latin alfabesi",
+          "30 harf"
+        ],
+        "kuralEs": [
+          "sırpça harfler, digraflar ve ünsüz kümeleri"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 0,
         "ogeDesen": "\\b(ljubav|konj|džep|džak|digraf|büyük harf)\\b",
         "bolumler": [
-          { "id": "ses_tablo", "baslik": "1. 30 Harf", "startMs": 220, "endMs": 36500, "ornekSr": "Ovo je nova reč." },
-          { "id": "digraf_sandvic", "baslik": "2. 3 Digraf", "startMs": 36500, "endMs": 60068, "ornekSr": "ljubav · konj · džak" },
-          { "id": "digraf_tahmin", "baslik": "3. Tahmin", "startMs": 60068, "endMs": 88672, "ornekSr": "Ovo je kratka vežba." }
+          {
+            "id": "ses_tablo",
+            "baslik": "1. 30 Harf",
+            "startMs": 220,
+            "endMs": 36500,
+            "ornekSr": "Ovo je nova reč."
+          },
+          {
+            "id": "digraf_sandvic",
+            "baslik": "2. 3 Digraf",
+            "startMs": 36500,
+            "endMs": 60068,
+            "ornekSr": "ljubav · konj · džak"
+          },
+          {
+            "id": "digraf_tahmin",
+            "baslik": "3. Tahmin",
+            "startMs": 60068,
+            "endMs": 88672,
+            "ornekSr": "Ovo je kratka vežba."
+          }
         ]
       },
       {
@@ -37,15 +60,39 @@
         "timelineUrl": "./medya/u00-alt-02-harf-tuzaklari-timeline.json",
         "veriUrl": "./medya/u00-alt-02-harf-tuzaklari-sahne.json",
         "mp3Bayt": 578733,
-        "konuBaslikEs": ["kritik harf tuzakları", "harf tuzakları"],
-        "kuralEs": ["hata düzeltme — sırpça yazım tuzakları", "sırpça yazım tuzakları"],
+        "konuBaslikEs": [
+          "kritik harf tuzakları",
+          "harf tuzakları"
+        ],
+        "kuralEs": [
+          "hata düzeltme — sırpça yazım tuzakları",
+          "sırpça yazım tuzakları"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 1,
         "ogeDesen": "(sırpski|tırg|vırt|dovidjenja|kuça|vezba|beograt|tacno|netacno)",
         "bolumler": [
-          { "id": "tuzak_tablo", "baslik": "1. j / ž / c", "startMs": 220, "endMs": 28027, "ornekSr": "žena · ulica · jutro" },
-          { "id": "unsuz_r_tahmin", "baslik": "2. Ünsüz r Tuzağı", "startMs": 28027, "endMs": 56336, "ornekSr": "srpski · trg · vrt" },
-          { "id": "yazim_ozet", "baslik": "3. č/ć/đ & Özet", "startMs": 56336, "endMs": 72287, "ornekSr": "doviđenja · kuća · reč" }
+          {
+            "id": "tuzak_tablo",
+            "baslik": "1. j / ž / c",
+            "startMs": 220,
+            "endMs": 28027,
+            "ornekSr": "žena · ulica · jutro"
+          },
+          {
+            "id": "unsuz_r_tahmin",
+            "baslik": "2. Ünsüz r Tuzağı",
+            "startMs": 28027,
+            "endMs": 56336,
+            "ornekSr": "srpski · trg · vrt"
+          },
+          {
+            "id": "yazim_ozet",
+            "baslik": "3. č/ć/đ & Özet",
+            "startMs": 56336,
+            "endMs": 72287,
+            "ornekSr": "doviđenja · kuća · reč"
+          }
         ]
       },
       {
@@ -60,15 +107,36 @@
         "timelineUrl": "./medya/u00-alt-03-vurgu-ritim-timeline.json",
         "veriUrl": "./medya/u00-alt-03-vurgu-ritim-sahne.json",
         "mp3Bayt": 441837,
-        "konuBaslikEs": ["vurgu (akcenat)", "soru–bildirme ritmi"],
+        "konuBaslikEs": [
+          "vurgu (akcenat)",
+          "soru–bildirme ritmi"
+        ],
         "kuralEs": [],
         "kuralYedekEs": [],
         "ogeOncelik": 0,
         "ogeDesen": "(akcenat|vurgu)",
         "bolumler": [
-          { "id": "vurgu_tablo", "baslik": "1. İlk Hece Vurgusu", "startMs": 220, "endMs": 18956, "ornekSr": "Hvala · Dobro · Razumem" },
-          { "id": "vurgu_tahmin", "baslik": "2. Vurgu Tuzağı", "startMs": 18956, "endMs": 43364, "ornekSr": "Kako si?" },
-          { "id": "ritim_ozet", "baslik": "3. Soru & Bildirme", "startMs": 43364, "endMs": 55153, "ornekSr": "Dobro sam." }
+          {
+            "id": "vurgu_tablo",
+            "baslik": "1. İlk Hece Vurgusu",
+            "startMs": 220,
+            "endMs": 18956,
+            "ornekSr": "Hvala · Dobro · Razumem"
+          },
+          {
+            "id": "vurgu_tahmin",
+            "baslik": "2. Vurgu Tuzağı",
+            "startMs": 18956,
+            "endMs": 43364,
+            "ornekSr": "Kako si?"
+          },
+          {
+            "id": "ritim_ozet",
+            "baslik": "3. Soru & Bildirme",
+            "startMs": 43364,
+            "endMs": 55153,
+            "ornekSr": "Dobro sam."
+          }
         ]
       },
       {
@@ -83,15 +151,39 @@
         "timelineUrl": "./medya/u00-alt-04-yardim-kaliplari-timeline.json",
         "veriUrl": "./medya/u00-alt-04-yardim-kaliplari-sahne.json",
         "mp3Bayt": 460845,
-        "konuBaslikEs": ["iletişimi sürdürme", "anlamadığımda ne derim"],
-        "kuralEs": ["temel yardım kalıpları ve iletişim soruları", "yardım kalıpları"],
+        "konuBaslikEs": [
+          "iletişimi sürdürme",
+          "anlamadığımda ne derim"
+        ],
+        "kuralEs": [
+          "temel yardım kalıpları ve iletişim soruları",
+          "yardım kalıpları"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 0,
         "ogeDesen": "(ponovite|znači|piše|polako|jednom)",
         "bolumler": [
-          { "id": "yardim_kopru", "baslik": "1. Tekrar & Hız", "startMs": 220, "endMs": 19604, "ornekSr": "Ne razumem. Polako, molim." },
-          { "id": "soru_li_tahmin", "baslik": "2. Kibar Rica Tuzağı", "startMs": 19604, "endMs": 46740, "ornekSr": "Možete li da ponovite?" },
-          { "id": "kelime_ozet", "baslik": "3. Anlam & Yazılış", "startMs": 46740, "endMs": 57532, "ornekSr": "Šta znači ova reč?" }
+          {
+            "id": "yardim_kopru",
+            "baslik": "1. Tekrar & Hız",
+            "startMs": 220,
+            "endMs": 19604,
+            "ornekSr": "Ne razumem. Polako, molim."
+          },
+          {
+            "id": "soru_li_tahmin",
+            "baslik": "2. Kibar Rica Tuzağı",
+            "startMs": 19604,
+            "endMs": 46740,
+            "ornekSr": "Možete li da ponovite?"
+          },
+          {
+            "id": "kelime_ozet",
+            "baslik": "3. Anlam & Yazılış",
+            "startMs": 46740,
+            "endMs": 57532,
+            "ornekSr": "Šta znači ova reč?"
+          }
         ]
       }
     ],
@@ -108,15 +200,39 @@
         "timelineUrl": "./medya/u01-alt-01-biti-zamirler-timeline.json",
         "veriUrl": "./medya/u01-alt-01-biti-zamirler-sahne.json",
         "mp3Bayt": 539181,
-        "konuBaslikEs": ["şahıs zamirleri", "“biti” (olmak)", "biti (olmak)"],
+        "konuBaslikEs": [
+          "şahıs zamirleri",
+          "“biti” (olmak)",
+          "biti (olmak)"
+        ],
         "kuralEs": [],
-        "kuralYedekEs": ["biti fiili"],
+        "kuralYedekEs": [
+          "biti fiili"
+        ],
         "ogeOncelik": 2,
         "ogeDesen": "\\b(sam|si|je|smo|ste|su)\\b",
         "bolumler": [
-          { "id": "biti_tablo", "baslik": "1. biti Çekimi", "startMs": 220, "endMs": 22643, "ornekSr": "Ja sam student." },
-          { "id": "kisa_uzun_tahmin", "baslik": "2. Uzun vs Kısa", "startMs": 22643, "endMs": 56060, "ornekSr": "Ona je nastavnica." },
-          { "id": "cinsiyet_ozet", "baslik": "3. Meslek & Özet", "startMs": 56060, "endMs": 67326, "ornekSr": "Oni su studenti." }
+          {
+            "id": "biti_tablo",
+            "baslik": "1. biti Çekimi",
+            "startMs": 220,
+            "endMs": 22643,
+            "ornekSr": "Ja sam student."
+          },
+          {
+            "id": "kisa_uzun_tahmin",
+            "baslik": "2. Uzun vs Kısa",
+            "startMs": 22643,
+            "endMs": 56060,
+            "ornekSr": "Ona je nastavnica."
+          },
+          {
+            "id": "cinsiyet_ozet",
+            "baslik": "3. Meslek & Özet",
+            "startMs": 56060,
+            "endMs": 67326,
+            "ornekSr": "Oni su studenti."
+          }
         ]
       },
       {
@@ -131,15 +247,38 @@
         "timelineUrl": "./medya/u01-alt-02-wackernagel-timeline.json",
         "veriUrl": "./medya/u01-alt-02-wackernagel-sahne.json",
         "mp3Bayt": 476205,
-        "konuBaslikEs": ["wackernagel", "klitik sırası"],
+        "konuBaslikEs": [
+          "wackernagel",
+          "klitik sırası"
+        ],
         "kuralEs": [],
-        "kuralYedekEs": ["biti fiili"],
+        "kuralYedekEs": [
+          "biti fiili"
+        ],
         "ogeOncelik": 3,
         "ogeDesen": "(sam student|se zovem|wackernagel|cümle başında kalamaz|2\\. konum)",
         "bolumler": [
-          { "id": "klitik_donusum", "baslik": "1. Klitik FLIP", "startMs": 220, "endMs": 15842, "ornekSr": "Student sam." },
-          { "id": "klitik_tahmin", "baslik": "2. Başta Kalamaz", "startMs": 15842, "endMs": 44146, "ornekSr": "Zovem se Enes." },
-          { "id": "se_ozet", "baslik": "3. sam & se Özet", "startMs": 44146, "endMs": 59464, "ornekSr": "Ja se zovem Enes." }
+          {
+            "id": "klitik_donusum",
+            "baslik": "1. Klitik FLIP",
+            "startMs": 220,
+            "endMs": 15842,
+            "ornekSr": "Student sam."
+          },
+          {
+            "id": "klitik_tahmin",
+            "baslik": "2. Başta Kalamaz",
+            "startMs": 15842,
+            "endMs": 44146,
+            "ornekSr": "Zovem se Enes."
+          },
+          {
+            "id": "se_ozet",
+            "baslik": "3. sam & se Özet",
+            "startMs": 44146,
+            "endMs": 59464,
+            "ornekSr": "Ja se zovem Enes."
+          }
         ]
       },
       {
@@ -154,15 +293,39 @@
         "timelineUrl": "./medya/u01-alt-03-olumsuz-biti-timeline.json",
         "veriUrl": "./medya/u01-alt-03-olumsuz-biti-sahne.json",
         "mp3Bayt": 470445,
-        "konuBaslikEs": ["olumsuz “biti”", "olumsuz biti", "nisam, nisi, nije"],
+        "konuBaslikEs": [
+          "olumsuz “biti”",
+          "olumsuz biti",
+          "nisam, nisi, nije"
+        ],
         "kuralEs": [],
-        "kuralYedekEs": ["biti fiili"],
+        "kuralYedekEs": [
+          "biti fiili"
+        ],
         "ogeOncelik": 4,
         "ogeDesen": "(nisam|nisi|nije|nismo|niste|nisu|ne sam|olumsuz)",
         "bolumler": [
-          { "id": "nisam_sandvic", "baslik": "1. Kaynaşma", "startMs": 220, "endMs": 18612, "ornekSr": "Nisam student." },
-          { "id": "nisam_tahmin", "baslik": "2. ne sam Tuzağı", "startMs": 18612, "endMs": 45822, "ornekSr": "Ona nije nastavnica." },
-          { "id": "nisam_ozet", "baslik": "3. Başta Durabilir", "startMs": 45822, "endMs": 58743, "ornekSr": "Nismo iz Italije." }
+          {
+            "id": "nisam_sandvic",
+            "baslik": "1. Kaynaşma",
+            "startMs": 220,
+            "endMs": 18612,
+            "ornekSr": "Nisam student."
+          },
+          {
+            "id": "nisam_tahmin",
+            "baslik": "2. ne sam Tuzağı",
+            "startMs": 18612,
+            "endMs": 45822,
+            "ornekSr": "Ona nije nastavnica."
+          },
+          {
+            "id": "nisam_ozet",
+            "baslik": "3. Başta Durabilir",
+            "startMs": 45822,
+            "endMs": 58743,
+            "ornekSr": "Nismo iz Italije."
+          }
         ]
       },
       {
@@ -177,15 +340,40 @@
         "timelineUrl": "./medya/u01-alt-04-soru-ti-vi-timeline.json",
         "veriUrl": "./medya/u01-alt-04-soru-ti-vi-sahne.json",
         "mp3Bayt": 495021,
-        "konuBaslikEs": ["soru kurma", "samimi (ti)", "resmî (vi)"],
-        "kuralEs": ["ad sorma, tanışma ve soru kurma", "soru kurma"],
+        "konuBaslikEs": [
+          "soru kurma",
+          "samimi (ti)",
+          "resmî (vi)"
+        ],
+        "kuralEs": [
+          "ad sorma, tanışma ve soru kurma",
+          "soru kurma"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 0,
         "ogeDesen": "\\b(ko|kako|odakle|da li|zoveš|zovete)\\b",
         "bolumler": [
-          { "id": "soru_kopru", "baslik": "1. 3 Soru Yolu", "startMs": 220, "endMs": 20700, "ornekSr": "Da li si student?" },
-          { "id": "ti_vi_tahmin", "baslik": "2. ti vs vi Tuzağı", "startMs": 20700, "endMs": 50451, "ornekSr": "Kako se zovete?" },
-          { "id": "tanisma_ozet", "baslik": "3. Tanışma Kalıpları", "startMs": 50451, "endMs": 61801, "ornekSr": "Drago mi je." }
+          {
+            "id": "soru_kopru",
+            "baslik": "1. 3 Soru Yolu",
+            "startMs": 220,
+            "endMs": 20700,
+            "ornekSr": "Da li si student?"
+          },
+          {
+            "id": "ti_vi_tahmin",
+            "baslik": "2. ti vs vi Tuzağı",
+            "startMs": 20700,
+            "endMs": 50451,
+            "ornekSr": "Kako se zovete?"
+          },
+          {
+            "id": "tanisma_ozet",
+            "baslik": "3. Tanışma Kalıpları",
+            "startMs": 50451,
+            "endMs": 61801,
+            "ornekSr": "Drago mi je."
+          }
         ]
       },
       {
@@ -200,15 +388,39 @@
         "timelineUrl": "./medya/u01-alt-05-iz-genitiv-timeline.json",
         "veriUrl": "./medya/u01-alt-05-iz-genitiv-sahne.json",
         "mp3Bayt": 625389,
-        "konuBaslikEs": ["köken bildirme", "iz + genitiv"],
-        "kuralEs": ["köken bildirme — iz + genitiv", "iz + genitiv"],
+        "konuBaslikEs": [
+          "köken bildirme",
+          "iz + genitiv"
+        ],
+        "kuralEs": [
+          "köken bildirme — iz + genitiv",
+          "iz + genitiv"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 0,
         "ogeDesen": "\\b(iz turske|iz srbije|iz beograda|iz istanbula|turska|beograd)\\b",
         "bolumler": [
-          { "id": "genitiv_sandvic", "baslik": "1. Dişil -a → -e", "startMs": 220, "endMs": 35842, "ornekSr": "Iz Turske sam." },
-          { "id": "genitiv_tahmin", "baslik": "2. Eril + -a Tuzağı", "startMs": 35842, "endMs": 62669, "ornekSr": "On je iz Beograda." },
-          { "id": "ulke_dil_ozet", "baslik": "3. Ülke vs Dil Yazımı", "startMs": 62669, "endMs": 78113, "ornekSr": "Govorim turski." }
+          {
+            "id": "genitiv_sandvic",
+            "baslik": "1. Dişil -a → -e",
+            "startMs": 220,
+            "endMs": 35842,
+            "ornekSr": "Iz Turske sam."
+          },
+          {
+            "id": "genitiv_tahmin",
+            "baslik": "2. Eril + -a Tuzağı",
+            "startMs": 35842,
+            "endMs": 62669,
+            "ornekSr": "On je iz Beograda."
+          },
+          {
+            "id": "ulke_dil_ozet",
+            "baslik": "3. Ülke vs Dil Yazımı",
+            "startMs": 62669,
+            "endMs": 78113,
+            "ornekSr": "Govorim turski."
+          }
         ]
       },
       {
@@ -223,15 +435,39 @@
         "timelineUrl": "./medya/u01-alt-06-fiiller-ne-timeline.json",
         "veriUrl": "./medya/u01-alt-06-fiiller-ne-sahne.json",
         "mp3Bayt": 469869,
-        "konuBaslikEs": ["konuşma fiilleri", "ayrı olumsuzluk"],
-        "kuralEs": ["diller ve konuşma fiilleri", "konuşma fiilleri"],
+        "konuBaslikEs": [
+          "konuşma fiilleri",
+          "ayrı olumsuzluk"
+        ],
+        "kuralEs": [
+          "diller ve konuşma fiilleri",
+          "konuşma fiilleri"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 0,
         "ogeDesen": "\\b(govorim|učim|razumem|pričam|srpski|turski|engleski)\\b",
         "bolumler": [
-          { "id": "fiil_tablo", "baslik": "1. -im / -am / -em", "startMs": 220, "endMs": 19039, "ornekSr": "Ja govorim srpski." },
-          { "id": "ne_tahmin", "baslik": "2. Ayrı ne vs nisam", "startMs": 19039, "endMs": 47859, "ornekSr": "Ne razumem brzo." },
-          { "id": "fiil_ozet", "baslik": "3. Olumlu & Olumsuz", "startMs": 47859, "endMs": 58667, "ornekSr": "Učim srpski." }
+          {
+            "id": "fiil_tablo",
+            "baslik": "1. -im / -am / -em",
+            "startMs": 220,
+            "endMs": 19039,
+            "ornekSr": "Ja govorim srpski."
+          },
+          {
+            "id": "ne_tahmin",
+            "baslik": "2. Ayrı ne vs nisam",
+            "startMs": 19039,
+            "endMs": 47859,
+            "ornekSr": "Ne razumem brzo."
+          },
+          {
+            "id": "fiil_ozet",
+            "baslik": "3. Olumlu & Olumsuz",
+            "startMs": 47859,
+            "endMs": 58667,
+            "ornekSr": "Učim srpski."
+          }
         ]
       }
     ],
@@ -248,15 +484,40 @@
         "timelineUrl": "./medya/u02-alt-01-imati-nemati-timeline.json",
         "veriUrl": "./medya/u02-alt-01-imati-nemati-sahne.json",
         "mp3Bayt": 547629,
-        "konuBaslikEs": ["sahiplik fiili", "imati (var)", "nemati (yok)"],
-        "kuralEs": ["imati / nemati ve canlı nesne", "imati / nemati"],
+        "konuBaslikEs": [
+          "sahiplik fiili",
+          "imati (var)",
+          "nemati (yok)"
+        ],
+        "kuralEs": [
+          "imati / nemati ve canlı nesne",
+          "imati / nemati"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 3,
         "ogeDesen": "(imam ne|ne imam|\\(imati\\)|\\(nemati\\)|olumsuz yap|tek kelime nemam|kaynaşır → nemam)",
         "bolumler": [
-          { "id": "imati_tablo", "baslik": "1. imati Çekimi", "startMs": 220, "endMs": 20884, "ornekSr": "Imam sestru." },
-          { "id": "nemam_tahmin", "baslik": "2. nemam Tuzağı", "startMs": 20884, "endMs": 53792, "ornekSr": "Nemam brata." },
-          { "id": "imati_soru_ozet", "baslik": "3. Soru & Özet", "startMs": 53792, "endMs": 68395, "ornekSr": "Da li imaš decu?" }
+          {
+            "id": "imati_tablo",
+            "baslik": "1. imati Çekimi",
+            "startMs": 220,
+            "endMs": 20884,
+            "ornekSr": "Imam sestru."
+          },
+          {
+            "id": "nemam_tahmin",
+            "baslik": "2. nemam Tuzağı",
+            "startMs": 20884,
+            "endMs": 53792,
+            "ornekSr": "Nemam brata."
+          },
+          {
+            "id": "imati_soru_ozet",
+            "baslik": "3. Soru & Özet",
+            "startMs": 53792,
+            "endMs": 68395,
+            "ornekSr": "Da li imaš decu?"
+          }
         ]
       },
       {
@@ -271,15 +532,39 @@
         "timelineUrl": "./medya/u02-alt-02-cinsiyet-istisnalar-timeline.json",
         "veriUrl": "./medya/u02-alt-02-cinsiyet-istisnalar-sahne.json",
         "mp3Bayt": 526317,
-        "konuBaslikEs": ["ismin cinsiyeti", "önemli istisnalar", "(rod)"],
-        "kuralEs": ["isim cinsiyeti ve iyelik uyumu"],
+        "konuBaslikEs": [
+          "ismin cinsiyeti",
+          "önemli istisnalar",
+          "(rod)"
+        ],
+        "kuralEs": [
+          "isim cinsiyeti ve iyelik uyumu"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 3,
         "ogeDesen": "(\\b(tata|deda|komšija)\\b|eril istisnası|moja brat|tvoj sestra)",
         "bolumler": [
-          { "id": "rod_kopru", "baslik": "1. 3 Cinsiyet", "startMs": 220, "endMs": 20958, "ornekSr": "brat · sestra · dete" },
-          { "id": "tata_istisna_tahmin", "baslik": "2. -a Eril İstisnası", "startMs": 20958, "endMs": 49884, "ornekSr": "Moj tata je nastavnik." },
-          { "id": "rod_ozet", "baslik": "3. İstisnalar & Özet", "startMs": 49884, "endMs": 65713, "ornekSr": "Ovo je naš novi komšija." }
+          {
+            "id": "rod_kopru",
+            "baslik": "1. 3 Cinsiyet",
+            "startMs": 220,
+            "endMs": 20958,
+            "ornekSr": "brat · sestra · dete"
+          },
+          {
+            "id": "tata_istisna_tahmin",
+            "baslik": "2. -a Eril İstisnası",
+            "startMs": 20958,
+            "endMs": 49884,
+            "ornekSr": "Moj tata je nastavnik."
+          },
+          {
+            "id": "rod_ozet",
+            "baslik": "3. İstisnalar & Özet",
+            "startMs": 49884,
+            "endMs": 65713,
+            "ornekSr": "Ovo je naš novi komšija."
+          }
         ]
       },
       {
@@ -294,15 +579,41 @@
         "timelineUrl": "./medya/u02-alt-03-iyelik-ovo-je-timeline.json",
         "veriUrl": "./medya/u02-alt-03-iyelik-ovo-je-sahne.json",
         "mp3Bayt": 554541,
-        "konuBaslikEs": ["iyelik sıfatları", "tanıtma kalıbı", "ovo je"],
-        "kuralEs": ["isim cinsiyeti ve iyelik uyumu", "njegov / njena", "onun — njegov"],
+        "konuBaslikEs": [
+          "iyelik sıfatları",
+          "tanıtma kalıbı",
+          "ovo je"
+        ],
+        "kuralEs": [
+          "isim cinsiyeti ve iyelik uyumu",
+          "njegov / njena",
+          "onun — njegov"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 2,
         "ogeDesen": "\\b(moj|moja|moje|tvoj|tvoja|tvoje|naš|naša|naše|vaš|vaša|vaše|njegov|njegova|njegovo|njen|njena|njeno|njezin|njihov|njihova|ovo je)\\b",
         "bolumler": [
-          { "id": "iyelik_donusum", "baslik": "1. İyelik & Ovo je", "startMs": 220, "endMs": 18337, "ornekSr": "Ovo je moja majka." },
-          { "id": "njegov_njen_tahmin", "baslik": "2. njegov vs njen", "startMs": 18337, "endMs": 47370, "ornekSr": "Marko i njegova sestra." },
-          { "id": "ovo_iyelik_ozet", "baslik": "3. Ovo je & Özet", "startMs": 47370, "endMs": 69263, "ornekSr": "Ovo je moja porodica." }
+          {
+            "id": "iyelik_donusum",
+            "baslik": "1. İyelik & Ovo je",
+            "startMs": 220,
+            "endMs": 18337,
+            "ornekSr": "Ovo je moja majka."
+          },
+          {
+            "id": "njegov_njen_tahmin",
+            "baslik": "2. njegov vs njen",
+            "startMs": 18337,
+            "endMs": 47370,
+            "ornekSr": "Marko i njegova sestra."
+          },
+          {
+            "id": "ovo_iyelik_ozet",
+            "baslik": "3. Ovo je & Özet",
+            "startMs": 47370,
+            "endMs": 69263,
+            "ornekSr": "Ovo je moja porodica."
+          }
         ]
       },
       {
@@ -317,15 +628,40 @@
         "timelineUrl": "./medya/u02-alt-04-aile-akuzativ-timeline.json",
         "veriUrl": "./medya/u02-alt-04-aile-akuzativ-sahne.json",
         "mp3Bayt": 520749,
-        "konuBaslikEs": ["aile nesneleri", "akuzativ", "dete / deca"],
-        "kuralEs": ["imati / nemati ve canlı nesne", "imati / nemati"],
+        "konuBaslikEs": [
+          "aile nesneleri",
+          "akuzativ",
+          "dete / deca"
+        ],
+        "kuralEs": [
+          "imati / nemati ve canlı nesne",
+          "imati / nemati"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 2,
         "ogeDesen": "\\b(sestru|brata|sina|ćerku|decu|dedu|komšiju|majku|babu|ženu|nesne)\\b",
         "bolumler": [
-          { "id": "akuzativ_sandvic", "baslik": "1. Akuzativ Ekleri", "startMs": 220, "endMs": 21796, "ornekSr": "Imam sina i ćerku." },
-          { "id": "canli_eril_tahmin", "baslik": "2. Canlı Nesne Tuzağı", "startMs": 21796, "endMs": 52673, "ornekSr": "Imamo sina i ćerku." },
-          { "id": "deca_ozet", "baslik": "3. dete / deca Özet", "startMs": 52673, "endMs": 65027, "ornekSr": "Imam dvoje dece." }
+          {
+            "id": "akuzativ_sandvic",
+            "baslik": "1. Akuzativ Ekleri",
+            "startMs": 220,
+            "endMs": 21796,
+            "ornekSr": "Imam sina i ćerku."
+          },
+          {
+            "id": "canli_eril_tahmin",
+            "baslik": "2. Canlı Nesne Tuzağı",
+            "startMs": 21796,
+            "endMs": 52673,
+            "ornekSr": "Imamo sina i ćerku."
+          },
+          {
+            "id": "deca_ozet",
+            "baslik": "3. dete / deca Özet",
+            "startMs": 52673,
+            "endMs": 65027,
+            "ornekSr": "Imam dvoje dece."
+          }
         ]
       },
       {
@@ -340,15 +676,1106 @@
         "timelineUrl": "./medya/u02-alt-05-sifat-cogul-timeline.json",
         "veriUrl": "./medya/u02-alt-05-sifat-cogul-sahne.json",
         "mp3Bayt": 530541,
-        "konuBaslikEs": ["sıfat uyumu", "yaş karşılaştırması"],
-        "kuralEs": ["sıfat uyumu ve çoğul"],
+        "konuBaslikEs": [
+          "sıfat uyumu",
+          "yaş karşılaştırması"
+        ],
+        "kuralEs": [
+          "sıfat uyumu ve çoğul"
+        ],
         "kuralYedekEs": [],
         "ogeOncelik": 1,
         "ogeDesen": "\\b(mlad|mlada|mlado|mlade|velik|velika|mali|mala|malo|stariji|starija|mlađi|mlađa|roditelji|godina)\\b",
         "bolumler": [
-          { "id": "sifat_donusum", "baslik": "1. Sıfat & Çoğul FLIP", "startMs": 220, "endMs": 21452, "ornekSr": "Moje sestre su mlade." },
-          { "id": "yas_cogul_tahmin", "baslik": "2. Çoğul Uyum Tuzağı", "startMs": 21452, "endMs": 51178, "ornekSr": "Moje sestre su mlade." },
-          { "id": "yas_sifat_ozet", "baslik": "3. Yaş & Özet", "startMs": 51178, "endMs": 66244, "ornekSr": "Moj brat je stariji od mene." }
+          {
+            "id": "sifat_donusum",
+            "baslik": "1. Sıfat & Çoğul FLIP",
+            "startMs": 220,
+            "endMs": 21452,
+            "ornekSr": "Moje sestre su mlade."
+          },
+          {
+            "id": "yas_cogul_tahmin",
+            "baslik": "2. Çoğul Uyum Tuzağı",
+            "startMs": 21452,
+            "endMs": 51178,
+            "ornekSr": "Moje sestre su mlade."
+          },
+          {
+            "id": "yas_sifat_ozet",
+            "baslik": "3. Yaş & Özet",
+            "startMs": 51178,
+            "endMs": 66244,
+            "ornekSr": "Moj brat je stariji od mene."
+          }
+        ]
+      }
+    ],
+    "unite-03": [
+      {
+        "id": "u03-alt-01-sayilar-telefon",
+        "unite": "unite-03",
+        "sira": 1,
+        "kisaBaslik": "1. Sayılar & Telefon",
+        "baslik": "Sayılar: 0–100, 200, 300 ve 1000",
+        "altBaslik": "0–10 · 11–19 (-naest) · šesnaest / četrdeset / šezdeset · sto/dvesta/trista · nula",
+        "sureMs": 73300,
+        "mp3": "./medya/u03-alt-01-sayilar-telefon.mp3",
+        "timelineUrl": "./medya/u03-alt-01-sayilar-telefon-timeline.json",
+        "veriUrl": "./medya/u03-alt-01-sayilar-telefon-sahne.json",
+        "mp3Bayt": 586989,
+        "konuBaslikEs": [
+          "sayılar: 0–100",
+          "200, 300 ve 1000"
+        ],
+        "kuralEs": [
+          "sayılar 0–1000 ve telefon numaraları"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(nula|jedanaest|dvanaest|trinaest|četrnaest|šesnaest|četrdeset|šezdeset|devedeset|dvesta|trista|hiljada)\\b",
+        "bolumler": [
+          {
+            "id": "sayilar_sandvic",
+            "baslik": "1. Sayı Kuruluşu",
+            "startMs": 220,
+            "endMs": 27820,
+            "ornekSr": "dvadeset jedan · trista · hiljada"
+          },
+          {
+            "id": "onalti_tahmin",
+            "baslik": "2. Yazım Tuzağı",
+            "startMs": 27820,
+            "endMs": 55740,
+            "ornekSr": "šesnaest · šezdeset · četrdeset"
+          },
+          {
+            "id": "onluk_telefon_ozet",
+            "baslik": "3. Telefon & Özet",
+            "startMs": 55740,
+            "endMs": 73300,
+            "ornekSr": "Moj broj je nula, šest, jedan."
+          }
+        ]
+      },
+      {
+        "id": "u03-alt-02-sayi-isim-uyumu",
+        "unite": "unite-03",
+        "sira": 2,
+        "kisaBaslik": "2. Sayı–İsim Uyumu",
+        "baslik": "Sayıdan Sonra İsim ve Yaş Uyumu: 1 / 2–4 / 5+ ve 11–14 İstisnası",
+        "altBaslik": "1 tekil · 2–4 -a/-e · 5+ ve 11–14 Genitiv çoğul · yaşta imati (dvadeset jednu godinu)",
+        "sureMs": 73110,
+        "mp3": "./medya/u03-alt-02-sayi-isim-uyumu.mp3",
+        "timelineUrl": "./medya/u03-alt-02-sayi-isim-uyumu-timeline.json",
+        "veriUrl": "./medya/u03-alt-02-sayi-isim-uyumu-sahne.json",
+        "mp3Bayt": 585453,
+        "konuBaslikEs": [
+          "sayıdan sonra isim ve yaş uyumu",
+          "11–14 istisnası"
+        ],
+        "kuralEs": [
+          "sayıdan sonra isim ve yaş uyumu"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(godina|godine|godinu|brata|sestre|sestara|koliko (imaš|imate) godina)\\b",
+        "bolumler": [
+          {
+            "id": "uyum_donusum",
+            "baslik": "1. Üç Sayı Grubu",
+            "startMs": 220,
+            "endMs": 23120,
+            "ornekSr": "dva brata · dve sestre · pet sestara"
+          },
+          {
+            "id": "yas_oniki_tahmin",
+            "baslik": "2. 11–14 Tuzağı",
+            "startMs": 23120,
+            "endMs": 57080,
+            "ornekSr": "Imam četrnaest godina."
+          },
+          {
+            "id": "yas_imati_ozet",
+            "baslik": "3. Yaş 21+ & Özet",
+            "startMs": 57080,
+            "endMs": 73110,
+            "ornekSr": "Imam dvadeset jednu godinu."
+          }
+        ]
+      },
+      {
+        "id": "u03-alt-03-saat-sorma",
+        "unite": "unite-03",
+        "sira": 3,
+        "kisaBaslik": "3. Saat Sorma",
+        "baslik": "Saat Sorma ve Söyleme: Koliko je sati? vs U koliko sati?",
+        "altBaslik": "şimdi Koliko je sati? · randevu U koliko sati? · buçuk = i po (✗ i pola)",
+        "sureMs": 65220,
+        "mp3": "./medya/u03-alt-03-saat-sorma.mp3",
+        "timelineUrl": "./medya/u03-alt-03-saat-sorma-timeline.json",
+        "veriUrl": "./medya/u03-alt-03-saat-sorma-sahne.json",
+        "mp3Bayt": 522285,
+        "konuBaslikEs": [
+          "saat sorma ve söyleme",
+          "koliko je sati? vs u koliko sati?"
+        ],
+        "kuralEs": [
+          "saat sorma ve söyleme"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(koliko je sati|u koliko sati|i po|petnaest do|tačno u|termin)\\b",
+        "bolumler": [
+          {
+            "id": "saat_kopru",
+            "baslik": "1. Kaç vs Kaçta?",
+            "startMs": 220,
+            "endMs": 23810,
+            "ornekSr": "Koliko je sati? · U koliko sati?"
+          },
+          {
+            "id": "bucuk_tahmin",
+            "baslik": "2. Buçuk Tuzağı",
+            "startMs": 23810,
+            "endMs": 52040,
+            "ornekSr": "Sada je pet i po."
+          },
+          {
+            "id": "dakika_ozet",
+            "baslik": "3. Dakika & Özet",
+            "startMs": 52040,
+            "endMs": 65220,
+            "ornekSr": "Termin je u deset i petnaest."
+          }
+        ]
+      },
+      {
+        "id": "u03-alt-04-gunler-aylar-sira",
+        "unite": "unite-03",
+        "sira": 4,
+        "kisaBaslik": "4. Gün, Ay & Sıra",
+        "baslik": "Günler, Aylar (u + gün/ay) ve Sıra Sayıları",
+        "altBaslik": "küçük harf · u ponedeljak · u sredu/subotu/nedelju · u januaru/maju · prvi/drugi/treći",
+        "sureMs": 73140,
+        "mp3": "./medya/u03-alt-04-gunler-aylar-sira.mp3",
+        "timelineUrl": "./medya/u03-alt-04-gunler-aylar-sira-timeline.json",
+        "veriUrl": "./medya/u03-alt-04-gunler-aylar-sira-sahne.json",
+        "mp3Bayt": 585645,
+        "konuBaslikEs": [
+          "günler, aylar",
+          "sıra sayıları"
+        ],
+        "kuralEs": [
+          "günler, aylar ve sıra sayıları"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(ponedeljak|utorak|sreda|sredu|četvrtak|petak|subota|subotu|nedelja|nedelju|januaru|februaru|martu|aprilu|maju|prvi|prva|prvo|drugi|druga|drugo|treći|treća|treće)\\b",
+        "bolumler": [
+          {
+            "id": "gun_ay_donusum",
+            "baslik": "1. Gün ve Aylar",
+            "startMs": 220,
+            "endMs": 25170,
+            "ornekSr": "u ponedeljak · u sredu · u maju"
+          },
+          {
+            "id": "carsamba_tahmin",
+            "baslik": "2. Dişil Gün -u",
+            "startMs": 25170,
+            "endMs": 56160,
+            "ornekSr": "Vidimo se u sredu."
+          },
+          {
+            "id": "sira_sayisi_ozet",
+            "baslik": "3. Sıra Sayıları",
+            "startMs": 56160,
+            "endMs": 73140,
+            "ornekSr": "prvi dan · druga godina · treće dete"
+          }
+        ]
+      }
+    ],
+    "unite-04": [
+      {
+        "id": "u04-alt-01-prezent-uc-grup",
+        "unite": "unite-04",
+        "sira": 1,
+        "kisaBaslik": "1. Prezent 3 Grup",
+        "baslik": "Şimdiki Zaman (Prezent): Üç Ana Fiil Grubu (-am, -im, -em)",
+        "altBaslik": "čitam (-aju) · radim (-e) · pišem (-u) · pijem · jedem · idem · ustajem · doručkujem",
+        "sureMs": 65966,
+        "mp3": "./medya/u04-alt-01-prezent-uc-grup.mp3",
+        "timelineUrl": "./medya/u04-alt-01-prezent-uc-grup-timeline.json",
+        "veriUrl": "./medya/u04-alt-01-prezent-uc-grup-sahne.json",
+        "mp3Bayt": 528237,
+        "konuBaslikEs": [
+          "şimdiki zaman (prezent)",
+          "üç ana fiil grubu"
+        ],
+        "kuralEs": [
+          "şimdiki zaman fiil çekimi"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(čitaju|rade|pišu|pijem|piju|jedem|jedu|idem|idu|ustajem|doručkujem|počinjem)\\b",
+        "bolumler": [
+          {
+            "id": "prezent_sandvic",
+            "baslik": "1. Üç Çekim Grubu",
+            "startMs": 220,
+            "endMs": 19106,
+            "ornekSr": "oni čitaju · oni rade · oni pišu"
+          },
+          {
+            "id": "ucuncu_cogul_tahmin",
+            "baslik": "2. Tekil vs Çoğul",
+            "startMs": 19106,
+            "endMs": 47396,
+            "ornekSr": "On radi u banci."
+          },
+          {
+            "id": "duzensiz_kok_ozet",
+            "baslik": "3. Kök Değişimi & Özet",
+            "startMs": 47396,
+            "endMs": 65966,
+            "ornekSr": "ja pijem · ja jedem · ja doručkujem"
+          }
+        ]
+      },
+      {
+        "id": "u04-alt-02-donuslu-se-klitik",
+        "unite": "unite-04",
+        "sira": 2,
+        "kisaBaslik": "2. Dönüşlü se",
+        "baslik": "Dönüşlü Fiiller (se) ve Klitik Konumu",
+        "altBaslik": "se daima 2. konumda · Tuširam se / Mi se tuširamo · ustajem fiilinde se yok",
+        "sureMs": 63960,
+        "mp3": "./medya/u04-alt-02-donuslu-se-klitik.mp3",
+        "timelineUrl": "./medya/u04-alt-02-donuslu-se-klitik-timeline.json",
+        "veriUrl": "./medya/u04-alt-02-donuslu-se-klitik-sahne.json",
+        "mp3Bayt": 512109,
+        "konuBaslikEs": [
+          "dönüşlü fiiller (se)",
+          "klitik konumu"
+        ],
+        "kuralEs": [
+          "dönüşlü fiiller (se) ve klitik sırası"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(tušir|oblači|vraća|odmara|se tuš|se oblač|se vrać|se odmar|ustajem)\\b",
+        "bolumler": [
+          {
+            "id": "se_donusum",
+            "baslik": "1. se 2. Konumda",
+            "startMs": 220,
+            "endMs": 23340,
+            "ornekSr": "Ujutro se tuširam."
+          },
+          {
+            "id": "se_konum_tahmin",
+            "baslik": "2. Klitik Tuzağı",
+            "startMs": 23340,
+            "endMs": 50160,
+            "ornekSr": "Mi se tuširamo ujutro."
+          },
+          {
+            "id": "ustajem_ozet",
+            "baslik": "3. ustajem & Özet",
+            "startMs": 50160,
+            "endMs": 63960,
+            "ornekSr": "Ustajem u sedam."
+          }
+        ]
+      },
+      {
+        "id": "u04-alt-03-olumsuz-nikad-ne",
+        "unite": "unite-04",
+        "sira": 3,
+        "kisaBaslik": "3. Olumsuz & nikad ne",
+        "baslik": "Olumsuzluk (ne) ve Çift Olumsuzluk (nikad ne)",
+        "altBaslik": "normal fiilde ayrı ne · sıklık zarfları · zorunlu nikad + ne + fiil",
+        "sureMs": 71240,
+        "mp3": "./medya/u04-alt-03-olumsuz-nikad-ne.mp3",
+        "timelineUrl": "./medya/u04-alt-03-olumsuz-nikad-ne-timeline.json",
+        "veriUrl": "./medya/u04-alt-03-olumsuz-nikad-ne-sahne.json",
+        "mp3Bayt": 570477,
+        "konuBaslikEs": [
+          "olumsuzluk (ne)",
+          "çift olumsuzluk (nikad ne)"
+        ],
+        "kuralEs": [
+          "olumsuzluk, çift olumsuz (nikad ne) ve sorular"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(nikad|uvek|često|obično|ponekad|retko)\\b",
+        "bolumler": [
+          {
+            "id": "nikad_araya",
+            "baslik": "1. Ayrı ne ve nikad",
+            "startMs": 220,
+            "endMs": 27750,
+            "ornekSr": "Nikad ne radim nedeljom."
+          },
+          {
+            "id": "cift_olumsuz_tahmin",
+            "baslik": "2. Çift Olumsuz Tuzağı",
+            "startMs": 27750,
+            "endMs": 56920,
+            "ornekSr": "Nikad ne gledam televiziju."
+          },
+          {
+            "id": "siklik_ozet",
+            "baslik": "3. Sıklık & Özet",
+            "startMs": 56920,
+            "endMs": 71240,
+            "ornekSr": "Obično radim, ali nikad ne kasnim."
+          }
+        ]
+      },
+      {
+        "id": "u04-alt-04-saat-araligi-baglaclar",
+        "unite": "unite-04",
+        "sira": 4,
+        "kisaBaslik": "4. Aralık, Yön & Bağlaç",
+        "baslik": "Zaman Aralığı (od…do…), Yön Kalıpları ve Bağlaçlar",
+        "altBaslik": "ujutro/uveče · od…do… · na posao / u školu / na fakultet · kući · zato što",
+        "sureMs": 63640,
+        "mp3": "./medya/u04-alt-04-saat-araligi-baglaclar.mp3",
+        "timelineUrl": "./medya/u04-alt-04-saat-araligi-baglaclar-timeline.json",
+        "veriUrl": "./medya/u04-alt-04-saat-araligi-baglaclar-sahne.json",
+        "mp3Bayt": 509613,
+        "konuBaslikEs": [
+          "zaman aralığı",
+          "yön kalıpları ve bağlaçlar"
+        ],
+        "kuralEs": [
+          "günlük rutin — saat aralığı, nesne ve bağlaçlar"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(od .* do|na posao|u školu|na fakultet|kući|zato što|svaki dan|vikendom)\\b",
+        "bolumler": [
+          {
+            "id": "yon_kopru",
+            "baslik": "1. Vakit, Aralık & Yön",
+            "startMs": 220,
+            "endMs": 20350,
+            "ornekSr": "Radim od devet do pet."
+          },
+          {
+            "id": "kuci_tahmin",
+            "baslik": "2. Eve Dönüş Tuzağı",
+            "startMs": 20350,
+            "endMs": 47120,
+            "ornekSr": "Vraćam se kući u šest."
+          },
+          {
+            "id": "baglac_ozet",
+            "baslik": "3. Bağlaçlar & Özet",
+            "startMs": 47120,
+            "endMs": 63640,
+            "ornekSr": "Učim srpski zato što živim u Beogradu."
+          }
+        ]
+      }
+    ],
+    "unite-05": [
+      {
+        "id": "u05-alt-01-ev-odalar-vrata",
+        "unite": "unite-05",
+        "sira": 1,
+        "kisaBaslik": "1. Ev, Odalar & vrata",
+        "baslik": "Ev, Odalar ve Eşyalar",
+        "altBaslik": "kuća / stan · kupatilo (✗ banja) · vrata (daima çoğul: su velika) · sto → stol-",
+        "sureMs": 63470,
+        "mp3": "./medya/u05-alt-01-ev-odalar-vrata.mp3",
+        "timelineUrl": "./medya/u05-alt-01-ev-odalar-vrata-timeline.json",
+        "veriUrl": "./medya/u05-alt-01-ev-odalar-vrata-sahne.json",
+        "mp3Bayt": 508269,
+        "konuBaslikEs": [
+          "ev, odalar ve eşyalar"
+        ],
+        "kuralEs": [
+          "eşyalar, oda betimleme ve çoğul"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(kupatilo|vrata|stolovi|dva stola|stolice|dnevna soba|spavaća soba)\\b",
+        "bolumler": [
+          {
+            "id": "ev_donusum",
+            "baslik": "1. Odalar & Kökler",
+            "startMs": 220,
+            "endMs": 23390,
+            "ornekSr": "U stanu su sto i dve stolice."
+          },
+          {
+            "id": "kupatilo_vrata_tahmin",
+            "baslik": "2. vrata Tuzağı",
+            "startMs": 23390,
+            "endMs": 49300,
+            "ornekSr": "Vrata su velika."
+          },
+          {
+            "id": "oda_esya_ozet",
+            "baslik": "3. Eşya Sayısı & Özet",
+            "startMs": 49300,
+            "endMs": 63470,
+            "ornekSr": "U kuhinji su frižider i sto."
+          }
+        ]
+      },
+      {
+        "id": "u05-alt-02-lokativ-ekler",
+        "unite": "unite-05",
+        "sira": 2,
+        "kisaBaslik": "2. Lokativ Ekleri",
+        "baslik": "Lokativ (Bulunma Hâli — Gde? / Nerede?)",
+        "altBaslik": "eril/nötr -u (u stanu, na stolu) · dişil -i (u kući) · apoteka → u apoteci (k→c)",
+        "sureMs": 72190,
+        "mp3": "./medya/u05-alt-02-lokativ-ekler.mp3",
+        "timelineUrl": "./medya/u05-alt-02-lokativ-ekler-timeline.json",
+        "veriUrl": "./medya/u05-alt-02-lokativ-ekler-sahne.json",
+        "mp3Bayt": 577965,
+        "konuBaslikEs": [
+          "lokativ (bulunma hâli",
+          "gde? / nerede?)"
+        ],
+        "kuralEs": [
+          "lokativ ekleri (-u / -i) ve k→c yumuşaması"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(apoteci|banci|stanu|stolu|kupatilu|kuhinji|kući|spavaćoj sobi|prvom spratu|drugom spratu)\\b",
+        "bolumler": [
+          {
+            "id": "lokativ_tablo",
+            "baslik": "1. Lokativ Ekleri",
+            "startMs": 220,
+            "endMs": 24080,
+            "ornekSr": "u stanu · u kupatilu · u sobi · na stolu"
+          },
+          {
+            "id": "apoteka_tahmin",
+            "baslik": "2. k→c Yumuşaması",
+            "startMs": 24080,
+            "endMs": 56770,
+            "ornekSr": "Ona je u apoteci."
+          },
+          {
+            "id": "sifat_lokativ_ozet",
+            "baslik": "3. Sıfatlı & Özet",
+            "startMs": 56770,
+            "endMs": 72190,
+            "ornekSr": "u spavaćoj sobi · na drugom spratu"
+          }
+        ]
+      },
+      {
+        "id": "u05-alt-03-u-vs-na",
+        "unite": "unite-05",
+        "sira": 3,
+        "kisaBaslik": "3. u vs na",
+        "baslik": "Edat Seçimi: u mu, na mı?",
+        "altBaslik": "u (oda/bina/şehir/park: u parku) · na (yüzey/kat/balkon: na balkonu · na poslu · na fakultetu)",
+        "sureMs": 71890,
+        "mp3": "./medya/u05-alt-03-u-vs-na.mp3",
+        "timelineUrl": "./medya/u05-alt-03-u-vs-na-timeline.json",
+        "veriUrl": "./medya/u05-alt-03-u-vs-na-sahne.json",
+        "mp3Bayt": 575661,
+        "konuBaslikEs": [
+          "edat seçimi: u mu, na mı"
+        ],
+        "kuralEs": [
+          "yer edatı seçimi (u vs na)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(na poslu|u poslu|na fakultetu|u fakultetu|u parku|na balkonu|na polici|na zidu|na podu)\\b",
+        "bolumler": [
+          {
+            "id": "u_na_kopru",
+            "baslik": "1. u vs na Mantığı",
+            "startMs": 220,
+            "endMs": 25810,
+            "ornekSr": "u kući / u parku vs na stolu / na balkonu"
+          },
+          {
+            "id": "posao_fakultet_tahmin",
+            "baslik": "2. İş & Fakülte Tuzağı",
+            "startMs": 25810,
+            "endMs": 56770,
+            "ornekSr": "Na fakultetu sam."
+          },
+          {
+            "id": "u_na_ozet",
+            "baslik": "3. İstisnalar & Özet",
+            "startMs": 56770,
+            "endMs": 71890,
+            "ornekSr": "u parku · na balkonu · na poslu"
+          }
+        ]
+      },
+      {
+        "id": "u05-alt-04-genitiv-edatlar-nema",
+        "unite": "unite-05",
+        "sira": 4,
+        "kisaBaslik": "4. Genitiv Edatlar & nema",
+        "baslik": "Diğer Yer Edatları (+ Genitiv) ve Yokluk (nema + Genitiv)",
+        "altBaslik": "ispred / iza / pored / ispod / iznad / između / blizu + Gen (-a / -e) · nema stola",
+        "sureMs": 79260,
+        "mp3": "./medya/u05-alt-04-genitiv-edatlar-nema.mp3",
+        "timelineUrl": "./medya/u05-alt-04-genitiv-edatlar-nema-timeline.json",
+        "veriUrl": "./medya/u05-alt-04-genitiv-edatlar-nema-sahne.json",
+        "mp3Bayt": 634605,
+        "konuBaslikEs": [
+          "diğer yer edatları (+ genitiv)",
+          "yokluk (nema + genitiv)"
+        ],
+        "kuralEs": [
+          "ileri yer edatları + genitiv"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(ispred|iza|pored|ispod|iznad|između|blizu|nema stola|nema lampe|nema stolice|stola)\\b",
+        "bolumler": [
+          {
+            "id": "genitiv_sandvic",
+            "baslik": "1. Edat + Genitiv",
+            "startMs": 220,
+            "endMs": 29470,
+            "ornekSr": "ispred kuće · pored prozora · ispod stola"
+          },
+          {
+            "id": "nema_tahmin",
+            "baslik": "2. nema + Genitiv",
+            "startMs": 29470,
+            "endMs": 63810,
+            "ornekSr": "U sobi nema stola."
+          },
+          {
+            "id": "var_yok_ozet",
+            "baslik": "3. Arasında & Özet",
+            "startMs": 63810,
+            "endMs": 79260,
+            "ornekSr": "Lampa je između stola i police."
+          }
+        ]
+      }
+    ],
+    "unite-06": [
+      {
+        "id": "u06-alt-01-biti-imati-kiyas",
+        "unite": "unite-06",
+        "sira": 1,
+        "kisaBaslik": "1. biti & imati",
+        "baslik": "biti (Olmak) ve imati (Sahip Olmak) — Yan Yana",
+        "altBaslik": "sam / nisam vs imam / nemam · 6 şahıs yan yana · yaşta imati",
+        "sureMs": 66201,
+        "mp3": "./medya/u06-alt-01-biti-imati-kiyas.mp3",
+        "timelineUrl": "./medya/u06-alt-01-biti-imati-kiyas-timeline.json",
+        "veriUrl": "./medya/u06-alt-01-biti-imati-kiyas-sahne.json",
+        "mp3Bayt": 530157,
+        "konuBaslikEs": [
+          "biti (olmak) ve imati (sahip olmak)"
+        ],
+        "kuralEs": [],
+        "kuralYedekEs": [
+          "karma dönüşüm",
+          "karma diyalog tamamlama",
+          "sırpça tam cümle üretimi"
+        ],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(nisam|nisi|nije|nismo|niste|nisu|nemam|nemaš|nema brata|nemaju|imamo|imate|imaju|studenti smo|nemačke)\\b",
+        "bolumler": [
+          {
+            "id": "biti_imati_tablo",
+            "baslik": "1. İki Temel Fiil",
+            "startMs": 220,
+            "endMs": 23220,
+            "ornekSr": "Ja sam student i imam stan."
+          },
+          {
+            "id": "biti_imati_tahmin",
+            "baslik": "2. Kaynaşık Olumsuz",
+            "startMs": 23220,
+            "endMs": 54201,
+            "ornekSr": "Nemam brata."
+          },
+          {
+            "id": "kiyas_ozet",
+            "baslik": "3. Yaş & Özet",
+            "startMs": 54201,
+            "endMs": 66201,
+            "ornekSr": "Nisam iz Srbije, ali imam prijatelja."
+          }
+        ]
+      },
+      {
+        "id": "u06-alt-02-cinsiyet-iyelik-nesne",
+        "unite": "unite-06",
+        "sira": 2,
+        "kisaBaslik": "2. Cinsiyet & Nesne",
+        "baslik": "İsim Cinsiyeti, İyelik Sıfatları ve Nesne Biçimi",
+        "altBaslik": "moj/moja/moje · njegov/njen · tata eril · vrata su · deca → decu · Akuzativ -a/-u/Ø",
+        "sureMs": 66507,
+        "mp3": "./medya/u06-alt-02-cinsiyet-iyelik-nesne.mp3",
+        "timelineUrl": "./medya/u06-alt-02-cinsiyet-iyelik-nesne-timeline.json",
+        "veriUrl": "./medya/u06-alt-02-cinsiyet-iyelik-nesne-sahne.json",
+        "mp3Bayt": 532653,
+        "konuBaslikEs": [
+          "isim cinsiyeti, iyelik sıfatları ve nesne biçimi"
+        ],
+        "kuralEs": [],
+        "kuralYedekEs": [
+          "karma dönüşüm",
+          "karma diyalog tamamlama"
+        ],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(mlada|mlad|moj tata|moja sestra|njegov|njen|anin brat|nastavnik|nastavnica|zove ana)\\b",
+        "bolumler": [
+          {
+            "id": "cins_donusum",
+            "baslik": "1. Cinsiyet Zinciri",
+            "startMs": 220,
+            "endMs": 21467,
+            "ornekSr": "moj brat · moja sestra · moje dete"
+          },
+          {
+            "id": "cins_nesne_tahmin",
+            "baslik": "2. İstisnalar & sve",
+            "startMs": 21467,
+            "endMs": 53447,
+            "ornekSr": "Moj tata i sve je dobro."
+          },
+          {
+            "id": "ek_haritasi_ozet",
+            "baslik": "3. İstisna Özeti",
+            "startMs": 53447,
+            "endMs": 66507,
+            "ornekSr": "Vrata su velika. · Imamo decu."
+          }
+        ]
+      },
+      {
+        "id": "u06-alt-03-sayi-saat-gun",
+        "unite": "unite-06",
+        "sira": 3,
+        "kisaBaslik": "3. Sayı, Saat & Gün",
+        "baslik": "Sayı–İsim Uyumu, Saatler ve Günler",
+        "altBaslik": "1 tekil · 2–4 -a/-e · 5+ ve 11–14 godina/sati · i po · u sredu / subotu / maju",
+        "sureMs": 69810,
+        "mp3": "./medya/u06-alt-03-sayi-saat-gun.mp3",
+        "timelineUrl": "./medya/u06-alt-03-sayi-saat-gun-timeline.json",
+        "veriUrl": "./medya/u06-alt-03-sayi-saat-gun-sahne.json",
+        "mp3Bayt": 558957,
+        "konuBaslikEs": [
+          "sayı–isim uyumu, saatler ve günler"
+        ],
+        "kuralEs": [],
+        "kuralYedekEs": [
+          "karma dönüşüm",
+          "karma diyalog tamamlama"
+        ],
+        "ogeOncelik": 3,
+        "ogeDesen": "\\b(dvadeset dve|trideset godina|koliko imaš godina|u sredu|u subotu|sedam i po|subota|šest meseci|danas je)\\b",
+        "bolumler": [
+          {
+            "id": "sayi_saat_kopru",
+            "baslik": "1. Sayı & Saat Bağı",
+            "startMs": 220,
+            "endMs": 21980,
+            "ornekSr": "jedan sat · dva sata · pet sati"
+          },
+          {
+            "id": "yas_gun_tahmin",
+            "baslik": "2. Yaş + Gün Tuzağı",
+            "startMs": 21980,
+            "endMs": 49280,
+            "ornekSr": "Imam dvadeset dve godine u sredu."
+          },
+          {
+            "id": "takvim_tekrar_ozet",
+            "baslik": "3. Saat & Ay Özeti",
+            "startMs": 49280,
+            "endMs": 69810,
+            "ornekSr": "U sredu u sedam i po."
+          }
+        ]
+      },
+      {
+        "id": "u06-alt-04-prezent-se-nikad",
+        "unite": "unite-06",
+        "sira": 4,
+        "kisaBaslik": "4. Prezent, se & nikad",
+        "baslik": "Şimdiki Zaman (3 Grup), se Klitik Sırası ve Çift Olumsuz",
+        "altBaslik": "-aju/-e/-u · se daima 2. konumda · ustajem (se yok) · nikad + ne · zato što",
+        "sureMs": 65340,
+        "mp3": "./medya/u06-alt-04-prezent-se-nikad.mp3",
+        "timelineUrl": "./medya/u06-alt-04-prezent-se-nikad-timeline.json",
+        "veriUrl": "./medya/u06-alt-04-prezent-se-nikad-sahne.json",
+        "mp3Bayt": 523245,
+        "konuBaslikEs": [
+          "şimdiki zaman (3 grup), se klitik sırası ve çift olumsuz"
+        ],
+        "kuralEs": [],
+        "kuralYedekEs": [
+          "karma dönüşüm",
+          "karma diyalog tamamlama"
+        ],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(vraćaju|vraćate|rade od|nikad ne|često pijem|svaki dan|zovete|govorim|zato što|polako|ustajem)\\b",
+        "bolumler": [
+          {
+            "id": "prezent_araya",
+            "baslik": "1. Fiil & se Mekanizması",
+            "startMs": 220,
+            "endMs": 19120,
+            "ornekSr": "Oni rade do pet, a mi se odmaramo."
+          },
+          {
+            "id": "se_nikad_tahmin",
+            "baslik": "2. Klitik & nikad Tuzağı",
+            "startMs": 19120,
+            "endMs": 51090,
+            "ornekSr": "Mi se tuširamo i nikad ne pijemo kafu."
+          },
+          {
+            "id": "rutin_tekrar_ozet",
+            "baslik": "3. Rutin Özeti",
+            "startMs": 51090,
+            "endMs": 65340,
+            "ornekSr": "Radim od devet do pet i uveče se odmaram."
+          }
+        ]
+      },
+      {
+        "id": "u06-alt-05-u-na-genitiv",
+        "unite": "unite-06",
+        "sira": 5,
+        "kisaBaslik": "5. Yer Edatları & Genitiv",
+        "baslik": "Yer Edatları: u / na (+ Lokativ) ve İleri Edatlar (+ Genitiv)",
+        "altBaslik": "u Beogradu vs iz Beograda · na poslu · pored/ispod/blizu + Genitiv · nema stola",
+        "sureMs": 69420,
+        "mp3": "./medya/u06-alt-05-u-na-genitiv.mp3",
+        "timelineUrl": "./medya/u06-alt-05-u-na-genitiv-timeline.json",
+        "veriUrl": "./medya/u06-alt-05-u-na-genitiv-sahne.json",
+        "mp3Bayt": 555885,
+        "konuBaslikEs": [
+          "yer edatları: u / na (+ lokativ)",
+          "ileri edatlar (+ genitiv)"
+        ],
+        "kuralEs": [],
+        "kuralYedekEs": [
+          "karma dönüşüm",
+          "karma diyalog tamamlama"
+        ],
+        "ogeOncelik": 4,
+        "ogeDesen": "\\b(na poslu|ispod stola|na kom spratu|blizu kuće|iz turske|pored kuhinje|spavaće sobe|u beogradu|u kuhinji|na polici|apoteka|nema stola|u mom stanu)\\b",
+        "bolumler": [
+          {
+            "id": "yer_sandvic",
+            "baslik": "1. Lokativ vs Genitiv",
+            "startMs": 220,
+            "endMs": 26510,
+            "ornekSr": "Knjiga je na polici, a ključ ispod stola."
+          },
+          {
+            "id": "yer_tekrar_tahmin",
+            "baslik": "2. İki Tuzağı Çöz",
+            "startMs": 26510,
+            "endMs": 57640,
+            "ornekSr": "Ključ je ispod stola i radim na poslu."
+          },
+          {
+            "id": "yer_tekrar_ozet",
+            "baslik": "3. Var/Yok & Özet",
+            "startMs": 57640,
+            "endMs": 69420,
+            "ornekSr": "U sobi je sto, ali nema stolice."
+          }
+        ]
+      },
+      {
+        "id": "u06-alt-06-yedi-kritik-hata",
+        "unite": "unite-06",
+        "sira": 6,
+        "kisaBaslik": "6. 7 Kritik Hata",
+        "baslik": "Bölüm 2 — Türklerin En Sık Yaptığı 7 Hata",
+        "altBaslik": "Sam→Student sam · nemam · 28 godina · Mi se… · nikad ne · na poslu · Sve je dobro",
+        "sureMs": 63114,
+        "mp3": "./medya/u06-alt-06-yedi-kritik-hata.mp3",
+        "timelineUrl": "./medya/u06-alt-06-yedi-kritik-hata-timeline.json",
+        "veriUrl": "./medya/u06-alt-06-yedi-kritik-hata-sahne.json",
+        "mp3Bayt": 505389,
+        "konuBaslikEs": [
+          "türklerin en sık yaptığı 7 hata",
+          "bölüm 2 — türklerin"
+        ],
+        "kuralEs": [
+          "7 kritik türk hatası"
+        ],
+        "kuralYedekEs": [
+          "sırpça tam cümle üretimi"
+        ],
+        "ogeOncelik": 3,
+        "ogeDesen": "\\b(sam enes|ja imam ne|dvadeset osam godine|tuširamo se|nikad pijem|u poslu|moja tata|dvanaest sata|tri sestra|na polica|sve je dobre|sve je dobro)\\b",
+        "bolumler": [
+          {
+            "id": "yedi_hata_donusum",
+            "baslik": "1. İlk 5 Kritik Hata",
+            "startMs": 220,
+            "endMs": 22210,
+            "ornekSr": "Student sam, nemam brata i nikad ne kasnim."
+          },
+          {
+            "id": "kritik_hata_tahmin",
+            "baslik": "2. Son 2 Kritik Hata",
+            "startMs": 22210,
+            "endMs": 51960,
+            "ornekSr": "Student sam i sve je dobro."
+          },
+          {
+            "id": "yedi_kural_ozet",
+            "baslik": "3. 7 Altın Kural",
+            "startMs": 51960,
+            "endMs": 63114,
+            "ornekSr": "Na poslu sam i sve je dobro."
+          }
+        ]
+      }
+    ],
+    "unite-07": [
+      {
+        "id": "u07-alt-01-akuzativ-nesne",
+        "unite": "unite-07",
+        "sira": 1,
+        "kisaBaslik": "1. Akuzativ Nesne",
+        "baslik": "Akuzativ — Doğrudan Nesne Hâli",
+        "altBaslik": "dişil -a → -u (vodu, kafu, supu) · cansız eril & nötr değişmez · Jedem supu!",
+        "sureMs": 66240,
+        "mp3": "./medya/u07-alt-01-akuzativ-nesne.mp3",
+        "timelineUrl": "./medya/u07-alt-01-akuzativ-nesne-timeline.json",
+        "veriUrl": "./medya/u07-alt-01-akuzativ-nesne-sahne.json",
+        "mp3Bayt": 530349,
+        "konuBaslikEs": [
+          "1) akuzativ — doğrudan nesne hâli"
+        ],
+        "kuralEs": [
+          "akuzativ (tekil nesne hâli)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 1,
+        "ogeDesen": "\\b(jabuku|vodu|kafu|supu|bananu|ribu|salatu|piletinu|čaja|jednu jabuku)\\b",
+        "bolumler": [
+          {
+            "id": "akuzativ_sandvic",
+            "baslik": "1. Nesne Ekleri",
+            "startMs": 220,
+            "endMs": 23750,
+            "ornekSr": "Jedem jabuku, pijem čaj i mleko."
+          },
+          {
+            "id": "corba_cay_tahmin",
+            "baslik": "2. Çorba & Çay Tuzağı",
+            "startMs": 23750,
+            "endMs": 53330,
+            "ornekSr": "Jedem supu i pijem čaj."
+          },
+          {
+            "id": "akuzativ_ozet",
+            "baslik": "3. Özet",
+            "startMs": 53330,
+            "endMs": 66240,
+            "ornekSr": "Jedem ribu i salatu."
+          }
+        ]
+      },
+      {
+        "id": "u07-alt-02-yeme-icme-hteti",
+        "unite": "unite-07",
+        "sira": 2,
+        "kisaBaslik": "2. jesti/piti/voleti/hteti",
+        "baslik": "Yeme, İçme, Sevme ve İsteme Fiilleri (jesti, piti, voleti, hteti)",
+        "altBaslik": "jedem/jedu · pijem/piju · volim/vole · hoću/hoće · birleşik olumsuz neću",
+        "sureMs": 69660,
+        "mp3": "./medya/u07-alt-02-yeme-icme-hteti.mp3",
+        "timelineUrl": "./medya/u07-alt-02-yeme-icme-hteti-timeline.json",
+        "veriUrl": "./medya/u07-alt-02-yeme-icme-hteti-sahne.json",
+        "mp3Bayt": 557805,
+        "konuBaslikEs": [
+          "yeme, içme, sevme ve isteme fiilleri"
+        ],
+        "kuralEs": [
+          "yeme, içme ve istek fiilleri"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(jedem|jede|jedu|pijem|pijemo|piju|voli|vole|hoćeš|neću|jesti|piti|voleti)\\b",
+        "bolumler": [
+          {
+            "id": "fiil_kopru",
+            "baslik": "1. Dört Fiil Çekimi",
+            "startMs": 220,
+            "endMs": 26600,
+            "ornekSr": "Ja jedem, oni jedu · Ja pijem, oni piju"
+          },
+          {
+            "id": "necu_tahmin",
+            "baslik": "2. hteti Olumsuzu",
+            "startMs": 26600,
+            "endMs": 56060,
+            "ornekSr": "Neću sok, hvala."
+          },
+          {
+            "id": "fiil_olumsuz_ozet",
+            "baslik": "3. Özne & Özet",
+            "startMs": 56060,
+            "endMs": 69660,
+            "ornekSr": "Oni piju sok, mi volimo voće."
+          }
+        ]
+      },
+      {
+        "id": "u07-alt-03-kibar-siparis-bih",
+        "unite": "unite-07",
+        "sira": 3,
+        "kisaBaslik": "3. Kibar Sipariş (bih)",
+        "baslik": "Kibar Sipariş: Hteo bih / Htela bih …",
+        "altBaslik": "erkek Hteo bih · kadın Htela bih · biz Hteli bismo · klitik bih başta kalamaz",
+        "sureMs": 60867,
+        "mp3": "./medya/u07-alt-03-kibar-siparis-bih.mp3",
+        "timelineUrl": "./medya/u07-alt-03-kibar-siparis-bih-timeline.json",
+        "veriUrl": "./medya/u07-alt-03-kibar-siparis-bih-sahne.json",
+        "mp3Bayt": 487533,
+        "konuBaslikEs": [
+          "kibar sipariş",
+          "hteo bih / htela bih"
+        ],
+        "kuralEs": [
+          "yeme, içme ve istek fiilleri"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 3,
+        "ogeDesen": "\\b(hteo bih|htela bih|hteli bismo|bih|bismo|kibar)\\b",
+        "bolumler": [
+          {
+            "id": "bih_donusum",
+            "baslik": "1. Cinsiyet & Çoğul",
+            "startMs": 220,
+            "endMs": 18170,
+            "ornekSr": "Hteo bih jednu kafu, molim."
+          },
+          {
+            "id": "bih_klitik_tahmin",
+            "baslik": "2. bih Klitik Tuzağı",
+            "startMs": 18170,
+            "endMs": 50817,
+            "ornekSr": "Hteo bih jednu kafu, molim."
+          },
+          {
+            "id": "kibar_ozet",
+            "baslik": "3. Özet",
+            "startMs": 50817,
+            "endMs": 60867,
+            "ornekSr": "Htela bih čaj, molim. · Hteli bismo večeru."
+          }
+        ]
+      },
+      {
+        "id": "u07-alt-04-miktar-genitivi-sa-bez",
+        "unite": "unite-07",
+        "sira": 4,
+        "kisaBaslik": "4. Miktar Genitivi & sa/bez",
+        "baslik": "Sayılabilir Ürün (kafu) vs Miktar Genitivi (čaša vode, malo soli)",
+        "altBaslik": "čaša vode · šoljica kafe · malo soli · sa + Instrumental (sa mlekom) · bez + Genitiv",
+        "sureMs": 68250,
+        "mp3": "./medya/u07-alt-04-miktar-genitivi-sa-bez.mp3",
+        "timelineUrl": "./medya/u07-alt-04-miktar-genitivi-sa-bez-timeline.json",
+        "veriUrl": "./medya/u07-alt-04-miktar-genitivi-sa-bez-sahne.json",
+        "mp3Bayt": 546477,
+        "konuBaslikEs": [
+          "sayılabilir ürün",
+          "miktar genitivi"
+        ],
+        "kuralEs": [
+          "miktar genitivi, sa/bez ve açlık-susuzluk"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 3,
+        "ogeDesen": "(čaš[au]|šoljic[au]|flaš[au]|malo|dosta|mnogo (vode|voda)|soli|šećera|mlekom|još|bez |sa )",
+        "bolumler": [
+          {
+            "id": "miktar_araya",
+            "baslik": "1. Ürün vs Miktar",
+            "startMs": 220,
+            "endMs": 21850,
+            "ornekSr": "šoljica kafe · čaša vode · malo soli"
+          },
+          {
+            "id": "kafu_kafe_tahmin",
+            "baslik": "2. Fincan mı Kahve mi?",
+            "startMs": 21850,
+            "endMs": 53650,
+            "ornekSr": "Jednu šoljicu kafe, molim."
+          },
+          {
+            "id": "sa_bez_ozet",
+            "baslik": "3. sa vs bez & Özet",
+            "startMs": 53650,
+            "endMs": 68250,
+            "ornekSr": "Kafa sa mlekom, bez šećera."
+          }
+        ]
+      },
+      {
+        "id": "u07-alt-05-aclik-susuzluk-begeni",
+        "unite": "unite-07",
+        "sira": 5,
+        "kisaBaslik": "5. Açlık, Susuzluk & Beğeni",
+        "baslik": "Açlık, Susuzluk ve Beğeni (gladan / gladna, žedan / žedna, ukusan)",
+        "altBaslik": "erkek gladan/žedan · kadın gladna/žedna · klitik sam 2. sırada · ukusan / ukusna / ukusno",
+        "sureMs": 67770,
+        "mp3": "./medya/u07-alt-05-aclik-susuzluk-begeni.mp3",
+        "timelineUrl": "./medya/u07-alt-05-aclik-susuzluk-begeni-timeline.json",
+        "veriUrl": "./medya/u07-alt-05-aclik-susuzluk-begeni-sahne.json",
+        "mp3Bayt": 542637,
+        "konuBaslikEs": [
+          "açlık, susuzluk ve beğeni",
+          "gladan / gladna"
+        ],
+        "kuralEs": [
+          "miktar genitivi, sa/bez ve açlık-susuzluk"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 2,
+        "ogeDesen": "\\b(gladan|gladna|gladni|žedan|žedna|žedni|ukusan|ukusna|ukusno)\\b",
+        "bolumler": [
+          {
+            "id": "aclik_donusum",
+            "baslik": "1. Cinsiyet Uyumu",
+            "startMs": 220,
+            "endMs": 22300,
+            "ornekSr": "Gladan sam. · Gladna sam. · Gladni smo."
+          },
+          {
+            "id": "gladan_klitik_tahmin",
+            "baslik": "2. Klitik & Sıfat Tuzağı",
+            "startMs": 22300,
+            "endMs": 53290,
+            "ornekSr": "Gladna sam i supa je ukusna."
+          },
+          {
+            "id": "begeni_ozet",
+            "baslik": "3. Özet",
+            "startMs": 53290,
+            "endMs": 67770,
+            "ornekSr": "Žedan sam, ovaj sok je ukusan."
+          }
         ]
       }
     ]

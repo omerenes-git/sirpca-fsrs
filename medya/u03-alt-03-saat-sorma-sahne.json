@@ -1,0 +1,377 @@
+{
+  "surum": 3,
+  "id": "u03-alt-03-saat-sorma",
+  "unite": "unite-03",
+  "sahneler": [
+    {
+      "id": "saat_kopru",
+      "baslik": "1. Kaç vs Kaçta?",
+      "altyaziBaslik": "Koliko je sati? (Şimdi) vs U koliko sati? (Randevu)",
+      "ornekSr": "Koliko je sati? · U koliko sati?",
+      "startMs": 220,
+      "endMs": 23810,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Koliko je sati? (Şu an) vs U koliko sati? (Saat Kaçta?)",
+        "etiket": "u = -de/-da (Randevu)",
+        "trParca": "İki temel saat sorusu →",
+        "trFiil": "Kaç / Kaçta",
+        "slotlar": [
+          {
+            "metin": "Koliko je sati?",
+            "alt": "Şu an saat kaç?",
+            "rol": "acc",
+            "gosterMs": 570,
+            "odakBitMs": 5630
+          },
+          {
+            "metin": "Sada je dva sata.",
+            "alt": "Şu an (u yok)",
+            "rol": "ok",
+            "gosterMs": 6171,
+            "odakBitMs": 11040
+          },
+          {
+            "metin": "U koliko sati?",
+            "alt": "Randevu kaçta?",
+            "rol": "warn",
+            "gosterMs": 11280,
+            "odakBitMs": 17365
+          },
+          {
+            "metin": "Tačno u sedam.",
+            "alt": "Tam saat 7'de",
+            "rol": "acc",
+            "gosterMs": 17974,
+            "odakBitMs": 23450
+          }
+        ],
+        "parantezBaslik": "Olay / randevu saati başına u gelir",
+        "parantezBasMs": 15540,
+        "parantezBitMs": 23450
+      }
+    },
+    {
+      "id": "bucuk_tahmin",
+      "baslik": "2. Buçuk Tuzağı",
+      "altyaziBaslik": "i po vs pola Ayrımı (Aktif Tahmin)",
+      "ornekSr": "Sada je pet i po.",
+      "startMs": 23810,
+      "endMs": 52040,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ pola Kelimesini Koyma",
+            "rol": "bad",
+            "gosterMs": 24110,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "pet i pola",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " (yarım/matematik ile karıştırma)",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Saatlerde Buçuk = i po",
+            "rol": "ok",
+            "gosterMs": 27445,
+            "parcalar": [
+              {
+                "metin": "✓ pet ",
+                "rol": "ok"
+              },
+              {
+                "metin": "i po",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✓ sedam ",
+                "rol": "ok"
+              },
+              {
+                "metin": "i po",
+                "rol": "warn",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Şimdi saat beş buçuk' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sada je pet i pola."
+            },
+            {
+              "id": "dogru",
+              "metin": "Sada je pet i po."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Saatlerde buçuk daima i po ile kurulur: pet i po, sedam i po.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Asla 'pet i pola' denmez; doğrusu: Sada je pet i po.",
+          "kilitDurum": "Cevap: Sada je pet i po.",
+          "kilitMesaj": "Doğru cevap: Sada je pet i po. (buçuk = i po).",
+          "soruBasMs": 31300,
+          "geriSayimBasMs": 40840,
+          "geriSayimBitMs": 42390,
+          "cevapBasMs": 42390
+        }
+      }
+    },
+    {
+      "id": "dakika_ozet",
+      "baslik": "3. Dakika & Özet",
+      "altyaziBaslik": "deset i petnaest · petnaest do šest ve Özet",
+      "ornekSr": "Termin je u deset i petnaest.",
+      "startMs": 52040,
+      "endMs": 65220,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Geçiyor (i) vs Kala / Var (do)",
+            "rol": "acc",
+            "gosterMs": 52390,
+            "parcalar": [
+              {
+                "metin": "deset ",
+                "rol": "notr"
+              },
+              {
+                "metin": "i",
+                "rol": "ok"
+              },
+              {
+                "metin": " petnaest (10:15) · petnaest ",
+                "rol": "notr"
+              },
+              {
+                "metin": "do",
+                "rol": "warn"
+              },
+              {
+                "metin": " šest (5:45)",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "1 / 2–4 / 5+ Saat Uyumu",
+            "rol": "ok",
+            "gosterMs": 57408,
+            "parcalar": [
+              {
+                "metin": "jedan sat · dva/tri/četiri sata · pet/dvanaest sati",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "SAAT SORMA ÖZETİ",
+        "ozetGosterMs": 61242,
+        "ozetParcalar": [
+          {
+            "metin": "Koliko je sati? (şu an)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "U koliko sati? (kaçta)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "buçuk = i po",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "saat_kopru",
+      "lang": "tr",
+      "text": "Şu an saat kaç sorusu Koliko je sati diye sorulur ve cevabı Sada je jedan sat, dva sata, pet sati olur!",
+      "startMs": 220,
+      "endMs": 11040
+    },
+    {
+      "index": 2,
+      "sahneId": "saat_kopru",
+      "lang": "tr",
+      "text": "Randevu veya olay saat kaçta diye sorarken başa u edatı gelir: U koliko sati? Termin je u deset, tačno u sedam!",
+      "startMs": 11280,
+      "endMs": 23450
+    },
+    {
+      "index": 3,
+      "sahneId": "bucuk_tahmin",
+      "lang": "tr",
+      "text": "Türk öğrenciler saatte buçuk söylerken yarım anlamına gelen pola kelimesiyle hata yapabiliyor.",
+      "startMs": 23810,
+      "endMs": 31080
+    },
+    {
+      "index": 4,
+      "sahneId": "bucuk_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Saat beş buçuk hangisi doğru? Sada je pet i pola mı, yoksa Sada je pet i po mı? Düşün!",
+      "startMs": 31300,
+      "endMs": 40840
+    },
+    {
+      "index": 5,
+      "sahneId": "bucuk_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Sada je pet i po! Saatlerde buçuk daima i po ile söylenir: sedam i po, osam i po!",
+      "startMs": 42390,
+      "endMs": 51680
+    },
+    {
+      "index": 6,
+      "sahneId": "dakika_ozet",
+      "lang": "tr",
+      "text": "Geçiyor için i, var için do kullanılır: deset i petnaest, petnaest do šest! Özet: kaçta için u, buçuk için i po!",
+      "startMs": 52040,
+      "endMs": 64820
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Saat Kalıpları FLIP Dizilim Laboratuvarı",
+    "aciklama": "Durumu seçerek saat sorusu, randevu edatı u ve i po yapısının cümlede nasıl dizildiğini gör.",
+    "durumlar": [
+      {
+        "id": "simdi",
+        "etiket": "Şimdi (Saat Kaç?)",
+        "kural": "Şimdiki saat sorulurken u konmaz: Sada je + sayı (+ buçuk i po).",
+        "parcalar": [
+          {
+            "id": "zarf",
+            "metin": "Sada",
+            "alt": "Şimdi",
+            "rol": "notr"
+          },
+          {
+            "id": "fiil",
+            "metin": "je",
+            "alt": "2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "saat",
+            "metin": "pet i po.",
+            "alt": "5:30 (i po)",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "randevu",
+        "etiket": "Randevu (Kaçta?)",
+        "kural": "Olay / randevu saati için sayıdan önce u edatı gelir: Termin je u…",
+        "parcalar": [
+          {
+            "id": "ozne",
+            "metin": "Termin",
+            "alt": "Randevu",
+            "rol": "acc"
+          },
+          {
+            "id": "fiil",
+            "metin": "je",
+            "alt": "2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "edat",
+            "metin": "u",
+            "alt": "Saat edatı",
+            "rol": "warn"
+          },
+          {
+            "id": "saat",
+            "metin": "deset i petnaest.",
+            "alt": "10:15",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "kala",
+        "etiket": "Çeyrek Kala (do)",
+        "kural": "'Var / kala' anlamında dakika + do + sonraki saat: petnaest do šest (5:45).",
+        "parcalar": [
+          {
+            "id": "zarf",
+            "metin": "Sada",
+            "alt": "Şimdi",
+            "rol": "notr"
+          },
+          {
+            "id": "fiil",
+            "metin": "je",
+            "alt": "2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "saat",
+            "metin": "petnaest do šest.",
+            "alt": "5:45 (altıya 15)",
+            "rol": "acc"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Randevu tam saat yedide.",
+        "kelimeler": [
+          "Termin",
+          "je",
+          "tačno",
+          "u",
+          "sedam."
+        ],
+        "alternatifler": [
+          "Termin je tačno u sedam sati."
+        ],
+        "kural": "Olay saatinde u edatı gerekir; tačno = tam."
+      },
+      {
+        "tr": "Affedersiniz, saat kaç?",
+        "kelimeler": [
+          "Izvinite,",
+          "koliko",
+          "je",
+          "sati?"
+        ],
+        "kural": "Şu an saat kaç sorusu: Koliko je sati? (klitik je 2. sırada)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "surum": 3,
+  "id": "u07-alt-03-kibar-siparis-bih",
+  "unite": "unite-07",
+  "sahneler": [
+    {
+      "id": "bih_donusum",
+      "baslik": "1. Cinsiyet & Çoğul",
+      "altyaziBaslik": "Erkek Hteo bih · Kadın Htela bih · Biz Hteli bismo",
+      "ornekSr": "Hteo bih jednu kafu, molim.",
+      "startMs": 220,
+      "endMs": 18170,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Kibar Sipariş: Hteo bih / Htela bih / Hteli bismo",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Erkek Konuşmacı → Hteo bih",
+            "aciklama": "Hoću kafu sert kaçar; erkek kibar siparişte Hteo bih … der.",
+            "parcalar": [
+              {
+                "id": "fiil",
+                "metin": "Hteo",
+                "alt": "Eril -o",
+                "rol": "acc"
+              },
+              {
+                "id": "bih",
+                "metin": "bih",
+                "alt": "2. konum klitik",
+                "rol": "warn"
+              },
+              {
+                "id": "nesne",
+                "metin": "jednu kafu, molim.",
+                "alt": "Akuzativ -u",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6413,
+            "etiket": "Kadın Konuşmacı → Htela bih",
+            "aciklama": "Kadın konuşmacı ise -la biçimiyle Htela bih … kullanır.",
+            "parcalar": [
+              {
+                "id": "fiil",
+                "metin": "Htela",
+                "alt": "Dişil -la",
+                "rol": "bad"
+              },
+              {
+                "id": "bih",
+                "metin": "bih",
+                "alt": "2. konum klitik",
+                "rol": "warn"
+              },
+              {
+                "id": "nesne",
+                "metin": "čaj sa limunom, molim.",
+                "alt": "Limonlu çay",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 11720,
+            "etiket": "Biz (Çoğul) → Hteli bismo",
+            "aciklama": "Grup hâlinde sipariş verirken Hteli bismo večeru kullanılır.",
+            "parcalar": [
+              {
+                "id": "fiil",
+                "metin": "Hteli",
+                "alt": "Çoğul -li",
+                "rol": "acc"
+              },
+              {
+                "id": "bih",
+                "metin": "bismo",
+                "alt": "2. konum klitik",
+                "rol": "warn"
+              },
+              {
+                "id": "nesne",
+                "metin": "večeru, molim.",
+                "alt": "Akşam yemeği",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bih_klitik_tahmin",
+      "baslik": "2. bih Klitik Tuzağı",
+      "altyaziBaslik": "bih ve bismo Cümle Başında Olamaz (Aktif Tahmin)",
+      "ornekSr": "Hteo bih jednu kafu, molim.",
+      "startMs": 18170,
+      "endMs": 50817,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ bih / bismo Asla Başta Kalamaz",
+            "rol": "bad",
+            "gosterMs": 18470,
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Bih",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " kafu. · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Bismo",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " večeru.",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Hteo/Htela veya Özne Başa Geçer",
+            "rol": "ok",
+            "gosterMs": 21494,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Hteo bih",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " kafu. · ✓ Ja ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bih",
+                "rol": "warn"
+              },
+              {
+                "metin": " kafu.",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bir kahve istiyorum, lütfen' (erkek)",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Bih jednu kafu, molim."
+            },
+            {
+              "id": "dogru",
+              "metin": "Hteo bih jednu kafu, molim."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! bih klitiktir, daima 2. konumdadır: Hteo bih jednu kafu, molim. (veya Ja bih kafu.).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! bih asla cümlenin ilk kelimesi olamaz → Hteo bih jednu kafu, molim.",
+          "kilitDurum": "Cevap: Hteo bih jednu kafu, molim.",
+          "kilitMesaj": "Doğru cevap: Hteo bih jednu kafu, molim. (bih 2. konumda).",
+          "soruBasMs": 25038,
+          "geriSayimBasMs": 38568,
+          "geriSayimBitMs": 40118,
+          "cevapBasMs": 40118
+        }
+      }
+    },
+    {
+      "id": "kibar_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Kadın / Erkek / Çoğul Kibar Sipariş Özeti",
+      "ornekSr": "Htela bih čaj, molim. · Hteli bismo večeru.",
+      "startMs": 50817,
+      "endMs": 60867,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Konuşmacıya Göre 3 Kalıp",
+            "rol": "acc",
+            "gosterMs": 51167,
+            "parcalar": [
+              {
+                "metin": "Hteo bih",
+                "cins": "eril"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Htela bih",
+                "cins": "disil"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Hteli bismo",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "baslik": "Klitik Kuralı",
+            "rol": "warn",
+            "gosterMs": 54677,
+            "parcalar": [
+              {
+                "metin": "bih / bismo = 2. konum (✗ Bih kafu değil!)",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "KİBAR SİPARİŞ ÖZETİ",
+        "ozetGosterMs": 57765,
+        "ozetParcalar": [
+          {
+            "metin": "Hoću değil → Hteo/Htela bih",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "bih 2. sırada",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "… molim.",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "bih_donusum",
+      "lang": "tr",
+      "text": "Kafede Hoću kafu sert kaçar! Kibar siparişte erkek Hteo bih, kadın Htela bih, biz Hteli bismo der!",
+      "startMs": 220,
+      "endMs": 11480
+    },
+    {
+      "index": 2,
+      "sahneId": "bih_donusum",
+      "lang": "tr",
+      "text": "Örnek: Hteo bih jednu kafu, molim veya Htela bih čaj sa limunom, molim!",
+      "startMs": 11720,
+      "endMs": 17810
+    },
+    {
+      "index": 3,
+      "sahneId": "bih_klitik_tahmin",
+      "lang": "tr",
+      "text": "Buradaki bih tıpkı sam ve se gibi bir klitiktir, asla cümlenin ilk kelimesi olamaz!",
+      "startMs": 18170,
+      "endMs": 24818
+    },
+    {
+      "index": 4,
+      "sahneId": "bih_klitik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Bir kahve istiyorum lütfen (erkek) hangisi doğru? Bih jednu kafu, molim mi, yoksa Hteo bih jednu kafu, molim mi? Düşün!",
+      "startMs": 25038,
+      "endMs": 38568
+    },
+    {
+      "index": 5,
+      "sahneId": "bih_klitik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Hteo bih jednu kafu, molim! Özne başa gelirse Ja bih kafu olur, ama tek başına Bih kafu denmez!",
+      "startMs": 40118,
+      "endMs": 50457
+    },
+    {
+      "index": 6,
+      "sahneId": "kibar_ozet",
+      "lang": "tr",
+      "text": "Özetle: erkek Hteo bih, kadın Htela bih, biz Hteli bismo; ve bih daima ikinci konumda kalır!",
+      "startMs": 50817,
+      "endMs": 60467
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Kibar Sipariş & bih Klitik Sırası FLIP Laboratuvarı",
+    "aciklama": "Konuşmacıyı değiştirerek Hteo / Htela / Hteli ile klitik bih'in 2. konum yerleşimini izle.",
+    "durumlar": [
+      {
+        "id": "erkek",
+        "etiket": "Erkek (Hteo bih)",
+        "kural": "Erkek konuşmacı: Hteo + klitik bih + Akuzativ nesne.",
+        "parcalar": [
+          {
+            "id": "fiil",
+            "metin": "Hteo",
+            "alt": "Eril -o",
+            "rol": "acc"
+          },
+          {
+            "id": "bih",
+            "metin": "bih",
+            "alt": "2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "nesne",
+            "metin": "jednu kafu, molim.",
+            "alt": "Dişil -u",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "kadin",
+        "etiket": "Kadın (Htela bih)",
+        "kural": "Kadın konuşmacı: Htela + klitik bih + nesne.",
+        "parcalar": [
+          {
+            "id": "fiil",
+            "metin": "Htela",
+            "alt": "Dişil -la",
+            "rol": "bad"
+          },
+          {
+            "id": "bih",
+            "metin": "bih",
+            "alt": "2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "nesne",
+            "metin": "čaj, molim.",
+            "alt": "Cansız eril",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "biz",
+        "etiket": "Biz (Hteli bismo)",
+        "kural": "Çoğul biz için: Hteli + klitik bismo + Akuzativ nesne.",
+        "parcalar": [
+          {
+            "id": "fiil",
+            "metin": "Hteli",
+            "alt": "Çoğul -li",
+            "rol": "acc"
+          },
+          {
+            "id": "bih",
+            "metin": "bismo",
+            "alt": "2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "nesne",
+            "metin": "večeru, molim.",
+            "alt": "Dişil -u",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "ozneli",
+        "etiket": "Özneden Sonra (Ja bih…)",
+        "kural": "Özne başa gelirse klitik bih doğrudan özneden sonra 2. konuma geçer.",
+        "parcalar": [
+          {
+            "id": "ozne",
+            "metin": "Ja",
+            "alt": "1 · Özne",
+            "rol": "notr"
+          },
+          {
+            "id": "bih",
+            "metin": "bih",
+            "alt": "2. konum",
+            "rol": "warn"
+          },
+          {
+            "id": "nesne",
+            "metin": "jednu vodu.",
+            "alt": "Dişil -u",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Bir çay istiyorum, lütfen. (kadın konuşmacı, kibar)",
+        "kelimeler": [
+          "Htela",
+          "bih",
+          "jedan",
+          "čaj,",
+          "molim."
+        ],
+        "alternatifler": [
+          "Htela bih čaj, molim."
+        ],
+        "kural": "kadın konuşmacı Htela bih; čaj cansız eril → jedan čaj."
+      },
+      {
+        "tr": "Akşam yemeği istiyoruz.",
+        "kelimeler": [
+          "Hteli",
+          "bismo",
+          "večeru."
+        ],
+        "alternatifler": [
+          "Mi bismo večeru."
+        ],
+        "kural": "biz → Hteli bismo; večera dişil nesne → večeru."
+      }
+    ]
+  }
+}

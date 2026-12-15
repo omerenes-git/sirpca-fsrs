@@ -1,0 +1,464 @@
+{
+  "surum": 3,
+  "id": "u05-alt-04-genitiv-edatlar-nema",
+  "unite": "unite-05",
+  "sahneler": [
+    {
+      "id": "genitiv_sandvic",
+      "baslik": "1. Edat + Genitiv",
+      "altyaziBaslik": "ispred / iza / pored / ispod / iznad / blizu + -a (e./n.) · -e (d.)",
+      "ornekSr": "ispred kuće · pored prozora · ispod stola",
+      "startMs": 220,
+      "endMs": 29470,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "İleri Yer Edatları + Genitiv (-a / -e)",
+        "etiket": "u / na Dışındaki Edatlar",
+        "parcalar": [
+          {
+            "metin": "ispred / iza / pored",
+            "alt": "önünde / arkada / yanında",
+            "rol": "acc",
+            "gosterMs": 570
+          },
+          {
+            "metin": "ispod / iznad / blizu",
+            "alt": "altında / üstünde / yakın",
+            "rol": "warn",
+            "gosterMs": 8950
+          },
+          {
+            "metin": "+ -a (e./n.) · -e (d.)",
+            "alt": "Genitiv tekil eki",
+            "rol": "ok",
+            "gosterMs": 17920
+          }
+        ],
+        "sonuc": {
+          "metin": "pored stola · ispred kuće",
+          "alt": "masanın yanında · evin önünde",
+          "gosterMs": 22956
+        },
+        "ornekler": [
+          {
+            "on": "altında → ",
+            "vurgulu": "ispod kreveta",
+            "gosterMs": 25194
+          },
+          {
+            "on": "yakın → ",
+            "vurgulu": "blizu prodavnice",
+            "gosterMs": 27432
+          }
+        ],
+        "istisna": {
+          "kural": "Dikkat k→c YOK: ",
+          "aciklama": "Genitivde k kalır: ",
+          "ornekler": "ispred apoteke",
+          "gosterMs": 28310
+        }
+      }
+    },
+    {
+      "id": "nema_tahmin",
+      "baslik": "2. nema + Genitiv",
+      "altyaziBaslik": "Yokluk Kalıbı: nema + Genitiv (Aktif Tahmin)",
+      "ornekSr": "U sobi nema stola.",
+      "startMs": 29470,
+      "endMs": 63810,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Var (Yalın: je / su)",
+            "rol": "acc",
+            "gosterMs": 29770,
+            "parcalar": [
+              {
+                "metin": "U sobi je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sto",
+                "rol": "acc",
+                "altCizgi": true
+              },
+              {
+                "metin": ". · U sobi su ",
+                "rol": "notr"
+              },
+              {
+                "metin": "stolice.",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Yok (nema + Genitiv!)",
+            "rol": "ok",
+            "gosterMs": 34115,
+            "parcalar": [
+              {
+                "metin": "U sobi ",
+                "rol": "notr"
+              },
+              {
+                "metin": "nema stola",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ". · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "nema lampe.",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Odada masa yok' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "U sobi nema sto."
+            },
+            {
+              "id": "dogru",
+              "metin": "U sobi nema stola."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Yokluk bildiren nema daima Genitiv alır: stol- + a → U sobi nema stola.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! nema sonrası isim yalın (sto) kalamaz → U sobi nema stola.",
+          "kilitDurum": "Cevap: U sobi nema stola.",
+          "kilitMesaj": "Doğru cevap: U sobi nema stola. (nema + Genitiv -a / -e).",
+          "soruBasMs": 38980,
+          "geriSayimBasMs": 50310,
+          "geriSayimBitMs": 51860,
+          "cevapBasMs": 51860
+        }
+      }
+    },
+    {
+      "id": "var_yok_ozet",
+      "baslik": "3. Arasında & Özet",
+      "altyaziBaslik": "između X i Y · Var (je/su) vs Yok (nema + Genitiv)",
+      "ornekSr": "Lampa je između stola i police.",
+      "startMs": 63810,
+      "endMs": 79260,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Arasında: između X i Y (+ Genitiv)",
+            "rol": "acc",
+            "gosterMs": 64160,
+            "parcalar": [
+              {
+                "metin": "Lampa je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "između stola i police",
+                "rol": "acc"
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "Var vs Yok Özeti",
+            "rol": "warn",
+            "gosterMs": 70131,
+            "parcalar": [
+              {
+                "metin": "je sto",
+                "rol": "ok"
+              },
+              {
+                "metin": " vs ",
+                "rol": "notr"
+              },
+              {
+                "metin": "nema stola",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "GENİTİV YER EDATLARI & nema ÖZETİ",
+        "ozetGosterMs": 74646,
+        "ozetParcalar": [
+          {
+            "metin": "ispred/iza/pored/ispod/iznad/blizu + Genitiv",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "eril/nötr -a · dişil -e",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "nema stola",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "genitiv_sandvic",
+      "lang": "tr",
+      "text": "Önünde ispred, arkasında iza, yanında pored, altında ispod, üstünde iznad ve yakınında blizu edatları Genitiv ister!",
+      "startMs": 220,
+      "endMs": 17680
+    },
+    {
+      "index": 2,
+      "sahneId": "genitiv_sandvic",
+      "lang": "tr",
+      "text": "Genitivde eril ve nötr a, dişil e alır: pored stola, ispod kreveta, ispred kuće, blizu prodavnice!",
+      "startMs": 17920,
+      "endMs": 29110
+    },
+    {
+      "index": 3,
+      "sahneId": "nema_tahmin",
+      "lang": "tr",
+      "text": "Varlık U sobi je sto diye söylenir; ama yok derken nema ismi Genitiv hâline çevirir!",
+      "startMs": 29470,
+      "endMs": 38760
+    },
+    {
+      "index": 4,
+      "sahneId": "nema_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Odada masa yok hangisi doğru? U sobi nema sto mu, yoksa U sobi nema stola mı? Düşün!",
+      "startMs": 38980,
+      "endMs": 50310
+    },
+    {
+      "index": 5,
+      "sahneId": "nema_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: U sobi nema stola! Yokluk bildiren nema sonrası stol köküne a eklenir: stola, nema lampe!",
+      "startMs": 51860,
+      "endMs": 63450
+    },
+    {
+      "index": 6,
+      "sahneId": "var_yok_ozet",
+      "lang": "tr",
+      "text": "İki şey arasında između kullanılır: između stola i police! Özetle bu edatlar ve nema daima Genitiv a veya e ister!",
+      "startMs": 63810,
+      "endMs": 78860
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Yer Edatı + Genitiv & nema Dönüştürücüsü",
+    "aciklama": "Edat veya yokluk ile eşya seç; Genitiv (-a / -e) ekini ve kök değişimini gör.",
+    "gruplar": [
+      {
+        "etiket": "Edat",
+        "secenekler": [
+          {
+            "id": "pored",
+            "etiket": "pored (yanında)"
+          },
+          {
+            "id": "ispod",
+            "etiket": "ispod / iznad (alt/üst)"
+          },
+          {
+            "id": "blizu",
+            "etiket": "blizu / ispred"
+          },
+          {
+            "id": "nema",
+            "etiket": "nema (yok)"
+          }
+        ]
+      },
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "sto",
+            "etiket": "sto (eril, stol-)"
+          },
+          {
+            "id": "krevet",
+            "etiket": "krevet (eril)"
+          },
+          {
+            "id": "kuhinja",
+            "etiket": "kuhinja (dişil)"
+          },
+          {
+            "id": "prodavnica",
+            "etiket": "prodavnica (dişil)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pored|sto": {
+        "sr": "Stolica je pored stola.",
+        "cins": "eril",
+        "vurgu": "stola",
+        "tr": "Sandalye masanın yanında.",
+        "kural": "pored + eril Genitiv (stol- + a) → stola."
+      },
+      "pored|krevet": {
+        "sr": "Lampa je pored kreveta.",
+        "cins": "eril",
+        "vurgu": "kreveta",
+        "tr": "Lamba yatağın yanında.",
+        "kural": "pored + eril Genitiv -a → kreveta."
+      },
+      "pored|kuhinja": {
+        "sr": "Kupatilo je pored kuhinje.",
+        "cins": "disil",
+        "vurgu": "kuhinje",
+        "tr": "Banyo mutfağın yanında.",
+        "kural": "pored + dişil Genitiv -e → kuhinje."
+      },
+      "pored|prodavnica": {
+        "sr": "Apoteka je pored prodavnice.",
+        "cins": "disil",
+        "vurgu": "prodavnice",
+        "tr": "Eczane mağazanın yanında.",
+        "kural": "Dişil -a → -e → prodavnice."
+      },
+      "ispod|sto": {
+        "sr": "Ključ je ispod stola. · Lampa je iznad stola.",
+        "cins": "eril",
+        "vurgu": "stola",
+        "tr": "Anahtar masanın altında. · Lamba üstünde.",
+        "kural": "ispod ve iznad daima Genitiv alır."
+      },
+      "ispod|krevet": {
+        "sr": "Papuče su ispod kreveta.",
+        "cins": "eril",
+        "vurgu": "kreveta",
+        "tr": "Terlikler yatağın altında.",
+        "kural": "ispod + eril Genitiv -a → kreveta."
+      },
+      "ispod|kuhinja": {
+        "sr": "Podrum je ispod kuhinje.",
+        "cins": "disil",
+        "vurgu": "kuhinje",
+        "tr": "Bodrum mutfağın altında.",
+        "kural": "ispod + dişil Genitiv -e → kuhinje."
+      },
+      "ispod|prodavnica": {
+        "sr": "Garaža je ispod prodavnice.",
+        "cins": "disil",
+        "vurgu": "prodavnice",
+        "tr": "Garaj mağazanın altında.",
+        "kural": "ispod + dişil Genitiv -e → prodavnice."
+      },
+      "blizu|sto": {
+        "sr": "Prozor je blizu stola.",
+        "cins": "eril",
+        "vurgu": "stola",
+        "tr": "Pencere masanın yakınında.",
+        "kural": "blizu / ispred + eril Genitiv -a → stola."
+      },
+      "blizu|krevet": {
+        "sr": "Ormar je blizu kreveta.",
+        "cins": "eril",
+        "vurgu": "kreveta",
+        "tr": "Dolap yatağın yakınında.",
+        "kural": "blizu + eril Genitiv -a → kreveta."
+      },
+      "blizu|kuhinja": {
+        "sr": "Dnevna soba je blizu kuhinje.",
+        "cins": "disil",
+        "vurgu": "kuhinje",
+        "tr": "Oturma odası mutfağın yakınında.",
+        "kural": "blizu + dişil Genitiv -e → kuhinje."
+      },
+      "blizu|prodavnica": {
+        "sr": "Moj stan je blizu prodavnice.",
+        "cins": "disil",
+        "vurgu": "prodavnice",
+        "tr": "Dairem mağazanın yakınında.",
+        "kural": "blizu + dişil Genitiv -e → prodavnice."
+      },
+      "nema|sto": {
+        "sr": "U sobi nema stola.",
+        "cins": "eril",
+        "vurgu": "nema stola",
+        "tr": "Odada masa yok.",
+        "kural": "nema + eril Genitiv -a → stola."
+      },
+      "nema|krevet": {
+        "sr": "U hodniku nema kreveta.",
+        "cins": "eril",
+        "vurgu": "nema kreveta",
+        "tr": "Koridorda yatak yok.",
+        "kural": "nema + eril Genitiv -a → kreveta."
+      },
+      "nema|kuhinja": {
+        "sr": "U ovom stanu nema kuhinje.",
+        "cins": "disil",
+        "vurgu": "nema kuhinje",
+        "tr": "Bu dairede mutfak yok.",
+        "kural": "nema + dişil Genitiv -e → kuhinje."
+      },
+      "nema|prodavnica": {
+        "sr": "Blizu kuće nema prodavnice.",
+        "cins": "disil",
+        "vurgu": "nema prodavnice",
+        "tr": "Evin yakınında mağaza yok.",
+        "kural": "nema + dişil Genitiv -e → prodavnice."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Lamba masa ile rafın arasında.",
+        "kelimeler": [
+          "Lampa",
+          "je",
+          "između",
+          "stola",
+          "i",
+          "police."
+        ],
+        "kural": "između her iki ismi de Genitiv yapar (-a / -e): stola, police."
+      },
+      {
+        "tr": "Odada hiç sandalye yok.",
+        "kelimeler": [
+          "U",
+          "sobi",
+          "nema",
+          "stolice."
+        ],
+        "alternatifler": [
+          "U sobi nema stolica."
+        ],
+        "kural": "u sobi (Lokativ) + nema + Genitiv (stolice / stolica)."
+      }
+    ]
+  }
+}

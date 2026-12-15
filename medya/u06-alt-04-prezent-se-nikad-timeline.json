@@ -1,0 +1,169 @@
+{
+  "id": "u06-alt-04-prezent-se-nikad",
+  "unite": "unite-06",
+  "baslik": "Şimdiki Zaman (3 Grup), se Klitik Sırası ve Çift Olumsuz Tekrarı",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-tts/Zephyr",
+  "totalMs": 65340,
+  "durationInFrames": 1961,
+  "sahneler": [
+    {
+      "id": "prezent_araya",
+      "baslik": "1. Fiil & se Mekanizması",
+      "altyaziBaslik": "-am/-aju · -im/-e · -em/-u · Klitik se ve Ayrı ne",
+      "ornekSr": "Oni rade do pet, a mi se odmaramo.",
+      "startMs": 220,
+      "endMs": 19120,
+      "startFrame": 7,
+      "endFrame": 574,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "prezent_araya",
+          "lang": "tr",
+          "text": "Şimdiki zamanda üçüncü çoğul čitaju, rade, pišu olur! Mastar bırakma ve ustajem fiiline se ekleme!",
+          "startMs": 220,
+          "endMs": 10140,
+          "startFrame": 7,
+          "endFrame": 304
+        },
+        {
+          "index": 2,
+          "sahneId": "prezent_araya",
+          "lang": "tr",
+          "text": "Normal fiil önünde ayrı ne, dönüşlülerde ikinci konumda se durur: Ja se vraćam kući u šest!",
+          "startMs": 10380,
+          "endMs": 18760,
+          "startFrame": 311,
+          "endFrame": 563
+        }
+      ]
+    },
+    {
+      "id": "se_nikad_tahmin",
+      "baslik": "2. Klitik & nikad Tuzağı",
+      "altyaziBaslik": "se 2. Konum + nikad ne (Aktif Tahmin)",
+      "ornekSr": "Mi se tuširamo i nikad ne pijemo kafu.",
+      "startMs": 19120,
+      "endMs": 51090,
+      "startFrame": 574,
+      "endFrame": 1533,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "se_nikad_tahmin",
+          "lang": "tr",
+          "text": "İki kuralı tek cümlede test edelim: dönüşlü se konumu ve nikad çift olumsuzluğu!",
+          "startMs": 19120,
+          "endMs": 26590,
+          "startFrame": 574,
+          "endFrame": 798
+        },
+        {
+          "index": 4,
+          "sahneId": "se_nikad_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Duş alırız ve asla kahve içmeyiz hangisi doğru? Mi tuširamo se i nikad pijemo kafu mu, yoksa Mi se tuširamo i nikad ne pijemo kafu mu? Düşün!",
+          "startMs": 26810,
+          "endMs": 39370,
+          "startFrame": 804,
+          "endFrame": 1181
+        },
+        {
+          "index": 5,
+          "sahneId": "se_nikad_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Mi se tuširamo i nikad ne pijemo kafu! Klitik se ikinci konumdadır, nikad ise ne ister!",
+          "startMs": 40920,
+          "endMs": 50730,
+          "startFrame": 1228,
+          "endFrame": 1522
+        }
+      ]
+    },
+    {
+      "id": "rutin_tekrar_ozet",
+      "baslik": "3. Rutin Özeti",
+      "altyaziBaslik": "od devet do pet · vraćam se kući · zato što",
+      "ornekSr": "Radim od devet do pet i uveče se odmaram.",
+      "startMs": 51090,
+      "endMs": 65340,
+      "startFrame": 1533,
+      "endFrame": 1961,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "rutin_tekrar_ozet",
+          "lang": "tr",
+          "text": "Saat aralığı od devet do pet, eve dönüş Vraćam se kući, çünkü zato što! Özetle se ikinci sırada, nikad ile ne yan yana!",
+          "startMs": 51090,
+          "endMs": 64940,
+          "startFrame": 1533,
+          "endFrame": 1948
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "prezent_araya",
+      "lang": "tr",
+      "text": "Şimdiki zamanda üçüncü çoğul čitaju, rade, pišu olur! Mastar bırakma ve ustajem fiiline se ekleme!",
+      "startMs": 220,
+      "endMs": 10140,
+      "startFrame": 7,
+      "endFrame": 304
+    },
+    {
+      "index": 2,
+      "sahneId": "prezent_araya",
+      "lang": "tr",
+      "text": "Normal fiil önünde ayrı ne, dönüşlülerde ikinci konumda se durur: Ja se vraćam kući u šest!",
+      "startMs": 10380,
+      "endMs": 18760,
+      "startFrame": 311,
+      "endFrame": 563
+    },
+    {
+      "index": 3,
+      "sahneId": "se_nikad_tahmin",
+      "lang": "tr",
+      "text": "İki kuralı tek cümlede test edelim: dönüşlü se konumu ve nikad çift olumsuzluğu!",
+      "startMs": 19120,
+      "endMs": 26590,
+      "startFrame": 574,
+      "endFrame": 798
+    },
+    {
+      "index": 4,
+      "sahneId": "se_nikad_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Duş alırız ve asla kahve içmeyiz hangisi doğru? Mi tuširamo se i nikad pijemo kafu mu, yoksa Mi se tuširamo i nikad ne pijemo kafu mu? Düşün!",
+      "startMs": 26810,
+      "endMs": 39370,
+      "startFrame": 804,
+      "endFrame": 1181
+    },
+    {
+      "index": 5,
+      "sahneId": "se_nikad_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Mi se tuširamo i nikad ne pijemo kafu! Klitik se ikinci konumdadır, nikad ise ne ister!",
+      "startMs": 40920,
+      "endMs": 50730,
+      "startFrame": 1228,
+      "endFrame": 1522
+    },
+    {
+      "index": 6,
+      "sahneId": "rutin_tekrar_ozet",
+      "lang": "tr",
+      "text": "Saat aralığı od devet do pet, eve dönüş Vraćam se kući, çünkü zato što! Özetle se ikinci sırada, nikad ile ne yan yana!",
+      "startMs": 51090,
+      "endMs": 64940,
+      "startFrame": 1533,
+      "endFrame": 1948
+    }
+  ]
+}

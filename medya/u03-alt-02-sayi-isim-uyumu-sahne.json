@@ -1,0 +1,435 @@
+{
+  "surum": 3,
+  "id": "u03-alt-02-sayi-isim-uyumu",
+  "unite": "unite-03",
+  "sahneler": [
+    {
+      "id": "uyum_donusum",
+      "baslik": "1. Üç Sayı Grubu",
+      "altyaziBaslik": "1 (Tekil) · 2–4 (dva/dve + -a/-e) · 5+ (-a/-i)",
+      "ornekSr": "dva brata · dve sestre · pet sestara",
+      "startMs": 220,
+      "endMs": 23120,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Sayıdan Sonra İsim Biçimi (1 / 2–4 / 5+)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "1 (ve 21, 31…) → Yalın Tekil",
+            "aciklama": "Sayı isme uyar: jedan (eril), jedna (dişil), jedno (nötr).",
+            "parcalar": [
+              {
+                "id": "sayi",
+                "metin": "jedan / jedna",
+                "alt": "1 · cinsiyete uyar",
+                "rol": "acc"
+              },
+              {
+                "id": "isim",
+                "metin": "brat / sestra",
+                "alt": "yalın tekil",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 9200,
+            "etiket": "2, 3, 4 (ve 22–24…) → Genitiv Tekil",
+            "aciklama": "Eril dva brata (-a), dişil dve sestre / godine (-e) alır!",
+            "parcalar": [
+              {
+                "id": "sayi",
+                "metin": "dva / dve / tri",
+                "alt": "2–4 grubu",
+                "rol": "warn"
+              },
+              {
+                "id": "isim",
+                "metin": "brata / sestre",
+                "alt": "eril -a · dişil -e",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 16251,
+            "etiket": "5–20 (+ 11–14!) → Genitiv Çoğul (-a / -i)",
+            "aciklama": "5+ sayılarda sati, godina, sestara biçimi gelir!",
+            "parcalar": [
+              {
+                "id": "sayi",
+                "metin": "pet / dvanaest",
+                "alt": "5+ ve 11–14",
+                "rol": "warn"
+              },
+              {
+                "id": "isim",
+                "metin": "sati / sestara",
+                "alt": "Genitiv çoğul",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yas_oniki_tahmin",
+      "baslik": "2. 11–14 Tuzağı",
+      "altyaziBaslik": "11–14 vs 21–24 ve Yaşta imati Kullanımı (Aktif Tahmin)",
+      "ornekSr": "Imam četrnaest godina.",
+      "startMs": 23120,
+      "endMs": 57080,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "11–14 İstisnası → 5+ Grubu",
+            "rol": "warn",
+            "gosterMs": 23420,
+            "parcalar": [
+              {
+                "metin": "11–14: ",
+                "rol": "warn"
+              },
+              {
+                "metin": "dvanaest / četrnaest godina",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "21–24 → Tekrar 1 / 2–4 Grubu",
+            "rol": "acc",
+            "gosterMs": 27055,
+            "parcalar": [
+              {
+                "metin": "22–24: ",
+                "rol": "acc"
+              },
+              {
+                "metin": "dvadeset četiri godine",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: '14 yaşındayım' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Imam četrnaest godine."
+            },
+            {
+              "id": "dogru",
+              "metin": "Imam četrnaest godina."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 11–14 arası sayılar 5+ grubuna girer → četrnaest godina (yaşta biti değil imati!).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! 14 sonu 4 olsa da 11–14 istisnasıdır ve godine değil godina alır.",
+          "kilitDurum": "Cevap: Imam četrnaest godina.",
+          "kilitMesaj": "Doğru cevap: Imam četrnaest godina. (24'te ise dvadeset četiri godine).",
+          "soruBasMs": 31210,
+          "geriSayimBasMs": 43300,
+          "geriSayimBitMs": 44850,
+          "cevapBasMs": 44850
+        }
+      }
+    },
+    {
+      "id": "yas_imati_ozet",
+      "baslik": "3. Yaş 21+ & Özet",
+      "altyaziBaslik": "dvadeset jednu godinu ve Genel Özet",
+      "ornekSr": "Imam dvadeset jednu godinu.",
+      "startMs": 57080,
+      "endMs": 73110,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "21 Yaş Özel (Akuzativ -u)",
+            "rol": "acc",
+            "gosterMs": 57430,
+            "parcalar": [
+              {
+                "metin": "Imam dvadeset ",
+                "rol": "notr"
+              },
+              {
+                "metin": "jednu godinu",
+                "rol": "warn"
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "Yaş Fiili Daima imati (✗ biti)",
+            "rol": "ok",
+            "gosterMs": 63332,
+            "parcalar": [
+              {
+                "metin": "✓ Imam trideset godina.",
+                "rol": "ok"
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ja sam 30 godina",
+                "rol": "bad"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "SAYI–İSİM UYUMU ÖZETİ",
+        "ozetGosterMs": 68021,
+        "ozetParcalar": [
+          {
+            "metin": "1: jedna godina",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "2–4 / 22–24: godine · brata · sestre",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "5+ ve 11–14: godina · sati",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "uyum_donusum",
+      "lang": "tr",
+      "text": "Türkçede isim sayıyla değişmez ama Sırpçada üç grup vardır: birle jedan brat, jedna sestra!",
+      "startMs": 220,
+      "endMs": 8960
+    },
+    {
+      "index": 2,
+      "sahneId": "uyum_donusum",
+      "lang": "tr",
+      "text": "İki, üç, dörtle eril dva brata, dişil dve sestre; beş ve yukarısıyla pet brata, pet sestara, pet sati gelir!",
+      "startMs": 9200,
+      "endMs": 22760
+    },
+    {
+      "index": 3,
+      "sahneId": "yas_oniki_tahmin",
+      "lang": "tr",
+      "text": "Yaş söylerken biti değil imati kullanılır ve on bir on dört arası beş artı kuralına uyar!",
+      "startMs": 23120,
+      "endMs": 30990
+    },
+    {
+      "index": 4,
+      "sahneId": "yas_oniki_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: On dört yaşındayım hangisi doğru? Imam četrnaest godine mi, yoksa Imam četrnaest godina mı? Düşün!",
+      "startMs": 31210,
+      "endMs": 43300
+    },
+    {
+      "index": 5,
+      "sahneId": "yas_oniki_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Imam četrnaest godina! Çünkü on dört beş artı grubundadır; yirmi dörtte ise Imam dvadeset četiri godine olur!",
+      "startMs": 44850,
+      "endMs": 56720
+    },
+    {
+      "index": 6,
+      "sahneId": "yas_imati_ozet",
+      "lang": "tr",
+      "text": "Yirmi bir yaşında nesne biçimiyle Imam dvadeset jednu godinu denir! Özet: birde yalın tekil, iki dörtte godine ve brata, beş artı ile on bir on dörtte godina ve sati!",
+      "startMs": 57080,
+      "endMs": 72710
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sayı Grubu × İsim Uyumu Denetleyicisi",
+    "aciklama": "Sayı grubu ile ismi eşleştir; 11–14 istisnasıyla 21–24 arasındaki farkı gör.",
+    "gruplar": [
+      {
+        "etiket": "Sayı",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "1"
+          },
+          {
+            "id": "2",
+            "etiket": "2 (dva/dve)"
+          },
+          {
+            "id": "13",
+            "etiket": "13 (11–14!)"
+          },
+          {
+            "id": "23",
+            "etiket": "23"
+          }
+        ]
+      },
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "godina",
+            "etiket": "godina (yaş/yıl)"
+          },
+          {
+            "id": "sat",
+            "etiket": "sat (saat)"
+          },
+          {
+            "id": "brat",
+            "etiket": "brat (erkek kardeş)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "1|godina": {
+        "sr": "jedna godina",
+        "cins": "disil",
+        "vurgu": "godina",
+        "tr": "bir yıl",
+        "kural": "1 → dişil yalın tekil: jedna godina (yaşta Imam jednu godinu)."
+      },
+      "1|sat": {
+        "sr": "jedan sat",
+        "cins": "eril",
+        "vurgu": "sat",
+        "tr": "bir saat",
+        "kural": "1 → eril yalın tekil: jedan sat."
+      },
+      "1|brat": {
+        "sr": "jedan brat (Imam jednog brata)",
+        "cins": "eril",
+        "vurgu": "brat",
+        "tr": "bir erkek kardeş",
+        "kural": "Yalında jedan brat; imati nesnesinde jednog brata."
+      },
+      "2|godina": {
+        "sr": "dve godine",
+        "cins": "disil",
+        "vurgu": "godine",
+        "tr": "iki yıl / iki yaş",
+        "kural": "2–4 dişil → dve + godine (-e)."
+      },
+      "2|sat": {
+        "sr": "dva sata",
+        "cins": "eril",
+        "vurgu": "sata",
+        "tr": "iki saat / saat iki",
+        "kural": "2–4 eril → dva + sata (-a)."
+      },
+      "2|brat": {
+        "sr": "dva brata",
+        "cins": "eril",
+        "vurgu": "brata",
+        "tr": "iki erkek kardeş",
+        "kural": "2–4 eril → dva brata (-a)."
+      },
+      "13|godina": {
+        "sr": "trinaest godina",
+        "cins": "disil",
+        "vurgu": "godina",
+        "tr": "on üç yıl / on üç yaş",
+        "kural": "11–14 istisnası 5+ grubundadır → trinaest godina!"
+      },
+      "13|sat": {
+        "sr": "trinaest sati",
+        "cins": "eril",
+        "vurgu": "sati",
+        "tr": "on üç saat",
+        "kural": "11–14 istisnası 5+ grubundadır → trinaest sati!"
+      },
+      "13|brat": {
+        "sr": "trinaest braće / brata",
+        "cins": "eril",
+        "vurgu": "trinaest",
+        "tr": "on üç erkek kardeş",
+        "kural": "5+ ve 11–14 sonrası isim Genitiv çoğul alır."
+      },
+      "23|godina": {
+        "sr": "dvadeset tri godine",
+        "cins": "disil",
+        "vurgu": "godine",
+        "tr": "yirmi üç yaş",
+        "kural": "Sonu 3 ile biten 23 → tekrar 2–4 grubu: godine!"
+      },
+      "23|sat": {
+        "sr": "dvadeset tri sata",
+        "cins": "eril",
+        "vurgu": "sata",
+        "tr": "yirmi üç saat",
+        "kural": "Sonu 3 ile biten 23 → tekrar 2–4 grubu: sata!"
+      },
+      "23|brat": {
+        "sr": "dvadeset tri brata",
+        "cins": "eril",
+        "vurgu": "brata",
+        "tr": "yirmi üç erkek kardeş",
+        "kural": "23 son basamağı 3 olduğu için brata (-a) alır."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yirmi bir yaşındayım.",
+        "kelimeler": [
+          "Imam",
+          "dvadeset",
+          "jednu",
+          "godinu."
+        ],
+        "alternatifler": [
+          "Ja imam dvadeset jednu godinu."
+        ],
+        "kural": "Yaş imati ile sorulur/söylenir; 21 (dişil tekil nesne) → jednu godinu."
+      },
+      {
+        "tr": "Ana yirmi iki yaşında, Marko otuz yaşında.",
+        "kelimeler": [
+          "Ana",
+          "ima",
+          "dvadeset",
+          "dve",
+          "godine,",
+          "a",
+          "Marko",
+          "ima",
+          "trideset",
+          "godina."
+        ],
+        "kural": "22 (2–4) → dve godine; 30 (5+) → godina."
+      }
+    ]
+  }
+}

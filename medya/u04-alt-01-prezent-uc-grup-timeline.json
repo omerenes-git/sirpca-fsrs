@@ -1,0 +1,169 @@
+{
+  "id": "u04-alt-01-prezent-uc-grup",
+  "unite": "unite-04",
+  "baslik": "Şimdiki Zaman (Prezent): Üç Ana Fiil Grubu (-am, -im, -em)",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 65966,
+  "durationInFrames": 1979,
+  "sahneler": [
+    {
+      "id": "prezent_sandvic",
+      "baslik": "1. Üç Çekim Grubu",
+      "altyaziBaslik": "čitam (-aju) · radim (-e) · pišem (-u)",
+      "ornekSr": "oni čitaju · oni rade · oni pišu",
+      "startMs": 220,
+      "endMs": 19106,
+      "startFrame": 7,
+      "endFrame": 573,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "prezent_sandvic",
+          "lang": "tr",
+          "text": "Üç çekim grubu vardır: čitam olur oni čitaju; radim olur oni rade; pišem ise oni pišu!",
+          "startMs": 220,
+          "endMs": 11376,
+          "startFrame": 7,
+          "endFrame": 341
+        },
+        {
+          "index": 2,
+          "sahneId": "prezent_sandvic",
+          "lang": "tr",
+          "text": "Asla Ja gledati film gibi mastar bırakma, çekimli kullan: Gledam film!",
+          "startMs": 11616,
+          "endMs": 18746,
+          "startFrame": 348,
+          "endFrame": 562
+        }
+      ]
+    },
+    {
+      "id": "ucuncu_cogul_tahmin",
+      "baslik": "2. Tekil vs Çoğul",
+      "altyaziBaslik": "3. Tekil (-i) vs 3. Çoğul (-e) Tuzağı (Aktif Tahmin)",
+      "ornekSr": "On radi u banci.",
+      "startMs": 19106,
+      "endMs": 47396,
+      "startFrame": 573,
+      "endFrame": 1422,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "ucuncu_cogul_tahmin",
+          "lang": "tr",
+          "text": "Türk öğrenciler üçüncü tekil ve çoğul sonlarını sıkça karıştırır; dikkatlice özneye bak!",
+          "startMs": 19106,
+          "endMs": 25846,
+          "startFrame": 573,
+          "endFrame": 775
+        },
+        {
+          "index": 4,
+          "sahneId": "ucuncu_cogul_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: O bankada çalışıyor hangisi doğru? On rade u banci mi, yoksa On radi u banci mi? Düşün!",
+          "startMs": 26066,
+          "endMs": 36316,
+          "startFrame": 782,
+          "endFrame": 1089
+        },
+        {
+          "index": 5,
+          "sahneId": "ucuncu_cogul_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: On radi u banci! Tekil erkek on için radi, çoğul oni için rade kullanılır!",
+          "startMs": 37866,
+          "endMs": 47036,
+          "startFrame": 1136,
+          "endFrame": 1411
+        }
+      ]
+    },
+    {
+      "id": "duzensiz_kok_ozet",
+      "baslik": "3. Kök Değişimi & Özet",
+      "altyaziBaslik": "pijem · jedem · idem · ustajem · počinjem ve Özet",
+      "ornekSr": "ja pijem · ja jedem · ja doručkujem",
+      "startMs": 47396,
+      "endMs": 65966,
+      "startFrame": 1422,
+      "endFrame": 1979,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "duzensiz_kok_ozet",
+          "lang": "tr",
+          "text": "Sık fiiller: piti olur pijem, jesti olur jedem, ići olur idem, ustajati olur ustajem, doručkovati olur doručkujem! Özetle çoğul ekleri aju, e ve u!",
+          "startMs": 47396,
+          "endMs": 65566,
+          "startFrame": 1422,
+          "endFrame": 1967
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "prezent_sandvic",
+      "lang": "tr",
+      "text": "Üç çekim grubu vardır: čitam olur oni čitaju; radim olur oni rade; pišem ise oni pišu!",
+      "startMs": 220,
+      "endMs": 11376,
+      "startFrame": 7,
+      "endFrame": 341
+    },
+    {
+      "index": 2,
+      "sahneId": "prezent_sandvic",
+      "lang": "tr",
+      "text": "Asla Ja gledati film gibi mastar bırakma, çekimli kullan: Gledam film!",
+      "startMs": 11616,
+      "endMs": 18746,
+      "startFrame": 348,
+      "endFrame": 562
+    },
+    {
+      "index": 3,
+      "sahneId": "ucuncu_cogul_tahmin",
+      "lang": "tr",
+      "text": "Türk öğrenciler üçüncü tekil ve çoğul sonlarını sıkça karıştırır; dikkatlice özneye bak!",
+      "startMs": 19106,
+      "endMs": 25846,
+      "startFrame": 573,
+      "endFrame": 775
+    },
+    {
+      "index": 4,
+      "sahneId": "ucuncu_cogul_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: O bankada çalışıyor hangisi doğru? On rade u banci mi, yoksa On radi u banci mi? Düşün!",
+      "startMs": 26066,
+      "endMs": 36316,
+      "startFrame": 782,
+      "endFrame": 1089
+    },
+    {
+      "index": 5,
+      "sahneId": "ucuncu_cogul_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: On radi u banci! Tekil erkek on için radi, çoğul oni için rade kullanılır!",
+      "startMs": 37866,
+      "endMs": 47036,
+      "startFrame": 1136,
+      "endFrame": 1411
+    },
+    {
+      "index": 6,
+      "sahneId": "duzensiz_kok_ozet",
+      "lang": "tr",
+      "text": "Sık fiiller: piti olur pijem, jesti olur jedem, ići olur idem, ustajati olur ustajem, doručkovati olur doručkujem! Özetle çoğul ekleri aju, e ve u!",
+      "startMs": 47396,
+      "endMs": 65566,
+      "startFrame": 1422,
+      "endFrame": 1967
+    }
+  ]
+}

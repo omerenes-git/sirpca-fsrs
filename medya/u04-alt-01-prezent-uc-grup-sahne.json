@@ -1,0 +1,368 @@
+{
+  "surum": 3,
+  "id": "u04-alt-01-prezent-uc-grup",
+  "unite": "unite-04",
+  "sahneler": [
+    {
+      "id": "prezent_sandvic",
+      "baslik": "1. Üç Çekim Grubu",
+      "altyaziBaslik": "čitam (-aju) · radim (-e) · pišem (-u)",
+      "ornekSr": "oni čitaju · oni rade · oni pišu",
+      "startMs": 220,
+      "endMs": 19106,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Şimdiki Zaman (Prezent): 3 Ana Fiil Ailesi",
+        "etiket": "Mastar Bırakılmaz!",
+        "parcalar": [
+          {
+            "metin": "-am (-aju)",
+            "alt": "čitam → čitaju",
+            "rol": "acc",
+            "gosterMs": 570
+          },
+          {
+            "metin": "-im (-e)",
+            "alt": "radim → rade",
+            "rol": "ok",
+            "gosterMs": 5575
+          },
+          {
+            "metin": "-em (-u)",
+            "alt": "pišem → pišu",
+            "rol": "warn",
+            "gosterMs": 11616
+          }
+        ],
+        "sonuc": {
+          "metin": "Gledam film.",
+          "alt": "✗ Ja gledati film değil!",
+          "gosterMs": 14824
+        },
+        "ornekler": [
+          {
+            "on": "ja → ",
+            "vurgulu": "čitam · radim · pišem",
+            "gosterMs": 16250
+          },
+          {
+            "on": "oni → ",
+            "vurgulu": "čitaju · rade · pišu",
+            "gosterMs": 17676
+          }
+        ],
+        "istisna": {
+          "kural": "2. tekil / 1. çoğul: ",
+          "aciklama": "Ünlü sabit kalır: ",
+          "ornekler": "čitaš · radiš · pišeš",
+          "gosterMs": 17946
+        }
+      }
+    },
+    {
+      "id": "ucuncu_cogul_tahmin",
+      "baslik": "2. Tekil vs Çoğul",
+      "altyaziBaslik": "3. Tekil (-i) vs 3. Çoğul (-e) Tuzağı (Aktif Tahmin)",
+      "ornekSr": "On radi u banci.",
+      "startMs": 19106,
+      "endMs": 47396,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "3. Tekil (-im grubu → -i)",
+            "rol": "acc",
+            "gosterMs": 19406,
+            "parcalar": [
+              {
+                "metin": "on / ona ",
+                "rol": "notr"
+              },
+              {
+                "metin": "radi",
+                "rol": "acc",
+                "altCizgi": true
+              },
+              {
+                "metin": " · uči · govori",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "3. Çoğul (-im grubu → -e)",
+            "rol": "ok",
+            "gosterMs": 22476,
+            "parcalar": [
+              {
+                "metin": "oni ",
+                "rol": "notr"
+              },
+              {
+                "metin": "rade",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · uče · govore",
+                "rol": "notr"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'O (erkek) bankada çalışıyor' hangisi?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "On rade u banci."
+            },
+            {
+              "id": "dogru",
+              "metin": "On radi u banci."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Tekil özne on için -i (radi), çoğul oni için -e (rade) gelir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! rade 3. çoğuldur (oni); tekil on için doğrusu: On radi u banci.",
+          "kilitDurum": "Cevap: On radi u banci.",
+          "kilitMesaj": "Doğru cevap: On radi u banci. (3. tekil -i, 3. çoğul -e).",
+          "soruBasMs": 26066,
+          "geriSayimBasMs": 36316,
+          "geriSayimBitMs": 37866,
+          "cevapBasMs": 37866
+        }
+      }
+    },
+    {
+      "id": "duzensiz_kok_ozet",
+      "baslik": "3. Kök Değişimi & Özet",
+      "altyaziBaslik": "pijem · jedem · idem · ustajem · počinjem ve Özet",
+      "ornekSr": "ja pijem · ja jedem · ja doručkujem",
+      "startMs": 47396,
+      "endMs": 65966,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Kök Değiştiren Sık Fiiller",
+            "rol": "acc",
+            "gosterMs": 47746,
+            "parcalar": [
+              {
+                "metin": "pijem (piju) · jedem (jedu) · idem (idu)",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "baslik": "-em (-ju) ve -aju Grubu",
+            "rol": "warn",
+            "gosterMs": 55027,
+            "parcalar": [
+              {
+                "metin": "ustajem (ustaju) · doručkujem · počinjem · znam",
+                "rol": "warn"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "PREZENT ÖZETİ",
+        "ozetGosterMs": 60478,
+        "ozetParcalar": [
+          {
+            "metin": "čitam → čitaju",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "radim → rade",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "pišem → pišu",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "prezent_sandvic",
+      "lang": "tr",
+      "text": "Üç çekim grubu vardır: čitam olur oni čitaju; radim olur oni rade; pišem ise oni pišu!",
+      "startMs": 220,
+      "endMs": 11376
+    },
+    {
+      "index": 2,
+      "sahneId": "prezent_sandvic",
+      "lang": "tr",
+      "text": "Asla Ja gledati film gibi mastar bırakma, çekimli kullan: Gledam film!",
+      "startMs": 11616,
+      "endMs": 18746
+    },
+    {
+      "index": 3,
+      "sahneId": "ucuncu_cogul_tahmin",
+      "lang": "tr",
+      "text": "Türk öğrenciler üçüncü tekil ve çoğul sonlarını sıkça karıştırır; dikkatlice özneye bak!",
+      "startMs": 19106,
+      "endMs": 25846
+    },
+    {
+      "index": 4,
+      "sahneId": "ucuncu_cogul_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: O bankada çalışıyor hangisi doğru? On rade u banci mi, yoksa On radi u banci mi? Düşün!",
+      "startMs": 26066,
+      "endMs": 36316
+    },
+    {
+      "index": 5,
+      "sahneId": "ucuncu_cogul_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: On radi u banci! Tekil erkek on için radi, çoğul oni için rade kullanılır!",
+      "startMs": 37866,
+      "endMs": 47036
+    },
+    {
+      "index": 6,
+      "sahneId": "duzensiz_kok_ozet",
+      "lang": "tr",
+      "text": "Sık fiiller: piti olur pijem, jesti olur jedem, ići olur idem, ustajati olur ustajem, doručkovati olur doručkujem! Özetle çoğul ekleri aju, e ve u!",
+      "startMs": 47396,
+      "endMs": 65566
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Prezent 3 Fiil Grubu Çekim Laboratuvarı",
+    "aciklama": "Fiil grubunu ve özneyi seç; tekil/çoğul bitiş farkını ve kök değişimlerini izle.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "citati",
+            "etiket": "čitati (-am)"
+          },
+          {
+            "id": "raditi",
+            "etiket": "raditi (-im)"
+          },
+          {
+            "id": "pisati",
+            "etiket": "pisati (-em)"
+          },
+          {
+            "id": "ici",
+            "etiket": "ići / doručkovati"
+          }
+        ]
+      },
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "ja / ti / on"
+          },
+          {
+            "id": "oni",
+            "etiket": "mi / oni (3. çoğul)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "citati|ja": {
+        "sr": "ja čitam · ti čitaš · on čita",
+        "vurgu": "čitam",
+        "tr": "okuyorum / okursun / okuyor",
+        "kural": "-am grubunda ja -am, ti -aš, on -a."
+      },
+      "citati|oni": {
+        "sr": "mi čitamo · oni čitaju",
+        "vurgu": "čitaju",
+        "tr": "okuyoruz / okuyorlar",
+        "kural": "-am grubunda 3. çoğul -aju biter (čitaju)."
+      },
+      "raditi|ja": {
+        "sr": "ja radim · ti radiš · on radi",
+        "vurgu": "radi",
+        "tr": "çalışıyorum / çalışır",
+        "kural": "-im grubunda 3. tekil -i ile biter (radi)."
+      },
+      "raditi|oni": {
+        "sr": "mi radimo · oni rade",
+        "vurgu": "rade",
+        "tr": "çalışıyoruz / çalışıyorlar",
+        "kural": "-im grubunda 3. çoğul -e ile biter (✗ oni radiju değil!)."
+      },
+      "pisati|ja": {
+        "sr": "ja pišem · ti pišeš · on piše",
+        "vurgu": "pišem",
+        "tr": "yazıyorum / yazıyor",
+        "kural": "pisati kökünde s → š dönüşümü olur: pišem."
+      },
+      "pisati|oni": {
+        "sr": "mi pišemo · oni pišu",
+        "vurgu": "pišu",
+        "tr": "yazıyoruz / yazıyorlar",
+        "kural": "-em grubunda 3. çoğul -u ile biter (pišu)."
+      },
+      "ici|ja": {
+        "sr": "ja idem · ja doručkujem",
+        "vurgu": "doručkujem",
+        "tr": "gidiyorum · kahvaltı yapıyorum",
+        "kural": "-ovati fiilleri -ujem alır; ići → idem."
+      },
+      "ici|oni": {
+        "sr": "oni idu · oni doručkuju",
+        "vurgu": "doručkuju",
+        "tr": "gidiyorlar · kahvaltı yapıyorlar",
+        "kural": "ići → oni idu; doručkovati → oni doručkuju."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Marko ve Ana akşam kitap okuyorlar.",
+        "kelimeler": [
+          "Marko",
+          "i",
+          "Ana",
+          "uveče",
+          "čitaju",
+          "knjigu."
+        ],
+        "kural": "Çoğul özne Marko i Ana → 3. çoğul čitaju."
+      },
+      {
+        "tr": "Ben kahvaltı yapıyorum, onlar işe gidiyorlar.",
+        "kelimeler": [
+          "Ja",
+          "doručkujem,",
+          "a",
+          "oni",
+          "idu",
+          "na",
+          "posao."
+        ],
+        "kural": "doručkovati → doručkujem; ići → oni idu."
+      }
+    ]
+  }
+}

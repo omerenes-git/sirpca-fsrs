@@ -1,0 +1,465 @@
+{
+  "surum": 3,
+  "id": "u07-alt-04-miktar-genitivi-sa-bez",
+  "unite": "unite-07",
+  "sahneler": [
+    {
+      "id": "miktar_araya",
+      "baslik": "1. Ürün vs Miktar",
+      "altyaziBaslik": "jednu kafu (Akuzativ) vs šoljica kafe · malo soli (Genitiv)",
+      "ornekSr": "šoljica kafe · čaša vode · malo soli",
+      "startMs": 220,
+      "endMs": 21850,
+      "sablon": "araya_sikis",
+      "veri": {
+        "ustBaslik": "Kap / Miktar + ",
+        "ustOnEk": "Genitiv İçerik",
+        "ustGovde": " (vode / kafe / soli)",
+        "etiket": "Sayılan kafu vs İçerik kafe",
+        "onEk": {
+          "metin": "jednu šoljicu",
+          "alt": "Sayılan kap (Akuzativ)"
+        },
+        "ortaEk": {
+          "metin": "kafe",
+          "alt": "İçerik: Genitiv (-e)!"
+        },
+        "govdeEk": {
+          "metin": "molim.",
+          "alt": "Lütfen"
+        },
+        "ayrilmaMs": 4846,
+        "ornekGosterMs": 10740,
+        "sonuc": "jednu šoljicu kafe",
+        "ornekler": [
+          {
+            "bas": "čaša ",
+            "orta": "vode",
+            "son": " · mnogo vode"
+          },
+          {
+            "bas": "malo ",
+            "orta": "soli",
+            "son": " (so → soli!)"
+          }
+        ],
+        "cumleGosterMs": 17728,
+        "cumleParcalari": [
+          {
+            "metin": "Još ",
+            "rol": "notr"
+          },
+          {
+            "metin": "jednu kafu",
+            "rol": "acc"
+          },
+          {
+            "metin": " (1 kahve daha) vs Još ",
+            "rol": "notr"
+          },
+          {
+            "metin": "kafe",
+            "rol": "warn"
+          },
+          {
+            "metin": " (biraz daha).",
+            "rol": "notr"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kafu_kafe_tahmin",
+      "baslik": "2. Fincan mı Kahve mi?",
+      "altyaziBaslik": "šoljicu + Genitiv kafe (Aktif Tahmin)",
+      "ornekSr": "Jednu šoljicu kafe, molim.",
+      "startMs": 21850,
+      "endMs": 53650,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Kap Sonrası İkinci Akuzativ Olmaz",
+            "rol": "bad",
+            "gosterMs": 22150,
+            "parcalar": [
+              {
+                "metin": "✗ Jednu šoljicu ",
+                "rol": "bad"
+              },
+              {
+                "metin": "kafu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " (içerik Genitiv olmalı)",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Kap (Akuzativ -u) + İçerik (Genitiv -e)",
+            "rol": "ok",
+            "gosterMs": 25515,
+            "parcalar": [
+              {
+                "metin": "✓ Jednu ",
+                "rol": "notr"
+              },
+              {
+                "metin": "šoljicu",
+                "rol": "acc"
+              },
+              {
+                "metin": " ",
+                "rol": "notr"
+              },
+              {
+                "metin": "kafe",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ", molim.",
+                "rol": "notr"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bir fincan kahve, lütfen' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Jednu šoljicu kafu, molim."
+            },
+            {
+              "id": "dogru",
+              "metin": "Jednu šoljicu kafe, molim."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Fincan šoljicu nesne (Akuzativ), içindeki kahve ise miktar Genitividir → kafe.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Sayılan tek kahve 'jednu kafu' olur; fincandaki ise 'kafe' → Jednu šoljicu kafe, molim.",
+          "kilitDurum": "Cevap: Jednu šoljicu kafe, molim.",
+          "kilitMesaj": "Doğru cevap: Jednu šoljicu kafe, molim.",
+          "soruBasMs": 29400,
+          "geriSayimBasMs": 41460,
+          "geriSayimBitMs": 43010,
+          "cevapBasMs": 43010
+        }
+      }
+    },
+    {
+      "id": "sa_bez_ozet",
+      "baslik": "3. sa vs bez & Özet",
+      "altyaziBaslik": "sa + Instrumental (sa mlekom) vs bez + Genitiv (bez šećera)",
+      "ornekSr": "Kafa sa mlekom, bez šećera.",
+      "startMs": 53650,
+      "endMs": 68250,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "sa + Instrumental (…lı)",
+            "rol": "acc",
+            "gosterMs": 54000,
+            "parcalar": [
+              {
+                "metin": "kafa sa mlekom",
+                "rol": "acc"
+              },
+              {
+                "metin": " · čaj sa šećerom · sendvič sa sirom",
+                "rol": "notr"
+              }
+            ]
+          },
+          {
+            "baslik": "bez + Genitiv (…sız)",
+            "rol": "warn",
+            "gosterMs": 59614,
+            "parcalar": [
+              {
+                "metin": "kafa bez šećera",
+                "rol": "warn"
+              },
+              {
+                "metin": " · supa bez soli · bez mesa",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "MİKTAR GENİTİVİ & sa/bez ÖZETİ",
+        "ozetGosterMs": 63874,
+        "ozetParcalar": [
+          {
+            "metin": "jednu kafu (sayılan)",
+            "rol": "acc"
+          },
+          {
+            "metin": " vs ",
+            "rol": "notr"
+          },
+          {
+            "metin": "šoljica kafe / malo soli",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sa mlekom / bez šećera",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "miktar_araya",
+      "lang": "tr",
+      "text": "Ürünü doğrudan sayarsak Akuzativ olur: jednu kafu! Ama kabın içindeki miktar Genitivdir: šoljica kafe, čaša vode!",
+      "startMs": 220,
+      "endMs": 10500
+    },
+    {
+      "index": 2,
+      "sahneId": "miktar_araya",
+      "lang": "tr",
+      "text": "Malo, mnogo, dosta ve biraz anlamında još da Genitiv ister: mnogo vode, malo šećera, malo soli!",
+      "startMs": 10740,
+      "endMs": 21490
+    },
+    {
+      "index": 3,
+      "sahneId": "kafu_kafe_tahmin",
+      "lang": "tr",
+      "text": "Tuzak soruya dikkat: bir fincan sözü Akuzativ iken içindeki kahve hangi hâle girer?",
+      "startMs": 21850,
+      "endMs": 29180
+    },
+    {
+      "index": 4,
+      "sahneId": "kafu_kafe_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Bir fincan kahve lütfen hangisi doğru? Jednu šoljicu kafu, molim mi, yoksa Jednu šoljicu kafe, molim mi? Düşün!",
+      "startMs": 29400,
+      "endMs": 41460
+    },
+    {
+      "index": 5,
+      "sahneId": "kafu_kafe_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Jednu šoljicu kafe, molim! Fincan šoljicu nesne, içindeki kafe ise miktar Genitividir!",
+      "startMs": 43010,
+      "endMs": 53290
+    },
+    {
+      "index": 6,
+      "sahneId": "sa_bez_ozet",
+      "lang": "tr",
+      "text": "Eşlik için sa + Instrumental sa mlekom, sa sirom; yokluk için bez + Genitiv bez šećera, bez soli! Özetle sayılan kafu, içerik kafe!",
+      "startMs": 53650,
+      "endMs": 67850
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sayılan Ürün vs Miktar Genitivi + sa / bez Laboratuvarı",
+    "aciklama": "Durumu ve ürünü seç; Akuzativ (-u), Genitiv (-e / -a / soli) ve Instrumental (-om) eklerini karşılaştır.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "tekil",
+            "etiket": "Sayılan Ürün (Akuzativ)"
+          },
+          {
+            "id": "miktar",
+            "etiket": "Kap / Miktar (Genitiv)"
+          },
+          {
+            "id": "sa",
+            "etiket": "sa (…lı + Instrumental)"
+          },
+          {
+            "id": "bez",
+            "etiket": "bez (…sız + Genitiv)"
+          }
+        ]
+      },
+      {
+        "etiket": "Madde",
+        "secenekler": [
+          {
+            "id": "kafa",
+            "etiket": "kafa / voda (dişil)"
+          },
+          {
+            "id": "secer",
+            "etiket": "šećer / hleb (eril)"
+          },
+          {
+            "id": "mleko",
+            "etiket": "mleko / meso (nötr)"
+          },
+          {
+            "id": "so",
+            "etiket": "so (tuz — özel!)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "tekil|kafa": {
+        "sr": "Hteo bih jednu kafu / jednu vodu.",
+        "cins": "disil",
+        "vurgu": "kafu",
+        "tr": "Bir kahve / bir su istiyorum.",
+        "kural": "Sayılan tek ürün Akuzativ -u alır."
+      },
+      "tekil|secer": {
+        "sr": "Kupujem hleb.",
+        "cins": "eril",
+        "vurgu": "hleb",
+        "tr": "Ekmek alıyorum.",
+        "kural": "Cansız eril tekil Akuzativ'de değişmez."
+      },
+      "tekil|mleko": {
+        "sr": "Pijem mleko.",
+        "cins": "notr",
+        "vurgu": "mleko",
+        "tr": "Süt içiyorum.",
+        "kural": "Nötr tekil Akuzativ'de değişmez."
+      },
+      "tekil|so": {
+        "sr": "Dodajem so.",
+        "cins": "disil",
+        "vurgu": "so",
+        "tr": "Tuz ekliyorum.",
+        "kural": "so (-Ø dişil) Akuzativ'de değişmez: so."
+      },
+      "miktar|kafa": {
+        "sr": "šoljica kafe · čaša vode · mnogo vode",
+        "cins": "disil",
+        "vurgu": "vode",
+        "tr": "bir fincan kahve · bir bardak su",
+        "kural": "Kap / miktar sonrası dişil içerik Genitiv -e alır."
+      },
+      "miktar|secer": {
+        "sr": "malo šećera · dosta hleba",
+        "cins": "eril",
+        "vurgu": "šećera",
+        "tr": "az şeker · yeterli ekmek",
+        "kural": "malo / mnogo / dosta + eril Genitiv -a."
+      },
+      "miktar|mleko": {
+        "sr": "čaša mleka · malo mesa",
+        "cins": "notr",
+        "vurgu": "mleka",
+        "tr": "bir bardak süt · biraz et",
+        "kural": "miktar + nötr Genitiv -a: mleko → mleka."
+      },
+      "miktar|so": {
+        "sr": "supa sa malo soli",
+        "cins": "disil",
+        "vurgu": "soli",
+        "tr": "az tuzlu çorba",
+        "kural": "so kelimesinin Genitiv biçimi özeldir: soli!"
+      },
+      "sa|kafa": {
+        "sr": "čaj sa limunom · piletina sa salatom",
+        "cins": "disil",
+        "vurgu": "sa salatom",
+        "tr": "limonlu çay · salatalı tavuk",
+        "kural": "sa + Instrumental: eril -om/-em, dişil -om."
+      },
+      "sa|secer": {
+        "sr": "čaj sa šećerom · sendvič sa sirom",
+        "cins": "eril",
+        "vurgu": "sa šećerom",
+        "tr": "şekerli çay · peynirli sandviç",
+        "kural": "sa + Instrumental eril → -om (sir → sa sirom)."
+      },
+      "sa|mleko": {
+        "sr": "kafa sa mlekom",
+        "cins": "notr",
+        "vurgu": "sa mlekom",
+        "tr": "sütlü kahve",
+        "kural": "sa + Instrumental nötr → -om (mleko → sa mlekom)."
+      },
+      "sa|so": {
+        "sr": "salata sa solju / sa malo soli",
+        "cins": "disil",
+        "vurgu": "sa malo soli",
+        "tr": "tuzlu / az tuzlu salata",
+        "kural": "Pratikte sıkça malo soli kalıbı tercih edilir."
+      },
+      "bez|kafa": {
+        "sr": "ujutro bez kafe · bez vode",
+        "cins": "disil",
+        "vurgu": "bez kafe",
+        "tr": "kahvesiz · susuz",
+        "kural": "bez + dişil Genitiv -e: bez kafe, bez vode."
+      },
+      "bez|secer": {
+        "sr": "kafa bez šećera",
+        "cins": "eril",
+        "vurgu": "bez šećera",
+        "tr": "şekersiz kahve",
+        "kural": "bez + eril Genitiv -a → bez šećera."
+      },
+      "bez|mleko": {
+        "sr": "kafa bez mleka · nešto bez mesa",
+        "cins": "notr",
+        "vurgu": "bez mleka",
+        "tr": "sütsüz kahve · etsiz bir şey",
+        "kural": "bez + nötr Genitiv -a → bez mleka, bez mesa."
+      },
+      "bez|so": {
+        "sr": "supa bez soli",
+        "cins": "disil",
+        "vurgu": "bez soli",
+        "tr": "tuzsuz çorba",
+        "kural": "bez + Genitiv soli → supa bez soli."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Şekersiz ve sütlü kahve, lütfen.",
+        "kelimeler": [
+          "Kafu",
+          "bez",
+          "šećera",
+          "i",
+          "sa",
+          "mlekom,",
+          "molim."
+        ],
+        "alternatifler": [
+          "Kafu sa mlekom, bez šećera, molim."
+        ],
+        "kural": "bez + Genitiv (šećera); sa + Instrumental (mlekom)."
+      },
+      {
+        "tr": "Biraz daha kahve, lütfen. (miktar)",
+        "kelimeler": [
+          "Još",
+          "kafe,",
+          "molim."
+        ],
+        "kural": "'biraz daha (miktar)' → još + Genitiv: još kafe (sayılan olsaydı: još jednu kafu)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "u03-alt-02-sayi-isim-uyumu",
+  "unite": "unite-03",
+  "baslik": "Sayıdan Sonra İsim ve Yaş Uyumu: 1 / 2–4 / 5+ ve 11–14",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 73110,
+  "durationInFrames": 2194,
+  "sahneler": [
+    {
+      "id": "uyum_donusum",
+      "baslik": "1. Üç Sayı Grubu",
+      "altyaziBaslik": "1 (Tekil) · 2–4 (dva/dve + -a/-e) · 5+ (-a/-i)",
+      "ornekSr": "dva brata · dve sestre · pet sestara",
+      "startMs": 220,
+      "endMs": 23120,
+      "startFrame": 7,
+      "endFrame": 694,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "uyum_donusum",
+          "lang": "tr",
+          "text": "Türkçede isim sayıyla değişmez ama Sırpçada üç grup vardır: birle jedan brat, jedna sestra!",
+          "startMs": 220,
+          "endMs": 8960,
+          "startFrame": 7,
+          "endFrame": 269
+        },
+        {
+          "index": 2,
+          "sahneId": "uyum_donusum",
+          "lang": "tr",
+          "text": "İki, üç, dörtle eril dva brata, dişil dve sestre; beş ve yukarısıyla pet brata, pet sestara, pet sati gelir!",
+          "startMs": 9200,
+          "endMs": 22760,
+          "startFrame": 276,
+          "endFrame": 683
+        }
+      ]
+    },
+    {
+      "id": "yas_oniki_tahmin",
+      "baslik": "2. 11–14 Tuzağı",
+      "altyaziBaslik": "11–14 vs 21–24 ve Yaşta imati Kullanımı (Aktif Tahmin)",
+      "ornekSr": "Imam četrnaest godina.",
+      "startMs": 23120,
+      "endMs": 57080,
+      "startFrame": 694,
+      "endFrame": 1712,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "yas_oniki_tahmin",
+          "lang": "tr",
+          "text": "Yaş söylerken biti değil imati kullanılır ve on bir on dört arası beş artı kuralına uyar!",
+          "startMs": 23120,
+          "endMs": 30990,
+          "startFrame": 694,
+          "endFrame": 930
+        },
+        {
+          "index": 4,
+          "sahneId": "yas_oniki_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: On dört yaşındayım hangisi doğru? Imam četrnaest godine mi, yoksa Imam četrnaest godina mı? Düşün!",
+          "startMs": 31210,
+          "endMs": 43300,
+          "startFrame": 936,
+          "endFrame": 1299
+        },
+        {
+          "index": 5,
+          "sahneId": "yas_oniki_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Imam četrnaest godina! Çünkü on dört beş artı grubundadır; yirmi dörtte ise Imam dvadeset četiri godine olur!",
+          "startMs": 44850,
+          "endMs": 56720,
+          "startFrame": 1346,
+          "endFrame": 1702
+        }
+      ]
+    },
+    {
+      "id": "yas_imati_ozet",
+      "baslik": "3. Yaş 21+ & Özet",
+      "altyaziBaslik": "dvadeset jednu godinu ve Genel Özet",
+      "ornekSr": "Imam dvadeset jednu godinu.",
+      "startMs": 57080,
+      "endMs": 73110,
+      "startFrame": 1712,
+      "endFrame": 2194,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "yas_imati_ozet",
+          "lang": "tr",
+          "text": "Yirmi bir yaşında nesne biçimiyle Imam dvadeset jednu godinu denir! Özet: birde yalın tekil, iki dörtte godine ve brata, beş artı ile on bir on dörtte godina ve sati!",
+          "startMs": 57080,
+          "endMs": 72710,
+          "startFrame": 1712,
+          "endFrame": 2181
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "uyum_donusum",
+      "lang": "tr",
+      "text": "Türkçede isim sayıyla değişmez ama Sırpçada üç grup vardır: birle jedan brat, jedna sestra!",
+      "startMs": 220,
+      "endMs": 8960,
+      "startFrame": 7,
+      "endFrame": 269
+    },
+    {
+      "index": 2,
+      "sahneId": "uyum_donusum",
+      "lang": "tr",
+      "text": "İki, üç, dörtle eril dva brata, dişil dve sestre; beş ve yukarısıyla pet brata, pet sestara, pet sati gelir!",
+      "startMs": 9200,
+      "endMs": 22760,
+      "startFrame": 276,
+      "endFrame": 683
+    },
+    {
+      "index": 3,
+      "sahneId": "yas_oniki_tahmin",
+      "lang": "tr",
+      "text": "Yaş söylerken biti değil imati kullanılır ve on bir on dört arası beş artı kuralına uyar!",
+      "startMs": 23120,
+      "endMs": 30990,
+      "startFrame": 694,
+      "endFrame": 930
+    },
+    {
+      "index": 4,
+      "sahneId": "yas_oniki_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: On dört yaşındayım hangisi doğru? Imam četrnaest godine mi, yoksa Imam četrnaest godina mı? Düşün!",
+      "startMs": 31210,
+      "endMs": 43300,
+      "startFrame": 936,
+      "endFrame": 1299
+    },
+    {
+      "index": 5,
+      "sahneId": "yas_oniki_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Imam četrnaest godina! Çünkü on dört beş artı grubundadır; yirmi dörtte ise Imam dvadeset četiri godine olur!",
+      "startMs": 44850,
+      "endMs": 56720,
+      "startFrame": 1346,
+      "endFrame": 1702
+    },
+    {
+      "index": 6,
+      "sahneId": "yas_imati_ozet",
+      "lang": "tr",
+      "text": "Yirmi bir yaşında nesne biçimiyle Imam dvadeset jednu godinu denir! Özet: birde yalın tekil, iki dörtte godine ve brata, beş artı ile on bir on dörtte godina ve sati!",
+      "startMs": 57080,
+      "endMs": 72710,
+      "startFrame": 1712,
+      "endFrame": 2181
+    }
+  ]
+}

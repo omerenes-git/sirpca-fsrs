@@ -1,0 +1,397 @@
+{
+  "surum": 3,
+  "id": "u06-alt-01-biti-imati-kiyas",
+  "unite": "unite-06",
+  "sahneler": [
+    {
+      "id": "biti_imati_tablo",
+      "baslik": "1. İki Temel Fiil",
+      "altyaziBaslik": "sam / nisam vs imam / nemam Tüm Şahıslar",
+      "ornekSr": "Ja sam student i imam stan.",
+      "startMs": 220,
+      "endMs": 23220,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "biti (Olmak) ve imati (Sahip Olmak) — Yan Yana",
+        "etiket": "İkisi de Olumsuzda Kaynaşır",
+        "sutunlar": [
+          "Zamir",
+          "biti (olumlu / olumsuz)",
+          "imati (var / yok)"
+        ],
+        "satirlar": [
+          {
+            "gosterMs": 570,
+            "odakBasMs": 720,
+            "odakBitMs": 7096,
+            "rol": "acc",
+            "hucreler": [
+              "ja · ti · on/a/o",
+              {
+                "metin": "sam/si/je · nisam/nisi/nije",
+                "rol": "acc"
+              },
+              {
+                "metin": "imam/imaš/ima · nemam/nemaš/nema",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "gosterMs": 8100,
+            "odakBasMs": 8100,
+            "odakBitMs": 22860,
+            "rol": "warn",
+            "hucreler": [
+              "mi · vi · oni/e/a",
+              {
+                "metin": "smo/ste/su · nismo/niste/nisu",
+                "rol": "warn"
+              },
+              {
+                "metin": "imamo/imate/imaju · nemamo/nemate/nemaju",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 16956,
+          "rol": "warn",
+          "parcalar": [
+            {
+              "metin": "Kısa sam/si/je klitiktir · ",
+              "rol": "warn"
+            },
+            {
+              "metin": "nisam & nemam başta durabilir",
+              "rol": "ok"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "biti_imati_tahmin",
+      "baslik": "2. Kaynaşık Olumsuz",
+      "altyaziBaslik": "nisam ve nemam Ayrımı (Aktif Tahmin)",
+      "ornekSr": "Nemam brata.",
+      "startMs": 23220,
+      "endMs": 54201,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Ayrı ne Konulmaz!",
+            "rol": "bad",
+            "gosterMs": 23520,
+            "parcalar": [
+              {
+                "metin": "✗ Ja ",
+                "rol": "bad"
+              },
+              {
+                "metin": "imam ne",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ Ja ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ne sam",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ Kaynaşık Tek Kelime: nisam / nemam",
+            "rol": "ok",
+            "gosterMs": 27380,
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Nisam",
+                "rol": "warn"
+              },
+              {
+                "metin": " student. · ✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Nemam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " brata.",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Erkek kardeşim yok' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ja imam ne brata."
+            },
+            {
+              "id": "dogru",
+              "metin": "Nemam brata."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! imati olumsuzda tek kelime nemam olur; canlı eril nesne brat → brata.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! ne + imam kaynaşır → Nemam brata. (asla 'imam ne' değil!).",
+          "kilitDurum": "Cevap: Nemam brata.",
+          "kilitMesaj": "Doğru cevap: Nemam brata. (ve Ja nemam brata.).",
+          "soruBasMs": 31761,
+          "geriSayimBasMs": 42561,
+          "geriSayimBitMs": 44111,
+          "cevapBasMs": 44111
+        }
+      }
+    },
+    {
+      "id": "kiyas_ozet",
+      "baslik": "3. Yaş & Özet",
+      "altyaziBaslik": "Yaşta biti Değil imati Kullanılır ve Kıyas Özeti",
+      "ornekSr": "Nisam iz Srbije, ali imam prijatelja.",
+      "startMs": 54201,
+      "endMs": 66201,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Yaş Söylemede imati (✗ biti DEĞİL)",
+            "rol": "warn",
+            "gosterMs": 54551,
+            "parcalar": [
+              {
+                "metin": "✓ Imam 30 godina.",
+                "rol": "ok"
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ja sam 30 godina",
+                "rol": "bad"
+              }
+            ]
+          },
+          {
+            "baslik": "Özet Ayrım",
+            "rol": "acc",
+            "gosterMs": 59073,
+            "parcalar": [
+              {
+                "metin": "Kimlik/yer = biti (sam/nisam) · Sahiplik/yaş = imati (imam/nemam)",
+                "rol": "acc"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "biti vs imati ÖZETİ",
+        "ozetGosterMs": 62553,
+        "ozetParcalar": [
+          {
+            "metin": "Student sam / Nisam student",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Imam sestru / Nemam brata",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "biti_imati_tablo",
+      "lang": "tr",
+      "text": "Temel tanıtma iki fiile dayanır: biti kimlik ve durum, imati ise sahiplik ve yaş bildirir!",
+      "startMs": 220,
+      "endMs": 7860
+    },
+    {
+      "index": 2,
+      "sahneId": "biti_imati_tablo",
+      "lang": "tr",
+      "text": "Olumluda sam, si, je, smo, ste, su klitiktir; imam, imaš, ima, imamo, imate, imaju ise vurgulu fiildir!",
+      "startMs": 8100,
+      "endMs": 22860
+    },
+    {
+      "index": 3,
+      "sahneId": "biti_imati_tahmin",
+      "lang": "tr",
+      "text": "Normal fiillerde ne ayrıdır, ama hem biti hem imati olumsuzda kaynaşarak tek kelime olur!",
+      "startMs": 23220,
+      "endMs": 31541
+    },
+    {
+      "index": 4,
+      "sahneId": "biti_imati_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Erkek kardeşim yok hangisi doğru? Ja imam ne brata mı, yoksa Nemam brata mı? Düşün!",
+      "startMs": 31761,
+      "endMs": 42561
+    },
+    {
+      "index": 5,
+      "sahneId": "biti_imati_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Nemam brata! Ne ile imam nemam olur; aynı şekilde ne ile sam nisam olur!",
+      "startMs": 44111,
+      "endMs": 53841
+    },
+    {
+      "index": 6,
+      "sahneId": "kiyas_ozet",
+      "lang": "tr",
+      "text": "Sakın Ja sam trideset godina deme; yaşta daima Imam trideset godina! Özetle sam/nisam vs imam/nemam!",
+      "startMs": 54201,
+      "endMs": 65801
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "biti vs imati Çekim & Olumsuz Kıyaslayıcı",
+    "aciklama": "Fiil ve kutup seç; sam/nisam ile imam/nemam biçimlerini yan yana gör.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "biti",
+            "etiket": "biti (olmak)"
+          },
+          {
+            "id": "imati",
+            "etiket": "imati (sahip olmak)"
+          },
+          {
+            "id": "yas",
+            "etiket": "Yaş Bildirme"
+          }
+        ]
+      },
+      {
+        "etiket": "Kutup",
+        "secenekler": [
+          {
+            "id": "olumlu",
+            "etiket": "Olumlu"
+          },
+          {
+            "id": "olumsuz",
+            "etiket": "Olumsuz"
+          },
+          {
+            "id": "soru",
+            "etiket": "Soru (vi)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "biti|olumlu": {
+        "sr": "Student sam. · Oni su studenti.",
+        "vurgu": "sam",
+        "tr": "Öğrenciyim. · Onlar öğrenci.",
+        "kural": "Kısa sam/si/je/smo/ste/su daima 2. konumdadır."
+      },
+      "biti|olumsuz": {
+        "sr": "Nisam student. · Ona nije iz Srbije.",
+        "vurgu": "Nisam",
+        "tr": "Öğrenci değilim. · Sırbistan'dan değil.",
+        "kural": "nisam, nisi, nije vurgulu olduğu için cümle başında durabilir."
+      },
+      "biti|soru": {
+        "sr": "Da li ste novi u zgradi?",
+        "vurgu": "Da li ste",
+        "tr": "Binada yeni misiniz?",
+        "kural": "Da li + kısa biti (ste) 2. konumda."
+      },
+      "imati|olumlu": {
+        "sr": "Imam sestru i brata.",
+        "vurgu": "Imam",
+        "tr": "Kız ve erkek kardeşim var.",
+        "kural": "imati çekimi: imam, imaš, ima, imamo, imate, imaju."
+      },
+      "imati|olumsuz": {
+        "sr": "Nemam brata. · Oni nemaju dete.",
+        "vurgu": "Nemam",
+        "tr": "Erkek kardeşim yok. · Çocukları yok.",
+        "kural": "ne + imati tek kelimedir: nemam, nemaš, nema, nemamo, nemate, nemaju."
+      },
+      "imati|soru": {
+        "sr": "Imate li porodicu? | Da li imate decu?",
+        "vurgu": "Imate li",
+        "tr": "Aileniz var mı? / Çocuklarınız var mı?",
+        "kural": "Da li imate…? veya Fiil + li + …? kullanılır."
+      },
+      "yas|olumlu": {
+        "sr": "Imam dvadeset pet godina.",
+        "vurgu": "Imam",
+        "tr": "25 yaşındayım.",
+        "kural": "Yaş biti ile değil imati fiiliyle söylenir!"
+      },
+      "yas|olumsuz": {
+        "sr": "Moj brat još nema trideset godina.",
+        "vurgu": "nema",
+        "tr": "Kardeşim henüz 30 yaşında değil.",
+        "kural": "Yaş olumsuzunda tek kelime nema kullanılır."
+      },
+      "yas|soru": {
+        "sr": "Koliko imate godina?",
+        "vurgu": "imate",
+        "tr": "Kaç yaşındasınız?",
+        "kural": "Resmî yaş sorusu: Koliko imate godina?"
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Ben öğretmen değilim ama bir arabam var.",
+        "kelimeler": [
+          "Nisam",
+          "nastavnik,",
+          "ali",
+          "imam",
+          "auto."
+        ],
+        "kural": "nisam vurgulu olduğu için başta serbesttir; imati = imam."
+      },
+      {
+        "tr": "Erkek kardeşi yok ve Sırbistan'dan değil. (o — kadın)",
+        "kelimeler": [
+          "Nema",
+          "brata",
+          "i",
+          "nije",
+          "iz",
+          "Srbije."
+        ],
+        "kural": "nema + canlı eril brata; nije + iz Srbije."
+      }
+    ]
+  }
+}

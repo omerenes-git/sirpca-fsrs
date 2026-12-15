@@ -1,0 +1,460 @@
+{
+  "surum": 3,
+  "id": "u05-alt-02-lokativ-ekler",
+  "unite": "unite-05",
+  "sahneler": [
+    {
+      "id": "lokativ_tablo",
+      "baslik": "1. Lokativ Ekleri",
+      "altyaziBaslik": "Eril / Nötr (-u) · Dişil (-i) · sto→stolu · posao→poslu",
+      "ornekSr": "u stanu · u kupatilu · u sobi · na stolu",
+      "startMs": 220,
+      "endMs": 24080,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "Lokativ (Bulunma Hâli — Gde? / Nerede?)",
+        "etiket": "Daima u / na Edatıyla",
+        "sutunlar": [
+          "Cinsiyet",
+          "Kural",
+          "Örnek"
+        ],
+        "satirlar": [
+          {
+            "gosterMs": 570,
+            "odakBasMs": 720,
+            "odakBitMs": 8442,
+            "rol": "acc",
+            "hucreler": [
+              "Eril & Nötr",
+              {
+                "metin": "+ -u (-o/-e → -u)",
+                "rol": "acc"
+              },
+              {
+                "parcalar": [
+                  {
+                    "metin": "u stan",
+                    "rol": "notr"
+                  },
+                  {
+                    "metin": "u",
+                    "rol": "acc"
+                  },
+                  {
+                    "metin": " · u kupatil",
+                    "rol": "notr"
+                  },
+                  {
+                    "metin": "u",
+                    "rol": "acc"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 9075,
+            "odakBasMs": 9075,
+            "odakBitMs": 12870,
+            "rol": "ok",
+            "hucreler": [
+              "Kök değişimi",
+              {
+                "metin": "stol- / posl- + -u",
+                "rol": "ok"
+              },
+              {
+                "parcalar": [
+                  {
+                    "metin": "na stol",
+                    "rol": "notr"
+                  },
+                  {
+                    "metin": "u",
+                    "rol": "ok"
+                  },
+                  {
+                    "metin": " · na posl",
+                    "rol": "notr"
+                  },
+                  {
+                    "metin": "u",
+                    "rol": "ok"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 13110,
+            "odakBasMs": 13110,
+            "odakBitMs": 23720,
+            "rol": "warn",
+            "hucreler": [
+              "Dişil (-a)",
+              {
+                "metin": "-a → -i",
+                "rol": "warn"
+              },
+              {
+                "parcalar": [
+                  {
+                    "metin": "u kuć",
+                    "rol": "notr"
+                  },
+                  {
+                    "metin": "i",
+                    "rol": "warn"
+                  },
+                  {
+                    "metin": " · u sob",
+                    "rol": "notr"
+                  },
+                  {
+                    "metin": "i",
+                    "rol": "warn"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 20006,
+          "rol": "warn",
+          "parcalar": [
+            {
+              "metin": "Dikkat: ",
+              "rol": "warn"
+            },
+            {
+              "metin": "posao → na poslu · sto → na stolu",
+              "rol": "acc"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "apoteka_tahmin",
+      "baslik": "2. k→c Yumuşaması",
+      "altyaziBaslik": "apoteka → u apoteci (Aktif Tahmin)",
+      "ornekSr": "Ona je u apoteci.",
+      "startMs": 24080,
+      "endMs": 56770,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ -ki Yan yana Kalmaz!",
+            "rol": "bad",
+            "gosterMs": 24380,
+            "parcalar": [
+              {
+                "metin": "✗ u apote",
+                "rol": "bad"
+              },
+              {
+                "metin": "ki",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ u ban",
+                "rol": "notr"
+              },
+              {
+                "metin": "ki",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ]
+          },
+          {
+            "baslik": "✓ k → c + -i (Sibilarizacija)",
+            "rol": "ok",
+            "gosterMs": 27620,
+            "parcalar": [
+              {
+                "metin": "✓ u apote",
+                "rol": "ok"
+              },
+              {
+                "metin": "ci",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✓ u ban",
+                "rol": "ok"
+              },
+              {
+                "metin": "ci",
+                "rol": "warn",
+                "altCizgi": true
+              }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'O (kadın) eczanede' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ona je u apoteki."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ona je u apoteci."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Dişil isim -ka ile biterse Lokativ -i önünde k→c yumuşar: apoteka → u apoteci, banka → u banci.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! apoteka Lokativ'de u apoteki olmaz → Ona je u apoteci.",
+          "kilitDurum": "Cevap: Ona je u apoteci.",
+          "kilitMesaj": "Doğru cevap: Ona je u apoteci. (k→c yumuşaması).",
+          "soruBasMs": 31380,
+          "geriSayimBasMs": 41860,
+          "geriSayimBitMs": 43410,
+          "cevapBasMs": 43410
+        }
+      }
+    },
+    {
+      "id": "sifat_lokativ_ozet",
+      "baslik": "3. Sıfatlı & Özet",
+      "altyaziBaslik": "u spavaćoj sobi · u mom stanu · na drugom spratu",
+      "ornekSr": "u spavaćoj sobi · na drugom spratu",
+      "startMs": 56770,
+      "endMs": 72190,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sıfatlı Lokativ Blokları",
+            "rol": "acc",
+            "gosterMs": 57120,
+            "parcalar": [
+              {
+                "metin": "u spavaćoj sobi · u mom stanu · u mojoj kući",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "baslik": "Kat (na + Sıra Sayısı Lokativi)",
+            "rol": "ok",
+            "gosterMs": 63078,
+            "parcalar": [
+              {
+                "metin": "na prvom / drugom / trećem spratu",
+                "rol": "ok"
+              }
+            ]
+          }
+        ],
+        "ozetBaslik": "LOKATİV EKLERİ ÖZETİ",
+        "ozetGosterMs": 67584,
+        "ozetParcalar": [
+          {
+            "metin": "eril/nötr -u",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dişil -i",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "apoteka → u apoteci",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "lokativ_tablo",
+      "lang": "tr",
+      "text": "Bulunma hâli Lokativ daima edatla gelir! Eril ve nötr isimler u alır: u stanu, u parku, u kupatilu, na stolu!",
+      "startMs": 220,
+      "endMs": 12870
+    },
+    {
+      "index": 2,
+      "sahneId": "lokativ_tablo",
+      "lang": "tr",
+      "text": "Dişil isimler i ekine geçer: u kući, u sobi, u kuhinji! İş olan posao ise na poslu olur!",
+      "startMs": 13110,
+      "endMs": 23720
+    },
+    {
+      "index": 3,
+      "sahneId": "apoteka_tahmin",
+      "lang": "tr",
+      "text": "Sonu ka ile biten dişil isimlerde i eki gelmeden önce sessiz harfte yumuşama olur!",
+      "startMs": 24080,
+      "endMs": 31160
+    },
+    {
+      "index": 4,
+      "sahneId": "apoteka_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: O eczanede hangisi doğru? Ona je u apoteki mi, yoksa Ona je u apoteci mi? Düşün!",
+      "startMs": 31380,
+      "endMs": 41860
+    },
+    {
+      "index": 5,
+      "sahneId": "apoteka_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Ona je u apoteci! k harfi i önünde c ye dönüşür: apoteka olur u apoteci, banka olur u banci!",
+      "startMs": 43410,
+      "endMs": 56410
+    },
+    {
+      "index": 6,
+      "sahneId": "sifat_lokativ_ozet",
+      "lang": "tr",
+      "text": "Sıfatla blok kullan: u spavaćoj sobi, u mom stanu, na drugom spratu! Özet: eril ve nötr u, dişil i, apoteka u apoteci!",
+      "startMs": 56770,
+      "endMs": 71790
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Lokativ Ekleri (-u / -i / k→c) Dönüştürücüsü",
+    "aciklama": "Cinsiyeti ve kelimeyi seç; edat sonrası Lokativ çekimini gör ve dinle.",
+    "gruplar": [
+      {
+        "etiket": "Tip",
+        "secenekler": [
+          {
+            "id": "eril",
+            "etiket": "Eril (+ -u)"
+          },
+          {
+            "id": "notr",
+            "etiket": "Nötr (-o → -u)"
+          },
+          {
+            "id": "disil",
+            "etiket": "Dişil (-a → -i)"
+          },
+          {
+            "id": "ka",
+            "etiket": "Dişil -ka (k→c!)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "yalın",
+            "etiket": "Tek İsim"
+          },
+          {
+            "id": "sifat",
+            "etiket": "Sıfatlı Blok"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "eril|yalın": {
+        "sr": "u stanu · na stolu",
+        "cins": "eril",
+        "vurgu": "stolu",
+        "tr": "dairede · masada",
+        "kural": "Eril isim Lokativ'de -u alır; sto → stol- + u = stolu."
+      },
+      "eril|sifat": {
+        "sr": "u mom stanu · na drugom spratu",
+        "cins": "eril",
+        "vurgu": "mom stanu",
+        "tr": "dairemde · ikinci katta",
+        "kural": "Eril iyelik ve sıfat Lokativ'de -om / -em alır."
+      },
+      "notr|yalın": {
+        "sr": "u kupatilu · na selu",
+        "cins": "notr",
+        "vurgu": "kupatilu",
+        "tr": "banyoda · köyde",
+        "kural": "Nötr -o / -e bitişleri Lokativ'de -u olur."
+      },
+      "notr|sifat": {
+        "sr": "u lepom kupatilu",
+        "cins": "notr",
+        "vurgu": "lepom",
+        "tr": "güzel banyoda",
+        "kural": "Nötr isim önünde Lokativ sıfatı -om alır."
+      },
+      "disil|yalın": {
+        "sr": "u kući · u sobi · na polici",
+        "cins": "disil",
+        "vurgu": "sobi",
+        "tr": "evde · odada · rafta",
+        "kural": "Dişil -a isimler Lokativ'de -i olur."
+      },
+      "disil|sifat": {
+        "sr": "u spavaćoj sobi · u mojoj kući",
+        "cins": "disil",
+        "vurgu": "spavaćoj",
+        "tr": "yatak odasında · evimde",
+        "kural": "Dişil Lokativ'de sıfat -oj ekini alır: u dnevnoj sobi."
+      },
+      "ka|yalın": {
+        "sr": "u apoteci · u banci",
+        "cins": "disil",
+        "vurgu": "apoteci",
+        "tr": "eczanede · bankada",
+        "kural": "KRİTİK: k harfi -i önünde c'ye yumuşar (k→c)."
+      },
+      "ka|sifat": {
+        "sr": "u novoj apoteci",
+        "cins": "disil",
+        "vurgu": "apoteci",
+        "tr": "yeni eczanede",
+        "kural": "u novoj apoteci (sıfat -oj, isim k→c + i)."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "O (kadın) eczanede çalışıyor.",
+        "kelimeler": [
+          "Ona",
+          "radi",
+          "u",
+          "apoteci."
+        ],
+        "kural": "apoteka + u + Lokativ (k→c) → u apoteci."
+      },
+      {
+        "tr": "Yatak odasında büyük bir yatak var.",
+        "kelimeler": [
+          "U",
+          "spavaćoj",
+          "sobi",
+          "je",
+          "veliki",
+          "krevet."
+        ],
+        "kural": "Dişil sıfatlı Lokativ: u spavaćoj sobi."
+      }
+    ]
+  }
+}

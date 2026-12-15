@@ -1,0 +1,169 @@
+{
+  "id": "u03-alt-01-sayilar-telefon",
+  "unite": "unite-03",
+  "baslik": "Sayılar: 0–100, 200, 300 ve 1000 ve Telefon Numaraları",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 73300,
+  "durationInFrames": 2199,
+  "sahneler": [
+    {
+      "id": "sayilar_sandvic",
+      "baslik": "1. Sayı Kuruluşu",
+      "altyaziBaslik": "0–10 · 11–19 (-naest) · 20+ · 100/200/300/1000",
+      "ornekSr": "dvadeset jedan · trista · hiljada",
+      "startMs": 220,
+      "endMs": 27820,
+      "startFrame": 7,
+      "endFrame": 835,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "sayilar_sandvic",
+          "lang": "tr",
+          "text": "Sırpçada on bir on dokuz arası temel sayıya naest eklenerek kurulur: jedanaest, dvanaest, trinaest, petnaest!",
+          "startMs": 220,
+          "endMs": 11900,
+          "startFrame": 7,
+          "endFrame": 357
+        },
+        {
+          "index": 2,
+          "sahneId": "sayilar_sandvic",
+          "lang": "tr",
+          "text": "Yirmiden sonra onluk ve birlik arasına i konmaz: dvadeset jedan, trideset pet! Yüz, iki yüz, üç yüz ve bin: sto, dvesta, trista, hiljada!",
+          "startMs": 12140,
+          "endMs": 27460,
+          "startFrame": 364,
+          "endFrame": 824
+        }
+      ]
+    },
+    {
+      "id": "onalti_tahmin",
+      "baslik": "2. Yazım Tuzağı",
+      "altyaziBaslik": "šesnaest / četrdeset / šezdeset Benzeşmesi (Aktif Tahmin)",
+      "ornekSr": "šesnaest · šezdeset · četrdeset",
+      "startMs": 27820,
+      "endMs": 55740,
+      "startFrame": 835,
+      "endFrame": 1672,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "onalti_tahmin",
+          "lang": "tr",
+          "text": "On altı ve altmış sayılarında ünsüz benzeşmesi ve harf düşmesi olur.",
+          "startMs": 27820,
+          "endMs": 34240,
+          "startFrame": 835,
+          "endFrame": 1027
+        },
+        {
+          "index": 4,
+          "sahneId": "onalti_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Sırpçada on altı nasıl doğru yazılır? šestnaest mi, yoksa šesnaest mi? Düşün!",
+          "startMs": 34460,
+          "endMs": 42480,
+          "startFrame": 1034,
+          "endFrame": 1274
+        },
+        {
+          "index": 5,
+          "sahneId": "onalti_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: šesnaest! T harfi düşer! Kırk četrdeset, altmış ise t sesi d ye dönerek šezdeset yazılır!",
+          "startMs": 44030,
+          "endMs": 55380,
+          "startFrame": 1321,
+          "endFrame": 1661
+        }
+      ]
+    },
+    {
+      "id": "onluk_telefon_ozet",
+      "baslik": "3. Telefon & Özet",
+      "altyaziBaslik": "Telefon Numarasında Baştaki Sıfır ve Bir Sayısı",
+      "ornekSr": "Moj broj je nula, šest, jedan.",
+      "startMs": 55740,
+      "endMs": 73300,
+      "startFrame": 1672,
+      "endFrame": 2199,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "onluk_telefon_ozet",
+          "lang": "tr",
+          "text": "Telefon numarası okunurken baştaki sıfır korunur: nula, šest, jedan, dva, tri! Tek başına bir jedan, dişil önünde jedna olur; özetle šesnaest ve dvesta biçimlerini unutma!",
+          "startMs": 55740,
+          "endMs": 72900,
+          "startFrame": 1672,
+          "endFrame": 2187
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "sayilar_sandvic",
+      "lang": "tr",
+      "text": "Sırpçada on bir on dokuz arası temel sayıya naest eklenerek kurulur: jedanaest, dvanaest, trinaest, petnaest!",
+      "startMs": 220,
+      "endMs": 11900,
+      "startFrame": 7,
+      "endFrame": 357
+    },
+    {
+      "index": 2,
+      "sahneId": "sayilar_sandvic",
+      "lang": "tr",
+      "text": "Yirmiden sonra onluk ve birlik arasına i konmaz: dvadeset jedan, trideset pet! Yüz, iki yüz, üç yüz ve bin: sto, dvesta, trista, hiljada!",
+      "startMs": 12140,
+      "endMs": 27460,
+      "startFrame": 364,
+      "endFrame": 824
+    },
+    {
+      "index": 3,
+      "sahneId": "onalti_tahmin",
+      "lang": "tr",
+      "text": "On altı ve altmış sayılarında ünsüz benzeşmesi ve harf düşmesi olur.",
+      "startMs": 27820,
+      "endMs": 34240,
+      "startFrame": 835,
+      "endFrame": 1027
+    },
+    {
+      "index": 4,
+      "sahneId": "onalti_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Sırpçada on altı nasıl doğru yazılır? šestnaest mi, yoksa šesnaest mi? Düşün!",
+      "startMs": 34460,
+      "endMs": 42480,
+      "startFrame": 1034,
+      "endFrame": 1274
+    },
+    {
+      "index": 5,
+      "sahneId": "onalti_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: šesnaest! T harfi düşer! Kırk četrdeset, altmış ise t sesi d ye dönerek šezdeset yazılır!",
+      "startMs": 44030,
+      "endMs": 55380,
+      "startFrame": 1321,
+      "endFrame": 1661
+    },
+    {
+      "index": 6,
+      "sahneId": "onluk_telefon_ozet",
+      "lang": "tr",
+      "text": "Telefon numarası okunurken baştaki sıfır korunur: nula, šest, jedan, dva, tri! Tek başına bir jedan, dişil önünde jedna olur; özetle šesnaest ve dvesta biçimlerini unutma!",
+      "startMs": 55740,
+      "endMs": 72900,
+      "startFrame": 1672,
+      "endFrame": 2187
+    }
+  ]
+}

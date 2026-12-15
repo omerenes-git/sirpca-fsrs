@@ -1,0 +1,169 @@
+{
+  "id": "u05-alt-01-ev-odalar-vrata",
+  "unite": "unite-05",
+  "baslik": "Ev, Odalar ve Eşyalar: kupatilo, vrata Çoğulu ve sto / stol-",
+  "fps": 30,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr",
+  "totalMs": 63470,
+  "durationInFrames": 1905,
+  "sahneler": [
+    {
+      "id": "ev_donusum",
+      "baslik": "1. Odalar & Kökler",
+      "altyaziBaslik": "stan / kuća / kupatilo / sto → stol- / stolica",
+      "ornekSr": "U stanu su sto i dve stolice.",
+      "startMs": 220,
+      "endMs": 23390,
+      "startFrame": 7,
+      "endFrame": 702,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "ev_donusum",
+          "lang": "tr",
+          "text": "Apartman dairesi stan, müstakil ev kuća, oturma odası dnevna soba, banyo ise asla banja değil kupatilo olur!",
+          "startMs": 220,
+          "endMs": 12950,
+          "startFrame": 7,
+          "endFrame": 388
+        },
+        {
+          "index": 2,
+          "sahneId": "ev_donusum",
+          "lang": "tr",
+          "text": "Masa olan sto kelimesi ek aldığında stol köküne döner: jedan sto, dva stola, u sobi je stolica!",
+          "startMs": 13190,
+          "endMs": 23030,
+          "startFrame": 396,
+          "endFrame": 691
+        }
+      ]
+    },
+    {
+      "id": "kupatilo_vrata_tahmin",
+      "baslik": "2. vrata Tuzağı",
+      "altyaziBaslik": "vrata Daima Çoğul Sayılır (Aktif Tahmin)",
+      "ornekSr": "Vrata su velika.",
+      "startMs": 23390,
+      "endMs": 49300,
+      "startFrame": 702,
+      "endFrame": 1479,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "kupatilo_vrata_tahmin",
+          "lang": "tr",
+          "text": "Türkçede tek bir kapıda tekil fiil kullanılır; Sırpçada vrata özel bir isimdir!",
+          "startMs": 23390,
+          "endMs": 29960,
+          "startFrame": 702,
+          "endFrame": 899
+        },
+        {
+          "index": 4,
+          "sahneId": "kupatilo_vrata_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Kapı büyük hangisi doğru? Vrata je velika mı, yoksa Vrata su velika mı? Düşün!",
+          "startMs": 30180,
+          "endMs": 38730,
+          "startFrame": 905,
+          "endFrame": 1162
+        },
+        {
+          "index": 5,
+          "sahneId": "kupatilo_vrata_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Vrata su velika! Vrata tek kapıda bile çoğul sayılır ve su ile velika uyumu alır!",
+          "startMs": 40280,
+          "endMs": 48940,
+          "startFrame": 1208,
+          "endFrame": 1468
+        }
+      ]
+    },
+    {
+      "id": "oda_esya_ozet",
+      "baslik": "3. Eşya Sayısı & Özet",
+      "altyaziBaslik": "U sobi je / su ve Temel Oda Özeti",
+      "ornekSr": "U kuhinji su frižider i sto.",
+      "startMs": 49300,
+      "endMs": 63470,
+      "startFrame": 1479,
+      "endFrame": 1905,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "oda_esya_ozet",
+          "lang": "tr",
+          "text": "Tek eşyada je, iki dört ve çok eşyada su kullanılır: U sobi su dve stolice! Özetle kupatilo, vrata su velika, sto kökünden stol!",
+          "startMs": 49300,
+          "endMs": 63070,
+          "startFrame": 1479,
+          "endFrame": 1892
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "ev_donusum",
+      "lang": "tr",
+      "text": "Apartman dairesi stan, müstakil ev kuća, oturma odası dnevna soba, banyo ise asla banja değil kupatilo olur!",
+      "startMs": 220,
+      "endMs": 12950,
+      "startFrame": 7,
+      "endFrame": 388
+    },
+    {
+      "index": 2,
+      "sahneId": "ev_donusum",
+      "lang": "tr",
+      "text": "Masa olan sto kelimesi ek aldığında stol köküne döner: jedan sto, dva stola, u sobi je stolica!",
+      "startMs": 13190,
+      "endMs": 23030,
+      "startFrame": 396,
+      "endFrame": 691
+    },
+    {
+      "index": 3,
+      "sahneId": "kupatilo_vrata_tahmin",
+      "lang": "tr",
+      "text": "Türkçede tek bir kapıda tekil fiil kullanılır; Sırpçada vrata özel bir isimdir!",
+      "startMs": 23390,
+      "endMs": 29960,
+      "startFrame": 702,
+      "endFrame": 899
+    },
+    {
+      "index": 4,
+      "sahneId": "kupatilo_vrata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Kapı büyük hangisi doğru? Vrata je velika mı, yoksa Vrata su velika mı? Düşün!",
+      "startMs": 30180,
+      "endMs": 38730,
+      "startFrame": 905,
+      "endFrame": 1162
+    },
+    {
+      "index": 5,
+      "sahneId": "kupatilo_vrata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Vrata su velika! Vrata tek kapıda bile çoğul sayılır ve su ile velika uyumu alır!",
+      "startMs": 40280,
+      "endMs": 48940,
+      "startFrame": 1208,
+      "endFrame": 1468
+    },
+    {
+      "index": 6,
+      "sahneId": "oda_esya_ozet",
+      "lang": "tr",
+      "text": "Tek eşyada je, iki dört ve çok eşyada su kullanılır: U sobi su dve stolice! Özetle kupatilo, vrata su velika, sto kökünden stol!",
+      "startMs": 49300,
+      "endMs": 63070,
+      "startFrame": 1479,
+      "endFrame": 1892
+    }
+  ]
+}
