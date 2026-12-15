@@ -1,0 +1,189 @@
+{
+  "id": "u00-alt-01-alfabe-digraflar",
+  "unite": "unite-00",
+  "baslik": "Sırpça Latin Alfabesi: 30 Harf, Tek Ses ve 3 Digraf (dž, lj, nj)",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 88672,
+  "durationInFrames": 2661,
+  "sahneler": [
+    {
+      "id": "ses_tablo",
+      "baslik": "1. 30 Harf",
+      "altyaziBaslik": "27 Tek Karakter + 3 Digraf = 30 Harf, Tek Ses",
+      "ornekSr": "Ovo je nova reč.",
+      "startMs": 220,
+      "endMs": 36500,
+      "startFrame": 7,
+      "endFrame": 1095,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "ses_tablo",
+          "lang": "tr",
+          "text": "Belgrad Ekavski Latin alfabesinde tam otuz harf vardır; her harf her konumda yalnızca tek bir ses verir.",
+          "startMs": 220,
+          "endMs": 18027,
+          "startFrame": 7,
+          "endFrame": 541
+        },
+        {
+          "index": 2,
+          "sahneId": "ses_tablo",
+          "lang": "tr",
+          "text": "Özel işaretli beş harf ses değiştirir: kalın č, ince ć, ş için š, jandarma j sesi için ž ve yumuşak c için đ: reč, kuća, škola, žena!",
+          "startMs": 18267,
+          "endMs": 36140,
+          "startFrame": 548,
+          "endFrame": 1084
+        }
+      ]
+    },
+    {
+      "id": "digraf_sandvic",
+      "baslik": "2. 3 Digraf",
+      "altyaziBaslik": "İki Harf Birleşir, Tek Harf Olur: lj, nj, dž",
+      "ornekSr": "ljubav · konj · džak",
+      "startMs": 36500,
+      "endMs": 60068,
+      "startFrame": 1095,
+      "endFrame": 1802,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "digraf_sandvic",
+          "lang": "tr",
+          "text": "İki harf yan yana geldiğinde tek bir ses birimi olan üç digraf oluşur: l ile j birleşince lj, n ile j birleşince nj, d ile ž birleşince dž!",
+          "startMs": 36500,
+          "endMs": 50739,
+          "startFrame": 1095,
+          "endFrame": 1522
+        },
+        {
+          "index": 4,
+          "sahneId": "digraf_sandvic",
+          "lang": "tr",
+          "text": "Bunları ayrı iki harf değil tek harf say: ljubav, konj, kuhinja ve džak!",
+          "startMs": 50979,
+          "endMs": 59708,
+          "startFrame": 1529,
+          "endFrame": 1791
+        }
+      ]
+    },
+    {
+      "id": "digraf_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Sırpça Digraf Seçimi (Aktif Tahmin)",
+      "ornekSr": "Ovo je kratka vežba.",
+      "startMs": 60068,
+      "endMs": 88672,
+      "startFrame": 1802,
+      "endFrame": 2661,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "digraf_tahmin",
+          "lang": "tr",
+          "text": "Şimdi test edelim: konj kelimesinin sonundaki yumuşak n y sesi tek bir Sırpça harftir.",
+          "startMs": 60068,
+          "endMs": 67663,
+          "startFrame": 1802,
+          "endFrame": 2030
+        },
+        {
+          "index": 6,
+          "sahneId": "digraf_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: konj kelimesinin son Sırpça harfi hangisidir? Yalnız j mi, yoksa nj digrafı mı? Düşün!",
+          "startMs": 67883,
+          "endMs": 77286,
+          "startFrame": 2036,
+          "endFrame": 2319
+        },
+        {
+          "index": 7,
+          "sahneId": "digraf_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: nj! lj, nj ve dž iki karakterle yazılsa da sözlükte ve dilde tek harftir.",
+          "startMs": 78836,
+          "endMs": 88272,
+          "startFrame": 2365,
+          "endFrame": 2648
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "ses_tablo",
+      "lang": "tr",
+      "text": "Belgrad Ekavski Latin alfabesinde tam otuz harf vardır; her harf her konumda yalnızca tek bir ses verir.",
+      "startMs": 220,
+      "endMs": 18027,
+      "startFrame": 7,
+      "endFrame": 541
+    },
+    {
+      "index": 2,
+      "sahneId": "ses_tablo",
+      "lang": "tr",
+      "text": "Özel işaretli beş harf ses değiştirir: kalın č, ince ć, ş için š, jandarma j sesi için ž ve yumuşak c için đ: reč, kuća, škola, žena!",
+      "startMs": 18267,
+      "endMs": 36140,
+      "startFrame": 548,
+      "endFrame": 1084
+    },
+    {
+      "index": 3,
+      "sahneId": "digraf_sandvic",
+      "lang": "tr",
+      "text": "İki harf yan yana geldiğinde tek bir ses birimi olan üç digraf oluşur: l ile j birleşince lj, n ile j birleşince nj, d ile ž birleşince dž!",
+      "startMs": 36500,
+      "endMs": 50739,
+      "startFrame": 1095,
+      "endFrame": 1522
+    },
+    {
+      "index": 4,
+      "sahneId": "digraf_sandvic",
+      "lang": "tr",
+      "text": "Bunları ayrı iki harf değil tek harf say: ljubav, konj, kuhinja ve džak!",
+      "startMs": 50979,
+      "endMs": 59708,
+      "startFrame": 1529,
+      "endFrame": 1791
+    },
+    {
+      "index": 5,
+      "sahneId": "digraf_tahmin",
+      "lang": "tr",
+      "text": "Şimdi test edelim: konj kelimesinin sonundaki yumuşak n y sesi tek bir Sırpça harftir.",
+      "startMs": 60068,
+      "endMs": 67663,
+      "startFrame": 1802,
+      "endFrame": 2030
+    },
+    {
+      "index": 6,
+      "sahneId": "digraf_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: konj kelimesinin son Sırpça harfi hangisidir? Yalnız j mi, yoksa nj digrafı mı? Düşün!",
+      "startMs": 67883,
+      "endMs": 77286,
+      "startFrame": 2036,
+      "endFrame": 2319
+    },
+    {
+      "index": 7,
+      "sahneId": "digraf_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: nj! lj, nj ve dž iki karakterle yazılsa da sözlükte ve dilde tek harftir.",
+      "startMs": 78836,
+      "endMs": 88272,
+      "startFrame": 2365,
+      "endFrame": 2648
+    }
+  ]
+}

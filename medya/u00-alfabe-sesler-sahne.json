@@ -1,0 +1,289 @@
+{
+  "surum": 3,
+  "id": "u00-alfabe-sesler",
+  "unite": "unite-00",
+  "sahneler": [
+    {
+      "id": "alfabe_tablo",
+      "baslik": "1. 30 Harf",
+      "altyaziBaslik": "Sırpça Latin Alfabesi: 30 Harf ve Tek Ses Kuralı",
+      "ornekSr": "Ovo je nova reč.",
+      "startMs": 220,
+      "endMs": 23323,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "Belgrad Ekavski Latin Alfabesi: 30 Harf · Tek Ses",
+        "etiket": "Nasıl Yazılırsa Öyle Okunur",
+        "sutunlar": ["Harf", "Ses", "Örnek"],
+        "satirlar": [
+          {
+            "gosterMs": 600,
+            "odakBasMs": 8483,
+            "odakBitMs": 14500,
+            "rol": "warn",
+            "hucreler": [
+              { "metin": "j / c / ž", "rol": "warn" },
+              "y · ts · j (jandarma)",
+              {
+                "parcalar": [
+                  { "metin": "ja", "rol": "warn" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "ulica", "rol": "acc" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "žena", "rol": "ok" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 14500,
+            "odakBasMs": 14500,
+            "odakBitMs": 22963,
+            "rol": "acc",
+            "hucreler": [
+              { "metin": "č / ć · š · đ", "rol": "acc" },
+              "sert ç · ince ç · ş · ince c",
+              {
+                "parcalar": [
+                  { "metin": "reč", "rol": "acc" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "kuća", "rol": "ok" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "škola", "rol": "warn" }
+                ]
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 18000,
+          "rol": "ok",
+          "parcalar": [
+            { "metin": "30 Harf = ", "rol": "ok" },
+            { "metin": "27 tek harf", "rol": "acc" },
+            { "metin": " + ", "rol": "notr" },
+            { "metin": "3 digraf (dž, lj, nj)", "rol": "warn" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "digraf_sandvic",
+      "baslik": "2. Digraflar",
+      "altyaziBaslik": "İki Karakter Tek Harf: lj, nj, dž ve č / ć / đ",
+      "ornekSr": "ljubav · konj · džep",
+      "startMs": 23323,
+      "endMs": 51304,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "İki Harf Birleşir = Tek Sırpça Harf (Digraf)",
+        "etiket": "lj · nj · dž",
+        "parcalar": [
+          { "metin": "l + j", "alt": "yumuşak ly", "rol": "acc", "gosterMs": 24500 },
+          { "metin": "n + j", "alt": "yumuşak ny", "rol": "warn", "gosterMs": 28500 },
+          { "metin": "d + ž", "alt": "sert c", "rol": "ok", "gosterMs": 32500 }
+        ],
+        "sonuc": { "metin": "lj · nj · dž", "alt": "3 Tek Harf", "gosterMs": 36307 },
+        "ornekler": [
+          { "on": "lj → ", "vurgulu": "ljubav", "gosterMs": 37200 },
+          { "on": "nj → ", "vurgulu": "konj", "gosterMs": 39200 },
+          { "on": "dž → ", "vurgulu": "džep", "gosterMs": 41200 }
+        ],
+        "istisna": {
+          "kural": "č / ć / đ ayrımı: ",
+          "aciklama": "Türkçe ç yerine iki ayrı harf, dj yerine đ: ",
+          "ornekler": "reč · kuća · doviđenja",
+          "gosterMs": 44500
+        }
+      }
+    },
+    {
+      "id": "harf_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Ünsüzler Arası r Tuzağı (Aktif Tahmin)",
+      "ornekSr": "Učim srpski.",
+      "startMs": 51304,
+      "endMs": 81913,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Ünsüz Arasında r (Hece Kurar)",
+            "rol": "ok",
+            "gosterMs": 52000,
+            "parcalar": [
+              { "metin": "s", "rol": "notr" },
+              { "metin": "r", "rol": "ok", "altCizgi": true },
+              { "metin": "pski · t", "rol": "notr" },
+              { "metin": "r", "rol": "ok", "altCizgi": true },
+              { "metin": "g · v", "rol": "notr" },
+              { "metin": "r", "rol": "ok", "altCizgi": true },
+              { "metin": "t", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Türkçe Yazım Tuzağı (YASAK!)",
+            "rol": "bad",
+            "gosterMs": 55200,
+            "parcalar": [
+              { "metin": "✗ ", "rol": "bad" },
+              { "metin": "sırpski · tırg · vırt", "rol": "bad", "altCizgi": true }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Sırpça öğreniyorum' yazımı hangisi?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Učim sırpski." },
+            { "id": "dogru", "metin": "Učim srpski." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! srpski, trg, vrt, crn kelimelerinde r tek başına hece kurar; araya ı konmaz.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Sırpçada ı harfi yoktur; doğrusu: Učim srpski.",
+          "kilitDurum": "Cevap: Učim srpski.",
+          "kilitMesaj": "Doğru cevap: Učim srpski. (r hece merkezidir, araya ı yazılmaz).",
+          "soruBasMs": 59677,
+          "geriSayimBasMs": 70524,
+          "geriSayimBitMs": 72074,
+          "cevapBasMs": 72074
+        }
+      }
+    },
+    {
+      "id": "vurgu_kopru",
+      "baslik": "4. Vurgu & Ritim",
+      "altyaziBaslik": "Vurgu İlk Hecede ve Noktalama İle Ritim",
+      "ornekSr": "Dobro sam.",
+      "startMs": 81913,
+      "endMs": 100376,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "A1 Vurgu & Ritim: Son Heceyi Uzatma",
+        "etiket": "İlk Hece Vurgulu",
+        "trParca": "Son hece vurgusuz →",
+        "trFiil": "İlk hece güçlü",
+        "slotlar": [
+          { "metin": "HVA-la", "alt": "teşekkürler", "rol": "warn", "gosterMs": 85000, "odakBitMs": 88500 },
+          { "metin": "DO-bro", "alt": "iyi", "rol": "acc", "gosterMs": 88500, "odakBitMs": 92000 },
+          { "metin": "Dobro sam.", "alt": "Bildirme (.)", "rol": "ok", "gosterMs": 93200, "odakBitMs": 96500 },
+          { "metin": "Kako si?", "alt": "Soru (?)", "rol": "acc", "gosterMs": 96500, "odakBitMs": 100016 }
+        ],
+        "parantezBaslik": "Vurgu başa · Soru yükselir (?)",
+        "parantezBasMs": 92611,
+        "parantezBitMs": 99500
+      }
+    },
+    {
+      "id": "yardim_ozet",
+      "baslik": "5. Yardım Kalıpları",
+      "altyaziBaslik": "İletişimi Sürdürme: Anlamadığımda Ne Derim?",
+      "ornekSr": "Možete li da ponovite?",
+      "startMs": 100376,
+      "endMs": 121035,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Anlamama & Yavaşlatma",
+            "rol": "acc",
+            "gosterMs": 100800,
+            "parcalar": [
+              { "metin": "Ne razumem.", "rol": "acc" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "Polako, molim.", "rol": "warn" }
+            ]
+          },
+          {
+            "baslik": "Kibar Tekrar & Anlam Sorma",
+            "rol": "ok",
+            "gosterMs": 105200,
+            "parcalar": [
+              { "metin": "Možete ", "rol": "notr" },
+              { "metin": "li", "rol": "warn" },
+              { "metin": " da ponovite? · ", "rol": "notr" },
+              { "metin": "Kako se piše?", "rol": "ok" }
+            ]
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 0 ALTIN ÖZET",
+        "ozetGosterMs": 109590,
+        "ozetParcalar": [
+          { "metin": "30 harf tek ses", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "srpski / trg (ı yok)", "rol": "ok" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "HVA-la (ilk hece)", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "Možete li da ponovite?", "rol": "acc" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "alfabe_tablo", "lang": "tr", "text": "Sırpça Latin alfabesinde otuz harf vardır ve her harf her yerde aynı sesi verir: nasıl yazılırsa öyle okunur!", "startMs": 220, "endMs": 8243 },
+    { "index": 2, "sahneId": "alfabe_tablo", "lang": "tr", "text": "Türkçe j, c ve ç alışkanlığına dikkat: j her zaman y okunur, c harfi ts sesidir, ž ise j sesi verir: ja, ulica, žena!", "startMs": 8483, "endMs": 22963 },
+    { "index": 3, "sahneId": "digraf_sandvic", "lang": "tr", "text": "İki karakterle yazılan ama tek harf sayılan üç digraf vardır: yumuşak l y için lj, yumuşak n y için nj ve sert c için dž!", "startMs": 23323, "endMs": 36067 },
+    { "index": 4, "sahneId": "digraf_sandvic", "lang": "tr", "text": "Örnekler: ljubav, konj ve džep! Ayrıca kalın č ile ince ć, yumuşak đ ile dž birbirinden daima ayrı yazılır: kuća, doviđenja!", "startMs": 36307, "endMs": 50944 },
+    { "index": 5, "sahneId": "harf_tahmin", "lang": "tr", "text": "Sırpçada r harfi ünsüzler arasında tek başına hece kurar; yazıda araya asla Türkçe ı harfi girmez.", "startMs": 51304, "endMs": 59457 },
+    { "index": 6, "sahneId": "harf_tahmin", "lang": "tr", "text": "Tahmin et: 'Sırpça öğreniyorum' cümlesinde doğru yazım hangisi? Učim sırpski mi, yoksa Učim srpski mi? Düşün!", "startMs": 59677, "endMs": 70524 },
+    { "index": 7, "sahneId": "harf_tahmin", "lang": "tr", "text": "Doğru cevap: Učim srpski! trg, vrt ve crn kelimelerinde de r hece merkezidir, araya ı konmaz.", "startMs": 72074, "endMs": 81553 },
+    { "index": 8, "sahneId": "vurgu_kopru", "lang": "tr", "text": "A1 düzeyinde altın vurgu kuralı şudur: vurgu son heceye düşmez, ilk heceyi net söyle: Hvala, Dobro, Razumem!", "startMs": 81913, "endMs": 92371 },
+    { "index": 9, "sahneId": "vurgu_kopru", "lang": "tr", "text": "Bildirme cümlesi nokta ile düz biter, soru cümlesi yükselir: Dobro sam, Kako si!", "startMs": 92611, "endMs": 100016 },
+    { "index": 10, "sahneId": "yardim_ozet", "lang": "tr", "text": "Anlamadığında hemen Ne razumem veya Polako, molim de; kibar tekrar için Možete li da ponovite diye sor!", "startMs": 100376, "endMs": 109350 },
+    { "index": 11, "sahneId": "yardim_ozet", "lang": "tr", "text": "Özet: otuz harfi tek sesle oku, srpski gibi kelimelerde araya ı koyma, vurguyu sona atma ve yardım kalıplarını ilk günden kullan!", "startMs": 109590, "endMs": 120635 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sırpça Harf & Yazım Tuzakları Denetleyicisi",
+    "aciklama": "Kritik harf ailesini ve durumu seç; Sırpça doğru yazımı ve telaffuzu dinleyerek gör.",
+    "gruplar": [
+      {
+        "etiket": "Harf Grubu",
+        "secenekler": [
+          { "id": "j_z", "etiket": "j vs ž" },
+          { "id": "c_cc", "etiket": "c / č / ć" },
+          { "id": "d_dz", "etiket": "đ vs dž" },
+          { "id": "r_hece", "etiket": "Ünsüz r" }
+        ]
+      },
+      {
+        "etiket": "Görünüm",
+        "secenekler": [
+          { "id": "ornek", "etiket": "Doğru Örnek" },
+          { "id": "tuzak", "etiket": "Türkçe Tuzağı" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "j_z|ornek": { "sr": "ja · jutro · žena", "vurgu": "žena", "tr": "ben · sabah · kadın", "kural": "j = y okunur (ja = ya), ž = jandarma j sesi (žena)." },
+      "j_z|tuzak": { "sr": "život (✗ jivot değil)", "vurgu": "život", "tr": "yaşam / hayat", "kural": "Türkçedeki j sesi Sırpçada ž ile yazılır; j harfi y okunur." },
+      "c_cc|ornek": { "sr": "ulica · reč · kuća", "vurgu": "kuća", "tr": "sokak · kelime · ev", "kural": "c = ts, č = sert ç, ć = ince ç; Türkçe ç yoktur." },
+      "c_cc|tuzak": { "sr": "tačno (✗ tacno değil)", "vurgu": "tačno", "tr": "doğru", "kural": "İşaretli č ve ć asla sade c'ye veya Türkçe ç'ye indirilmez." },
+      "d_dz|ornek": { "sr": "doviđenja · džep", "vurgu": "doviđenja", "tr": "hoşça kalın · cep", "kural": "đ = ince/yumuşak c, dž = digraf sert c." },
+      "d_dz|tuzak": { "sr": "doviđenja (✗ dovidjenja)", "vurgu": "doviđenja", "tr": "hoşça kalın", "kural": "Standart Ekavski yazıda dj yerine daima đ kullanılır." },
+      "r_hece|ornek": { "sr": "srpski · trg · vrt", "vurgu": "srpski", "tr": "Sırpça · meydan · bahçe", "kural": "r ünsüzler arasında hece merkezidir; araya ünlü yazılmaz." },
+      "r_hece|tuzak": { "sr": "srpski (✗ sırpski değil)", "vurgu": "srpski", "tr": "Sırpça", "kural": "Sırpçada ı harfi yoktur; araya asla Türkçe ı eklenmez." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sırpça öğreniyorum.",
+        "kelimeler": ["Učim", "srpski."],
+        "alternatifler": ["Ja učim srpski."],
+        "kural": "srpski içinde r hece kurar (ı yok), dil adı küçük harfle yazılır."
+      },
+      {
+        "tr": "Affedersiniz, tekrar eder misiniz?",
+        "kelimeler": ["Izvinite,", "možete", "li", "da", "ponovite?"],
+        "kural": "Kibar soruda klitik li çekimli možete fiilinden hemen sonra gelir."
+      },
+      {
+        "tr": "Anlamıyorum, yavaş lütfen.",
+        "kelimeler": ["Ne", "razumem,", "polako,", "molim."],
+        "kural": "Normal fiilde olumsuzluk ne ayrı yazılır: Ne razumem."
+      }
+    ]
+  }
+}

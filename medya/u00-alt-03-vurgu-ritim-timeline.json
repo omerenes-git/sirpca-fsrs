@@ -1,0 +1,169 @@
+{
+  "id": "u00-alt-03-vurgu-ritim",
+  "unite": "unite-00",
+  "baslik": "Vurgu (Akcenat) ve Soru–Bildirme Ritmi",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 55153,
+  "durationInFrames": 1655,
+  "sahneler": [
+    {
+      "id": "vurgu_tablo",
+      "baslik": "1. İlk Hece Vurgusu",
+      "altyaziBaslik": "A1 Altın Kural: Vurgu Son Heceye Düşmez",
+      "ornekSr": "Hvala · Dobro · Razumem",
+      "startMs": 220,
+      "endMs": 18956,
+      "startFrame": 7,
+      "endFrame": 569,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "vurgu_tablo",
+          "lang": "tr",
+          "text": "Türkçede vurgu çoğu zaman son hecededir ama Sırpçada vurgu son heceye düşmez ve son hece uzatılmaz!",
+          "startMs": 220,
+          "endMs": 7889,
+          "startFrame": 7,
+          "endFrame": 237
+        },
+        {
+          "index": 2,
+          "sahneId": "vurgu_tablo",
+          "lang": "tr",
+          "text": "Dinle: HVA-la, DO-bro, RA-zu-mem. İlk heceyi belirgin söyleyip sonunu temiz kapat.",
+          "startMs": 8129,
+          "endMs": 18596,
+          "startFrame": 244,
+          "endFrame": 558
+        }
+      ]
+    },
+    {
+      "id": "vurgu_tahmin",
+      "baslik": "2. Vurgu Tuzağı",
+      "altyaziBaslik": "Doğru Sırpça Vurgu Yerini Seç (Aktif Tahmin)",
+      "ornekSr": "Kako si?",
+      "startMs": 18956,
+      "endMs": 43364,
+      "startFrame": 569,
+      "endFrame": 1301,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "vurgu_tahmin",
+          "lang": "tr",
+          "text": "Günlük hayatta en çok kullandığımız teşekkür sözü Hvala üzerinde deneyelim.",
+          "startMs": 18956,
+          "endMs": 23912,
+          "startFrame": 569,
+          "endFrame": 717
+        },
+        {
+          "index": 4,
+          "sahneId": "vurgu_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Sırpçada doğal vurgu hangisidir? HVA-la mı, yoksa hva-LA diye sonu uzatmak mı? Düşün!",
+          "startMs": 24132,
+          "endMs": 33784,
+          "startFrame": 724,
+          "endFrame": 1014
+        },
+        {
+          "index": 5,
+          "sahneId": "vurgu_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: HVA-la! Vurguyu başa al, son heceyi uzatma; böylece konuşman hemen doğallaşır.",
+          "startMs": 35334,
+          "endMs": 43004,
+          "startFrame": 1060,
+          "endFrame": 1290
+        }
+      ]
+    },
+    {
+      "id": "ritim_ozet",
+      "baslik": "3. Soru & Bildirme",
+      "altyaziBaslik": "Nokta (Bildirme) · Soru İşareti (Yükselme) · Ünlem",
+      "ornekSr": "Dobro sam.",
+      "startMs": 43364,
+      "endMs": 55153,
+      "startFrame": 1301,
+      "endFrame": 1655,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "ritim_ozet",
+          "lang": "tr",
+          "text": "Noktalama ritmi belirler: Dobro sam düz ve sakin biter, Kako si soru ezgisiyle yükselir, Hvala ise canlı bir teşekkürdür!",
+          "startMs": 43364,
+          "endMs": 54753,
+          "startFrame": 1301,
+          "endFrame": 1643
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "vurgu_tablo",
+      "lang": "tr",
+      "text": "Türkçede vurgu çoğu zaman son hecededir ama Sırpçada vurgu son heceye düşmez ve son hece uzatılmaz!",
+      "startMs": 220,
+      "endMs": 7889,
+      "startFrame": 7,
+      "endFrame": 237
+    },
+    {
+      "index": 2,
+      "sahneId": "vurgu_tablo",
+      "lang": "tr",
+      "text": "Dinle: HVA-la, DO-bro, RA-zu-mem. İlk heceyi belirgin söyleyip sonunu temiz kapat.",
+      "startMs": 8129,
+      "endMs": 18596,
+      "startFrame": 244,
+      "endFrame": 558
+    },
+    {
+      "index": 3,
+      "sahneId": "vurgu_tahmin",
+      "lang": "tr",
+      "text": "Günlük hayatta en çok kullandığımız teşekkür sözü Hvala üzerinde deneyelim.",
+      "startMs": 18956,
+      "endMs": 23912,
+      "startFrame": 569,
+      "endFrame": 717
+    },
+    {
+      "index": 4,
+      "sahneId": "vurgu_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Sırpçada doğal vurgu hangisidir? HVA-la mı, yoksa hva-LA diye sonu uzatmak mı? Düşün!",
+      "startMs": 24132,
+      "endMs": 33784,
+      "startFrame": 724,
+      "endFrame": 1014
+    },
+    {
+      "index": 5,
+      "sahneId": "vurgu_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: HVA-la! Vurguyu başa al, son heceyi uzatma; böylece konuşman hemen doğallaşır.",
+      "startMs": 35334,
+      "endMs": 43004,
+      "startFrame": 1060,
+      "endFrame": 1290
+    },
+    {
+      "index": 6,
+      "sahneId": "ritim_ozet",
+      "lang": "tr",
+      "text": "Noktalama ritmi belirler: Dobro sam düz ve sakin biter, Kako si soru ezgisiyle yükselir, Hvala ise canlı bir teşekkürdür!",
+      "startMs": 43364,
+      "endMs": 54753,
+      "startFrame": 1301,
+      "endFrame": 1643
+    }
+  ]
+}

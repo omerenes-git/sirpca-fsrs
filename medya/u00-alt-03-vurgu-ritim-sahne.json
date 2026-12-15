@@ -1,0 +1,205 @@
+{
+  "surum": 3,
+  "id": "u00-alt-03-vurgu-ritim",
+  "unite": "unite-00",
+  "sahneler": [
+    {
+      "id": "vurgu_tablo",
+      "baslik": "1. İlk Hece Vurgusu",
+      "altyaziBaslik": "A1 Altın Kural: Vurgu Son Heceye Düşmez",
+      "ornekSr": "Hvala · Dobro · Razumem",
+      "startMs": 220,
+      "endMs": 18956,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "A1 Vurgu Kuralı: Son Heceyi Uzatma!",
+        "etiket": "İlk Hece Güçlü",
+        "sutunlar": ["Kelime", "Vurgu", "Anlam"],
+        "satirlar": [
+          {
+            "gosterMs": 800,
+            "odakBasMs": 8129,
+            "odakBitMs": 11500,
+            "rol": "warn",
+            "hucreler": [
+              { "metin": "Hvala", "rol": "warn" },
+              "HVA-la (ilk hece)",
+              "teşekkürler"
+            ]
+          },
+          {
+            "gosterMs": 11500,
+            "odakBasMs": 11500,
+            "odakBitMs": 15000,
+            "rol": "acc",
+            "hucreler": [
+              { "metin": "Dobro", "rol": "acc" },
+              "DO-bro (ilk hece)",
+              "iyi"
+            ]
+          },
+          {
+            "gosterMs": 15000,
+            "odakBasMs": 15000,
+            "odakBitMs": 18596,
+            "rol": "ok",
+            "hucreler": [
+              { "metin": "Razumem", "rol": "ok" },
+              "RA-zu-mem (ilk hece)",
+              "anlıyorum"
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 15500,
+          "rol": "ok",
+          "parcalar": [
+            { "metin": "Pratik Kural: ", "rol": "ok" },
+            { "metin": "Son hece vurgusuz kalır, temiz kapanır.", "rol": "notr" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "vurgu_tahmin",
+      "baslik": "2. Vurgu Tuzağı",
+      "altyaziBaslik": "Doğru Sırpça Vurgu Yerini Seç (Aktif Tahmin)",
+      "ornekSr": "Kako si?",
+      "startMs": 18956,
+      "endMs": 43364,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Türkçe Alışkanlık (Son Hece)",
+            "rol": "bad",
+            "gosterMs": 19300,
+            "parcalar": [
+              { "metin": "✗ hva-", "rol": "notr" },
+              { "metin": "LA", "rol": "bad", "altCizgi": true },
+              { "metin": " (son hece uzatılırsa yapay olur)", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Doğal Sırpça Vurgu (İlk Hece)",
+            "rol": "ok",
+            "gosterMs": 21500,
+            "parcalar": [
+              { "metin": "✓ ", "rol": "ok" },
+              { "metin": "HVA", "rol": "ok", "altCizgi": true },
+              { "metin": "-la", "rol": "notr" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: Sırpçada doğal vurgu hangisi?",
+          "secenekler": [
+            { "id": "dogru", "metin": "HVA-la (ilk hece vurgulu)" },
+            { "id": "yanlis", "metin": "hva-LA (son hece uzun)" }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! İlk heceyi güçlü söyleyip son heceyi kısa kapat: HVA-la.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Türkçe gibi son heceyi uzatma; doğrusu HVA-la.",
+          "kilitDurum": "Cevap: HVA-la",
+          "kilitMesaj": "Doğru cevap: HVA-la (A1'de vurgu son heceye düşmez).",
+          "soruBasMs": 24132,
+          "geriSayimBasMs": 33784,
+          "geriSayimBitMs": 35334,
+          "cevapBasMs": 35334
+        }
+      }
+    },
+    {
+      "id": "ritim_ozet",
+      "baslik": "3. Soru & Bildirme",
+      "altyaziBaslik": "Nokta (Bildirme) · Soru İşareti (Yükselme) · Ünlem",
+      "ornekSr": "Dobro sam.",
+      "startMs": 43364,
+      "endMs": 55153,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Bildirme (.) & Ünlem (!)",
+            "rol": "ok",
+            "gosterMs": 43800,
+            "parcalar": [
+              { "metin": "Dobro sam.", "rol": "ok" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "Hvala!", "rol": "warn" }
+            ]
+          },
+          {
+            "baslik": "Soru Ezgisi (?)",
+            "rol": "acc",
+            "gosterMs": 48000,
+            "parcalar": [
+              { "metin": "Kako si?", "rol": "acc" },
+              { "metin": " (sona doğru yükselir)", "rol": "notr" }
+            ]
+          }
+        ],
+        "ozetBaslik": "RİTİM ÖZETİ",
+        "ozetGosterMs": 50500,
+        "ozetParcalar": [
+          { "metin": "HVA-la · DO-bro · RA-zu-mem", "rol": "warn" },
+          { "metin": " — ", "rol": "notr" },
+          { "metin": "son heceyi uzatma!", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "vurgu_tablo", "lang": "tr", "text": "Türkçede vurgu çoğu zaman son hecededir ama Sırpçada vurgu son heceye düşmez ve son hece uzatılmaz!", "startMs": 220, "endMs": 7889 },
+    { "index": 2, "sahneId": "vurgu_tablo", "lang": "tr", "text": "Dinle: HVA-la, DO-bro, RA-zu-mem. İlk heceyi belirgin söyleyip sonunu temiz kapat.", "startMs": 8129, "endMs": 18596 },
+    { "index": 3, "sahneId": "vurgu_tahmin", "lang": "tr", "text": "Günlük hayatta en çok kullandığımız teşekkür sözü Hvala üzerinde deneyelim.", "startMs": 18956, "endMs": 23912 },
+    { "index": 4, "sahneId": "vurgu_tahmin", "lang": "tr", "text": "Tahmin et: Sırpçada doğal vurgu hangisidir? HVA-la mı, yoksa hva-LA diye sonu uzatmak mı? Düşün!", "startMs": 24132, "endMs": 33784 },
+    { "index": 5, "sahneId": "vurgu_tahmin", "lang": "tr", "text": "Doğru cevap: HVA-la! Vurguyu başa al, son heceyi uzatma; böylece konuşman hemen doğallaşır.", "startMs": 35334, "endMs": 43004 },
+    { "index": 6, "sahneId": "ritim_ozet", "lang": "tr", "text": "Noktalama ritmi belirler: Dobro sam düz ve sakin biter, Kako si soru ezgisiyle yükselir, Hvala ise canlı bir teşekkürdür!", "startMs": 43364, "endMs": 54753 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Vurgu ve Noktalama Ritim Seçici",
+    "aciklama": "İfadeyi ve cümle türünü seç; seslendirerek ritim farkını duy.",
+    "gruplar": [
+      {
+        "etiket": "İfade",
+        "secenekler": [
+          { "id": "hvala", "etiket": "Hvala" },
+          { "id": "dobro", "etiket": "Dobro" },
+          { "id": "razumem", "etiket": "Razumem" }
+        ]
+      },
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          { "id": "bildirme", "etiket": "Bildirme / Ünlem" },
+          { "id": "soru", "etiket": "Soru" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "hvala|bildirme": { "sr": "Hvala!", "vurgu": "Hva", "tr": "Teşekkürler! (HVA-la)", "kural": "İlk hece vurgulu; son -la kısa ve temiz." },
+      "hvala|soru": { "sr": "Molim? Hvala?", "vurgu": "Mo", "tr": "Efendim? Teşekkürler?", "kural": "Soru ezgisinde ses cümle sonunda hafif yükselir." },
+      "dobro|bildirme": { "sr": "Dobro sam.", "vurgu": "Do", "tr": "İyiyim. (DO-bro sam)", "kural": "Bildirme cümlesi düz iner; sam 2. konumda." },
+      "dobro|soru": { "sr": "Kako si? Dobro?", "vurgu": "Ka", "tr": "Nasılsın? İyi misin?", "kural": "KA-ko ilk hece vurgulu, soru sonunda ses yükselir." },
+      "razumem|bildirme": { "sr": "Razumem.", "vurgu": "Ra", "tr": "Anlıyorum. (RA-zu-mem)", "kural": "İlk hece vurgulu; son heceyi uzatma." },
+      "razumem|soru": { "sr": "Razumete li?", "vurgu": "Ra", "tr": "Anlıyor musunuz?", "kural": "Soru parçacığı li fiilin hemen ardından gelir." }
+    },
+    "cumleKur": [
+      {
+        "tr": "İyiyim. (bildirme cümlesi)",
+        "kelimeler": ["Dobro", "sam."],
+        "kural": "DO-bro ilk hece vurgulu, klitik sam 2. sırada."
+      },
+      {
+        "tr": "Nasılsın? (samimi soru)",
+        "kelimeler": ["Kako", "si?"],
+        "kural": "KA-ko soru sözcüğü başa, si 2. sıraya gelir."
+      }
+    ]
+  }
+}

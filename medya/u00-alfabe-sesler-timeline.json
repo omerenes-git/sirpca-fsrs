@@ -1,0 +1,293 @@
+{
+  "id": "u00-alfabe-sesler",
+  "unite": "unite-00",
+  "baslik": "Sırp Alfabesi (30 Harf), Özel Sesler, Vurgu ve Yardım Kalıpları",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 121035,
+  "durationInFrames": 3632,
+  "sahneler": [
+    {
+      "id": "alfabe_tablo",
+      "baslik": "1. 30 Harf",
+      "altyaziBaslik": "Sırpça Latin Alfabesi: 30 Harf ve Tek Ses Kuralı",
+      "ornekSr": "Ovo je nova reč.",
+      "startMs": 220,
+      "endMs": 23323,
+      "startFrame": 7,
+      "endFrame": 700,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "alfabe_tablo",
+          "lang": "tr",
+          "text": "Sırpça Latin alfabesinde otuz harf vardır ve her harf her yerde aynı sesi verir: nasıl yazılırsa öyle okunur!",
+          "startMs": 220,
+          "endMs": 8243,
+          "startFrame": 7,
+          "endFrame": 247
+        },
+        {
+          "index": 2,
+          "sahneId": "alfabe_tablo",
+          "lang": "tr",
+          "text": "Türkçe j, c ve ç alışkanlığına dikkat: j her zaman y okunur, c harfi ts sesidir, ž ise j sesi verir: ja, ulica, žena!",
+          "startMs": 8483,
+          "endMs": 22963,
+          "startFrame": 254,
+          "endFrame": 689
+        }
+      ]
+    },
+    {
+      "id": "digraf_sandvic",
+      "baslik": "2. Digraflar",
+      "altyaziBaslik": "İki Karakter Tek Harf: lj, nj, dž ve č / ć / đ",
+      "ornekSr": "ljubav · konj · džep",
+      "startMs": 23323,
+      "endMs": 51304,
+      "startFrame": 700,
+      "endFrame": 1539,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "digraf_sandvic",
+          "lang": "tr",
+          "text": "İki karakterle yazılan ama tek harf sayılan üç digraf vardır: yumuşak l y için lj, yumuşak n y için nj ve sert c için dž!",
+          "startMs": 23323,
+          "endMs": 36067,
+          "startFrame": 700,
+          "endFrame": 1082
+        },
+        {
+          "index": 4,
+          "sahneId": "digraf_sandvic",
+          "lang": "tr",
+          "text": "Örnekler: ljubav, konj ve džep! Ayrıca kalın č ile ince ć, yumuşak đ ile dž birbirinden daima ayrı yazılır: kuća, doviđenja!",
+          "startMs": 36307,
+          "endMs": 50944,
+          "startFrame": 1089,
+          "endFrame": 1528
+        }
+      ]
+    },
+    {
+      "id": "harf_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Ünsüzler Arası r Tuzağı (Aktif Tahmin)",
+      "ornekSr": "Učim srpski.",
+      "startMs": 51304,
+      "endMs": 81913,
+      "startFrame": 1539,
+      "endFrame": 2457,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "harf_tahmin",
+          "lang": "tr",
+          "text": "Sırpçada r harfi ünsüzler arasında tek başına hece kurar; yazıda araya asla Türkçe ı harfi girmez.",
+          "startMs": 51304,
+          "endMs": 59457,
+          "startFrame": 1539,
+          "endFrame": 1784
+        },
+        {
+          "index": 6,
+          "sahneId": "harf_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Sırpça öğreniyorum' cümlesinde doğru yazım hangisi? Učim sırpski mi, yoksa Učim srpski mi? Düşün!",
+          "startMs": 59677,
+          "endMs": 70524,
+          "startFrame": 1790,
+          "endFrame": 2116
+        },
+        {
+          "index": 7,
+          "sahneId": "harf_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Učim srpski! trg, vrt ve crn kelimelerinde de r hece merkezidir, araya ı konmaz.",
+          "startMs": 72074,
+          "endMs": 81553,
+          "startFrame": 2162,
+          "endFrame": 2447
+        }
+      ]
+    },
+    {
+      "id": "vurgu_kopru",
+      "baslik": "4. Vurgu & Ritim",
+      "altyaziBaslik": "Vurgu İlk Hecede ve Noktalama İle Ritim",
+      "ornekSr": "Dobro sam.",
+      "startMs": 81913,
+      "endMs": 100376,
+      "startFrame": 2457,
+      "endFrame": 3011,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "vurgu_kopru",
+          "lang": "tr",
+          "text": "A1 düzeyinde altın vurgu kuralı şudur: vurgu son heceye düşmez, ilk heceyi net söyle: Hvala, Dobro, Razumem!",
+          "startMs": 81913,
+          "endMs": 92371,
+          "startFrame": 2457,
+          "endFrame": 2771
+        },
+        {
+          "index": 9,
+          "sahneId": "vurgu_kopru",
+          "lang": "tr",
+          "text": "Bildirme cümlesi nokta ile düz biter, soru cümlesi yükselir: Dobro sam, Kako si!",
+          "startMs": 92611,
+          "endMs": 100016,
+          "startFrame": 2778,
+          "endFrame": 3000
+        }
+      ]
+    },
+    {
+      "id": "yardim_ozet",
+      "baslik": "5. Yardım Kalıpları",
+      "altyaziBaslik": "İletişimi Sürdürme: Anlamadığımda Ne Derim?",
+      "ornekSr": "Možete li da ponovite?",
+      "startMs": 100376,
+      "endMs": 121035,
+      "startFrame": 3011,
+      "endFrame": 3632,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "yardim_ozet",
+          "lang": "tr",
+          "text": "Anlamadığında hemen Ne razumem veya Polako, molim de; kibar tekrar için Možete li da ponovite diye sor!",
+          "startMs": 100376,
+          "endMs": 109350,
+          "startFrame": 3011,
+          "endFrame": 3280
+        },
+        {
+          "index": 11,
+          "sahneId": "yardim_ozet",
+          "lang": "tr",
+          "text": "Özet: otuz harfi tek sesle oku, srpski gibi kelimelerde araya ı koyma, vurguyu sona atma ve yardım kalıplarını ilk günden kullan!",
+          "startMs": 109590,
+          "endMs": 120635,
+          "startFrame": 3288,
+          "endFrame": 3619
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "alfabe_tablo",
+      "lang": "tr",
+      "text": "Sırpça Latin alfabesinde otuz harf vardır ve her harf her yerde aynı sesi verir: nasıl yazılırsa öyle okunur!",
+      "startMs": 220,
+      "endMs": 8243,
+      "startFrame": 7,
+      "endFrame": 247
+    },
+    {
+      "index": 2,
+      "sahneId": "alfabe_tablo",
+      "lang": "tr",
+      "text": "Türkçe j, c ve ç alışkanlığına dikkat: j her zaman y okunur, c harfi ts sesidir, ž ise j sesi verir: ja, ulica, žena!",
+      "startMs": 8483,
+      "endMs": 22963,
+      "startFrame": 254,
+      "endFrame": 689
+    },
+    {
+      "index": 3,
+      "sahneId": "digraf_sandvic",
+      "lang": "tr",
+      "text": "İki karakterle yazılan ama tek harf sayılan üç digraf vardır: yumuşak l y için lj, yumuşak n y için nj ve sert c için dž!",
+      "startMs": 23323,
+      "endMs": 36067,
+      "startFrame": 700,
+      "endFrame": 1082
+    },
+    {
+      "index": 4,
+      "sahneId": "digraf_sandvic",
+      "lang": "tr",
+      "text": "Örnekler: ljubav, konj ve džep! Ayrıca kalın č ile ince ć, yumuşak đ ile dž birbirinden daima ayrı yazılır: kuća, doviđenja!",
+      "startMs": 36307,
+      "endMs": 50944,
+      "startFrame": 1089,
+      "endFrame": 1528
+    },
+    {
+      "index": 5,
+      "sahneId": "harf_tahmin",
+      "lang": "tr",
+      "text": "Sırpçada r harfi ünsüzler arasında tek başına hece kurar; yazıda araya asla Türkçe ı harfi girmez.",
+      "startMs": 51304,
+      "endMs": 59457,
+      "startFrame": 1539,
+      "endFrame": 1784
+    },
+    {
+      "index": 6,
+      "sahneId": "harf_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Sırpça öğreniyorum' cümlesinde doğru yazım hangisi? Učim sırpski mi, yoksa Učim srpski mi? Düşün!",
+      "startMs": 59677,
+      "endMs": 70524,
+      "startFrame": 1790,
+      "endFrame": 2116
+    },
+    {
+      "index": 7,
+      "sahneId": "harf_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Učim srpski! trg, vrt ve crn kelimelerinde de r hece merkezidir, araya ı konmaz.",
+      "startMs": 72074,
+      "endMs": 81553,
+      "startFrame": 2162,
+      "endFrame": 2447
+    },
+    {
+      "index": 8,
+      "sahneId": "vurgu_kopru",
+      "lang": "tr",
+      "text": "A1 düzeyinde altın vurgu kuralı şudur: vurgu son heceye düşmez, ilk heceyi net söyle: Hvala, Dobro, Razumem!",
+      "startMs": 81913,
+      "endMs": 92371,
+      "startFrame": 2457,
+      "endFrame": 2771
+    },
+    {
+      "index": 9,
+      "sahneId": "vurgu_kopru",
+      "lang": "tr",
+      "text": "Bildirme cümlesi nokta ile düz biter, soru cümlesi yükselir: Dobro sam, Kako si!",
+      "startMs": 92611,
+      "endMs": 100016,
+      "startFrame": 2778,
+      "endFrame": 3000
+    },
+    {
+      "index": 10,
+      "sahneId": "yardim_ozet",
+      "lang": "tr",
+      "text": "Anlamadığında hemen Ne razumem veya Polako, molim de; kibar tekrar için Možete li da ponovite diye sor!",
+      "startMs": 100376,
+      "endMs": 109350,
+      "startFrame": 3011,
+      "endFrame": 3280
+    },
+    {
+      "index": 11,
+      "sahneId": "yardim_ozet",
+      "lang": "tr",
+      "text": "Özet: otuz harfi tek sesle oku, srpski gibi kelimelerde araya ı koyma, vurguyu sona atma ve yardım kalıplarını ilk günden kullan!",
+      "startMs": 109590,
+      "endMs": 120635,
+      "startFrame": 3288,
+      "endFrame": 3619
+    }
+  ]
+}

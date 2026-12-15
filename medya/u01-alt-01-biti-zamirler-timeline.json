@@ -1,0 +1,169 @@
+{
+  "id": "u01-alt-01-biti-zamirler",
+  "unite": "unite-01",
+  "baslik": "Şahıs Zamirleri ve biti (Olmak): Kısa ve Uzun Biçimler",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 67326,
+  "durationInFrames": 2020,
+  "sahneler": [
+    {
+      "id": "biti_tablo",
+      "baslik": "1. biti Çekimi",
+      "altyaziBaslik": "6 Şahıs: sam · si · je · smo · ste · su",
+      "ornekSr": "Ja sam student.",
+      "startMs": 220,
+      "endMs": 22643,
+      "startFrame": 7,
+      "endFrame": 679,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "biti_tablo",
+          "lang": "tr",
+          "text": "Sırpçada biti yardımcı fiili kişiyle çekilir: tekilde ja sam, ti si, on ona ono je!",
+          "startMs": 220,
+          "endMs": 11573,
+          "startFrame": 7,
+          "endFrame": 347
+        },
+        {
+          "index": 2,
+          "sahneId": "biti_tablo",
+          "lang": "tr",
+          "text": "Çoğulda ve resmî hitapta mi smo, vi ste, oni one ona su kullanılır: Oni su studenti!",
+          "startMs": 11813,
+          "endMs": 22283,
+          "startFrame": 354,
+          "endFrame": 668
+        }
+      ]
+    },
+    {
+      "id": "kisa_uzun_tahmin",
+      "baslik": "2. Uzun vs Kısa",
+      "altyaziBaslik": "Günlük Cümlede Kısa Biçim · Meslek Cinsiyeti",
+      "ornekSr": "Ona je nastavnica.",
+      "startMs": 22643,
+      "endMs": 56060,
+      "startFrame": 679,
+      "endFrame": 1682,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "kisa_uzun_tahmin",
+          "lang": "tr",
+          "text": "Günlük cümlede kısa biçimler kullanılır; uzun jesam, jesi, jeste ise yalnızca vurgu veya kısa evet cevabında gelir.",
+          "startMs": 22643,
+          "endMs": 33460,
+          "startFrame": 679,
+          "endFrame": 1004
+        },
+        {
+          "index": 4,
+          "sahneId": "kisa_uzun_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Biz Türkiye'deniz' cümlesinde mi öznesi hangi kısa biçimi alır? Mi su iz Turske mi, yoksa Mi smo iz Turske mi? Düşün!",
+          "startMs": 33680,
+          "endMs": 46247,
+          "startFrame": 1010,
+          "endFrame": 1387
+        },
+        {
+          "index": 5,
+          "sahneId": "kisa_uzun_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Mi smo iz Turske! su üçüncü çoğul içindir; biz için smo kullanılır.",
+          "startMs": 47797,
+          "endMs": 55700,
+          "startFrame": 1434,
+          "endFrame": 1671
+        }
+      ]
+    },
+    {
+      "id": "cinsiyet_ozet",
+      "baslik": "3. Meslek & Özet",
+      "altyaziBaslik": "Meslekte Artikel Yok · Eril / Dişil Uyumu",
+      "ornekSr": "Oni su studenti.",
+      "startMs": 56060,
+      "endMs": 67326,
+      "startFrame": 1682,
+      "endFrame": 2020,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "cinsiyet_ozet",
+          "lang": "tr",
+          "text": "Meslekte artikel yoktur ve cinsiyet uyumu korunur: erkek nastavnik, kadın nastavnica; erkek student, kadın studentkinja!",
+          "startMs": 56060,
+          "endMs": 66926,
+          "startFrame": 1682,
+          "endFrame": 2008
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "biti_tablo",
+      "lang": "tr",
+      "text": "Sırpçada biti yardımcı fiili kişiyle çekilir: tekilde ja sam, ti si, on ona ono je!",
+      "startMs": 220,
+      "endMs": 11573,
+      "startFrame": 7,
+      "endFrame": 347
+    },
+    {
+      "index": 2,
+      "sahneId": "biti_tablo",
+      "lang": "tr",
+      "text": "Çoğulda ve resmî hitapta mi smo, vi ste, oni one ona su kullanılır: Oni su studenti!",
+      "startMs": 11813,
+      "endMs": 22283,
+      "startFrame": 354,
+      "endFrame": 668
+    },
+    {
+      "index": 3,
+      "sahneId": "kisa_uzun_tahmin",
+      "lang": "tr",
+      "text": "Günlük cümlede kısa biçimler kullanılır; uzun jesam, jesi, jeste ise yalnızca vurgu veya kısa evet cevabında gelir.",
+      "startMs": 22643,
+      "endMs": 33460,
+      "startFrame": 679,
+      "endFrame": 1004
+    },
+    {
+      "index": 4,
+      "sahneId": "kisa_uzun_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Biz Türkiye'deniz' cümlesinde mi öznesi hangi kısa biçimi alır? Mi su iz Turske mi, yoksa Mi smo iz Turske mi? Düşün!",
+      "startMs": 33680,
+      "endMs": 46247,
+      "startFrame": 1010,
+      "endFrame": 1387
+    },
+    {
+      "index": 5,
+      "sahneId": "kisa_uzun_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Mi smo iz Turske! su üçüncü çoğul içindir; biz için smo kullanılır.",
+      "startMs": 47797,
+      "endMs": 55700,
+      "startFrame": 1434,
+      "endFrame": 1671
+    },
+    {
+      "index": 6,
+      "sahneId": "cinsiyet_ozet",
+      "lang": "tr",
+      "text": "Meslekte artikel yoktur ve cinsiyet uyumu korunur: erkek nastavnik, kadın nastavnica; erkek student, kadın studentkinja!",
+      "startMs": 56060,
+      "endMs": 66926,
+      "startFrame": 1682,
+      "endFrame": 2008
+    }
+  ]
+}

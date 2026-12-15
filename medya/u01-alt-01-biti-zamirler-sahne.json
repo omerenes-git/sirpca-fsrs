@@ -1,0 +1,226 @@
+{
+  "surum": 3,
+  "id": "u01-alt-01-biti-zamirler",
+  "unite": "unite-01",
+  "sahneler": [
+    {
+      "id": "biti_tablo",
+      "baslik": "1. biti Çekimi",
+      "altyaziBaslik": "6 Şahıs: sam · si · je · smo · ste · su",
+      "ornekSr": "Ja sam student.",
+      "startMs": 220,
+      "endMs": 22643,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "Şahıs Zamirleri + biti (Kısa & Uzun)",
+        "etiket": "6 Kişi Çekimi",
+        "sutunlar": ["Kişi", "biti (kısa / uzun)", "Örnek"],
+        "satirlar": [
+          {
+            "gosterMs": 600,
+            "odakBasMs": 1200,
+            "odakBitMs": 11573,
+            "rol": "acc",
+            "hucreler": [
+              "ja · ti · on/ona/ono",
+              { "metin": "sam · si · je (jesam/jesi/jeste)", "rol": "acc" },
+              {
+                "parcalar": [
+                  { "metin": "Ja ", "rol": "notr" },
+                  { "metin": "sam", "rol": "acc" },
+                  { "metin": " student. · Ona ", "rol": "notr" },
+                  { "metin": "je", "rol": "acc" },
+                  { "metin": " nastavnica.", "rol": "notr" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 11813,
+            "odakBasMs": 11813,
+            "odakBitMs": 22283,
+            "rol": "ok",
+            "hucreler": [
+              "mi · vi · oni/one/ona",
+              { "metin": "smo · ste · su (jesmo/jeste/jesu)", "rol": "ok" },
+              {
+                "parcalar": [
+                  { "metin": "Oni ", "rol": "notr" },
+                  { "metin": "su", "rol": "ok" },
+                  { "metin": " studenti. · Vi ", "rol": "notr" },
+                  { "metin": "ste", "rol": "warn" },
+                  { "metin": " iz Beograda.", "rol": "notr" }
+                ]
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 16000,
+          "rol": "warn",
+          "parcalar": [
+            { "metin": "Günlük konuşma: ", "rol": "warn" },
+            { "metin": "kısa biçim", "rol": "acc" },
+            { "metin": " · Kısa cevap/vurgu: ", "rol": "notr" },
+            { "metin": "Jesam!", "rol": "ok" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "kisa_uzun_tahmin",
+      "baslik": "2. Uzun vs Kısa",
+      "altyaziBaslik": "Günlük Cümlede Kısa Biçim · Meslek Cinsiyeti",
+      "ornekSr": "Ona je nastavnica.",
+      "startMs": 22643,
+      "endMs": 56060,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "1. Çoğul mi → smo",
+            "rol": "ok",
+            "gosterMs": 23000,
+            "parcalar": [
+              { "metin": "Mi ", "rol": "notr" },
+              { "metin": "smo", "rol": "ok", "altCizgi": true },
+              { "metin": " iz Turske.", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "3. Çoğul oni → su (Karıştırma!)",
+            "rol": "warn",
+            "gosterMs": 28000,
+            "parcalar": [
+              { "metin": "Oni ", "rol": "notr" },
+              { "metin": "su", "rol": "warn", "altCizgi": true },
+              { "metin": " studenti. (✗ mi su değil)", "rol": "bad" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Biz Türkiye'deniz' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Mi su iz Turske." },
+            { "id": "dogru", "metin": "Mi smo iz Turske." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! mi (biz) için smo kullanılır; su sadece 3. çoğul (oni/one/ona) içindir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! su 3. çoğul (onlar) içindir; biz için doğrusu: Mi smo iz Turske.",
+          "kilitDurum": "Cevap: Mi smo iz Turske.",
+          "kilitMesaj": "Doğru cevap: Mi smo iz Turske. (mi → smo).",
+          "soruBasMs": 33680,
+          "geriSayimBasMs": 46247,
+          "geriSayimBitMs": 47797,
+          "cevapBasMs": 47797
+        }
+      }
+    },
+    {
+      "id": "cinsiyet_ozet",
+      "baslik": "3. Meslek & Özet",
+      "altyaziBaslik": "Meslekte Artikel Yok · Eril / Dişil Uyumu",
+      "ornekSr": "Oni su studenti.",
+      "startMs": 56060,
+      "endMs": 67326,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Eril Meslekler",
+            "rol": "acc",
+            "gosterMs": 56400,
+            "parcalar": [
+              { "metin": "nastavnik", "cins": "eril" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "student", "cins": "eril" }
+            ]
+          },
+          {
+            "baslik": "Dişil Meslekler (-ica / -kinja)",
+            "rol": "warn",
+            "gosterMs": 61000,
+            "parcalar": [
+              { "metin": "nastavnica", "cins": "disil" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "studentkinja", "cins": "disil" }
+            ]
+          }
+        ],
+        "ozetBaslik": "MESLEK & BİTİ ÖZETİ",
+        "ozetGosterMs": 63500,
+        "ozetParcalar": [
+          { "metin": "sam · si · je · smo · ste · su", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "meslekte artikel YOK", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "biti_tablo", "lang": "tr", "text": "Sırpçada biti yardımcı fiili kişiyle çekilir: tekilde ja sam, ti si, on ona ono je!", "startMs": 220, "endMs": 11573 },
+    { "index": 2, "sahneId": "biti_tablo", "lang": "tr", "text": "Çoğulda ve resmî hitapta mi smo, vi ste, oni one ona su kullanılır: Oni su studenti!", "startMs": 11813, "endMs": 22283 },
+    { "index": 3, "sahneId": "kisa_uzun_tahmin", "lang": "tr", "text": "Günlük cümlede kısa biçimler kullanılır; uzun jesam, jesi, jeste ise yalnızca vurgu veya kısa evet cevabında gelir.", "startMs": 22643, "endMs": 33460 },
+    { "index": 4, "sahneId": "kisa_uzun_tahmin", "lang": "tr", "text": "Tahmin et: 'Biz Türkiye'deniz' cümlesinde mi öznesi hangi kısa biçimi alır? Mi su iz Turske mi, yoksa Mi smo iz Turske mi? Düşün!", "startMs": 33680, "endMs": 46247 },
+    { "index": 5, "sahneId": "kisa_uzun_tahmin", "lang": "tr", "text": "Doğru cevap: Mi smo iz Turske! su üçüncü çoğul içindir; biz için smo kullanılır.", "startMs": 47797, "endMs": 55700 },
+    { "index": 6, "sahneId": "cinsiyet_ozet", "lang": "tr", "text": "Meslekte artikel yoktur ve cinsiyet uyumu korunur: erkek nastavnik, kadın nastavnica; erkek student, kadın studentkinja!", "startMs": 56060, "endMs": 66926 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Zamir × biti & Meslek Cinsiyet Seçici",
+    "aciklama": "Kişi zamirini ve mesleği seç; biti çekimini ve eril/dişil biçimini dinle.",
+    "gruplar": [
+      {
+        "etiket": "Zamir",
+        "secenekler": [
+          { "id": "ja", "etiket": "ja" },
+          { "id": "ti", "etiket": "ti" },
+          { "id": "on", "etiket": "on" },
+          { "id": "ona", "etiket": "ona" },
+          { "id": "mi", "etiket": "mi" },
+          { "id": "vi", "etiket": "vi" },
+          { "id": "oni", "etiket": "oni" }
+        ]
+      },
+      {
+        "etiket": "Meslek",
+        "secenekler": [
+          { "id": "stud", "etiket": "Öğrenci" },
+          { "id": "nast", "etiket": "Öğretmen" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|stud": { "sr": "Ja sam student.", "cins": "eril", "vurgu": "sam", "tr": "Ben üniversite öğrencisiyim. (kadın: studentkinja)", "kural": "ja → sam (kısa biçim 2. konumda); artikel yok." },
+      "ja|nast": { "sr": "Ja sam nastavnik.", "cins": "eril", "vurgu": "sam", "tr": "Ben öğretmenim. (kadın: nastavnica)", "kural": "ja → sam; meslekte artikel kullanılmaz." },
+      "ti|stud": { "sr": "Ti si student.", "cins": "eril", "vurgu": "si", "tr": "Sen üniversite öğrencisisin. (kadın: studentkinja)", "kural": "ti → si (samimi 2. tekil)." },
+      "ti|nast": { "sr": "Ti si nastavnica.", "cins": "disil", "vurgu": "si", "tr": "Sen öğretmensin (kadın).", "kural": "ti → si; kadın mesleği -ica ile biter." },
+      "on|stud": { "sr": "On je student.", "cins": "eril", "vurgu": "je", "tr": "O (erkek) üniversite öğrencisi.", "kural": "3. tekil eril on → je." },
+      "on|nast": { "sr": "On je nastavnik.", "cins": "eril", "vurgu": "je", "tr": "O (erkek) öğretmen.", "kural": "3. tekil eril on → je." },
+      "ona|stud": { "sr": "Ona je studentkinja.", "cins": "disil", "vurgu": "je", "tr": "O (kadın) üniversite öğrencisi.", "kural": "3. tekil dişil ona → je + studentkinja." },
+      "ona|nast": { "sr": "Ona je nastavnica.", "cins": "disil", "vurgu": "je", "tr": "O (kadın) öğretmen.", "kural": "3. tekil dişil ona → je + nastavnica." },
+      "mi|stud": { "sr": "Mi smo studenti.", "cins": "eril", "vurgu": "smo", "tr": "Biz üniversite öğrencileriyiz.", "kural": "mi → smo; eril/karma çoğul -i." },
+      "mi|nast": { "sr": "Mi smo nastavnici.", "cins": "eril", "vurgu": "smo", "tr": "Biz öğretmeniz.", "kural": "mi → smo; k → c yumuşamasıyla nastavnici." },
+      "vi|stud": { "sr": "Vi ste student.", "vurgu": "ste", "tr": "Siz öğrencisiniz (resmî) / öğrenciler (çoğul: studenti).", "kural": "vi → ste (hem resmî tekil hem çoğul)." },
+      "vi|nast": { "sr": "Vi ste nastavnik.", "vurgu": "ste", "tr": "Siz öğretmensiniz (resmî).", "kural": "vi → ste." },
+      "oni|stud": { "sr": "Oni su studenti.", "cins": "eril", "vurgu": "su", "tr": "Onlar üniversite öğrencileri.", "kural": "3. çoğul oni → su." },
+      "oni|nast": { "sr": "Oni su nastavnici.", "cins": "eril", "vurgu": "su", "tr": "Onlar öğretmenler.", "kural": "3. çoğul oni → su." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Onlar Belgrad'dan.",
+        "kelimeler": ["Oni", "su", "iz", "Beograda."],
+        "alternatifler": ["Iz Beograda su."],
+        "kural": "3. çoğul oni → su; iz + Beograd → iz Beograda."
+      },
+      {
+        "tr": "O (kadın) öğretmen.",
+        "kelimeler": ["Ona", "je", "nastavnica."],
+        "kural": "3. tekil ona → je; kadın öğretmen nastavnica."
+      }
+    ]
+  }
+}

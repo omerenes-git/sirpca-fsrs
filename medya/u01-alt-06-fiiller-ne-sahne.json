@@ -1,0 +1,219 @@
+{
+  "surum": 3,
+  "id": "u01-alt-06-fiiller-ne",
+  "unite": "unite-01",
+  "sahneler": [
+    {
+      "id": "fiil_tablo",
+      "baslik": "1. -im / -am / -em",
+      "altyaziBaslik": "govoriti (govorim) · pričati (pričam) · učiti (učim) · razumeti (razumem)",
+      "ornekSr": "Ja govorim srpski.",
+      "startMs": 220,
+      "endMs": 19039,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "4 Temel İletişim Fiili (Şimdiki Zaman)",
+        "etiket": "-im / -am / -em",
+        "sutunlar": ["Mastar", "ja / ti / on", "mi / vi / oni"],
+        "satirlar": [
+          {
+            "gosterMs": 600,
+            "odakBasMs": 1200,
+            "odakBitMs": 7000,
+            "rol": "acc",
+            "hucreler": [
+              { "metin": "govoriti / učiti", "rol": "acc" },
+              "govorim · govoriš · govori",
+              "govorimo · govorite · govore"
+            ]
+          },
+          {
+            "gosterMs": 7000,
+            "odakBasMs": 7000,
+            "odakBitMs": 12000,
+            "rol": "warn",
+            "hucreler": [
+              { "metin": "pričati", "rol": "warn" },
+              "pričam · pričaš · priča",
+              "pričamo · pričate · pričaju"
+            ]
+          },
+          {
+            "gosterMs": 11917,
+            "odakBasMs": 11917,
+            "odakBitMs": 18679,
+            "rol": "ok",
+            "hucreler": [
+              { "metin": "razumeti", "rol": "ok" },
+              "razumem · razumeš · razume",
+              "razumemo · razumete · razumeju"
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 14500,
+          "rol": "ok",
+          "parcalar": [
+            { "metin": "Örnek: ", "rol": "notr" },
+            { "metin": "Ja govorim srpski.", "rol": "ok" },
+            { "metin": " · ", "rol": "notr" },
+            { "metin": "Mi učimo srpski.", "rol": "acc" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ne_tahmin",
+      "baslik": "2. Ayrı ne vs nisam",
+      "altyaziBaslik": "Normal Fiilde ne Ayrı Yazılır: Ne govorim engleski.",
+      "ornekSr": "Ne razumem brzo.",
+      "startMs": 19039,
+      "endMs": 47859,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "biti Olumsuzu (Kaynaşır)",
+            "rol": "warn",
+            "gosterMs": 19400,
+            "parcalar": [
+              { "metin": "Nisam", "rol": "warn" },
+              { "metin": " student. (yalnız biti'ye özel)", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Normal Fiil (Ayrı ne + Fiil)",
+            "rol": "ok",
+            "gosterMs": 23000,
+            "parcalar": [
+              { "metin": "Ne", "rol": "ok", "altCizgi": true },
+              { "metin": " govorim engleski. · ", "rol": "notr" },
+              { "metin": "Ne", "rol": "ok", "altCizgi": true },
+              { "metin": " razumem brzo.", "rol": "notr" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İngilizce konuşmuyorum' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Nisam govorim engleski." },
+            { "id": "dogru", "metin": "Ne govorim engleski." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Normal fiillerde olumsuzluk ne fiilin hemen önünde ayrı yazılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! nisam başka fiilin önüne konmaz; doğrusu: Ne govorim engleski.",
+          "kilitDurum": "Cevap: Ne govorim engleski.",
+          "kilitMesaj": "Doğru cevap: Ne govorim engleski. (normal fiilde ayrı ne).",
+          "soruBasMs": 28677,
+          "geriSayimBasMs": 38758,
+          "geriSayimBitMs": 40308,
+          "cevapBasMs": 40308
+        }
+      }
+    },
+    {
+      "id": "fiil_ozet",
+      "baslik": "3. Olumlu & Olumsuz",
+      "altyaziBaslik": "biti (nisam) vs Normal Fiil (ne + fiil) · Dil Adı Küçük",
+      "ornekSr": "Učim srpski.",
+      "startMs": 47859,
+      "endMs": 58667,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Olumlu (Dil Adı Küçük)",
+            "rol": "ok",
+            "gosterMs": 48200,
+            "parcalar": [
+              { "metin": "Učim ", "rol": "ok" },
+              { "metin": "srpski", "rol": "acc", "altCizgi": true },
+              { "metin": ". · Govorim malo.", "rol": "ok" }
+            ]
+          },
+          {
+            "baslik": "Olumsuz (Ayrı ne)",
+            "rol": "warn",
+            "gosterMs": 52000,
+            "parcalar": [
+              { "metin": "Ne", "rol": "warn", "altCizgi": true },
+              { "metin": " razumem brzo.", "rol": "notr" }
+            ]
+          }
+        ],
+        "ozetBaslik": "FİİL & OLUMSUZLUK ÖZETİ",
+        "ozetGosterMs": 54500,
+        "ozetParcalar": [
+          { "metin": "biti → nisam", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "normal fiil → ne + fiil", "rol": "ok" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "srpski / turski / engleski", "rol": "acc" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "fiil_tablo", "lang": "tr", "text": "Dört temel iletişim fiilini birinci tekilde öğren: govoriti → govorim, učiti → učim, pričati → pričam, razumeti → razumem!", "startMs": 220, "endMs": 11677 },
+    { "index": 2, "sahneId": "fiil_tablo", "lang": "tr", "text": "Çekim eki köke uyar: mi govorimo, vi govorite, ona razume!", "startMs": 11917, "endMs": 18679 },
+    { "index": 3, "sahneId": "ne_tahmin", "lang": "tr", "text": "Dikkat: nisam sadece biti fiiline özeldir; normal fiilleri olumsuz yaparken fiilin hemen önüne ayrı ne konur.", "startMs": 19039, "endMs": 28457 },
+    { "index": 4, "sahneId": "ne_tahmin", "lang": "tr", "text": "Tahmin et: 'İngilizce konuşmuyorum' nasıl söylenir? Nisam govorim engleski mi, yoksa Ne govorim engleski mi? Düşün!", "startMs": 28677, "endMs": 38758 },
+    { "index": 5, "sahneId": "ne_tahmin", "lang": "tr", "text": "Doğru cevap: Ne govorim engleski! Normal fiillerde ne daima ayrı yazılır.", "startMs": 40308, "endMs": 47499 },
+    { "index": 6, "sahneId": "fiil_ozet", "lang": "tr", "text": "Özet: Učim srpski, govorim malo, ne razumem brzo! Dil adları küçük harfle, ne ise normal fiilden ayrı yazılır.", "startMs": 47859, "endMs": 58267 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "İletişim Fiilleri & Ayrı ne Çekim Laboratuvarı",
+    "aciklama": "Fiili ve kutbu seç; gövde ekini (-im / -am / -em) ve ayrı ne konumunu gör.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          { "id": "govoriti", "etiket": "govoriti (konuşmak)" },
+          { "id": "uciti", "etiket": "učiti (öğrenmek)" },
+          { "id": "razumeti", "etiket": "razumeti (anlamak)" },
+          { "id": "pricati", "etiket": "pričati (sohbet)" }
+        ]
+      },
+      {
+        "etiket": "Biçim",
+        "secenekler": [
+          { "id": "olumlu", "etiket": "Olumlu (ja)" },
+          { "id": "olumsuz", "etiket": "Olumsuz (ne)" },
+          { "id": "vi", "etiket": "Resmî Soru (vi)" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "govoriti|olumlu": { "sr": "Govorim turski i engleski.", "vurgu": "govorim", "tr": "Türkçe ve İngilizce konuşuyorum.", "kural": "govoriti → ja govorim; dil adları küçük harfle yazılır." },
+      "govoriti|olumsuz": { "sr": "Ne govorim engleski.", "vurgu": "Ne", "tr": "İngilizce konuşmuyorum.", "kural": "Normal fiilde ne fiilden önce ayrı yazılır." },
+      "govoriti|vi": { "sr": "Da li govorite srpski?", "vurgu": "govorite", "tr": "Sırpça konuşuyor musunuz?", "kural": "vi → -ite (govorite); Da li ile evet/hayır sorusu." },
+      "uciti|olumlu": { "sr": "Učim srpski.", "vurgu": "Učim", "tr": "Sırpça öğreniyorum. (Mi učimo srpski.)", "kural": "učiti → ja učim / mi učimo." },
+      "uciti|olumsuz": { "sr": "Ne učim brzo.", "vurgu": "Ne", "tr": "Hızlı öğrenmiyorum.", "kural": "Normal fiilde ayrı ne + učim." },
+      "uciti|vi": { "sr": "Da li učite srpski?", "vurgu": "učite", "tr": "Sırpça öğreniyor musunuz?", "kural": "vi → učite." },
+      "razumeti|olumlu": { "sr": "Razumem malo srpski.", "vurgu": "Razumem", "tr": "Biraz Sırpça anlıyorum.", "kural": "razumeti (Ekavski) → ja razumem / ona razume." },
+      "razumeti|olumsuz": { "sr": "Ne razumem brzo.", "vurgu": "Ne", "tr": "Hızlıyı anlamıyorum.", "kural": "Ayrı ne + razumem (nisam razumem değil!)." },
+      "razumeti|vi": { "sr": "Da li razumete?", "vurgu": "razumete", "tr": "Anlıyor musunuz?", "kural": "vi → razumete." },
+      "pricati|olumlu": { "sr": "Pričam polako.", "vurgu": "Pričam", "tr": "Yavaş konuşuyorum.", "kural": "pričati → ja pričam (-am grubu)." },
+      "pricati|olumsuz": { "sr": "Ne pričam brzo.", "vurgu": "Ne", "tr": "Hızlı konuşmuyorum.", "kural": "Ayrı ne + pričam." },
+      "pricati|vi": { "sr": "Da li pričate srpski?", "vurgu": "pričate", "tr": "Sırpça konuşuyor musunuz?", "kural": "vi → pričate (-ate)." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Türkçe ve İngilizce konuşuyorum.",
+        "kelimeler": ["Govorim", "turski", "i", "engleski."],
+        "alternatifler": ["Ja govorim turski i engleski."],
+        "kural": "govoriti → govorim; dil adları küçük harfle yazılır, i = ve."
+      },
+      {
+        "tr": "Hızlıyı anlamıyorum. (brzo)",
+        "kelimeler": ["Ne", "razumem", "brzo."],
+        "alternatifler": ["Ja ne razumem brzo."],
+        "kural": "Normal fiilde olumsuzluk ne ayrı yazılır."
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "u01-alt-04-soru-ti-vi",
+  "unite": "unite-01",
+  "baslik": "Soru Kurma, Samimi (ti) ve Resmî (vi) Hitap",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 61801,
+  "durationInFrames": 1855,
+  "sahneler": [
+    {
+      "id": "soru_kopru",
+      "baslik": "1. 3 Soru Yolu",
+      "altyaziBaslik": "Soru Sözcüğü (Ko/Kako/Odakle) · Da li…? · Fiil + li",
+      "ornekSr": "Da li si student?",
+      "startMs": 220,
+      "endMs": 20700,
+      "startFrame": 7,
+      "endFrame": 621,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "soru_kopru",
+          "lang": "tr",
+          "text": "Sırpçada soru kurmanın üç yolu vardır: bir, soru sözcüğünü başa koymak: Ko je ovo, Kako se zoveš, Odakle si?",
+          "startMs": 220,
+          "endMs": 9862,
+          "startFrame": 7,
+          "endFrame": 296
+        },
+        {
+          "index": 2,
+          "sahneId": "soru_kopru",
+          "lang": "tr",
+          "text": "İki, evet hayır sorusunda başa Da li getirmek: Da li si student? Üç, fiil artı li: Govoriš li srpski?",
+          "startMs": 10102,
+          "endMs": 20340,
+          "startFrame": 303,
+          "endFrame": 610
+        }
+      ]
+    },
+    {
+      "id": "ti_vi_tahmin",
+      "baslik": "2. ti vs vi Tuzağı",
+      "altyaziBaslik": "Samimi ti (si/zoveš) vs Resmî vi (ste/zovete)",
+      "ornekSr": "Kako se zovete?",
+      "startMs": 20700,
+      "endMs": 50451,
+      "startFrame": 621,
+      "endFrame": 1514,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "ti_vi_tahmin",
+          "lang": "tr",
+          "text": "Arkadaşa ve çocuğa samimi ti, tanımadığın yetişkinlere ve resmî ortama vi hitabı seçilir.",
+          "startMs": 20700,
+          "endMs": 28084,
+          "startFrame": 621,
+          "endFrame": 843
+        },
+        {
+          "index": 4,
+          "sahneId": "ti_vi_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: Otelde bir misafire resmî olarak 'Adınız ne?' nasıl sorulur? Kako se zoveš mi, yoksa Kako se zovete mi? Düşün!",
+          "startMs": 28304,
+          "endMs": 39314,
+          "startFrame": 849,
+          "endFrame": 1179
+        },
+        {
+          "index": 5,
+          "sahneId": "ti_vi_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Kako se zovete! vi hitabında fiil -te ile biter ve biti ste olur: Odakle ste?",
+          "startMs": 40864,
+          "endMs": 50091,
+          "startFrame": 1226,
+          "endFrame": 1503
+        }
+      ]
+    },
+    {
+      "id": "tanisma_ozet",
+      "baslik": "3. Tanışma Kalıpları",
+      "altyaziBaslik": "Drago mi je. (Daima 3. Tekil je) · Klitik Sırası",
+      "ornekSr": "Drago mi je.",
+      "startMs": 50451,
+      "endMs": 61801,
+      "startFrame": 1514,
+      "endFrame": 1855,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "tanisma_ozet",
+          "lang": "tr",
+          "text": "Memnun oldum kalıbı her zaman üçüncü tekil je ile kurulur: Drago mi je! Ve sorularda da se ikinci konumda kalır: Kako se zoveš!",
+          "startMs": 50451,
+          "endMs": 61401,
+          "startFrame": 1514,
+          "endFrame": 1842
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "soru_kopru",
+      "lang": "tr",
+      "text": "Sırpçada soru kurmanın üç yolu vardır: bir, soru sözcüğünü başa koymak: Ko je ovo, Kako se zoveš, Odakle si?",
+      "startMs": 220,
+      "endMs": 9862,
+      "startFrame": 7,
+      "endFrame": 296
+    },
+    {
+      "index": 2,
+      "sahneId": "soru_kopru",
+      "lang": "tr",
+      "text": "İki, evet hayır sorusunda başa Da li getirmek: Da li si student? Üç, fiil artı li: Govoriš li srpski?",
+      "startMs": 10102,
+      "endMs": 20340,
+      "startFrame": 303,
+      "endFrame": 610
+    },
+    {
+      "index": 3,
+      "sahneId": "ti_vi_tahmin",
+      "lang": "tr",
+      "text": "Arkadaşa ve çocuğa samimi ti, tanımadığın yetişkinlere ve resmî ortama vi hitabı seçilir.",
+      "startMs": 20700,
+      "endMs": 28084,
+      "startFrame": 621,
+      "endFrame": 843
+    },
+    {
+      "index": 4,
+      "sahneId": "ti_vi_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: Otelde bir misafire resmî olarak 'Adınız ne?' nasıl sorulur? Kako se zoveš mi, yoksa Kako se zovete mi? Düşün!",
+      "startMs": 28304,
+      "endMs": 39314,
+      "startFrame": 849,
+      "endFrame": 1179
+    },
+    {
+      "index": 5,
+      "sahneId": "ti_vi_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Kako se zovete! vi hitabında fiil -te ile biter ve biti ste olur: Odakle ste?",
+      "startMs": 40864,
+      "endMs": 50091,
+      "startFrame": 1226,
+      "endFrame": 1503
+    },
+    {
+      "index": 6,
+      "sahneId": "tanisma_ozet",
+      "lang": "tr",
+      "text": "Memnun oldum kalıbı her zaman üçüncü tekil je ile kurulur: Drago mi je! Ve sorularda da se ikinci konumda kalır: Kako se zoveš!",
+      "startMs": 50451,
+      "endMs": 61401,
+      "startFrame": 1514,
+      "endFrame": 1842
+    }
+  ]
+}

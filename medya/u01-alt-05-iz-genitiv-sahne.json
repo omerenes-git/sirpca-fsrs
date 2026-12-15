@@ -1,0 +1,189 @@
+{
+  "surum": 3,
+  "id": "u01-alt-05-iz-genitiv",
+  "unite": "unite-01",
+  "sahneler": [
+    {
+      "id": "genitiv_sandvic",
+      "baslik": "1. Dişil -a → -e",
+      "altyaziBaslik": "iz + Dişil Ülke/Şehir (-a → -e): Turska → iz Turske",
+      "ornekSr": "Iz Turske sam.",
+      "startMs": 220,
+      "endMs": 35842,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "iz + Genitiv: Dişil Adlarda -a → -e",
+        "etiket": "-den / -dan Eki",
+        "parcalar": [
+          { "metin": "iz", "alt": "edat (+Genitiv)", "rol": "acc", "gosterMs": 1000 },
+          { "metin": "Turska", "alt": "yalın (-a)", "rol": "notr", "gosterMs": 12000 },
+          { "metin": "-a → -e", "alt": "dişil Genitiv", "rol": "warn", "gosterMs": 22348 }
+        ],
+        "sonuc": { "metin": "iz Turske", "alt": "Türkiye'den", "gosterMs": 26500 },
+        "ornekler": [
+          { "on": "Srbija → ", "vurgulu": "iz Srbije", "gosterMs": 29000 },
+          { "on": "Nemačka → ", "vurgulu": "iz Nemačke", "gosterMs": 31000 },
+          { "on": "Ankara → ", "vurgulu": "iz Ankare", "gosterMs": 33000 }
+        ],
+        "istisna": {
+          "kural": "Cümlede: ",
+          "aciklama": "Öbek bütün olarak 1. sıraya geçebilir: ",
+          "ornekler": "Iz Turske sam.",
+          "gosterMs": 34000
+        }
+      }
+    },
+    {
+      "id": "genitiv_tahmin",
+      "baslik": "2. Eril + -a Tuzağı",
+      "altyaziBaslik": "iz + Eril Şehir (Ünsüz → -a): Beograd → iz Beograda",
+      "ornekSr": "On je iz Beograda.",
+      "startMs": 35842,
+      "endMs": 62669,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Eril Şehirler (Ünsüz + -a)",
+            "rol": "ok",
+            "gosterMs": 36200,
+            "parcalar": [
+              { "metin": "Beograd → iz Beograd", "rol": "notr" },
+              { "metin": "a", "rol": "ok", "altCizgi": true },
+              { "metin": " · Istanbul → iz Istanbul", "rol": "notr" },
+              { "metin": "a", "rol": "ok", "altCizgi": true }
+            ]
+          },
+          {
+            "baslik": "✗ iz Sonrası Yalın Kalamaz!",
+            "rol": "bad",
+            "gosterMs": 39500,
+            "parcalar": [
+              { "metin": "✗ On je iz ", "rol": "bad" },
+              { "metin": "Beograd", "rol": "bad", "altCizgi": true },
+              { "metin": ". · ✗ Ja sam iz ", "rol": "bad" },
+              { "metin": "Turska", "rol": "bad", "altCizgi": true },
+              { "metin": ".", "rol": "bad" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'O Belgrad'dan' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "On je iz Beograd." },
+            { "id": "dogru", "metin": "On je iz Beograda." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Eril şehir adları (Beograd, Istanbul) iz sonrası -a eki alır: iz Beograda.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! iz edatından sonra isim yalın kalamaz; doğrusu: On je iz Beograda.",
+          "kilitDurum": "Cevap: On je iz Beograda.",
+          "kilitMesaj": "Doğru cevap: On je iz Beograda. (ünsüz → -a).",
+          "soruBasMs": 43723,
+          "geriSayimBasMs": 53636,
+          "geriSayimBitMs": 55186,
+          "cevapBasMs": 55186
+        }
+      }
+    },
+    {
+      "id": "ulke_dil_ozet",
+      "baslik": "3. Ülke vs Dil Yazımı",
+      "altyaziBaslik": "Ülke/Şehir Büyük Harf (Turska) · Dil Küçük Harf (turski)",
+      "ornekSr": "Govorim turski.",
+      "startMs": 62669,
+      "endMs": 78113,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Ülke ve Şehir Adı: Büyük Harf",
+            "rol": "acc",
+            "gosterMs": 63200,
+            "parcalar": [
+              { "metin": "Turska · Srbija · Beograd · Ankara", "rol": "acc" }
+            ]
+          },
+          {
+            "baslik": "Dil Adı: Küçük Harf",
+            "rol": "ok",
+            "gosterMs": 68500,
+            "parcalar": [
+              { "metin": "govorim ", "rol": "notr" },
+              { "metin": "turski", "rol": "ok", "altCizgi": true },
+              { "metin": " · učim ", "rol": "notr" },
+              { "metin": "srpski", "rol": "ok", "altCizgi": true }
+            ]
+          }
+        ],
+        "ozetBaslik": "iz + GENİTİV ÖZETİ",
+        "ozetGosterMs": 72500,
+        "ozetParcalar": [
+          { "metin": "Dişil (-a → -e): iz Turske", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "Eril (ünsüz → -a): iz Beograda", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "genitiv_sandvic", "lang": "tr", "text": "iz edatı kendisinden sonra gelen ülke veya şehri Genitiv biçimine sokar; Türkçedeki den dan anlamını verir.", "startMs": 220, "endMs": 22108 },
+    { "index": 2, "sahneId": "genitiv_sandvic", "lang": "tr", "text": "Sonu a ile biten dişil adlarda a düşer, e gelir: Turska → iz Turske, Srbija → iz Srbije, Ankara → iz Ankare!", "startMs": 22348, "endMs": 35482 },
+    { "index": 3, "sahneId": "genitiv_tahmin", "lang": "tr", "text": "Ünsüzle biten Beograd ve Istanbul gibi şehirler ise erildir ve iz sonrasında sonuna a eki alır.", "startMs": 35842, "endMs": 43503 },
+    { "index": 4, "sahneId": "genitiv_tahmin", "lang": "tr", "text": "Tahmin et: 'O Belgrad'dan' nasıl söylenir? On je iz Beograd mı, yoksa On je iz Beograda mı? Düşün!", "startMs": 43723, "endMs": 53636 },
+    { "index": 5, "sahneId": "genitiv_tahmin", "lang": "tr", "text": "Doğru cevap: On je iz Beograda! iz edatından sonra yer adı asla yalın kalmaz.", "startMs": 55186, "endMs": 62309 },
+    { "index": 6, "sahneId": "ulke_dil_ozet", "lang": "tr", "text": "Yazım kuralı: ülke ve şehir adları büyük harfle, Turska, Beograd; dil adları ise cümle içinde küçük harfle yazılır: govorim turski, učim srpski!", "startMs": 62669, "endMs": 77713 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Ülke / Şehir → iz + Genitiv Dönüştürücü",
+    "aciklama": "Yeri ve cümle kalıbını seç; dişil (-a → -e) ve eril (ünsüz → -a) Genitiv dönüşümünü gör.",
+    "gruplar": [
+      {
+        "etiket": "Yer",
+        "secenekler": [
+          { "id": "turska", "etiket": "Turska" },
+          { "id": "srbija", "etiket": "Srbija" },
+          { "id": "ankara", "etiket": "Ankara" },
+          { "id": "beograd", "etiket": "Beograd" },
+          { "id": "istanbul", "etiket": "Istanbul" }
+        ]
+      },
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          { "id": "ben", "etiket": "Ben …'denim" },
+          { "id": "o", "etiket": "O …'dan" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "turska|ben": { "sr": "Iz Turske sam.", "cins": "disil", "vurgu": "Turske", "tr": "Türkiye'denim. (Ja sam iz Turske.)", "kural": "Turska (dişil -a) → iz Turske (-e)." },
+      "turska|o": { "sr": "On je iz Turske.", "cins": "disil", "vurgu": "Turske", "tr": "O Türkiye'den.", "kural": "Turska → iz Turske (-a → -e)." },
+      "srbija|ben": { "sr": "Iz Srbije sam.", "cins": "disil", "vurgu": "Srbije", "tr": "Sırbistan'danım.", "kural": "Srbija (dişil -a) → iz Srbije (-e)." },
+      "srbija|o": { "sr": "Ona je iz Srbije.", "cins": "disil", "vurgu": "Srbije", "tr": "O (kadın) Sırbistan'dan.", "kural": "Srbija → iz Srbije." },
+      "ankara|ben": { "sr": "Iz Ankare sam.", "cins": "disil", "vurgu": "Ankare", "tr": "Ankara'danım. (Mi smo iz Ankare.)", "kural": "Ankara (dişil -a) → iz Ankare (-e)." },
+      "ankara|o": { "sr": "Ana je iz Ankare.", "cins": "disil", "vurgu": "Ankare", "tr": "Ana Ankara'dan.", "kural": "Ankara → iz Ankare." },
+      "beograd|ben": { "sr": "Iz Beograda sam.", "cins": "eril", "vurgu": "Beograda", "tr": "Belgrad'danım.", "kural": "Beograd (eril, ünsüz) → iz Beograda (+ -a)." },
+      "beograd|o": { "sr": "On je iz Beograda.", "cins": "eril", "vurgu": "Beograda", "tr": "O Belgrad'dan.", "kural": "Beograd → iz Beograda." },
+      "istanbul|ben": { "sr": "Iz Istanbula sam.", "cins": "eril", "vurgu": "Istanbula", "tr": "İstanbul'danım.", "kural": "Istanbul (eril, ünsüz) → iz Istanbula (+ -a)." },
+      "istanbul|o": { "sr": "Ona je iz Istanbula.", "cins": "eril", "vurgu": "Istanbula", "tr": "O (kadın) İstanbul'dan.", "kural": "Istanbul → iz Istanbula." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Biz Ankara'danız.",
+        "kelimeler": ["Mi", "smo", "iz", "Ankare."],
+        "alternatifler": ["Iz Ankare smo."],
+        "kural": "mi → smo; Ankara (dişil -a) → iz Ankare (-e)."
+      },
+      {
+        "tr": "Onlar Almanya'dan.",
+        "kelimeler": ["Oni", "su", "iz", "Nemačke."],
+        "alternatifler": ["Iz Nemačke su."],
+        "kural": "oni → su; Nemačka (dişil -a) → iz Nemačke (-e)."
+      }
+    ]
+  }
+}

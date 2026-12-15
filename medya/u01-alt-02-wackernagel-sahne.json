@@ -1,0 +1,195 @@
+{
+  "surum": 3,
+  "id": "u01-alt-02-wackernagel",
+  "unite": "unite-01",
+  "sahneler": [
+    {
+      "id": "klitik_donusum",
+      "baslik": "1. Klitik FLIP",
+      "altyaziBaslik": "Özne Düşünce Klitik İlk Kelimenin Arkasına Uçar",
+      "ornekSr": "Student sam.",
+      "startMs": 220,
+      "endMs": 15842,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Wackernagel Yasası: Klitik Daima 2. Konumda",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Başlangıç · Zamirli",
+            "aciklama": "Özne Ja 1. sırada iken klitik sam 2. sıradadır.",
+            "parcalar": [
+              { "id": "ozne", "metin": "Ja", "alt": "1 · Özne", "rol": "notr" },
+              { "id": "sam", "metin": "sam", "alt": "2 · Klitik", "rol": "warn" },
+              { "id": "stud", "metin": "student.", "alt": "3 · Meslek", "rol": "ok" }
+            ]
+          },
+          {
+            "ms": 6155,
+            "etiket": "Zamir Düşünce → Student Başa!",
+            "aciklama": "sam vurgusuzdur, 1. sırada kalamaz — student 1. sıraya geçer, sam 2. sıraya kilitlenir!",
+            "parcalar": [
+              { "id": "stud", "metin": "Student", "alt": "1 · Vurgulu", "rol": "ok" },
+              { "id": "sam", "metin": "sam.", "alt": "2 · Klitik", "rol": "warn" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "klitik_tahmin",
+      "baslik": "2. Başta Kalamaz",
+      "altyaziBaslik": "sam ve se Klitiktir — Cümle Başında Yasak (Aktif Tahmin)",
+      "ornekSr": "Zovem se Enes.",
+      "startMs": 15842,
+      "endMs": 44146,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Klitik se Cümle Başında",
+            "rol": "bad",
+            "gosterMs": 16200,
+            "parcalar": [
+              { "metin": "✗ ", "rol": "bad" },
+              { "metin": "Se", "rol": "bad", "altCizgi": true },
+              { "metin": " zovem Ana.", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "✓ İlk Kelime + se (2. Konum)",
+            "rol": "ok",
+            "gosterMs": 19500,
+            "parcalar": [
+              { "metin": "✓ Zovem ", "rol": "acc" },
+              { "metin": "se", "rol": "warn", "altCizgi": true },
+              { "metin": " Ana.", "rol": "ok" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Adım Ana' cümlesinde hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Se zovem Ana." },
+            { "id": "dogru", "metin": "Zovem se Ana." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! se klitiktir, başta duramaz; Zovem se Ana. veya Ja se zovem Ana. doğrudur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! se cümlenin ilk kelimesi olamaz; doğrusu: Zovem se Ana.",
+          "kilitDurum": "Cevap: Zovem se Ana.",
+          "kilitMesaj": "Doğru cevap: Zovem se Ana. | Ja se zovem Ana. (se daima 2. konumda).",
+          "soruBasMs": 23606,
+          "geriSayimBasMs": 32736,
+          "geriSayimBitMs": 34286,
+          "cevapBasMs": 34286
+        }
+      }
+    },
+    {
+      "id": "se_ozet",
+      "baslik": "3. sam & se Özet",
+      "altyaziBaslik": "İlk Vurgulu Sözcük + Klitik (2. Konum)",
+      "ornekSr": "Ja se zovem Enes.",
+      "startMs": 44146,
+      "endMs": 59464,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "biti Klitikleri (2. Konum)",
+            "rol": "warn",
+            "gosterMs": 44600,
+            "parcalar": [
+              { "metin": "Dobro ", "rol": "notr" },
+              { "metin": "sam", "rol": "warn" },
+              { "metin": ". · Iz Turske ", "rol": "notr" },
+              { "metin": "sam", "rol": "warn" },
+              { "metin": ".", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "se Klitiği (2. Konum)",
+            "rol": "acc",
+            "gosterMs": 50000,
+            "parcalar": [
+              { "metin": "Zovem ", "rol": "acc" },
+              { "metin": "se", "rol": "warn" },
+              { "metin": " Enes. · Ja ", "rol": "notr" },
+              { "metin": "se", "rol": "warn" },
+              { "metin": " zovem Enes.", "rol": "notr" }
+            ]
+          }
+        ],
+        "ozetBaslik": "ALTIN WACKERNAGEL KURALI",
+        "ozetGosterMs": 54000,
+        "ozetParcalar": [
+          { "metin": "sam / si / je / smo / ste / su / se", "rol": "warn" },
+          { "metin": " → ", "rol": "notr" },
+          { "metin": "ASLA 1. sırada değil, DAİMA 2. konumda!", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "klitik_donusum", "lang": "tr", "text": "Ja sam student cümlesinde özne ja varken sam ikinci konumdadır.", "startMs": 220, "endMs": 5915 },
+    { "index": 2, "sahneId": "klitik_donusum", "lang": "tr", "text": "Özne ja düştüğünde sam asla birinci sıraya oturamaz; student başa geçer, sam yine ikinci sırada kalır: Student sam!", "startMs": 6155, "endMs": 15482 },
+    { "index": 3, "sahneId": "klitik_tahmin", "lang": "tr", "text": "Aynı kural dönüşlü se klitik zamiri için de geçerlidir: se asla cümlenin ilk kelimesi olamaz.", "startMs": 15842, "endMs": 23386 },
+    { "index": 4, "sahneId": "klitik_tahmin", "lang": "tr", "text": "Tahmin et: 'Adım Ana' demek için hangisi doğru? Se zovem Ana mı, yoksa Zovem se Ana mı? Düşün!", "startMs": 23606, "endMs": 32736 },
+    { "index": 5, "sahneId": "klitik_tahmin", "lang": "tr", "text": "Doğru cevap: Zovem se Ana! İstersen başına zamir koyup Ja se zovem Ana da diyebilirsin; se yine ikinci konumda kalır.", "startMs": 34286, "endMs": 43786 },
+    { "index": 6, "sahneId": "se_ozet", "lang": "tr", "text": "Altın kuralı unutma: sam, si, je, smo, ste, su ve se daima cümlenin ikinci konumundadır: Dobro sam, Iz Turske sam, Zovem se Enes!", "startMs": 44146, "endMs": 59064 }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Klitik 2. Konum FLIP Laboratuvarı",
+    "aciklama": "Zamirli, zamirsiz ve ad cümlelerinde sam/se klitiklerinin 2. konuma uçuşunu gör.",
+    "durumlar": [
+      {
+        "id": "zovem_zamirsiz",
+        "etiket": "Zovem se Enes.",
+        "kural": "Özne ja yoksa fiil Zovem 1., klitik se 2. sıradadır.",
+        "parcalar": [
+          { "id": "fiil", "metin": "Zovem", "alt": "1 · Fiil", "rol": "acc" },
+          { "id": "se", "metin": "se", "alt": "2 · Klitik", "rol": "warn" },
+          { "id": "ad", "metin": "Enes.", "alt": "3 · Ad", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "zovem_zamirli",
+        "etiket": "Ja se zovem Enes.",
+        "kural": "Özne Ja başa gelirse se yine 2. konumda kalır; Zovem 3. sıraya kayar!",
+        "parcalar": [
+          { "id": "ozne", "metin": "Ja", "alt": "1 · Özne", "rol": "notr" },
+          { "id": "se", "metin": "se", "alt": "2 · Klitik", "rol": "warn" },
+          { "id": "fiil", "metin": "zovem", "alt": "3 · Fiil", "rol": "acc" },
+          { "id": "ad", "metin": "Enes.", "alt": "4 · Ad", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "dobro_sam",
+        "etiket": "Dobro sam, hvala.",
+        "kural": "sam başta kalamaz; Dobro 1. sırayı alır, sam 2. sırada oturur.",
+        "parcalar": [
+          { "id": "durum", "metin": "Dobro", "alt": "1 · Durum", "rol": "ok" },
+          { "id": "sam", "metin": "sam,", "alt": "2 · Klitik", "rol": "warn" },
+          { "id": "ek", "metin": "hvala.", "alt": "Teşekkür", "rol": "notr" }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Adım Enes.",
+        "kelimeler": ["Zovem", "se", "Enes."],
+        "alternatifler": ["Ja se zovem Enes."],
+        "kural": "se klitiktir, Zovem kelimesinden hemen sonra 2. konuma gelir."
+      },
+      {
+        "tr": "Öğrenciyim. (erkek, zamirsiz)",
+        "kelimeler": ["Student", "sam."],
+        "kural": "sam cümle başında duramaz → Student sam."
+      }
+    ]
+  }
+}

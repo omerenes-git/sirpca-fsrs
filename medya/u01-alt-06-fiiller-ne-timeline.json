@@ -1,0 +1,169 @@
+{
+  "id": "u01-alt-06-fiiller-ne",
+  "unite": "unite-01",
+  "baslik": "Konuşma Fiilleri ve Ayrı Olumsuzluk (ne)",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 58667,
+  "durationInFrames": 1761,
+  "sahneler": [
+    {
+      "id": "fiil_tablo",
+      "baslik": "1. -im / -am / -em",
+      "altyaziBaslik": "govoriti (govorim) · pričati (pričam) · učiti (učim) · razumeti (razumem)",
+      "ornekSr": "Ja govorim srpski.",
+      "startMs": 220,
+      "endMs": 19039,
+      "startFrame": 7,
+      "endFrame": 571,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "fiil_tablo",
+          "lang": "tr",
+          "text": "Dört temel iletişim fiilini birinci tekilde öğren: govoriti → govorim, učiti → učim, pričati → pričam, razumeti → razumem!",
+          "startMs": 220,
+          "endMs": 11677,
+          "startFrame": 7,
+          "endFrame": 350
+        },
+        {
+          "index": 2,
+          "sahneId": "fiil_tablo",
+          "lang": "tr",
+          "text": "Çekim eki köke uyar: mi govorimo, vi govorite, ona razume!",
+          "startMs": 11917,
+          "endMs": 18679,
+          "startFrame": 358,
+          "endFrame": 560
+        }
+      ]
+    },
+    {
+      "id": "ne_tahmin",
+      "baslik": "2. Ayrı ne vs nisam",
+      "altyaziBaslik": "Normal Fiilde ne Ayrı Yazılır: Ne govorim engleski.",
+      "ornekSr": "Ne razumem brzo.",
+      "startMs": 19039,
+      "endMs": 47859,
+      "startFrame": 571,
+      "endFrame": 1436,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "ne_tahmin",
+          "lang": "tr",
+          "text": "Dikkat: nisam sadece biti fiiline özeldir; normal fiilleri olumsuz yaparken fiilin hemen önüne ayrı ne konur.",
+          "startMs": 19039,
+          "endMs": 28457,
+          "startFrame": 571,
+          "endFrame": 854
+        },
+        {
+          "index": 4,
+          "sahneId": "ne_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'İngilizce konuşmuyorum' nasıl söylenir? Nisam govorim engleski mi, yoksa Ne govorim engleski mi? Düşün!",
+          "startMs": 28677,
+          "endMs": 38758,
+          "startFrame": 860,
+          "endFrame": 1163
+        },
+        {
+          "index": 5,
+          "sahneId": "ne_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Ne govorim engleski! Normal fiillerde ne daima ayrı yazılır.",
+          "startMs": 40308,
+          "endMs": 47499,
+          "startFrame": 1209,
+          "endFrame": 1425
+        }
+      ]
+    },
+    {
+      "id": "fiil_ozet",
+      "baslik": "3. Olumlu & Olumsuz",
+      "altyaziBaslik": "biti (nisam) vs Normal Fiil (ne + fiil) · Dil Adı Küçük",
+      "ornekSr": "Učim srpski.",
+      "startMs": 47859,
+      "endMs": 58667,
+      "startFrame": 1436,
+      "endFrame": 1761,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "fiil_ozet",
+          "lang": "tr",
+          "text": "Özet: Učim srpski, govorim malo, ne razumem brzo! Dil adları küçük harfle, ne ise normal fiilden ayrı yazılır.",
+          "startMs": 47859,
+          "endMs": 58267,
+          "startFrame": 1436,
+          "endFrame": 1748
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "fiil_tablo",
+      "lang": "tr",
+      "text": "Dört temel iletişim fiilini birinci tekilde öğren: govoriti → govorim, učiti → učim, pričati → pričam, razumeti → razumem!",
+      "startMs": 220,
+      "endMs": 11677,
+      "startFrame": 7,
+      "endFrame": 350
+    },
+    {
+      "index": 2,
+      "sahneId": "fiil_tablo",
+      "lang": "tr",
+      "text": "Çekim eki köke uyar: mi govorimo, vi govorite, ona razume!",
+      "startMs": 11917,
+      "endMs": 18679,
+      "startFrame": 358,
+      "endFrame": 560
+    },
+    {
+      "index": 3,
+      "sahneId": "ne_tahmin",
+      "lang": "tr",
+      "text": "Dikkat: nisam sadece biti fiiline özeldir; normal fiilleri olumsuz yaparken fiilin hemen önüne ayrı ne konur.",
+      "startMs": 19039,
+      "endMs": 28457,
+      "startFrame": 571,
+      "endFrame": 854
+    },
+    {
+      "index": 4,
+      "sahneId": "ne_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'İngilizce konuşmuyorum' nasıl söylenir? Nisam govorim engleski mi, yoksa Ne govorim engleski mi? Düşün!",
+      "startMs": 28677,
+      "endMs": 38758,
+      "startFrame": 860,
+      "endFrame": 1163
+    },
+    {
+      "index": 5,
+      "sahneId": "ne_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Ne govorim engleski! Normal fiillerde ne daima ayrı yazılır.",
+      "startMs": 40308,
+      "endMs": 47499,
+      "startFrame": 1209,
+      "endFrame": 1425
+    },
+    {
+      "index": 6,
+      "sahneId": "fiil_ozet",
+      "lang": "tr",
+      "text": "Özet: Učim srpski, govorim malo, ne razumem brzo! Dil adları küçük harfle, ne ise normal fiilden ayrı yazılır.",
+      "startMs": 47859,
+      "endMs": 58267,
+      "startFrame": 1436,
+      "endFrame": 1748
+    }
+  ]
+}

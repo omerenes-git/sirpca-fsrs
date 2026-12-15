@@ -1,0 +1,293 @@
+{
+  "id": "u01-tanisma",
+  "unite": "unite-01",
+  "baslik": "Tanışma ve Selamlaşma: biti, Wackernagel Klitikleri ve iz + Genitiv",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 129178,
+  "durationInFrames": 3876,
+  "sahneler": [
+    {
+      "id": "biti_tablo",
+      "baslik": "1. biti Çekimi",
+      "altyaziBaslik": "Şahıs Zamirleri ve biti Kısa / Olumsuz Biçimleri",
+      "ornekSr": "Ja sam student.",
+      "startMs": 220,
+      "endMs": 25159,
+      "startFrame": 7,
+      "endFrame": 755,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "biti_tablo",
+          "lang": "tr",
+          "text": "Sırpçada olmak fiili biti kişiyle çekilir: ja sam, ti si, on ona ono je, mi smo, vi ste, oni su!",
+          "startMs": 220,
+          "endMs": 12038,
+          "startFrame": 7,
+          "endFrame": 361
+        },
+        {
+          "index": 2,
+          "sahneId": "biti_tablo",
+          "lang": "tr",
+          "text": "Mesleklerde artikel yoktur: Ja sam student, Ona je nastavnica. Olumsuzda ise ne ile sam birleşir: nisam, nisi, nije!",
+          "startMs": 12278,
+          "endMs": 24799,
+          "startFrame": 368,
+          "endFrame": 744
+        }
+      ]
+    },
+    {
+      "id": "wackernagel_donusum",
+      "baslik": "2. Klitik 2. Konum",
+      "altyaziBaslik": "Wackernagel Kuralı: Kısa Klitikler Daima 2. Konumda",
+      "ornekSr": "Zovem se Enes.",
+      "startMs": 25159,
+      "endMs": 51186,
+      "startFrame": 755,
+      "endFrame": 1536,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "wackernagel_donusum",
+          "lang": "tr",
+          "text": "Kısa biçimler sam, si, je, smo, ste, su ve se klitiktir, yani vurgusuzdur ve asla cümle başında duramaz!",
+          "startMs": 25159,
+          "endMs": 37428,
+          "startFrame": 755,
+          "endFrame": 1123
+        },
+        {
+          "index": 4,
+          "sahneId": "wackernagel_donusum",
+          "lang": "tr",
+          "text": "Özne düşse bile cümlenin ilk vurgulu kelimesinden hemen sonra ikinci konuma geçer: Ja sam student yerine Student sam, Ja se zovem Enes yerine Zovem se Enes!",
+          "startMs": 37668,
+          "endMs": 50826,
+          "startFrame": 1130,
+          "endFrame": 1525
+        }
+      ]
+    },
+    {
+      "id": "klitik_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Wackernagel Klitik Sırası (Aktif Tahmin)",
+      "ornekSr": "Student sam.",
+      "startMs": 51186,
+      "endMs": 78552,
+      "startFrame": 1536,
+      "endFrame": 2357,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "klitik_tahmin",
+          "lang": "tr",
+          "text": "Türkçede 'Öğrenciyim' derken tek kelime kurarız ama Sırpçada kısa klitik başa gelemez.",
+          "startMs": 51186,
+          "endMs": 58017,
+          "startFrame": 1536,
+          "endFrame": 1741
+        },
+        {
+          "index": 6,
+          "sahneId": "klitik_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Öğrenciyim' cümlesinde hangisi doğru? Sam student mı, yoksa Student sam mı? Düşün!",
+          "startMs": 58237,
+          "endMs": 66961,
+          "startFrame": 1747,
+          "endFrame": 2009
+        },
+        {
+          "index": 7,
+          "sahneId": "klitik_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Student sam! Kısa sam cümle başında kalamaz; ama vurgulanan nisam cümle başında durabilir: Nisam student!",
+          "startMs": 68511,
+          "endMs": 78192,
+          "startFrame": 2055,
+          "endFrame": 2346
+        }
+      ]
+    },
+    {
+      "id": "iz_genitiv_sandvic",
+      "baslik": "4. iz + Genitiv",
+      "altyaziBaslik": "Köken Bildirme: iz + Genitiv (Dişil -a → -e · Eril → -a)",
+      "ornekSr": "Iz Turske sam.",
+      "startMs": 78552,
+      "endMs": 101795,
+      "startFrame": 2357,
+      "endFrame": 3054,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "iz_genitiv_sandvic",
+          "lang": "tr",
+          "text": "Nerelisin sorusuna iz edatı artı Genitiv ile cevap verilir: a ile biten dişil adlar e olur, Turska → iz Turske, Srbija → iz Srbije!",
+          "startMs": 78552,
+          "endMs": 92271,
+          "startFrame": 2357,
+          "endFrame": 2768
+        },
+        {
+          "index": 9,
+          "sahneId": "iz_genitiv_sandvic",
+          "lang": "tr",
+          "text": "Ünsüzle biten eril şehir adları ise sonuna a alır: Beograd → iz Beograda, Istanbul → iz Istanbula!",
+          "startMs": 92511,
+          "endMs": 101435,
+          "startFrame": 2775,
+          "endFrame": 3043
+        }
+      ]
+    },
+    {
+      "id": "soru_ne_ozet",
+      "baslik": "5. Soru & ne",
+      "altyaziBaslik": "Soru (Da li…? / ti vs vi) ve Ayrı Olumsuzluk (ne)",
+      "ornekSr": "Ne govorim brzo.",
+      "startMs": 101795,
+      "endMs": 129178,
+      "startFrame": 3054,
+      "endFrame": 3876,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "soru_ne_ozet",
+          "lang": "tr",
+          "text": "Sorular soru sözcüğüyle, Da li ile veya fiil artı li ile kurulur; samimi ti ve resmî vi ayrımına dikkat et: Odakle si? Odakle ste?",
+          "startMs": 101795,
+          "endMs": 114934,
+          "startFrame": 3054,
+          "endFrame": 3448
+        },
+        {
+          "index": 11,
+          "sahneId": "soru_ne_ozet",
+          "lang": "tr",
+          "text": "Normal fiillerde ne ayrı yazılır: Ne govorim brzo. Özet: klitikleri ikinci konumda tut, iz sonrası Genitiv ekini unutma ve dil adlarını küçük harfle yaz!",
+          "startMs": 115174,
+          "endMs": 128778,
+          "startFrame": 3455,
+          "endFrame": 3863
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "biti_tablo",
+      "lang": "tr",
+      "text": "Sırpçada olmak fiili biti kişiyle çekilir: ja sam, ti si, on ona ono je, mi smo, vi ste, oni su!",
+      "startMs": 220,
+      "endMs": 12038,
+      "startFrame": 7,
+      "endFrame": 361
+    },
+    {
+      "index": 2,
+      "sahneId": "biti_tablo",
+      "lang": "tr",
+      "text": "Mesleklerde artikel yoktur: Ja sam student, Ona je nastavnica. Olumsuzda ise ne ile sam birleşir: nisam, nisi, nije!",
+      "startMs": 12278,
+      "endMs": 24799,
+      "startFrame": 368,
+      "endFrame": 744
+    },
+    {
+      "index": 3,
+      "sahneId": "wackernagel_donusum",
+      "lang": "tr",
+      "text": "Kısa biçimler sam, si, je, smo, ste, su ve se klitiktir, yani vurgusuzdur ve asla cümle başında duramaz!",
+      "startMs": 25159,
+      "endMs": 37428,
+      "startFrame": 755,
+      "endFrame": 1123
+    },
+    {
+      "index": 4,
+      "sahneId": "wackernagel_donusum",
+      "lang": "tr",
+      "text": "Özne düşse bile cümlenin ilk vurgulu kelimesinden hemen sonra ikinci konuma geçer: Ja sam student yerine Student sam, Ja se zovem Enes yerine Zovem se Enes!",
+      "startMs": 37668,
+      "endMs": 50826,
+      "startFrame": 1130,
+      "endFrame": 1525
+    },
+    {
+      "index": 5,
+      "sahneId": "klitik_tahmin",
+      "lang": "tr",
+      "text": "Türkçede 'Öğrenciyim' derken tek kelime kurarız ama Sırpçada kısa klitik başa gelemez.",
+      "startMs": 51186,
+      "endMs": 58017,
+      "startFrame": 1536,
+      "endFrame": 1741
+    },
+    {
+      "index": 6,
+      "sahneId": "klitik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Öğrenciyim' cümlesinde hangisi doğru? Sam student mı, yoksa Student sam mı? Düşün!",
+      "startMs": 58237,
+      "endMs": 66961,
+      "startFrame": 1747,
+      "endFrame": 2009
+    },
+    {
+      "index": 7,
+      "sahneId": "klitik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Student sam! Kısa sam cümle başında kalamaz; ama vurgulanan nisam cümle başında durabilir: Nisam student!",
+      "startMs": 68511,
+      "endMs": 78192,
+      "startFrame": 2055,
+      "endFrame": 2346
+    },
+    {
+      "index": 8,
+      "sahneId": "iz_genitiv_sandvic",
+      "lang": "tr",
+      "text": "Nerelisin sorusuna iz edatı artı Genitiv ile cevap verilir: a ile biten dişil adlar e olur, Turska → iz Turske, Srbija → iz Srbije!",
+      "startMs": 78552,
+      "endMs": 92271,
+      "startFrame": 2357,
+      "endFrame": 2768
+    },
+    {
+      "index": 9,
+      "sahneId": "iz_genitiv_sandvic",
+      "lang": "tr",
+      "text": "Ünsüzle biten eril şehir adları ise sonuna a alır: Beograd → iz Beograda, Istanbul → iz Istanbula!",
+      "startMs": 92511,
+      "endMs": 101435,
+      "startFrame": 2775,
+      "endFrame": 3043
+    },
+    {
+      "index": 10,
+      "sahneId": "soru_ne_ozet",
+      "lang": "tr",
+      "text": "Sorular soru sözcüğüyle, Da li ile veya fiil artı li ile kurulur; samimi ti ve resmî vi ayrımına dikkat et: Odakle si? Odakle ste?",
+      "startMs": 101795,
+      "endMs": 114934,
+      "startFrame": 3054,
+      "endFrame": 3448
+    },
+    {
+      "index": 11,
+      "sahneId": "soru_ne_ozet",
+      "lang": "tr",
+      "text": "Normal fiillerde ne ayrı yazılır: Ne govorim brzo. Özet: klitikleri ikinci konumda tut, iz sonrası Genitiv ekini unutma ve dil adlarını küçük harfle yaz!",
+      "startMs": 115174,
+      "endMs": 128778,
+      "startFrame": 3455,
+      "endFrame": 3863
+    }
+  ]
+}

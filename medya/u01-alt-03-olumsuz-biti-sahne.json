@@ -1,0 +1,191 @@
+{
+  "surum": 3,
+  "id": "u01-alt-03-olumsuz-biti",
+  "unite": "unite-01",
+  "sahneler": [
+    {
+      "id": "nisam_sandvic",
+      "baslik": "1. Kaynaşma",
+      "altyaziBaslik": "ne + sam → Tek Kelime nisam (Ayrı Yazılmaz!)",
+      "ornekSr": "Nisam student.",
+      "startMs": 220,
+      "endMs": 18612,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Olumsuz biti: Kaynaşma Formülü",
+        "etiket": "Tek Kelime Olur",
+        "parcalar": [
+          { "metin": "ne", "alt": "olumsuzluk", "rol": "warn", "gosterMs": 800 },
+          { "metin": "sam / si / je", "alt": "kısa biti", "rol": "acc", "gosterMs": 3200 }
+        ],
+        "sonuc": { "metin": "nisam · nisi · nije", "alt": "Kaynaşmış Tek Kelime", "gosterMs": 6200 },
+        "ornekler": [
+          { "on": "mi → ", "vurgulu": "nismo", "gosterMs": 10000 },
+          { "on": "vi → ", "vurgulu": "niste", "gosterMs": 12200 },
+          { "on": "oni → ", "vurgulu": "nisu", "gosterMs": 14400 }
+        ],
+        "istisna": {
+          "kural": "Dikkat: ",
+          "aciklama": "Normal fiillerde ne ayrıdır, yalnız biti kaynaşır: ",
+          "ornekler": "Nisam student. · Ona nije nastavnica.",
+          "gosterMs": 15500
+        }
+      }
+    },
+    {
+      "id": "nisam_tahmin",
+      "baslik": "2. ne sam Tuzağı",
+      "altyaziBaslik": "Ja ne sam student YANLIŞ → Ja nisam student DOĞRU",
+      "ornekSr": "Ona nije nastavnica.",
+      "startMs": 18612,
+      "endMs": 45822,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Ayrı ne + sam YAZILMAZ",
+            "rol": "bad",
+            "gosterMs": 19000,
+            "parcalar": [
+              { "metin": "✗ Ja ", "rol": "bad" },
+              { "metin": "ne sam", "rol": "bad", "altCizgi": true },
+              { "metin": " student.", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "✓ Kaynaşmış nisam",
+            "rol": "ok",
+            "gosterMs": 21500,
+            "parcalar": [
+              { "metin": "✓ ", "rol": "ok" },
+              { "metin": "Nisam", "rol": "ok", "altCizgi": true },
+              { "metin": " student. / Ja ", "rol": "notr" },
+              { "metin": "nisam", "rol": "ok" },
+              { "metin": " student.", "rol": "notr" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Ben öğrenci değilim' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Ja ne sam student." },
+            { "id": "dogru", "metin": "Nisam student." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! biti olumsuzunda ne + sam kaynaşarak tek kelime nisam olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! biti fiilinde ne ayrı yazılmaz; doğrusu Nisam student. veya Ja nisam student.",
+          "kilitDurum": "Cevap: Nisam student.",
+          "kilitMesaj": "Doğru cevap: Nisam student. | Ja nisam student.",
+          "soruBasMs": 24678,
+          "geriSayimBasMs": 33948,
+          "geriSayimBitMs": 35498,
+          "cevapBasMs": 35498
+        }
+      }
+    },
+    {
+      "id": "nisam_ozet",
+      "baslik": "3. Başta Durabilir",
+      "altyaziBaslik": "Olumsuz biti Vurguludur — Cümle Başında Serbesttir",
+      "ornekSr": "Nismo iz Italije.",
+      "startMs": 45822,
+      "endMs": 58743,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Olumlu: Klitik (Başta Yasak)",
+            "rol": "warn",
+            "gosterMs": 46200,
+            "parcalar": [
+              { "metin": "✗ Sam student. → ", "rol": "bad" },
+              { "metin": "Student sam.", "rol": "ok" }
+            ]
+          },
+          {
+            "baslik": "Olumsuz: Vurgulu (Başta Serbest!)",
+            "rol": "ok",
+            "gosterMs": 51000,
+            "parcalar": [
+              { "metin": "✓ ", "rol": "ok" },
+              { "metin": "Nisam", "rol": "acc" },
+              { "metin": " iz Beograda. · ", "rol": "notr" },
+              { "metin": "Nismo", "rol": "acc" },
+              { "metin": " iz Italije.", "rol": "notr" }
+            ]
+          }
+        ],
+        "ozetBaslik": "OLUMSUZ BİTİ ÖZETİ",
+        "ozetGosterMs": 54500,
+        "ozetParcalar": [
+          { "metin": "nisam · nisi · nije · nismo · niste · nisu", "rol": "acc" },
+          { "metin": " — ", "rol": "notr" },
+          { "metin": "vurguludur, başta durabilir!", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "nisam_sandvic", "lang": "tr", "text": "Normal fiillerde ne ayrı yazılır ama biti yardımcı fiilinde ne ile kısa biçim birleşir: ne artı sam olur nisam!", "startMs": 220, "endMs": 9469 },
+    { "index": 2, "sahneId": "nisam_sandvic", "lang": "tr", "text": "Tam çekim: nisam, nisi, nije, nismo, niste, nisu!", "startMs": 9709, "endMs": 18252 },
+    { "index": 3, "sahneId": "nisam_tahmin", "lang": "tr", "text": "Türkçe mantıkla ne ve sam kelimelerini ayrı yazmak çok sık yapılan bir hatadır.", "startMs": 18612, "endMs": 24458 },
+    { "index": 4, "sahneId": "nisam_tahmin", "lang": "tr", "text": "Tahmin et: 'Ben öğrenci değilim' nasıl söylenir? Ja ne sam student mı, yoksa Nisam student mı? Düşün!", "startMs": 24678, "endMs": 33948 },
+    { "index": 5, "sahneId": "nisam_tahmin", "lang": "tr", "text": "Doğru cevap: Nisam student! biti olumsuzunda asla ayrı ne sam kullanılmaz; kaynaşmış nisam gerekir.", "startMs": 35498, "endMs": 45462 },
+    { "index": 6, "sahneId": "nisam_ozet", "lang": "tr", "text": "Önemli avantaj: sam klitiktir başta duramaz ama nisam vurguludur ve cümle başında rahatça durabilir: Nisam iz Beograda, Nismo iz Italije!", "startMs": 45822, "endMs": 58343 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Olumlu ↔ Olumsuz biti Dönüştürücü",
+    "aciklama": "Kişiyi ve cümle kutbunu seç; klitik 2. konum kuralı ile vurgulu nisam farkını karşılaştır.",
+    "gruplar": [
+      {
+        "etiket": "Kişi",
+        "secenekler": [
+          { "id": "ja", "etiket": "ja (ben)" },
+          { "id": "ti", "etiket": "ti (sen)" },
+          { "id": "ona", "etiket": "ona (o kadın)" },
+          { "id": "mi", "etiket": "mi (biz)" },
+          { "id": "vi", "etiket": "vi (siz)" },
+          { "id": "oni", "etiket": "oni (onlar)" }
+        ]
+      },
+      {
+        "etiket": "Kutup",
+        "secenekler": [
+          { "id": "olumlu", "etiket": "Olumlu" },
+          { "id": "olumsuz", "etiket": "Olumsuz" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|olumlu": { "sr": "Student sam.", "vurgu": "sam", "tr": "Öğrenciyim. (Ja sam student.)", "kural": "Kısa sam klitiktir, başta duramaz." },
+      "ja|olumsuz": { "sr": "Nisam student.", "vurgu": "Nisam", "tr": "Öğrenci değilim. (Ja nisam student.)", "kural": "nisam vurgulu olduğu için cümle başında serbesttir." },
+      "ti|olumlu": { "sr": "Iz Srbije si.", "vurgu": "si", "tr": "Sırbistan'dansın. (Ti si iz Srbije.)", "kural": "ti → kısa si 2. konumda." },
+      "ti|olumsuz": { "sr": "Nisi iz Beograda.", "vurgu": "Nisi", "tr": "Belgrad'dan değilsin.", "kural": "ne + si → nisi (başa gelebilir)." },
+      "ona|olumlu": { "sr": "Ona je nastavnica.", "vurgu": "je", "tr": "O öğretmen.", "kural": "3. tekil → je 2. konumda." },
+      "ona|olumsuz": { "sr": "Ona nije nastavnica.", "vurgu": "nije", "tr": "O öğretmen değil. (Nije nastavnica.)", "kural": "ne + je → nije (asla *ne je değil)." },
+      "mi|olumlu": { "sr": "Iz Turske smo.", "vurgu": "smo", "tr": "Türkiye'deniz. (Mi smo iz Turske.)", "kural": "mi → smo 2. konumda." },
+      "mi|olumsuz": { "sr": "Nismo iz Italije.", "vurgu": "Nismo", "tr": "İtalya'dan değiliz.", "kural": "ne + smo → nismo." },
+      "vi|olumlu": { "sr": "Vi ste iz Istanbula.", "vurgu": "ste", "tr": "İstanbul'dansınız.", "kural": "vi → ste 2. konumda." },
+      "vi|olumsuz": { "sr": "Vi niste iz Turske.", "vurgu": "niste", "tr": "Türkiye'den değilsiniz. (Niste iz Turske.)", "kural": "ne + ste → niste." },
+      "oni|olumlu": { "sr": "Oni su studenti.", "vurgu": "su", "tr": "Onlar öğrenciler.", "kural": "oni → su 2. konumda." },
+      "oni|olumsuz": { "sr": "Oni nisu studenti.", "vurgu": "nisu", "tr": "Onlar öğrenci değiller. (Nisu studenti.)", "kural": "ne + su → nisu." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Öğrenci değilim. (kadın, zamirsiz)",
+        "kelimeler": ["Nisam", "studentkinja."],
+        "alternatifler": ["Ja nisam studentkinja."],
+        "kural": "nisam vurgulu tek kelimedir, cümle başında durabilir; kadın öğrenci studentkinja."
+      },
+      {
+        "tr": "Marko Belgradlı değil.",
+        "kelimeler": ["Marko", "nije", "iz", "Beograda."],
+        "kural": "3. tekil olumsuz nije; iz + Beograd → iz Beograda."
+      }
+    ]
+  }
+}

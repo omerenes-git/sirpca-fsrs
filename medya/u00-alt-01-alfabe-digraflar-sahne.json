@@ -1,0 +1,211 @@
+{
+  "surum": 3,
+  "id": "u00-alt-01-alfabe-digraflar",
+  "unite": "unite-00",
+  "sahneler": [
+    {
+      "id": "ses_tablo",
+      "baslik": "1. 30 Harf",
+      "altyaziBaslik": "27 Tek Karakter + 3 Digraf = 30 Harf, Tek Ses",
+      "ornekSr": "Ovo je nova reč.",
+      "startMs": 220,
+      "endMs": 36500,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "Belgrad Ekavski Latin: 30 Harf = 30 Ses",
+        "etiket": "27 Tek + 3 Digraf",
+        "sutunlar": ["Harf", "Ses", "Örnek"],
+        "satirlar": [
+          {
+            "gosterMs": 800,
+            "odakBasMs": 1200,
+            "odakBitMs": 18027,
+            "rol": "acc",
+            "hucreler": [
+              { "metin": "27 Tek Harf", "rol": "acc" },
+              "Tek karakter, sabit ses",
+              {
+                "parcalar": [
+                  { "metin": "adresa", "rol": "notr" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "slovo", "rol": "acc" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "glas", "rol": "ok" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 18267,
+            "odakBasMs": 18267,
+            "odakBitMs": 36140,
+            "rol": "warn",
+            "hucreler": [
+              { "metin": "č · ć · š · ž · đ", "rol": "warn" },
+              "5 işaretli özel harf",
+              {
+                "parcalar": [
+                  { "metin": "reč", "rol": "warn" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "kuća", "rol": "acc" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "škola", "rol": "ok" },
+                  { "metin": " · ", "rol": "notr" },
+                  { "metin": "žena", "rol": "warn" }
+                ]
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 25000,
+          "rol": "ok",
+          "parcalar": [
+            { "metin": "Örnek: ", "rol": "notr" },
+            { "metin": "Ovo je nova reč.", "rol": "ok" },
+            { "metin": " (reč: dişil, ünsüzle biter)", "rol": "notr" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "digraf_sandvic",
+      "baslik": "2. 3 Digraf",
+      "altyaziBaslik": "İki Harf Birleşir, Tek Harf Olur: lj, nj, dž",
+      "ornekSr": "ljubav · konj · džak",
+      "startMs": 36500,
+      "endMs": 60068,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "İki Karakter = Tek Sırpça Harf (3 Digraf)",
+        "etiket": "lj · nj · dž",
+        "parcalar": [
+          { "metin": "l + j", "alt": "yumuşak ly", "rol": "acc", "gosterMs": 38500 },
+          { "metin": "n + j", "alt": "yumuşak ny", "rol": "warn", "gosterMs": 42000 },
+          { "metin": "d + ž", "alt": "sert c", "rol": "ok", "gosterMs": 45500 }
+        ],
+        "sonuc": { "metin": "lj · nj · dž", "alt": "Tek harf sayılır", "gosterMs": 49500 },
+        "ornekler": [
+          { "on": "lj → ", "vurgulu": "ljubav", "gosterMs": 51200 },
+          { "on": "nj → ", "vurgulu": "konj", "gosterMs": 53200 },
+          { "on": "dž → ", "vurgulu": "džak", "gosterMs": 55500 }
+        ],
+        "istisna": {
+          "kural": "Sözlük sırası: ",
+          "aciklama": "Büyük harfte ilk karakter büyür: ",
+          "ornekler": "Lj · Nj · Dž",
+          "gosterMs": 57200
+        }
+      }
+    },
+    {
+      "id": "digraf_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Sırpça Digraf Seçimi (Aktif Tahmin)",
+      "ornekSr": "Ovo je kratka vežba.",
+      "startMs": 60068,
+      "endMs": 88672,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Tek Karakter (j = y)",
+            "rol": "warn",
+            "gosterMs": 60500,
+            "parcalar": [
+              { "metin": "ja", "rol": "warn" },
+              { "metin": " · ", "rol": "notr" },
+              { "metin": "jutro", "rol": "warn" },
+              { "metin": " (yalnız y sesi)", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Digraf (nj = tek harf)",
+            "rol": "ok",
+            "gosterMs": 63500,
+            "parcalar": [
+              { "metin": "ko", "rol": "notr" },
+              { "metin": "nj", "rol": "ok", "altCizgi": true },
+              { "metin": " · kuhi", "rol": "notr" },
+              { "metin": "nj", "rol": "ok", "altCizgi": true },
+              { "metin": "a", "rol": "notr" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'konj' kelimesinin son Sırpça harfi hangisi?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "j" },
+            { "id": "dogru", "metin": "nj" }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! nj iki karakterle yazılır ama tek bir Sırpça harftir (digraf).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! n ve j burada ayrılmaz; son harf nj digrafıdır.",
+          "kilitDurum": "Cevap: nj",
+          "kilitMesaj": "Doğru cevap: nj (lj, nj, dž iki karakterli tek harftir).",
+          "soruBasMs": 67883,
+          "geriSayimBasMs": 77286,
+          "geriSayimBitMs": 78836,
+          "cevapBasMs": 78836
+        }
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "ses_tablo", "lang": "tr", "text": "Belgrad Ekavski Latin alfabesinde tam otuz harf vardır; her harf her konumda yalnızca tek bir ses verir.", "startMs": 220, "endMs": 18027 },
+    { "index": 2, "sahneId": "ses_tablo", "lang": "tr", "text": "Özel işaretli beş harf ses değiştirir: kalın č, ince ć, ş için š, jandarma j sesi için ž ve yumuşak c için đ: reč, kuća, škola, žena!", "startMs": 18267, "endMs": 36140 },
+    { "index": 3, "sahneId": "digraf_sandvic", "lang": "tr", "text": "İki harf yan yana geldiğinde tek bir ses birimi olan üç digraf oluşur: l ile j birleşince lj, n ile j birleşince nj, d ile ž birleşince dž!", "startMs": 36500, "endMs": 50739 },
+    { "index": 4, "sahneId": "digraf_sandvic", "lang": "tr", "text": "Bunları ayrı iki harf değil tek harf say: ljubav, konj, kuhinja ve džak!", "startMs": 50979, "endMs": 59708 },
+    { "index": 5, "sahneId": "digraf_tahmin", "lang": "tr", "text": "Şimdi test edelim: konj kelimesinin sonundaki yumuşak n y sesi tek bir Sırpça harftir.", "startMs": 60068, "endMs": 67663 },
+    { "index": 6, "sahneId": "digraf_tahmin", "lang": "tr", "text": "Tahmin et: konj kelimesinin son Sırpça harfi hangisidir? Yalnız j mi, yoksa nj digrafı mı? Düşün!", "startMs": 67883, "endMs": 77286 },
+    { "index": 7, "sahneId": "digraf_tahmin", "lang": "tr", "text": "Doğru cevap: nj! lj, nj ve dž iki karakterle yazılsa da sözlükte ve dilde tek harftir.", "startMs": 78836, "endMs": 88272 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "3 Digraf & 5 İşaretli Harf Laboratuvarı",
+    "aciklama": "Harfi ve cinsiyet/örnek bilgisini seçip Sırpça telaffuzu dinle.",
+    "gruplar": [
+      {
+        "etiket": "Digraf / Harf",
+        "secenekler": [
+          { "id": "lj", "etiket": "lj" },
+          { "id": "nj", "etiket": "nj" },
+          { "id": "dz", "etiket": "dž" },
+          { "id": "cc", "etiket": "č / ć" }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          { "id": "kisa", "etiket": "Kelime" },
+          { "id": "cumle", "etiket": "Cümle" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "lj|kisa": { "sr": "ljubav", "cins": "disil", "vurgu": "lj", "tr": "sevgi (dişil, ünsüzle biter)", "kural": "lj digrafı yumuşak l+y sesidir ve tek harf sayılır." },
+      "lj|cumle": { "sr": "Ovo je moj prijatelj.", "vurgu": "lj", "tr": "Bu benim arkadaşım.", "kural": "prijatelj kelimesinin son harfi lj digrafıdır." },
+      "nj|kisa": { "sr": "konj", "cins": "eril", "vurgu": "nj", "tr": "at (eril)", "kural": "nj digrafı yumuşak n+y sesidir ve tek harftir." },
+      "nj|cumle": { "sr": "Ovo je nova kuhinja.", "cins": "disil", "vurgu": "nj", "tr": "Bu yeni mutfak.", "kural": "kuhinja içinde nj tek bir harf birimi oluşturur." },
+      "dz|kisa": { "sr": "džak", "cins": "eril", "vurgu": "dž", "tr": "çuval (eril)", "kural": "dž digrafı kalın/sert c sesidir; đ'den daha serttir." },
+      "dz|cumle": { "sr": "Moj džep je prazan.", "cins": "eril", "vurgu": "dž", "tr": "Cebim boş.", "kural": "džep kelimesinin ilk harfi dž digrafıdır." },
+      "cc|kisa": { "sr": "reč · kuća", "vurgu": "č", "tr": "kelime (č) · ev (ć)", "kural": "č sert ç, ć ince ç; ikisi büyük harfte de (Č/Ć) ayrıdır." },
+      "cc|cumle": { "sr": "Ovo je nova reč.", "cins": "disil", "vurgu": "č", "tr": "Bu yeni bir kelime.", "kural": "reč ünsüzle biten dişil bir isimdir (nova reč)." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu yeni bir kelime.",
+        "kelimeler": ["Ovo", "je", "nova", "reč."],
+        "kural": "reč ünsüzle biten dişil isimdir → sıfat nova olur."
+      },
+      {
+        "tr": "Bu kısa bir alıştırma.",
+        "kelimeler": ["Ovo", "je", "kratka", "vežba."],
+        "kural": "vežba dişil isimdir (-a) ve içinde ž harfi korunur."
+      }
+    ]
+  }
+}

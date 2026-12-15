@@ -1,0 +1,169 @@
+{
+  "id": "u01-alt-05-iz-genitiv",
+  "unite": "unite-01",
+  "baslik": "Köken Bildirme: iz + Genitiv (Turska → iz Turske)",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 78113,
+  "durationInFrames": 2344,
+  "sahneler": [
+    {
+      "id": "genitiv_sandvic",
+      "baslik": "1. Dişil -a → -e",
+      "altyaziBaslik": "iz + Dişil Ülke/Şehir (-a → -e): Turska → iz Turske",
+      "ornekSr": "Iz Turske sam.",
+      "startMs": 220,
+      "endMs": 35842,
+      "startFrame": 7,
+      "endFrame": 1075,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "genitiv_sandvic",
+          "lang": "tr",
+          "text": "iz edatı kendisinden sonra gelen ülke veya şehri Genitiv biçimine sokar; Türkçedeki den dan anlamını verir.",
+          "startMs": 220,
+          "endMs": 22108,
+          "startFrame": 7,
+          "endFrame": 663
+        },
+        {
+          "index": 2,
+          "sahneId": "genitiv_sandvic",
+          "lang": "tr",
+          "text": "Sonu a ile biten dişil adlarda a düşer, e gelir: Turska → iz Turske, Srbija → iz Srbije, Ankara → iz Ankare!",
+          "startMs": 22348,
+          "endMs": 35482,
+          "startFrame": 670,
+          "endFrame": 1064
+        }
+      ]
+    },
+    {
+      "id": "genitiv_tahmin",
+      "baslik": "2. Eril + -a Tuzağı",
+      "altyaziBaslik": "iz + Eril Şehir (Ünsüz → -a): Beograd → iz Beograda",
+      "ornekSr": "On je iz Beograda.",
+      "startMs": 35842,
+      "endMs": 62669,
+      "startFrame": 1075,
+      "endFrame": 1880,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "genitiv_tahmin",
+          "lang": "tr",
+          "text": "Ünsüzle biten Beograd ve Istanbul gibi şehirler ise erildir ve iz sonrasında sonuna a eki alır.",
+          "startMs": 35842,
+          "endMs": 43503,
+          "startFrame": 1075,
+          "endFrame": 1305
+        },
+        {
+          "index": 4,
+          "sahneId": "genitiv_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'O Belgrad'dan' nasıl söylenir? On je iz Beograd mı, yoksa On je iz Beograda mı? Düşün!",
+          "startMs": 43723,
+          "endMs": 53636,
+          "startFrame": 1312,
+          "endFrame": 1609
+        },
+        {
+          "index": 5,
+          "sahneId": "genitiv_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: On je iz Beograda! iz edatından sonra yer adı asla yalın kalmaz.",
+          "startMs": 55186,
+          "endMs": 62309,
+          "startFrame": 1656,
+          "endFrame": 1869
+        }
+      ]
+    },
+    {
+      "id": "ulke_dil_ozet",
+      "baslik": "3. Ülke vs Dil Yazımı",
+      "altyaziBaslik": "Ülke/Şehir Büyük Harf (Turska) · Dil Küçük Harf (turski)",
+      "ornekSr": "Govorim turski.",
+      "startMs": 62669,
+      "endMs": 78113,
+      "startFrame": 1880,
+      "endFrame": 2344,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "ulke_dil_ozet",
+          "lang": "tr",
+          "text": "Yazım kuralı: ülke ve şehir adları büyük harfle, Turska, Beograd; dil adları ise cümle içinde küçük harfle yazılır: govorim turski, učim srpski!",
+          "startMs": 62669,
+          "endMs": 77713,
+          "startFrame": 1880,
+          "endFrame": 2331
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "genitiv_sandvic",
+      "lang": "tr",
+      "text": "iz edatı kendisinden sonra gelen ülke veya şehri Genitiv biçimine sokar; Türkçedeki den dan anlamını verir.",
+      "startMs": 220,
+      "endMs": 22108,
+      "startFrame": 7,
+      "endFrame": 663
+    },
+    {
+      "index": 2,
+      "sahneId": "genitiv_sandvic",
+      "lang": "tr",
+      "text": "Sonu a ile biten dişil adlarda a düşer, e gelir: Turska → iz Turske, Srbija → iz Srbije, Ankara → iz Ankare!",
+      "startMs": 22348,
+      "endMs": 35482,
+      "startFrame": 670,
+      "endFrame": 1064
+    },
+    {
+      "index": 3,
+      "sahneId": "genitiv_tahmin",
+      "lang": "tr",
+      "text": "Ünsüzle biten Beograd ve Istanbul gibi şehirler ise erildir ve iz sonrasında sonuna a eki alır.",
+      "startMs": 35842,
+      "endMs": 43503,
+      "startFrame": 1075,
+      "endFrame": 1305
+    },
+    {
+      "index": 4,
+      "sahneId": "genitiv_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'O Belgrad'dan' nasıl söylenir? On je iz Beograd mı, yoksa On je iz Beograda mı? Düşün!",
+      "startMs": 43723,
+      "endMs": 53636,
+      "startFrame": 1312,
+      "endFrame": 1609
+    },
+    {
+      "index": 5,
+      "sahneId": "genitiv_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: On je iz Beograda! iz edatından sonra yer adı asla yalın kalmaz.",
+      "startMs": 55186,
+      "endMs": 62309,
+      "startFrame": 1656,
+      "endFrame": 1869
+    },
+    {
+      "index": 6,
+      "sahneId": "ulke_dil_ozet",
+      "lang": "tr",
+      "text": "Yazım kuralı: ülke ve şehir adları büyük harfle, Turska, Beograd; dil adları ise cümle içinde küçük harfle yazılır: govorim turski, učim srpski!",
+      "startMs": 62669,
+      "endMs": 77713,
+      "startFrame": 1880,
+      "endFrame": 2331
+    }
+  ]
+}

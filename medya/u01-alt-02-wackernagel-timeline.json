@@ -1,0 +1,169 @@
+{
+  "id": "u01-alt-02-wackernagel",
+  "unite": "unite-01",
+  "baslik": "Altın Kural: Wackernagel Klitik Sırası (2. Konum)",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 59464,
+  "durationInFrames": 1784,
+  "sahneler": [
+    {
+      "id": "klitik_donusum",
+      "baslik": "1. Klitik FLIP",
+      "altyaziBaslik": "Özne Düşünce Klitik İlk Kelimenin Arkasına Uçar",
+      "ornekSr": "Student sam.",
+      "startMs": 220,
+      "endMs": 15842,
+      "startFrame": 7,
+      "endFrame": 475,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "klitik_donusum",
+          "lang": "tr",
+          "text": "Ja sam student cümlesinde özne ja varken sam ikinci konumdadır.",
+          "startMs": 220,
+          "endMs": 5915,
+          "startFrame": 7,
+          "endFrame": 177
+        },
+        {
+          "index": 2,
+          "sahneId": "klitik_donusum",
+          "lang": "tr",
+          "text": "Özne ja düştüğünde sam asla birinci sıraya oturamaz; student başa geçer, sam yine ikinci sırada kalır: Student sam!",
+          "startMs": 6155,
+          "endMs": 15482,
+          "startFrame": 185,
+          "endFrame": 464
+        }
+      ]
+    },
+    {
+      "id": "klitik_tahmin",
+      "baslik": "2. Başta Kalamaz",
+      "altyaziBaslik": "sam ve se Klitiktir — Cümle Başında Yasak (Aktif Tahmin)",
+      "ornekSr": "Zovem se Enes.",
+      "startMs": 15842,
+      "endMs": 44146,
+      "startFrame": 475,
+      "endFrame": 1324,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "klitik_tahmin",
+          "lang": "tr",
+          "text": "Aynı kural dönüşlü se klitik zamiri için de geçerlidir: se asla cümlenin ilk kelimesi olamaz.",
+          "startMs": 15842,
+          "endMs": 23386,
+          "startFrame": 475,
+          "endFrame": 702
+        },
+        {
+          "index": 4,
+          "sahneId": "klitik_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Adım Ana' demek için hangisi doğru? Se zovem Ana mı, yoksa Zovem se Ana mı? Düşün!",
+          "startMs": 23606,
+          "endMs": 32736,
+          "startFrame": 708,
+          "endFrame": 982
+        },
+        {
+          "index": 5,
+          "sahneId": "klitik_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Zovem se Ana! İstersen başına zamir koyup Ja se zovem Ana da diyebilirsin; se yine ikinci konumda kalır.",
+          "startMs": 34286,
+          "endMs": 43786,
+          "startFrame": 1029,
+          "endFrame": 1314
+        }
+      ]
+    },
+    {
+      "id": "se_ozet",
+      "baslik": "3. sam & se Özet",
+      "altyaziBaslik": "İlk Vurgulu Sözcük + Klitik (2. Konum)",
+      "ornekSr": "Ja se zovem Enes.",
+      "startMs": 44146,
+      "endMs": 59464,
+      "startFrame": 1324,
+      "endFrame": 1784,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "se_ozet",
+          "lang": "tr",
+          "text": "Altın kuralı unutma: sam, si, je, smo, ste, su ve se daima cümlenin ikinci konumundadır: Dobro sam, Iz Turske sam, Zovem se Enes!",
+          "startMs": 44146,
+          "endMs": 59064,
+          "startFrame": 1324,
+          "endFrame": 1772
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "klitik_donusum",
+      "lang": "tr",
+      "text": "Ja sam student cümlesinde özne ja varken sam ikinci konumdadır.",
+      "startMs": 220,
+      "endMs": 5915,
+      "startFrame": 7,
+      "endFrame": 177
+    },
+    {
+      "index": 2,
+      "sahneId": "klitik_donusum",
+      "lang": "tr",
+      "text": "Özne ja düştüğünde sam asla birinci sıraya oturamaz; student başa geçer, sam yine ikinci sırada kalır: Student sam!",
+      "startMs": 6155,
+      "endMs": 15482,
+      "startFrame": 185,
+      "endFrame": 464
+    },
+    {
+      "index": 3,
+      "sahneId": "klitik_tahmin",
+      "lang": "tr",
+      "text": "Aynı kural dönüşlü se klitik zamiri için de geçerlidir: se asla cümlenin ilk kelimesi olamaz.",
+      "startMs": 15842,
+      "endMs": 23386,
+      "startFrame": 475,
+      "endFrame": 702
+    },
+    {
+      "index": 4,
+      "sahneId": "klitik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Adım Ana' demek için hangisi doğru? Se zovem Ana mı, yoksa Zovem se Ana mı? Düşün!",
+      "startMs": 23606,
+      "endMs": 32736,
+      "startFrame": 708,
+      "endFrame": 982
+    },
+    {
+      "index": 5,
+      "sahneId": "klitik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Zovem se Ana! İstersen başına zamir koyup Ja se zovem Ana da diyebilirsin; se yine ikinci konumda kalır.",
+      "startMs": 34286,
+      "endMs": 43786,
+      "startFrame": 1029,
+      "endFrame": 1314
+    },
+    {
+      "index": 6,
+      "sahneId": "se_ozet",
+      "lang": "tr",
+      "text": "Altın kuralı unutma: sam, si, je, smo, ste, su ve se daima cümlenin ikinci konumundadır: Dobro sam, Iz Turske sam, Zovem se Enes!",
+      "startMs": 44146,
+      "endMs": 59064,
+      "startFrame": 1324,
+      "endFrame": 1772
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "surum": 3,
+  "id": "u01-tanisma",
+  "unite": "unite-01",
+  "sahneler": [
+    {
+      "id": "biti_tablo",
+      "baslik": "1. biti Çekimi",
+      "altyaziBaslik": "Şahıs Zamirleri ve biti Kısa / Olumsuz Biçimleri",
+      "ornekSr": "Ja sam student.",
+      "startMs": 220,
+      "endMs": 25159,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "biti (Olmak) Yardımcı Fiili ve Olumsuz Biçimler",
+        "etiket": "Meslekte Artikel Yok",
+        "sutunlar": ["Zamir", "Olumlu / Olumsuz", "Örnek"],
+        "satirlar": [
+          {
+            "gosterMs": 600,
+            "odakBasMs": 1200,
+            "odakBitMs": 12038,
+            "rol": "acc",
+            "hucreler": [
+              "ja · ti · on/ona/ono",
+              { "metin": "sam · si · je", "rol": "acc" },
+              {
+                "parcalar": [
+                  { "metin": "Ja ", "rol": "notr" },
+                  { "metin": "sam", "rol": "acc" },
+                  { "metin": " student. · Ona ", "rol": "notr" },
+                  { "metin": "je", "rol": "acc" },
+                  { "metin": " nastavnica.", "rol": "notr" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 9000,
+            "odakBasMs": 9000,
+            "odakBitMs": 15000,
+            "rol": "ok",
+            "hucreler": [
+              "mi · vi · oni/one/ona",
+              { "metin": "smo · ste · su", "rol": "ok" },
+              {
+                "parcalar": [
+                  { "metin": "Mi ", "rol": "notr" },
+                  { "metin": "smo", "rol": "ok" },
+                  { "metin": " iz Turske. · Oni ", "rol": "notr" },
+                  { "metin": "su", "rol": "ok" },
+                  { "metin": " studenti.", "rol": "notr" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 17500,
+            "odakBasMs": 17500,
+            "odakBitMs": 24799,
+            "rol": "warn",
+            "hucreler": [
+              "Olumsuz (ne+biti)",
+              { "metin": "nisam · nisi · nije…", "rol": "warn" },
+              {
+                "parcalar": [
+                  { "metin": "Nisam", "rol": "warn" },
+                  { "metin": " student. · ", "rol": "notr" },
+                  { "metin": "✗ ne sam", "rol": "bad" }
+                ]
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 20000,
+          "rol": "ok",
+          "parcalar": [
+            { "metin": "Mesleklerde artikel yok: ", "rol": "ok" },
+            { "metin": "Ja sam nastavnik.", "rol": "acc" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wackernagel_donusum",
+      "baslik": "2. Klitik 2. Konum",
+      "altyaziBaslik": "Wackernagel Kuralı: Kısa Klitikler Daima 2. Konumda",
+      "ornekSr": "Zovem se Enes.",
+      "startMs": 25159,
+      "endMs": 51186,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Wackernagel Kuralı (FLIP): Klitik Başta Kalamaz",
+        "durumlar": [
+          {
+            "ms": 25159,
+            "etiket": "Zamirle (sam 2. sırada)",
+            "aciklama": "sam, si, je, smo, ste, su, se vurgusuz klitiklerdir — hep 2. konumda!",
+            "parcalar": [
+              { "id": "ozne", "metin": "Ja", "alt": "1 · Özne", "rol": "notr" },
+              { "id": "klitik", "metin": "sam", "alt": "2 · Klitik", "rol": "warn" },
+              { "id": "yuklem", "metin": "student.", "alt": "3 · Meslek", "rol": "ok" }
+            ]
+          },
+          {
+            "ms": 37668,
+            "etiket": "Özne Düşünce (Student 1. → sam 2.)",
+            "aciklama": "Özne ja düşerse student 1. konuma gelir; sam asla 1. sıraya oturmaz!",
+            "parcalar": [
+              { "id": "yuklem", "metin": "Student", "alt": "1 · İlk kelime", "rol": "ok" },
+              { "id": "klitik", "metin": "sam.", "alt": "2 · Klitik", "rol": "warn" }
+            ]
+          },
+          {
+            "ms": 44500,
+            "etiket": "Dönüşlü se (Zovem se Enes.)",
+            "aciklama": "Aynı kural se için geçerlidir: Zovem se Enes. (asla *Se zovem değil!)",
+            "parcalar": [
+              { "id": "fiil", "metin": "Zovem", "alt": "1 · Fiil", "rol": "acc" },
+              { "id": "se", "metin": "se", "alt": "2 · Klitik", "rol": "warn" },
+              { "id": "ad", "metin": "Enes.", "alt": "3 · Ad", "rol": "ok" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "klitik_tahmin",
+      "baslik": "3. Tahmin",
+      "altyaziBaslik": "Wackernagel Klitik Sırası (Aktif Tahmin)",
+      "ornekSr": "Student sam.",
+      "startMs": 51186,
+      "endMs": 78552,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Klitik Başta Olamaz",
+            "rol": "bad",
+            "gosterMs": 51600,
+            "parcalar": [
+              { "metin": "✗ ", "rol": "bad" },
+              { "metin": "Sam", "rol": "bad", "altCizgi": true },
+              { "metin": " student. · ✗ ", "rol": "notr" },
+              { "metin": "Se", "rol": "bad", "altCizgi": true },
+              { "metin": " zovem Enes.", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "✓ Vurgulu nisam Başta Durabilir",
+            "rol": "ok",
+            "gosterMs": 54600,
+            "parcalar": [
+              { "metin": "✓ Student ", "rol": "ok" },
+              { "metin": "sam", "rol": "warn" },
+              { "metin": ". · ✓ ", "rol": "notr" },
+              { "metin": "Nisam", "rol": "ok", "altCizgi": true },
+              { "metin": " student.", "rol": "ok" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Öğrenciyim' nasıl söylenir?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Sam student." },
+            { "id": "dogru", "metin": "Student sam." }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Kısa sam klitiktir, daima 2. konumdadır (Student sam. / Ja sam student.).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Kısa sam cümle başında kalamaz; doğrusu: Student sam.",
+          "kilitDurum": "Cevap: Student sam.",
+          "kilitMesaj": "Doğru cevap: Student sam. (olumsuzda vurgulu Nisam student. başta durabilir).",
+          "soruBasMs": 58237,
+          "geriSayimBasMs": 66961,
+          "geriSayimBitMs": 68511,
+          "cevapBasMs": 68511
+        }
+      }
+    },
+    {
+      "id": "iz_genitiv_sandvic",
+      "baslik": "4. iz + Genitiv",
+      "altyaziBaslik": "Köken Bildirme: iz + Genitiv (Dişil -a → -e · Eril → -a)",
+      "ornekSr": "Iz Turske sam.",
+      "startMs": 78552,
+      "endMs": 101795,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Köken Bildirme: iz Edatı + Genitiv Eki",
+        "etiket": "Yer Adı Genitiv Alır",
+        "parcalar": [
+          { "metin": "iz", "alt": "-den / -dan", "rol": "acc", "gosterMs": 79000 },
+          { "metin": "Turska → -e", "alt": "dişil (-a → -e)", "rol": "ok", "gosterMs": 83500 },
+          { "metin": "Beograd + -a", "alt": "eril (ünsüz → -a)", "rol": "warn", "gosterMs": 92511 }
+        ],
+        "sonuc": { "metin": "Iz Turske sam.", "alt": "Türkiye'denim", "gosterMs": 87500 },
+        "ornekler": [
+          { "on": "Srbija → ", "vurgulu": "iz Srbije", "gosterMs": 88500 },
+          { "on": "Beograd → ", "vurgulu": "iz Beograda", "gosterMs": 95000 },
+          { "on": "Istanbul → ", "vurgulu": "iz Istanbula", "gosterMs": 97500 }
+        ],
+        "istisna": {
+          "kural": "Yazım kuralı: ",
+          "aciklama": "Ülke/şehir büyük, dil adı küçük harf: ",
+          "ornekler": "Turska · srpski · turski",
+          "gosterMs": 99000
+        }
+      }
+    },
+    {
+      "id": "soru_ne_ozet",
+      "baslik": "5. Soru & ne",
+      "altyaziBaslik": "Soru (Da li…? / ti vs vi) ve Ayrı Olumsuzluk (ne)",
+      "ornekSr": "Ne govorim brzo.",
+      "startMs": 101795,
+      "endMs": 129178,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Soru & Samimi (ti) vs Resmî (vi)",
+            "rol": "acc",
+            "gosterMs": 102200,
+            "parcalar": [
+              { "metin": "Odakle ", "rol": "acc" },
+              { "metin": "si", "rol": "warn" },
+              { "metin": "? (ti) · Da li ", "rol": "notr" },
+              { "metin": "ste", "rol": "ok" },
+              { "metin": "… (vi)", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Normal Fiilde Ayrı ne",
+            "rol": "warn",
+            "gosterMs": 115174,
+            "parcalar": [
+              { "metin": "Ne", "rol": "warn", "altCizgi": true },
+              { "metin": " govorim brzo. · ", "rol": "notr" },
+              { "metin": "Ne", "rol": "warn", "altCizgi": true },
+              { "metin": " razumem.", "rol": "notr" }
+            ]
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 1 ALTIN ÖZET",
+        "ozetGosterMs": 120000,
+        "ozetParcalar": [
+          { "metin": "klitik 2. konumda", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "iz Turske / iz Beograda", "rol": "ok" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "dil adı küçük harf (srpski)", "rol": "acc" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "biti_tablo", "lang": "tr", "text": "Sırpçada olmak fiili biti kişiyle çekilir: ja sam, ti si, on ona ono je, mi smo, vi ste, oni su!", "startMs": 220, "endMs": 12038 },
+    { "index": 2, "sahneId": "biti_tablo", "lang": "tr", "text": "Mesleklerde artikel yoktur: Ja sam student, Ona je nastavnica. Olumsuzda ise ne ile sam birleşir: nisam, nisi, nije!", "startMs": 12278, "endMs": 24799 },
+    { "index": 3, "sahneId": "wackernagel_donusum", "lang": "tr", "text": "Kısa biçimler sam, si, je, smo, ste, su ve se klitiktir, yani vurgusuzdur ve asla cümle başında duramaz!", "startMs": 25159, "endMs": 37428 },
+    { "index": 4, "sahneId": "wackernagel_donusum", "lang": "tr", "text": "Özne düşse bile cümlenin ilk vurgulu kelimesinden hemen sonra ikinci konuma geçer: Ja sam student yerine Student sam, Ja se zovem Enes yerine Zovem se Enes!", "startMs": 37668, "endMs": 50826 },
+    { "index": 5, "sahneId": "klitik_tahmin", "lang": "tr", "text": "Türkçede 'Öğrenciyim' derken tek kelime kurarız ama Sırpçada kısa klitik başa gelemez.", "startMs": 51186, "endMs": 58017 },
+    { "index": 6, "sahneId": "klitik_tahmin", "lang": "tr", "text": "Tahmin et: 'Öğrenciyim' cümlesinde hangisi doğru? Sam student mı, yoksa Student sam mı? Düşün!", "startMs": 58237, "endMs": 66961 },
+    { "index": 7, "sahneId": "klitik_tahmin", "lang": "tr", "text": "Doğru cevap: Student sam! Kısa sam cümle başında kalamaz; ama vurgulanan nisam cümle başında durabilir: Nisam student!", "startMs": 68511, "endMs": 78192 },
+    { "index": 8, "sahneId": "iz_genitiv_sandvic", "lang": "tr", "text": "Nerelisin sorusuna iz edatı artı Genitiv ile cevap verilir: a ile biten dişil adlar e olur, Turska → iz Turske, Srbija → iz Srbije!", "startMs": 78552, "endMs": 92271 },
+    { "index": 9, "sahneId": "iz_genitiv_sandvic", "lang": "tr", "text": "Ünsüzle biten eril şehir adları ise sonuna a alır: Beograd → iz Beograda, Istanbul → iz Istanbula!", "startMs": 92511, "endMs": 101435 },
+    { "index": 10, "sahneId": "soru_ne_ozet", "lang": "tr", "text": "Sorular soru sözcüğüyle, Da li ile veya fiil artı li ile kurulur; samimi ti ve resmî vi ayrımına dikkat et: Odakle si? Odakle ste?", "startMs": 101795, "endMs": 114934 },
+    { "index": 11, "sahneId": "soru_ne_ozet", "lang": "tr", "text": "Normal fiillerde ne ayrı yazılır: Ne govorim brzo. Özet: klitikleri ikinci konumda tut, iz sonrası Genitiv ekini unutma ve dil adlarını küçük harfle yaz!", "startMs": 115174, "endMs": 128778 }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Wackernagel Klitik Sırası FLIP Laboratuvarı",
+    "aciklama": "Durumları değiştirerek sam, se ve nisam biçimlerinin 1. veya 2. konuma nasıl yerleştiğini canlı izle.",
+    "durumlar": [
+      {
+        "id": "zamirli",
+        "etiket": "Zamirli (Ja sam…)",
+        "kural": "Ja 1. konumda iken klitik sam 2. konumdadır.",
+        "parcalar": [
+          { "id": "ozne", "metin": "Ja", "alt": "1 · Özne", "rol": "notr" },
+          { "id": "biti", "metin": "sam", "alt": "2 · Klitik", "rol": "warn" },
+          { "id": "yer", "metin": "iz Turske.", "alt": "3 · Köken", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "zamirsiz",
+        "etiket": "Zamirsiz (Iz Turske sam.)",
+        "kural": "Zamir düşerse öbek başa geçer; klitik sam yine 2. konumda kalır!",
+        "parcalar": [
+          { "id": "yer", "metin": "Iz Turske", "alt": "1 · İlk öbek", "rol": "ok" },
+          { "id": "biti", "metin": "sam.", "alt": "2 · Klitik", "rol": "warn" }
+        ]
+      },
+      {
+        "id": "olumsuz",
+        "etiket": "Olumsuz (Nisam…)",
+        "kural": "nisam vurgulu tek kelimedir; bu yüzden cümle başında serbesttir.",
+        "parcalar": [
+          { "id": "neg", "metin": "Nisam", "alt": "1 · Vurgulu", "rol": "acc" },
+          { "id": "yer", "metin": "iz Beograda.", "alt": "2 · Köken", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "dali",
+        "etiket": "Soru (Da li ste…?)",
+        "kural": "Da li soru başında gelir, klitik ste 2. sırada yer alır.",
+        "parcalar": [
+          { "id": "soru", "metin": "Da li", "alt": "1 · Soru", "rol": "acc" },
+          { "id": "biti", "metin": "ste", "alt": "2 · Klitik", "rol": "warn" },
+          { "id": "yer", "metin": "iz Srbije?", "alt": "3 · Köken", "rol": "ok" }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Türkiye'denim, İstanbul'dan.",
+        "kelimeler": ["Iz", "Turske", "sam,", "iz", "Istanbula."],
+        "alternatifler": ["Ja sam iz Turske, iz Istanbula."],
+        "kural": "Turska → iz Turske (-a → -e), Istanbul → iz Istanbula (ünsüz → -a); sam 2. konumda."
+      },
+      {
+        "tr": "Benim adım Ana.",
+        "kelimeler": ["Zovem", "se", "Ana."],
+        "alternatifler": ["Ja se zovem Ana."],
+        "kural": "se klitiktir, başta kalamaz — Zovem se Ana."
+      },
+      {
+        "tr": "O (kadın) öğretmen değil.",
+        "kelimeler": ["Ona", "nije", "nastavnica."],
+        "alternatifler": ["Nije nastavnica."],
+        "kural": "3. tekil olumsuz biti: nije; meslekte artikel yok, dişil biçim nastavnica."
+      }
+    ]
+  }
+}

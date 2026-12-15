@@ -1,0 +1,181 @@
+{
+  "surum": 3,
+  "id": "u00-alt-04-yardim-kaliplari",
+  "unite": "unite-00",
+  "sahneler": [
+    {
+      "id": "yardim_kopru",
+      "baslik": "1. Tekrar & Hız",
+      "altyaziBaslik": "İlk Gün Hayatta Kalma Kalıpları: Ne razumem · Polako",
+      "ornekSr": "Ne razumem. Polako, molim.",
+      "startMs": 220,
+      "endMs": 19604,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Anlamadığımda İletişimi Sürdürme",
+        "etiket": "ne Ayrı Yazılır",
+        "trParca": "Anlamıyorum →",
+        "trFiil": "ne + razumem",
+        "slotlar": [
+          { "metin": "Ne razumem.", "alt": "Anlamıyorum", "rol": "acc", "gosterMs": 2600, "odakBitMs": 6200 },
+          { "metin": "Polako, molim.", "alt": "Yavaş, lütfen", "rol": "warn", "gosterMs": 6200, "odakBitMs": 9600 },
+          { "metin": "Još jednom, molim.", "alt": "Bir kez daha", "rol": "ok", "gosterMs": 9600, "odakBitMs": 13000 },
+          { "metin": "ne + razumem", "alt": "ayrı olumsuzluk", "rol": "acc", "gosterMs": 13198, "odakBitMs": 19244 }
+        ],
+        "parantezBaslik": "Normal fiil önünde ayrı ne",
+        "parantezBasMs": 13198,
+        "parantezBitMs": 19000
+      }
+    },
+    {
+      "id": "soru_li_tahmin",
+      "baslik": "2. Kibar Rica Tuzağı",
+      "altyaziBaslik": "Možete li da ponovite? — Soruda li Konumu",
+      "ornekSr": "Možete li da ponovite?",
+      "startMs": 19604,
+      "endMs": 46740,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Doğru: li Fiilden Hemen Sonra",
+            "rol": "ok",
+            "gosterMs": 20000,
+            "parcalar": [
+              { "metin": "Možete ", "rol": "acc" },
+              { "metin": "li", "rol": "warn", "altCizgi": true },
+              { "metin": " da ponovite?", "rol": "ok" }
+            ]
+          },
+          {
+            "baslik": "Yanlış: Klitik Başta Olamaz",
+            "rol": "bad",
+            "gosterMs": 23000,
+            "parcalar": [
+              { "metin": "✗ ", "rol": "bad" },
+              { "metin": "Li možete", "rol": "bad", "altCizgi": true },
+              { "metin": " da ponovite?", "rol": "notr" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Tekrar edebilir misiniz?' hangisi doğru?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Li možete da ponovite?" },
+            { "id": "dogru", "metin": "Možete li da ponovite?" }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Klitik li çekimli možete fiilinin hemen ardından gelir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! li klitiktir, asla cümle başında duramaz; doğrusu Možete li da ponovite?",
+          "kilitDurum": "Cevap: Možete li da ponovite?",
+          "kilitMesaj": "Doğru cevap: Možete li da ponovite? (veya Možete li ponoviti?)",
+          "soruBasMs": 26832,
+          "geriSayimBasMs": 37802,
+          "geriSayimBitMs": 39352,
+          "cevapBasMs": 39352
+        }
+      }
+    },
+    {
+      "id": "kelime_ozet",
+      "baslik": "3. Anlam & Yazılış",
+      "altyaziBaslik": "Kako se piše? (Yazılış) · Šta znači ova reč? (Anlam)",
+      "ornekSr": "Šta znači ova reč?",
+      "startMs": 46740,
+      "endMs": 57532,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Yazılış Sorma",
+            "rol": "acc",
+            "gosterMs": 47000,
+            "parcalar": [
+              { "metin": "Kako ", "rol": "acc" },
+              { "metin": "se", "rol": "warn" },
+              { "metin": " piše?", "rol": "acc" }
+            ]
+          },
+          {
+            "baslik": "Kelime Anlamı Sorma",
+            "rol": "ok",
+            "gosterMs": 50200,
+            "parcalar": [
+              { "metin": "Šta ", "rol": "warn" },
+              { "metin": "znači ova reč?", "rol": "ok" }
+            ]
+          }
+        ],
+        "ozetBaslik": "İLETİŞİM SETİ",
+        "ozetGosterMs": 53200,
+        "ozetParcalar": [
+          { "metin": "Ne razumem.", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "Polako, molim.", "rol": "warn" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "Šta znači ova reč?", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "yardim_kopru", "lang": "tr", "text": "Konuşmayı kesmeden yardım istemenin üç basit yolu: Ne razumem anlamıyorum, Polako molim yavaş lütfen, Još jednom molim bir kez daha lütfen!", "startMs": 220, "endMs": 12958 },
+    { "index": 2, "sahneId": "yardim_kopru", "lang": "tr", "text": "Normal fiilde olumsuzluk ne fiilden önce ayrı yazılır: Ne razumem!", "startMs": 13198, "endMs": 19244 },
+    { "index": 3, "sahneId": "soru_li_tahmin", "lang": "tr", "text": "Kibar bir şekilde tekrar rica ederken soru parçacığı li çekimli fiilin hemen ardına gelir.", "startMs": 19604, "endMs": 26612 },
+    { "index": 4, "sahneId": "soru_li_tahmin", "lang": "tr", "text": "Tahmin et: 'Tekrar edebilir misiniz?' hangisi doğru? Li možete da ponovite mi, yoksa Možete li da ponovite mi? Düşün!", "startMs": 26832, "endMs": 37802 },
+    { "index": 5, "sahneId": "soru_li_tahmin", "lang": "tr", "text": "Doğru cevap: Možete li da ponovite! Klitik li asla cümle başında durmaz.", "startMs": 39352, "endMs": 46380 },
+    { "index": 6, "sahneId": "kelime_ozet", "lang": "tr", "text": "Yazılış sormak için Kako se piše, kelime anlamı için Šta znači ova reč sor. Böylece ilk günden Sırpça iletişimde kalırsın!", "startMs": 46740, "endMs": 57132 }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Yardım Sorusu & Klitik Konumu FLIP Laboratuvarı",
+    "aciklama": "Durumları seç; li ve se klitiklerinin her cümlede 2. konumda nasıl çivilendiğini izle.",
+    "durumlar": [
+      {
+        "id": "tekrar",
+        "etiket": "Tekrar rica (li)",
+        "kural": "Soru klitik parçacığı li daima 1. sıradaki çekimli fiilden hemen sonra gelir.",
+        "parcalar": [
+          { "id": "fiil", "metin": "Možete", "alt": "1 · Çekimli fiil", "rol": "acc" },
+          { "id": "li", "metin": "li", "alt": "2 · Klitik", "rol": "warn" },
+          { "id": "devam", "metin": "da ponovite?", "alt": "3 · Devam", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "yazilis",
+        "etiket": "Yazılış (se)",
+        "kural": "Soru sözcüğü Kako 1., klitik se 2., fiil piše 3. sıradadır.",
+        "parcalar": [
+          { "id": "soru", "metin": "Kako", "alt": "1 · Nasıl", "rol": "acc" },
+          { "id": "se", "metin": "se", "alt": "2 · Klitik", "rol": "warn" },
+          { "id": "fiil", "metin": "piše?", "alt": "3 · Yazılır", "rol": "ok" }
+        ]
+      },
+      {
+        "id": "anlam",
+        "etiket": "Anlam (Šta znači)",
+        "kural": "Bilinmeyen kelimeyi sorarken Šta znači ova reč? kalıbı kullanılır.",
+        "parcalar": [
+          { "id": "soru", "metin": "Šta", "alt": "1 · Ne", "rol": "acc" },
+          { "id": "fiil", "metin": "znači", "alt": "2 · Anlamına gelir", "rol": "warn" },
+          { "id": "ozne", "metin": "ova reč?", "alt": "3 · Bu kelime", "rol": "ok" }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Bu kelime ne demek?",
+        "kelimeler": ["Šta", "znači", "ova", "reč?"],
+        "kural": "Šta znači ova reč? — reč dişil olduğu için ova kullanılır."
+      },
+      {
+        "tr": "Nasıl yazılıyor?",
+        "kelimeler": ["Kako", "se", "piše?"],
+        "kural": "Soru sözcüğü Kako başta, klitik se hemen 2. konumda."
+      }
+    ]
+  }
+}

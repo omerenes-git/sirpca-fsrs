@@ -1,0 +1,169 @@
+{
+  "id": "u00-alt-04-yardim-kaliplari",
+  "unite": "unite-00",
+  "baslik": "İletişimi Sürdürme: Anlamadığımda Ne Derim?",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 57532,
+  "durationInFrames": 1726,
+  "sahneler": [
+    {
+      "id": "yardim_kopru",
+      "baslik": "1. Tekrar & Hız",
+      "altyaziBaslik": "İlk Gün Hayatta Kalma Kalıpları: Ne razumem · Polako",
+      "ornekSr": "Ne razumem. Polako, molim.",
+      "startMs": 220,
+      "endMs": 19604,
+      "startFrame": 7,
+      "endFrame": 588,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "yardim_kopru",
+          "lang": "tr",
+          "text": "Konuşmayı kesmeden yardım istemenin üç basit yolu: Ne razumem anlamıyorum, Polako molim yavaş lütfen, Još jednom molim bir kez daha lütfen!",
+          "startMs": 220,
+          "endMs": 12958,
+          "startFrame": 7,
+          "endFrame": 389
+        },
+        {
+          "index": 2,
+          "sahneId": "yardim_kopru",
+          "lang": "tr",
+          "text": "Normal fiilde olumsuzluk ne fiilden önce ayrı yazılır: Ne razumem!",
+          "startMs": 13198,
+          "endMs": 19244,
+          "startFrame": 396,
+          "endFrame": 577
+        }
+      ]
+    },
+    {
+      "id": "soru_li_tahmin",
+      "baslik": "2. Kibar Rica Tuzağı",
+      "altyaziBaslik": "Možete li da ponovite? — Soruda li Konumu",
+      "ornekSr": "Možete li da ponovite?",
+      "startMs": 19604,
+      "endMs": 46740,
+      "startFrame": 588,
+      "endFrame": 1402,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "soru_li_tahmin",
+          "lang": "tr",
+          "text": "Kibar bir şekilde tekrar rica ederken soru parçacığı li çekimli fiilin hemen ardına gelir.",
+          "startMs": 19604,
+          "endMs": 26612,
+          "startFrame": 588,
+          "endFrame": 798
+        },
+        {
+          "index": 4,
+          "sahneId": "soru_li_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Tekrar edebilir misiniz?' hangisi doğru? Li možete da ponovite mi, yoksa Možete li da ponovite mi? Düşün!",
+          "startMs": 26832,
+          "endMs": 37802,
+          "startFrame": 805,
+          "endFrame": 1134
+        },
+        {
+          "index": 5,
+          "sahneId": "soru_li_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Možete li da ponovite! Klitik li asla cümle başında durmaz.",
+          "startMs": 39352,
+          "endMs": 46380,
+          "startFrame": 1181,
+          "endFrame": 1391
+        }
+      ]
+    },
+    {
+      "id": "kelime_ozet",
+      "baslik": "3. Anlam & Yazılış",
+      "altyaziBaslik": "Kako se piše? (Yazılış) · Šta znači ova reč? (Anlam)",
+      "ornekSr": "Šta znači ova reč?",
+      "startMs": 46740,
+      "endMs": 57532,
+      "startFrame": 1402,
+      "endFrame": 1726,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "kelime_ozet",
+          "lang": "tr",
+          "text": "Yazılış sormak için Kako se piše, kelime anlamı için Šta znači ova reč sor. Böylece ilk günden Sırpça iletişimde kalırsın!",
+          "startMs": 46740,
+          "endMs": 57132,
+          "startFrame": 1402,
+          "endFrame": 1714
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "yardim_kopru",
+      "lang": "tr",
+      "text": "Konuşmayı kesmeden yardım istemenin üç basit yolu: Ne razumem anlamıyorum, Polako molim yavaş lütfen, Još jednom molim bir kez daha lütfen!",
+      "startMs": 220,
+      "endMs": 12958,
+      "startFrame": 7,
+      "endFrame": 389
+    },
+    {
+      "index": 2,
+      "sahneId": "yardim_kopru",
+      "lang": "tr",
+      "text": "Normal fiilde olumsuzluk ne fiilden önce ayrı yazılır: Ne razumem!",
+      "startMs": 13198,
+      "endMs": 19244,
+      "startFrame": 396,
+      "endFrame": 577
+    },
+    {
+      "index": 3,
+      "sahneId": "soru_li_tahmin",
+      "lang": "tr",
+      "text": "Kibar bir şekilde tekrar rica ederken soru parçacığı li çekimli fiilin hemen ardına gelir.",
+      "startMs": 19604,
+      "endMs": 26612,
+      "startFrame": 588,
+      "endFrame": 798
+    },
+    {
+      "index": 4,
+      "sahneId": "soru_li_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Tekrar edebilir misiniz?' hangisi doğru? Li možete da ponovite mi, yoksa Možete li da ponovite mi? Düşün!",
+      "startMs": 26832,
+      "endMs": 37802,
+      "startFrame": 805,
+      "endFrame": 1134
+    },
+    {
+      "index": 5,
+      "sahneId": "soru_li_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Možete li da ponovite! Klitik li asla cümle başında durmaz.",
+      "startMs": 39352,
+      "endMs": 46380,
+      "startFrame": 1181,
+      "endFrame": 1391
+    },
+    {
+      "index": 6,
+      "sahneId": "kelime_ozet",
+      "lang": "tr",
+      "text": "Yazılış sormak için Kako se piše, kelime anlamı için Šta znači ova reč sor. Böylece ilk günden Sırpça iletişimde kalırsın!",
+      "startMs": 46740,
+      "endMs": 57132,
+      "startFrame": 1402,
+      "endFrame": 1714
+    }
+  ]
+}

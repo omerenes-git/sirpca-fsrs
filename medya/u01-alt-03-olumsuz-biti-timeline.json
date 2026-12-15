@@ -1,0 +1,169 @@
+{
+  "id": "u01-alt-03-olumsuz-biti",
+  "unite": "unite-01",
+  "baslik": "Olumsuz biti: nisam, nisi, nije, nismo, niste, nisu",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 58743,
+  "durationInFrames": 1763,
+  "sahneler": [
+    {
+      "id": "nisam_sandvic",
+      "baslik": "1. Kaynaşma",
+      "altyaziBaslik": "ne + sam → Tek Kelime nisam (Ayrı Yazılmaz!)",
+      "ornekSr": "Nisam student.",
+      "startMs": 220,
+      "endMs": 18612,
+      "startFrame": 7,
+      "endFrame": 558,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "nisam_sandvic",
+          "lang": "tr",
+          "text": "Normal fiillerde ne ayrı yazılır ama biti yardımcı fiilinde ne ile kısa biçim birleşir: ne artı sam olur nisam!",
+          "startMs": 220,
+          "endMs": 9469,
+          "startFrame": 7,
+          "endFrame": 284
+        },
+        {
+          "index": 2,
+          "sahneId": "nisam_sandvic",
+          "lang": "tr",
+          "text": "Tam çekim: nisam, nisi, nije, nismo, niste, nisu!",
+          "startMs": 9709,
+          "endMs": 18252,
+          "startFrame": 291,
+          "endFrame": 548
+        }
+      ]
+    },
+    {
+      "id": "nisam_tahmin",
+      "baslik": "2. ne sam Tuzağı",
+      "altyaziBaslik": "Ja ne sam student YANLIŞ → Ja nisam student DOĞRU",
+      "ornekSr": "Ona nije nastavnica.",
+      "startMs": 18612,
+      "endMs": 45822,
+      "startFrame": 558,
+      "endFrame": 1375,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "nisam_tahmin",
+          "lang": "tr",
+          "text": "Türkçe mantıkla ne ve sam kelimelerini ayrı yazmak çok sık yapılan bir hatadır.",
+          "startMs": 18612,
+          "endMs": 24458,
+          "startFrame": 558,
+          "endFrame": 734
+        },
+        {
+          "index": 4,
+          "sahneId": "nisam_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'Ben öğrenci değilim' nasıl söylenir? Ja ne sam student mı, yoksa Nisam student mı? Düşün!",
+          "startMs": 24678,
+          "endMs": 33948,
+          "startFrame": 740,
+          "endFrame": 1018
+        },
+        {
+          "index": 5,
+          "sahneId": "nisam_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: Nisam student! biti olumsuzunda asla ayrı ne sam kullanılmaz; kaynaşmış nisam gerekir.",
+          "startMs": 35498,
+          "endMs": 45462,
+          "startFrame": 1065,
+          "endFrame": 1364
+        }
+      ]
+    },
+    {
+      "id": "nisam_ozet",
+      "baslik": "3. Başta Durabilir",
+      "altyaziBaslik": "Olumsuz biti Vurguludur — Cümle Başında Serbesttir",
+      "ornekSr": "Nismo iz Italije.",
+      "startMs": 45822,
+      "endMs": 58743,
+      "startFrame": 1375,
+      "endFrame": 1763,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "nisam_ozet",
+          "lang": "tr",
+          "text": "Önemli avantaj: sam klitiktir başta duramaz ama nisam vurguludur ve cümle başında rahatça durabilir: Nisam iz Beograda, Nismo iz Italije!",
+          "startMs": 45822,
+          "endMs": 58343,
+          "startFrame": 1375,
+          "endFrame": 1750
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "nisam_sandvic",
+      "lang": "tr",
+      "text": "Normal fiillerde ne ayrı yazılır ama biti yardımcı fiilinde ne ile kısa biçim birleşir: ne artı sam olur nisam!",
+      "startMs": 220,
+      "endMs": 9469,
+      "startFrame": 7,
+      "endFrame": 284
+    },
+    {
+      "index": 2,
+      "sahneId": "nisam_sandvic",
+      "lang": "tr",
+      "text": "Tam çekim: nisam, nisi, nije, nismo, niste, nisu!",
+      "startMs": 9709,
+      "endMs": 18252,
+      "startFrame": 291,
+      "endFrame": 548
+    },
+    {
+      "index": 3,
+      "sahneId": "nisam_tahmin",
+      "lang": "tr",
+      "text": "Türkçe mantıkla ne ve sam kelimelerini ayrı yazmak çok sık yapılan bir hatadır.",
+      "startMs": 18612,
+      "endMs": 24458,
+      "startFrame": 558,
+      "endFrame": 734
+    },
+    {
+      "index": 4,
+      "sahneId": "nisam_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'Ben öğrenci değilim' nasıl söylenir? Ja ne sam student mı, yoksa Nisam student mı? Düşün!",
+      "startMs": 24678,
+      "endMs": 33948,
+      "startFrame": 740,
+      "endFrame": 1018
+    },
+    {
+      "index": 5,
+      "sahneId": "nisam_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: Nisam student! biti olumsuzunda asla ayrı ne sam kullanılmaz; kaynaşmış nisam gerekir.",
+      "startMs": 35498,
+      "endMs": 45462,
+      "startFrame": 1065,
+      "endFrame": 1364
+    },
+    {
+      "index": 6,
+      "sahneId": "nisam_ozet",
+      "lang": "tr",
+      "text": "Önemli avantaj: sam klitiktir başta duramaz ama nisam vurguludur ve cümle başında rahatça durabilir: Nisam iz Beograda, Nismo iz Italije!",
+      "startMs": 45822,
+      "endMs": 58343,
+      "startFrame": 1375,
+      "endFrame": 1750
+    }
+  ]
+}

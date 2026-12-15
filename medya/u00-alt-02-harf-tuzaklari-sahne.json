@@ -1,0 +1,230 @@
+{
+  "surum": 3,
+  "id": "u00-alt-02-harf-tuzaklari",
+  "unite": "unite-00",
+  "sahneler": [
+    {
+      "id": "tuzak_tablo",
+      "baslik": "1. j / ž / c",
+      "altyaziBaslik": "j = y · ž = j · c = ts: Türkçe Alışkanlığı Terk Et",
+      "ornekSr": "žena · ulica · jutro",
+      "startMs": 220,
+      "endMs": 28027,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "Türk Öğrenciler İçin Kritik Harf Eşleşmesi",
+        "etiket": "j ≠ j · c ≠ c",
+        "sutunlar": ["Sırpça Harf", "Türkçe Ses", "Örnek"],
+        "satirlar": [
+          {
+            "gosterMs": 800,
+            "odakBasMs": 1200,
+            "odakBitMs": 11586,
+            "rol": "warn",
+            "hucreler": [
+              { "metin": "j", "rol": "warn" },
+              "y sesi (asla j değil!)",
+              {
+                "parcalar": [
+                  { "metin": "ja", "rol": "warn" },
+                  { "metin": " (ya) · ", "rol": "notr" },
+                  { "metin": "jutro", "rol": "warn" },
+                  { "metin": " (yutro)", "rol": "notr" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 11826,
+            "odakBasMs": 11826,
+            "odakBitMs": 19500,
+            "rol": "acc",
+            "hucreler": [
+              { "metin": "c", "rol": "acc" },
+              "ts sesi (t+s)",
+              {
+                "parcalar": [
+                  { "metin": "ulica", "rol": "acc" },
+                  { "metin": " (ulitsa) · ", "rol": "notr" },
+                  { "metin": "otac", "rol": "acc" }
+                ]
+              }
+            ]
+          },
+          {
+            "gosterMs": 19500,
+            "odakBasMs": 19500,
+            "odakBitMs": 27667,
+            "rol": "ok",
+            "hucreler": [
+              { "metin": "ž", "rol": "ok" },
+              "j sesi (jandarma)",
+              {
+                "parcalar": [
+                  { "metin": "žena", "rol": "ok" },
+                  { "metin": " (jena) · ", "rol": "notr" },
+                  { "metin": "vežba", "rol": "ok" }
+                ]
+              }
+            ]
+          }
+        ],
+        "altNot": {
+          "gosterMs": 22500,
+          "rol": "bad",
+          "parcalar": [
+            { "metin": "Unutma: ", "rol": "bad" },
+            { "metin": "č, ć, š, ž, đ", "rol": "ok" },
+            { "metin": " işaretleri asla düşürülmez!", "rol": "notr" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "unsuz_r_tahmin",
+      "baslik": "2. Ünsüz r Tuzağı",
+      "altyaziBaslik": "srpski / trg / vrt: Araya Asla Türkçe ı Girmez",
+      "ornekSr": "srpski · trg · vrt",
+      "startMs": 28027,
+      "endMs": 56336,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Doğru: r Hece Çekirdeği",
+            "rol": "ok",
+            "gosterMs": 28400,
+            "parcalar": [
+              { "metin": "srpski · ", "rol": "ok" },
+              { "metin": "trg", "rol": "ok", "altCizgi": true },
+              { "metin": " · vrt · prst · crn", "rol": "ok" }
+            ]
+          },
+          {
+            "baslik": "Yanlış: Araya ı Eklemek",
+            "rol": "bad",
+            "gosterMs": 32000,
+            "parcalar": [
+              { "metin": "✗ ", "rol": "bad" },
+              { "metin": "sırpski · tırg · vırt", "rol": "bad", "altCizgi": true }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'meydan' kelimesinin doğru yazımı hangisi?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "tırg" },
+            { "id": "dogru", "metin": "trg" }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! r ünsüzler arasında tek başına hece kurar; araya ı yazılmaz.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Sırpçada ı harfi yoktur; doğrusu: trg.",
+          "kilitDurum": "Cevap: trg",
+          "kilitMesaj": "Doğru cevap: trg (srpski, vrt, prst, crn gibi araya ı konmaz).",
+          "soruBasMs": 36548,
+          "geriSayimBasMs": 45202,
+          "geriSayimBitMs": 46752,
+          "cevapBasMs": 46752
+        }
+      }
+    },
+    {
+      "id": "yazim_ozet",
+      "baslik": "3. č/ć/đ & Özet",
+      "altyaziBaslik": "ç Yoktur (č/ć) · dj Değil đ · Beograt Değil Beograd",
+      "ornekSr": "doviđenja · kuća · reč",
+      "startMs": 56336,
+      "endMs": 72287,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yanlış Yazım",
+            "rol": "bad",
+            "gosterMs": 56800,
+            "parcalar": [
+              { "metin": "✗ reç · kuça · dovidjenja · Beograt", "rol": "bad" }
+            ]
+          },
+          {
+            "baslik": "✓ Standart Ekavica Yazım",
+            "rol": "ok",
+            "gosterMs": 61200,
+            "parcalar": [
+              { "metin": "✓ ", "rol": "ok" },
+              { "metin": "reč · kuća · doviđenja · Beograd", "rol": "ok" }
+            ]
+          }
+        ],
+        "ozetBaslik": "YAZIM ALTIN KURALI",
+        "ozetGosterMs": 66000,
+        "ozetParcalar": [
+          { "metin": "ç yok → ", "rol": "notr" },
+          { "metin": "č / ć", "rol": "acc" },
+          { "metin": " · dj yok → ", "rol": "notr" },
+          { "metin": "đ", "rol": "warn" },
+          { "metin": " · ünsüz r → ", "rol": "notr" },
+          { "metin": "srpski / trg", "rol": "ok" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "tuzak_tablo", "lang": "tr", "text": "Türk öğrencilerin en sık yaptığı harf hatası üçlüsü: j harfi y okunur, c harfi ts sesidir, Türkçedeki j ise ž ile yazılır!", "startMs": 220, "endMs": 11586 },
+    { "index": 2, "sahneId": "tuzak_tablo", "lang": "tr", "text": "Yani jutro yutro, ulica ulitsa ve žena jena okunur. İşaretli č, ć, š, ž, đ asla sade harfe indirilmez.", "startMs": 11826, "endMs": 27667 },
+    { "index": 3, "sahneId": "unsuz_r_tahmin", "lang": "tr", "text": "İkinci büyük tuzak ünsüz arasındaki r harfidir: kulağa kısa bir geçiş sesi gelse de yazıda araya harf konmaz.", "startMs": 28027, "endMs": 36328 },
+    { "index": 4, "sahneId": "unsuz_r_tahmin", "lang": "tr", "text": "Tahmin et: 'meydan' kelimesinin doğru Sırpça yazımı hangisi? tırg mı, yoksa trg mi? Düşün!", "startMs": 36548, "endMs": 45202 },
+    { "index": 5, "sahneId": "unsuz_r_tahmin", "lang": "tr", "text": "Doğru cevap: trg! srpski, vrt, prst ve crn kelimelerinde de r tek başına hece kurar.", "startMs": 46752, "endMs": 55976 },
+    { "index": 6, "sahneId": "yazim_ozet", "lang": "tr", "text": "Son kural: Sırpçada ç yoktur; sert č ile ince ć ayrılır, dj yerine đ yazılır ve g her zaman serttir: kuća, doviđenja, Beograd!", "startMs": 56336, "endMs": 71887 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hata Düzeltme Laboratuvarı: Yanlış → Doğru",
+    "aciklama": "Sık yapılan bir hatayı seç ve standart Belgrad Ekavski yazılışını karşılaştır.",
+    "gruplar": [
+      {
+        "etiket": "Kelime",
+        "secenekler": [
+          { "id": "srpski", "etiket": "srpski / trg" },
+          { "id": "kuca", "etiket": "kuća / reč" },
+          { "id": "dov", "etiket": "doviđenja" },
+          { "id": "bg", "etiket": "Beograd" }
+        ]
+      },
+      {
+        "etiket": "Biçim",
+        "secenekler": [
+          { "id": "dogru", "etiket": "✓ Doğru" },
+          { "id": "yanlis", "etiket": "✗ Hatalı" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "srpski|dogru": { "sr": "srpski · trg · vrt", "vurgu": "srpski", "tr": "Sırpça · meydan · bahçe", "kural": "Ünsüz arası r hece merkezidir; araya ı yazılmaz." },
+      "srpski|yanlis": { "sr": "✗ sırpski · tırg · vırt", "vurgu": "sırpski", "tr": "YANLIŞ yazım!", "kural": "Türkçe ı harfi Sırpçada yoktur; hemen r'yi yalnız bırak." },
+      "kuca|dogru": { "sr": "kuća · reč", "vurgu": "kuća", "tr": "ev (ince ć) · kelime (sert č)", "kural": "Türkçe ç yerine kelimesine göre č veya ć kullanılır." },
+      "kuca|yanlis": { "sr": "✗ kuça · reç", "vurgu": "kuça", "tr": "YANLIŞ yazım!", "kural": "Sırpçada ç harfi yoktur; č ve ć işareti korunur." },
+      "dov|dogru": { "sr": "doviđenja", "vurgu": "đ", "tr": "hoşça kalın", "kural": "Standart yazımda dj yerine tek harf đ yazılır." },
+      "dov|yanlis": { "sr": "✗ dovidjenja", "vurgu": "dj", "tr": "YANLIŞ yazım!", "kural": "dj geçici kaba yazım sayılır; doğrusu đ." },
+      "bg|dogru": { "sr": "Beograd", "vurgu": "Beograd", "tr": "Belgrad", "kural": "g serttir ve kelime sonundaki d sesi korunur." },
+      "bg|yanlis": { "sr": "✗ Beograt", "vurgu": "Beograt", "tr": "YANLIŞ yazım!", "kural": "Son harf d'dir; Beograt yazılmaz." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yavaş yavaş okuyorum.",
+        "kelimeler": ["Čitam", "polako."],
+        "alternatifler": ["Ja čitam polako."],
+        "kural": "Čitam başında büyük sert Č korunur; c/č karıştırılmaz."
+      },
+      {
+        "tr": "Hızlı konuşmuyorum.",
+        "kelimeler": ["Ne", "govorim", "brzo."],
+        "alternatifler": ["Ja ne govorim brzo."],
+        "kural": "Normal fiilde ne ayrı; brzo içinde r yine ünlü gibi hece kurar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "u00-alt-02-harf-tuzaklari",
+  "unite": "unite-00",
+  "baslik": "Türk Öğrenciler İçin Kritik Harf ve Yazım Tuzakları",
+  "fps": 30,
+  "motor": "gemini-3.1-flash-tts-preview/Zephyr",
+  "totalMs": 72287,
+  "durationInFrames": 2169,
+  "sahneler": [
+    {
+      "id": "tuzak_tablo",
+      "baslik": "1. j / ž / c",
+      "altyaziBaslik": "j = y · ž = j · c = ts: Türkçe Alışkanlığı Terk Et",
+      "ornekSr": "žena · ulica · jutro",
+      "startMs": 220,
+      "endMs": 28027,
+      "startFrame": 7,
+      "endFrame": 841,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "tuzak_tablo",
+          "lang": "tr",
+          "text": "Türk öğrencilerin en sık yaptığı harf hatası üçlüsü: j harfi y okunur, c harfi ts sesidir, Türkçedeki j ise ž ile yazılır!",
+          "startMs": 220,
+          "endMs": 11586,
+          "startFrame": 7,
+          "endFrame": 348
+        },
+        {
+          "index": 2,
+          "sahneId": "tuzak_tablo",
+          "lang": "tr",
+          "text": "Yani jutro yutro, ulica ulitsa ve žena jena okunur. İşaretli č, ć, š, ž, đ asla sade harfe indirilmez.",
+          "startMs": 11826,
+          "endMs": 27667,
+          "startFrame": 355,
+          "endFrame": 830
+        }
+      ]
+    },
+    {
+      "id": "unsuz_r_tahmin",
+      "baslik": "2. Ünsüz r Tuzağı",
+      "altyaziBaslik": "srpski / trg / vrt: Araya Asla Türkçe ı Girmez",
+      "ornekSr": "srpski · trg · vrt",
+      "startMs": 28027,
+      "endMs": 56336,
+      "startFrame": 841,
+      "endFrame": 1690,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "unsuz_r_tahmin",
+          "lang": "tr",
+          "text": "İkinci büyük tuzak ünsüz arasındaki r harfidir: kulağa kısa bir geçiş sesi gelse de yazıda araya harf konmaz.",
+          "startMs": 28027,
+          "endMs": 36328,
+          "startFrame": 841,
+          "endFrame": 1090
+        },
+        {
+          "index": 4,
+          "sahneId": "unsuz_r_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et: 'meydan' kelimesinin doğru Sırpça yazımı hangisi? tırg mı, yoksa trg mi? Düşün!",
+          "startMs": 36548,
+          "endMs": 45202,
+          "startFrame": 1096,
+          "endFrame": 1356
+        },
+        {
+          "index": 5,
+          "sahneId": "unsuz_r_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap: trg! srpski, vrt, prst ve crn kelimelerinde de r tek başına hece kurar.",
+          "startMs": 46752,
+          "endMs": 55976,
+          "startFrame": 1403,
+          "endFrame": 1679
+        }
+      ]
+    },
+    {
+      "id": "yazim_ozet",
+      "baslik": "3. č/ć/đ & Özet",
+      "altyaziBaslik": "ç Yoktur (č/ć) · dj Değil đ · Beograt Değil Beograd",
+      "ornekSr": "doviđenja · kuća · reč",
+      "startMs": 56336,
+      "endMs": 72287,
+      "startFrame": 1690,
+      "endFrame": 2169,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "yazim_ozet",
+          "lang": "tr",
+          "text": "Son kural: Sırpçada ç yoktur; sert č ile ince ć ayrılır, dj yerine đ yazılır ve g her zaman serttir: kuća, doviđenja, Beograd!",
+          "startMs": 56336,
+          "endMs": 71887,
+          "startFrame": 1690,
+          "endFrame": 2157
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "tuzak_tablo",
+      "lang": "tr",
+      "text": "Türk öğrencilerin en sık yaptığı harf hatası üçlüsü: j harfi y okunur, c harfi ts sesidir, Türkçedeki j ise ž ile yazılır!",
+      "startMs": 220,
+      "endMs": 11586,
+      "startFrame": 7,
+      "endFrame": 348
+    },
+    {
+      "index": 2,
+      "sahneId": "tuzak_tablo",
+      "lang": "tr",
+      "text": "Yani jutro yutro, ulica ulitsa ve žena jena okunur. İşaretli č, ć, š, ž, đ asla sade harfe indirilmez.",
+      "startMs": 11826,
+      "endMs": 27667,
+      "startFrame": 355,
+      "endFrame": 830
+    },
+    {
+      "index": 3,
+      "sahneId": "unsuz_r_tahmin",
+      "lang": "tr",
+      "text": "İkinci büyük tuzak ünsüz arasındaki r harfidir: kulağa kısa bir geçiş sesi gelse de yazıda araya harf konmaz.",
+      "startMs": 28027,
+      "endMs": 36328,
+      "startFrame": 841,
+      "endFrame": 1090
+    },
+    {
+      "index": 4,
+      "sahneId": "unsuz_r_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et: 'meydan' kelimesinin doğru Sırpça yazımı hangisi? tırg mı, yoksa trg mi? Düşün!",
+      "startMs": 36548,
+      "endMs": 45202,
+      "startFrame": 1096,
+      "endFrame": 1356
+    },
+    {
+      "index": 5,
+      "sahneId": "unsuz_r_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap: trg! srpski, vrt, prst ve crn kelimelerinde de r tek başına hece kurar.",
+      "startMs": 46752,
+      "endMs": 55976,
+      "startFrame": 1403,
+      "endFrame": 1679
+    },
+    {
+      "index": 6,
+      "sahneId": "yazim_ozet",
+      "lang": "tr",
+      "text": "Son kural: Sırpçada ç yoktur; sert č ile ince ć ayrılır, dj yerine đ yazılır ve g her zaman serttir: kuća, doviđenja, Beograd!",
+      "startMs": 56336,
+      "endMs": 71887,
+      "startFrame": 1690,
+      "endFrame": 2157
+    }
+  ]
+}

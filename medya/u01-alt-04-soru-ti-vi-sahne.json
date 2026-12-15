@@ -1,0 +1,182 @@
+{
+  "surum": 3,
+  "id": "u01-alt-04-soru-ti-vi",
+  "unite": "unite-01",
+  "sahneler": [
+    {
+      "id": "soru_kopru",
+      "baslik": "1. 3 Soru Yolu",
+      "altyaziBaslik": "Soru Sözcüğü (Ko/Kako/Odakle) · Da li…? · Fiil + li",
+      "ornekSr": "Da li si student?",
+      "startMs": 220,
+      "endMs": 20700,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Sırpçada Soru Kurmanın 3 Yolu (-mi eki yok!)",
+        "etiket": "Soru Sözcüğü · Da li · li",
+        "trParca": "Öğrenci misin? →",
+        "trFiil": "3 farklı soru yolu",
+        "slotlar": [
+          { "metin": "Odakle si?", "alt": "1 · Soru sözcüğü", "rol": "acc", "gosterMs": 2800, "odakBitMs": 9862 },
+          { "metin": "Da li si student?", "alt": "2 · Da li…?", "rol": "warn", "gosterMs": 10102, "odakBitMs": 15200 },
+          { "metin": "Govoriš li srpski?", "alt": "3 · Fiil + li", "rol": "ok", "gosterMs": 15200, "odakBitMs": 20340 },
+          { "metin": "se / si / li", "alt": "2. konumda!", "rol": "warn", "gosterMs": 17000, "odakBitMs": 20340 }
+        ],
+        "parantezBaslik": "Klitik si / se / li hep 2. sırada",
+        "parantezBasMs": 14000,
+        "parantezBitMs": 20000
+      }
+    },
+    {
+      "id": "ti_vi_tahmin",
+      "baslik": "2. ti vs vi Tuzağı",
+      "altyaziBaslik": "Samimi ti (si/zoveš) vs Resmî vi (ste/zovete)",
+      "ornekSr": "Kako se zovete?",
+      "startMs": 20700,
+      "endMs": 50451,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Samimi Hitap: ti (Arkadaş/Çocuk)",
+            "rol": "acc",
+            "gosterMs": 21100,
+            "parcalar": [
+              { "metin": "Kako se ", "rol": "notr" },
+              { "metin": "zoveš", "rol": "acc", "altCizgi": true },
+              { "metin": "? · Odakle ", "rol": "notr" },
+              { "metin": "si", "rol": "acc", "altCizgi": true },
+              { "metin": "?", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Resmî / Çoğul Hitap: vi (Yetişkin/Otel)",
+            "rol": "ok",
+            "gosterMs": 24500,
+            "parcalar": [
+              { "metin": "Kako se ", "rol": "notr" },
+              { "metin": "zovete", "rol": "ok", "altCizgi": true },
+              { "metin": "? · Odakle ", "rol": "notr" },
+              { "metin": "ste", "rol": "ok", "altCizgi": true },
+              { "metin": "?", "rol": "notr" }
+            ]
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: Otelde resmî olarak 'Adınız ne?' nasıl sorulur?",
+          "secenekler": [
+            { "id": "yanlis", "metin": "Kako se zoveš?" },
+            { "id": "dogru", "metin": "Kako se zovete?" }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Resmî/nazik vi hitabında fiil -te alır: Kako se zovete? / Odakle ste?",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! zoveš samimi (ti) biçimidir; resmî ortamda Kako se zovete? sorulur.",
+          "kilitDurum": "Cevap: Kako se zovete?",
+          "kilitMesaj": "Doğru cevap: Kako se zovete? (vi → -te / ste).",
+          "soruBasMs": 28304,
+          "geriSayimBasMs": 39314,
+          "geriSayimBitMs": 40864,
+          "cevapBasMs": 40864
+        }
+      }
+    },
+    {
+      "id": "tanisma_ozet",
+      "baslik": "3. Tanışma Kalıpları",
+      "altyaziBaslik": "Drago mi je. (Daima 3. Tekil je) · Klitik Sırası",
+      "ornekSr": "Drago mi je.",
+      "startMs": 50451,
+      "endMs": 61801,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Memnun Oldum (Kalıp)",
+            "rol": "ok",
+            "gosterMs": 50800,
+            "parcalar": [
+              { "metin": "Drago mi ", "rol": "notr" },
+              { "metin": "je", "rol": "ok", "altCizgi": true },
+              { "metin": ". (daima 3. tekil je)", "rol": "notr" }
+            ]
+          },
+          {
+            "baslik": "Ad & Köken Sorusu",
+            "rol": "acc",
+            "gosterMs": 55000,
+            "parcalar": [
+              { "metin": "Kako ", "rol": "acc" },
+              { "metin": "se", "rol": "warn" },
+              { "metin": " zoveš? · Ko je ovo?", "rol": "acc" }
+            ]
+          }
+        ],
+        "ozetBaslik": "SORU & HİTAP ÖZETİ",
+        "ozetGosterMs": 57500,
+        "ozetParcalar": [
+          { "metin": "ti: -š / si", "rol": "acc" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "vi: -te / ste", "rol": "ok" },
+          { "metin": " · ", "rol": "notr" },
+          { "metin": "Da li + klitik…?", "rol": "warn" }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    { "index": 1, "sahneId": "soru_kopru", "lang": "tr", "text": "Sırpçada soru kurmanın üç yolu vardır: bir, soru sözcüğünü başa koymak: Ko je ovo, Kako se zoveš, Odakle si?", "startMs": 220, "endMs": 9862 },
+    { "index": 2, "sahneId": "soru_kopru", "lang": "tr", "text": "İki, evet hayır sorusunda başa Da li getirmek: Da li si student? Üç, fiil artı li: Govoriš li srpski?", "startMs": 10102, "endMs": 20340 },
+    { "index": 3, "sahneId": "ti_vi_tahmin", "lang": "tr", "text": "Arkadaşa ve çocuğa samimi ti, tanımadığın yetişkinlere ve resmî ortama vi hitabı seçilir.", "startMs": 20700, "endMs": 28084 },
+    { "index": 4, "sahneId": "ti_vi_tahmin", "lang": "tr", "text": "Tahmin et: Otelde bir misafire resmî olarak 'Adınız ne?' nasıl sorulur? Kako se zoveš mi, yoksa Kako se zovete mi? Düşün!", "startMs": 28304, "endMs": 39314 },
+    { "index": 5, "sahneId": "ti_vi_tahmin", "lang": "tr", "text": "Doğru cevap: Kako se zovete! vi hitabında fiil -te ile biter ve biti ste olur: Odakle ste?", "startMs": 40864, "endMs": 50091 },
+    { "index": 6, "sahneId": "tanisma_ozet", "lang": "tr", "text": "Memnun oldum kalıbı her zaman üçüncü tekil je ile kurulur: Drago mi je! Ve sorularda da se ikinci konumda kalır: Kako se zoveš!", "startMs": 50451, "endMs": 61401 }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Samimi (ti) vs Resmî (vi) Soru Dönüştürücü",
+    "aciklama": "Soru türünü ve hitap düzeyini seç; fiil ve klitik biçiminin nasıl değiştiğini incele.",
+    "gruplar": [
+      {
+        "etiket": "Soru",
+        "secenekler": [
+          { "id": "ad", "etiket": "Ad sorma" },
+          { "id": "koken", "etiket": "Nerelisin?" },
+          { "id": "durum", "etiket": "Nasılsın?" },
+          { "id": "evet", "etiket": "Belgrad'dan mı?" }
+        ]
+      },
+      {
+        "etiket": "Hitap",
+        "secenekler": [
+          { "id": "ti", "etiket": "Samimi (ti)" },
+          { "id": "vi", "etiket": "Resmî (vi)" }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ad|ti": { "sr": "Kako se zoveš?", "vurgu": "zoveš", "tr": "Adın ne?", "kural": "Samimi ti → zoveš; klitik se 2. konumda." },
+      "ad|vi": { "sr": "Kako se zovete?", "vurgu": "zovete", "tr": "Adınız ne?", "kural": "Resmî vi → zovete; klitik se 2. konumda." },
+      "koken|ti": { "sr": "Odakle si?", "vurgu": "si", "tr": "Nerelisin?", "kural": "Samimi ti → si (2. konum)." },
+      "koken|vi": { "sr": "Odakle ste?", "vurgu": "ste", "tr": "Nerelisiniz?", "kural": "Resmî vi → ste (2. konum)." },
+      "durum|ti": { "sr": "Kako si?", "vurgu": "si", "tr": "Nasılsın?", "kural": "Samimi ti → Kako si?" },
+      "durum|vi": { "sr": "Kako ste?", "vurgu": "ste", "tr": "Nasılsınız?", "kural": "Resmî vi → Kako ste?" },
+      "evet|ti": { "sr": "Da li si iz Beograda?", "vurgu": "si", "tr": "Belgrad'dan mısın?", "kural": "Da li + klitik si + iz Beograda." },
+      "evet|vi": { "sr": "Da li ste iz Beograda?", "vurgu": "ste", "tr": "Belgrad'dan mısınız? (Jeste li iz Beograda?)", "kural": "Da li + klitik ste + iz Beograda." }
+    },
+    "cumleKur": [
+      {
+        "tr": "Adınız ne? (resmî)",
+        "kelimeler": ["Kako", "se", "zovete?"],
+        "kural": "Soru sözcüğü Kako 1., klitik se 2., resmî fiil zovete 3. sırada."
+      },
+      {
+        "tr": "Sırbistan'dan mısınız? (resmî)",
+        "kelimeler": ["Da", "li", "ste", "iz", "Srbije?"],
+        "kural": "Evet/hayır sorusunda Da li başa gelir, ste hemen ardındadır."
+      }
+    ]
+  }
+}
