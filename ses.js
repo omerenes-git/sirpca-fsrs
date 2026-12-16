@@ -157,6 +157,24 @@
     } catch {}
   }
 
+  // Deneme sırası: seçilen ses → yerel Sırpça ses → hr-HR → sr-RS (sesi sistem seçsin) → dil belirtmeden.
+  function denemeAdimlari() {
+    const liste = [];
+    const gorulen = new Set();
+    const ekle = (ses, lang) => {
+      const anahtar = `${ses ? (ses.voiceURI || ses.name || '') : ''}|${lang}`;
+      if (gorulen.has(anahtar)) return;
+      gorulen.add(anahtar);
+      liste.push({ ses, lang });
+    };
+    if (seciliSirpcaSes) ekle(seciliSirpcaSes, seciliSirpcaSes.lang || 'sr-RS');
+    if (yerelSirpcaSes) ekle(yerelSirpcaSes, yerelSirpcaSes.lang || 'sr-RS');
+    ekle(null, 'sr-RS');
+    ekle(null, 'hr-HR');
+    ekle(null, '');
+    return liste.slice(0, 4);
+  }
+
   function tarayiciCal(metin, hiz, secenek = {}) {
     const synth = globalThis.speechSynthesis;
     const Utterance = globalThis.SpeechSynthesisUtterance;
@@ -167,10 +185,13 @@
     }
     sesSec();
     zamanlayicilariTemizle();
-    const seciliSes = secenek.ozelSes !== undefined ? secenek.ozelSes : seciliSirpcaSes;
+    const adimlar = denemeAdimlari();
+    const adim = Math.min(secenek.adim || 0, adimlar.length - 1);
+    const hedef = adimlar[adim];
+    const sonAdimMi = adim >= adimlar.length - 1;
     const u = new Utterance(metin);
-    u.lang = seciliSes?.lang || 'sr-RS';
-    if (seciliSes) u.voice = seciliSes;
+    if (hedef.lang) u.lang = hedef.lang;
+    if (hedef.ses) u.voice = hedef.ses;
     u.rate = clamp(Number(hiz) || tercihOku().hiz || 0.95, 0.5, 2.0);
 
     let basladi = false;
@@ -179,6 +200,32 @@
 
     const bekciTemizle = () => {
       if (bekciZamanlayici) { clearTimeout(bekciZamanlayici); bekciZamanlayici = null; }
+    };
+    const gecerliMi = () => !(secenek.sira !== undefined && secenek.sira !== konusmaSira);
+
+    // Bu deneme çalışmadı: sıradaki sese geç; hepsi tükendiyse başarısızlığı bildir.
+    const sonrakiniDene = (neden) => {
+      if (!gecerliMi()) return;
+      if (!sonAdimMi) {
+        try { synth.cancel(); } catch {}
+        secenek.adim = adim + 1;
+        const t = setTimeout(() => {
+          konusmaZamanlayici = null;
+          if (gecerliMi()) tarayiciCal(metin, hiz, secenek);
+        }, 80);
+        t?.unref?.();
+        konusmaZamanlayici = t;
+        return;
+      }
+      if (neden === 'not-allowed') {
+        if (!secenek.oto) toastBildir('Ses için ekrana dokun veya cihaz sesini aç');
+        bitisBildir(secenek, { ok: false, kaynak: 'tarayici' });
+        return;
+      }
+      tarayiciBasarisiz = true;
+      durumBildir();
+      if (!secenek.oto) toastBildir('Cihazda Sırpça ses çalışmadı. Sistem ayarlarından Sırpça veya Hırvatça TTS paketi kurabilirsin.', 3800);
+      bitisBildir(secenek, { ok: false, kaynak: 'tarayici' });
     };
 
     u.onstart = () => {
@@ -190,6 +237,7 @@
     };
 
     u.onend = () => {
+      if (bitti) return;
       bitti = true;
       bekciTemizle();
       if (aktifKonusma === u) aktifKonusma = null;
@@ -203,46 +251,31 @@
       if (aktifKonusma === u) aktifKonusma = null;
       const err = ev?.error || '';
       if (err === 'canceled' || err === 'interrupted') return;
-      if (secenek.sira !== undefined && secenek.sira !== konusmaSira) return;
-      if (!secenek.yerelDenedi && yerelSirpcaSes && seciliSes !== yerelSirpcaSes) {
-        tarayiciCal(metin, hiz, { ...secenek, ozelSes: yerelSirpcaSes, yerelDenedi: true });
-        return;
-      }
-      if (err === 'not-allowed') {
-        if (!secenek.oto) toastBildir('Ses için ekrana dokun veya cihaz sesini aç');
-        bitisBildir(secenek, { ok: false, kaynak: 'tarayici' });
-        return;
-      }
-      tarayiciBasarisiz = true;
-      durumBildir();
-      if (!secenek.oto) toastBildir('Tarayıcıda Sırpça ses çalışmadı — cihaz veya tarayıcı TTS paketini kontrol et.', 3600);
-      bitisBildir(secenek, { ok: false, kaynak: 'tarayici' });
+      if (!gecerliMi()) return;
+      sonrakiniDene(err);
     };
 
     const gonder = () => {
-      if (aktifKonusma !== u || (secenek.sira !== undefined && secenek.sira !== konusmaSira)) return;
+      if (aktifKonusma !== u || !gecerliMi()) return;
       try {
         if (synth.paused && typeof synth.resume === 'function') synth.resume();
         synth.speak(u);
       } catch {
-        tarayiciBasarisiz = true;
-        durumBildir();
-        bitisBildir(secenek, { ok: false, kaynak: 'tarayici' });
-        return;
-      }
-      const bekleMs = seciliSes ? 1800 : 1200;
-      const t = setTimeout(() => {
-        if (aktifKonusma !== u || basladi || bitti || (secenek.sira !== undefined && secenek.sira !== konusmaSira)) return;
-        let caliyor = false;
-        try { caliyor = Boolean(synth.speaking); } catch {}
-        if (caliyor) return;
         bitti = true;
         aktifKonusma = null;
-        tarayiciBasarisiz = true;
-        try { synth.cancel(); } catch {}
-        durumBildir();
-        if (!secenek.oto) toastBildir('Cihazda Sırpça ses yanıt vermedi. Sistem ayarlarından Sırpça veya Hırvatça TTS kurabilirsin.', 3800);
-        bitisBildir(secenek, { ok: false, kaynak: 'tarayici' });
+        sonrakiniDene('speak');
+        return;
+      }
+      // Ağ sesleri / ilk açılış telefonda saniyelerce gecikebilir; konuşma sürüyorsa asla iptal etme.
+      const bekleMs = hedef.ses && hedef.ses.localService === false ? 6000 : 3500;
+      const t = setTimeout(() => {
+        if (aktifKonusma !== u || basladi || bitti || !gecerliMi()) return;
+        let suruyor = false;
+        try { suruyor = Boolean(synth.speaking); } catch {}
+        if (suruyor) return;
+        bitti = true;
+        aktifKonusma = null;
+        sonrakiniDene('timeout');
       }, bekleMs);
       t?.unref?.();
       bekciZamanlayici = t;
