@@ -645,6 +645,17 @@
 
     try { void globalThis.navigator?.storage?.persist?.(); } catch {}
     if (globalThis.navigator?.serviceWorker && !['localhost', '127.0.0.1'].includes(globalThis.location?.hostname || '')) {
+      // Yeni sürüm devreye girince (eski önbellekten servis edilen dosyalar kalmasın diye) sayfayı bir kez yenile.
+      try {
+        const sw = globalThis.navigator.serviceWorker;
+        const kontrolcuVardi = Boolean(sw.controller);
+        let yenilendi = false;
+        sw.addEventListener('controllerchange', () => {
+          if (!kontrolcuVardi || yenilendi) return;
+          yenilendi = true;
+          try { globalThis.location.reload(); } catch {}
+        });
+      } catch {}
       globalThis.window?.addEventListener?.('load', () => {
         globalThis.navigator.serviceWorker.register('./sw.js').catch(() => {});
       });
