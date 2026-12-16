@@ -197,6 +197,10 @@
     let basladi = false;
     let bitti = false;
     aktifKonusma = u;
+    const t0 = Date.now();
+    const iz = (olay, ek) => {
+      try { secenek.izle?.({ olay, ek: ek || '', ms: Date.now() - t0, adim, lang: hedef.lang, ses: hedef.ses ? `${hedef.ses.name} (${hedef.ses.localService === false ? 'ağ' : 'yerel'})` : 'sistem varsayılanı' }); } catch {}
+    };
 
     const bekciTemizle = () => {
       if (bekciZamanlayici) { clearTimeout(bekciZamanlayici); bekciZamanlayici = null; }
@@ -229,6 +233,7 @@
     };
 
     u.onstart = () => {
+      iz('başladı');
       if (aktifKonusma !== u) return;
       basladi = true;
       tarayiciBasarisiz = false;
@@ -237,6 +242,7 @@
     };
 
     u.onend = () => {
+      iz('bitti');
       if (bitti) return;
       bitti = true;
       bekciTemizle();
@@ -245,6 +251,7 @@
     };
 
     u.onerror = ev => {
+      iz('hata', ev?.error || '?');
       if (bitti) return;
       bitti = true;
       bekciTemizle();
@@ -260,6 +267,7 @@
       try {
         if (synth.paused && typeof synth.resume === 'function') synth.resume();
         synth.speak(u);
+        iz('gönderildi', `speaking=${synth.speaking} pending=${synth.pending} paused=${synth.paused}`);
       } catch {
         bitti = true;
         aktifKonusma = null;
@@ -275,6 +283,7 @@
         if (suruyor) return;
         bitti = true;
         aktifKonusma = null;
+        iz('zaman aşımı', `speaking=${(() => { try { return synth.speaking; } catch { return '?'; } })()}`);
         sonrakiniDene('timeout');
       }, bekleMs);
       t?.unref?.();
@@ -367,7 +376,17 @@
       };
     }
     if (testBtn) {
-      testBtn.onclick = () => seslendir('Dobar dan! Kako ste danas?', tercihOku().hiz, { oto: false });
+      testBtn.onclick = () => {
+        const durumEl = doc?.getElementById?.('ses-indir-durum');
+        const satirlar = [`Ses sayısı: ${tumSesler.length}, uygun: ${uygunSesler.length}, çevrimiçi: ${globalThis.navigator?.onLine}`];
+        const yaz = () => { if (durumEl) durumEl.textContent = 'Tanı: ' + satirlar.join(' | '); };
+        yaz();
+        seslendir('Dobar dan! Kako ste danas?', tercihOku().hiz, {
+          oto: false,
+          izle: o => { satirlar.push(`#${o.adim} ${o.ses} ${o.lang || '-'}: ${o.olay}${o.ek ? ' ' + o.ek : ''} @${o.ms}ms`); yaz(); },
+          onBitti: r => { satirlar.push(`sonuç: ${r?.ok ? 'ok' : 'başarısız'}`); yaz(); },
+        });
+      };
     }
   }
 
