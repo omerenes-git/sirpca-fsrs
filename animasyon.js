@@ -1459,6 +1459,8 @@
     let oyuncakVeri = null;
     let oyuncakKuruldu = false;
     let yokEdildi = false;
+    // Aynı DOM yeniden bağlanabilir (details toggle); eski oturumun dinleyicileri DOM'da kalır. Sonlanmış oturum işlem yapmasın.
+    const dinle = (hedef, tip, fn, secenek) => hedef?.addEventListener?.(tip, (e) => (yokEdildi ? undefined : fn(e)), secenek);
     const sessizAcilis = Boolean(globalThis.sessizModMu?.());
     let ilkSessizAdim = sessizAcilis;
     if (sessizAcilis && audio) audio.muted = true;
@@ -1732,8 +1734,8 @@
       hedef.classList?.add('an-ses-caliyor');
       sirpcaOku(metin);
     };
-    tuval?.addEventListener('click', sirpcaTikla);
-    oyuncakTuval?.addEventListener('click', sirpcaTikla);
+    dinle(tuval, 'click', sirpcaTikla);
+    dinle(oyuncakTuval, 'click', sirpcaTikla);
     const klavyeSes = (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         const hedef = e.target?.closest?.('[data-sr]');
@@ -1743,53 +1745,53 @@
         }
       }
     };
-    tuval?.addEventListener('keydown', klavyeSes);
-    oyuncakTuval?.addEventListener('keydown', klavyeSes);
+    dinle(tuval, 'keydown', klavyeSes);
+    dinle(oyuncakTuval, 'keydown', klavyeSes);
 
-    calismaBtnler.forEach(b => b.addEventListener('click', () => calismaModuSec(b.dataset.calismaMod)));
+    calismaBtnler.forEach(b => dinle(b, 'click', () => calismaModuSec(b.dataset.calismaMod)));
 
     kok.querySelectorAll('[data-s-hiz]').forEach(btn => {
-      btn.addEventListener('click', () => {
+      dinle(btn, 'click', () => {
         if (audio) audio.playbackRate = Number(btn.dataset.sHiz) || 1;
         kok.querySelectorAll('[data-s-hiz]').forEach(b => b.classList.toggle('primary-soft', b === btn));
       });
     });
     const sAltBtn = kok.querySelector('[data-s-altyazi]');
-    sAltBtn?.addEventListener('click', () => {
+    dinle(sAltBtn, 'click', () => {
       svgAltyaziAcik = !svgAltyaziAcik;
       sAltBtn.textContent = `Altyazı: ${svgAltyaziAcik ? 'Açık' : 'Kapalı'}`;
       svgCiz(aktifZamanMs());
     });
-    efektBtn?.addEventListener('click', () => {
+    dinle(efektBtn, 'click', () => {
       const yeni = !efektAcikMi();
       efektAyarla(yeni);
       efektBtn.textContent = `🔔 Efekt: ${yeni ? 'Açık' : 'Kapalı'}`;
       if (yeni) sesEfekti('tik');
     });
 
-    oynatBtn?.addEventListener('click', oynatDuraklat);
-    tuval?.addEventListener('click', (e) => {
+    dinle(oynatBtn, 'click', oynatDuraklat);
+    dinle(tuval, 'click', (e) => {
       if (e.target?.closest?.('[data-sr], [data-an-secenek], [data-an-pas], button')) return;
       if (calismaModu === 'sesli') oynatDuraklat();
       else if (calismaModu === 'adim' && adimIdx < adimlar.length - 1) adimaGit(adimIdx + 1);
     });
-    oncekiBtn?.addEventListener('click', () => {
+    dinle(oncekiBtn, 'click', () => {
       if (calismaModu === 'adim') adimaGit(adimIdx - 1);
       else if (sahneler.length) konumaGit(sahneler[Math.max(0, aktifSahneIdx - 1)].startMs);
     });
-    sonrakiBtn?.addEventListener('click', () => {
+    dinle(sonrakiBtn, 'click', () => {
       if (calismaModu === 'adim') adimaGit(adimIdx + 1);
       else if (sahneler.length) konumaGit(sahneler[Math.min(sahneler.length - 1, aktifSahneIdx + 1)].startMs);
     });
-    ornekBtn?.addEventListener('click', () => {
+    dinle(ornekBtn, 'click', () => {
       const metin = ornekBtn.dataset.ornek || '';
       if (!metin) return;
       svgDurdur();
       sesEfekti('tik');
       sirpcaOku(metin);
     });
-    zamanInput?.addEventListener('input', () => konumaGit(zamanInput.value));
-    haplar.forEach(h => h.addEventListener('click', () => {
+    dinle(zamanInput, 'input', () => konumaGit(zamanInput.value));
+    haplar.forEach(h => dinle(h, 'click', () => {
       if (calismaModu === 'adim') {
         const hedefMs = Number(h.dataset.sGit) || 0;
         const idx = adimlar.findIndex(a => a.ms >= hedefMs);
@@ -1815,14 +1817,14 @@
       globalThis.toast?.(`Ses dosyası yüklenemedi (medya hatası ${audio.error?.code ?? '?'}). Bağlantıyı kontrol edip yeniden dene.`, 4200);
     }, true);
 
-    audio?.addEventListener('ended', () => {
+    dinle(audio, 'ended', () => {
       svgDurdur();
       saatSifirla(kayit.sureMs);
       svgCiz(kayit.sureMs);
     });
 
     kok.querySelectorAll('[data-anim-indir]').forEach(btn => {
-      btn.addEventListener('click', () => {
+      dinle(btn, 'click', () => {
         const mod = btn.dataset.animIndir;
         void cevrimdisiKaydet(kayit, mod, kok.querySelector(`[data-anim-durum="${mod}"]`), btn);
       });
