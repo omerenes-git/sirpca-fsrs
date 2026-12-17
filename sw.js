@@ -1,6 +1,6 @@
 // Otomatik üretildi — Sırpça FSRS PWA Service Worker
 const CACHE_PREFIX = "sirpca-pwa-";
-const CACHE_NAME = CACHE_PREFIX + "fbf8ab88f0a1";
+const CACHE_NAME = CACHE_PREFIX + "72c55c8b5c71";
 const MEDYA_CACHE = "sirpca-medya-v1";
 const ASSETS = ["./", "./index.html", "./icerik.json", "./ses.js", "./animasyon.js", "./alt-konular.json", "./baglam.json", "./beceri-haritasi.json", "./beceri.js", "./planlayici.js", "./sinav_performans.js", "./yz.js", "./sozluk.js", "./calisma.js", "./okuma.js", "./yazma.js", "./studyo.js", "./ilerleme.js", "./senkron.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./gunluk/akis.js", "./gunluk/ders.html", "./gunluk/dersler.js", "./gunluk/stil.css"];
 
@@ -29,7 +29,15 @@ async function medyaYaniti(req, url) {
     basliklar.set("Accept-Ranges", "bytes");
     return new Response(parca, { status: 206, statusText: "Partial Content", headers: basliklar });
   }
-  if (rangeBaslik) return fetch(req);
+  if (rangeBaslik) {
+    // <audio> küçük kart seslerini de Range ile ister: tamamını indirip sakla, sonra parçayı önbellekten ver
+    // (böylece bir kez dinlenen kelime çevrimdışı da çalar).
+    if (!url.pathname.includes("/medya/kart/")) return fetch(req);
+    const tamYanit = await fetch(tamIstek);
+    if (tamYanit.status !== 200) return tamYanit;
+    await cache.put(tamIstek, tamYanit);
+    return medyaYaniti(req, url);
+  }
   const res = await fetch(req);
   if (res.status === 200) cache.put(tamIstek, res.clone());
   return res;
@@ -55,6 +63,18 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.includes("/api/")) return;
+  if (url.pathname.endsWith("/medya/kart/dizin.json")) {
+    // Ses dizini yeni kayıtlarla güncellenebilir: önce ağ, çevrimdışıyken önbellek.
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res.ok) { const copy = res.clone(); caches.open(MEDYA_CACHE).then((c) => c.put(url.origin + url.pathname, copy)); }
+          return res;
+        })
+        .catch(() => caches.open(MEDYA_CACHE).then((c) => c.match(url.origin + url.pathname)).then((r) => r || Response.error())),
+    );
+    return;
+  }
   if (url.pathname.includes("/medya/")) {
     event.respondWith(medyaYaniti(req, url));
     return;

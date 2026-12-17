@@ -1,31 +1,22 @@
 'use strict';
 
-// Sırpça FSRS — Çift Katmanlı Ses Motoru (Tarayıcı TTS: Sırpça → Hırvatça/Boşnakça yedekli + Çevrimdışı Dahili Piper WASM)
+// Sırpça FSRS — Ses Motoru: önceden üretilmiş sinir ağı Sırpça sesleri (MP3, <audio>) → yedek olarak tarayıcı TTS (Sırpça → Hırvatça/Boşnakça)
 (() => {
   const TERCIH_ANAHTAR = 'sirpca-ses-tercih';
-  const CACHE_ADI = 'sirpca-ses-v1';
-  const ORT_JS = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.18.0/+esm';
-  const ORT_WASM_BASE = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.18.0/dist/';
-  const PIPER_JS = 'https://cdn.jsdelivr.net/npm/@diffusionstudio/vits-web@1.0.3/dist/piper-DeOu3H9E.js/+esm';
-  const PIPER_WASM = 'https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize.wasm';
-  const PIPER_DATA = 'https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize.data';
+  // Eski sürümün indirdiği Piper modeli (~107 MB); artık kullanılmıyor, açılışta silinir.
+  const ESKI_PIPER_CACHE = 'sirpca-ses-v1';
+  const MODLAR = ['otomatik', 'tarayici'];
 
-  // Piper sr_RS sesi (espeak-ng Sırpça fonemleştirme). Lisans: CC BY-NC-SA 4.0 (kişisel kullanım).
-  const MODELLER = {
-    serbski: {
-      ad: 'Sırpça · serbski_institut (2 konuşmacı)',
-      id: 'sr_RS-serbski_institut-medium',
-      boyut: '~77 MB',
-      toplamBoyut: '~107 MB',
-      onnxBayt: 76733615,
-      url: 'https://huggingface.co/diffusionstudio/piper-voices/resolve/main/sr/sr_RS/serbski_institut/medium/sr_RS-serbski_institut-medium.onnx',
-    },
-  };
-  const MODLAR = ['otomatik', 'tarayici', 'dahili'];
-
-  const VARSAYILAN_TERCIH = { sesURI: '', hiz: 0.95, mod: 'otomatik', model: 'serbski' };
+  const VARSAYILAN_TERCIH = { sesURI: '', hiz: 0.95, mod: 'otomatik' };
   const SESSIZ_WAV_URI = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
-  const MAX_WAV_ONBELLEK = 64;
+  // Hazır seslerin yeri: ses.js'nin yanındaki medya/kart/ (gunluk/ders.html gibi alt sayfalarda da doğru çözülsün).
+  const HAZIR_TABAN = (() => {
+    try {
+      const src = globalThis.document?.currentScript?.src;
+      if (src) return new URL('medya/kart/', src).href;
+    } catch {}
+    return 'medya/kart/';
+  })();
 
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
@@ -41,18 +32,9 @@
   let bekciZamanlayici = null;
   let durumDegistiCb = null;
   let konusmaSira = 0;
-  let dahiliHazir = false;
-  let indiriliyor = false;
-  let indirmeSozu = null;
-  let yuklenenModel = null;
-  let piperSession = null;
-  let piperPhonemize = null;
-  let blobUrller = [];
-  let sentezKuyrugu = Promise.resolve();
-  const wavLru = new Map();
+  let hazirDizin = null;
   let oynatici = null;
   let kilitAcildi = false;
-  let dahiliSentezOverride = null;
 
   function tercihOku() {
     try {
@@ -65,7 +47,6 @@
             sesURI: typeof p.sesURI === 'string' ? p.sesURI : '',
             hiz: Number.isFinite(hiz) ? clamp(hiz, 0.5, 2.0) : VARSAYILAN_TERCIH.hiz,
             mod: MODLAR.includes(p.mod) ? p.mod : VARSAYILAN_TERCIH.mod,
-            model: MODELLER[p.model] ? p.model : VARSAYILAN_TERCIH.model,
           };
         }
       }
@@ -79,7 +60,7 @@
     const hiz = Number(guncel.hiz);
     guncel.hiz = Number.isFinite(hiz) ? clamp(hiz, 0.5, 2.0) : VARSAYILAN_TERCIH.hiz;
     if (!MODLAR.includes(guncel.mod)) guncel.mod = VARSAYILAN_TERCIH.mod;
-    if (!MODELLER[guncel.model]) guncel.model = VARSAYILAN_TERCIH.model;
+    delete guncel.model;
     try { globalThis.localStorage?.setItem(TERCIH_ANAHTAR, JSON.stringify(guncel)); } catch {}
     sesSec();
     durumBildir();
@@ -147,18 +128,19 @@
     return Boolean(seciliSirpcaSes && !tarayiciBasarisiz);
   }
 
+  function hazirKullanilir() {
+    return Boolean(hazirDizin) && tercihOku().mod !== 'tarayici';
+  }
+
   function sirpcaSesHazirMi() {
-    const mod = tercihOku().mod;
-    if (mod === 'dahili') return dahiliHazir;
-    if (mod === 'tarayici') return tarayiciHazirMi();
-    return tarayiciHazirMi() || dahiliHazir;
+    return hazirKullanilir() || tarayiciHazirMi();
   }
 
   function sesDurumu() {
-    const t = tercihOku();
-    const dahiliAd = `Dahili çevrimdışı (${modelBilgi(t.model).ad})`;
-    if (t.mod === 'dahili') return dahiliHazir ? dahiliAd : 'Dahili ses indirilmedi';
-    if (t.mod === 'otomatik' && dahiliHazir && !tarayiciHazirMi()) return dahiliAd;
+    if (hazirKullanilir()) {
+      const yedek = seciliSirpcaSes && !tarayiciBasarisiz ? ` · yedek: ${seciliSirpcaSes.name || 'tarayıcı'}` : '';
+      return `Hazır Sırpça ses (${hazirDizin.tam.size} kayıt)${yedek}`;
+    }
     if (!('speechSynthesis' in globalThis) || typeof globalThis.SpeechSynthesisUtterance !== 'function') {
       return 'Tarayıcı seslendirmeyi desteklemiyor';
     }
@@ -183,175 +165,39 @@
     try { durumDegistiCb?.(sesDurumu()); } catch {}
   }
 
-  // ------------------------------------------------------------ dahili (Piper WASM) ses
-  function wasmSimdDestekli() {
-    try {
-      if (typeof WebAssembly === 'undefined' || typeof WebAssembly.validate !== 'function') return false;
-      return WebAssembly.validate(new Uint8Array([
-        0, 97, 115, 109, 1, 0, 0, 0, 1, 4, 1, 96, 0, 0, 3, 2, 1, 0,
-        10, 30, 1, 28, 0, 65, 0, 253, 15, 253, 12, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 253, 186, 1, 26, 11,
-      ]));
-    } catch { return false; }
-  }
+  // ------------------------------------------------------------ hazır (önceden üretilmiş) sesler
+  // Kart/kelime/cümle sesleri sr-RS sinir ağı sesiyle önceden MP3 olarak üretilir (scripts/kart_sesleri_uret.py).
+  // <audio> ile çalınır: konu anlatımı videoları gibi telefonda cihaz TTS'ine bağlı kalmadan güvenilir çalar.
+  const anahtarTam = s => String(s ?? '').normalize('NFC').replace(/\s+/g, ' ').trim();
+  const anahtarGevsek = s => anahtarTam(s).toLocaleLowerCase('sr-Latn')
+    .replace(/[.,!?;:…"'„“”«»()\[\]–—-]+/g, ' ').replace(/\s+/g, ' ').trim();
 
-  function ortWasmDosyaAdi() {
-    return wasmSimdDestekli() ? 'ort-wasm-simd.wasm' : 'ort-wasm.wasm';
-  }
-
-  function modelBilgi(anahtar) {
-    return MODELLER[anahtar] || MODELLER[VARSAYILAN_TERCIH.model];
-  }
-
-  function modelDosyalari(anahtar) {
-    const m = modelBilgi(anahtar);
-    const ortWasm = ortWasmDosyaAdi();
-    return [
-      { ad: 'ort.js', url: ORT_JS, mime: 'text/javascript', tahmini: 570000 },
-      { ad: ortWasm, url: ORT_WASM_BASE + ortWasm, mime: 'application/wasm', tahmini: ortWasm === 'ort-wasm-simd.wasm' ? 10600000 : 9500000 },
-      { ad: 'piper.js', url: PIPER_JS, mime: 'text/javascript', tahmini: 120000 },
-      { ad: 'piper_phonemize.wasm', url: PIPER_WASM, mime: 'application/wasm', tahmini: 640000 },
-      { ad: 'piper_phonemize.data', url: PIPER_DATA, mime: 'application/octet-stream', tahmini: 18100000 },
-      { ad: 'model.json', url: m.url + '.json', mime: 'application/json', tahmini: 10000 },
-      { ad: 'model.onnx', url: m.url, mime: 'application/octet-stream', tahmini: m.onnxBayt || 50000000 },
-    ];
-  }
-
-  function pcm2wavBuffer(pcm, sampleRate = 22050) {
-    const n = pcm?.length || 0;
-    const buf = new ArrayBuffer(44 + n * 2);
-    const v = new DataView(buf);
-    const yaz = (off, str) => { for (let i = 0; i < str.length; i++) v.setUint8(off + i, str.charCodeAt(i)); };
-    yaz(0, 'RIFF');
-    v.setUint32(4, 36 + n * 2, true);
-    yaz(8, 'WAVE');
-    yaz(12, 'fmt ');
-    v.setUint32(16, 16, true);
-    v.setUint16(20, 1, true);
-    v.setUint16(22, 1, true);
-    v.setUint32(24, sampleRate, true);
-    v.setUint32(28, sampleRate * 2, true);
-    v.setUint16(32, 2, true);
-    v.setUint16(34, 16, true);
-    yaz(36, 'data');
-    v.setUint32(40, n * 2, true);
-    let p = 44;
-    for (let i = 0; i < n; i++) {
-      const x = Math.max(-1, Math.min(1, pcm[i] || 0));
-      v.setInt16(p, x < 0 ? Math.round(x * 0x8000) : Math.round(x * 0x7FFF), true);
-      p += 2;
+  function hazirDizinKur(veri) {
+    const dosyalar = veri && typeof veri === 'object' ? (veri.dosyalar || {}) : {};
+    const tam = new Map();
+    const gevsek = new Map();
+    for (const [metin, ad] of Object.entries(dosyalar)) {
+      if (typeof ad !== 'string' || !/^[0-9a-f]{6,40}$/.test(ad)) continue;
+      tam.set(anahtarTam(metin), ad);
+      const g = anahtarGevsek(metin);
+      if (g && !gevsek.has(g)) gevsek.set(g, ad);
     }
-    return buf;
-  }
-
-  function pcm2wav(pcm, sampleRate = 22050) {
-    const buf = pcm2wavBuffer(pcm, sampleRate);
-    if (typeof Blob !== 'undefined') return new Blob([buf], { type: 'audio/wav' });
-    return new Uint8Array(buf);
-  }
-
-  async function cacheAc() {
-    if (typeof caches === 'undefined') return null;
-    try { return await caches.open(CACHE_ADI); } catch { return null; }
-  }
-
-  async function hazirMi(modelAnahtar) {
-    const cache = await cacheAc();
-    if (!cache) return false;
-    try {
-      for (const d of modelDosyalari(modelAnahtar || tercihOku().model)) {
-        if (!(await cache.match(d.url))) return false;
-      }
-      return true;
-    } catch { return false; }
-  }
-
-  async function akisliIndir(url, mime, onIlerleme) {
-    const res = await fetch(url, { mode: 'cors', credentials: 'omit' });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const toplam = Number(res.headers?.get?.('content-length')) || 0;
-    if (!res.body || typeof res.body.getReader !== 'function') {
-      const buf = await res.arrayBuffer();
-      onIlerleme?.(buf.byteLength, toplam || buf.byteLength);
-      return new Response(buf, { status: 200, headers: { 'Content-Type': mime } });
-    }
-    const reader = res.body.getReader();
-    const parcalar = [];
-    let yuklenen = 0;
-    while (true) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      parcalar.push(value);
-      yuklenen += value.byteLength;
-      onIlerleme?.(yuklenen, toplam);
-    }
-    return new Response(new Blob(parcalar, { type: mime }), { status: 200, headers: { 'Content-Type': mime } });
-  }
-
-  async function dahiliIndir(modelAnahtar, ilerlemeCb) {
-    if (indirmeSozu) return indirmeSozu;
-    const hedefModel = MODELLER[modelAnahtar] ? modelAnahtar : tercihOku().model;
-    const cache = await cacheAc();
-    if (!cache) throw new Error('Çevrimdışı ses önbelleği yalnız HTTPS veya localhost üzerinde çalışır.');
-    indiriliyor = true;
+    hazirDizin = tam.size ? { tam, gevsek, ses: String(veri?.ses || '') } : null;
     durumBildir();
-    indirmeSozu = (async () => {
-      try {
-        const dosyalar = modelDosyalari(hedefModel);
-        const toplamTahmini = dosyalar.reduce((t, d) => t + d.tahmini, 0);
-        let tamamlananTaban = 0;
-        for (const d of dosyalar) {
-          if (!(await cache.match(d.url))) {
-            const resp = await akisliIndir(d.url, d.mime, (yuklenen, gercekToplam) => {
-              const dosyaToplam = gercekToplam || d.tahmini;
-              const yuzde = Math.min(99, Math.round(100 * (tamamlananTaban + Math.min(yuklenen, dosyaToplam)) / toplamTahmini));
-              try { ilerlemeCb?.({ dosya: d.ad, yuklenen, toplam: dosyaToplam, yuzde }); } catch {}
-            });
-            await cache.put(d.url, resp);
-          }
-          tamamlananTaban += d.tahmini;
-          try { ilerlemeCb?.({ dosya: d.ad, yuklenen: d.tahmini, toplam: d.tahmini, yuzde: Math.min(100, Math.round(100 * tamamlananTaban / toplamTahmini)) }); } catch {}
-        }
-        oturumuSifirla();
-        dahiliHazir = true;
-        // Kullanıcı dahili sesi bilerek indirdi: cihaz sesi listede görünse de sessiz kalabildiği için dahiliyi kullan.
-        tercihYaz({ model: hedefModel, mod: 'dahili' });
-        return true;
-      } finally {
-        indiriliyor = false;
-        indirmeSozu = null;
-        durumBildir();
-      }
-    })();
-    return indirmeSozu;
   }
 
-  function wavOnbellegiTemizle() {
-    for (const url of wavLru.values()) {
-      try { globalThis.URL?.revokeObjectURL?.(url); } catch {}
-    }
-    wavLru.clear();
+  function hazirSesBul(metin) {
+    if (!hazirDizin) return null;
+    const ad = hazirDizin.tam.get(anahtarTam(metin)) || hazirDizin.gevsek.get(anahtarGevsek(metin));
+    return ad ? HAZIR_TABAN + ad + '.mp3' : null;
   }
 
-  function oturumuSifirla() {
-    yuklenenModel = null;
-    piperSession = null;
-    piperPhonemize = null;
-    for (const url of blobUrller) {
-      try { globalThis.URL?.revokeObjectURL?.(url); } catch {}
-    }
-    blobUrller = [];
-    wavOnbellegiTemizle();
-  }
-
-  async function dahiliSil() {
-    oturumuSifirla();
-    if (typeof caches !== 'undefined') {
-      try { await caches.delete(CACHE_ADI); } catch {}
-    }
-    dahiliHazir = false;
-    if (tercihOku().mod === 'dahili') tercihYaz({ mod: 'otomatik' });
-    durumBildir();
+  async function hazirDizinYukle() {
+    if (hazirDizin || typeof fetch !== 'function') return;
+    try {
+      const r = await fetch(HAZIR_TABAN + 'dizin.json');
+      if (r.ok) hazirDizinKur(await r.json());
+    } catch {}
   }
 
   function oynaticiAl() {
@@ -373,7 +219,7 @@
       a.src = SESSIZ_WAV_URI;
       const p = a.play();
       if (p && typeof p.then === 'function') {
-        p.then(() => { a.pause(); a.muted = false; }).catch(() => { a.muted = false; });
+        p.then(() => { if (a.src === SESSIZ_WAV_URI) a.pause(); a.muted = false; }).catch(() => { a.muted = false; });
       } else {
         a.muted = false;
       }
@@ -382,145 +228,71 @@
     }
   }
 
-  async function onbellektenBlobUrl(cache, url, mime) {
-    const resp = await cache.match(url);
-    if (!resp) throw new Error(`Önbellekte eksik ses dosyası: ${url}`);
-    const buf = await resp.arrayBuffer();
-    const blobUrl = URL.createObjectURL(new Blob([buf], { type: mime }));
-    blobUrller.push(blobUrl);
-    return blobUrl;
+  // Service worker ses dosyalarını medya önbelleğine alır; burada yalnız hepsini sırayla istiyoruz.
+  async function hepsiniIndir(ilerleme) {
+    await hazirDizinYukle();
+    if (!hazirDizin || typeof fetch !== 'function') return { toplam: 0, biten: 0, hata: 0 };
+    const adlar = [...new Set(hazirDizin.tam.values())];
+    const durum = { toplam: adlar.length, biten: 0, hata: 0 };
+    let i = 0;
+    const isci = async () => {
+      while (i < adlar.length) {
+        const ad = adlar[i++];
+        try { const r = await fetch(HAZIR_TABAN + ad + '.mp3'); if (!r.ok) durum.hata++; else await r.arrayBuffer(); } catch { durum.hata++; }
+        durum.biten++;
+        if (durum.biten % 25 === 0 || durum.biten === durum.toplam) try { ilerleme?.({ ...durum }); } catch {}
+      }
+    };
+    await Promise.all(Array.from({ length: 6 }, isci));
+    return durum;
   }
 
-  async function piperOturumHazirla(modelAnahtar) {
-    const hedef = MODELLER[modelAnahtar] ? modelAnahtar : VARSAYILAN_TERCIH.model;
-    if (piperSession && yuklenenModel === hedef) return piperSession;
-    const cache = await cacheAc();
-    if (!cache || !(await hazirMi(hedef))) throw new Error('Dahili Sırpça ses dosyaları henüz indirilmedi.');
-    oturumuSifirla();
-    const m = modelBilgi(hedef);
-    const ortWasmAd = ortWasmDosyaAdi();
-    const [ortJsUrl, ortWasmUrl, piperJsUrl, piperWasmUrl, piperDataUrl, cfgResp, onnxResp] = await Promise.all([
-      onbellektenBlobUrl(cache, ORT_JS, 'text/javascript'),
-      onbellektenBlobUrl(cache, ORT_WASM_BASE + ortWasmAd, 'application/wasm'),
-      onbellektenBlobUrl(cache, PIPER_JS, 'text/javascript'),
-      onbellektenBlobUrl(cache, PIPER_WASM, 'application/wasm'),
-      onbellektenBlobUrl(cache, PIPER_DATA, 'application/octet-stream'),
-      cache.match(m.url + '.json'),
-      cache.match(m.url),
-    ]);
-    const modelConfig = await cfgResp.json();
-    const modelBuf = await onnxResp.arrayBuffer();
-    const [ortMod, piperMod] = await Promise.all([import(ortJsUrl), import(piperJsUrl)]);
-    const ort = ortMod.default || ortMod;
-    if (ort.env) {
-      if ('allowLocalModels' in ort.env) ort.env.allowLocalModels = false;
-      if (ort.env.wasm) {
-        ort.env.wasm.numThreads = 1;
-        ort.env.wasm.simd = wasmSimdDestekli();
-        ort.env.wasm.wasmPaths = { [ortWasmAd]: ortWasmUrl };
-      }
-    }
-    piperPhonemize = piperMod.createPiperPhonemize;
-    const ortSession = await ort.InferenceSession.create(modelBuf, { executionProviders: ['wasm'] });
-    piperSession = { ort, ortSession, modelConfig, piperWasmUrl, piperDataUrl };
-    yuklenenModel = hedef;
-    return piperSession;
-  }
-
-  async function dahiliSentezle(metin, modelAnahtar, sira) {
-    if (sira !== undefined && sira !== konusmaSira) return null;
-    if (typeof dahiliSentezOverride === 'function') return dahiliSentezOverride(metin, modelAnahtar, sira);
-    const lruAnahtar = `${modelAnahtar}|${metin}`;
-    if (wavLru.has(lruAnahtar)) {
-      const url = wavLru.get(lruAnahtar);
-      wavLru.delete(lruAnahtar);
-      wavLru.set(lruAnahtar, url);
-      return url;
-    }
-    const job = sentezKuyrugu.then(async () => {
-      if (sira !== undefined && sira !== konusmaSira) return null;
-      if (wavLru.has(lruAnahtar)) return wavLru.get(lruAnahtar);
-      const { ort, ortSession, modelConfig, piperWasmUrl, piperDataUrl } = await piperOturumHazirla(modelAnahtar);
-      const giris = JSON.stringify([{ text: metin.trim() }]);
-      const phonemeIds = await new Promise((resolve, reject) => {
-        Promise.resolve(piperPhonemize({
-          print: out => {
-            try { resolve(JSON.parse(out).phoneme_ids); } catch (e) { reject(e); }
-          },
-          printErr: err => reject(new Error(String(err))),
-          locateFile: yol => (yol.endsWith('.wasm') ? piperWasmUrl : yol.endsWith('.data') ? piperDataUrl : yol),
-        })).then(mod => {
-          mod.callMain(['-l', modelConfig.espeak?.voice || 'sr', '--input', giris, '--espeak_data', '/espeak-ng-data']);
-        }).catch(reject);
-      });
-      const feeds = {
-        input: new ort.Tensor('int64', BigInt64Array.from(phonemeIds, x => BigInt(x)), [1, phonemeIds.length]),
-        input_lengths: new ort.Tensor('int64', BigInt64Array.from([BigInt(phonemeIds.length)]), [1]),
-        scales: new ort.Tensor('float32', new Float32Array([
-          modelConfig.inference?.noise_scale ?? 0.667,
-          modelConfig.inference?.length_scale ?? 1,
-          modelConfig.inference?.noise_w ?? 0.8,
-        ]), [3]),
-      };
-      if (modelConfig.speaker_id_map && Object.keys(modelConfig.speaker_id_map).length) {
-        feeds.sid = new ort.Tensor('int64', BigInt64Array.from([0n]), [1]);
-      }
-      const out = await ortSession.run(feeds);
-      const pcm = out.output?.data || new Float32Array(0);
-      const wavUrl = URL.createObjectURL(pcm2wav(pcm, modelConfig.audio?.sample_rate || 22050));
-      if (wavLru.size >= MAX_WAV_ONBELLEK) {
-        const ilk = wavLru.keys().next().value;
-        try { URL.revokeObjectURL(wavLru.get(ilk)); } catch {}
-        wavLru.delete(ilk);
-      }
-      wavLru.set(lruAnahtar, wavUrl);
-      return wavUrl;
-    });
-    sentezKuyrugu = job.catch(() => {});
-    return job;
-  }
-
-  async function dahiliCal(metin, hiz, secenek = {}) {
-    const modelAnahtar = tercihOku().model;
+  function hazirCal(metin, url, hiz, secenek = {}) {
     const sira = secenek.sira ?? konusmaSira;
     const t0 = Date.now();
-    const iz = (olay, ek) => { try { secenek.izle?.({ olay, ek: ek || '', ms: Date.now() - t0, adim: 'D', lang: 'sr', ses: 'Dahili Piper' }); } catch {} };
+    const iz = (olay, ek) => { try { secenek.izle?.({ olay, ek: ek || '', ms: Date.now() - t0, adim: 'H', lang: 'sr', ses: 'Hazır ses' }); } catch {} };
+    const a = oynaticiAl();
+    if (!a) return false;
+    let yedekte = false;
+    const yedegeGec = (neden) => {
+      if (yedekte || sira !== konusmaSira || secenek._bittiBildirildi) return;
+      yedekte = true;
+      a.onended = null; a.onerror = null;
+      iz('hata', neden);
+      // Hazır ses çalınamadı (ör. çevrimdışı ve önbellekte yok): cihaz sesini dene.
+      tarayiciCal(metin, hiz, secenek);
+    };
     try {
-      iz('sentezleniyor');
-      const wavUrl = await dahiliSentezle(metin, modelAnahtar, sira);
-      if (!wavUrl || sira !== konusmaSira) return;
-      const a = oynaticiAl();
-      if (!a) { iz('hata', 'Audio yok'); bitisBildir(secenek, { ok: false, kaynak: 'dahili' }); return; }
-      a.onended = null;
-      a.onerror = null;
+      a.onended = null; a.onerror = null;
       a.pause();
       a.muted = false;
-      a.src = wavUrl;
-      a.playbackRate = clamp(Number(hiz) || 0.95, 0.5, 2.0);
+      a.src = url;
+      a.playbackRate = clamp((Number(hiz) || 0.95) / 0.95, 0.5, 2.0);
       if ('preservesPitch' in a) a.preservesPitch = true;
       a.onended = () => {
-        a.onended = null;
-        a.onerror = null;
+        a.onended = null; a.onerror = null;
         iz('bitti');
-        bitisBildir(secenek, { ok: true, kaynak: 'dahili' });
+        bitisBildir(secenek, { ok: true, kaynak: 'hazir' });
       };
-      a.onerror = () => {
-        a.onended = null;
-        a.onerror = null;
-        iz('hata', `medya ${a.error?.code ?? '?'}`);
-        bitisBildir(secenek, { ok: false, kaynak: 'dahili' });
-      };
-      await a.play();
-      iz('başladı');
-    } catch (e) {
-      iz('hata', `${e?.name || ''} ${e?.message || ''}`.trim());
-      if (!secenek.oto && e?.name === 'NotAllowedError') {
-        toastBildir('Ses oynatmak için ekrana dokun');
-      } else if (!secenek.oto && e?.name !== 'AbortError') {
-        toastBildir(`Dahili ses oynatılamadı: ${e?.message || 'hata'}`, 3600);
+      a.onerror = () => yedegeGec(`medya ${a.error?.code ?? '?'}`);
+      iz('yükleniyor');
+      const p = a.play();
+      if (p && typeof p.then === 'function') {
+        p.then(() => iz('başladı')).catch(e => {
+          if (e?.name === 'AbortError' || sira !== konusmaSira) return;
+          if (e?.name === 'NotAllowedError') {
+            iz('hata', 'NotAllowedError');
+            if (!secenek.oto) toastBildir('Ses için ekrana bir kez dokun');
+            bitisBildir(secenek, { ok: false, kaynak: 'hazir' });
+            return;
+          }
+          yedegeGec(`${e?.name || ''} ${e?.message || ''}`.trim());
+        });
       }
-      if (e?.name !== 'AbortError') bitisBildir(secenek, { ok: false, kaynak: 'dahili' });
+    } catch (e) {
+      yedegeGec(e?.message || 'oynatıcı');
     }
+    return true;
   }
 
   function zamanlayicilariTemizle() {
@@ -620,10 +392,6 @@
         konusmaZamanlayici = t;
         return;
       }
-      if (dahiliHazir && !secenek.dahiliYedekYok) {
-        void dahiliCal(metin, hiz, secenek);
-        return;
-      }
       if (neden === 'not-allowed') {
         if (!secenek.oto) toastBildir('Ses için ekrana dokun veya cihaz sesini aç');
         bitisBildir(secenek, { ok: false, kaynak: 'tarayici' });
@@ -631,7 +399,7 @@
       }
       tarayiciBasarisiz = true;
       durumBildir();
-      if (!secenek.oto) toastBildir('Cihazda Sırpça ses çalışmadı. Ayarlar → Seslendirme’den dahili çevrimdışı Sırpça sesi indirebilirsin.', 3800);
+      if (!secenek.oto) toastBildir('Bu metin için hazır ses yok ve cihazdaki Sırpça ses çalışmadı.', 3400);
       bitisBildir(secenek, { ok: false, kaynak: 'tarayici' });
     };
 
@@ -722,23 +490,20 @@
     const etkinHiz = hiz !== undefined && hiz !== null ? hiz : t.hiz;
     const tarayiciVar = 'speechSynthesis' in globalThis && typeof globalThis.SpeechSynthesisUtterance === 'function';
 
-    if (t.mod === 'dahili' && dahiliHazir) return void dahiliCal(s, etkinHiz, sec);
-    if (t.mod === 'otomatik' && dahiliHazir) {
-      sesSec();
-      if (!tarayiciVar || !tarayiciHazirMi()) return void dahiliCal(s, etkinHiz, sec);
+    if (t.mod !== 'tarayici') {
+      const url = hazirSesBul(s);
+      if (url && hazirCal(s, url, etkinHiz, sec)) return;
     }
     if (!tarayiciVar) {
-      if (!sec.oto) toastBildir(t.mod === 'tarayici' ? 'Tarayıcı seslendirmeyi desteklemiyor' : 'Tarayıcı seslendirmeyi desteklemiyor — Ayarlar’dan dahili Sırpça sesi indirebilirsin.', 3400);
+      if (!sec.oto) toastBildir('Bu metin için hazır ses yok ve tarayıcı seslendirmeyi desteklemiyor.', 3400);
       bitisBildir(sec, { ok: false, kaynak: 'yok' });
       return;
     }
-    if (t.mod === 'dahili' && !sec.oto) toastBildir('Dahili Sırpça ses henüz indirilmedi; tarayıcı sesi deneniyor.', 2600);
-    if (t.mod === 'tarayici') sec.dahiliYedekYok = true; // yalnız tarayıcı: dahili yedeğe geçme
     tarayiciCal(s, etkinHiz, sec);
   }
 
   function sesVar() {
-    return Boolean(('speechSynthesis' in globalThis && typeof globalThis.SpeechSynthesisUtterance === 'function') || dahiliHazir);
+    return Boolean(('speechSynthesis' in globalThis && typeof globalThis.SpeechSynthesisUtterance === 'function') || hazirKullanilir());
   }
 
   function ayarPaneliHtml() {
@@ -753,30 +518,24 @@
         return `<option value="${esc(uri)}" ${secili}>${esc(etiket)}</option>`;
       }),
     ].join('');
-    const m = modelBilgi(t.model);
-    const cacheDestek = typeof caches !== 'undefined';
-    const durumBilgi = !cacheDestek
-      ? 'Not: Dahili ses indirmek için uygulamayı https:// veya localhost üzerinden aç.'
+    const durumBilgi = hazirKullanilir()
+      ? `Etkin ses: ${esc(sesDurumu())}. Kart, kelime ve cümleler hazır kayıtlarla çalınır; kaydı olmayan metinlerde cihaz sesi denenir.`
       : sirpcaSesHazirMi()
         ? `Etkin ses: ${esc(sesDurumu())}.`
-        : 'Cihazında çalışan bir Sırpça ses yok. Dahili çevrimdışı Sırpça sesi indirebilir ya da Android/Windows dil paketlerinden Sırpça veya Hırvatça ekleyebilirsin.';
+        : 'Hazır ses listesi yüklenemedi ve cihazında çalışan bir Sırpça ses yok. İnternete bağlanıp uygulamayı yeniden aç.';
     return `<div id="ses-ayar-bolum" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line)">
-      <label class="ayar"><span>Ses motoru<br><span class="small muted">Telefonda cihaz sesi listede görünüp ses çıkarmıyorsa <b>Dahili (çevrimdışı)</b> seç.</span></span>
+      <label class="ayar"><span>Ses kaynağı<br><span class="small muted">Hazır ses: doğal Sırpça kayıtlar (önerilen). Dinlenen kayıtlar çevrimdışı için saklanır.</span></span>
         <select id="ses-mod">
-          <option value="otomatik" ${t.mod === 'otomatik' ? 'selected' : ''}>Otomatik (tarayıcı → dahili)</option>
-          <option value="tarayici" ${t.mod === 'tarayici' ? 'selected' : ''}>Yalnız tarayıcı sesi</option>
-          <option value="dahili" ${t.mod === 'dahili' ? 'selected' : ''}>Dahili çevrimdışı Sırpça ses (Piper)</option>
+          <option value="otomatik" ${t.mod === 'otomatik' ? 'selected' : ''}>Hazır Sırpça ses (yedek: cihaz sesi)</option>
+          <option value="tarayici" ${t.mod === 'tarayici' ? 'selected' : ''}>Yalnız cihaz / tarayıcı sesi</option>
         </select></label>
-      <div class="row" style="margin-top:8px">
-        <button class="btn" id="ses-indir" type="button" ${indiriliyor || !cacheDestek ? 'disabled' : ''}>${dahiliHazir ? 'Dahili Sırpça ses hazır ✓' : `Dahili Sırpça sesi indir (${esc(m.toplamBoyut)}, bir kez)`}</button>
-        ${dahiliHazir ? '<button class="btn" id="ses-sil" type="button">Dahili sesi sil</button>' : ''}
-      </div>
       <label class="ayar"><span>Tarayıcı sesi<br><span class="small muted">Öncelik: sr-Latn-RS → sr-RS → hr-HR → bs-BA (Doğal/Çevrimiçi sesler önce).</span></span>
         <select id="ses-secim">${secenekler}</select></label>
       <label class="ayar"><span>Konuşma hızı (<b id="ses-hiz-etiket">${Number(t.hiz).toFixed(2)}×</b>)<br><span class="small muted">Kart ve dinleme parçalarında kullanılacak temel hız.</span></span>
         <input id="ses-hiz" type="range" min="0.65" max="1.25" step="0.05" value="${Number(t.hiz).toFixed(2)}"></label>
       <div class="row" style="margin-top:8px">
         <button class="btn primary" id="ses-test" type="button">Sesi test et</button>
+        ${hazirKullanilir() && typeof caches !== 'undefined' ? '<button class="btn" id="ses-hepsini-indir" type="button">Tüm sesleri çevrimdışı için indir (~55 MB)</button>' : ''}
       </div>
       <p id="ses-indir-durum" class="small muted" role="status" style="margin-top:6px">${durumBilgi}</p>
     </div>`;
@@ -789,35 +548,9 @@
     const hizEtiket = doc?.getElementById?.('ses-hiz-etiket');
     const testBtn = doc?.getElementById?.('ses-test');
     const modEl = doc?.getElementById?.('ses-mod');
-    const indirBtn = doc?.getElementById?.('ses-indir');
-    const silBtn = doc?.getElementById?.('ses-sil');
     if (modEl) {
       modEl.onchange = () => {
         tercihYaz({ mod: modEl.value });
-        yenidenCiz?.();
-      };
-    }
-    if (indirBtn) {
-      indirBtn.onclick = async () => {
-        const durumEl = doc?.getElementById?.('ses-indir-durum');
-        indirBtn.disabled = true;
-        if (durumEl) durumEl.textContent = 'İndiriliyor… %0';
-        try {
-          await dahiliIndir(tercihOku().model, p => {
-            if (durumEl) durumEl.textContent = `İndiriliyor (${p.dosya})… %${p.yuzde}`;
-          });
-          toastBildir('Dahili Sırpça ses hazır!');
-          yenidenCiz?.();
-        } catch (e) {
-          if (durumEl) durumEl.textContent = `İndirilemedi: ${e?.message || 'bağlantı hatası'}`;
-          indirBtn.disabled = false;
-        }
-      };
-    }
-    if (silBtn) {
-      silBtn.onclick = async () => {
-        await dahiliSil();
-        toastBildir('Dahili ses silindi');
         yenidenCiz?.();
       };
     }
@@ -836,10 +569,21 @@
         if (hizEtiket) hizEtiket.textContent = `${tercihOku().hiz.toFixed(2)}×`;
       };
     }
+    const indirBtn = doc?.getElementById?.('ses-hepsini-indir');
+    if (indirBtn) {
+      indirBtn.onclick = async () => {
+        const durumEl = doc?.getElementById?.('ses-indir-durum');
+        indirBtn.disabled = true;
+        try {
+          const sonuc = await hepsiniIndir(p => { if (durumEl) durumEl.textContent = `İndiriliyor… ${p.biten}/${p.toplam}`; });
+          if (durumEl) durumEl.textContent = sonuc.hata ? `${sonuc.biten - sonuc.hata}/${sonuc.toplam} ses indirildi; ${sonuc.hata} tanesi indirilemedi (tekrar deneyebilirsin).` : `Tüm sesler (${sonuc.toplam}) çevrimdışı kullanıma hazır.`;
+        } finally { indirBtn.disabled = false; }
+      };
+    }
     if (testBtn) {
       testBtn.onclick = () => {
         const durumEl = doc?.getElementById?.('ses-indir-durum');
-        const satirlar = [`mod: ${tercihOku().mod}, dahili: ${dahiliHazir ? 'hazır' : 'yok'}, ses sayısı: ${tumSesler.length}, uygun: ${uygunSesler.length}, çevrimiçi: ${globalThis.navigator?.onLine}`];
+        const satirlar = [`mod: ${tercihOku().mod}, hazır: ${hazirDizin ? hazirDizin.tam.size : 'yok'}, ses sayısı: ${tumSesler.length}, uygun: ${uygunSesler.length}, çevrimiçi: ${globalThis.navigator?.onLine}`];
         const yaz = () => { if (durumEl) durumEl.textContent = 'Tanı: ' + satirlar.join(' | '); };
         yaz();
         seslendir('Dobar dan! Kako ste danas?', tercihOku().hiz, {
@@ -855,10 +599,16 @@
   async function baslat(cb) {
     if (cb) durumDegistiCb = cb;
     sesSec();
-    dahiliHazir = await hazirMi(tercihOku().model);
+    await hazirDizinYukle();
     durumBildir();
     if (baslatildi) return;
     baslatildi = true;
+    // Eski sürümün indirdiği Piper modelini (~107 MB) ve tercihini temizle.
+    try { if (typeof caches !== 'undefined') void caches.delete(ESKI_PIPER_CACHE).catch(() => {}); } catch {}
+    try {
+      const ham = JSON.parse(globalThis.localStorage?.getItem(TERCIH_ANAHTAR) || 'null');
+      if (ham && (ham.mod === 'dahili' || 'model' in ham)) tercihYaz({ mod: ham.mod === 'dahili' ? 'otomatik' : tercihOku().mod });
+    } catch {}
     const synth = globalThis.speechSynthesis;
     if (synth) {
       try {
@@ -887,14 +637,10 @@
   }
 
   const sesMotoru = {
-    MODELLER,
     baslat,
-    hazirMi,
-    dahiliIndir,
-    dahiliSil,
-    dahiliHazirMi: () => dahiliHazir,
-    pcm2wav,
-    pcm2wavBuffer,
+    hazirSesBul,
+    hazirSesVarMi: () => Boolean(hazirDizin),
+    hepsiniIndir,
     sesVar,
     sirpcaSesHazirMi,
     tarayiciSesi: () => seciliSirpcaSes,
@@ -909,18 +655,15 @@
     _ic: {
       sesSec,
       dilPuani,
-      modelDosyalari,
-      ortWasmDosyaAdi,
       durumSifirla: () => {
         tumSesler = []; uygunSesler = []; seciliSirpcaSes = null; yerelSirpcaSes = null;
         tarayiciBasarisiz = false; aktifKonusma = null;
-        dahiliHazir = false; dahiliSentezOverride = null; oynatici = null; kilitAcildi = false;
+        hazirDizin = null; oynatici = null; kilitAcildi = false;
         zamanlayicilariTemizle();
       },
       tarayiciBasarisizAyarla: v => { tarayiciBasarisiz = Boolean(v); },
-      dahiliHazirAyarla: v => { dahiliHazir = Boolean(v); },
+      hazirDizinKur,
       oynaticiAyarla: a => { oynatici = a; kilitAcildi = true; },
-      dahiliSentezleAyarla: fn => { dahiliSentezOverride = fn; },
     },
   };
 
