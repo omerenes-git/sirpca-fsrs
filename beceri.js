@@ -1506,7 +1506,9 @@ globalThis.beceriMotoru = (() => {
     }
 
     const adaylar = konuIcinOgeler(secilenKonuId, D, { pasifDahil: false })
-      .filter(({ kart, oge }) => oge?.soru && oge?.cevap && !haricSet.has(`${kart.id}#${oge.id}`));
+      .filter(({ kart, oge }) => oge?.soru && oge?.cevap && !haricSet.has(`${kart.id}#${oge.id}`)
+        // "Bu soruyu biliyorum" ile havuzdan çıkarılan soru ek pratikte de gelmez.
+        && !D?.ogeBilinen?.get?.(kart.id)?.has?.(oge.id));
 
     const havuzGruplari = new Map();
     for (const a of adaylar) {

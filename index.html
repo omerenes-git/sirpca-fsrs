@@ -2674,6 +2674,8 @@ function ayarEkran() {
       <input type="checkbox" id="so" ${a.sesOto ? 'checked' : ''}></label>
     <label class="ayar"><span>Dikte kartları (Slušanje · varsayılan kapalı)<br><span class="small muted">Her kalıp cümlesi ayrıca dinlenip yazılır. Değişince sayfa yenilenir.</span></span>
       <input type="checkbox" id="dk" ${a.dikte === true ? 'checked' : ''}></label>
+    <label class="ayar"><span>Günlük programda konuşma görevleri<br><span class="small muted">Kapalıyken Bugün planına konuşma/gölgeleme görevi eklenmez; günlük pay her gün dinlemeye ayrılır.</span></span>
+      <input type="checkbox" id="kg" ${a.konusmaGorevi !== false ? 'checked' : ''}></label>
     <label class="ayar"><span>Anlam kartlarında önce dinle<br><span class="small muted">Sırpça → anlam kartlarında yazı gizli başlar ve cümle seslendirilir; gerekirse “Yazıyı göster”e basarsın. Sessiz modda kapalıdır.</span></span>
       <input type="checkbox" id="od" ${a.onceDinle !== false ? 'checked' : ''}></label>
     <label class="ayar"><span>Yeni kelimeyi önce göster<br><span class="small muted">Yeni kelime ve kalıp önce anlamı ve sesiyle tanıtılır, bir kez yazılır; asıl soru birkaç kart sonra gelir.</span></span>
@@ -2726,6 +2728,7 @@ function ayarEkran() {
   $('#ys').onchange = e => { a.yeniSira = e.target.value; ayarKaydet(); };
   $('#so').onchange = e => { a.sesOto = e.target.checked; ayarKaydet(); };
   $('#od').onchange = e => { a.onceDinle = e.target.checked; ayarKaydet(); };
+  $('#kg').onchange = e => { a.konusmaGorevi = e.target.checked; ayarKaydet(); };
   $('#og').onchange = e => { a.onceGoster = e.target.checked; ayarKaydet(); };
   $('#ca').onchange = e => { a.ciftAsama = e.target.checked; ayarKaydet(); };
   $('#kt').onchange = e => { a.kuralTur = e.target.checked; ayarKaydet(); };

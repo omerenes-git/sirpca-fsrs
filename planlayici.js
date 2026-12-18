@@ -247,6 +247,7 @@ globalThis.planlayiciMotor = (() => {
     const okumaLib = globalThis.okumaKutuphanesi || null;
     const studyoLib = globalThis.studyoMotor || null;
     const payMs = Math.max(120000, Math.round(sureButcesiDk * 60000 * 0.2));
+    const konusmaAcik = D?.ayar?.konusmaGorevi !== false;
     const pasifSet = new Set(D?.ayar?.pasif || []);
     const aktifUnite = tumYeni.find(k => !pasifSet.has(k.unite?.id))?.unite
       || tumVade.find(k => !pasifSet.has(k.unite?.id))?.unite
@@ -261,7 +262,7 @@ globalThis.planlayiciMotor = (() => {
       aciklama: `${parca.baslik} — önce “Metni Gizle (Slušanje)” ile yalnız dinle, sonra metni açıp soruları yanıtla.`,
       tahminiMs: ms,
     } : null);
-    const konusma = ms => (studyoLib ? {
+    const konusma = ms => (studyoLib && konusmaAcik ? {
       id: 'studyo:garanti:konusma',
       sekme: 'konusma',
       parcaId: null,
@@ -270,7 +271,7 @@ globalThis.planlayiciMotor = (() => {
       tahminiMs: ms,
     } : null);
     let gorevler;
-    if (sureButcesiDk >= 60) {
+    if (sureButcesiDk >= 60 && konusmaAcik) {
       gorevler = [dinleme(payMs / 2), konusma(payMs / 2)];
     } else {
       const sira = Math.abs(Number(bugun) || 0) % 2 === 0 ? [dinleme, konusma] : [konusma, dinleme];
@@ -453,9 +454,11 @@ globalThis.planlayiciMotor = (() => {
 
     const secilenler = [];
     const gorulenIds = new Set();
+    const konusmaKapali = D?.ayar?.konusmaGorevi === false;
     let kalan = kalanMs;
     for (const a of adaylar) {
       if (gorulenIds.has(a.id)) continue;
+      if (konusmaKapali && a.sekme === 'konusma') continue;
       if (a.tahminiMs > kalan) continue;
       gorulenIds.add(a.id);
       secilenler.push({
@@ -1069,6 +1072,8 @@ globalThis.planlayiciMotor = (() => {
       if (!kart || !oge || !oge.soru || !oge.cevap) return false;
       const key = `${kart.id}#${oge.id}`;
       if (son7Gorulen.has(key) || haricSet.has(key)) return false;
+      // "Bu soruyu biliyorum" ile havuzdan çıkarılan soru aktarım/kalıcılıkta da gelmez.
+      if (D?.ogeBilinen?.get?.(kart.id)?.has?.(oge.id)) return false;
       if (kalipAnahtar && !hedefKalipOgeUygunMu(kart, oge, kalipAnahtar, motor)) return false;
       return true;
     });
