@@ -1,0 +1,375 @@
+{
+  "surum": 3,
+  "id": "u14-alt-01-volim-da-etkinlikler",
+  "unite": "unite-14",
+  "sahneler": [
+    {
+      "id": "volim_kopru",
+      "baslik": "1. İsim vs Eylem & Etkinlikler",
+      "altyaziBaslik": "Volim tenis vs Volim da igram tenis · İki Fiil de Şahsa Uyar",
+      "ornekSr": "Volim da plivam i da sviram gitaru.",
+      "startMs": 220,
+      "endMs": 32874,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Türkçe '-meyi / -mayı severim' → Sırpça da + Çekimli Fiil",
+        "etiket": "Mastar Yok! İki Fiil de Aynı Özneyle Çekilir",
+        "trParca": "Yüzmeyi severim →",
+        "trFiil": "volim + da + çekimli fiil",
+        "slotlar": [
+          {
+            "metin": "Volim da plivam.",
+            "alt": "ja + 1. tekil",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "Volimo da pevamo.",
+            "alt": "mi + 1. çoğul",
+            "rol": "ok",
+            "gosterMs": 8083
+          },
+          {
+            "metin": "trčim · plešem · plešu",
+            "alt": "özel gövdeler!",
+            "rol": "warn",
+            "gosterMs": 15783
+          }
+        ],
+        "parantezBaslik": "Volimo da plivam YANLIŞ → İki Fiil de Biz Olmalı: Volimo da plivamo",
+        "parantezBasMs": 22694,
+        "parantezBitMs": 25094
+      }
+    },
+    {
+      "id": "volim_mastar_tahmin",
+      "baslik": "2. Mastar & Kişi Tuzağı",
+      "altyaziBaslik": "Volim da čitam (čitati değil) · Volimo da plivamo (Aktif Tahmin)",
+      "ornekSr": "Volim da čitam knjige.",
+      "startMs": 32874,
+      "endMs": 63309,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ da Sonrası Mastar Konmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Volim da ",
+                "rol": "bad"
+              },
+              {
+                "metin": "čitati",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " knjige.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 33124
+          },
+          {
+            "baslik": "✓ da + Özneyle Uyumlu Şahıs Çekimi",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Volim da ",
+                "rol": "ok"
+              },
+              {
+                "metin": "čitam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " knjige.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 37220
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Kitap okumayı seviyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Volim da čitati knjige."
+            },
+            {
+              "id": "dogru",
+              "metin": "Volim da čitam knjige."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! da sonrası mastar olmaz, prezent gerekir: Volim da čitam knjige.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! da čitati yanlıştır → Volim da čitam knjige.",
+          "kilitDurum": "Cevap: Volim da čitam knjige.",
+          "kilitMesaj": "Doğru cevap: Volim da čitam knjige.",
+          "soruBasMs": 41452,
+          "geriSayimBasMs": 53503,
+          "geriSayimBitMs": 55053,
+          "cevapBasMs": 55053
+        }
+      }
+    },
+    {
+      "id": "volim_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sviram gitaru · planinarimo · u pozorište (nötr)",
+      "ornekSr": "Vikendom planinarimo, a u subotu idemo u pozorište.",
+      "startMs": 63309,
+      "endMs": 81244,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Enstrüman & Doğa",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "sviram gitaru · crta prirodu · vikendom planinarimo",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 63509
+          },
+          {
+            "baslik": "Olumsuz & Soru",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Ne volim da kuvam. · Da li voliš da plešeš?",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 69531
+          }
+        ],
+        "ozetBaslik": "VOLİM DA + PREZENT ÖZETİ",
+        "ozetGosterMs": 76956,
+        "ozetParcalar": [
+          {
+            "metin": "Volim da čitam (mastar yok!)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "trčim / plešem",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Volimo da pevamo",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "volim_kopru",
+      "lang": "tr",
+      "text": "Türkçede yüzmeyi severim derken yüzmek fiilini isimleştiririz. Sırpçada ise sevmek fiilinin ardından bir eylem geliyorsa araya da bağlacı konur ve ikinci fiil de özneye göre çekilir: Volim da plivam. ve Mi volimo da igramo košarku.",
+      "startMs": 220,
+      "endMs": 15343
+    },
+    {
+      "index": 2,
+      "sahneId": "volim_kopru",
+      "lang": "tr",
+      "text": "İki düzensiz görünümlü etkinlik fiiline özellikle dikkat et. Koşmak anlamına gelen trčati i grubuna girer ve ja trčim, onlar oni trče olur. Dans etmek plesati ise ja plešem, onlar oni plešu şeklinde çekilir.",
+      "startMs": 15583,
+      "endMs": 32514
+    },
+    {
+      "index": 3,
+      "sahneId": "volim_mastar_tahmin",
+      "lang": "tr",
+      "text": "Burada iki klasik hata yapılır: ya da bağlacından sonra fiili mastar olarak bırakmak ya da ilk fiili biz yapıp ikinci fiili ben olarak unutmak.",
+      "startMs": 32874,
+      "endMs": 41232
+    },
+    {
+      "index": 4,
+      "sahneId": "volim_mastar_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kitap okumayı seviyorum cümlesi hangisidir? Birinci seçenek: Volim da čitati knjige. İkinci seçenek: Volim da čitam knjige. Hangisi doğru, düşün!",
+      "startMs": 41452,
+      "endMs": 53503
+    },
+    {
+      "index": 5,
+      "sahneId": "volim_mastar_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Volim da čitam knjige. Bağlaçtan sonra fiil asla mastar kalamaz, mutlaka özneye göre çekimlenir.",
+      "startMs": 55053,
+      "endMs": 62949
+    },
+    {
+      "index": 6,
+      "sahneId": "volim_ozet",
+      "lang": "tr",
+      "text": "Hafta sonları dağ yürüyüşü yapıyoruz derken Vikendom planinarimo, cumartesi tiyatroya gitmek istiyoruz derken ise pozorište nötr olduğu için Hoćemo da idemo u pozorište. deriz.",
+      "startMs": 63309,
+      "endMs": 74623
+    },
+    {
+      "index": 7,
+      "sahneId": "volim_ozet",
+      "lang": "tr",
+      "text": "Özetle bir etkinliği sevmeyi anlatırken da bağlacı sonrası ikinci fiili de aynı şahsa çekiyoruz.",
+      "startMs": 74863,
+      "endMs": 80844
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Etkinlik Fiili & Çift Çekim Laboratuvarı",
+    "aciklama": "Özne ve etkinliği seç; her iki fiilin eş zamanlı çekimini ve nesne ekini gör.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "Ja (Ben)"
+          },
+          {
+            "id": "mi",
+            "etiket": "Mi (Biz)"
+          },
+          {
+            "id": "oni",
+            "etiket": "Oni (Onlar)"
+          }
+        ]
+      },
+      {
+        "etiket": "Etkinlik",
+        "secenekler": [
+          {
+            "id": "yuzme",
+            "etiket": "plivati / trčati"
+          },
+          {
+            "id": "dans",
+            "etiket": "plesati / pevati"
+          },
+          {
+            "id": "muzik",
+            "etiket": "svirati gitaru / crtati"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|yuzme": {
+        "sr": "Volim da plivam ujutro i trčim u parku.",
+        "cins": "eril",
+        "vurgu": "trčim",
+        "tr": "Sabahları yüzmeyi severim ve parkta koşarım.",
+        "kural": "trčati → trčim (-im grubu)."
+      },
+      "ja|dans": {
+        "sr": "Volim da plešem i da pevam.",
+        "cins": "eril",
+        "vurgu": "plešem",
+        "tr": "Dans etmeyi ve şarkı söylemeyi severim.",
+        "kural": "plesati → plešem (-em grubu)."
+      },
+      "ja|muzik": {
+        "sr": "Volim da sviram gitaru i crtam prirodu.",
+        "cins": "disil",
+        "vurgu": "gitaru",
+        "tr": "Gitar çalmayı ve doğa çizmeyi severim.",
+        "kural": "svirati + dişil Akuzativ gitaru."
+      },
+      "mi|yuzme": {
+        "sr": "Mi volimo da plivamo na moru.",
+        "cins": "notr",
+        "vurgu": "da plivamo",
+        "tr": "Denizde yüzmeyi seviyoruz.",
+        "kural": "Özne biz → volimo ve plivamo ikisi de -mo!"
+      },
+      "mi|dans": {
+        "sr": "Mi volimo da pevamo i da plešemo.",
+        "cins": "eril",
+        "vurgu": "da pevamo",
+        "tr": "Şarkı söylemeyi ve dans etmeyi severiz.",
+        "kural": "İki fiil de 1. çoğula çekilir."
+      },
+      "mi|muzik": {
+        "sr": "Mi volimo da igramo košarku vikendom.",
+        "cins": "disil",
+        "vurgu": "košarku",
+        "tr": "Hafta sonları basketbol oynamayı severiz.",
+        "kural": "igrati + dişil Akuzativ košarku."
+      },
+      "oni|yuzme": {
+        "sr": "Oni vole da trče i da planinare.",
+        "cins": "eril",
+        "vurgu": "trče",
+        "tr": "Koşmayı ve dağ yürüyüşü yapmayı severler.",
+        "kural": "3. çoğul vole; trčati → trče (-im grubu 3. çoğul -e!)."
+      },
+      "oni|dans": {
+        "sr": "Oni vole da plešu svakog vikenda.",
+        "cins": "eril",
+        "vurgu": "plešu",
+        "tr": "Her hafta sonu dans etmeyi severler.",
+        "kural": "3. çoğul plesati → plešu."
+      },
+      "oni|muzik": {
+        "sr": "Oni vole da kuvaju i da slikaju.",
+        "cins": "eril",
+        "vurgu": "kuvaju",
+        "tr": "Yemek pişirmeyi ve resim yapmayı severler.",
+        "kural": "-am grubu 3. çoğul → -aju."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Gitar çalmayı seviyorum.",
+        "kelimeler": [
+          "Volim",
+          "da",
+          "sviram",
+          "gitaru."
+        ],
+        "alternatifler": [
+          "Ja volim da sviram gitaru."
+        ],
+        "kural": "volim da sviram + dişil Akuzativ gitaru."
+      },
+      {
+        "tr": "Dans etmeyi seviyor musun? (samimi)",
+        "kelimeler": [
+          "Da",
+          "li",
+          "voliš",
+          "da",
+          "plešeš?"
+        ],
+        "alternatifler": [
+          "Voliš li da plešeš?"
+        ],
+        "kural": "plesati → 2. tekil plešeš; soru Da li."
+      }
+    ]
+  }
+}

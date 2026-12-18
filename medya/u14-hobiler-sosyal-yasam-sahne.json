@@ -1,0 +1,539 @@
+{
+  "surum": 3,
+  "id": "u14-hobiler-sosyal-yasam",
+  "unite": "unite-14",
+  "sahneler": [
+    {
+      "id": "hobi_kopru",
+      "baslik": "1. Volim + İsim vs Volim da",
+      "altyaziBaslik": "Volim tenis (isim) vs Volim da igram tenis (eylem) · Bavim se + Instrumental",
+      "ornekSr": "Volim da trčim i bavim se sportom.",
+      "startMs": 220,
+      "endMs": 25836,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Türkçe '-meyi severim' vs '-le uğraşıyorum' Köprüsü",
+        "etiket": "da + Şahıs Çekimi · baviti se + Instrumental",
+        "trParca": "Hobi Anlatımı →",
+        "trFiil": "İsim vs Eylem vs Uğraşı",
+        "slotlar": [
+          {
+            "metin": "Volim tenis.",
+            "alt": "isim (Akuzativ)",
+            "rol": "notr",
+            "gosterMs": 420
+          },
+          {
+            "metin": "Volim da trčim.",
+            "alt": "eylem (da + çekim!)",
+            "rol": "acc",
+            "gosterMs": 7827
+          },
+          {
+            "metin": "Bavim se sportom.",
+            "alt": "düzenli (-om / -em)",
+            "rol": "ok",
+            "gosterMs": 15290
+          }
+        ],
+        "parantezBaslik": "İki Fiil de Özneyle Uyar: Mi volimo da igramo košarku",
+        "parantezBasMs": 19452,
+        "parantezBitMs": 21852
+      }
+    },
+    {
+      "id": "tercih_donusum",
+      "baslik": "2. Sıklık & Tercih & Beğeni",
+      "altyaziBaslik": "dva puta nedeljno · više volim X nego Y · sviđa mi se vs sviđaju mi se",
+      "ornekSr": "Više volim da čitam nego da gledam TV. · Sviđaju mi se filmovi.",
+      "startMs": 25836,
+      "endMs": 56266,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "dva puta nedeljno · više volim X nego Y · sviđa mi se vs sviđaju mi se",
+        "durumlar": [
+          {
+            "ms": 25836,
+            "etiket": "Sıklık & İsim Tercihi (više volim X nego Y)",
+            "aciklama": "Sıklıkta na yok (dva puta nedeljno); dişil nesne košarku, cansız eril tenis.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "dva puta nedeljno",
+                "alt": "haftada 2 kez (edatsız)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Više volim košarku nego fudbal.",
+                "alt": "dişil -u · eril Ø",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 41104,
+            "etiket": "Eylem Tercihi & Beğeni (sviđa vs sviđaju)",
+            "aciklama": "İki eylem kıyası: da + prezent nego da + prezent; çoğul özne → sviđaju mi se.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "da čitam nego da gledam",
+                "alt": "iki taraf da çekimli!",
+                "rol": "warn"
+              },
+              {
+                "id": "p2",
+                "metin": "Sviđaju mi se filmovi.",
+                "alt": "çoğul özne → sviđaju",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hobi_siklik_tahmin",
+      "baslik": "3. Sıklık & Beğeni Tuzağı",
+      "altyaziBaslik": "tri puta nedeljno (na Yok) · Sviđaju mi se filmovi (Aktif Tahmin)",
+      "ornekSr": "Trčim tri puta nedeljno i sviđaju mi se ovi filmovi.",
+      "startMs": 56266,
+      "endMs": 91381,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Sıklıkta na Edatı Konmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Trčim tri puta ",
+                "rol": "bad"
+              },
+              {
+                "metin": "na nedelju",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 56516
+          },
+          {
+            "baslik": "✓ Edatsız Zarf: nedeljno / mesečno",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Trčim tri puta ",
+                "rol": "ok"
+              },
+              {
+                "metin": "nedeljno",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 62290
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Haftada üç kez koşuyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Trčim tri puta na nedelju."
+            },
+            {
+              "id": "dogru",
+              "metin": "Trčim tri puta nedeljno."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Sıklık zarfında na kullanılmaz: jednom/dva puta/tri puta nedeljno.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! na nedelju denmez → Trčim tri puta nedeljno.",
+          "kilitDurum": "Cevap: Trčim tri puta nedeljno.",
+          "kilitMesaj": "Doğru cevap: Trčim tri puta nedeljno.",
+          "soruBasMs": 68071,
+          "geriSayimBasMs": 80798,
+          "geriSayimBitMs": 82348,
+          "cevapBasMs": 82348
+        }
+      }
+    },
+    {
+      "id": "eski_yeni_zaman_cizgisi",
+      "baslik": "4. Eski vs Yeni & Davet",
+      "altyaziBaslik": "Pre sam igrao (Perfekat) → Sad idem (Prezent) · Slobodan / Slobodna sam",
+      "ornekSr": "Pre sam svirao klavir, a sad idem u teretanu.",
+      "startMs": 91381,
+      "endMs": 120548,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Hobi Değişimi & Hafta Sonu Davet Çizgisi",
+        "etiket": "Pre (+ Perfekat) → Sad (+ Prezent) → Davet",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Eskiden (Perfekat)",
+            "ornekSr": "Pre sam svirao klavir.",
+            "gosterMs": 91581
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "ok",
+            "etiket": "Şimdi (Prezent)",
+            "ornekSr": "Sad idem u teretanu.",
+            "gosterMs": 97957
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "warn",
+            "etiket": "Davet & Müsaitlik",
+            "ornekSr": "Slobodan / Slobodna sam.",
+            "gosterMs": 104469
+          }
+        ]
+      }
+    },
+    {
+      "id": "u14_ozet",
+      "baslik": "5. Ünite 14 Özeti",
+      "altyaziBaslik": "sviram gitaru · plesati → plešem · trčati → trčim · Ünite 14 Özeti",
+      "ornekSr": "Bavim se fotografijom i više volim da čitam nego da gledam TV.",
+      "startMs": 120548,
+      "endMs": 149069,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Özel Fiil Çekimleri",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "trčati → trčim / trče · plesati → plešem / plešu · sviram gitaru",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 120748
+          },
+          {
+            "baslik": "Sıfat Uyumu (Konuşana & İsme)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Film je zanimljiv. · Šetnja je zanimljiva. · Druženje je dosadno.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 129360
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 14 ALTIN ÖZET",
+        "ozetGosterMs": 140960,
+        "ozetParcalar": [
+          {
+            "metin": "Volim da + prezent",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Bavim se + Inst · nedeljno",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "više volim nego · Pre/Sad",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "hobi_kopru",
+      "lang": "tr",
+      "text": "Türkçede yüzmeyi severim derken fiilimsiden yararlanırız. Sırpçada isim severken doğrudan Volim sport, bir eylemi severken ise mutlaka da ile çekimli fiil kullanırız: Volim da plivam. ve Volimo da pevamo.",
+      "startMs": 220,
+      "endMs": 14850
+    },
+    {
+      "index": 2,
+      "sahneId": "hobi_kopru",
+      "lang": "tr",
+      "text": "Düzenli yaptığımız bir hobi veya sporu anlatırken ise araç hâli isteyen Bavim se devreye girer: Bavim se sportom, Bavim se jogom. ve Bavim se plivanjem.",
+      "startMs": 15090,
+      "endMs": 25476
+    },
+    {
+      "index": 3,
+      "sahneId": "tercih_donusum",
+      "lang": "tr",
+      "text": "Haftada iki kez derken araya edat konmaz, doğrudan dva puta nedeljno ve ayda üç kez tri puta mesečno denir. İki aktivite arasında tercih bildirirken ise karşılaştırma kalıbı više volim ile nego kurulur.",
+      "startMs": 25836,
+      "endMs": 40864
+    },
+    {
+      "index": 4,
+      "sahneId": "tercih_donusum",
+      "lang": "tr",
+      "text": "Örneğin tenisi futboldan çok severim Više volim tenis nego fudbal, okumayı izlemekten çok severim ise Više volim da čitam nego da gledam televiziju. olur. Hoşuma gidiyor derken de çoğulda Sviđaju mi se filmovi. kullanılır.",
+      "startMs": 41104,
+      "endMs": 55906
+    },
+    {
+      "index": 5,
+      "sahneId": "hobi_siklik_tahmin",
+      "lang": "tr",
+      "text": "Türkçede haftada üç kez derken hafta sözcüğüne da eki getiririz. Bu yüzden öğrenciler Sırpçada da na edatı eklemeye çalışır ama sıklık ifadeleri edatsız zarf olarak kullanılır.",
+      "startMs": 56266,
+      "endMs": 67851
+    },
+    {
+      "index": 6,
+      "sahneId": "hobi_siklik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Haftada üç kez koşuyorum cümlesi hangisidir? Birinci seçenek: Trčim tri puta na nedelju. İkinci seçenek: Trčim tri puta nedeljno. Hangisi doğru, düşün!",
+      "startMs": 68071,
+      "endMs": 80798
+    },
+    {
+      "index": 7,
+      "sahneId": "hobi_siklik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Trčim tri puta nedeljno. Beğenilen çoğul eşyalarda da tekil yerine çoğul fiil seçilir: Sviđaju mi se ovi filmovi.",
+      "startMs": 82348,
+      "endMs": 91021
+    },
+    {
+      "index": 8,
+      "sahneId": "eski_yeni_zaman_cizgisi",
+      "lang": "tr",
+      "text": "Eskiden yaptığımız bir hobiyle şimdikini karşılaştırırken geçmişte Perfekat, şimdide ise geniş zaman kurarız: eskiden futbol oynardım, şimdi spor salonuna gidiyorum Pre sam igrao fudbal, a sad idem u teretanu.",
+      "startMs": 91381,
+      "endMs": 104029
+    },
+    {
+      "index": 9,
+      "sahneId": "eski_yeni_zaman_cizgisi",
+      "lang": "tr",
+      "text": "Arkadaşımızı davet ederken Hoćeš li da ideš u bioskop? sorusunu sorarız. Müsaitlik ve meşguliyet sıfatları da konuşana uyar: erkek Slobodan sam. veya Zauzet sam, kadın ise Slobodna sam. veya Zauzeta sam. der.",
+      "startMs": 104269,
+      "endMs": 120188
+    },
+    {
+      "index": 10,
+      "sahneId": "u14_ozet",
+      "lang": "tr",
+      "text": "İki fiil çekimini daha unutma: dans etmek plesati fiili plešem ve plešu şeklinde, koşmak trčati ise trčim ve trče şeklinde çekilir. Enstrüman çalarken de gitar sviram gitaru diye dişil u alır.",
+      "startMs": 120548,
+      "endMs": 136570
+    },
+    {
+      "index": 11,
+      "sahneId": "u14_ozet",
+      "lang": "tr",
+      "text": "Özetle Volim da čitam, düzenli uğraşıda Bavim se sportom, tercihte više volim tenis nego fudbal ve geçmiş alışkanlıkta Pre sam svirao, sad sviram. yapılarını kuruyoruz.",
+      "startMs": 136810,
+      "endMs": 148669
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hobi, Tercih & Zaman Geçiş Laboratuvarı",
+    "aciklama": "Konuşmacıyı ve ifadeyi seç; Volim da, Bavim se, Pre/Sad ve davet uyumlarını gör.",
+    "gruplar": [
+      {
+        "etiket": "Konuşmacı",
+        "secenekler": [
+          {
+            "id": "erkek",
+            "etiket": "Erkek (ja)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "Kadın (ja)"
+          },
+          {
+            "id": "biz",
+            "etiket": "Biz (mi)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "volim",
+            "etiket": "Volim da / Više volim"
+          },
+          {
+            "id": "bavim",
+            "etiket": "Bavim se + Sıklık"
+          },
+          {
+            "id": "gecmis",
+            "etiket": "Pre sam… / Sad…"
+          },
+          {
+            "id": "davet",
+            "etiket": "Davet & Müsaitlik"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "erkek|volim": {
+        "sr": "Više volim da trčim nego da gledam televiziju.",
+        "cins": "disil",
+        "vurgu": "da trčim",
+        "tr": "TV izlemektense koşmayı daha çok severim.",
+        "kural": "da + prezent nego da + prezent; trčati → trčim."
+      },
+      "erkek|bavim": {
+        "sr": "Bavim se sportom dva puta nedeljno.",
+        "cins": "eril",
+        "vurgu": "sportom",
+        "tr": "Haftada iki kez spor yapıyorum.",
+        "kural": "baviti se + Instrumental (-om); edatsız nedeljno."
+      },
+      "erkek|gecmis": {
+        "sr": "Pre sam igrao fudbal, a sad idem u teretanu.",
+        "cins": "eril",
+        "vurgu": "Pre sam igrao",
+        "tr": "Eskiden futbol oynardım, şimdi spor salonuna gidiyorum.",
+        "kural": "Pre + Perfekat (-o), sad + Prezent."
+      },
+      "erkek|davet": {
+        "sr": "Hoćeš li da ideš u bioskop? Slobodan sam u šest.",
+        "cins": "eril",
+        "vurgu": "Slobodan sam",
+        "tr": "Sinemaya gitmek ister misin? Altıda müsaitim (erkek).",
+        "kural": "Erkek konuşmacı → slobodan / zauzet + sam 2. sırada."
+      },
+      "kadin|volim": {
+        "sr": "Volim da sviram gitaru i slušam muziku.",
+        "cins": "disil",
+        "vurgu": "gitaru",
+        "tr": "Gitar çalmayı ve müzik dinlemeyi severim.",
+        "kural": "svirati + dişil nesne gitaru."
+      },
+      "kadin|bavim": {
+        "sr": "Bavim se jogom i fotografijom tri puta nedeljno.",
+        "cins": "disil",
+        "vurgu": "jogom",
+        "tr": "Haftada üç kez yoga ve fotoğrafçılıkla uğraşıyorum.",
+        "kural": "joga → jogom; fotografija → fotografijom."
+      },
+      "kadin|gecmis": {
+        "sr": "U detinjstvu sam svirala klavir, sada sviram violinu.",
+        "cins": "disil",
+        "vurgu": "svirala",
+        "tr": "Çocukken piyano çalardım, şimdi keman çalıyorum (kadın).",
+        "kural": "Kadın ortacı svirala; dişil nesne violinu."
+      },
+      "kadin|davet": {
+        "sr": "Hvala na pozivu, ali sam danas zauzeta.",
+        "cins": "disil",
+        "vurgu": "zauzeta",
+        "tr": "Davet için teşekkürler ama bugün meşgulüm (kadın).",
+        "kural": "na + Lokativ pozivu; kadın → zauzeta."
+      },
+      "biz|volim": {
+        "sr": "Mi volimo da pevamo i da planinarimo vikendom.",
+        "cins": "eril",
+        "vurgu": "da pevamo",
+        "tr": "Hafta sonları şarkı söylemeyi ve dağ yürüyüşü yapmayı severiz.",
+        "kural": "1. çoğulda tüm fiiller -mo alır."
+      },
+      "biz|bavim": {
+        "sr": "Bavimo se plivanjem i idemo u pozorište jednom mesečno.",
+        "cins": "notr",
+        "vurgu": "plivanjem",
+        "tr": "Yüzmeyle uğraşıyoruz ve ayda bir tiyatroya gidiyoruz.",
+        "kural": "plivanje → plivanjem (-em); jednom mesečno."
+      },
+      "biz|gecmis": {
+        "sr": "Pre smo često išli u bioskop, sad gledamo serije.",
+        "cins": "eril",
+        "vurgu": "išli",
+        "tr": "Eskiden sık sık sinemaya giderdik, şimdi dizi izliyoruz.",
+        "kural": "Karma çoğul išli; serije çoğul nesne."
+      },
+      "biz|davet": {
+        "sr": "Sviđaju nam se ovi filmovi! Slobodni smo u subotu.",
+        "cins": "eril",
+        "vurgu": "Sviđaju nam se",
+        "tr": "Bu filmler hoşumuza gidiyor! Cumartesi müsaitiz.",
+        "kural": "filmovi çoğul → sviđaju; nam + se 2. sırada."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Okumayı televizyon izlemekten daha çok seviyorum.",
+        "kelimeler": [
+          "Više",
+          "volim",
+          "da",
+          "čitam",
+          "nego",
+          "da",
+          "gledam",
+          "televiziju."
+        ],
+        "alternatifler": [
+          "Više volim da čitam nego da gledam TV."
+        ],
+        "kural": "İki eylem karşılaştırmasında her iki taraf da da + çekimli fiil."
+      },
+      {
+        "tr": "Çocukken keman çalardım. (kadın)",
+        "kelimeler": [
+          "U",
+          "detinjstvu",
+          "sam",
+          "svirala",
+          "violinu."
+        ],
+        "alternatifler": [
+          "Kao dete sam svirala violinu."
+        ],
+        "kural": "Kadın ortacı svirala; dişil nesne violinu."
+      },
+      {
+        "tr": "Haftada üç kez spor salonuna gidiyorum.",
+        "kelimeler": [
+          "Idem",
+          "u",
+          "teretanu",
+          "tri",
+          "puta",
+          "nedeljno."
+        ],
+        "alternatifler": [
+          "Tri puta nedeljno idem u teretanu."
+        ],
+        "kural": "Sıklık ifadesinde na kullanılmaz; u teretanu (dişil yön)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u11-alt-01-hava-olaylari-sicaklik",
+  "unite": "unite-11",
+  "baslik": "Hava Olayları, Sıcaklık ve Kişisiz Yapılar (Pada kiša / Vreme je / stepeni)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 88270,
+  "durationInFrames": 2649,
+  "sahneler": [
+    {
+      "id": "hava_olay_donusum",
+      "baslik": "1. Hava & Derece",
+      "altyaziBaslik": "Pada kiša / Duva vetar / Sija sunce · Vreme je (Nötr) · stepen/a/i",
+      "ornekSr": "Pada kiša i sada je deset stepeni.",
+      "startMs": 220,
+      "endMs": 28075,
+      "startFrame": 7,
+      "endFrame": 842,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "hava_olay_donusum",
+          "lang": "tr",
+          "text": "Türkçede yağmur yağıyor veya rüzgâr esiyor derken doğa olayı özne konumundadır. Sırpçada da aynı mantıkla fiil doğrudan doğa olayına bağlanır: Pada kiša, Pada sneg, Duva vetar. ve Sija sunce.",
+          "startMs": 220,
+          "endMs": 14515,
+          "startFrame": 7,
+          "endFrame": 435
+        },
+        {
+          "index": 2,
+          "sahneId": "hava_olay_donusum",
+          "lang": "tr",
+          "text": "Hava güzel derken vreme nötr olduğu için sıfatlar hep o ile biter: Vreme je lepo. ve Danas je sunčano. Derecede ise sayı kuralı işler: jedan stepen, dva stepena, dvadeset stepeni.",
+          "startMs": 14755,
+          "endMs": 27715,
+          "startFrame": 443,
+          "endFrame": 831
+        }
+      ]
+    },
+    {
+      "id": "vreme_tahmin",
+      "baslik": "2. Nötr Sıfat & Fiil Tuzağı",
+      "altyaziBaslik": "vreme Nötr İsimdir: Vreme je dobro (dobar değil — Aktif Tahmin)",
+      "ornekSr": "Vreme je dobro za šetnju.",
+      "startMs": 28075,
+      "endMs": 65019,
+      "startFrame": 842,
+      "endFrame": 1951,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "vreme_tahmin",
+          "lang": "tr",
+          "text": "Bazı öğrenciler vreme kelimesini ünsüzle bittiği gibi eril sanıp sıfatı erkek biçimde bırakır. Oysa sonu e ile biten vreme nötr cinsiyettedir.",
+          "startMs": 28075,
+          "endMs": 38477,
+          "startFrame": 842,
+          "endFrame": 1154
+        },
+        {
+          "index": 4,
+          "sahneId": "vreme_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Hava yürüyüş için iyi cümlesi hangisidir? Birinci seçenek: Vreme je dobar za šetnju. İkinci seçenek: Vreme je dobro za šetnju. Hangisi doğru, düşün!",
+          "startMs": 38697,
+          "endMs": 51007,
+          "startFrame": 1161,
+          "endFrame": 1530
+        },
+        {
+          "index": 5,
+          "sahneId": "vreme_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Vreme je dobro za šetnju. Çünkü vreme nötr isimdir ve sıfatı da nötr o alır. Aynı şekilde Pada kiša. cümlesinde de yardımcı fiil konmaz.",
+          "startMs": 52557,
+          "endMs": 64659,
+          "startFrame": 1577,
+          "endFrame": 1940
+        }
+      ]
+    },
+    {
+      "id": "hava_his_ozet",
+      "baslik": "3. Üşüme & Özet",
+      "altyaziBaslik": "Hladno mi je (Üşüyorum) · Vruće mi je · Koliko ima stepeni?",
+      "ornekSr": "Hladno mi je, danas su samo dva stepena.",
+      "startMs": 65019,
+      "endMs": 88270,
+      "startFrame": 1951,
+      "endFrame": 2649,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "hava_his_ozet",
+          "lang": "tr",
+          "text": "Türkçede üşüyorum veya sıcakladım dediğimizde özne biziz; Sırpçada ise bana soğuk ve bana sıcak denir: Hladno mi je. ve Vruće mi je. Kısa zamir ve yardımcı fiil her zamanki gibi ortada birleşir.",
+          "startMs": 65019,
+          "endMs": 77099,
+          "startFrame": 1951,
+          "endFrame": 2313
+        },
+        {
+          "index": 7,
+          "sahneId": "hava_his_ozet",
+          "lang": "tr",
+          "text": "Özetle doğa olayında Pada kiša, nötr yapıda Vreme je hladno, üşüyünce Hladno mi je, derecede ise dva stepena ve dvadeset stepeni kullanırız.",
+          "startMs": 77339,
+          "endMs": 87870,
+          "startFrame": 2320,
+          "endFrame": 2636
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "hava_olay_donusum",
+      "lang": "tr",
+      "text": "Türkçede yağmur yağıyor veya rüzgâr esiyor derken doğa olayı özne konumundadır. Sırpçada da aynı mantıkla fiil doğrudan doğa olayına bağlanır: Pada kiša, Pada sneg, Duva vetar. ve Sija sunce.",
+      "startMs": 220,
+      "endMs": 14515,
+      "startFrame": 7,
+      "endFrame": 435
+    },
+    {
+      "index": 2,
+      "sahneId": "hava_olay_donusum",
+      "lang": "tr",
+      "text": "Hava güzel derken vreme nötr olduğu için sıfatlar hep o ile biter: Vreme je lepo. ve Danas je sunčano. Derecede ise sayı kuralı işler: jedan stepen, dva stepena, dvadeset stepeni.",
+      "startMs": 14755,
+      "endMs": 27715,
+      "startFrame": 443,
+      "endFrame": 831
+    },
+    {
+      "index": 3,
+      "sahneId": "vreme_tahmin",
+      "lang": "tr",
+      "text": "Bazı öğrenciler vreme kelimesini ünsüzle bittiği gibi eril sanıp sıfatı erkek biçimde bırakır. Oysa sonu e ile biten vreme nötr cinsiyettedir.",
+      "startMs": 28075,
+      "endMs": 38477,
+      "startFrame": 842,
+      "endFrame": 1154
+    },
+    {
+      "index": 4,
+      "sahneId": "vreme_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hava yürüyüş için iyi cümlesi hangisidir? Birinci seçenek: Vreme je dobar za šetnju. İkinci seçenek: Vreme je dobro za šetnju. Hangisi doğru, düşün!",
+      "startMs": 38697,
+      "endMs": 51007,
+      "startFrame": 1161,
+      "endFrame": 1530
+    },
+    {
+      "index": 5,
+      "sahneId": "vreme_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Vreme je dobro za šetnju. Çünkü vreme nötr isimdir ve sıfatı da nötr o alır. Aynı şekilde Pada kiša. cümlesinde de yardımcı fiil konmaz.",
+      "startMs": 52557,
+      "endMs": 64659,
+      "startFrame": 1577,
+      "endFrame": 1940
+    },
+    {
+      "index": 6,
+      "sahneId": "hava_his_ozet",
+      "lang": "tr",
+      "text": "Türkçede üşüyorum veya sıcakladım dediğimizde özne biziz; Sırpçada ise bana soğuk ve bana sıcak denir: Hladno mi je. ve Vruće mi je. Kısa zamir ve yardımcı fiil her zamanki gibi ortada birleşir.",
+      "startMs": 65019,
+      "endMs": 77099,
+      "startFrame": 1951,
+      "endFrame": 2313
+    },
+    {
+      "index": 7,
+      "sahneId": "hava_his_ozet",
+      "lang": "tr",
+      "text": "Özetle doğa olayında Pada kiša, nötr yapıda Vreme je hladno, üşüyünce Hladno mi je, derecede ise dva stepena ve dvadeset stepeni kullanırız.",
+      "startMs": 77339,
+      "endMs": 87870,
+      "startFrame": 2320,
+      "endFrame": 2636
+    }
+  ]
+}

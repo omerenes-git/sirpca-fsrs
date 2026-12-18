@@ -1,0 +1,293 @@
+{
+  "id": "u14-hobiler-sosyal-yasam",
+  "unite": "unite-14",
+  "baslik": "Hobiler ve Sosyal Yaşam: Volim da, Bavim se, Tercih (više volim nego) ve Pre/Sad",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 149069,
+  "durationInFrames": 4473,
+  "sahneler": [
+    {
+      "id": "hobi_kopru",
+      "baslik": "1. Volim + İsim vs Volim da",
+      "altyaziBaslik": "Volim tenis (isim) vs Volim da igram tenis (eylem) · Bavim se + Instrumental",
+      "ornekSr": "Volim da trčim i bavim se sportom.",
+      "startMs": 220,
+      "endMs": 25836,
+      "startFrame": 7,
+      "endFrame": 775,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "hobi_kopru",
+          "lang": "tr",
+          "text": "Türkçede yüzmeyi severim derken fiilimsiden yararlanırız. Sırpçada isim severken doğrudan Volim sport, bir eylemi severken ise mutlaka da ile çekimli fiil kullanırız: Volim da plivam. ve Volimo da pevamo.",
+          "startMs": 220,
+          "endMs": 14850,
+          "startFrame": 7,
+          "endFrame": 446
+        },
+        {
+          "index": 2,
+          "sahneId": "hobi_kopru",
+          "lang": "tr",
+          "text": "Düzenli yaptığımız bir hobi veya sporu anlatırken ise araç hâli isteyen Bavim se devreye girer: Bavim se sportom, Bavim se jogom. ve Bavim se plivanjem.",
+          "startMs": 15090,
+          "endMs": 25476,
+          "startFrame": 453,
+          "endFrame": 764
+        }
+      ]
+    },
+    {
+      "id": "tercih_donusum",
+      "baslik": "2. Sıklık & Tercih & Beğeni",
+      "altyaziBaslik": "dva puta nedeljno · više volim X nego Y · sviđa mi se vs sviđaju mi se",
+      "ornekSr": "Više volim da čitam nego da gledam TV. · Sviđaju mi se filmovi.",
+      "startMs": 25836,
+      "endMs": 56266,
+      "startFrame": 775,
+      "endFrame": 1688,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "tercih_donusum",
+          "lang": "tr",
+          "text": "Haftada iki kez derken araya edat konmaz, doğrudan dva puta nedeljno ve ayda üç kez tri puta mesečno denir. İki aktivite arasında tercih bildirirken ise karşılaştırma kalıbı više volim ile nego kurulur.",
+          "startMs": 25836,
+          "endMs": 40864,
+          "startFrame": 775,
+          "endFrame": 1226
+        },
+        {
+          "index": 4,
+          "sahneId": "tercih_donusum",
+          "lang": "tr",
+          "text": "Örneğin tenisi futboldan çok severim Više volim tenis nego fudbal, okumayı izlemekten çok severim ise Više volim da čitam nego da gledam televiziju. olur. Hoşuma gidiyor derken de çoğulda Sviđaju mi se filmovi. kullanılır.",
+          "startMs": 41104,
+          "endMs": 55906,
+          "startFrame": 1233,
+          "endFrame": 1677
+        }
+      ]
+    },
+    {
+      "id": "hobi_siklik_tahmin",
+      "baslik": "3. Sıklık & Beğeni Tuzağı",
+      "altyaziBaslik": "tri puta nedeljno (na Yok) · Sviđaju mi se filmovi (Aktif Tahmin)",
+      "ornekSr": "Trčim tri puta nedeljno i sviđaju mi se ovi filmovi.",
+      "startMs": 56266,
+      "endMs": 91381,
+      "startFrame": 1688,
+      "endFrame": 2741,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "hobi_siklik_tahmin",
+          "lang": "tr",
+          "text": "Türkçede haftada üç kez derken hafta sözcüğüne da eki getiririz. Bu yüzden öğrenciler Sırpçada da na edatı eklemeye çalışır ama sıklık ifadeleri edatsız zarf olarak kullanılır.",
+          "startMs": 56266,
+          "endMs": 67851,
+          "startFrame": 1688,
+          "endFrame": 2036
+        },
+        {
+          "index": 6,
+          "sahneId": "hobi_siklik_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Haftada üç kez koşuyorum cümlesi hangisidir? Birinci seçenek: Trčim tri puta na nedelju. İkinci seçenek: Trčim tri puta nedeljno. Hangisi doğru, düşün!",
+          "startMs": 68071,
+          "endMs": 80798,
+          "startFrame": 2042,
+          "endFrame": 2424
+        },
+        {
+          "index": 7,
+          "sahneId": "hobi_siklik_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Trčim tri puta nedeljno. Beğenilen çoğul eşyalarda da tekil yerine çoğul fiil seçilir: Sviđaju mi se ovi filmovi.",
+          "startMs": 82348,
+          "endMs": 91021,
+          "startFrame": 2470,
+          "endFrame": 2731
+        }
+      ]
+    },
+    {
+      "id": "eski_yeni_zaman_cizgisi",
+      "baslik": "4. Eski vs Yeni & Davet",
+      "altyaziBaslik": "Pre sam igrao (Perfekat) → Sad idem (Prezent) · Slobodan / Slobodna sam",
+      "ornekSr": "Pre sam svirao klavir, a sad idem u teretanu.",
+      "startMs": 91381,
+      "endMs": 120548,
+      "startFrame": 2741,
+      "endFrame": 3616,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "eski_yeni_zaman_cizgisi",
+          "lang": "tr",
+          "text": "Eskiden yaptığımız bir hobiyle şimdikini karşılaştırırken geçmişte Perfekat, şimdide ise geniş zaman kurarız: eskiden futbol oynardım, şimdi spor salonuna gidiyorum Pre sam igrao fudbal, a sad idem u teretanu.",
+          "startMs": 91381,
+          "endMs": 104029,
+          "startFrame": 2741,
+          "endFrame": 3121
+        },
+        {
+          "index": 9,
+          "sahneId": "eski_yeni_zaman_cizgisi",
+          "lang": "tr",
+          "text": "Arkadaşımızı davet ederken Hoćeš li da ideš u bioskop? sorusunu sorarız. Müsaitlik ve meşguliyet sıfatları da konuşana uyar: erkek Slobodan sam. veya Zauzet sam, kadın ise Slobodna sam. veya Zauzeta sam. der.",
+          "startMs": 104269,
+          "endMs": 120188,
+          "startFrame": 3128,
+          "endFrame": 3606
+        }
+      ]
+    },
+    {
+      "id": "u14_ozet",
+      "baslik": "5. Ünite 14 Özeti",
+      "altyaziBaslik": "sviram gitaru · plesati → plešem · trčati → trčim · Ünite 14 Özeti",
+      "ornekSr": "Bavim se fotografijom i više volim da čitam nego da gledam TV.",
+      "startMs": 120548,
+      "endMs": 149069,
+      "startFrame": 3616,
+      "endFrame": 4473,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u14_ozet",
+          "lang": "tr",
+          "text": "İki fiil çekimini daha unutma: dans etmek plesati fiili plešem ve plešu şeklinde, koşmak trčati ise trčim ve trče şeklinde çekilir. Enstrüman çalarken de gitar sviram gitaru diye dişil u alır.",
+          "startMs": 120548,
+          "endMs": 136570,
+          "startFrame": 3616,
+          "endFrame": 4097
+        },
+        {
+          "index": 11,
+          "sahneId": "u14_ozet",
+          "lang": "tr",
+          "text": "Özetle Volim da čitam, düzenli uğraşıda Bavim se sportom, tercihte više volim tenis nego fudbal ve geçmiş alışkanlıkta Pre sam svirao, sad sviram. yapılarını kuruyoruz.",
+          "startMs": 136810,
+          "endMs": 148669,
+          "startFrame": 4104,
+          "endFrame": 4460
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "hobi_kopru",
+      "lang": "tr",
+      "text": "Türkçede yüzmeyi severim derken fiilimsiden yararlanırız. Sırpçada isim severken doğrudan Volim sport, bir eylemi severken ise mutlaka da ile çekimli fiil kullanırız: Volim da plivam. ve Volimo da pevamo.",
+      "startMs": 220,
+      "endMs": 14850,
+      "startFrame": 7,
+      "endFrame": 446
+    },
+    {
+      "index": 2,
+      "sahneId": "hobi_kopru",
+      "lang": "tr",
+      "text": "Düzenli yaptığımız bir hobi veya sporu anlatırken ise araç hâli isteyen Bavim se devreye girer: Bavim se sportom, Bavim se jogom. ve Bavim se plivanjem.",
+      "startMs": 15090,
+      "endMs": 25476,
+      "startFrame": 453,
+      "endFrame": 764
+    },
+    {
+      "index": 3,
+      "sahneId": "tercih_donusum",
+      "lang": "tr",
+      "text": "Haftada iki kez derken araya edat konmaz, doğrudan dva puta nedeljno ve ayda üç kez tri puta mesečno denir. İki aktivite arasında tercih bildirirken ise karşılaştırma kalıbı više volim ile nego kurulur.",
+      "startMs": 25836,
+      "endMs": 40864,
+      "startFrame": 775,
+      "endFrame": 1226
+    },
+    {
+      "index": 4,
+      "sahneId": "tercih_donusum",
+      "lang": "tr",
+      "text": "Örneğin tenisi futboldan çok severim Više volim tenis nego fudbal, okumayı izlemekten çok severim ise Više volim da čitam nego da gledam televiziju. olur. Hoşuma gidiyor derken de çoğulda Sviđaju mi se filmovi. kullanılır.",
+      "startMs": 41104,
+      "endMs": 55906,
+      "startFrame": 1233,
+      "endFrame": 1677
+    },
+    {
+      "index": 5,
+      "sahneId": "hobi_siklik_tahmin",
+      "lang": "tr",
+      "text": "Türkçede haftada üç kez derken hafta sözcüğüne da eki getiririz. Bu yüzden öğrenciler Sırpçada da na edatı eklemeye çalışır ama sıklık ifadeleri edatsız zarf olarak kullanılır.",
+      "startMs": 56266,
+      "endMs": 67851,
+      "startFrame": 1688,
+      "endFrame": 2036
+    },
+    {
+      "index": 6,
+      "sahneId": "hobi_siklik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Haftada üç kez koşuyorum cümlesi hangisidir? Birinci seçenek: Trčim tri puta na nedelju. İkinci seçenek: Trčim tri puta nedeljno. Hangisi doğru, düşün!",
+      "startMs": 68071,
+      "endMs": 80798,
+      "startFrame": 2042,
+      "endFrame": 2424
+    },
+    {
+      "index": 7,
+      "sahneId": "hobi_siklik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Trčim tri puta nedeljno. Beğenilen çoğul eşyalarda da tekil yerine çoğul fiil seçilir: Sviđaju mi se ovi filmovi.",
+      "startMs": 82348,
+      "endMs": 91021,
+      "startFrame": 2470,
+      "endFrame": 2731
+    },
+    {
+      "index": 8,
+      "sahneId": "eski_yeni_zaman_cizgisi",
+      "lang": "tr",
+      "text": "Eskiden yaptığımız bir hobiyle şimdikini karşılaştırırken geçmişte Perfekat, şimdide ise geniş zaman kurarız: eskiden futbol oynardım, şimdi spor salonuna gidiyorum Pre sam igrao fudbal, a sad idem u teretanu.",
+      "startMs": 91381,
+      "endMs": 104029,
+      "startFrame": 2741,
+      "endFrame": 3121
+    },
+    {
+      "index": 9,
+      "sahneId": "eski_yeni_zaman_cizgisi",
+      "lang": "tr",
+      "text": "Arkadaşımızı davet ederken Hoćeš li da ideš u bioskop? sorusunu sorarız. Müsaitlik ve meşguliyet sıfatları da konuşana uyar: erkek Slobodan sam. veya Zauzet sam, kadın ise Slobodna sam. veya Zauzeta sam. der.",
+      "startMs": 104269,
+      "endMs": 120188,
+      "startFrame": 3128,
+      "endFrame": 3606
+    },
+    {
+      "index": 10,
+      "sahneId": "u14_ozet",
+      "lang": "tr",
+      "text": "İki fiil çekimini daha unutma: dans etmek plesati fiili plešem ve plešu şeklinde, koşmak trčati ise trčim ve trče şeklinde çekilir. Enstrüman çalarken de gitar sviram gitaru diye dişil u alır.",
+      "startMs": 120548,
+      "endMs": 136570,
+      "startFrame": 3616,
+      "endFrame": 4097
+    },
+    {
+      "index": 11,
+      "sahneId": "u14_ozet",
+      "lang": "tr",
+      "text": "Özetle Volim da čitam, düzenli uğraşıda Bavim se sportom, tercihte više volim tenis nego fudbal ve geçmiş alışkanlıkta Pre sam svirao, sad sviram. yapılarını kuruyoruz.",
+      "startMs": 136810,
+      "endMs": 148669,
+      "startFrame": 4104,
+      "endFrame": 4460
+    }
+  ]
+}

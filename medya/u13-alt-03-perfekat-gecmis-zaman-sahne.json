@@ -1,0 +1,395 @@
+{
+  "surum": 3,
+  "id": "u13-alt-03-perfekat-gecmis-zaman",
+  "unite": "unite-13",
+  "sahneler": [
+    {
+      "id": "perfekat_donusum",
+      "baslik": "1. Perfekat Kurulumu",
+      "altyaziBaslik": "biti kısa (sam/je/smo) + ortaç (-o / -la / -li / -le) · Olumsuz nisam",
+      "ornekSr": "Radio sam u banci. · Radila sam u firmi. · Radili smo zajedno.",
+      "startMs": 220,
+      "endMs": 33858,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "biti kısa (sam/je/smo) + ortaç (-o / -la / -li / -le) · Olumsuz nisam",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Tekil Cinsiyet (-o Erkek vs -la Kadın)",
+            "aciklama": "sam/si/je cümle başında olamaz → Radio sam. / Ja sam radio.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Radio sam.",
+                "alt": "erkek (-o)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Radila sam.",
+                "alt": "kadın (-la)",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "Nisam radila.",
+                "alt": "olumsuz başta!",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 18601,
+            "etiket": "Çoğul (-li Karma vs -le Yalnız Kadın) & Düzensizler",
+            "aciklama": "En az 1 erkek varsa -li; düzensiz: ići → išao/išla, biti → bio/bila, jesti → jeo/jela.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Radili smo.",
+                "alt": "karma çoğul (-li)",
+                "rol": "ok"
+              },
+              {
+                "id": "p2",
+                "metin": "Radile smo.",
+                "alt": "yalnız kadın (-le)",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "išao / bio / jeo",
+                "alt": "düzensiz erkek -o",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "perfekat_alt_tahmin",
+      "baslik": "2. Klitik & Cinsiyet Tuzağı",
+      "altyaziBaslik": "sam Başta Olmaz · Dün Ofisteydim (Aktif Tahmin)",
+      "ornekSr": "Juče sam bio u kancelariji.",
+      "startMs": 33858,
+      "endMs": 68271,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Kısa sam Cümle Başında Duramaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Sam",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " bio juče u kancelariji.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 34108
+          },
+          {
+            "baslik": "✓ 2. Konum sam + Ortaç (bio / bila)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Juče ",
+                "rol": "ok"
+              },
+              {
+                "metin": "sam",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " bio u kancelariji.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 37435
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Dün ofisteydim' (erkek)",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sam bio juče u kancelariji."
+            },
+            {
+              "id": "dogru",
+              "metin": "Juče sam bio u kancelariji."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sam 2. sıradadır: Juče sam bio (veya Bio sam juče) u kancelariji.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Kısa yardımcı sam cümle başında olamaz → Juče sam bio u kancelariji.",
+          "kilitDurum": "Cevap: Juče sam bio u kancelariji.",
+          "kilitMesaj": "Doğru cevap: Juče sam bio u kancelariji.",
+          "soruBasMs": 40957,
+          "geriSayimBasMs": 54231,
+          "geriSayimBitMs": 55781,
+          "cevapBasMs": 55781
+        }
+      }
+    },
+    {
+      "id": "perfekat_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Ana je pripremila · Šef je tražio · Olumsuz nisam",
+      "ornekSr": "Ana je već pripremila prezentaciju.",
+      "startMs": 68271,
+      "endMs": 87018,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "3. Tekil Erkek / Kadın",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Šef je tražio. · Ana je pripremila.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 68471
+          },
+          {
+            "baslik": "Olumsuz Yardımcılar",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "nisam · nisi · nije · nismo · niste · nisu",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 73569
+          }
+        ],
+        "ozetBaslik": "PERFEKAT (GEÇMİŞ ZAMAN) ÖZETİ",
+        "ozetGosterMs": 81110,
+        "ozetParcalar": [
+          {
+            "metin": "Radio/Radila sam",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Radili smo (karma -li)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Nisam bio/bila",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "perfekat_donusum",
+      "lang": "tr",
+      "text": "Türkçede çalıştım derken özne kadın da olsa erkek de olsa fiil aynıdır. Sırpçada ise geçmiş zaman olan Perfekat iki parçalıdır ve konuşanın cinsiyetini gösterir: erkek Radio sam, kadın Radila sam, karma grup Radili smo, yalnız kadınlar ise Radile smo. der.",
+      "startMs": 220,
+      "endMs": 18361
+    },
+    {
+      "index": 2,
+      "sahneId": "perfekat_donusum",
+      "lang": "tr",
+      "text": "Bir diğer fark olumsuzdur. Kısa sam cümle başında olamaz ama olumsuz nisam vurgulu olduğu için cümle başında tek başına durabilir: dün çalışmadım derken Nisam radio juče. ya da Nisam radila juče. denir.",
+      "startMs": 18601,
+      "endMs": 33498
+    },
+    {
+      "index": 3,
+      "sahneId": "perfekat_alt_tahmin",
+      "lang": "tr",
+      "text": "Perfekat kurarken cümlenin ilk kelimesi kısa sam olamaz; ya zaman zarfı ya özne ya da fiil ortacı başa geçer.",
+      "startMs": 33858,
+      "endMs": 40737
+    },
+    {
+      "index": 4,
+      "sahneId": "perfekat_alt_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Erkek konuşmacı dün ofisteydim cümlesini nasıl söyler? Birinci seçenek: Sam bio juče u kancelariji. İkinci seçenek: Juče sam bio u kancelariji. Hangisi doğru, düşün!",
+      "startMs": 40957,
+      "endMs": 54231
+    },
+    {
+      "index": 5,
+      "sahneId": "perfekat_alt_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Juče sam bio u kancelariji. İlk vurgulu kelime Juče olduğu için sam hemen ikinci sıraya yerleşti. Kadın konuşmacı ise bila der.",
+      "startMs": 55781,
+      "endMs": 67911
+    },
+    {
+      "index": 6,
+      "sahneId": "perfekat_ozet",
+      "lang": "tr",
+      "text": "Üçüncü şahısta da aynı kural işler: şef sunumu istedi derken Šef je tražio prezentaciju, Ana hazırladı derken Ana je pripremila prezentaciju. denir.",
+      "startMs": 68271,
+      "endMs": 77905
+    },
+    {
+      "index": 7,
+      "sahneId": "perfekat_ozet",
+      "lang": "tr",
+      "text": "Özetle Perfekat yardımcı fiili ikinci sıraya, erkek kadın ortacını sonuna koyar; olumsuzda nisam, nisi, nije başta da durabilir.",
+      "startMs": 78145,
+      "endMs": 86618
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Perfekat Cinsiyet & Olumsuz Laboratuvarı",
+    "aciklama": "Özne ve kutupluluğu seç; ortağın (-o/-la/-li/-le) ve klitik sırasının değişimini gör.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "erkek",
+            "etiket": "Erkek (ja)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "Kadın (ja / ona)"
+          },
+          {
+            "id": "karma",
+            "etiket": "Karma Grup (mi)"
+          },
+          {
+            "id": "kadinlar",
+            "etiket": "Yalnız Kadınlar (mi)"
+          }
+        ]
+      },
+      {
+        "etiket": "Biçim",
+        "secenekler": [
+          {
+            "id": "olumlu",
+            "etiket": "Olumlu (sam/je/smo 2. sıra)"
+          },
+          {
+            "id": "olumsuz",
+            "etiket": "Olumsuz (nisam/nije/nismo)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "erkek|olumlu": {
+        "sr": "Juče sam radio u prethodnoj firmi. · Išao sam u banku.",
+        "cins": "eril",
+        "vurgu": "sam radio",
+        "tr": "Dün önceki şirkette çalıştım. · Bankaya gittim.",
+        "kural": "Erkek ortacı -o; ići → išao; sam 2. sırada."
+      },
+      "erkek|olumsuz": {
+        "sr": "Nisam bio u kancelariji prošle nedelje.",
+        "cins": "eril",
+        "vurgu": "Nisam bio",
+        "tr": "Geçen hafta ofiste değildim (erkek).",
+        "kural": "Olumsuz nisam vurguludur, cümle başında durabilir."
+      },
+      "kadin|olumlu": {
+        "sr": "Radila sam od kuće. · Ana je pripremila prezentaciju.",
+        "cins": "disil",
+        "vurgu": "Radila sam",
+        "tr": "Evden çalıştım (kadın). · Ana sunumu hazırladı.",
+        "kural": "Kadın ortacı -la; 2. konum sam/je."
+      },
+      "kadin|olumsuz": {
+        "sr": "Nisam radila u banci, a nisam ni bila u kancelariji.",
+        "cins": "disil",
+        "vurgu": "Nisam radila",
+        "tr": "Bankada çalışmadım ve ofiste de değildim.",
+        "kural": "nisam + kadın ortacı -la."
+      },
+      "karma|olumlu": {
+        "sr": "Mi smo vodili projekat i imali smo dva sastanka.",
+        "cins": "eril",
+        "vurgu": "vodili",
+        "tr": "Projeyi yönettik ve iki toplantımız vardı.",
+        "kural": "Karma grupta 1 erkek bile varsa -li kullanılır."
+      },
+      "karma|olumsuz": {
+        "sr": "Nismo išli na pauzu, radili smo ceo dan.",
+        "cins": "eril",
+        "vurgu": "Nismo išli",
+        "tr": "Molaya çıkmadık, bütün gün çalıştık.",
+        "kural": "Karma çoğul olumsuz: nismo + išli."
+      },
+      "kadinlar|olumlu": {
+        "sr": "Mi smo radile zajedno i bile smo u timu.",
+        "cins": "disil",
+        "vurgu": "radile",
+        "tr": "Birlikte çalıştık ve ekipteydik (yalnız kadınlar).",
+        "kural": "Grup tamamen kadınsa -le kullanılır."
+      },
+      "kadinlar|olumsuz": {
+        "sr": "Nismo bile u firmi juče.",
+        "cins": "disil",
+        "vurgu": "Nismo bile",
+        "tr": "Dün şirkette değildik (yalnız kadınlar).",
+        "kural": "Yalnız kadın çoğul: nismo + bile."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Önceki şirkette dört yıl çalıştım. (erkek)",
+        "kelimeler": [
+          "U",
+          "prethodnoj",
+          "firmi",
+          "sam",
+          "radio",
+          "četiri",
+          "godine."
+        ],
+        "alternatifler": [
+          "Radio sam četiri godine u prethodnoj firmi."
+        ],
+        "kural": "klitik sam ilk öbekten sonra; 2–4 → četiri godine."
+      },
+      {
+        "tr": "Patron yarın için sunumu istedi.",
+        "kelimeler": [
+          "Šef",
+          "je",
+          "tražio",
+          "prezentaciju",
+          "za",
+          "sutra."
+        ],
+        "kural": "3. tekil erkek: je tražio + dişil nesne prezentaciju."
+      }
+    ]
+  }
+}

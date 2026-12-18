@@ -1,0 +1,415 @@
+{
+  "surum": 3,
+  "id": "u08-alt-02-isaret-sifatlari-akuzativ",
+  "unite": "unite-08",
+  "sahneler": [
+    {
+      "id": "isaret_mesafe_donusum",
+      "baslik": "1. Bu / Şu / O & Nesne",
+      "altyaziBaslik": "ovaj (yakın) · taj (orta) · onaj (uzak) ve Sıfatlı Nesne",
+      "ornekSr": "Ova crvena majica → Kupujem ovu crvenu majicu.",
+      "startMs": 220,
+      "endMs": 31455,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "ovaj (yakın) · taj (orta) · onaj (uzak) ve Sıfatlı Nesne",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Yalın Özne (Bu / Şu / O)",
+            "aciklama": "Konuşana yakın (ovaj), dinleyene yakın (taj), ikisinden de uzak (onaj).",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "ovaj beli džemper",
+                "alt": "eril (yakın)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "ova crvena majica",
+                "alt": "dişil (yakın)",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "ovo plavo mleko",
+                "alt": "nötr (yakın)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 17796,
+            "etiket": "Akuzativ Nesne (Kupujem / Uzimam…)",
+            "aciklama": "Cansız eril ve nötr aynı kalır; dişil takımda hepsi -u olur (ovu / tu / onu + -u + -u)!",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "ovaj beli džemper",
+                "alt": "cansız eril Ø",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "ovu crvenu majicu",
+                "alt": "dişil hepsi -u!",
+                "rol": "ok"
+              },
+              {
+                "id": "p3",
+                "metin": "tu jeftinu torbu",
+                "alt": "şu ucuz çantayı",
+                "rol": "warn"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "disil_uyum_tahmin",
+      "baslik": "2. Uyum Tuzağı",
+      "altyaziBaslik": "İşaret Sıfatı İsimle Aynı Hâle Girer (Aktif Tahmin)",
+      "ornekSr": "Uzimam ovu crnu jaknu.",
+      "startMs": 31455,
+      "endMs": 63019,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Eril/Yalın Sıfat Dişille Gitmez",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Uzimam ",
+                "rol": "bad"
+              },
+              {
+                "metin": "ovaj crna",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " jaknu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 31705
+          },
+          {
+            "baslik": "✓ Üçlü Dişil Nesne Uyumu (-u)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Uzimam ",
+                "rol": "ok"
+              },
+              {
+                "metin": "ovu crnu jaknu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 34930
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bu siyah ceketi alıyorum' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Uzimam ovaj crna jaknu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Uzimam ovu crnu jaknu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Dişil nesnede işaret + sıfat + isim birlikte -u alır: ovu crnu jaknu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! jakna dişil olduğu için ovaj crna kalmaz → Uzimam ovu crnu jaknu.",
+          "kilitDurum": "Cevap: Uzimam ovu crnu jaknu.",
+          "kilitMesaj": "Doğru cevap: Uzimam ovu crnu jaknu.",
+          "soruBasMs": 38358,
+          "geriSayimBasMs": 50813,
+          "geriSayimBitMs": 52363,
+          "cevapBasMs": 52363
+        }
+      }
+    },
+    {
+      "id": "beo_renk_ozet",
+      "baslik": "3. beo & Renk Lokativi",
+      "altyaziBaslik": "beo / bela / belo · u plavoj boji · Özet",
+      "ornekSr": "Imate li ovo u plavoj boji?",
+      "startMs": 63019,
+      "endMs": 89109,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "beo Kök Değişimi",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "beo sir",
+                "cins": "eril"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bela košulja",
+                "cins": "disil"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "belo mleko",
+                "cins": "notr"
+              }
+            ],
+            "gosterMs": 63219
+          },
+          {
+            "baslik": "Renk Sorma (u + Lokativ)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Imate li ovo u plavoj boji?",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 69440
+          }
+        ],
+        "ozetBaslik": "İŞARET SIFATI & UYUM ÖZETİ",
+        "ozetGosterMs": 79755,
+        "ozetParcalar": [
+          {
+            "metin": "ovaj / taj / onaj",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ovu belu košulju",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u plavoj boji",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "isaret_mesafe_donusum",
+      "lang": "tr",
+      "text": "Türkçedeki bu, şu ve o kelimeleri Sırpçada hem mesafeye hem de gösterdiğin nesnenin cinsiyetine göre şekillenir. Yakınındaki için ovaj, ova, ovo, dinleyene yakın olan için taj, ta, to, uzaktaki için ise onaj, ona, ono kullanılır.",
+      "startMs": 220,
+      "endMs": 17556
+    },
+    {
+      "index": 2,
+      "sahneId": "isaret_mesafe_donusum",
+      "lang": "tr",
+      "text": "Türkçede bu kırmızı tişörtü alıyorum dediğimizde yalnızca tişört sözcüğü ek alır. Sırpçada ise dişil bir nesnede işaret sıfatı, renk sıfatı ve isim hep birlikte u sesine dönüşür: Kupujem ovu crvenu majicu.",
+      "startMs": 17796,
+      "endMs": 31095
+    },
+    {
+      "index": 3,
+      "sahneId": "disil_uyum_tahmin",
+      "lang": "tr",
+      "text": "Türk öğrencilerin en sık yaptığı hata, ismin sonunu değiştirip başındaki işaret veya renk sıfatını yalın bırakmaktır.",
+      "startMs": 31455,
+      "endMs": 38138
+    },
+    {
+      "index": 4,
+      "sahneId": "disil_uyum_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu siyah ceketi alıyorum cümlesi hangisidir? Birinci seçenek: Uzimam ovaj crna jaknu. İkinci seçenek: Uzimam ovu crnu jaknu. Hangisi doğru, düşün!",
+      "startMs": 38358,
+      "endMs": 50813
+    },
+    {
+      "index": 5,
+      "sahneId": "disil_uyum_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Uzimam ovu crnu jaknu. Çünkü ceket anlamına gelen jakna dişildir; bu yüzden baştaki işaret de renk de onunla birlikte u ekini alır.",
+      "startMs": 52363,
+      "endMs": 62659
+    },
+    {
+      "index": 6,
+      "sahneId": "beo_renk_ozet",
+      "lang": "tr",
+      "text": "İki özel noktayı da unutmayalım. Beyaz sözcüğü erkek yalında beo sir gibi o ile biter ama dişil ve nötrde asıl kök ortaya çıkar: bela košulja ve belo mleko.",
+      "startMs": 63019,
+      "endMs": 74695
+    },
+    {
+      "index": 7,
+      "sahneId": "beo_renk_ozet",
+      "lang": "tr",
+      "text": "Mavi rengi var mı diye sorarken de içinde anlamındaki bulunma hâli kullanılır: Imate li ovo u plavoj boji? Özetle yakın ovaj, orta taj, uzak onaj ve dişil nesnede hepsi ovu crvenu majicu gibi uyumludur.",
+      "startMs": 74935,
+      "endMs": 88709
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "İşaret Sıfatı & Akuzativ Uyum Laboratuvarı",
+    "aciklama": "Mesafe/cinsiyet ve cümle görevini seç; üç sözcüğün birlikte nasıl değiştiğini gör.",
+    "gruplar": [
+      {
+        "etiket": "İşaret / Mesafe",
+        "secenekler": [
+          {
+            "id": "bu",
+            "etiket": "ovaj/ova (bu)"
+          },
+          {
+            "id": "su",
+            "etiket": "taj/ta (şu)"
+          },
+          {
+            "id": "o",
+            "etiket": "onaj/ona (o)"
+          }
+        ]
+      },
+      {
+        "etiket": "Cümle Rolü",
+        "secenekler": [
+          {
+            "id": "ozne_d",
+            "etiket": "Özne (dişil: majica)"
+          },
+          {
+            "id": "nesne_d",
+            "etiket": "Nesne (dişil: jakna)"
+          },
+          {
+            "id": "nesne_e",
+            "etiket": "Nesne (eril: džemper)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "bu|ozne_d": {
+        "sr": "Ova bela majica je jeftina.",
+        "cins": "disil",
+        "vurgu": "Ova bela",
+        "tr": "Bu beyaz tişört ucuz.",
+        "kural": "Dişil yalın özne: ova + bela (beo değil) + majica."
+      },
+      "bu|nesne_d": {
+        "sr": "Kupujem ovu crvenu jaknu.",
+        "cins": "disil",
+        "vurgu": "ovu crvenu jaknu",
+        "tr": "Bu kırmızı ceketi alıyorum.",
+        "kural": "Dişil nesnede hepsi -u alır."
+      },
+      "bu|nesne_e": {
+        "sr": "Kupujem ovaj beli džemper.",
+        "cins": "eril",
+        "vurgu": "ovaj beli",
+        "tr": "Bu beyaz kazağı alıyorum.",
+        "kural": "Cansız eril tekil nesne yalınla aynıdır."
+      },
+      "su|ozne_d": {
+        "sr": "Ta plava majica je lepa.",
+        "cins": "disil",
+        "vurgu": "Ta plava",
+        "tr": "Şu mavi tişört güzel.",
+        "kural": "Orta mesafe (dinleyene yakın): ta plava majica."
+      },
+      "su|nesne_d": {
+        "sr": "Uzimam tu jeftinu jaknu.",
+        "cins": "disil",
+        "vurgu": "tu jeftinu jaknu",
+        "tr": "Şu ucuz ceketi alıyorum.",
+        "kural": "ta → tu; dişil nesnede tümü -u alır."
+      },
+      "su|nesne_e": {
+        "sr": "Probam taj crni džemper.",
+        "cins": "eril",
+        "vurgu": "taj crni",
+        "tr": "Şu siyah kazağı deniyorum.",
+        "kural": "Cansız eril nesne değişmez: taj crni džemper."
+      },
+      "o|ozne_d": {
+        "sr": "Ona zelena majica je skupa.",
+        "cins": "disil",
+        "vurgu": "Ona zelena",
+        "tr": "O yeşil tişört pahalı.",
+        "kural": "Uzak mesafe dişil özne: ona zelena majica."
+      },
+      "o|nesne_d": {
+        "sr": "Volim onu crnu jaknu.",
+        "cins": "disil",
+        "vurgu": "onu crnu jaknu",
+        "tr": "O siyah ceketi seviyorum.",
+        "kural": "ona → onu; dişil sıfat + isim de -u alır."
+      },
+      "o|nesne_e": {
+        "sr": "Uzimam onaj žuti džemper.",
+        "cins": "eril",
+        "vurgu": "onaj žuti",
+        "tr": "O sarı kazağı alıyorum.",
+        "kural": "Cansız eril uzak nesne değişmez: onaj."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu beyaz gömleği alıyorum.",
+        "kelimeler": [
+          "Kupujem",
+          "ovu",
+          "belu",
+          "košulju."
+        ],
+        "alternatifler": [
+          "Uzimam ovu belu košulju."
+        ],
+        "kural": "beo → belu; dişil nesne ovu belu košulju."
+      },
+      {
+        "tr": "Bunun mavi rengi var mı?",
+        "kelimeler": [
+          "Imate",
+          "li",
+          "ovo",
+          "u",
+          "plavoj",
+          "boji?"
+        ],
+        "kural": "u + dişil Lokativ → u plavoj boji."
+      }
+    ]
+  }
+}

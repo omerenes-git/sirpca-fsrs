@@ -1,0 +1,189 @@
+{
+  "id": "u13-alt-04-modal-da-prezent",
+  "unite": "unite-13",
+  "baslik": "Modal + da + Prezent Yapısı (Moram da idem · Hoću da promenim)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 75500,
+  "durationInFrames": 2265,
+  "sahneler": [
+    {
+      "id": "modal_araya",
+      "baslik": "1. da + Çekimli Fiil",
+      "altyaziBaslik": "Mogu da radim · Moram da idem · Oni hoće da promene posao",
+      "ornekSr": "Hoću da promenim posao.",
+      "startMs": 220,
+      "endMs": 23855,
+      "startFrame": 7,
+      "endFrame": 716,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "modal_araya",
+          "lang": "tr",
+          "text": "Türkçede iş değiştirmek istiyorum dediğimizde ilk fiil mastar biçiminde kalır. Ekavski Sırpçada iki fiil yan yana gelirken araya mutlaka da bağlacı konur ve ikinci fiil de özneye göre çekilir.",
+          "startMs": 220,
+          "endMs": 12660,
+          "startFrame": 7,
+          "endFrame": 380
+        },
+        {
+          "index": 2,
+          "sahneId": "modal_araya",
+          "lang": "tr",
+          "text": "Yani ben için Hoću da promenim posao, biz için Mi moramo da idemo na sastanak, onlar için ise Oni hoće da promene posao. deriz; asla tek mastar bırakmayız.",
+          "startMs": 12900,
+          "endMs": 23495,
+          "startFrame": 387,
+          "endFrame": 705
+        }
+      ]
+    },
+    {
+      "id": "modal_mastar_tahmin",
+      "baslik": "2. Mastar Tuzağı",
+      "altyaziBaslik": "Hoću promeniti Yerine Hoću da promenim (Aktif Tahmin)",
+      "ornekSr": "Hoću da promenim posao.",
+      "startMs": 23855,
+      "endMs": 55330,
+      "startFrame": 716,
+      "endFrame": 1660,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "modal_mastar_tahmin",
+          "lang": "tr",
+          "text": "Hırvatçada mastar kullanımı yaygındır ama Belgrad Ekavski standardında günlük ve yazılı dilde daima da ile şahıs çekimi kullanılır.",
+          "startMs": 23855,
+          "endMs": 31764,
+          "startFrame": 716,
+          "endFrame": 953
+        },
+        {
+          "index": 4,
+          "sahneId": "modal_mastar_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yeni bir iş değiştirmek istiyorum cümlesi Ekavski Sırpçada hangisidir? Birinci seçenek: Hoću promeniti posao. İkinci seçenek: Hoću da promenim posao. Hangisi doğru, düşün!",
+          "startMs": 31984,
+          "endMs": 45673,
+          "startFrame": 960,
+          "endFrame": 1370
+        },
+        {
+          "index": 5,
+          "sahneId": "modal_mastar_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Hoću da promenim posao. İki fiil de birinci tekil şahsa çekilir ve araya da bağlacı gelir.",
+          "startMs": 47223,
+          "endMs": 54970,
+          "startFrame": 1417,
+          "endFrame": 1649
+        }
+      ]
+    },
+    {
+      "id": "modal_ozet",
+      "baslik": "3. Örnekler & Özet",
+      "altyaziBaslik": "Treba da nađem novi posao · razgovarati sa šefom o plati",
+      "ornekSr": "Hoću da razgovaram sa šefom o plati.",
+      "startMs": 55330,
+      "endMs": 75500,
+      "startFrame": 1660,
+      "endFrame": 2265,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "modal_ozet",
+          "lang": "tr",
+          "text": "İki kullanışlı iş cümlesini daha ekleyelim: yeni bir iş bulmam lazım Treba da nađem novi posao, patronla maaş hakkında konuşmak istiyorum ise Hoću da razgovaram sa šefom o plati. şeklinde kurulur.",
+          "startMs": 55330,
+          "endMs": 66980,
+          "startFrame": 1660,
+          "endFrame": 2009
+        },
+        {
+          "index": 7,
+          "sahneId": "modal_ozet",
+          "lang": "tr",
+          "text": "Özetle bir fiili moći, morati, hteti, voleti ile bağlarken araya da koyup ikinci fiili özneye uyarlıyoruz.",
+          "startMs": 67220,
+          "endMs": 75100,
+          "startFrame": 2017,
+          "endFrame": 2253
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "modal_araya",
+      "lang": "tr",
+      "text": "Türkçede iş değiştirmek istiyorum dediğimizde ilk fiil mastar biçiminde kalır. Ekavski Sırpçada iki fiil yan yana gelirken araya mutlaka da bağlacı konur ve ikinci fiil de özneye göre çekilir.",
+      "startMs": 220,
+      "endMs": 12660,
+      "startFrame": 7,
+      "endFrame": 380
+    },
+    {
+      "index": 2,
+      "sahneId": "modal_araya",
+      "lang": "tr",
+      "text": "Yani ben için Hoću da promenim posao, biz için Mi moramo da idemo na sastanak, onlar için ise Oni hoće da promene posao. deriz; asla tek mastar bırakmayız.",
+      "startMs": 12900,
+      "endMs": 23495,
+      "startFrame": 387,
+      "endFrame": 705
+    },
+    {
+      "index": 3,
+      "sahneId": "modal_mastar_tahmin",
+      "lang": "tr",
+      "text": "Hırvatçada mastar kullanımı yaygındır ama Belgrad Ekavski standardında günlük ve yazılı dilde daima da ile şahıs çekimi kullanılır.",
+      "startMs": 23855,
+      "endMs": 31764,
+      "startFrame": 716,
+      "endFrame": 953
+    },
+    {
+      "index": 4,
+      "sahneId": "modal_mastar_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yeni bir iş değiştirmek istiyorum cümlesi Ekavski Sırpçada hangisidir? Birinci seçenek: Hoću promeniti posao. İkinci seçenek: Hoću da promenim posao. Hangisi doğru, düşün!",
+      "startMs": 31984,
+      "endMs": 45673,
+      "startFrame": 960,
+      "endFrame": 1370
+    },
+    {
+      "index": 5,
+      "sahneId": "modal_mastar_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Hoću da promenim posao. İki fiil de birinci tekil şahsa çekilir ve araya da bağlacı gelir.",
+      "startMs": 47223,
+      "endMs": 54970,
+      "startFrame": 1417,
+      "endFrame": 1649
+    },
+    {
+      "index": 6,
+      "sahneId": "modal_ozet",
+      "lang": "tr",
+      "text": "İki kullanışlı iş cümlesini daha ekleyelim: yeni bir iş bulmam lazım Treba da nađem novi posao, patronla maaş hakkında konuşmak istiyorum ise Hoću da razgovaram sa šefom o plati. şeklinde kurulur.",
+      "startMs": 55330,
+      "endMs": 66980,
+      "startFrame": 1660,
+      "endFrame": 2009
+    },
+    {
+      "index": 7,
+      "sahneId": "modal_ozet",
+      "lang": "tr",
+      "text": "Özetle bir fiili moći, morati, hteti, voleti ile bağlarken araya da koyup ikinci fiili özneye uyarlıyoruz.",
+      "startMs": 67220,
+      "endMs": 75100,
+      "startFrame": 2017,
+      "endFrame": 2253
+    }
+  ]
+}

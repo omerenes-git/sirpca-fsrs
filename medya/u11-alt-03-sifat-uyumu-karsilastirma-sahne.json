@@ -1,0 +1,422 @@
+{
+  "surum": 3,
+  "id": "u11-alt-03-sifat-uyumu-karsilastirma",
+  "unite": "unite-11",
+  "sahneler": [
+    {
+      "id": "sifat_kok_donusum",
+      "baslik": "1. Sıfat Uyumu & Ses Değişimi",
+      "altyaziBaslik": "topao/topla/toplo (l→o) · hladan/hladna · mokar/mokra · noć Dişildir!",
+      "ornekSr": "Danas je topao dan, a ovo je topla noć.",
+      "startMs": 220,
+      "endMs": 32778,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "topao/topla/toplo (l→o) · hladan/hladna · mokar/mokra · noć Dişildir!",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Eril Yalın (topao / hladan / mokar)",
+            "aciklama": "topao (l → o ses değişimi); hladan ve mokar içindeki -a- ek alınca düşer.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "topao dan",
+                "alt": "sıcak gün (eril)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "mokar kaput",
+                "alt": "ıslak palto (eril)",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 17746,
+            "etiket": "Dişil & Nötr (noć = Dişil İstisna!)",
+            "aciklama": "noć ünsüzle bitse de dişildir → topla noć, lepa noć; vreme nötr → toplo vreme.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "topla noć",
+                "alt": "noć dişil istisna!",
+                "rol": "ok"
+              },
+              {
+                "id": "p2",
+                "metin": "mokra jakna",
+                "alt": "geçici -a- düştü",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "toplo vreme",
+                "alt": "nötr (-o)",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nego_tahmin",
+      "baslik": "2. Karşılaştırma Tuzağı",
+      "altyaziBaslik": "toplije, hladnije, bolje, gore + nego (od değil — Aktif Tahmin)",
+      "ornekSr": "Sutra je hladnije nego danas.",
+      "startMs": 32778,
+      "endMs": 69168,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Gün Kıyaslamasında od Kullanılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Sutra je hladnije ",
+                "rol": "bad"
+              },
+              {
+                "metin": "od danas",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 33028
+          },
+          {
+            "baslik": "✓ Karşılaştırma Bağlacı: nego",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Sutra je hladnije ",
+                "rol": "ok"
+              },
+              {
+                "metin": "nego danas",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 38576
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Yarın bugünden daha soğuk'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sutra je hladnije od danas."
+            },
+            {
+              "id": "dogru",
+              "metin": "Sutra je hladnije nego danas."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Karşılaştırma bağlacı nego kullanılır: hladnije nego danas.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Gün ve durum karşılaştırmasında od değil nego gelir → hladnije nego danas.",
+          "kilitDurum": "Cevap: Sutra je hladnije nego danas.",
+          "kilitMesaj": "Doğru cevap: Sutra je hladnije nego danas.",
+          "soruBasMs": 44148,
+          "geriSayimBasMs": 56917,
+          "geriSayimBitMs": 58467,
+          "cevapBasMs": 58467
+        }
+      }
+    },
+    {
+      "id": "kiyas_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "topao/topla/toplo · noć dişil · toplije/hladnije/bolje/gore nego",
+      "ornekSr": "Vreme je bolje nego juče, a ova noć je topla i lepa.",
+      "startMs": 69168,
+      "endMs": 88854,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Temel Karşılaştırma Çiftleri",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "toplo → toplije · hladno → hladnije · dobro → bolje · loše → gore",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 69368
+          },
+          {
+            "baslik": "Gün Kıyaslama Kalıbı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "U subotu je toplije nego u nedelju.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 74922
+          }
+        ],
+        "ozetBaslik": "SIFAT UYUMU & KARŞILAŞTIRMA ÖZETİ",
+        "ozetGosterMs": 82875,
+        "ozetParcalar": [
+          {
+            "metin": "topao / topla noć",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "mokar / mokra",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "toplije / bolje nego",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "sifat_kok_donusum",
+      "lang": "tr",
+      "text": "Türkçede sıcak veya ıslak sıfatı hangi kelimenin önüne gelirse gelsin değişmez. Sırpçada ise sıfat ismin cinsiyetine uyar ve bazen ünlü düşmesi olur: sıcak topao dan, topla noć, toplo vreme; ıslak mokar kaput ve mokra jakna.",
+      "startMs": 220,
+      "endMs": 17506
+    },
+    {
+      "index": 2,
+      "sahneId": "sifat_kok_donusum",
+      "lang": "tr",
+      "text": "Burada altın bir kurala dikkat et. Gece anlamına gelen noć kelimesi ünsüzle biter ama cinsiyeti dişildir. Bu yüzden sıcak gece derken topla noć, soğuk gece derken ise hladna noć deriz.",
+      "startMs": 17746,
+      "endMs": 32418
+    },
+    {
+      "index": 3,
+      "sahneId": "nego_tahmin",
+      "lang": "tr",
+      "text": "Türkçede dünden daha soğuk derken den ekini kullanırız. Sırpçada iki günü, iki saati veya iki durumu karşılaştırırken daha sıfatının ardından nego bağlacı gelir.",
+      "startMs": 32778,
+      "endMs": 43928
+    },
+    {
+      "index": 4,
+      "sahneId": "nego_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın bugünden daha soğuk cümlesi hangisidir? Birinci seçenek: Sutra je hladnije od danas. İkinci seçenek: Sutra je hladnije nego danas. Hangisi doğru, düşün!",
+      "startMs": 44148,
+      "endMs": 56917
+    },
+    {
+      "index": 5,
+      "sahneId": "nego_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Sutra je hladnije nego danas. Ayrıca iki düzensiz karşılaştırmayı unutma: daha iyi bolje nego ve daha kötü gore nego olur.",
+      "startMs": 58467,
+      "endMs": 68808
+    },
+    {
+      "index": 6,
+      "sahneId": "kiyas_ozet",
+      "lang": "tr",
+      "text": "Haftanın günlerini kıyaslarken de iki gün başına u alır ve araya nego girer: cumartesi pazardan daha sıcak derken U subotu je toplije nego u nedelju. denir.",
+      "startMs": 69168,
+      "endMs": 79631
+    },
+    {
+      "index": 7,
+      "sahneId": "kiyas_ozet",
+      "lang": "tr",
+      "text": "Özetle cinsiyette topao dan, topla noć, karşılaştırmada ise toplije, hladnije, bolje, gore ve nego kalıbını kullanırız.",
+      "startMs": 79871,
+      "endMs": 88454
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sıfat Cinsiyet & Karşılaştırma Laboratuvarı",
+    "aciklama": "Sıfatı ve bağlamı seç; l→o değişimini, noć istisnasını ve nego kıyasını gör.",
+    "gruplar": [
+      {
+        "etiket": "Sıfat",
+        "secenekler": [
+          {
+            "id": "topao",
+            "etiket": "topao (sıcak)"
+          },
+          {
+            "id": "hladan",
+            "etiket": "hladan (soğuk)"
+          },
+          {
+            "id": "mokar",
+            "etiket": "mokar / svež"
+          },
+          {
+            "id": "dobar",
+            "etiket": "dobro / loše (düzensiz)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kullanım",
+        "secenekler": [
+          {
+            "id": "eril",
+            "etiket": "Eril İsim (dan / kaput)"
+          },
+          {
+            "id": "disil",
+            "etiket": "Dişil İsim (noć / jakna)"
+          },
+          {
+            "id": "kiyas",
+            "etiket": "Karşılaştırma (+ nego)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "topao|eril": {
+        "sr": "Danas je topao dan.",
+        "cins": "eril",
+        "vurgu": "topao",
+        "tr": "Bugün sıcak bir gün.",
+        "kural": "topao eril yalında -o ile biter."
+      },
+      "topao|disil": {
+        "sr": "Ova noć je veoma topla i lepa.",
+        "cins": "disil",
+        "vurgu": "topla",
+        "tr": "Bu gece çok ılık ve güzel.",
+        "kural": "noć ünsüzle bitse de dişildir → ova, topla, lepa!"
+      },
+      "topao|kiyas": {
+        "sr": "Danas je toplije nego juče.",
+        "cins": "notr",
+        "vurgu": "toplije nego",
+        "tr": "Bugün dünden daha sıcak.",
+        "kural": "toplo → toplije + nego."
+      },
+      "hladan|eril": {
+        "sr": "Duva hladan vetar.",
+        "cins": "eril",
+        "vurgu": "hladan",
+        "tr": "Soğuk rüzgâr esiyor.",
+        "kural": "vetar eril → hladan."
+      },
+      "hladan|disil": {
+        "sr": "Ova zima je hladna i vetrovita.",
+        "cins": "disil",
+        "vurgu": "hladna",
+        "tr": "Bu kış soğuk ve rüzgârlı.",
+        "kural": "Geçici -a- düşer: hladan → hladna."
+      },
+      "hladan|kiyas": {
+        "sr": "Sutra će biti hladnije nego danas.",
+        "cins": "notr",
+        "vurgu": "hladnije nego",
+        "tr": "Yarın bugünden daha soğuk olacak.",
+        "kural": "hladno → hladnije + nego."
+      },
+      "mokar|eril": {
+        "sr": "Moj kaput je mokar.",
+        "cins": "eril",
+        "vurgu": "mokar",
+        "tr": "Paltom ıslak.",
+        "kural": "kaput eril → mokar."
+      },
+      "mokar|disil": {
+        "sr": "Moja jakna je mokra, a noć je sveža.",
+        "cins": "disil",
+        "vurgu": "mokra",
+        "tr": "Montum ıslak, gece ise serin.",
+        "kural": "mokar → mokra (geçici -a- düşer); svež → sveža."
+      },
+      "mokar|kiyas": {
+        "sr": "Vreme je svežije nego juče.",
+        "cins": "notr",
+        "vurgu": "svežije nego",
+        "tr": "Hava dünden daha serin.",
+        "kural": "sveže → svežije + nego."
+      },
+      "dobar|eril": {
+        "sr": "Vreme je dobro i sveže je jutro.",
+        "cins": "notr",
+        "vurgu": "dobro",
+        "tr": "Hava iyi ve serin bir sabah.",
+        "kural": "vreme ve jutro nötrdür (ž sonrası -e: sveže)."
+      },
+      "dobar|disil": {
+        "sr": "Dobra je prognoza za vikend.",
+        "cins": "disil",
+        "vurgu": "Dobra",
+        "tr": "Hafta sonu tahmini iyi.",
+        "kural": "prognoza dişil → dobra."
+      },
+      "dobar|kiyas": {
+        "sr": "Vreme je bolje nego u petak, nije gore nego juče.",
+        "cins": "notr",
+        "vurgu": "bolje nego",
+        "tr": "Hava cumadan daha iyi, dünden daha kötü değil.",
+        "kural": "dobro → bolje, loše → gore + nego."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu gece çok ılık ve güzel.",
+        "kelimeler": [
+          "Ova",
+          "noć",
+          "je",
+          "veoma",
+          "topla",
+          "i",
+          "lepa."
+        ],
+        "alternatifler": [
+          "Ova noć je vrlo topla i lepa."
+        ],
+        "kural": "noć dişil istisnadır → ova, topla, lepa."
+      },
+      {
+        "tr": "Cumartesi pazardan daha sıcak.",
+        "kelimeler": [
+          "U",
+          "subotu",
+          "je",
+          "toplije",
+          "nego",
+          "u",
+          "nedelju."
+        ],
+        "kural": "Dişil günler u + -u alır; karşılaştırma bağlacı nego."
+      }
+    ]
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "surum": 3,
+  "id": "u08-alt-03-moci-izin-yeterlik",
+  "unite": "unite-08",
+  "sahneler": [
+    {
+      "id": "moci_kopru",
+      "baslik": "1. moći + da + Fiil",
+      "altyaziBaslik": "Türkçedeki '-ebilmek': İki Fiil de Şahsa Göre Çekilir",
+      "ornekSr": "Mogu li da probam ovu suknju?",
+      "startMs": 220,
+      "endMs": 26026,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "moći + da + Çekimli Fiil Köprüsü",
+        "etiket": "mogu · možeš · može · možemo · možete",
+        "trParca": "Deneyebilir miyim?",
+        "trFiil": "moći + da + probati",
+        "slotlar": [
+          {
+            "metin": "Mogu",
+            "alt": "ja (ben)",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "li da",
+            "alt": "soru + bağlaç",
+            "rol": "warn",
+            "gosterMs": 6838
+          },
+          {
+            "metin": "probam?",
+            "alt": "1. tekil çekim!",
+            "rol": "ok",
+            "gosterMs": 13387
+          }
+        ],
+        "parantezBaslik": "Her İki Fiil de Aynı Özneyle Çekilir (Mogu … probam)",
+        "parantezBasMs": 18428,
+        "parantezBitMs": 20828
+      }
+    },
+    {
+      "id": "moci_li_tahmin",
+      "baslik": "2. Soru Parçacığı Tuzağı",
+      "altyaziBaslik": "Soruda li veya Da li Şarttır (Aktif Tahmin)",
+      "ornekSr": "Mogu li da probam ovu košulju?",
+      "startMs": 26026,
+      "endMs": 62862,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ li Olmadan Soru Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Mogu probati",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ovu košulju?",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 26276
+          },
+          {
+            "baslik": "✓ li + da + Çekimli Fiil",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Mogu ",
+                "rol": "ok"
+              },
+              {
+                "metin": "li da probam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ovu košulju?",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 29908
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bu gömleği deneyebilir miyim?'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Mogu probati ovu košulju?"
+            },
+            {
+              "id": "dogru",
+              "metin": "Mogu li da probam ovu košulju?"
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Soruda li zorunludur; Sırbistan'da da + probam çekimi çok doğaldır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! li parçacığı olmadan soru kurulmaz → Mogu li da probam ovu košulju?",
+          "kilitDurum": "Cevap: Mogu li da probam ovu košulju?",
+          "kilitMesaj": "Doğru cevap: Mogu li da probam ovu košulju? | Mogu li probati ovu košulju?",
+          "soruBasMs": 33713,
+          "geriSayimBasMs": 46294,
+          "geriSayimBitMs": 47844,
+          "cevapBasMs": 47844
+        }
+      }
+    },
+    {
+      "id": "moci_gorunus_ozet",
+      "baslik": "3. Çekim & Görünüş",
+      "altyaziBaslik": "mogu/možete/mogu · kupovati vs kupiti · plaćati vs platiti",
+      "ornekSr": "Možete li da mi pomognete?",
+      "startMs": 62862,
+      "endMs": 87014,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "moći Tam Çekimi",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "ja mogu · ti možeš · on može · mi možemo · vi možete · oni mogu",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 63062
+          },
+          {
+            "baslik": "Süreç vs Tek Sefer",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "kupovati → kupiti · plaćati → platiti",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 68739
+          }
+        ],
+        "ozetBaslik": "İzin & Yeterlik ÖZETİ",
+        "ozetGosterMs": 78277,
+        "ozetParcalar": [
+          {
+            "metin": "Mogu li da probam?",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Možete li da mi pomognete?",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Mogu li da platim?",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "moci_kopru",
+      "lang": "tr",
+      "text": "Türkçede deneyebilir miyim ya da ödeyebilir misiniz derken tek fiile ek getiririz. Sırpçada ise bunun karşılığı moći fiili, ardından da bağlacı ve şahsa göre çekilen ikinci fiildir.",
+      "startMs": 220,
+      "endMs": 12947
+    },
+    {
+      "index": 2,
+      "sahneId": "moci_kopru",
+      "lang": "tr",
+      "text": "Yani bu iki fiil özneye mutlaka uyar. Ben deneyebilirim derken Mogu da probam, sen ödeyebilirsin derken Možeš da platiš, biz görebilir miyiz derken Možemo li da vidimo? deriz.",
+      "startMs": 13187,
+      "endMs": 25666
+    },
+    {
+      "index": 3,
+      "sahneId": "moci_li_tahmin",
+      "lang": "tr",
+      "text": "Sırpçada soru sorarken Türkçedeki mi parçacığı gibi çalışan li asla unutulmaz ve fiilin hemen ardından ikinci sıraya gelir.",
+      "startMs": 26026,
+      "endMs": 33493
+    },
+    {
+      "index": 4,
+      "sahneId": "moci_li_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu gömleği deneyebilir miyim sorusu hangisidir? Birinci seçenek: Mogu probati ovu košulju? İkinci seçenek: Mogu li da probam ovu košulju? Hangisi doğru, düşün!",
+      "startMs": 33713,
+      "endMs": 46294
+    },
+    {
+      "index": 5,
+      "sahneId": "moci_li_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Mogu li da probam ovu košulju? İstersen Mogu li probati ovu košulju? de diyebilirsin ama li olmadan bu cümle soru olmaz. Sırbistan'da da yapısı günlük dilde çok yaygındır.",
+      "startMs": 47844,
+      "endMs": 62502
+    },
+    {
+      "index": 6,
+      "sahneId": "moci_gorunus_ozet",
+      "lang": "tr",
+      "text": "Üçüncü çoğulda hem ben hem onlar için mogu kullanıldığına dikkat et. Resmî olarak bana yardım edebilir misiniz derken Možete li da mi pomognete? deriz.",
+      "startMs": 62862,
+      "endMs": 73549
+    },
+    {
+      "index": 7,
+      "sahneId": "moci_gorunus_ozet",
+      "lang": "tr",
+      "text": "Bir işi tek seferde tamamlayıp bitirdiğimiz kalıplarda ise süreç yerine tamamlanmış fiil seçilir: Mogu li da kupim? ve Mogu li da platim karticom? Özetle moći, da ve çekimli fiil her zaman takım çalışır.",
+      "startMs": 73789,
+      "endMs": 86614
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "moći İzin & Klitik Dizilim Laboratuvarı",
+    "aciklama": "Özne veya soru biçimini değiştir; moći + li + da + çekimli fiil dizilimini gör.",
+    "durumlar": [
+      {
+        "id": "ben_dene",
+        "etiket": "Ben (Mogu li)",
+        "kural": "Soru parçacığı li fiilin hemen ardından 2. konuma gelir; da sonrası probam.",
+        "parcalar": [
+          {
+            "id": "f1",
+            "metin": "Mogu",
+            "alt": "ja çekimi",
+            "rol": "acc"
+          },
+          {
+            "id": "li",
+            "metin": "li",
+            "alt": "2. konum soru",
+            "rol": "warn"
+          },
+          {
+            "id": "da",
+            "metin": "da probam",
+            "alt": "da + 1. tekil",
+            "rol": "ok"
+          },
+          {
+            "id": "n",
+            "metin": "ovu suknju?",
+            "alt": "dişil nesne",
+            "rol": "notr"
+          }
+        ]
+      },
+      {
+        "id": "resmi_yardim",
+        "etiket": "Siz (Možete li)",
+        "kural": "Resmî istekte vi → možete; kısa zamir mi, da bağlacının hemen ardına yerleşir.",
+        "parcalar": [
+          {
+            "id": "f1",
+            "metin": "Možete",
+            "alt": "vi çekimi",
+            "rol": "acc"
+          },
+          {
+            "id": "li",
+            "metin": "li",
+            "alt": "2. konum soru",
+            "rol": "warn"
+          },
+          {
+            "id": "da",
+            "metin": "da mi pomognete?",
+            "alt": "da + mi + 2. çoğul",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "biz_ode",
+        "etiket": "Biz (Možemo li)",
+        "kural": "1. çoğulda hem možemo hem platimo aynı kişiye çekilir.",
+        "parcalar": [
+          {
+            "id": "f1",
+            "metin": "Možemo",
+            "alt": "mi çekimi",
+            "rol": "acc"
+          },
+          {
+            "id": "li",
+            "metin": "li",
+            "alt": "2. konum soru",
+            "rol": "warn"
+          },
+          {
+            "id": "da",
+            "metin": "da platimo",
+            "alt": "da + 1. çoğul",
+            "rol": "ok"
+          },
+          {
+            "id": "n",
+            "metin": "karticom?",
+            "alt": "Instrumental",
+            "rol": "notr"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Fiş alabilir miyim?",
+        "kelimeler": [
+          "Mogu",
+          "li",
+          "da",
+          "dobijem",
+          "račun?"
+        ],
+        "alternatifler": [
+          "Mogu li dobiti račun?"
+        ],
+        "kural": "Mogu li da + dobijem (1. tekil) + račun."
+      },
+      {
+        "tr": "Burada kartla ödeyebilir miyiz?",
+        "kelimeler": [
+          "Možemo",
+          "li",
+          "ovde",
+          "da",
+          "platimo",
+          "karticom?"
+        ],
+        "alternatifler": [
+          "Možemo li ovde platiti karticom?",
+          "Da li možemo ovde da platimo karticom?"
+        ],
+        "kural": "1. çoğul možemo + da platimo + karticom."
+      }
+    ]
+  }
+}

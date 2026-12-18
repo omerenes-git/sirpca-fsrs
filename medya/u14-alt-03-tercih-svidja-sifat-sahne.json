@@ -1,0 +1,396 @@
+{
+  "surum": 3,
+  "id": "u14-alt-03-tercih-svidja-sifat",
+  "unite": "unite-14",
+  "sahneler": [
+    {
+      "id": "tercih_kopru",
+      "baslik": "1. Tercih & Sıfat Cinsiyeti",
+      "altyaziBaslik": "više volim X nego Y · Film je zanimljiv / Šetnja je zanimljiva / Druženje je dosadno",
+      "ornekSr": "Više volim košarku nego fudbal. · Šetnja je zanimljiva.",
+      "startMs": 220,
+      "endMs": 28921,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Tercih (više volim … nego) & Yorum Sıfatı Uyumu",
+        "etiket": "Dişil Nesne -u · Eylem Kıyasda da + Prezent",
+        "trParca": "X'i Y'den çok severim →",
+        "trFiil": "više volim X nego Y",
+        "slotlar": [
+          {
+            "metin": "košarku nego fudbal",
+            "alt": "dişil -u · eril Ø",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "da čitam nego da gledam",
+            "alt": "da + prezent",
+            "rol": "warn",
+            "gosterMs": 7735
+          },
+          {
+            "metin": "zanimljiv / a / o",
+            "alt": "3 cinsiyet uyumu",
+            "rol": "ok",
+            "gosterMs": 15113
+          }
+        ],
+        "parantezBaslik": "Sviđa mi se (Tekil Özne) vs Sviđaju mi se (Çoğul Özne)",
+        "parantezBasMs": 20645,
+        "parantezBitMs": 23045
+      }
+    },
+    {
+      "id": "svidja_tahmin",
+      "baslik": "2. Beğeni Çoğul Tuzağı",
+      "altyaziBaslik": "Sviđaju mi se filmovi (filmove Değil — Aktif Tahmin)",
+      "ornekSr": "Sviđaju mi se ovi filmovi.",
+      "startMs": 28921,
+      "endMs": 61949,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Beğenilen Şey Nesne (-e) Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Sviđa",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " mi se ovi ",
+                "rol": "notr"
+              },
+              {
+                "metin": "filmove",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 29171
+          },
+          {
+            "baslik": "✓ Çoğul Özne (filmovi) → sviđaju mi se",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Sviđaju",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " mi se ovi ",
+                "rol": "notr"
+              },
+              {
+                "metin": "filmovi",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 32966
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bu filmler hoşuma gidiyor'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sviđa mi se ovi filmove."
+            },
+            {
+              "id": "dogru",
+              "metin": "Sviđaju mi se ovi filmovi."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Beğenilen şey öznedir (Nominativ): filmovi çoğul → sviđaju mi se.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! filmovi çoğul öznedir; fiil sviđaju ve isim yalın filmovi olur.",
+          "kilitDurum": "Cevap: Sviđaju mi se ovi filmovi.",
+          "kilitMesaj": "Doğru cevap: Sviđaju mi se ovi filmovi.",
+          "soruBasMs": 36921,
+          "geriSayimBasMs": 49604,
+          "geriSayimBitMs": 51154,
+          "cevapBasMs": 51154
+        }
+      }
+    },
+    {
+      "id": "tercih_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "jer / zato što + Klitik · Film je dosadan, ali je knjiga zanimljiva",
+      "ornekSr": "Ova serija je veoma zanimljiva jer je priča lepa.",
+      "startMs": 61949,
+      "endMs": 84270,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Cansız Eril Akuzativ Dikkat",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "✓ Više volim tenis. (✗ tenisa)",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 62149
+          },
+          {
+            "baslik": "Bağlaç + Cinsiyet Uyumu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Film je dosadan, ali je knjiga zanimljiva.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 68157
+          }
+        ],
+        "ozetBaslik": "TERCİH, BEĞENİ & SIFAT ÖZETİ",
+        "ozetGosterMs": 77115,
+        "ozetParcalar": [
+          {
+            "metin": "više volim X nego Y",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sviđa / sviđaju mi se",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "zanimljiv / a / o",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "tercih_kopru",
+      "lang": "tr",
+      "text": "Türkçede tenisi futboldan daha çok severim derken dan ekini kullanırız. Sırpçada iki nesne ya da iki eylem arasındaki tercih Više volim ve nego çerçevesiyle kurulur: Više volim košarku nego fudbal.",
+      "startMs": 220,
+      "endMs": 14673
+    },
+    {
+      "index": 2,
+      "sahneId": "tercih_kopru",
+      "lang": "tr",
+      "text": "Yorum sıfatları da anlattığı ismin cinsiyetine uyar: eril Film je zanimljiv, dişil Šetnja je zanimljiva, nötr Druženje je dosadno. Beğeni bildiren sviđati se fiili ise beğenilen şeye göre tekil ya da çoğul çekilir.",
+      "startMs": 14913,
+      "endMs": 28561
+    },
+    {
+      "index": 3,
+      "sahneId": "svidja_tahmin",
+      "lang": "tr",
+      "text": "Daha önce gördüğümüz ağrı ve ihtiyaç yapılarında olduğu gibi sviđati se kalıbında da beğenilen şey nesne değil, cümlenin öznesidir.",
+      "startMs": 28921,
+      "endMs": 36701
+    },
+    {
+      "index": 4,
+      "sahneId": "svidja_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu filmler hoşuma gidiyor cümlesi hangisidir? Birinci seçenek: Sviđa mi se ovi filmove. İkinci seçenek: Sviđaju mi se ovi filmovi. Hangisi doğru, düşün!",
+      "startMs": 36921,
+      "endMs": 49604
+    },
+    {
+      "index": 5,
+      "sahneId": "svidja_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Sviđaju mi se ovi filmovi. Çünkü filmler cümlenin çoğul öznesidir: hem fiil sviđaju olur hem de filmovi yalın çoğulda kalır.",
+      "startMs": 51154,
+      "endMs": 61589
+    },
+    {
+      "index": 6,
+      "sahneId": "tercih_ozet",
+      "lang": "tr",
+      "text": "Tercihin nedenini açıklarken jer veya zato što bağlacını ekleriz: yürüyüşü severim çünkü doğayı severim Volim šetnju jer volim prirodu. Sıfatları da daima isme uydururuz.",
+      "startMs": 61949,
+      "endMs": 73238
+    },
+    {
+      "index": 7,
+      "sahneId": "tercih_ozet",
+      "lang": "tr",
+      "text": "Özetle tercihte više volim tenis nego fudbal, eylem kıyaslamasında da čitam nego da gledam, beğenide ise sviđa mi se ve sviđaju mi se kullanıyoruz.",
+      "startMs": 73478,
+      "endMs": 83870
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Tercih, Beğeni & Sıfat Uyumu Laboratuvarı",
+    "aciklama": "Konuyu ve bakış açısını seç; tercih kıyasını, sviđa/sviđaju farkını ve cinsiyet ekini gör.",
+    "gruplar": [
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "film",
+            "etiket": "Film / Filmler (eril)"
+          },
+          {
+            "id": "serija",
+            "etiket": "Dizi / Yürüyüş (dişil)"
+          },
+          {
+            "id": "druzenje",
+            "etiket": "Sosyalleşme (nötr)"
+          }
+        ]
+      },
+      {
+        "etiket": "İfade",
+        "secenekler": [
+          {
+            "id": "sifat",
+            "etiket": "Yorum Sıfatı"
+          },
+          {
+            "id": "tercih",
+            "etiket": "Tercih (više volim nego)"
+          },
+          {
+            "id": "begeni",
+            "etiket": "Beğeni (sviđa / sviđaju)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "film|sifat": {
+        "sr": "Ovaj film je veoma zanimljiv, nije dosadan.",
+        "cins": "eril",
+        "vurgu": "zanimljiv",
+        "tr": "Bu film çok ilginç, sıkıcı değil.",
+        "kural": "film eril → zanimljiv, dosadan."
+      },
+      "film|tercih": {
+        "sr": "Više volim knjige nego filmove.",
+        "cins": "eril",
+        "vurgu": "filmove",
+        "tr": "Kitapları filmlerden daha çok severim.",
+        "kural": "Çoğul nesne: knjige (dişil), filmove (eril -e)."
+      },
+      "film|begeni": {
+        "sr": "Sviđaju mi se ovi filmovi.",
+        "cins": "eril",
+        "vurgu": "Sviđaju",
+        "tr": "Bu filmler hoşuma gidiyor.",
+        "kural": "filmovi çoğul özne → sviđaju mi se."
+      },
+      "serija|sifat": {
+        "sr": "Ova serija je veoma zanimljiva jer je priča lepa.",
+        "cins": "disil",
+        "vurgu": "zanimljiva",
+        "tr": "Bu dizi çok ilginç çünkü konusu güzel.",
+        "kural": "serija dişil → zanimljiva; priča dişil → lepa."
+      },
+      "serija|tercih": {
+        "sr": "Više volim šetnju nego televiziju, jer volim prirodu.",
+        "cins": "disil",
+        "vurgu": "šetnju",
+        "tr": "Yürüyüşü televizyondan daha çok severim çünkü doğayı severim.",
+        "kural": "Dişil nesneler -u alır: šetnju, prirodu."
+      },
+      "serija|begeni": {
+        "sr": "Sviđa mi se ova šetnja u prirodi.",
+        "cins": "disil",
+        "vurgu": "Sviđa mi se",
+        "tr": "Doğadaki bu yürüyüş hoşuma gidiyor.",
+        "kural": "šetnja tekil özne → sviđa mi se."
+      },
+      "druzenje|sifat": {
+        "sr": "Druženje sa ekipom nije dosadno, veoma je zanimljivo.",
+        "cins": "notr",
+        "vurgu": "dosadno",
+        "tr": "Ekiple vakit geçirmek sıkıcı değil, çok ilginç.",
+        "kural": "druženje nötr → dosadno, zanimljivo."
+      },
+      "druzenje|tercih": {
+        "sr": "Više volim da čitam nego da gledam televiziju.",
+        "cins": "notr",
+        "vurgu": "da čitam nego",
+        "tr": "Okumayı televizyon izlemekten daha çok seviyorum.",
+        "kural": "İki eylem kıyasında da + prezent nego da + prezent."
+      },
+      "druzenje|begeni": {
+        "sr": "Sviđa mi se druženje sa prijateljima.",
+        "cins": "notr",
+        "vurgu": "Sviđa",
+        "tr": "Arkadaşlarla vakit geçirmek hoşuma gidiyor.",
+        "kural": "druženje tekil nötr özne → sviđa mi se."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Film sıkıcı ama kitap ilginç.",
+        "kelimeler": [
+          "Film",
+          "je",
+          "dosadan,",
+          "ali",
+          "je",
+          "knjiga",
+          "zanimljiva."
+        ],
+        "alternatifler": [
+          "Film je dosadan, ali knjiga je zanimljiva."
+        ],
+        "kural": "film eril (dosadan), knjiga dişil (zanimljiva)."
+      },
+      {
+        "tr": "Yürüyüşü severim çünkü doğayı severim.",
+        "kelimeler": [
+          "Volim",
+          "šetnju",
+          "jer",
+          "volim",
+          "prirodu."
+        ],
+        "alternatifler": [
+          "Volim šetnju zato što volim prirodu."
+        ],
+        "kural": "Dişil nesneler -u alır: šetnju, prirodu."
+      }
+    ]
+  }
+}

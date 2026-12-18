@@ -1,0 +1,408 @@
+{
+  "surum": 3,
+  "id": "u11-alt-01-hava-olaylari-sicaklik",
+  "unite": "unite-11",
+  "sahneler": [
+    {
+      "id": "hava_olay_donusum",
+      "baslik": "1. Hava & Derece",
+      "altyaziBaslik": "Pada kiša / Duva vetar / Sija sunce · Vreme je (Nötr) · stepen/a/i",
+      "ornekSr": "Pada kiša i sada je deset stepeni.",
+      "startMs": 220,
+      "endMs": 28075,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Pada kiša / Duva vetar / Sija sunce · Vreme je (Nötr) · stepen/a/i",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Doğa Olayları (Özne + Çekimli Fiil)",
+            "aciklama": "Sırpçada 'je padati' kalıbı yoktur; fiil doğrudan çekilir.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Pada kiša / sneg.",
+                "alt": "Yağmur / kar yağıyor",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Duva vetar.",
+                "alt": "Rüzgâr esiyor",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "Sija sunce.",
+                "alt": "Güneş parlıyor",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 14755,
+            "etiket": "Nötr Vreme & Derece Uyumu (1 / 2–4 / 5+)",
+            "aciklama": "vreme nötrdür (dobro, lepo, oblačno); 1 stepen, 2–4 stepena, 5+ stepeni.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Vreme je oblačno.",
+                "alt": "nötr sıfat (-o)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "dva stepena",
+                "alt": "2–4 → -a",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "dvadeset stepeni",
+                "alt": "5+ → -i!",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vreme_tahmin",
+      "baslik": "2. Nötr Sıfat & Fiil Tuzağı",
+      "altyaziBaslik": "vreme Nötr İsimdir: Vreme je dobro (dobar değil — Aktif Tahmin)",
+      "ornekSr": "Vreme je dobro za šetnju.",
+      "startMs": 28075,
+      "endMs": 65019,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ vreme Eril Değildir (dobar Olmaz)",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Vreme je ",
+                "rol": "bad"
+              },
+              {
+                "metin": "dobar",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ Kiša je padati",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28325
+          },
+          {
+            "baslik": "✓ Nötr Sıfat (dobro / lepo / hladno)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Vreme je ",
+                "rol": "ok"
+              },
+              {
+                "metin": "dobro",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " za šetnju.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 33484
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Hava yürüyüş için iyi'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Vreme je dobar za šetnju."
+            },
+            {
+              "id": "dogru",
+              "metin": "Vreme je dobro za šetnju."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! vreme nötr isimdir → Vreme je dobro za šetnju.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! vreme eril değildir, nötrdür → Vreme je dobro za šetnju.",
+          "kilitDurum": "Cevap: Vreme je dobro za šetnju.",
+          "kilitMesaj": "Doğru cevap: Vreme je dobro za šetnju.",
+          "soruBasMs": 38697,
+          "geriSayimBasMs": 51007,
+          "geriSayimBitMs": 52557,
+          "cevapBasMs": 52557
+        }
+      }
+    },
+    {
+      "id": "hava_his_ozet",
+      "baslik": "3. Üşüme & Özet",
+      "altyaziBaslik": "Hladno mi je (Üşüyorum) · Vruće mi je · Koliko ima stepeni?",
+      "ornekSr": "Hladno mi je, danas su samo dva stepena.",
+      "startMs": 65019,
+      "endMs": 88270,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Kişisel His (Dativ mi + je)",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "Hladno mi je. (Üşüyorum)",
+                "rol": "warn"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Vruće mi je. (Sıcakladım)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 65219
+          },
+          {
+            "baslik": "Sıcaklık Sorusu",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Koliko ima stepeni? · minus pet stepeni",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 71663
+          }
+        ],
+        "ozetBaslik": "HAVA OLAYLARI & SICAKLIK ÖZETİ",
+        "ozetGosterMs": 81024,
+        "ozetParcalar": [
+          {
+            "metin": "Pada kiša / Duva vetar",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Vreme je dobro (nötr)",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Hladno mi je · 5+ stepeni",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "hava_olay_donusum",
+      "lang": "tr",
+      "text": "Türkçede yağmur yağıyor veya rüzgâr esiyor derken doğa olayı özne konumundadır. Sırpçada da aynı mantıkla fiil doğrudan doğa olayına bağlanır: Pada kiša, Pada sneg, Duva vetar. ve Sija sunce.",
+      "startMs": 220,
+      "endMs": 14515
+    },
+    {
+      "index": 2,
+      "sahneId": "hava_olay_donusum",
+      "lang": "tr",
+      "text": "Hava güzel derken vreme nötr olduğu için sıfatlar hep o ile biter: Vreme je lepo. ve Danas je sunčano. Derecede ise sayı kuralı işler: jedan stepen, dva stepena, dvadeset stepeni.",
+      "startMs": 14755,
+      "endMs": 27715
+    },
+    {
+      "index": 3,
+      "sahneId": "vreme_tahmin",
+      "lang": "tr",
+      "text": "Bazı öğrenciler vreme kelimesini ünsüzle bittiği gibi eril sanıp sıfatı erkek biçimde bırakır. Oysa sonu e ile biten vreme nötr cinsiyettedir.",
+      "startMs": 28075,
+      "endMs": 38477
+    },
+    {
+      "index": 4,
+      "sahneId": "vreme_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hava yürüyüş için iyi cümlesi hangisidir? Birinci seçenek: Vreme je dobar za šetnju. İkinci seçenek: Vreme je dobro za šetnju. Hangisi doğru, düşün!",
+      "startMs": 38697,
+      "endMs": 51007
+    },
+    {
+      "index": 5,
+      "sahneId": "vreme_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Vreme je dobro za šetnju. Çünkü vreme nötr isimdir ve sıfatı da nötr o alır. Aynı şekilde Pada kiša. cümlesinde de yardımcı fiil konmaz.",
+      "startMs": 52557,
+      "endMs": 64659
+    },
+    {
+      "index": 6,
+      "sahneId": "hava_his_ozet",
+      "lang": "tr",
+      "text": "Türkçede üşüyorum veya sıcakladım dediğimizde özne biziz; Sırpçada ise bana soğuk ve bana sıcak denir: Hladno mi je. ve Vruće mi je. Kısa zamir ve yardımcı fiil her zamanki gibi ortada birleşir.",
+      "startMs": 65019,
+      "endMs": 77099
+    },
+    {
+      "index": 7,
+      "sahneId": "hava_his_ozet",
+      "lang": "tr",
+      "text": "Özetle doğa olayında Pada kiša, nötr yapıda Vreme je hladno, üşüyünce Hladno mi je, derecede ise dva stepena ve dvadeset stepeni kullanırız.",
+      "startMs": 77339,
+      "endMs": 87870
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hava & Derece Laboratuvarı",
+    "aciklama": "Durumu ve sayıyı seç; vreme nötr uyumunu, Dativ his kalıbını ve stepen ekini gör.",
+    "gruplar": [
+      {
+        "etiket": "Anlatım Türü",
+        "secenekler": [
+          {
+            "id": "olay",
+            "etiket": "Doğa Olayı"
+          },
+          {
+            "id": "his",
+            "etiket": "Hava & Üşüme"
+          },
+          {
+            "id": "derece",
+            "etiket": "Sıcaklık (stepen)"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "a",
+            "etiket": "1 / Güneş"
+          },
+          {
+            "id": "b",
+            "etiket": "2–4 / Yağmur & Rüzgâr"
+          },
+          {
+            "id": "c",
+            "etiket": "5+ / Kar & Soğuk"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "olay|a": {
+        "sr": "Sija sunce i nebo je plavo.",
+        "cins": "notr",
+        "vurgu": "Sija sunce",
+        "tr": "Güneş parlıyor ve gökyüzü mavi.",
+        "kural": "sunce nötr isim; fiil doğrudan çekilir."
+      },
+      "olay|b": {
+        "sr": "Pada kiša i duva jak vetar.",
+        "cins": "eril",
+        "vurgu": "Pada kiša",
+        "tr": "Yağmur yağıyor ve sert rüzgâr esiyor.",
+        "kural": "jak vetar (sıfat isimden önce)."
+      },
+      "olay|c": {
+        "sr": "Pada sneg i veoma je hladno.",
+        "cins": "notr",
+        "vurgu": "veoma je hladno",
+        "tr": "Kar yağıyor ve hava çok soğuk.",
+        "kural": "klitik je 2. konumdadır."
+      },
+      "his|a": {
+        "sr": "Vreme je sunčano i toplo.",
+        "cins": "notr",
+        "vurgu": "sunčano",
+        "tr": "Hava güneşli ve sıcak.",
+        "kural": "vreme nötr → sunčano, toplo."
+      },
+      "his|b": {
+        "sr": "Vruće mi je danas!",
+        "cins": "notr",
+        "vurgu": "Vruće mi je",
+        "tr": "Bugün sıcakladım!",
+        "kural": "Kısa zamir mi + je 2. konumda."
+      },
+      "his|c": {
+        "sr": "Hladno mi je, daj mi jaknu.",
+        "cins": "notr",
+        "vurgu": "Hladno mi je",
+        "tr": "Üşüyorum, bana montumu ver.",
+        "kural": "Hladno mi je = bana soğuk (üşüyorum)."
+      },
+      "derece|a": {
+        "sr": "Sada je jedan stepen.",
+        "cins": "eril",
+        "vurgu": "jedan stepen",
+        "tr": "Şu an bir derece.",
+        "kural": "1 sayısında yalın tekil: stepen."
+      },
+      "derece|b": {
+        "sr": "Danas su samo dva stepena.",
+        "cins": "eril",
+        "vurgu": "dva stepena",
+        "tr": "Bugün sadece iki derece.",
+        "kural": "2–4 arası sayı → Genitiv tekil stepena."
+      },
+      "derece|c": {
+        "sr": "U januaru je minus pet stepeni.",
+        "cins": "eril",
+        "vurgu": "pet stepeni",
+        "tr": "Ocakta eksi beş derece.",
+        "kural": "5+ sayılarda Genitiv çoğul stepeni."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kar yağıyor ve çok soğuk.",
+        "kelimeler": [
+          "Pada",
+          "sneg",
+          "i",
+          "veoma",
+          "je",
+          "hladno."
+        ],
+        "alternatifler": [
+          "Sneg pada i veoma je hladno."
+        ],
+        "kural": "pada sneg + klitik je 2. sırada."
+      },
+      {
+        "tr": "Bugün sadece iki derece.",
+        "kelimeler": [
+          "Danas",
+          "su",
+          "samo",
+          "dva",
+          "stepena."
+        ],
+        "kural": "2–4 sonrası stepena; dva stepena su alır."
+      }
+    ]
+  }
+}

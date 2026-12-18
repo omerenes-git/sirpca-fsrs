@@ -1,0 +1,613 @@
+{
+  "surum": 3,
+  "id": "u08-alisveris-fiyat",
+  "unite": "unite-08",
+  "sahneler": [
+    {
+      "id": "fiyat_ve_isaret_donusum",
+      "baslik": "1. Fiyat & İşaret Uyumu",
+      "altyaziBaslik": "košta / koštaju · ovaj/ova/ovo → ovu crvenu majicu",
+      "ornekSr": "Koliko košta ova crvena majica? Kupujem ovu crvenu majicu.",
+      "startMs": 220,
+      "endMs": 31571,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "košta / koštaju · ovaj/ova/ovo → ovu crvenu majicu",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Yalın Özne & Fiyat (košta / koštaju)",
+            "aciklama": "pantalone ve cipele daima çoğuldur; fiyat fiili koštaju ve sayı sonrası para birimi dinara olur.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Ova crvena majica",
+                "alt": "Dişil yalın özne → košta",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Ove crne cipele",
+                "alt": "Çoğul özne → koštaju",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "hiljadu dinara",
+                "alt": "1.000 dinar kalıbı",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 15993,
+            "etiket": "Doğrudan Nesne (Dişil -a → -u, Eril/Nötr Ø)",
+            "aciklama": "Türkçedeki belirtme hâli '-i/-yı' için dişilde hem işaret hem sıfat hem isim -u alır.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "ovu crvenu majicu",
+                "alt": "Dişil: hepsi -u!",
+                "rol": "ok"
+              },
+              {
+                "id": "p2",
+                "metin": "ovaj beli džemper",
+                "alt": "Cansız eril değişmez",
+                "rol": "acc"
+              },
+              {
+                "id": "p3",
+                "metin": "ovo plavo mleko",
+                "alt": "Nötr değişmez",
+                "rol": "notr"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "moci_sandvic",
+      "baslik": "2. İzin & Yeterlik",
+      "altyaziBaslik": "moći (mogu, možeš…) + da + çekimli fiil",
+      "ornekSr": "Mogu li da probam ovu jaknu?",
+      "startMs": 31571,
+      "endMs": 59660,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "İzin & Yeterlik Kalıbı: moći + da + Çekimli Fiil",
+        "etiket": "Her İki Fiil de Özneyle Çekilir",
+        "parcalar": [
+          {
+            "metin": "Mogu / Možete",
+            "alt": "moći çekimi",
+            "rol": "acc",
+            "gosterMs": 31771
+          },
+          {
+            "metin": "li da",
+            "alt": "soru + bağlaç",
+            "rol": "warn",
+            "gosterMs": 44406
+          },
+          {
+            "metin": "probam / platite",
+            "alt": "aynı şahıs çekimi",
+            "rol": "ok",
+            "gosterMs": 49618
+          }
+        ],
+        "sonuc": {
+          "metin": "Mogu li da probam ovu jaknu?",
+          "alt": "Bu ceketi deneyebilir miyim?",
+          "gosterMs": 52597
+        },
+        "ornekler": [
+          {
+            "on": "kasada → ",
+            "vurgulu": "Mogu li da dobijem račun?",
+            "gosterMs": 54831
+          },
+          {
+            "on": "yardım → ",
+            "vurgulu": "Možete li da mi pomognete?",
+            "gosterMs": 56619
+          }
+        ],
+        "istisna": {
+          "kural": "Görünüş Farkı: ",
+          "aciklama": "Süreç kupovati / plaćati vs tek sefer ",
+          "ornekler": "kupiti · platiti",
+          "gosterMs": 57065
+        }
+      }
+    },
+    {
+      "id": "odeme_tahmin",
+      "baslik": "3. Ödeme Aracı Tuzağı",
+      "altyaziBaslik": "Instrumental Araç Hâli: sa Konmaz (Aktif Tahmin)",
+      "ornekSr": "Plaćam karticom.",
+      "startMs": 59660,
+      "endMs": 99789,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ sa + Yalın İsim KONMAZ",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Plaćam ",
+                "rol": "bad"
+              },
+              {
+                "metin": "sa kartica",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 59910
+          },
+          {
+            "baslik": "✓ Edatsız Instrumental (-om)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Plaćam ",
+                "rol": "ok"
+              },
+              {
+                "metin": "karticom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " / ",
+                "rol": "notr"
+              },
+              {
+                "metin": "gotovinom",
+                "rol": "warn"
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 67404
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Kartla ödüyorum' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Plaćam sa kartica."
+            },
+            {
+              "id": "dogru",
+              "metin": "Plaćam karticom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Ödeme aracı Instrumental -om ekiyle kurulur, önüne sa konmaz: Plaćam karticom.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Ödeme aracında sa kullanılmaz → Plaćam karticom.",
+          "kilitDurum": "Cevap: Plaćam karticom.",
+          "kilitMesaj": "Doğru cevap: Plaćam karticom. / Plaćam gotovinom.",
+          "soruBasMs": 74773,
+          "geriSayimBasMs": 86351,
+          "geriSayimBitMs": 87901,
+          "cevapBasMs": 87901
+        }
+      }
+    },
+    {
+      "id": "cogul_nesne_kopru",
+      "baslik": "4. Çoğul Nesne & Sayı",
+      "altyaziBaslik": "Dişil -e (majice) vs Cansız Eril -e (sendviče) vs 2–4 (-a)",
+      "ornekSr": "Kupujem sveže sendviče i dve jabuke.",
+      "startMs": 99789,
+      "endMs": 125654,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Çoğul Nesne Köprüsü (Sayı Yok vs 2–4 Sayısı)",
+        "etiket": "sendviči (Yalın) → sendviče (Nesne)",
+        "trParca": "Sayı yok →",
+        "trFiil": "sendviče vs dva sendviča",
+        "slotlar": [
+          {
+            "metin": "Kupujem majice.",
+            "alt": "Dişil çoğul: -e",
+            "rol": "acc",
+            "gosterMs": 99989
+          },
+          {
+            "metin": "Kupujem sendviče.",
+            "alt": "Eril nesne çoğulu: -e",
+            "rol": "ok",
+            "gosterMs": 105288
+          },
+          {
+            "metin": "Kupujem dva sendviča.",
+            "alt": "2–4 sayısı → -a",
+            "rol": "warn",
+            "gosterMs": 110804
+          }
+        ],
+        "parantezBaslik": "Sayı Varsa Sayı Kuralı (dva sendviča), Yoksa -e (sendviče)",
+        "parantezBasMs": 116773,
+        "parantezBitMs": 119173
+      }
+    },
+    {
+      "id": "u08_ozet",
+      "baslik": "5. Ünite 8 Özeti",
+      "altyaziBaslik": "beo/bela · u plavoj boji · Ünite 8 Altın Özet",
+      "ornekSr": "Imate li ovo u plavoj boji? Uzimam je, plaćam karticom.",
+      "startMs": 125654,
+      "endMs": 152221,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Mağazada İki Kritik Kalıp",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "beo sir · bela košulja",
+                "rol": "acc"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u plavoj boji",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 125854
+          },
+          {
+            "baslik": "Kasada 3 Altın İfade",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "Uzimam je. · Mogu li da platim karticom? · Mogu li da dobijem račun?",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 133692
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 8 ALTIN ÖZET",
+        "ozetGosterMs": 144468,
+        "ozetParcalar": [
+          {
+            "metin": "košta / koštaju",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ovu crvenu majicu",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Plaćam karticom.",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "fiyat_ve_isaret_donusum",
+      "lang": "tr",
+      "text": "Alışverişte fiyat sorarken tekil üründe Koliko košta?, ayakkabı ve pantolon gibi çoğul giysilerde ise Koliko koštaju? deriz. Türkçedeki bu, şu, o ayrımı Sırpçada yakınlık ve cinsiyete göre ovaj, ova, ovo olarak kurulur.",
+      "startMs": 220,
+      "endMs": 15753
+    },
+    {
+      "index": 2,
+      "sahneId": "fiyat_ve_isaret_donusum",
+      "lang": "tr",
+      "text": "Türkçede sıfatlar isimle ek paylaşmaz ama Sırpçada nesne yaparken dişil işaret sıfatı, renk ve isim birlikte u sesine döner. Örneğin özne Ova crvena majica iken, onu alıyorum derken Kupujem ovu crvenu majicu. deriz.",
+      "startMs": 15993,
+      "endMs": 31211
+    },
+    {
+      "index": 3,
+      "sahneId": "moci_sandvic",
+      "lang": "tr",
+      "text": "Mağazada deneyebilir miyim veya ödeyebilir miyim demek için Türkçedeki ebilmek karşılığı olan moći fiili kullanılır. Bu fiil şahsa göre mogu, možeš, može, možemo, možete diye çekilir.",
+      "startMs": 31571,
+      "endMs": 44166
+    },
+    {
+      "index": 4,
+      "sahneId": "moci_sandvic",
+      "lang": "tr",
+      "text": "Önemli fark şudur: Belgrad Sırpçasında arkadan gelen fiil mastar kalmaz, da bağlacından sonra o da çekimlenir. Bu ceket için Mogu li da probam ovu jaknu? veya kartla ödemek için Mogu li da platim karticom? deriz.",
+      "startMs": 44406,
+      "endMs": 59300
+    },
+    {
+      "index": 5,
+      "sahneId": "odeme_tahmin",
+      "lang": "tr",
+      "text": "Kasada ödeme şeklini söylerken Türkçedeki kartla ve nakitle ifadeleri Sırpçada edatsız araç hâliyle kurulur. Türk öğrenciler sıkça araçtan önce sa koyma hatası yapar ama ödeme yönteminde sa kesinlikle kullanılmaz.",
+      "startMs": 59660,
+      "endMs": 74553
+    },
+    {
+      "index": 6,
+      "sahneId": "odeme_tahmin",
+      "lang": "tr",
+      "text": "Şimdi tahmin et. Kartla ödüyorum cümlesi hangisidir? Birinci seçenek: Plaćam sa kartica. İkinci seçenek: Plaćam karticom. Hangisi doğru, düşün!",
+      "startMs": 74773,
+      "endMs": 86351
+    },
+    {
+      "index": 7,
+      "sahneId": "odeme_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Plaćam karticom. İsim sonuna gelen om eki Türkçedeki ile anlamını zaten verir. Aynı şekilde nakit ödüyorum derken Plaćam gotovinom. denir.",
+      "startMs": 87901,
+      "endMs": 99429
+    },
+    {
+      "index": 8,
+      "sahneId": "cogul_nesne_kopru",
+      "lang": "tr",
+      "text": "Birden fazla ürünü satın alırken çoğul nesne ekine dikkat etmeliyiz. Dişil isimlerde yalın çoğul da nesne çoğulu da aynıdır: majice, cipele, jabuke.",
+      "startMs": 99789,
+      "endMs": 110364
+    },
+    {
+      "index": 9,
+      "sahneId": "cogul_nesne_kopru",
+      "lang": "tr",
+      "text": "Cansız eril isimlerde ise yalın çoğul sendviči iken, doğrudan nesneye dönünce e alır ve Kupujem sendviče. olur. Ancak önünde iki gibi bir sayı varsa sayı kuralı ağır basar ve Kupujem dva sendviča. denir.",
+      "startMs": 110604,
+      "endMs": 125294
+    },
+    {
+      "index": 10,
+      "sahneId": "u08_ozet",
+      "lang": "tr",
+      "text": "İki küçük ama kritik mağaza ayrıntısını daha ekleyelim. Beyaz sıfatı erkek biçimde beo iken dişilde bela košulja olur. Renk sorarken içinde anlamındaki edatla u plavoj boji kalıbını kullanırız.",
+      "startMs": 125654,
+      "endMs": 140269
+    },
+    {
+      "index": 11,
+      "sahneId": "u08_ozet",
+      "lang": "tr",
+      "text": "Özetle tekilde Koliko košta?, çoğulda Koliko koštaju?, beş bin dinarda pet hiljada dinara, dişil nesnede ovu crvenu majicu ve ödemede karticom diyoruz.",
+      "startMs": 140509,
+      "endMs": 151821
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Mağaza & Kasa Laboratuvarı",
+    "aciklama": "Eylemi ve ürünü seç; işaret sıfatı, renk uyumu ve ödeme aracının nasıl değiştiğini canlı incele.",
+    "gruplar": [
+      {
+        "etiket": "Durum / Eylem",
+        "secenekler": [
+          {
+            "id": "fiyat",
+            "etiket": "Fiyat sor (Koliko…)"
+          },
+          {
+            "id": "al",
+            "etiket": "Satın al (Kupujem…)"
+          },
+          {
+            "id": "dene",
+            "etiket": "İzin iste (Mogu li…)"
+          },
+          {
+            "id": "ode",
+            "etiket": "Ödeme (Plaćam…)"
+          }
+        ]
+      },
+      {
+        "etiket": "Ürün / Ödeme",
+        "secenekler": [
+          {
+            "id": "majica",
+            "etiket": "crvena majica (dişil)"
+          },
+          {
+            "id": "dzemper",
+            "etiket": "beli džemper (eril)"
+          },
+          {
+            "id": "cipele",
+            "etiket": "crne cipele (çoğul)"
+          },
+          {
+            "id": "kartica",
+            "etiket": "kartica / gotovina"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "fiyat|majica": {
+        "sr": "Koliko košta ova crvena majica?",
+        "cins": "disil",
+        "vurgu": "košta ova",
+        "tr": "Bu kırmızı tişört kaç para?",
+        "kural": "Tekil dişil özne → košta ova crvena majica."
+      },
+      "fiyat|dzemper": {
+        "sr": "Koliko košta ovaj beli džemper?",
+        "cins": "eril",
+        "vurgu": "beo / beli",
+        "tr": "Bu beyaz kazak kaç para?",
+        "kural": "Eril özne → košta ovaj beli džemper."
+      },
+      "fiyat|cipele": {
+        "sr": "Koliko koštaju ove crne cipele?",
+        "cins": "disil",
+        "vurgu": "koštaju ove",
+        "tr": "Bu siyah ayakkabılar kaç para?",
+        "kural": "Çoğul özne (cipele / pantalone) → koštaju ove."
+      },
+      "fiyat|kartica": {
+        "sr": "Jakna košta pet hiljada dinara.",
+        "cins": "disil",
+        "vurgu": "dinara",
+        "tr": "Ceket beş bin dinar tutuyor.",
+        "kural": "5+ sayı sonrası para birimi Genitiv çoğul olur: dinara."
+      },
+      "al|majica": {
+        "sr": "Kupujem ovu crvenu majicu.",
+        "cins": "disil",
+        "vurgu": "ovu crvenu majicu",
+        "tr": "Bu kırmızı tişörtü alıyorum.",
+        "kural": "Dişil doğrudan nesnede işaret, sıfat ve isim birlikte -u alır."
+      },
+      "al|dzemper": {
+        "sr": "Kupujem ovaj beli džemper.",
+        "cins": "eril",
+        "vurgu": "ovaj beli džemper",
+        "tr": "Bu beyaz kazağı alıyorum.",
+        "kural": "Cansız eril tekil nesne değişmez."
+      },
+      "al|cipele": {
+        "sr": "Kupujem ove crne cipele.",
+        "cins": "disil",
+        "vurgu": "ove crne cipele",
+        "tr": "Bu siyah ayakkabıları alıyorum.",
+        "kural": "Dişil çoğul yalın ve nesne biçimi aynıdır (-e)."
+      },
+      "al|kartica": {
+        "sr": "Kupujem sveže sendviče i dve jabuke.",
+        "cins": "eril",
+        "vurgu": "sendviče",
+        "tr": "Taze sandviçler ve iki elma alıyorum.",
+        "kural": "Sayı yoksa cansız eril çoğul nesne -e olur (sendviče)."
+      },
+      "dene|majica": {
+        "sr": "Mogu li da probam ovu crvenu majicu?",
+        "cins": "disil",
+        "vurgu": "da probam",
+        "tr": "Bu kırmızı tişörtü deneyebilir miyim?",
+        "kural": "moći + da + çekimli fiil (probam) + dişil nesne (-u)."
+      },
+      "dene|dzemper": {
+        "sr": "Mogu li da probam ovaj beli džemper?",
+        "cins": "eril",
+        "vurgu": "da probam",
+        "tr": "Bu beyaz kazağı deneyebilir miyim?",
+        "kural": "Mogu li da probam = Mogu li probati."
+      },
+      "dene|cipele": {
+        "sr": "Mogu li da probam ove crne cipele?",
+        "cins": "disil",
+        "vurgu": "ove crne cipele",
+        "tr": "Bu siyah ayakkabıları deneyebilir miyim?",
+        "kural": "Dişil çoğul nesne: ove crne cipele."
+      },
+      "dene|kartica": {
+        "sr": "Mogu li da platim karticom?",
+        "cins": "disil",
+        "vurgu": "karticom",
+        "tr": "Kartla ödeyebilir miyim?",
+        "kural": "moći + da + platim + edatsız Instrumental karticom."
+      },
+      "ode|majica": {
+        "sr": "Uzimam ovu majicu i plaćam gotovinom.",
+        "cins": "disil",
+        "vurgu": "gotovinom",
+        "tr": "Bu tişörtü alıyorum ve nakit ödüyorum.",
+        "kural": "gotovina → gotovinom (sa kullanılmaz)."
+      },
+      "ode|dzemper": {
+        "sr": "Uzimam ovaj džemper i plaćam karticom.",
+        "cins": "eril",
+        "vurgu": "karticom",
+        "tr": "Bu kazağı alıyorum ve kartla ödüyorum.",
+        "kural": "kartica → karticom (sa kullanılmaz)."
+      },
+      "ode|cipele": {
+        "sr": "Ove cipele su skupe, ali ih uzimam.",
+        "cins": "disil",
+        "vurgu": "su skupe",
+        "tr": "Bu ayakkabılar pahalı ama onları alıyorum.",
+        "kural": "Çoğul dişil sıfat uyumu: ove cipele su skupe."
+      },
+      "ode|kartica": {
+        "sr": "Plaćam karticom, a račun molim na kasi.",
+        "cins": "disil",
+        "vurgu": "karticom",
+        "tr": "Kartla ödüyorum, fiş rica ederim kasada.",
+        "kural": "Araç hâlinde sa konmaz; kasada → na kasi."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu siyah pantolon kaç para?",
+        "kelimeler": [
+          "Koliko",
+          "koštaju",
+          "ove",
+          "crne",
+          "pantalone?"
+        ],
+        "kural": "pantalone her zaman çoğuldur → koštaju ove crne."
+      },
+      {
+        "tr": "Bu kırmızı elbiseyi deneyebilir miyim?",
+        "kelimeler": [
+          "Mogu",
+          "li",
+          "da",
+          "probam",
+          "ovu",
+          "crvenu",
+          "haljinu?"
+        ],
+        "alternatifler": [
+          "Mogu li probati ovu crvenu haljinu?"
+        ],
+        "kural": "moći + da + probam; dişil nesne ovu crvenu haljinu."
+      },
+      {
+        "tr": "Kasada nakit ödüyorum.",
+        "kelimeler": [
+          "Plaćam",
+          "gotovinom",
+          "na",
+          "kasi."
+        ],
+        "alternatifler": [
+          "Na kasi plaćam gotovinom."
+        ],
+        "kural": "Ödeme aracı edatsız gotovinom; sabit yer na kasi."
+      }
+    ]
+  }
+}

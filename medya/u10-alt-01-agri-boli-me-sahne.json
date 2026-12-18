@@ -1,0 +1,368 @@
+{
+  "surum": 3,
+  "id": "u10-alt-01-agri-boli-me",
+  "unite": "unite-10",
+  "sahneler": [
+    {
+      "id": "boli_kopru",
+      "baslik": "1. Yapı Mantığı",
+      "altyaziBaslik": "Boli me glava = 'Baş beni ağrıtıyor' · Tekil boli vs Çoğul bole",
+      "ornekSr": "Boli me glava. · Bole me zubi.",
+      "startMs": 220,
+      "endMs": 30007,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Türkçe vs Sırpça: 'Başım ağrıyor' = 'Baş beni ağrıtıyor'",
+        "etiket": "me = beni (Akuzativ) · Organ = Yalın Özne",
+        "trParca": "Başım ağrıyor →",
+        "trFiil": "boli / bole + me + organ",
+        "slotlar": [
+          {
+            "metin": "Boli",
+            "alt": "tekil organ",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "me",
+            "alt": "2. konum (beni)",
+            "rol": "warn",
+            "gosterMs": 7947
+          },
+          {
+            "metin": "glava / grlo.",
+            "alt": "Nominativ özne",
+            "rol": "ok",
+            "gosterMs": 15521
+          }
+        ],
+        "parantezBaslik": "Organ Çoğulsa Fiil de Çoğul: Bole me zubi / leđa / oči",
+        "parantezBasMs": 21337,
+        "parantezBitMs": 23737
+      }
+    },
+    {
+      "id": "leda_tahmin",
+      "baslik": "2. Çoğul Organ Tuzağı",
+      "altyaziBaslik": "leđa, oči, uši, zubi → bole · me Başta Duramaz (Aktif Tahmin)",
+      "ornekSr": "Bole me leđa.",
+      "startMs": 30007,
+      "endMs": 63622,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Tekil Fiil ve *Imam bol Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Boli",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " me leđa · ✗ Imam zub bol",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 30257
+          },
+          {
+            "baslik": "✓ Çoğul Organ → bole + me",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Bole",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " me leđa i oči.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 35261
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Sırtım ve gözlerim ağrıyor'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Boli me leđa i oči."
+            },
+            {
+              "id": "dogru",
+              "metin": "Bole me leđa i oči."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! leđa ve oči çoğuldur → bole me leđa i oči.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! leđa ve oči çoğul olduğu için boli değil bole gerekir.",
+          "kilitDurum": "Cevap: Bole me leđa i oči.",
+          "kilitMesaj": "Doğru cevap: Bole me leđa i oči.",
+          "soruBasMs": 40332,
+          "geriSayimBasMs": 53009,
+          "geriSayimBitMs": 54559,
+          "cevapBasMs": 54559
+        }
+      }
+    },
+    {
+      "id": "agri_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Tekil Organlar vs Çoğul Organlar · Wackernagel me",
+      "ornekSr": "Boli me stomak, a bole me uši.",
+      "startMs": 63622,
+      "endMs": 86037,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Tekil Organ → boli",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "glava · grlo · stomak · zub · oko",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 63822
+          },
+          {
+            "baslik": "Çoğul Organ → bole",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "leđa · zubi · oči · uši",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 70402
+          }
+        ],
+        "ozetBaslik": "AĞRI İFADESİ ÖZETİ",
+        "ozetGosterMs": 79496,
+        "ozetParcalar": [
+          {
+            "metin": "Boli me (tekil)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Bole me (leđa/oči/uši)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Mene boli glava.",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "boli_kopru",
+      "lang": "tr",
+      "text": "Türkçede başım ağrıyor derken iyelik eki kullanırız. Sırpçada ise ağrıyan organ özne durumundadır ve kelimesi kelimesine baş beni ağrıtıyor denir. Buradaki me kısa zamiri bana değil, beni anlamına gelir.",
+      "startMs": 220,
+      "endMs": 15081
+    },
+    {
+      "index": 2,
+      "sahneId": "boli_kopru",
+      "lang": "tr",
+      "text": "Fiil kişiye göre değil organın tekil veya çoğul oluşuna göre değişir. Baş, boğaz, karın ve tek dişte Boli me glava. ve Boli me grlo. deriz; dişler ve sırt gibi çoğul organlarda ise Bole me zubi. olur.",
+      "startMs": 15321,
+      "endMs": 29647
+    },
+    {
+      "index": 3,
+      "sahneId": "leda_tahmin",
+      "lang": "tr",
+      "text": "Türkçede sırt tekil bir kelimedir ama Sırpçada leđa sözcüğü her zaman çoğuldur. Aynı şekilde göz ve kulak düzensiz çoğuldur: oči ve uši.",
+      "startMs": 30007,
+      "endMs": 40112
+    },
+    {
+      "index": 4,
+      "sahneId": "leda_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sırtım ve gözlerim ağrıyor cümlesi hangisidir? Birinci seçenek: Boli me leđa i oči. İkinci seçenek: Bole me leđa i oči. Hangisi doğru, düşün!",
+      "startMs": 40332,
+      "endMs": 53009
+    },
+    {
+      "index": 5,
+      "sahneId": "leda_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Bole me leđa i oči. Hem leđa hem oči çoğul olduğu için fiil mutlaka bole olmalıdır.",
+      "startMs": 54559,
+      "endMs": 63262
+    },
+    {
+      "index": 6,
+      "sahneId": "agri_ozet",
+      "lang": "tr",
+      "text": "Kısa zamir me asla cümlenin ilk kelimesi olmaz. Vurgulamak istersen uzun zamirle Mene boli glava. diyebilirsin ama günlük konuşmada en doğal biçim Boli me glava. kalıbıdır.",
+      "startMs": 63622,
+      "endMs": 75950
+    },
+    {
+      "index": 7,
+      "sahneId": "agri_ozet",
+      "lang": "tr",
+      "text": "Özetle tekil organlarda boli me glava, grlo, stomak, zub, çoğullarda ise bole me leđa, zubi, oči, uši kullanırız.",
+      "startMs": 76190,
+      "endMs": 85637
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Ağrı & Organ Uyumu Laboratuvarı",
+    "aciklama": "Organı ve vurguyu seç; boli/bole değişimini ve zamir konumunu gör.",
+    "gruplar": [
+      {
+        "etiket": "Organ",
+        "secenekler": [
+          {
+            "id": "glava",
+            "etiket": "glava / grlo (tekil)"
+          },
+          {
+            "id": "stomak",
+            "etiket": "stomak / zub (tekil)"
+          },
+          {
+            "id": "leda",
+            "etiket": "leđa (yalnız çoğul)"
+          },
+          {
+            "id": "oci",
+            "etiket": "oči / uši / zubi (çoğul)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "dogal",
+            "etiket": "Günlük kısa (me 2. sırada)"
+          },
+          {
+            "id": "vurgu",
+            "etiket": "Vurgulu uzun (Mene…)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "glava|dogal": {
+        "sr": "Boli me glava. · Boli me grlo.",
+        "cins": "disil",
+        "vurgu": "Boli me",
+        "tr": "Başım ağrıyor. · Boğazım ağrıyor.",
+        "kural": "glava ve grlo tekil → boli; me 2. sırada."
+      },
+      "glava|vurgu": {
+        "sr": "Mene boli glava.",
+        "cins": "disil",
+        "vurgu": "Mene",
+        "tr": "Benim başım ağrıyor (vurgulu).",
+        "kural": "Uzun zamir Mene cümle başında durabilir."
+      },
+      "stomak|dogal": {
+        "sr": "Boli me stomak. · Boli me zub.",
+        "cins": "eril",
+        "vurgu": "Boli me",
+        "tr": "Karnım ağrıyor. · Dişim ağrıyor.",
+        "kural": "Tekil özne → boli me + Nominativ."
+      },
+      "stomak|vurgu": {
+        "sr": "Mene boli zub već dva dana.",
+        "cins": "eril",
+        "vurgu": "boli zub",
+        "tr": "İki gündür dişim ağrıyor.",
+        "kural": "Mene + boli + tekil zub."
+      },
+      "leda|dogal": {
+        "sr": "Bole me leđa.",
+        "cins": "notr",
+        "vurgu": "Bole me leđa",
+        "tr": "Sırtım ağrıyor.",
+        "kural": "leđa daima çoğul sayılır → fiil bole olur!"
+      },
+      "leda|vurgu": {
+        "sr": "Mene bole leđa.",
+        "cins": "notr",
+        "vurgu": "bole leđa",
+        "tr": "Benim sırtım ağrıyor.",
+        "kural": "Uzun zamir başta da olsa fiil çoğul bole kalır."
+      },
+      "oci|dogal": {
+        "sr": "Bole me oči. · Bole me uši.",
+        "cins": "disil",
+        "vurgu": "Bole me",
+        "tr": "Gözlerim ağrıyor. · Kulaklarım ağrıyor.",
+        "kural": "oko → oči, uvo → uši (çoğul → bole)."
+      },
+      "oci|vurgu": {
+        "sr": "Mene bole zubi.",
+        "cins": "eril",
+        "vurgu": "bole zubi",
+        "tr": "Benim dişlerim ağrıyor.",
+        "kural": "zubi çoğul → bole."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Boğazım ağrıyor.",
+        "kelimeler": [
+          "Boli",
+          "me",
+          "grlo."
+        ],
+        "alternatifler": [
+          "Mene boli grlo."
+        ],
+        "kural": "grlo tekil → boli me grlo."
+      },
+      {
+        "tr": "İki gündür kulaklarım ağrıyor.",
+        "kelimeler": [
+          "Već",
+          "dva",
+          "dana",
+          "bole",
+          "me",
+          "uši."
+        ],
+        "alternatifler": [
+          "Bole me uši već dva dana."
+        ],
+        "kural": "uši çoğul → bole; klitik me ikinci/fiil sonrası konumda."
+      }
+    ]
+  }
+}

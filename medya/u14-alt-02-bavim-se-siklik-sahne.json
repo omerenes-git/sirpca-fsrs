@@ -1,0 +1,385 @@
+{
+  "surum": 3,
+  "id": "u14-alt-02-bavim-se-siklik",
+  "unite": "unite-14",
+  "sahneler": [
+    {
+      "id": "bavim_sandvic",
+      "baslik": "1. Bavim se + Instrumental",
+      "altyaziBaslik": "sportom · jogom · muzikom (-om) vs plivanjem · crtanjem (-em)",
+      "ornekSr": "Bavim se sportom i plivanjem.",
+      "startMs": 220,
+      "endMs": 27434,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Düzenli Uğraşı Formülü: baviti se + Instrumental (-om / -em)",
+        "etiket": "Edatsız Araç Hâli",
+        "parcalar": [
+          {
+            "metin": "Bavim se / Bavi se",
+            "alt": "uğraşıyorum / uğraşıyor",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "sportom / jogom",
+            "alt": "ünsüz / -a → -om",
+            "rol": "warn",
+            "gosterMs": 12366
+          },
+          {
+            "metin": "plivanjem / crtanjem",
+            "alt": "nötr -je → -em",
+            "rol": "ok",
+            "gosterMs": 17513
+          }
+        ],
+        "sonuc": {
+          "metin": "Bavim se sportom tri puta nedeljno.",
+          "alt": "Haftada üç kez spor yapıyorum.",
+          "gosterMs": 20455
+        },
+        "ornekler": [
+          {
+            "on": "müzik → ",
+            "vurgulu": "Bavim se muzikom.",
+            "gosterMs": 22661
+          },
+          {
+            "on": "tenis → ",
+            "vurgulu": "Bavim se tenisom.",
+            "gosterMs": 24426
+          }
+        ],
+        "istisna": {
+          "kural": "Olumsuzda se Sırası: ",
+          "aciklama": "Ne bavim se…, već se bavim → ",
+          "ornekler": "Ne bavim se fudbalom.",
+          "gosterMs": 24867
+        }
+      }
+    },
+    {
+      "id": "bavim_siklik_tahmin",
+      "baslik": "2. Sıklık & Araç Tuzağı",
+      "altyaziBaslik": "jednom/dva puta nedeljno (na Konmaz) + Već + Inst (Aktif Tahmin)",
+      "ornekSr": "Idem u teretanu tri puta nedeljno.",
+      "startMs": 27434,
+      "endMs": 69125,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Sıklıkta na Edatı Eklenmez",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Idem u teretanu tri puta ",
+                "rol": "bad"
+              },
+              {
+                "metin": "na nedelju",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 27684
+          },
+          {
+            "baslik": "✓ Doğrudan Zarf: nedeljno / mesečno",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Idem u teretanu tri puta ",
+                "rol": "ok"
+              },
+              {
+                "metin": "nedeljno",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 35050
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Haftada üç kez spor salonuna gidiyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Idem u teretanu tri puta na nedelju."
+            },
+            {
+              "id": "dogru",
+              "metin": "Idem u teretanu tri puta nedeljno."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Sıklık ifadesinde na kullanılmaz: tri puta nedeljno; teretana → u teretanu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Haftada/ayda kalıbında na konmaz → Idem u teretanu tri puta nedeljno.",
+          "kilitDurum": "Cevap: Idem u teretanu tri puta nedeljno.",
+          "kilitMesaj": "Doğru cevap: Idem u teretanu tri puta nedeljno.",
+          "soruBasMs": 42301,
+          "geriSayimBasMs": 56651,
+          "geriSayimBitMs": 58201,
+          "cevapBasMs": 58201
+        }
+      }
+    },
+    {
+      "id": "bavim_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "svako jutro / svako veče · Ne bavim se fudbalom, bavim se tenisom",
+      "ornekSr": "Ne bavim se fudbalom, već se bavim tenisom.",
+      "startMs": 69125,
+      "endMs": 93530,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Her Sabah / Her Akşam (Nötr)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "svako jutro · svako veče čitam knjigu",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 69325
+          },
+          {
+            "baslik": "Olumsuz → Olumlu Bağlantı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Ne bavim se fudbalom, već se bavim tenisom.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 76646
+          }
+        ],
+        "ozetBaslik": "BAVİM SE & SIKLIK ÖZETİ",
+        "ozetGosterMs": 86571,
+        "ozetParcalar": [
+          {
+            "metin": "Bavim se + -om/-em",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "jednom / dva puta nedeljno",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "svako veče",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "bavim_sandvic",
+      "lang": "tr",
+      "text": "Türkçede düzenli spor yapıyorum, yoga yapıyorum ya da müzikle uğraşıyorum deriz. Sırpçada düzenli bir hobiyle uğraşmayı Bavim se fiili anlatır ve arkasından mutlaka araç hâli ister.",
+      "startMs": 220,
+      "endMs": 12126
+    },
+    {
+      "index": 2,
+      "sahneId": "bavim_sandvic",
+      "lang": "tr",
+      "text": "Ünsüz ve a ile biten isimlerde son ek om olur: Bavim se sportom, Bavim se jogom. ve Bavim se muzikom. Sonu ye ile biten nötr etkinlik adlarında ise em gelir: yüzmeyle Bavim se plivanjem. ve çizimle Bavim se crtanjem.",
+      "startMs": 12366,
+      "endMs": 27074
+    },
+    {
+      "index": 3,
+      "sahneId": "bavim_siklik_tahmin",
+      "lang": "tr",
+      "text": "Haftada veya ayda bir, iki, üç kez derken araya edat girmez. Tek kez için jednom, iki ve üç kez için dva puta ile tri puta, ardından da zaman zarfı nedeljno veya mesečno getirilir.",
+      "startMs": 27434,
+      "endMs": 42081
+    },
+    {
+      "index": 4,
+      "sahneId": "bavim_siklik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Haftada üç kez spor salonuna gidiyorum cümlesi hangisidir? Birinci seçenek: Idem u teretanu tri puta na nedelju. İkinci seçenek: Idem u teretanu tri puta nedeljno. Hangisi doğru, düşün!",
+      "startMs": 42301,
+      "endMs": 56651
+    },
+    {
+      "index": 5,
+      "sahneId": "bavim_siklik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Idem u teretanu tri puta nedeljno. Sıklık bildiren nedeljno ve mesečno kendi başına zarf olduğu için önüne na edatı almaz.",
+      "startMs": 58201,
+      "endMs": 68765
+    },
+    {
+      "index": 6,
+      "sahneId": "bavim_ozet",
+      "lang": "tr",
+      "text": "Her akşam derken akşam anlamına gelen veče nötr isim olduğu için Svako veče čitam knjigu. deriz. İki hobiyi olumsuz ve olumlu bağlarken ise kısa se parçası iki cümlecikte de ikinci sıradadır.",
+      "startMs": 69125,
+      "endMs": 82800
+    },
+    {
+      "index": 7,
+      "sahneId": "bavim_ozet",
+      "lang": "tr",
+      "text": "Özetle Bavim se araç hâliyle sportom veya plivanjem, sıklık ise edatsız jednom mesečno ve dva puta nedeljno şeklinde kurulur.",
+      "startMs": 83040,
+      "endMs": 93130
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Bavim se & Sıklık Dizilim Laboratuvarı",
+    "aciklama": "Hobi grubunu seç; klitik se sırasını, -om/-em ekini ve sıklık zarfını incele.",
+    "durumlar": [
+      {
+        "id": "spor",
+        "etiket": "Spor & Müzik (-om)",
+        "kural": "Ünsüz ve -a bitişli isimler Instrumental'da -om alır (sportom, muzikom, jogom).",
+        "parcalar": [
+          {
+            "id": "f",
+            "metin": "Bavim",
+            "alt": "fiil",
+            "rol": "acc"
+          },
+          {
+            "id": "s",
+            "metin": "se",
+            "alt": "2. konum klitik",
+            "rol": "warn"
+          },
+          {
+            "id": "a",
+            "metin": "muzikom",
+            "alt": "Instrumental (-om)",
+            "rol": "ok"
+          },
+          {
+            "id": "z",
+            "metin": "dva puta nedeljno.",
+            "alt": "edatsız sıklık",
+            "rol": "notr"
+          }
+        ]
+      },
+      {
+        "id": "notr",
+        "etiket": "Yüzme & Çizim (-em)",
+        "kural": "Nötr -je bitişli isimler Instrumental'da -em alır (plivanjem, crtanjem).",
+        "parcalar": [
+          {
+            "id": "f",
+            "metin": "Brat se",
+            "alt": "özne + se 2.",
+            "rol": "warn"
+          },
+          {
+            "id": "s",
+            "metin": "bavi",
+            "alt": "3. tekil",
+            "rol": "acc"
+          },
+          {
+            "id": "a",
+            "metin": "plivanjem",
+            "alt": "Instrumental (-em)",
+            "rol": "ok"
+          },
+          {
+            "id": "z",
+            "metin": "jednom mesečno.",
+            "alt": "ayda bir kez",
+            "rol": "notr"
+          }
+        ]
+      },
+      {
+        "id": "olumsuz",
+        "etiket": "Olumsuz → Olumlu",
+        "kural": "Olumsuz cümlede ne başta olsa da se yine 2. ögede yer alır; već sonrası se 2. sırada.",
+        "parcalar": [
+          {
+            "id": "f",
+            "metin": "Ne bavim se",
+            "alt": "ne + fiil + se",
+            "rol": "warn"
+          },
+          {
+            "id": "a",
+            "metin": "fudbalom,",
+            "alt": "Instrumental",
+            "rol": "notr"
+          },
+          {
+            "id": "s",
+            "metin": "već se bavim",
+            "alt": "već + se 2.",
+            "rol": "acc"
+          },
+          {
+            "id": "z",
+            "metin": "tenisom.",
+            "alt": "Instrumental",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Müzikle uğraşıyorum.",
+        "kelimeler": [
+          "Bavim",
+          "se",
+          "muzikom."
+        ],
+        "alternatifler": [
+          "Ja se bavim muzikom."
+        ],
+        "kural": "baviti se + Instrumental: muzika → muzikom."
+      },
+      {
+        "tr": "Her akşam kitap okuyorum.",
+        "kelimeler": [
+          "Svako",
+          "veče",
+          "čitam",
+          "knjigu."
+        ],
+        "alternatifler": [
+          "Čitam knjigu svako veče."
+        ],
+        "kural": "veče nötrdür → svako veče; dişil nesne knjigu."
+      }
+    ]
+  }
+}

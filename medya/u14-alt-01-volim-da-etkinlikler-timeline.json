@@ -1,0 +1,189 @@
+{
+  "id": "u14-alt-01-volim-da-etkinlikler",
+  "unite": "unite-14",
+  "baslik": "Volim da + Prezent ve Etkinlik Fiilleri (plivam, trčim, plešem, sviram)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 81244,
+  "durationInFrames": 2438,
+  "sahneler": [
+    {
+      "id": "volim_kopru",
+      "baslik": "1. İsim vs Eylem & Etkinlikler",
+      "altyaziBaslik": "Volim tenis vs Volim da igram tenis · İki Fiil de Şahsa Uyar",
+      "ornekSr": "Volim da plivam i da sviram gitaru.",
+      "startMs": 220,
+      "endMs": 32874,
+      "startFrame": 7,
+      "endFrame": 986,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "volim_kopru",
+          "lang": "tr",
+          "text": "Türkçede yüzmeyi severim derken yüzmek fiilini isimleştiririz. Sırpçada ise sevmek fiilinin ardından bir eylem geliyorsa araya da bağlacı konur ve ikinci fiil de özneye göre çekilir: Volim da plivam. ve Mi volimo da igramo košarku.",
+          "startMs": 220,
+          "endMs": 15343,
+          "startFrame": 7,
+          "endFrame": 460
+        },
+        {
+          "index": 2,
+          "sahneId": "volim_kopru",
+          "lang": "tr",
+          "text": "İki düzensiz görünümlü etkinlik fiiline özellikle dikkat et. Koşmak anlamına gelen trčati i grubuna girer ve ja trčim, onlar oni trče olur. Dans etmek plesati ise ja plešem, onlar oni plešu şeklinde çekilir.",
+          "startMs": 15583,
+          "endMs": 32514,
+          "startFrame": 467,
+          "endFrame": 975
+        }
+      ]
+    },
+    {
+      "id": "volim_mastar_tahmin",
+      "baslik": "2. Mastar & Kişi Tuzağı",
+      "altyaziBaslik": "Volim da čitam (čitati değil) · Volimo da plivamo (Aktif Tahmin)",
+      "ornekSr": "Volim da čitam knjige.",
+      "startMs": 32874,
+      "endMs": 63309,
+      "startFrame": 986,
+      "endFrame": 1899,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "volim_mastar_tahmin",
+          "lang": "tr",
+          "text": "Burada iki klasik hata yapılır: ya da bağlacından sonra fiili mastar olarak bırakmak ya da ilk fiili biz yapıp ikinci fiili ben olarak unutmak.",
+          "startMs": 32874,
+          "endMs": 41232,
+          "startFrame": 986,
+          "endFrame": 1237
+        },
+        {
+          "index": 4,
+          "sahneId": "volim_mastar_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Kitap okumayı seviyorum cümlesi hangisidir? Birinci seçenek: Volim da čitati knjige. İkinci seçenek: Volim da čitam knjige. Hangisi doğru, düşün!",
+          "startMs": 41452,
+          "endMs": 53503,
+          "startFrame": 1244,
+          "endFrame": 1605
+        },
+        {
+          "index": 5,
+          "sahneId": "volim_mastar_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Volim da čitam knjige. Bağlaçtan sonra fiil asla mastar kalamaz, mutlaka özneye göre çekimlenir.",
+          "startMs": 55053,
+          "endMs": 62949,
+          "startFrame": 1652,
+          "endFrame": 1888
+        }
+      ]
+    },
+    {
+      "id": "volim_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sviram gitaru · planinarimo · u pozorište (nötr)",
+      "ornekSr": "Vikendom planinarimo, a u subotu idemo u pozorište.",
+      "startMs": 63309,
+      "endMs": 81244,
+      "startFrame": 1899,
+      "endFrame": 2438,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "volim_ozet",
+          "lang": "tr",
+          "text": "Hafta sonları dağ yürüyüşü yapıyoruz derken Vikendom planinarimo, cumartesi tiyatroya gitmek istiyoruz derken ise pozorište nötr olduğu için Hoćemo da idemo u pozorište. deriz.",
+          "startMs": 63309,
+          "endMs": 74623,
+          "startFrame": 1899,
+          "endFrame": 2239
+        },
+        {
+          "index": 7,
+          "sahneId": "volim_ozet",
+          "lang": "tr",
+          "text": "Özetle bir etkinliği sevmeyi anlatırken da bağlacı sonrası ikinci fiili de aynı şahsa çekiyoruz.",
+          "startMs": 74863,
+          "endMs": 80844,
+          "startFrame": 2246,
+          "endFrame": 2425
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "volim_kopru",
+      "lang": "tr",
+      "text": "Türkçede yüzmeyi severim derken yüzmek fiilini isimleştiririz. Sırpçada ise sevmek fiilinin ardından bir eylem geliyorsa araya da bağlacı konur ve ikinci fiil de özneye göre çekilir: Volim da plivam. ve Mi volimo da igramo košarku.",
+      "startMs": 220,
+      "endMs": 15343,
+      "startFrame": 7,
+      "endFrame": 460
+    },
+    {
+      "index": 2,
+      "sahneId": "volim_kopru",
+      "lang": "tr",
+      "text": "İki düzensiz görünümlü etkinlik fiiline özellikle dikkat et. Koşmak anlamına gelen trčati i grubuna girer ve ja trčim, onlar oni trče olur. Dans etmek plesati ise ja plešem, onlar oni plešu şeklinde çekilir.",
+      "startMs": 15583,
+      "endMs": 32514,
+      "startFrame": 467,
+      "endFrame": 975
+    },
+    {
+      "index": 3,
+      "sahneId": "volim_mastar_tahmin",
+      "lang": "tr",
+      "text": "Burada iki klasik hata yapılır: ya da bağlacından sonra fiili mastar olarak bırakmak ya da ilk fiili biz yapıp ikinci fiili ben olarak unutmak.",
+      "startMs": 32874,
+      "endMs": 41232,
+      "startFrame": 986,
+      "endFrame": 1237
+    },
+    {
+      "index": 4,
+      "sahneId": "volim_mastar_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kitap okumayı seviyorum cümlesi hangisidir? Birinci seçenek: Volim da čitati knjige. İkinci seçenek: Volim da čitam knjige. Hangisi doğru, düşün!",
+      "startMs": 41452,
+      "endMs": 53503,
+      "startFrame": 1244,
+      "endFrame": 1605
+    },
+    {
+      "index": 5,
+      "sahneId": "volim_mastar_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Volim da čitam knjige. Bağlaçtan sonra fiil asla mastar kalamaz, mutlaka özneye göre çekimlenir.",
+      "startMs": 55053,
+      "endMs": 62949,
+      "startFrame": 1652,
+      "endFrame": 1888
+    },
+    {
+      "index": 6,
+      "sahneId": "volim_ozet",
+      "lang": "tr",
+      "text": "Hafta sonları dağ yürüyüşü yapıyoruz derken Vikendom planinarimo, cumartesi tiyatroya gitmek istiyoruz derken ise pozorište nötr olduğu için Hoćemo da idemo u pozorište. deriz.",
+      "startMs": 63309,
+      "endMs": 74623,
+      "startFrame": 1899,
+      "endFrame": 2239
+    },
+    {
+      "index": 7,
+      "sahneId": "volim_ozet",
+      "lang": "tr",
+      "text": "Özetle bir etkinliği sevmeyi anlatırken da bağlacı sonrası ikinci fiili de aynı şahsa çekiyoruz.",
+      "startMs": 74863,
+      "endMs": 80844,
+      "startFrame": 2246,
+      "endFrame": 2425
+    }
+  ]
+}

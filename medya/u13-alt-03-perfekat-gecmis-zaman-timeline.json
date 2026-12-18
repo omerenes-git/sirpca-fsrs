@@ -1,0 +1,189 @@
+{
+  "id": "u13-alt-03-perfekat-gecmis-zaman",
+  "unite": "unite-13",
+  "baslik": "Perfekat (Geçmiş Zaman): Cinsiyet Uyumu (-o / -la / -li / -le) ve Klitik Sırası",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 87018,
+  "durationInFrames": 2611,
+  "sahneler": [
+    {
+      "id": "perfekat_donusum",
+      "baslik": "1. Perfekat Kurulumu",
+      "altyaziBaslik": "biti kısa (sam/je/smo) + ortaç (-o / -la / -li / -le) · Olumsuz nisam",
+      "ornekSr": "Radio sam u banci. · Radila sam u firmi. · Radili smo zajedno.",
+      "startMs": 220,
+      "endMs": 33858,
+      "startFrame": 7,
+      "endFrame": 1016,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "perfekat_donusum",
+          "lang": "tr",
+          "text": "Türkçede çalıştım derken özne kadın da olsa erkek de olsa fiil aynıdır. Sırpçada ise geçmiş zaman olan Perfekat iki parçalıdır ve konuşanın cinsiyetini gösterir: erkek Radio sam, kadın Radila sam, karma grup Radili smo, yalnız kadınlar ise Radile smo. der.",
+          "startMs": 220,
+          "endMs": 18361,
+          "startFrame": 7,
+          "endFrame": 551
+        },
+        {
+          "index": 2,
+          "sahneId": "perfekat_donusum",
+          "lang": "tr",
+          "text": "Bir diğer fark olumsuzdur. Kısa sam cümle başında olamaz ama olumsuz nisam vurgulu olduğu için cümle başında tek başına durabilir: dün çalışmadım derken Nisam radio juče. ya da Nisam radila juče. denir.",
+          "startMs": 18601,
+          "endMs": 33498,
+          "startFrame": 558,
+          "endFrame": 1005
+        }
+      ]
+    },
+    {
+      "id": "perfekat_alt_tahmin",
+      "baslik": "2. Klitik & Cinsiyet Tuzağı",
+      "altyaziBaslik": "sam Başta Olmaz · Dün Ofisteydim (Aktif Tahmin)",
+      "ornekSr": "Juče sam bio u kancelariji.",
+      "startMs": 33858,
+      "endMs": 68271,
+      "startFrame": 1016,
+      "endFrame": 2048,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "perfekat_alt_tahmin",
+          "lang": "tr",
+          "text": "Perfekat kurarken cümlenin ilk kelimesi kısa sam olamaz; ya zaman zarfı ya özne ya da fiil ortacı başa geçer.",
+          "startMs": 33858,
+          "endMs": 40737,
+          "startFrame": 1016,
+          "endFrame": 1222
+        },
+        {
+          "index": 4,
+          "sahneId": "perfekat_alt_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Erkek konuşmacı dün ofisteydim cümlesini nasıl söyler? Birinci seçenek: Sam bio juče u kancelariji. İkinci seçenek: Juče sam bio u kancelariji. Hangisi doğru, düşün!",
+          "startMs": 40957,
+          "endMs": 54231,
+          "startFrame": 1229,
+          "endFrame": 1627
+        },
+        {
+          "index": 5,
+          "sahneId": "perfekat_alt_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Juče sam bio u kancelariji. İlk vurgulu kelime Juče olduğu için sam hemen ikinci sıraya yerleşti. Kadın konuşmacı ise bila der.",
+          "startMs": 55781,
+          "endMs": 67911,
+          "startFrame": 1673,
+          "endFrame": 2037
+        }
+      ]
+    },
+    {
+      "id": "perfekat_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Ana je pripremila · Šef je tražio · Olumsuz nisam",
+      "ornekSr": "Ana je već pripremila prezentaciju.",
+      "startMs": 68271,
+      "endMs": 87018,
+      "startFrame": 2048,
+      "endFrame": 2611,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "perfekat_ozet",
+          "lang": "tr",
+          "text": "Üçüncü şahısta da aynı kural işler: şef sunumu istedi derken Šef je tražio prezentaciju, Ana hazırladı derken Ana je pripremila prezentaciju. denir.",
+          "startMs": 68271,
+          "endMs": 77905,
+          "startFrame": 2048,
+          "endFrame": 2337
+        },
+        {
+          "index": 7,
+          "sahneId": "perfekat_ozet",
+          "lang": "tr",
+          "text": "Özetle Perfekat yardımcı fiili ikinci sıraya, erkek kadın ortacını sonuna koyar; olumsuzda nisam, nisi, nije başta da durabilir.",
+          "startMs": 78145,
+          "endMs": 86618,
+          "startFrame": 2344,
+          "endFrame": 2599
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "perfekat_donusum",
+      "lang": "tr",
+      "text": "Türkçede çalıştım derken özne kadın da olsa erkek de olsa fiil aynıdır. Sırpçada ise geçmiş zaman olan Perfekat iki parçalıdır ve konuşanın cinsiyetini gösterir: erkek Radio sam, kadın Radila sam, karma grup Radili smo, yalnız kadınlar ise Radile smo. der.",
+      "startMs": 220,
+      "endMs": 18361,
+      "startFrame": 7,
+      "endFrame": 551
+    },
+    {
+      "index": 2,
+      "sahneId": "perfekat_donusum",
+      "lang": "tr",
+      "text": "Bir diğer fark olumsuzdur. Kısa sam cümle başında olamaz ama olumsuz nisam vurgulu olduğu için cümle başında tek başına durabilir: dün çalışmadım derken Nisam radio juče. ya da Nisam radila juče. denir.",
+      "startMs": 18601,
+      "endMs": 33498,
+      "startFrame": 558,
+      "endFrame": 1005
+    },
+    {
+      "index": 3,
+      "sahneId": "perfekat_alt_tahmin",
+      "lang": "tr",
+      "text": "Perfekat kurarken cümlenin ilk kelimesi kısa sam olamaz; ya zaman zarfı ya özne ya da fiil ortacı başa geçer.",
+      "startMs": 33858,
+      "endMs": 40737,
+      "startFrame": 1016,
+      "endFrame": 1222
+    },
+    {
+      "index": 4,
+      "sahneId": "perfekat_alt_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Erkek konuşmacı dün ofisteydim cümlesini nasıl söyler? Birinci seçenek: Sam bio juče u kancelariji. İkinci seçenek: Juče sam bio u kancelariji. Hangisi doğru, düşün!",
+      "startMs": 40957,
+      "endMs": 54231,
+      "startFrame": 1229,
+      "endFrame": 1627
+    },
+    {
+      "index": 5,
+      "sahneId": "perfekat_alt_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Juče sam bio u kancelariji. İlk vurgulu kelime Juče olduğu için sam hemen ikinci sıraya yerleşti. Kadın konuşmacı ise bila der.",
+      "startMs": 55781,
+      "endMs": 67911,
+      "startFrame": 1673,
+      "endFrame": 2037
+    },
+    {
+      "index": 6,
+      "sahneId": "perfekat_ozet",
+      "lang": "tr",
+      "text": "Üçüncü şahısta da aynı kural işler: şef sunumu istedi derken Šef je tražio prezentaciju, Ana hazırladı derken Ana je pripremila prezentaciju. denir.",
+      "startMs": 68271,
+      "endMs": 77905,
+      "startFrame": 2048,
+      "endFrame": 2337
+    },
+    {
+      "index": 7,
+      "sahneId": "perfekat_ozet",
+      "lang": "tr",
+      "text": "Özetle Perfekat yardımcı fiili ikinci sıraya, erkek kadın ortacını sonuna koyar; olumsuzda nisam, nisi, nije başta da durabilir.",
+      "startMs": 78145,
+      "endMs": 86618,
+      "startFrame": 2344,
+      "endFrame": 2599
+    }
+  ]
+}

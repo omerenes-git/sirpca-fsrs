@@ -1,0 +1,189 @@
+{
+  "id": "u09-alt-02-arac-hali-peske",
+  "unite": "unite-09",
+  "baslik": "Araç Hâli (Instrumental sredstva: autobusom, taksijem, kolima) ve peške",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 84520,
+  "durationInFrames": 2536,
+  "sahneler": [
+    {
+      "id": "arac_donusum",
+      "baslik": "1. Araç Ekleri",
+      "altyaziBaslik": "autobus → autobusom · taksi → taksijem · kola → kolima",
+      "ornekSr": "Idem autobusom, taksijem ili kolima.",
+      "startMs": 220,
+      "endMs": 28718,
+      "startFrame": 7,
+      "endFrame": 862,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "arac_donusum",
+          "lang": "tr",
+          "text": "Türkçede bir taşıta binip giderken otobüsle veya trenle deriz. Sırpçada bu anlam aracın sonuna getirilen om ya da em ekiyle verilir: autobusom, vozom, avionom, biciklom, brodom.",
+          "startMs": 220,
+          "endMs": 12181,
+          "startFrame": 7,
+          "endFrame": 365
+        },
+        {
+          "index": 2,
+          "sahneId": "arac_donusum",
+          "lang": "tr",
+          "text": "İki özel biçime dikkat et. Sonu i ile biten taksi sözcüğü taksijem olur. Arabayla derken kullandığımız kola ise zaten çoğul biçimdir ve kolima alır; metro ise iki o ile metroom yazılır.",
+          "startMs": 12421,
+          "endMs": 28358,
+          "startFrame": 373,
+          "endFrame": 851
+        }
+      ]
+    },
+    {
+      "id": "peske_tahmin",
+      "baslik": "2. peške & sa Tuzağı",
+      "altyaziBaslik": "Yürüyerek peške Değişmez · Araçta sa Konmaz (Aktif Tahmin)",
+      "ornekSr": "Ne idem autobusom, idem peške.",
+      "startMs": 28718,
+      "endMs": 63336,
+      "startFrame": 862,
+      "endFrame": 1900,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "peske_tahmin",
+          "lang": "tr",
+          "text": "Türkçedeki yürüyerek ifadesi Sırpçada değişmeyen bir zarftır ve peške ya da pešice denir; buna om eki eklenmez.",
+          "startMs": 28718,
+          "endMs": 36407,
+          "startFrame": 862,
+          "endFrame": 1092
+        },
+        {
+          "index": 4,
+          "sahneId": "peske_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Otobüsle gitmiyorum, yürüyerek gidiyorum cümlesi hangisidir? Birinci seçenek: Ne idem sa autobusom, idem peškom. İkinci seçenek: Ne idem autobusom, idem peške. Hangisi doğru, düşün!",
+          "startMs": 36627,
+          "endMs": 51404,
+          "startFrame": 1099,
+          "endFrame": 1542
+        },
+        {
+          "index": 5,
+          "sahneId": "peske_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ne idem autobusom, idem peške. Çünkü ulaşım araçlarında sa kullanılmaz ve yürüyerek sözcüğünün doğru biçimi peške olur.",
+          "startMs": 52954,
+          "endMs": 62976,
+          "startFrame": 1589,
+          "endFrame": 1889
+        }
+      ]
+    },
+    {
+      "id": "arac_ozet",
+      "baslik": "3. Tam Liste & Özet",
+      "altyaziBaslik": "sa Olmadan Instrumental · Okula/İşe Ulaşım Özeti",
+      "ornekSr": "Idu u centar metroom.",
+      "startMs": 63336,
+      "endMs": 84520,
+      "startFrame": 1900,
+      "endFrame": 2536,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "arac_ozet",
+          "lang": "tr",
+          "text": "Kısa bir eşleştirme hatırlayalım. Türkçedeki ile anlamını veren sa edatını yalnız bir insanla veya kahveye süt katarken kullanırız; araçlarda ise her zaman edatsız taksijem ve biciklom deriz.",
+          "startMs": 63336,
+          "endMs": 76813,
+          "startFrame": 1900,
+          "endFrame": 2304
+        },
+        {
+          "index": 7,
+          "sahneId": "arac_ozet",
+          "lang": "tr",
+          "text": "Özetle araç hâli autobusom, vozom, avionom, taksijem, kolima, yürüyerek ise peške ile kurulur.",
+          "startMs": 77053,
+          "endMs": 84120,
+          "startFrame": 2312,
+          "endFrame": 2524
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "arac_donusum",
+      "lang": "tr",
+      "text": "Türkçede bir taşıta binip giderken otobüsle veya trenle deriz. Sırpçada bu anlam aracın sonuna getirilen om ya da em ekiyle verilir: autobusom, vozom, avionom, biciklom, brodom.",
+      "startMs": 220,
+      "endMs": 12181,
+      "startFrame": 7,
+      "endFrame": 365
+    },
+    {
+      "index": 2,
+      "sahneId": "arac_donusum",
+      "lang": "tr",
+      "text": "İki özel biçime dikkat et. Sonu i ile biten taksi sözcüğü taksijem olur. Arabayla derken kullandığımız kola ise zaten çoğul biçimdir ve kolima alır; metro ise iki o ile metroom yazılır.",
+      "startMs": 12421,
+      "endMs": 28358,
+      "startFrame": 373,
+      "endFrame": 851
+    },
+    {
+      "index": 3,
+      "sahneId": "peske_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki yürüyerek ifadesi Sırpçada değişmeyen bir zarftır ve peške ya da pešice denir; buna om eki eklenmez.",
+      "startMs": 28718,
+      "endMs": 36407,
+      "startFrame": 862,
+      "endFrame": 1092
+    },
+    {
+      "index": 4,
+      "sahneId": "peske_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Otobüsle gitmiyorum, yürüyerek gidiyorum cümlesi hangisidir? Birinci seçenek: Ne idem sa autobusom, idem peškom. İkinci seçenek: Ne idem autobusom, idem peške. Hangisi doğru, düşün!",
+      "startMs": 36627,
+      "endMs": 51404,
+      "startFrame": 1099,
+      "endFrame": 1542
+    },
+    {
+      "index": 5,
+      "sahneId": "peske_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ne idem autobusom, idem peške. Çünkü ulaşım araçlarında sa kullanılmaz ve yürüyerek sözcüğünün doğru biçimi peške olur.",
+      "startMs": 52954,
+      "endMs": 62976,
+      "startFrame": 1589,
+      "endFrame": 1889
+    },
+    {
+      "index": 6,
+      "sahneId": "arac_ozet",
+      "lang": "tr",
+      "text": "Kısa bir eşleştirme hatırlayalım. Türkçedeki ile anlamını veren sa edatını yalnız bir insanla veya kahveye süt katarken kullanırız; araçlarda ise her zaman edatsız taksijem ve biciklom deriz.",
+      "startMs": 63336,
+      "endMs": 76813,
+      "startFrame": 1900,
+      "endFrame": 2304
+    },
+    {
+      "index": 7,
+      "sahneId": "arac_ozet",
+      "lang": "tr",
+      "text": "Özetle araç hâli autobusom, vozom, avionom, taksijem, kolima, yürüyerek ise peške ile kurulur.",
+      "startMs": 77053,
+      "endMs": 84120,
+      "startFrame": 2312,
+      "endFrame": 2524
+    }
+  ]
+}

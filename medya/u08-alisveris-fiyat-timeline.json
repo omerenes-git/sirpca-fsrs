@@ -1,0 +1,293 @@
+{
+  "id": "u08-alisveris-fiyat",
+  "unite": "unite-08",
+  "baslik": "Alışveriş, Fiyat ve Ödeme: košta/koštaju, İşaret Sıfatları, moći ve Araç Hâli",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 152221,
+  "durationInFrames": 4567,
+  "sahneler": [
+    {
+      "id": "fiyat_ve_isaret_donusum",
+      "baslik": "1. Fiyat & İşaret Uyumu",
+      "altyaziBaslik": "košta / koštaju · ovaj/ova/ovo → ovu crvenu majicu",
+      "ornekSr": "Koliko košta ova crvena majica? Kupujem ovu crvenu majicu.",
+      "startMs": 220,
+      "endMs": 31571,
+      "startFrame": 7,
+      "endFrame": 947,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "fiyat_ve_isaret_donusum",
+          "lang": "tr",
+          "text": "Alışverişte fiyat sorarken tekil üründe Koliko košta?, ayakkabı ve pantolon gibi çoğul giysilerde ise Koliko koštaju? deriz. Türkçedeki bu, şu, o ayrımı Sırpçada yakınlık ve cinsiyete göre ovaj, ova, ovo olarak kurulur.",
+          "startMs": 220,
+          "endMs": 15753,
+          "startFrame": 7,
+          "endFrame": 473
+        },
+        {
+          "index": 2,
+          "sahneId": "fiyat_ve_isaret_donusum",
+          "lang": "tr",
+          "text": "Türkçede sıfatlar isimle ek paylaşmaz ama Sırpçada nesne yaparken dişil işaret sıfatı, renk ve isim birlikte u sesine döner. Örneğin özne Ova crvena majica iken, onu alıyorum derken Kupujem ovu crvenu majicu. deriz.",
+          "startMs": 15993,
+          "endMs": 31211,
+          "startFrame": 480,
+          "endFrame": 936
+        }
+      ]
+    },
+    {
+      "id": "moci_sandvic",
+      "baslik": "2. İzin & Yeterlik",
+      "altyaziBaslik": "moći (mogu, možeš…) + da + çekimli fiil",
+      "ornekSr": "Mogu li da probam ovu jaknu?",
+      "startMs": 31571,
+      "endMs": 59660,
+      "startFrame": 947,
+      "endFrame": 1790,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "moci_sandvic",
+          "lang": "tr",
+          "text": "Mağazada deneyebilir miyim veya ödeyebilir miyim demek için Türkçedeki ebilmek karşılığı olan moći fiili kullanılır. Bu fiil şahsa göre mogu, možeš, može, možemo, možete diye çekilir.",
+          "startMs": 31571,
+          "endMs": 44166,
+          "startFrame": 947,
+          "endFrame": 1325
+        },
+        {
+          "index": 4,
+          "sahneId": "moci_sandvic",
+          "lang": "tr",
+          "text": "Önemli fark şudur: Belgrad Sırpçasında arkadan gelen fiil mastar kalmaz, da bağlacından sonra o da çekimlenir. Bu ceket için Mogu li da probam ovu jaknu? veya kartla ödemek için Mogu li da platim karticom? deriz.",
+          "startMs": 44406,
+          "endMs": 59300,
+          "startFrame": 1332,
+          "endFrame": 1779
+        }
+      ]
+    },
+    {
+      "id": "odeme_tahmin",
+      "baslik": "3. Ödeme Aracı Tuzağı",
+      "altyaziBaslik": "Instrumental Araç Hâli: sa Konmaz (Aktif Tahmin)",
+      "ornekSr": "Plaćam karticom.",
+      "startMs": 59660,
+      "endMs": 99789,
+      "startFrame": 1790,
+      "endFrame": 2994,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "odeme_tahmin",
+          "lang": "tr",
+          "text": "Kasada ödeme şeklini söylerken Türkçedeki kartla ve nakitle ifadeleri Sırpçada edatsız araç hâliyle kurulur. Türk öğrenciler sıkça araçtan önce sa koyma hatası yapar ama ödeme yönteminde sa kesinlikle kullanılmaz.",
+          "startMs": 59660,
+          "endMs": 74553,
+          "startFrame": 1790,
+          "endFrame": 2237
+        },
+        {
+          "index": 6,
+          "sahneId": "odeme_tahmin",
+          "lang": "tr",
+          "text": "Şimdi tahmin et. Kartla ödüyorum cümlesi hangisidir? Birinci seçenek: Plaćam sa kartica. İkinci seçenek: Plaćam karticom. Hangisi doğru, düşün!",
+          "startMs": 74773,
+          "endMs": 86351,
+          "startFrame": 2243,
+          "endFrame": 2591
+        },
+        {
+          "index": 7,
+          "sahneId": "odeme_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Plaćam karticom. İsim sonuna gelen om eki Türkçedeki ile anlamını zaten verir. Aynı şekilde nakit ödüyorum derken Plaćam gotovinom. denir.",
+          "startMs": 87901,
+          "endMs": 99429,
+          "startFrame": 2637,
+          "endFrame": 2983
+        }
+      ]
+    },
+    {
+      "id": "cogul_nesne_kopru",
+      "baslik": "4. Çoğul Nesne & Sayı",
+      "altyaziBaslik": "Dişil -e (majice) vs Cansız Eril -e (sendviče) vs 2–4 (-a)",
+      "ornekSr": "Kupujem sveže sendviče i dve jabuke.",
+      "startMs": 99789,
+      "endMs": 125654,
+      "startFrame": 2994,
+      "endFrame": 3770,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "cogul_nesne_kopru",
+          "lang": "tr",
+          "text": "Birden fazla ürünü satın alırken çoğul nesne ekine dikkat etmeliyiz. Dişil isimlerde yalın çoğul da nesne çoğulu da aynıdır: majice, cipele, jabuke.",
+          "startMs": 99789,
+          "endMs": 110364,
+          "startFrame": 2994,
+          "endFrame": 3311
+        },
+        {
+          "index": 9,
+          "sahneId": "cogul_nesne_kopru",
+          "lang": "tr",
+          "text": "Cansız eril isimlerde ise yalın çoğul sendviči iken, doğrudan nesneye dönünce e alır ve Kupujem sendviče. olur. Ancak önünde iki gibi bir sayı varsa sayı kuralı ağır basar ve Kupujem dva sendviča. denir.",
+          "startMs": 110604,
+          "endMs": 125294,
+          "startFrame": 3318,
+          "endFrame": 3759
+        }
+      ]
+    },
+    {
+      "id": "u08_ozet",
+      "baslik": "5. Ünite 8 Özeti",
+      "altyaziBaslik": "beo/bela · u plavoj boji · Ünite 8 Altın Özet",
+      "ornekSr": "Imate li ovo u plavoj boji? Uzimam je, plaćam karticom.",
+      "startMs": 125654,
+      "endMs": 152221,
+      "startFrame": 3770,
+      "endFrame": 4567,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u08_ozet",
+          "lang": "tr",
+          "text": "İki küçük ama kritik mağaza ayrıntısını daha ekleyelim. Beyaz sıfatı erkek biçimde beo iken dişilde bela košulja olur. Renk sorarken içinde anlamındaki edatla u plavoj boji kalıbını kullanırız.",
+          "startMs": 125654,
+          "endMs": 140269,
+          "startFrame": 3770,
+          "endFrame": 4208
+        },
+        {
+          "index": 11,
+          "sahneId": "u08_ozet",
+          "lang": "tr",
+          "text": "Özetle tekilde Koliko košta?, çoğulda Koliko koštaju?, beş bin dinarda pet hiljada dinara, dişil nesnede ovu crvenu majicu ve ödemede karticom diyoruz.",
+          "startMs": 140509,
+          "endMs": 151821,
+          "startFrame": 4215,
+          "endFrame": 4555
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "fiyat_ve_isaret_donusum",
+      "lang": "tr",
+      "text": "Alışverişte fiyat sorarken tekil üründe Koliko košta?, ayakkabı ve pantolon gibi çoğul giysilerde ise Koliko koštaju? deriz. Türkçedeki bu, şu, o ayrımı Sırpçada yakınlık ve cinsiyete göre ovaj, ova, ovo olarak kurulur.",
+      "startMs": 220,
+      "endMs": 15753,
+      "startFrame": 7,
+      "endFrame": 473
+    },
+    {
+      "index": 2,
+      "sahneId": "fiyat_ve_isaret_donusum",
+      "lang": "tr",
+      "text": "Türkçede sıfatlar isimle ek paylaşmaz ama Sırpçada nesne yaparken dişil işaret sıfatı, renk ve isim birlikte u sesine döner. Örneğin özne Ova crvena majica iken, onu alıyorum derken Kupujem ovu crvenu majicu. deriz.",
+      "startMs": 15993,
+      "endMs": 31211,
+      "startFrame": 480,
+      "endFrame": 936
+    },
+    {
+      "index": 3,
+      "sahneId": "moci_sandvic",
+      "lang": "tr",
+      "text": "Mağazada deneyebilir miyim veya ödeyebilir miyim demek için Türkçedeki ebilmek karşılığı olan moći fiili kullanılır. Bu fiil şahsa göre mogu, možeš, može, možemo, možete diye çekilir.",
+      "startMs": 31571,
+      "endMs": 44166,
+      "startFrame": 947,
+      "endFrame": 1325
+    },
+    {
+      "index": 4,
+      "sahneId": "moci_sandvic",
+      "lang": "tr",
+      "text": "Önemli fark şudur: Belgrad Sırpçasında arkadan gelen fiil mastar kalmaz, da bağlacından sonra o da çekimlenir. Bu ceket için Mogu li da probam ovu jaknu? veya kartla ödemek için Mogu li da platim karticom? deriz.",
+      "startMs": 44406,
+      "endMs": 59300,
+      "startFrame": 1332,
+      "endFrame": 1779
+    },
+    {
+      "index": 5,
+      "sahneId": "odeme_tahmin",
+      "lang": "tr",
+      "text": "Kasada ödeme şeklini söylerken Türkçedeki kartla ve nakitle ifadeleri Sırpçada edatsız araç hâliyle kurulur. Türk öğrenciler sıkça araçtan önce sa koyma hatası yapar ama ödeme yönteminde sa kesinlikle kullanılmaz.",
+      "startMs": 59660,
+      "endMs": 74553,
+      "startFrame": 1790,
+      "endFrame": 2237
+    },
+    {
+      "index": 6,
+      "sahneId": "odeme_tahmin",
+      "lang": "tr",
+      "text": "Şimdi tahmin et. Kartla ödüyorum cümlesi hangisidir? Birinci seçenek: Plaćam sa kartica. İkinci seçenek: Plaćam karticom. Hangisi doğru, düşün!",
+      "startMs": 74773,
+      "endMs": 86351,
+      "startFrame": 2243,
+      "endFrame": 2591
+    },
+    {
+      "index": 7,
+      "sahneId": "odeme_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Plaćam karticom. İsim sonuna gelen om eki Türkçedeki ile anlamını zaten verir. Aynı şekilde nakit ödüyorum derken Plaćam gotovinom. denir.",
+      "startMs": 87901,
+      "endMs": 99429,
+      "startFrame": 2637,
+      "endFrame": 2983
+    },
+    {
+      "index": 8,
+      "sahneId": "cogul_nesne_kopru",
+      "lang": "tr",
+      "text": "Birden fazla ürünü satın alırken çoğul nesne ekine dikkat etmeliyiz. Dişil isimlerde yalın çoğul da nesne çoğulu da aynıdır: majice, cipele, jabuke.",
+      "startMs": 99789,
+      "endMs": 110364,
+      "startFrame": 2994,
+      "endFrame": 3311
+    },
+    {
+      "index": 9,
+      "sahneId": "cogul_nesne_kopru",
+      "lang": "tr",
+      "text": "Cansız eril isimlerde ise yalın çoğul sendviči iken, doğrudan nesneye dönünce e alır ve Kupujem sendviče. olur. Ancak önünde iki gibi bir sayı varsa sayı kuralı ağır basar ve Kupujem dva sendviča. denir.",
+      "startMs": 110604,
+      "endMs": 125294,
+      "startFrame": 3318,
+      "endFrame": 3759
+    },
+    {
+      "index": 10,
+      "sahneId": "u08_ozet",
+      "lang": "tr",
+      "text": "İki küçük ama kritik mağaza ayrıntısını daha ekleyelim. Beyaz sıfatı erkek biçimde beo iken dişilde bela košulja olur. Renk sorarken içinde anlamındaki edatla u plavoj boji kalıbını kullanırız.",
+      "startMs": 125654,
+      "endMs": 140269,
+      "startFrame": 3770,
+      "endFrame": 4208
+    },
+    {
+      "index": 11,
+      "sahneId": "u08_ozet",
+      "lang": "tr",
+      "text": "Özetle tekilde Koliko košta?, çoğulda Koliko koštaju?, beş bin dinarda pet hiljada dinara, dişil nesnede ovu crvenu majicu ve ödemede karticom diyoruz.",
+      "startMs": 140509,
+      "endMs": 151821,
+      "startFrame": 4215,
+      "endFrame": 4555
+    }
+  ]
+}

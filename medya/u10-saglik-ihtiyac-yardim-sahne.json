@@ -1,0 +1,548 @@
+{
+  "surum": 3,
+  "id": "u10-saglik-ihtiyac-yardim",
+  "unite": "unite-10",
+  "sahneler": [
+    {
+      "id": "boli_treba_kopru",
+      "baslik": "1. Boli me & Treba mi Mantığı",
+      "altyaziBaslik": "Türkçe vs Sırpça Mantığı: Organ ve Gereken Şey Öznedir!",
+      "ornekSr": "Boli me glava i treba mi odmor.",
+      "startMs": 220,
+      "endMs": 30876,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Türkçe vs Sırpça Köprüsü: Boli me (Beni) & Treba mi (Bana)",
+        "etiket": "Fiil Organ/Eşyanın Tekil-Çoğuluna Uyar!",
+        "trParca": "Başım ağrıyor →",
+        "trFiil": "Özne = Organ / Eşya",
+        "slotlar": [
+          {
+            "metin": "Boli me glava.",
+            "alt": "me = beni (Akuzativ)",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "Bole me leđa.",
+            "alt": "leđa yalnız çoğul!",
+            "rol": "warn",
+            "gosterMs": 8197
+          },
+          {
+            "metin": "Treba mi voda.",
+            "alt": "mi = bana · voda özne!",
+            "rol": "ok",
+            "gosterMs": 16001
+          }
+        ],
+        "parantezBaslik": "Ağrıyan Şey & Gereken Şey Nominativ (Özne) Kalır",
+        "parantezBasMs": 21981,
+        "parantezBitMs": 24381
+      }
+    },
+    {
+      "id": "zorunluluk_donusum",
+      "baslik": "2. morati da vs treba da",
+      "altyaziBaslik": "moram/moramo da + çekim · Kişisiz treba da + se 2. Sıra",
+      "ornekSr": "Moram da pijem vodu i treba da se odmaram.",
+      "startMs": 30876,
+      "endMs": 55192,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "moram/moramo da + çekim · Kişisiz treba da + se 2. Sıra",
+        "durumlar": [
+          {
+            "ms": 30876,
+            "etiket": "morati (Özneyle Çekilir) + da + Çekimli Fiil",
+            "aciklama": "moram / moraš / moramo + da + aynı kişide fiil; ne moram da = zorunda değilim.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Moram da pijem.",
+                "alt": "zorundayım",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Ne moram da radim.",
+                "alt": "zorunda değilim",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 43872,
+            "etiket": "Kişisiz treba da (Değişmez!) + se Sırası",
+            "aciklama": "treba da tüm öznelerde aynıdır; dönüşlü se bağlaç da arkasına gelir!",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Treba da se odmaram.",
+                "alt": "da + se + fiil!",
+                "rol": "ok"
+              },
+              {
+                "id": "p2",
+                "metin": "Treba da pijemo vodu.",
+                "alt": "kişisiz treba",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ihtiyac_tahmin",
+      "baslik": "3. Klitik & Hâl Tuzağı",
+      "altyaziBaslik": "Treba mi voda (Nominativ) · leđa → bole · mi/me Başta Duramaz",
+      "ornekSr": "Bole me leđa i treba mi voda.",
+      "startMs": 55192,
+      "endMs": 93520,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ leđa Tekil Olmaz & voda Nesne Değil",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Boli",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " me leđa i treba mi ",
+                "rol": "notr"
+              },
+              {
+                "metin": "vodu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 55442
+          },
+          {
+            "baslik": "✓ Çoğul bole + Yalın Özne voda",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Bole",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " me leđa i treba mi ",
+                "rol": "notr"
+              },
+              {
+                "metin": "voda",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 60897
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Sırtım ağrıyor ve suya ihtiyacım var'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Boli me leđa i treba mi vodu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Bole me leđa i treba mi voda."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! leđa yalnız çoğuldur (bole); treba mi sonrası gereken şey Nominativdir (voda).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! leđa çoğul fiil bole ister, treba mi sonrası vodu değil voda olur.",
+          "kilitDurum": "Cevap: Bole me leđa i treba mi voda.",
+          "kilitMesaj": "Doğru cevap: Bole me leđa i treba mi voda.",
+          "soruBasMs": 66385,
+          "geriSayimBasMs": 80264,
+          "geriSayimBitMs": 81814,
+          "cevapBasMs": 81814
+        }
+      }
+    },
+    {
+      "id": "durum_araya_sikis",
+      "baslik": "4. Belirti, Sıfat & Emir",
+      "altyaziBaslik": "Osećam se loše · Bolestan/Bolesna sam · Pijte! / Odmorite se!",
+      "ornekSr": "Bolesna sam i osećam se loše.",
+      "startMs": 93520,
+      "endMs": 120039,
+      "sablon": "araya_sikis",
+      "veri": {
+        "ustBaslik": "Klitik Kuralı: Konuşmacı Sıfatı vs ",
+        "ustOnEk": "se",
+        "ustGovde": " 2. Konum Yerleşimi",
+        "etiket": "loše Zarf (Değişmez) · bolestan/a (Uyumlu)",
+        "onEk": {
+          "metin": "Osećam",
+          "alt": "1. vurgulu öge"
+        },
+        "ortaEk": {
+          "metin": "se",
+          "alt": "2. konum klitik"
+        },
+        "govdeEk": {
+          "metin": "loše / bolje.",
+          "alt": "değişmeyen zarf"
+        },
+        "ayrilmaMs": 100762,
+        "sonuc": "Osećam se loše.",
+        "ornekler": [
+          {
+            "bas": "Bolest",
+            "orta": "an / na",
+            "son": " sam"
+          },
+          {
+            "bas": "Imam ",
+            "orta": "temperaturu",
+            "son": ""
+          }
+        ],
+        "ornekGosterMs": 108445,
+        "cumleParcalari": [
+          {
+            "metin": "Pijte mnogo vode",
+            "rol": "acc"
+          },
+          {
+            "metin": " i ",
+            "rol": "notr"
+          },
+          {
+            "metin": "odmarajte se!",
+            "rol": "ok"
+          }
+        ],
+        "cumleGosterMs": 114190
+      }
+    },
+    {
+      "id": "u10_ozet",
+      "baslik": "5. Ünite 10 Özeti",
+      "altyaziBaslik": "Boli/Bole me · Treba/Trebaju mi · Ünite 10 Altın Özet",
+      "ornekSr": "Bole me zubi i treba mi lekar.",
+      "startMs": 120039,
+      "endMs": 141912,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Düzensiz Çoğul Organlar (bole)",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "oko → oči · uvo → uši · zub → zubi · leđa",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 120239
+          },
+          {
+            "baslik": "Eczane & Doktorda Kalıplar",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Imate li nešto za kašalj? · Tri puta dnevno, posle jela.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 125869
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 10 ALTIN ÖZET",
+        "ozetGosterMs": 134601,
+        "ozetParcalar": [
+          {
+            "metin": "Boli/Bole me",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Treba/Trebaju mi + Nom",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "moram da / treba da se",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "boli_treba_kopru",
+      "lang": "tr",
+      "text": "Türkçede başım ağrıyor veya suya ihtiyacım var derken özne benimdir. Sırpçada mantık tamamen tersidir. Ağrıyan organ ve gereken şey cümlenin öznesidir; kelimesi kelimesine baş beni ağrıtıyor ve bana su lazım denir.",
+      "startMs": 220,
+      "endMs": 15561
+    },
+    {
+      "index": 2,
+      "sahneId": "boli_treba_kopru",
+      "lang": "tr",
+      "text": "Bu yüzden ağrıda beni anlamına gelen me, ihtiyaçta ise bana anlamına gelen mi zamiri kullanılır. Özne tekilse Boli me glava. ve Treba mi voda, çoğulsa Bole me zubi. ve Trebaju mi lekovi. olur.",
+      "startMs": 15801,
+      "endMs": 30516
+    },
+    {
+      "index": 3,
+      "sahneId": "zorunluluk_donusum",
+      "lang": "tr",
+      "text": "Doktor önerisinde zorunluluk için morati fiili özneye göre çekilir ve ardından da ile çekimli fiil gelir: Moram da idem kod zubara. Olumsuz Ne moram da radim. yasak değil, zorunda değilim demektir.",
+      "startMs": 30876,
+      "endMs": 43632
+    },
+    {
+      "index": 4,
+      "sahneId": "zorunluluk_donusum",
+      "lang": "tr",
+      "text": "Gereklilik anlatan treba da kalıbı ise kişisizdir ve daima tekil kalır; dönüşlü se parçası bağlaçtan hemen sonra gelir: Treba da se odmaram. ve Treba da pijemo vodu.",
+      "startMs": 43872,
+      "endMs": 54832
+    },
+    {
+      "index": 5,
+      "sahneId": "ihtiyac_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler iki şeyi sık karıştırır. Birincisi sırt anlamına gelen leđa sözcüğünü tekil sanmak, ikincisi ise ihtiyaç cümlesindeki suya u eki koyup nesne yapmaktır.",
+      "startMs": 55192,
+      "endMs": 66165
+    },
+    {
+      "index": 6,
+      "sahneId": "ihtiyac_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sırtım ağrıyor ve suya ihtiyacım var cümlesi hangisidir? Birinci seçenek: Boli me leđa i treba mi vodu. İkinci seçenek: Bole me leđa i treba mi voda. Hangisi doğru, düşün!",
+      "startMs": 66385,
+      "endMs": 80264
+    },
+    {
+      "index": 7,
+      "sahneId": "ihtiyac_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Bole me leđa i treba mi voda. Çünkü leđa daima çoğuldur ve bole alır; su ise ihtiyaç kalıbında özne olduğu için voda olarak kalır.",
+      "startMs": 81814,
+      "endMs": 93160
+    },
+    {
+      "index": 8,
+      "sahneId": "durum_araya_sikis",
+      "lang": "tr",
+      "text": "Kendini nasıl hissettiğini anlatırken Osećam se loše. veya Osećam se dobro. deriz; buradaki zarf kadın erkek fark etmez aynı kalır. Sıfat kullanırsak erkek Bolestan sam, kadın ise Bolesna sam. der.",
+      "startMs": 93520,
+      "endMs": 108005
+    },
+    {
+      "index": 9,
+      "sahneId": "durum_araya_sikis",
+      "lang": "tr",
+      "text": "Belirtilerde ise Imam temperaturu. ve Imam kašalj. kalıpları kullanılır. Doktor ya da eczacı resmî tavsiyede çoğul emir verir: Pijte mnogo vode i odmarajte se!",
+      "startMs": 108245,
+      "endMs": 119679
+    },
+    {
+      "index": 10,
+      "sahneId": "u10_ozet",
+      "lang": "tr",
+      "text": "Düzensiz organ çoğullarını da cebimize koyalım: gözler oči, kulaklar uši, dişler zubi ve sırt leđa her zaman çoğul fiil bole ile kullanılır.",
+      "startMs": 120039,
+      "endMs": 130640
+    },
+    {
+      "index": 11,
+      "sahneId": "u10_ozet",
+      "lang": "tr",
+      "text": "Özetle ağrıda Boli me glava. ve Bole me leđa, ihtiyaçta Treba mi lek. ve Trebaju mi lekovi, zorunlulukta Moram da se odmaram. kalıbını kurarız.",
+      "startMs": 130880,
+      "endMs": 141512
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Sağlık Klitik & Özne Laboratuvarı",
+    "aciklama": "Durumu seç; me (beni) / mi (bana) / se kısa zamirlerinin 2. konumunu ve fiil uyumunu gör.",
+    "durumlar": [
+      {
+        "id": "agri_t",
+        "etiket": "Ağrı Tekil (Boli me)",
+        "kural": "glava tekil özne → boli; kısa Akuzativ zamir me (beni) 2. sıradadır.",
+        "parcalar": [
+          {
+            "id": "f",
+            "metin": "Boli",
+            "alt": "tekil fiil",
+            "rol": "acc"
+          },
+          {
+            "id": "k",
+            "metin": "me",
+            "alt": "2. konum (beni)",
+            "rol": "warn"
+          },
+          {
+            "id": "o",
+            "metin": "glava.",
+            "alt": "tekil özne",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "agri_c",
+        "etiket": "Ağrı Çoğul (Bole me)",
+        "kural": "leđa / oči / uši / zubi çoğuldur → fiil bole olur; me 2. sıradadır.",
+        "parcalar": [
+          {
+            "id": "f",
+            "metin": "Bole",
+            "alt": "çoğul fiil!",
+            "rol": "acc"
+          },
+          {
+            "id": "k",
+            "metin": "me",
+            "alt": "2. konum (beni)",
+            "rol": "warn"
+          },
+          {
+            "id": "o",
+            "metin": "leđa i oči.",
+            "alt": "çoğul organlar",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "ihtiyac_c",
+        "etiket": "İhtiyaç (Trebaju mi)",
+        "kural": "lekovi çoğul özne → trebaju; kısa Dativ zamir mi (bana) 2. sıradadır.",
+        "parcalar": [
+          {
+            "id": "f",
+            "metin": "Trebaju",
+            "alt": "çoğul fiil!",
+            "rol": "acc"
+          },
+          {
+            "id": "k",
+            "metin": "mi",
+            "alt": "2. konum (bana)",
+            "rol": "warn"
+          },
+          {
+            "id": "o",
+            "metin": "lekovi.",
+            "alt": "Nominativ özne",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "treba_se",
+        "etiket": "Gereklilik (Treba da se)",
+        "kural": "Kişisiz treba da değişmez; dönüşlü se da bağlacının hemen ardına gelir.",
+        "parcalar": [
+          {
+            "id": "f",
+            "metin": "Treba",
+            "alt": "kişisiz fiil",
+            "rol": "acc"
+          },
+          {
+            "id": "k",
+            "metin": "da se",
+            "alt": "da + dönüşlü se",
+            "rol": "warn"
+          },
+          {
+            "id": "o",
+            "metin": "odmaram.",
+            "alt": "1. tekil çekim",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Sırtım ve başım ağrıyor.",
+        "kelimeler": [
+          "Bole",
+          "me",
+          "leđa",
+          "i",
+          "boli",
+          "me",
+          "glava."
+        ],
+        "alternatifler": [
+          "Boli me glava i bole me leđa."
+        ],
+        "kural": "leđa çoğul (bole), glava tekil (boli)."
+      },
+      {
+        "tr": "İlaçlara ihtiyacımız var.",
+        "kelimeler": [
+          "Trebaju",
+          "nam",
+          "lekovi."
+        ],
+        "alternatifler": [
+          "Nama trebaju lekovi."
+        ],
+        "kural": "lekovi çoğul → trebaju; 1. çoğul Dativ nam."
+      },
+      {
+        "tr": "Kötü hissediyorum.",
+        "kelimeler": [
+          "Osećam",
+          "se",
+          "loše."
+        ],
+        "alternatifler": [
+          "Ja se osećam loše."
+        ],
+        "kural": "se 2. konumda; loše zarf olduğu için değişmez."
+      }
+    ]
+  }
+}

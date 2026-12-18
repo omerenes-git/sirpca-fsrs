@@ -1,0 +1,407 @@
+{
+  "surum": 3,
+  "id": "u13-alt-01-meslek-cinsiyeti",
+  "unite": "unite-13",
+  "sahneler": [
+    {
+      "id": "meslek_cinsiyet_tablo",
+      "baslik": "1. Eril vs Dişil Meslekler",
+      "altyaziBaslik": "Türkçede Tek Sözcük → Sırpçada -ka / -ica / -kinja Eki",
+      "ornekSr": "On je programer, a ona je programerka.",
+      "startMs": 220,
+      "endMs": 32656,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "Mesleklerde Eril → Dişil Dönüşüm Tablosu",
+        "etiket": "Artikel (jedan/jedna) Konmaz",
+        "sutunlar": [
+          "Eril",
+          "Dişil (-ka / -ica / -kinja)",
+          "Türkçe"
+        ],
+        "satirlar": [
+          {
+            "rol": "acc",
+            "hucreler": [
+              "programer · inženjer · novinar",
+              {
+                "metin": "programerka · inženjerka · novinarka",
+                "rol": "acc"
+              },
+              "yazılımcı / mühendis / gazeteci"
+            ],
+            "gosterMs": 420,
+            "odakBasMs": 470,
+            "odakBitMs": 9356
+          },
+          {
+            "rol": "warn",
+            "hucreler": [
+              "kuvar · konobar · prodavac",
+              {
+                "metin": "kuvarica · konobarica · prodavačica",
+                "rol": "warn"
+              },
+              "aşçı / garson / satıcı"
+            ],
+            "gosterMs": 9356,
+            "odakBasMs": 9356,
+            "odakBitMs": 18031
+          },
+          {
+            "rol": "ok",
+            "hucreler": [
+              "policajac · student",
+              {
+                "metin": "policajka · studentkinja",
+                "rol": "ok"
+              },
+              "polis / üniversite öğrencisi"
+            ],
+            "gosterMs": 18031,
+            "odakBasMs": 18181,
+            "odakBitMs": 27303
+          }
+        ],
+        "altNot": {
+          "rol": "warn",
+          "parcalar": [
+            {
+              "metin": "Kural: ",
+              "rol": "warn"
+            },
+            {
+              "metin": "✗ On je jedan programer → ✓ On je programer.",
+              "rol": "ok"
+            }
+          ],
+          "gosterMs": 27303
+        }
+      }
+    },
+    {
+      "id": "meslek_cinsiyet_tahmin",
+      "baslik": "2. Cinsiyet Uyumu Tuzağı",
+      "altyaziBaslik": "Marija (Kadın) → doktorka / lekarka (Aktif Tahmin)",
+      "ornekSr": "Marija je doktorka u bolnici.",
+      "startMs": 32656,
+      "endMs": 64441,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Kadın Öznede Eril Meslek Kalmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Marija je ",
+                "rol": "bad"
+              },
+              {
+                "metin": "doktor",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " u bolnici.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 32906
+          },
+          {
+            "baslik": "✓ Özne + Meslek Cinsiyet Uyumu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Marija je ",
+                "rol": "ok"
+              },
+              {
+                "metin": "doktorka / lekarka",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 35575
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Marija hastanede doktor'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Marija je doktor u bolnici."
+            },
+            {
+              "id": "dogru",
+              "metin": "Marija je doktorka u bolnici."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Marija kadın olduğu için doktorka (veya lekarka) kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Kadın öznede eril doktor yerine doktorka / lekarka kullanılır.",
+          "kilitDurum": "Cevap: Marija je doktorka u bolnici.",
+          "kilitMesaj": "Doğru cevap: Marija je doktorka u bolnici. | Marija je lekarka u bolnici.",
+          "soruBasMs": 38490,
+          "geriSayimBasMs": 51523,
+          "geriSayimBitMs": 53073,
+          "cevapBasMs": 53073
+        }
+      }
+    },
+    {
+      "id": "meslek_cinsiyet_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Marko je novinar, a Ana je novinarka · Artikel Yok",
+      "ornekSr": "Marko je novinar, a Ana je novinarka.",
+      "startMs": 64441,
+      "endMs": 83848,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Artikel Kullanılmaz",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "On je inženjer. · Ona je inženjerka.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 64641
+          },
+          {
+            "baslik": "Dikkat: prodavac → prodavačica",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "prodavac → prodavačica · policajac → policajka",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 70461
+          }
+        ],
+        "ozetBaslik": "MESLEK CİNSİYETİ ÖZETİ",
+        "ozetGosterMs": 78364,
+        "ozetParcalar": [
+          {
+            "metin": "-ka: programerka",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-ica: kuvarica / konobarica",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-kinja: studentkinja",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "meslek_cinsiyet_tablo",
+      "lang": "tr",
+      "text": "Türkçede doktor, mühendis, gazeteci ya da garson dediğimizde kadın ve erkek için aynı kelimeyi kullanırız. Sırpçada ise konuşulan kişinin cinsiyetine göre meslek adı değişir; kadın biçimi en çok ka ekiyle kurulur: profesorka, doktorka, inženjerka, novinarka.",
+      "startMs": 220,
+      "endMs": 17791
+    },
+    {
+      "index": 2,
+      "sahneId": "meslek_cinsiyet_tablo",
+      "lang": "tr",
+      "text": "İkinci yaygın ek itsa ekidir: aşçı kuvar ve kuvarica, garson konobar ve konobarica, şoför vozač ve vozačica. Üniversite öğrencisi ise student ve studentkinja olur.",
+      "startMs": 18031,
+      "endMs": 32296
+    },
+    {
+      "index": 3,
+      "sahneId": "meslek_cinsiyet_tahmin",
+      "lang": "tr",
+      "text": "Türkçeden alışkanlıkla bir kadından söz ederken bile eril meslek adını bırakmak çok yaygın bir hatadır.",
+      "startMs": 32656,
+      "endMs": 38270
+    },
+    {
+      "index": 4,
+      "sahneId": "meslek_cinsiyet_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Marija hastanede doktor cümlesi hangisidir? Birinci seçenek: Marija je doktor u bolnici. İkinci seçenek: Marija je doktorka u bolnici. Hangisi doğru, düşün!",
+      "startMs": 38490,
+      "endMs": 51523
+    },
+    {
+      "index": 5,
+      "sahneId": "meslek_cinsiyet_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Marija je doktorka u bolnici. İster doktorka ister resmî karşılığı lekarka de, kadın özne mutlaka kadın meslek biçimiyle eşleşir.",
+      "startMs": 53073,
+      "endMs": 64081
+    },
+    {
+      "index": 6,
+      "sahneId": "meslek_cinsiyet_ozet",
+      "lang": "tr",
+      "text": "Erkek konuşmacı kendini tanıtırken kadın eki eklemez: Ja radim kao programer. İki kişiyi yan yana tanıtırken de cinsiyet uyumunu kurarız: Marko je novinar, a Ana je novinarka.",
+      "startMs": 64441,
+      "endMs": 75387
+    },
+    {
+      "index": 7,
+      "sahneId": "meslek_cinsiyet_ozet",
+      "lang": "tr",
+      "text": "Özetle mesleklerde artikel konmaz; kadın için programerka, doktorka, kuvarica, studentkinja ekleri eklenir.",
+      "startMs": 75627,
+      "endMs": 83448
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Meslek Cinsiyeti Dönüştürücüsü",
+    "aciklama": "Meslek dalını ve kişiyi seç; eril ve dişil biçimlerin farkını dinle.",
+    "gruplar": [
+      {
+        "etiket": "Kişi",
+        "secenekler": [
+          {
+            "id": "erkek",
+            "etiket": "Marko (Eril)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "Ana / Marija (Dişil)"
+          }
+        ]
+      },
+      {
+        "etiket": "Meslek",
+        "secenekler": [
+          {
+            "id": "tech",
+            "etiket": "programer / inženjer"
+          },
+          {
+            "id": "saglik",
+            "etiket": "doktor / profesor"
+          },
+          {
+            "id": "hizmet",
+            "etiket": "kuvar / konobar"
+          },
+          {
+            "id": "medya",
+            "etiket": "novinar / student"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "erkek|tech": {
+        "sr": "Marko je programer i inženjer.",
+        "cins": "eril",
+        "vurgu": "programer",
+        "tr": "Marko yazılımcı ve mühendis.",
+        "kural": "Artikel (jedan) konmaz; eril taban biçim."
+      },
+      "erkek|saglik": {
+        "sr": "Marko je doktor, a njegov brat je profesor.",
+        "cins": "eril",
+        "vurgu": "doktor",
+        "tr": "Marko doktor, erkek kardeşi ise öğretmen.",
+        "kural": "Eril meslek adı değişmez."
+      },
+      "erkek|hizmet": {
+        "sr": "On radi kao kuvar, a prijatelj kao konobar.",
+        "cins": "eril",
+        "vurgu": "kuvar",
+        "tr": "Aşçı olarak çalışıyor, arkadaşı garson olarak.",
+        "kural": "kao + eril Nominativ."
+      },
+      "erkek|medya": {
+        "sr": "Marko je novinar, a student radi honorarno.",
+        "cins": "eril",
+        "vurgu": "novinar",
+        "tr": "Marko gazeteci.",
+        "kural": "Eril meslek biçimi: novinar, student."
+      },
+      "kadin|tech": {
+        "sr": "Ana je programerka, a sestra je inženjerka.",
+        "cins": "disil",
+        "vurgu": "programerka",
+        "tr": "Ana yazılımcı, kız kardeşi mühendis.",
+        "kural": "Kadın biçimi -ka eki alır."
+      },
+      "kadin|saglik": {
+        "sr": "Marija je doktorka / lekarka, a Jelena profesorka.",
+        "cins": "disil",
+        "vurgu": "doktorka",
+        "tr": "Marija doktor, Jelena öğretmen.",
+        "kural": "Kadın → doktorka / lekarka / profesorka."
+      },
+      "kadin|hizmet": {
+        "sr": "Ona je kuvarica, a prijateljica konobarica.",
+        "cins": "disil",
+        "vurgu": "kuvarica",
+        "tr": "O aşçı, arkadaşı garson (kadın).",
+        "kural": "-ica eki: kuvarica, konobarica, vozačica."
+      },
+      "kadin|medya": {
+        "sr": "Ana je novinarka i studentkinja.",
+        "cins": "disil",
+        "vurgu": "studentkinja",
+        "tr": "Ana gazeteci ve üniversite öğrencisi (kadın).",
+        "kural": "novinar → novinarka; student → studentkinja."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Marko gazeteci, Ana ise gazeteci (kadın).",
+        "kelimeler": [
+          "Marko",
+          "je",
+          "novinar,",
+          "a",
+          "Ana",
+          "je",
+          "novinarka."
+        ],
+        "kural": "Cinsiyete göre novinar vs novinarka."
+      },
+      {
+        "tr": "O hastanede doktor olarak çalışıyor (kadın).",
+        "kelimeler": [
+          "Ona",
+          "radi",
+          "kao",
+          "doktorka",
+          "u",
+          "bolnici."
+        ],
+        "alternatifler": [
+          "Ona radi kao lekarka u bolnici."
+        ],
+        "kural": "kao + kadın meslek doktorka/lekarka; u bolnici."
+      }
+    ]
+  }
+}

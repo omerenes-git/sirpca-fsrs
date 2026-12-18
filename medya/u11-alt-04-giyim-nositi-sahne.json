@@ -1,0 +1,370 @@
+{
+  "surum": 3,
+  "id": "u11-alt-04-giyim-nositi",
+  "unite": "unite-11",
+  "sahneler": [
+    {
+      "id": "nositi_sandvic",
+      "baslik": "1. Giymek & Taşımak",
+      "altyaziBaslik": "nositi = Hem Giymek Hem Taşımak · Dişil -u vs Eril Ø",
+      "ornekSr": "Nosim toplu jaknu i kišobran.",
+      "startMs": 220,
+      "endMs": 27510,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "nositi + Doğrudan Nesne (Giymek / Taşımak)",
+        "etiket": "ja nosim · oni nose · Dişil -a → -u",
+        "parcalar": [
+          {
+            "metin": "Nosim / Nose",
+            "alt": "giyiyorum / taşıyorum",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "jaknu / kapu",
+            "alt": "dişil nesne: -u",
+            "rol": "warn",
+            "gosterMs": 15639
+          },
+          {
+            "metin": "kaput / kišobran",
+            "alt": "eril cansız: Ø",
+            "rol": "ok",
+            "gosterMs": 19667
+          }
+        ],
+        "sonuc": {
+          "metin": "Nosim jaknu i kišobran.",
+          "alt": "Mont giyiyorum ve şemsiye taşıyorum.",
+          "gosterMs": 21970
+        },
+        "ornekler": [
+          {
+            "on": "kışın → ",
+            "vurgulu": "Zimi nosim kaput i džemper.",
+            "gosterMs": 23696
+          },
+          {
+            "on": "uyarı → ",
+            "vurgulu": "Ponesi kišobran!",
+            "gosterMs": 25078
+          }
+        ],
+        "istisna": {
+          "kural": "Yüklem Sıfatı: ",
+          "aciklama": "Kaput (eril) mokar vs Jakna (dişil) ",
+          "ornekler": "Jakna je mokra.",
+          "gosterMs": 25423
+        }
+      }
+    },
+    {
+      "id": "giyim_tahmin",
+      "baslik": "2. Nesne & Sıfat Tuzağı",
+      "altyaziBaslik": "Nosim jaknu (Dişil Nesne -u) · čizme su mokre (Aktif Tahmin)",
+      "ornekSr": "Kada pada kiša, nosim jaknu.",
+      "startMs": 27510,
+      "endMs": 63496,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Dişil Giysi Nesnede Yalın Kalmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Nosim ",
+                "rol": "bad"
+              },
+              {
+                "metin": "jakna",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " jer je hladno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 27760
+          },
+          {
+            "baslik": "✓ Dişil Akuzativ -u (jaknu / kapu)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Nosim ",
+                "rol": "ok"
+              },
+              {
+                "metin": "jaknu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " jer je hladno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 32415
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Soğuk olduğu için mont giyiyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Nosim jakna jer je hladno."
+            },
+            {
+              "id": "dogru",
+              "metin": "Nosim jaknu jer je hladno."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! jakna dişil nesne → jaknu; klitik je 2. sırada (jer je hladno).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! nesne hâlinde jakna yalın kalamaz → Nosim jaknu jer je hladno.",
+          "kilitDurum": "Cevap: Nosim jaknu jer je hladno.",
+          "kilitMesaj": "Doğru cevap: Nosim jaknu jer je hladno.",
+          "soruBasMs": 37163,
+          "geriSayimBasMs": 50700,
+          "geriSayimBitMs": 52250,
+          "cevapBasMs": 52250
+        }
+      }
+    },
+    {
+      "id": "giyim_ozet",
+      "baslik": "3. Islak / Kuru & Özet",
+      "altyaziBaslik": "čizme su mokre · jakna je suva · Ponesi / Ponesite kišobran!",
+      "ornekSr": "Moje čizme su mokre, ali je jakna suva.",
+      "startMs": 63496,
+      "endMs": 85035,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Islak vs Kuru Cinsiyet Uyumu",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Kaput je mokar. · Jakna je suva. · Čizme su mokre.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 63696
+          },
+          {
+            "baslik": "Emir Uyarısı",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "Ponesi kišobran! (samimi) · Ponesite kišobran! (resmî)",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 69471
+          }
+        ],
+        "ozetBaslik": "GİYİM & HAVA GEREKÇESİ ÖZETİ",
+        "ozetGosterMs": 78112,
+        "ozetParcalar": [
+          {
+            "metin": "nositi (giymek/taşımak)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "jaknu / majicu (-u)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "kaput / kišobran (Ø)",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "nositi_sandvic",
+      "lang": "tr",
+      "text": "Türkçede mont giyiyorum ama şemsiye taşıyorum ya da şapka takıyorum deriz. Sırpçada kıyafet giymek de şemsiye taşımak da tek fiille anlatılır: nositi. Çekimi nosim, nosiš, nosi, nosimo, nosite, nose şeklindedir.",
+      "startMs": 220,
+      "endMs": 15399
+    },
+    {
+      "index": 2,
+      "sahneId": "nositi_sandvic",
+      "lang": "tr",
+      "text": "Bu fiil doğrudan nesne aldığı için dişil kıyafetler u ekine döner: Nosim jaknu i kapu. Cansız eril kıyafetler ve şemsiye ise hiç değişmez: Nosim kaput, džemper i kišobran.",
+      "startMs": 15639,
+      "endMs": 27150
+    },
+    {
+      "index": 3,
+      "sahneId": "giyim_tahmin",
+      "lang": "tr",
+      "text": "Soğuk havalarda gerekçe cümlesi kurarken bağlaç olarak neden bildiren jer veya zato što kullanırız ve giydiğimiz dişil kıyafetin sonunu mutlaka değiştiririz.",
+      "startMs": 27510,
+      "endMs": 36943
+    },
+    {
+      "index": 4,
+      "sahneId": "giyim_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hava soğuk olduğu için mont giyiyorum cümlesi hangisidir? Birinci seçenek: Nosim jakna jer je hladno. İkinci seçenek: Nosim jaknu jer je hladno. Hangisi doğru, düşün!",
+      "startMs": 37163,
+      "endMs": 50700
+    },
+    {
+      "index": 5,
+      "sahneId": "giyim_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Nosim jaknu jer je hladno. Dişil isim olan jakna nesne konumunda jaknu olur; aynı şekilde bere için de Nosim kapu. denir.",
+      "startMs": 52250,
+      "endMs": 63136
+    },
+    {
+      "index": 6,
+      "sahneId": "giyim_ozet",
+      "lang": "tr",
+      "text": "Kıyafetin ıslak ya da kuru olduğunu anlatırken cinsiyete ve çoğula uyarız: çizmeler dişil çoğul olduğu için Moje čizme su mokre, ama montum kuru derken Moja jakna je suva. deriz.",
+      "startMs": 63496,
+      "endMs": 74360
+    },
+    {
+      "index": 7,
+      "sahneId": "giyim_ozet",
+      "lang": "tr",
+      "text": "Özetle giymek ve taşımak nosim, dişil nesneler jaknu, kapu, majicu, eril cansızlar kaput, džemper, kišobran olarak kalır.",
+      "startMs": 74600,
+      "endMs": 84635
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Hava Gerekçesi & Giyim Dizilim Laboratuvarı",
+    "aciklama": "Hava durumunu seç; bağlaç sonrası klitik sırasını ve kıyafet nesne uyumunu gör.",
+    "durumlar": [
+      {
+        "id": "yagmur",
+        "etiket": "Yağmurlu (Pada kiša)",
+        "kural": "jakna dişil nesne (-u); kišobran cansız eril (değişmez).",
+        "parcalar": [
+          {
+            "id": "h",
+            "metin": "Pada kiša,",
+            "alt": "neden",
+            "rol": "acc"
+          },
+          {
+            "id": "f",
+            "metin": "zato nosim",
+            "alt": "bu yüzden",
+            "rol": "warn"
+          },
+          {
+            "id": "n",
+            "metin": "toplu jaknu i kišobran.",
+            "alt": "dişil -u · eril Ø",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "soguk",
+        "etiket": "Kış & Soğuk (Zimi)",
+        "kural": "zimi edatsız zarf; kaput ve džemper cansız eril olduğundan değişmez.",
+        "parcalar": [
+          {
+            "id": "h",
+            "metin": "Zimi je hladno,",
+            "alt": "zimi + je 2. sıra",
+            "rol": "acc"
+          },
+          {
+            "id": "f",
+            "metin": "zato nosim",
+            "alt": "1. tekil",
+            "rol": "warn"
+          },
+          {
+            "id": "n",
+            "metin": "topao kaput i džemper.",
+            "alt": "topao (eril)",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "cizme",
+        "etiket": "Islak / Kuru (çizme)",
+        "kural": "čizme dişil çoğuldur (moje, mokre); ali sonrası klitik je 2. konumda durabilir.",
+        "parcalar": [
+          {
+            "id": "h",
+            "metin": "Moje čizme",
+            "alt": "dişil çoğul",
+            "rol": "acc"
+          },
+          {
+            "id": "f",
+            "metin": "su mokre,",
+            "alt": "su + mokre",
+            "rol": "warn"
+          },
+          {
+            "id": "n",
+            "metin": "ali je jakna suva.",
+            "alt": "dişil tekil",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Yağmur yağıyor, şemsiye taşıyorum.",
+        "kelimeler": [
+          "Pada",
+          "kiša,",
+          "nosim",
+          "kišobran."
+        ],
+        "alternatifler": [
+          "Kiša pada, nosim kišobran."
+        ],
+        "kural": "nositi = taşımak; kišobran cansız eril değişmez."
+      },
+      {
+        "tr": "Hava sıcak olduğu için tişört giyiyorum.",
+        "kelimeler": [
+          "Nosim",
+          "majicu",
+          "zato",
+          "što",
+          "je",
+          "toplo."
+        ],
+        "alternatifler": [
+          "Zato što je toplo, nosim majicu."
+        ],
+        "kural": "majica dişil nesne → majicu; klitik je."
+      }
+    ]
+  }
+}

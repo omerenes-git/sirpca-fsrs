@@ -1,0 +1,404 @@
+{
+  "surum": 3,
+  "id": "u08-alt-04-cogul-nesne-odeme-araci",
+  "unite": "unite-08",
+  "sahneler": [
+    {
+      "id": "cogul_nesne_donusum",
+      "baslik": "1. Çoğul Nesne Ekleri",
+      "altyaziBaslik": "Dişil -e (majice) · Cansız Eril Yalın -i → Nesne -e (sendviče)",
+      "ornekSr": "Kupujem sveže jabuke i sendviče.",
+      "startMs": 220,
+      "endMs": 28238,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Dişil -e (majice) · Cansız Eril Yalın -i → Nesne -e (sendviče)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Yalın Çoğul Özne (sendviči / majice)",
+            "aciklama": "Cansız eril yalın çoğul -i ile (sendviči), dişil çoğul -e ile (majice) biter.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Sendviči su sveži.",
+                "alt": "Eril yalın çoğul: -i",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Majice su jeftine.",
+                "alt": "Dişil çoğul: -e",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 14918,
+            "etiket": "Akuzativ Çoğul Nesne (Kupujem…)",
+            "aciklama": "Eril çoğul nesne -i'den -e'ye döner (sendviče); 2–4 sayısı varsa dva sendviča olur.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Kupujem sendviče.",
+                "alt": "Eril nesne çoğulu: -e!",
+                "rol": "warn"
+              },
+              {
+                "id": "p2",
+                "metin": "Kupujem dve majice.",
+                "alt": "Dişil çoğul aynı: -e",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "odeme_instrumental_tahmin",
+      "baslik": "2. Ödeme Aracı Tuzağı",
+      "altyaziBaslik": "karticom / gotovinom (Edatsız Instrumental — Aktif Tahmin)",
+      "ornekSr": "Plaćam gotovinom na kasi.",
+      "startMs": 28238,
+      "endMs": 62027,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Ödeme Aracında sa Yasaktır",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Plaćam ",
+                "rol": "bad"
+              },
+              {
+                "metin": "sa gotovina",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28488
+          },
+          {
+            "baslik": "✓ Instrumental -om (Edatsız)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Plaćam ",
+                "rol": "ok"
+              },
+              {
+                "metin": "gotovinom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " / ",
+                "rol": "notr"
+              },
+              {
+                "metin": "karticom",
+                "rol": "warn"
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 32398
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Nakit ödüyorum' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Plaćam sa gotovina."
+            },
+            {
+              "id": "dogru",
+              "metin": "Plaćam gotovinom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Ödeme aracı sa olmadan Instrumental -om ile kurulur: Plaćam gotovinom.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Araç bildiren Instrumental edatsızdır → Plaćam gotovinom.",
+          "kilitDurum": "Cevap: Plaćam gotovinom.",
+          "kilitMesaj": "Doğru cevap: Plaćam gotovinom. | Plaćam karticom.",
+          "soruBasMs": 36458,
+          "geriSayimBasMs": 47546,
+          "geriSayimBitMs": 49096,
+          "cevapBasMs": 49096
+        }
+      }
+    },
+    {
+      "id": "cogul_odeme_ozet",
+      "baslik": "3. Sayı Farkı & Özet",
+      "altyaziBaslik": "dva sendviča vs sendviče · pantalone su · Özet",
+      "ornekSr": "Kupujem dva sendviča i plaćam karticom.",
+      "startMs": 62027,
+      "endMs": 85975,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sayı Yok vs Sayı Var",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Kupujem sendviče.",
+                "rol": "acc"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Kupujem dva sendviča.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 62227
+          },
+          {
+            "baslik": "Daima Çoğul Giysi",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "Ove plave pantalone su jeftine.",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 67839
+          }
+        ],
+        "ozetBaslik": "ÇOĞUL NESNE & ÖDEME ÖZETİ",
+        "ozetGosterMs": 77294,
+        "ozetParcalar": [
+          {
+            "metin": "sendviče / paradajze",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "pantalone su",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "karticom / gotovinom",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "cogul_nesne_donusum",
+      "lang": "tr",
+      "text": "Türkçede sandviçler taze dediğimizde de sandviçleri alıyorum dediğimizde de aynı ler çoğulu kullanılır. Sırpçada dişilde bu kolaydır: hem özne hem nesne majice, jabuke, cipele olarak e ile biter.",
+      "startMs": 220,
+      "endMs": 14678
+    },
+    {
+      "index": 2,
+      "sahneId": "cogul_nesne_donusum",
+      "lang": "tr",
+      "text": "Cansız erilde ise önemli bir ayrım vardır. Özne iken i ile Sendviči su sveži. deriz, ama satın alınan nesne olunca sonu e olur: Kupujem sendviče. ve Imate li sveže paradajze?",
+      "startMs": 14918,
+      "endMs": 27878
+    },
+    {
+      "index": 3,
+      "sahneId": "odeme_instrumental_tahmin",
+      "lang": "tr",
+      "text": "Kasada ödeme yaparken Türkçedeki ile sözcüğünün karşılığı Sırpçada kelimenin sonundaki om ekidir; önüne sa koymak yaygın bir hatadır.",
+      "startMs": 28238,
+      "endMs": 36238
+    },
+    {
+      "index": 4,
+      "sahneId": "odeme_instrumental_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Nakit ödüyorum cümlesi hangisidir? Birinci seçenek: Plaćam sa gotovina. İkinci seçenek: Plaćam gotovinom. Hangisi doğru, düşün!",
+      "startMs": 36458,
+      "endMs": 47546
+    },
+    {
+      "index": 5,
+      "sahneId": "odeme_instrumental_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Plaćam gotovinom. Araç ve ödeme yönteminde edat konmaz. Kartla öderken Plaćam karticom, onlar fatura öderken Oni plaćaju račun. kullanılır.",
+      "startMs": 49096,
+      "endMs": 61667
+    },
+    {
+      "index": 6,
+      "sahneId": "cogul_odeme_ozet",
+      "lang": "tr",
+      "text": "Küçük bir pekiştirme yapalım. Önünde sayı yoksa çoğul nesnede Kupujem sendviče, ama iki sandviç derken sayı kuralıyla Kupujem dva sendviča. deriz.",
+      "startMs": 62027,
+      "endMs": 72596
+    },
+    {
+      "index": 7,
+      "sahneId": "cogul_odeme_ozet",
+      "lang": "tr",
+      "text": "Pantolon sözcüğünün de daima çoğul fiil ve çoğul sıfat aldığını hatırla: Ove plave pantalone su veoma jeftine. Özetle çoğul nesnede sendviče, ödemede ise karticom ve gotovinom diyoruz.",
+      "startMs": 72836,
+      "endMs": 85575
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Çoğul Nesne & Ödeme Aracı Laboratuvarı",
+    "aciklama": "Kategoriyi ve ögeyi seç; çoğul ekleri ve edatsız ödeme aracını karşılaştır.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "ozne",
+            "etiket": "Yalın Çoğul Özne"
+          },
+          {
+            "id": "nesne",
+            "etiket": "Çoğul Nesne (Sayı Yok)"
+          },
+          {
+            "id": "sayili",
+            "etiket": "2 Sayılı Nesne"
+          }
+        ]
+      },
+      {
+        "etiket": "Öge",
+        "secenekler": [
+          {
+            "id": "sendvic",
+            "etiket": "sendvič (cansız eril)"
+          },
+          {
+            "id": "jabuka",
+            "etiket": "jabuka (dişil)"
+          },
+          {
+            "id": "pantalone",
+            "etiket": "pantalone / ödeme"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ozne|sendvic": {
+        "sr": "Sendviči su sveži.",
+        "cins": "eril",
+        "vurgu": "Sendviči",
+        "tr": "Sandviçler taze.",
+        "kural": "Cansız eril yalın çoğul özne -i ile biter."
+      },
+      "ozne|jabuka": {
+        "sr": "Ove jabuke su crvene.",
+        "cins": "disil",
+        "vurgu": "jabuke",
+        "tr": "Bu elmalar kırmızı.",
+        "kural": "Dişil çoğul özne -e ile biter."
+      },
+      "ozne|pantalone": {
+        "sr": "Ove crne pantalone su skupe.",
+        "cins": "disil",
+        "vurgu": "su skupe",
+        "tr": "Bu siyah pantolon pahalı.",
+        "kural": "pantalone daima çoğuldur ve su alır."
+      },
+      "nesne|sendvic": {
+        "sr": "Kupujem sveže sendviče.",
+        "cins": "eril",
+        "vurgu": "sendviče",
+        "tr": "Taze sandviçler alıyorum.",
+        "kural": "Cansız eril çoğul nesne -i'den -e'ye dönüşür!"
+      },
+      "nesne|jabuka": {
+        "sr": "Kupujem crvene jabuke i majice.",
+        "cins": "disil",
+        "vurgu": "jabuke",
+        "tr": "Kırmızı elmalar ve tişörtler alıyorum.",
+        "kural": "Dişil çoğul nesne yalınla aynı kalır (-e)."
+      },
+      "nesne|pantalone": {
+        "sr": "Plaćam pantalone karticom.",
+        "cins": "disil",
+        "vurgu": "karticom",
+        "tr": "Pantolonu kartla ödüyorum.",
+        "kural": "Ödeme aracı sa olmadan Instrumental -om alır."
+      },
+      "sayili|sendvic": {
+        "sr": "Kupujem dva sendviča.",
+        "cins": "eril",
+        "vurgu": "dva sendviča",
+        "tr": "İki sandviç alıyorum.",
+        "kural": "2–4 sayısı sonrası Genitiv tekil -a kullanılır."
+      },
+      "sayili|jabuka": {
+        "sr": "Kupujem dve jabuke i dve košulje.",
+        "cins": "disil",
+        "vurgu": "dve jabuke",
+        "tr": "İki elma ve iki gömlek alıyorum.",
+        "kural": "Dişil 2 sayısı dve + -e biçimini alır."
+      },
+      "sayili|pantalone": {
+        "sr": "Plaćam gotovinom na kasi.",
+        "cins": "disil",
+        "vurgu": "gotovinom",
+        "tr": "Kasada nakit ödüyorum.",
+        "kural": "nakit = gotovina → Instrumental gotovinom."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Taze elmalar ve sandviçler alıyoruz.",
+        "kelimeler": [
+          "Kupujemo",
+          "sveže",
+          "jabuke",
+          "i",
+          "sendviče."
+        ],
+        "alternatifler": [
+          "Mi kupujemo sveže jabuke i sendviče."
+        ],
+        "kural": "Dişil çoğul jabuke; cansız eril çoğul nesne sendviče."
+      },
+      {
+        "tr": "Bu mavi pantolon çok ucuz.",
+        "kelimeler": [
+          "Ove",
+          "plave",
+          "pantalone",
+          "su",
+          "veoma",
+          "jeftine."
+        ],
+        "kural": "pantalone daima çoğul fiil (su) ve sıfat (ove plave / jeftine) alır."
+      }
+    ]
+  }
+}

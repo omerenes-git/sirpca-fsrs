@@ -1,0 +1,293 @@
+{
+  "id": "u09-ulasim-yon",
+  "unite": "unite-09",
+  "baslik": "Ulaşım ve Yön: Araç Hâli, Yön/Konum (kuda vs gde), Hareket Fiilleri ve Emir",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 148439,
+  "durationInFrames": 4454,
+  "sahneler": [
+    {
+      "id": "gorunus_kopru",
+      "baslik": "1. Hareket & Görünüş",
+      "altyaziBaslik": "ići / putovati / dolaziti (süreç) ↔ doći / stići (varış)",
+      "ornekSr": "Dolazim autobusom. · Mogu da dođem u pet.",
+      "startMs": 220,
+      "endMs": 29492,
+      "startFrame": 7,
+      "endFrame": 885,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "gorunus_kopru",
+          "lang": "tr",
+          "text": "Türkçede geliyorum derken tek fiil kullanırız ama Sırpçada hareket fiilleri süreç ve tamamlanmış varış olarak ikiye ayrılır. Şu anda gelişi ve düzenli rutini dolaziti fiili anlatır: Dolazim autobusom.",
+          "startMs": 220,
+          "endMs": 13611,
+          "startFrame": 7,
+          "endFrame": 408
+        },
+        {
+          "index": 2,
+          "sahneId": "gorunus_kopru",
+          "lang": "tr",
+          "text": "Tek seferlik varış noktasını hedeflerken ise doći veya stići kullanılır ve bağlaç arkasından gelir. Saat beşte gelebilirim derken Mogu da dođem u pet, durağa nasıl ulaşırım derken Kako da stignem do stanice? deriz.",
+          "startMs": 13851,
+          "endMs": 29132,
+          "startFrame": 416,
+          "endFrame": 874
+        }
+      ]
+    },
+    {
+      "id": "yon_konum_donusum",
+      "baslik": "2. Nerede / Nereye / Nereden",
+      "altyaziBaslik": "gde (u/na + Lokativ) · kuda (u/na + Akuzativ) · odakle (iz/sa + Genitiv)",
+      "ornekSr": "Idem u Beograd. · U Beogradu sam. · Dolazim iz Beograda.",
+      "startMs": 29492,
+      "endMs": 58364,
+      "startFrame": 885,
+      "endFrame": 1751,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "yon_konum_donusum",
+          "lang": "tr",
+          "text": "Türkçedeki de, e ve den hal eklerinin karşılığı Sırpçada edat ile son ekin birleşimidir. Sabit bir yerde isen bulunma hâli kullanılır: Belgrad'dayım derken U Beogradu sam, işteyim derken Na poslu sam. denir.",
+          "startMs": 29492,
+          "endMs": 44011,
+          "startFrame": 885,
+          "endFrame": 1320
+        },
+        {
+          "index": 4,
+          "sahneId": "yon_konum_donusum",
+          "lang": "tr",
+          "text": "Hareket ve yön bildirirken ise son ek düşer ya da dişil kelimede u olur: Belgrad'a gidiyorum Idem u Beograd, eczaneye gidiyorum Idem u apoteku. Çıkış noktasında da iz edatı ile Dolazim iz Beograda. deriz.",
+          "startMs": 44251,
+          "endMs": 58004,
+          "startFrame": 1328,
+          "endFrame": 1740
+        }
+      ]
+    },
+    {
+      "id": "arac_tahmin",
+      "baslik": "3. Araç Hâli Tuzağı",
+      "altyaziBaslik": "autobusom · taksijem · kolima · peške (Aktif Tahmin)",
+      "ornekSr": "Idem na posao autobusom.",
+      "startMs": 58364,
+      "endMs": 97871,
+      "startFrame": 1751,
+      "endFrame": 2936,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "arac_tahmin",
+          "lang": "tr",
+          "text": "Türkçede otobüsle, trenle, taksiyle derken araca le ekini getiririz. Sırpçada araç hâli yine edatsızdır ve yürüyerek anlamına gelen peške sözcüğü hiç ek almaz.",
+          "startMs": 58364,
+          "endMs": 69470,
+          "startFrame": 1751,
+          "endFrame": 2084
+        },
+        {
+          "index": 6,
+          "sahneId": "arac_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İşe otobüsle gidiyorum cümlesi hangisidir? Birinci seçenek: Idem na posao sa autobusom. İkinci seçenek: Idem na posao autobusom. Hangisi doğru, düşün!",
+          "startMs": 69690,
+          "endMs": 82631,
+          "startFrame": 2091,
+          "endFrame": 2479
+        },
+        {
+          "index": 7,
+          "sahneId": "arac_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Idem na posao autobusom. Ulaşım araçlarının önüne sa gelmez. Taksiyle için taksijem, arabayla için kolima, yürüyerek için ise peške kullanılır.",
+          "startMs": 84181,
+          "endMs": 97511,
+          "startFrame": 2525,
+          "endFrame": 2925
+        }
+      ]
+    },
+    {
+      "id": "emir_sandvic",
+      "baslik": "4. Yol Tarifi & Emir",
+      "altyaziBaslik": "Idite / Skrenite / Pređite + na semaforu / na raskrsnici",
+      "ornekSr": "Idite pravo, pa skrenite levo na semaforu.",
+      "startMs": 97871,
+      "endMs": 122043,
+      "startFrame": 2936,
+      "endFrame": 3661,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "emir_sandvic",
+          "lang": "tr",
+          "text": "Sokakta tanımadığımız birine yol tarif ederken resmî çoğul emir eki kullanılır: düz gidin Idite pravo, sola veya sağa dönün Skrenite levo. veya Skrenite desno, sokağı geçin Pređite ulicu.",
+          "startMs": 97871,
+          "endMs": 110693,
+          "startFrame": 2936,
+          "endFrame": 3321
+        },
+        {
+          "index": 9,
+          "sahneId": "emir_sandvic",
+          "lang": "tr",
+          "text": "Dönüş yapılan yer sabit bir konum olduğu için na edatıyla bulunma hâline girer: trafik ışığında na semaforu, kavşakta na raskrsnici, ikinci köşede na drugom uglu.",
+          "startMs": 110933,
+          "endMs": 121683,
+          "startFrame": 3328,
+          "endFrame": 3650
+        }
+      ]
+    },
+    {
+      "id": "u09_ozet",
+      "baslik": "5. Ünite 9 Özeti",
+      "altyaziBaslik": "sa perona · do stanice · Ünite 9 Altın Özet",
+      "ornekSr": "Idem u centar autobusom, a vraćam se peške.",
+      "startMs": 122043,
+      "endMs": 148439,
+      "startFrame": 3661,
+      "endFrame": 4454,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u09_ozet",
+          "lang": "tr",
+          "text": "İstasyonda bilet alırken de küçük kalıpları bilmek işimizi kolaylaştırır. Gidiş dönüş bilet povratna karta, iki numaralı perondan ise sa perona broj dva şeklinde kurulur.",
+          "startMs": 122043,
+          "endMs": 133528,
+          "startFrame": 3661,
+          "endFrame": 4006
+        },
+        {
+          "index": 11,
+          "sahneId": "u09_ozet",
+          "lang": "tr",
+          "text": "Özetle ulaşım aracı edatsız autobusom ve peške, şehir içi yön u Beograd ve na posao, varış sınırı do stanice, resmî yol tarifi ise Idite pravo. ve Skrenite levo. kalıplarıyla söylenir.",
+          "startMs": 133768,
+          "endMs": 148039,
+          "startFrame": 4013,
+          "endFrame": 4441
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "gorunus_kopru",
+      "lang": "tr",
+      "text": "Türkçede geliyorum derken tek fiil kullanırız ama Sırpçada hareket fiilleri süreç ve tamamlanmış varış olarak ikiye ayrılır. Şu anda gelişi ve düzenli rutini dolaziti fiili anlatır: Dolazim autobusom.",
+      "startMs": 220,
+      "endMs": 13611,
+      "startFrame": 7,
+      "endFrame": 408
+    },
+    {
+      "index": 2,
+      "sahneId": "gorunus_kopru",
+      "lang": "tr",
+      "text": "Tek seferlik varış noktasını hedeflerken ise doći veya stići kullanılır ve bağlaç arkasından gelir. Saat beşte gelebilirim derken Mogu da dođem u pet, durağa nasıl ulaşırım derken Kako da stignem do stanice? deriz.",
+      "startMs": 13851,
+      "endMs": 29132,
+      "startFrame": 416,
+      "endFrame": 874
+    },
+    {
+      "index": 3,
+      "sahneId": "yon_konum_donusum",
+      "lang": "tr",
+      "text": "Türkçedeki de, e ve den hal eklerinin karşılığı Sırpçada edat ile son ekin birleşimidir. Sabit bir yerde isen bulunma hâli kullanılır: Belgrad'dayım derken U Beogradu sam, işteyim derken Na poslu sam. denir.",
+      "startMs": 29492,
+      "endMs": 44011,
+      "startFrame": 885,
+      "endFrame": 1320
+    },
+    {
+      "index": 4,
+      "sahneId": "yon_konum_donusum",
+      "lang": "tr",
+      "text": "Hareket ve yön bildirirken ise son ek düşer ya da dişil kelimede u olur: Belgrad'a gidiyorum Idem u Beograd, eczaneye gidiyorum Idem u apoteku. Çıkış noktasında da iz edatı ile Dolazim iz Beograda. deriz.",
+      "startMs": 44251,
+      "endMs": 58004,
+      "startFrame": 1328,
+      "endFrame": 1740
+    },
+    {
+      "index": 5,
+      "sahneId": "arac_tahmin",
+      "lang": "tr",
+      "text": "Türkçede otobüsle, trenle, taksiyle derken araca le ekini getiririz. Sırpçada araç hâli yine edatsızdır ve yürüyerek anlamına gelen peške sözcüğü hiç ek almaz.",
+      "startMs": 58364,
+      "endMs": 69470,
+      "startFrame": 1751,
+      "endFrame": 2084
+    },
+    {
+      "index": 6,
+      "sahneId": "arac_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İşe otobüsle gidiyorum cümlesi hangisidir? Birinci seçenek: Idem na posao sa autobusom. İkinci seçenek: Idem na posao autobusom. Hangisi doğru, düşün!",
+      "startMs": 69690,
+      "endMs": 82631,
+      "startFrame": 2091,
+      "endFrame": 2479
+    },
+    {
+      "index": 7,
+      "sahneId": "arac_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Idem na posao autobusom. Ulaşım araçlarının önüne sa gelmez. Taksiyle için taksijem, arabayla için kolima, yürüyerek için ise peške kullanılır.",
+      "startMs": 84181,
+      "endMs": 97511,
+      "startFrame": 2525,
+      "endFrame": 2925
+    },
+    {
+      "index": 8,
+      "sahneId": "emir_sandvic",
+      "lang": "tr",
+      "text": "Sokakta tanımadığımız birine yol tarif ederken resmî çoğul emir eki kullanılır: düz gidin Idite pravo, sola veya sağa dönün Skrenite levo. veya Skrenite desno, sokağı geçin Pređite ulicu.",
+      "startMs": 97871,
+      "endMs": 110693,
+      "startFrame": 2936,
+      "endFrame": 3321
+    },
+    {
+      "index": 9,
+      "sahneId": "emir_sandvic",
+      "lang": "tr",
+      "text": "Dönüş yapılan yer sabit bir konum olduğu için na edatıyla bulunma hâline girer: trafik ışığında na semaforu, kavşakta na raskrsnici, ikinci köşede na drugom uglu.",
+      "startMs": 110933,
+      "endMs": 121683,
+      "startFrame": 3328,
+      "endFrame": 3650
+    },
+    {
+      "index": 10,
+      "sahneId": "u09_ozet",
+      "lang": "tr",
+      "text": "İstasyonda bilet alırken de küçük kalıpları bilmek işimizi kolaylaştırır. Gidiş dönüş bilet povratna karta, iki numaralı perondan ise sa perona broj dva şeklinde kurulur.",
+      "startMs": 122043,
+      "endMs": 133528,
+      "startFrame": 3661,
+      "endFrame": 4006
+    },
+    {
+      "index": 11,
+      "sahneId": "u09_ozet",
+      "lang": "tr",
+      "text": "Özetle ulaşım aracı edatsız autobusom ve peške, şehir içi yön u Beograd ve na posao, varış sınırı do stanice, resmî yol tarifi ise Idite pravo. ve Skrenite levo. kalıplarıyla söylenir.",
+      "startMs": 133768,
+      "endMs": 148039,
+      "startFrame": 4013,
+      "endFrame": 4441
+    }
+  ]
+}

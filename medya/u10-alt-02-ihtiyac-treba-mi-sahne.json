@@ -1,0 +1,433 @@
+{
+  "surum": 3,
+  "id": "u10-alt-02-ihtiyac-treba-mi",
+  "unite": "unite-10",
+  "sahneler": [
+    {
+      "id": "treba_donusum",
+      "baslik": "1. Dativ Zamir + Özne",
+      "altyaziBaslik": "mi/ti/mu/joj/nam/vam/im · Tekil treba vs Çoğul trebaju",
+      "ornekSr": "Treba mi recept. · Trebaju mi lekovi.",
+      "startMs": 220,
+      "endMs": 28508,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "mi/ti/mu/joj/nam/vam/im · Tekil treba vs Çoğul trebaju",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Dativ Kısa Zamirler (Bana / Sana / Ona / Size…)",
+            "aciklama": "ja→mi · ti→ti · on→mu · ona→joj · mi→nam · vi→vam · oni→im.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Treba mi odmor.",
+                "alt": "bana dinlenme lazım",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Treba joj sirup.",
+                "alt": "ona (kadın) şurup lazım",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "Treba vam pomoć?",
+                "alt": "size yardım lazım mı?",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 15564,
+            "etiket": "Tekil (treba) vs Çoğul (trebaju) & Olumsuz",
+            "aciklama": "Fiil gereken şeyin sayısına uyar: recept → treba; lekovi → trebaju.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Ne treba mi recept.",
+                "alt": "tekil olumsuz",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Trebaju mi lekovi.",
+                "alt": "çoğul trebaju!",
+                "rol": "ok"
+              },
+              {
+                "id": "p3",
+                "metin": "Ne trebaju nam tablete.",
+                "alt": "çoğul olumsuz",
+                "rol": "warn"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "treba_nominativ_tahmin",
+      "baslik": "2. Özne vs Nesne Tuzağı",
+      "altyaziBaslik": "Pijem vodu (nesne) ≠ Treba mi voda (özne — Aktif Tahmin)",
+      "ornekSr": "Treba mi voda sada.",
+      "startMs": 28508,
+      "endMs": 59654,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Treba mi Sonrası -u Nesne Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Treba mi ",
+                "rol": "bad"
+              },
+              {
+                "metin": "vodu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " sada.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28758
+          },
+          {
+            "baslik": "✓ Gereken Şey Yalın Öznedir (Nominativ)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Treba mi ",
+                "rol": "ok"
+              },
+              {
+                "metin": "voda",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " sada.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 33990
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Şimdi suya ihtiyacım var'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Treba mi vodu sada."
+            },
+            {
+              "id": "dogru",
+              "metin": "Treba mi voda sada."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Treba mi yapısında su öznedir (Nominativ): Treba mi voda.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Treba mi sonrası nesne -u kullanılmaz → Treba mi voda sada.",
+          "kilitDurum": "Cevap: Treba mi voda sada.",
+          "kilitMesaj": "Doğru cevap: Treba mi voda sada. (Pijem vodu vs Treba mi voda).",
+          "soruBasMs": 39271,
+          "geriSayimBasMs": 51143,
+          "geriSayimBitMs": 52693,
+          "cevapBasMs": 52693
+        }
+      }
+    },
+    {
+      "id": "treba_soru_ozet",
+      "baslik": "3. Soru & Özet",
+      "altyaziBaslik": "Treba li vam pomoć? · mi Başta Olmaz · Özet",
+      "ornekSr": "Da li vam treba pomoć?",
+      "startMs": 59654,
+      "endMs": 84057,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Doğal Kısa Zamir vs Uzun",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Treba mi voda. (doğal)",
+                "rol": "ok"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Meni treba voda. (vurgulu)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 59854
+          },
+          {
+            "baslik": "Soru Kalıbı",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "Da li vam treba pomoć? · Treba li ti sirup?",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 67625
+          }
+        ],
+        "ozetBaslik": "İHTİYAÇ İFADESİ ÖZETİ",
+        "ozetGosterMs": 77632,
+        "ozetParcalar": [
+          {
+            "metin": "mi/ti/mu/joj/nam/vam/im",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "treba (tekil) / trebaju (çoğul)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "+ Nominativ (voda)",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "treba_donusum",
+      "lang": "tr",
+      "text": "Türkçede ilaca ihtiyacım var veya bana reçete lazım deriz. Sırpçada bu yapı tam olarak bana lazım mantığıyla kurulur. İhtiyacı olan kişiyi mi, ti, mu, joj, nam, vam, im kısa Dativ zamirleri gösterir.",
+      "startMs": 220,
+      "endMs": 15324
+    },
+    {
+      "index": 2,
+      "sahneId": "treba_donusum",
+      "lang": "tr",
+      "text": "Gereken şey tekilse Treba mi lek, çoğulsa Trebaju mi lekovi. kullanılır. Olumsuz yaparken ise başa ayrı olarak ne gelir: Ne treba mi recept. ve Ne trebaju nam tablete.",
+      "startMs": 15564,
+      "endMs": 28148
+    },
+    {
+      "index": 3,
+      "sahneId": "treba_nominativ_tahmin",
+      "lang": "tr",
+      "text": "Türkçede suyu istiyorum derken u eki getiririz ve Sırpçada Pijem vodu. deriz. Ancak Treba mi kalıbında gereken şey nesne değil, cümlenin öznesidir.",
+      "startMs": 28508,
+      "endMs": 39051
+    },
+    {
+      "index": 4,
+      "sahneId": "treba_nominativ_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Şimdi suya ihtiyacım var cümlesi hangisidir? Birinci seçenek: Treba mi vodu sada. İkinci seçenek: Treba mi voda sada. Hangisi doğru, düşün!",
+      "startMs": 39271,
+      "endMs": 51143
+    },
+    {
+      "index": 5,
+      "sahneId": "treba_nominativ_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Treba mi voda sada. Çünkü su burada yalın özne konumundadır ve sonu a ile kalır.",
+      "startMs": 52693,
+      "endMs": 59294
+    },
+    {
+      "index": 6,
+      "sahneId": "treba_soru_ozet",
+      "lang": "tr",
+      "text": "Yardıma ihtiyacınız var mı diye resmî sorarken ya Da li vam treba pomoć? ya da Treba li vam pomoć? deriz. Unutma, kısa mi zamiri başta kalamaz; günlük en doğal biçim Treba mi voda. şeklindedir.",
+      "startMs": 59654,
+      "endMs": 74148
+    },
+    {
+      "index": 7,
+      "sahneId": "treba_soru_ozet",
+      "lang": "tr",
+      "text": "Özetle kişiyi mi, ti, joj, nam, vam, gereken şeyi yalın özne olarak koyarız: tekilde Treba mi termin, çoğulda Trebaju nam lekovi.",
+      "startMs": 74388,
+      "endMs": 83657
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Dativ Zamir & İhtiyaç Laboratuvarı",
+    "aciklama": "Kişiyi ve gereken şeyi seç; treba/trebaju ve Dativ zamir değişimini gör.",
+    "gruplar": [
+      {
+        "etiket": "Gereken Kişi",
+        "secenekler": [
+          {
+            "id": "ben",
+            "etiket": "Ben (mi)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "O — kadın (joj)"
+          },
+          {
+            "id": "biz",
+            "etiket": "Biz (nam)"
+          },
+          {
+            "id": "siz",
+            "etiket": "Siz — resmî (vam)"
+          }
+        ]
+      },
+      {
+        "etiket": "Gereken Şey",
+        "secenekler": [
+          {
+            "id": "voda",
+            "etiket": "voda / pomoć (tekil)"
+          },
+          {
+            "id": "lekovi",
+            "etiket": "lekovi / tablete (çoğul)"
+          },
+          {
+            "id": "soru",
+            "etiket": "Olumsuz / Soru"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ben|voda": {
+        "sr": "Treba mi čaša vode.",
+        "cins": "disil",
+        "vurgu": "Treba mi",
+        "tr": "Bir bardak suya ihtiyacım var.",
+        "kural": "čaša tekil → treba + mi; vode miktar genitivi."
+      },
+      "ben|lekovi": {
+        "sr": "Trebaju mi ovi lekovi.",
+        "cins": "eril",
+        "vurgu": "Trebaju mi",
+        "tr": "Bu ilaçlara ihtiyacım var.",
+        "kural": "lekovi çoğul özne → trebaju mi."
+      },
+      "ben|soru": {
+        "sr": "Ne treba mi recept.",
+        "cins": "eril",
+        "vurgu": "Ne treba mi",
+        "tr": "Reçeteye ihtiyacım yok.",
+        "kural": "Olumsuz: ne treba mi + Nominativ."
+      },
+      "kadin|voda": {
+        "sr": "Treba joj sirup za kašalj.",
+        "cins": "eril",
+        "vurgu": "joj",
+        "tr": "Öksürük şurubuna ihtiyacı var (kadın).",
+        "kural": "3. tekil dişil Dativ kısa zamir: joj."
+      },
+      "kadin|lekovi": {
+        "sr": "Trebaju joj lekovi za alergiju.",
+        "cins": "eril",
+        "vurgu": "Trebaju joj",
+        "tr": "Alerji ilaçlarına ihtiyacı var (kadın).",
+        "kural": "lekovi çoğul → trebaju joj."
+      },
+      "kadin|soru": {
+        "sr": "Ne treba joj antibiotik.",
+        "cins": "eril",
+        "vurgu": "Ne treba joj",
+        "tr": "Antibiyotiğe ihtiyacı yok (kadın).",
+        "kural": "Olumsuzda tekil → ne treba joj."
+      },
+      "biz|voda": {
+        "sr": "Treba nam doktor.",
+        "cins": "eril",
+        "vurgu": "nam",
+        "tr": "Doktora ihtiyacımız var.",
+        "kural": "1. çoğul Dativ zamir: nam."
+      },
+      "biz|lekovi": {
+        "sr": "Trebaju nam termini i tablete.",
+        "cins": "eril",
+        "vurgu": "Trebaju nam",
+        "tr": "Randevulara ve haplara ihtiyacımız var.",
+        "kural": "Çoğul özne → trebaju nam."
+      },
+      "biz|soru": {
+        "sr": "Ne trebaju nam tablete.",
+        "cins": "disil",
+        "vurgu": "Ne trebaju nam",
+        "tr": "Haplara ihtiyacımız yok.",
+        "kural": "tablete çoğul → ne trebaju nam."
+      },
+      "siz|voda": {
+        "sr": "Treba vam odmor, gospodine.",
+        "cins": "eril",
+        "vurgu": "vam",
+        "tr": "Dinlenmeye ihtiyacınız var efendim.",
+        "kural": "2. çoğul/resmî Dativ zamir: vam."
+      },
+      "siz|lekovi": {
+        "sr": "Trebaju vam ovi recepti.",
+        "cins": "eril",
+        "vurgu": "Trebaju vam",
+        "tr": "Bu reçetelere ihtiyacınız var.",
+        "kural": "recepti çoğul → trebaju vam."
+      },
+      "siz|soru": {
+        "sr": "Da li vam treba pomoć?",
+        "cins": "disil",
+        "vurgu": "vam treba",
+        "tr": "Yardıma ihtiyacınız var mı?",
+        "kural": "Resmî soru: Da li vam treba…? veya Treba li vam…?"
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Randevuya ihtiyacım var.",
+        "kelimeler": [
+          "Treba",
+          "mi",
+          "termin."
+        ],
+        "alternatifler": [
+          "Meni treba termin."
+        ],
+        "kural": "termin tekil → treba mi termin."
+      },
+      {
+        "tr": "Yardıma ihtiyacınız var mı? (resmî)",
+        "kelimeler": [
+          "Da",
+          "li",
+          "vam",
+          "treba",
+          "pomoć?"
+        ],
+        "alternatifler": [
+          "Treba li vam pomoć?"
+        ],
+        "kural": "Resmî Dativ kısa zamir vam."
+      }
+    ]
+  }
+}

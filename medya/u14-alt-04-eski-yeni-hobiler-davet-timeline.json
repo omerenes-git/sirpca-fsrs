@@ -1,0 +1,189 @@
+{
+  "id": "u14-alt-04-eski-yeni-hobiler-davet",
+  "unite": "unite-14",
+  "baslik": "Eski ve Yeni Hobiler (Pre sam …, sad …) ve Arkadaş Daveti (slobodan / zauzet)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 91798,
+  "durationInFrames": 2754,
+  "sahneler": [
+    {
+      "id": "eski_yeni_zaman",
+      "baslik": "1. Eskiden vs Şimdi",
+      "altyaziBaslik": "Pre / U detinjstvu sam + -o/-la (Perfekat) → Sad + Prezent",
+      "ornekSr": "Pre sam igrao fudbal, a sad idem u teretanu.",
+      "startMs": 220,
+      "endMs": 32819,
+      "startFrame": 7,
+      "endFrame": 985,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "eski_yeni_zaman",
+          "lang": "tr",
+          "text": "Türkçede eskiden futbol oynardım, şimdi spor salonuna gidiyorum derken geçmiş alışkanlığı şimdiki zamanla kıyaslarız. Sırpçada da ilk yarıda Pre veya çocukken anlamında U detinjstvu ile Perfekat, ikinci yarıda ise sad ile geniş zaman kurulur.",
+          "startMs": 220,
+          "endMs": 17067,
+          "startFrame": 7,
+          "endFrame": 512
+        },
+        {
+          "index": 2,
+          "sahneId": "eski_yeni_zaman",
+          "lang": "tr",
+          "text": "Konuşmacı cinsiyeti burada da geçerlidir: erkek Pre sam mnogo gledao televiziju, kadın ise çocukken keman çalardım derken U detinjstvu sam svirala violinu. der. Olumsuz devamda ise Nisam svirao već dve godine. kullanılır.",
+          "startMs": 17307,
+          "endMs": 32459,
+          "startFrame": 519,
+          "endFrame": 974
+        }
+      ]
+    },
+    {
+      "id": "davet_tahmin",
+      "baslik": "2. Davet & Klitik Tuzağı",
+      "altyaziBaslik": "sam Başta Olmaz · Kadın: Slobodna / Zauzeta · Konsere: na koncert (Tahmin)",
+      "ornekSr": "Slobodna sam u pet.",
+      "startMs": 32819,
+      "endMs": 65434,
+      "startFrame": 985,
+      "endFrame": 1963,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "davet_tahmin",
+          "lang": "tr",
+          "text": "Davete yanıt verirken müsait veya meşgul sıfatını cinsiyetimize göre seçeriz ve kısa sam yardımcı fiilini asla cümle başına koymayız.",
+          "startMs": 32819,
+          "endMs": 41326,
+          "startFrame": 985,
+          "endFrame": 1240
+        },
+        {
+          "index": 4,
+          "sahneId": "davet_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Kadın konuşmacı saat beşte müsaitim cümlesini nasıl söyler? Birinci seçenek: Sam slobodan u pet. İkinci seçenek: Slobodna sam u pet. Hangisi doğru, düşün!",
+          "startMs": 41546,
+          "endMs": 54469,
+          "startFrame": 1246,
+          "endFrame": 1634
+        },
+        {
+          "index": 5,
+          "sahneId": "davet_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Slobodna sam u pet. Hem kadın cinsiyeti için slobodna seçilir hem de kısa sam ikinci sıraya yerleşir.",
+          "startMs": 56019,
+          "endMs": 65074,
+          "startFrame": 1681,
+          "endFrame": 1952
+        }
+      ]
+    },
+    {
+      "id": "davet_ozet",
+      "baslik": "3. Davet Kalıpları & Özet",
+      "altyaziBaslik": "Hoćeš li da ideš na koncert? · Zauzet / Zauzeta sam · Hvala na pozivu!",
+      "ornekSr": "Hoćeš li da ideš na koncert u subotu? Hvala na pozivu!",
+      "startMs": 65434,
+      "endMs": 91798,
+      "startFrame": 1963,
+      "endFrame": 2754,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "davet_ozet",
+          "lang": "tr",
+          "text": "Konser bir etkinlik olduğu için na edatı ister: cumartesi konsere gitmek ister misin Hoćeš li da ideš na koncert u subotu? Geri çevirirken meşgulüm Ne mogu danas, zauzet sam. ve davet için teşekkürler Hvala na pozivu! deriz.",
+          "startMs": 65434,
+          "endMs": 80534,
+          "startFrame": 1963,
+          "endFrame": 2416
+        },
+        {
+          "index": 7,
+          "sahneId": "davet_ozet",
+          "lang": "tr",
+          "text": "Özetle geçmişte Pre sam svirao, şimdide sad više volim da čitam, davette ise Hoćeš li da ideš?, Slobodna sam. ve Hvala na pozivu! kalıplarını kuruyoruz.",
+          "startMs": 80774,
+          "endMs": 91398,
+          "startFrame": 2423,
+          "endFrame": 2742
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "eski_yeni_zaman",
+      "lang": "tr",
+      "text": "Türkçede eskiden futbol oynardım, şimdi spor salonuna gidiyorum derken geçmiş alışkanlığı şimdiki zamanla kıyaslarız. Sırpçada da ilk yarıda Pre veya çocukken anlamında U detinjstvu ile Perfekat, ikinci yarıda ise sad ile geniş zaman kurulur.",
+      "startMs": 220,
+      "endMs": 17067,
+      "startFrame": 7,
+      "endFrame": 512
+    },
+    {
+      "index": 2,
+      "sahneId": "eski_yeni_zaman",
+      "lang": "tr",
+      "text": "Konuşmacı cinsiyeti burada da geçerlidir: erkek Pre sam mnogo gledao televiziju, kadın ise çocukken keman çalardım derken U detinjstvu sam svirala violinu. der. Olumsuz devamda ise Nisam svirao već dve godine. kullanılır.",
+      "startMs": 17307,
+      "endMs": 32459,
+      "startFrame": 519,
+      "endFrame": 974
+    },
+    {
+      "index": 3,
+      "sahneId": "davet_tahmin",
+      "lang": "tr",
+      "text": "Davete yanıt verirken müsait veya meşgul sıfatını cinsiyetimize göre seçeriz ve kısa sam yardımcı fiilini asla cümle başına koymayız.",
+      "startMs": 32819,
+      "endMs": 41326,
+      "startFrame": 985,
+      "endFrame": 1240
+    },
+    {
+      "index": 4,
+      "sahneId": "davet_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kadın konuşmacı saat beşte müsaitim cümlesini nasıl söyler? Birinci seçenek: Sam slobodan u pet. İkinci seçenek: Slobodna sam u pet. Hangisi doğru, düşün!",
+      "startMs": 41546,
+      "endMs": 54469,
+      "startFrame": 1246,
+      "endFrame": 1634
+    },
+    {
+      "index": 5,
+      "sahneId": "davet_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Slobodna sam u pet. Hem kadın cinsiyeti için slobodna seçilir hem de kısa sam ikinci sıraya yerleşir.",
+      "startMs": 56019,
+      "endMs": 65074,
+      "startFrame": 1681,
+      "endFrame": 1952
+    },
+    {
+      "index": 6,
+      "sahneId": "davet_ozet",
+      "lang": "tr",
+      "text": "Konser bir etkinlik olduğu için na edatı ister: cumartesi konsere gitmek ister misin Hoćeš li da ideš na koncert u subotu? Geri çevirirken meşgulüm Ne mogu danas, zauzet sam. ve davet için teşekkürler Hvala na pozivu! deriz.",
+      "startMs": 65434,
+      "endMs": 80534,
+      "startFrame": 1963,
+      "endFrame": 2416
+    },
+    {
+      "index": 7,
+      "sahneId": "davet_ozet",
+      "lang": "tr",
+      "text": "Özetle geçmişte Pre sam svirao, şimdide sad više volim da čitam, davette ise Hoćeš li da ideš?, Slobodna sam. ve Hvala na pozivu! kalıplarını kuruyoruz.",
+      "startMs": 80774,
+      "endMs": 91398,
+      "startFrame": 2423,
+      "endFrame": 2742
+    }
+  ]
+}

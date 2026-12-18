@@ -1,0 +1,563 @@
+{
+  "surum": 3,
+  "id": "u11-hava-mevsim-giyim",
+  "unite": "unite-11",
+  "sahneler": [
+    {
+      "id": "hava_donusum",
+      "baslik": "1. Hava Olayları & Sıfat",
+      "altyaziBaslik": "Pada kiša · Hladno je / Vreme je dobro · topao dan vs topla noć",
+      "ornekSr": "Pada kiša i hladno je, ali sutra je toplije nego danas.",
+      "startMs": 220,
+      "endMs": 29110,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Pada kiša · Hladno je / Vreme je dobro · topao dan vs topla noć",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Doğa Olayı & Kişisiz Nötr Hava (Vreme je…)",
+            "aciklama": "vreme nötr isimdir → dobro/toplo/hladno; üşüyorum = Hladno mi je.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Pada kiša / sneg.",
+                "alt": "Yağmur / kar yağıyor",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Vreme je lepo.",
+                "alt": "vreme nötr → -o!",
+                "rol": "ok"
+              },
+              {
+                "id": "p3",
+                "metin": "Hladno mi je.",
+                "alt": "Üşüyorum (Dativ mi)",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 15450,
+            "etiket": "İsim Nitelerken Cinsiyet & Kök (topao / topla / mokra)",
+            "aciklama": "Erilde l→o (topao); dişilde geçici -a- düşer (topla, hladna, mokra); noć dişil!",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "topao dan · mokar kaput",
+                "alt": "eril sıfat",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "topla noć · mokra jakna",
+                "alt": "noć dişil istisna!",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "dvadeset stepeni",
+                "alt": "5+ derece: stepeni",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mevsim_zaman_cizgisi",
+      "baslik": "2. Mevsimler & Aylar",
+      "altyaziBaslik": "leti · zimi · u proleće · u jesen ve u + Ay (u maju / u decembru)",
+      "ornekSr": "Leti je vruće, a zimi često pada sneg.",
+      "startMs": 29110,
+      "endMs": 53375,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Mevsim & Ay Zaman Çizelgesi",
+        "etiket": "leti / zimi (Edatsız) vs u proleće / u jesen",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Edatsız: Yaz / Kış",
+            "ornekSr": "leti · zimi",
+            "gosterMs": 29310
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "u + Bahar",
+            "ornekSr": "u proleće · u jesen",
+            "gosterMs": 35751
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Aylar (u + Lok)",
+            "ornekSr": "u maju · u decembru",
+            "gosterMs": 42323
+          }
+        ]
+      }
+    },
+    {
+      "id": "karsilastirma_tahmin",
+      "baslik": "3. Karşılaştırma Tuzağı",
+      "altyaziBaslik": "toplije nego juče · Vreme je dobro (Aktif Tahmin)",
+      "ornekSr": "Danas je toplije nego juče.",
+      "startMs": 53375,
+      "endMs": 93719,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Gün Kıyaslamasında od Kullanılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Danas je toplije ",
+                "rol": "bad"
+              },
+              {
+                "metin": "od juče",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 53625
+          },
+          {
+            "baslik": "✓ Durum / Gün Karşılaştırması: nego",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Danas je toplije ",
+                "rol": "ok"
+              },
+              {
+                "metin": "nego juče",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 59487
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bugün dünden daha sıcak'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Danas je toplije od juče."
+            },
+            {
+              "id": "dogru",
+              "metin": "Danas je toplije nego juče."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Durum/gün karşılaştırmasında od değil nego kullanılır: toplije nego juče.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! juče ile od kullanılmaz → Danas je toplije nego juče.",
+          "kilitDurum": "Cevap: Danas je toplije nego juče.",
+          "kilitMesaj": "Doğru cevap: Danas je toplije nego juče.",
+          "soruBasMs": 65350,
+          "geriSayimBasMs": 77735,
+          "geriSayimBitMs": 79285,
+          "cevapBasMs": 79285
+        }
+      }
+    },
+    {
+      "id": "giyim_sandvic",
+      "baslik": "4. Giyim & Hava Gerekçesi",
+      "altyaziBaslik": "nositi (giymek & taşımak) · jaknu vs kaput / kišobran",
+      "ornekSr": "Pada kiša, zato nosim toplu jaknu i kišobran.",
+      "startMs": 93719,
+      "endMs": 120066,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Hava Gerekçesi + Giyim Formülü (nositi + Akuzativ)",
+        "etiket": "nositi = Hem Giymek Hem Taşımak",
+        "parcalar": [
+          {
+            "metin": "Pada kiša / Hladno je",
+            "alt": "hava gerekçesi",
+            "rol": "acc",
+            "gosterMs": 93919
+          },
+          {
+            "metin": "zato nosim",
+            "alt": "bu yüzden giyiyorum",
+            "rol": "warn",
+            "gosterMs": 107681
+          },
+          {
+            "metin": "toplu jaknu / kaput",
+            "alt": "dişil -u · eril Ø",
+            "rol": "ok",
+            "gosterMs": 111889
+          }
+        ],
+        "sonuc": {
+          "metin": "Nosim toplu jaknu i kišobran.",
+          "alt": "Sıcak tutan mont giyiyor ve şemsiye taşıyorum.",
+          "gosterMs": 114294
+        },
+        "ornekler": [
+          {
+            "on": "uyarı → ",
+            "vurgulu": "Ponesi kišobran!",
+            "gosterMs": 116098
+          },
+          {
+            "on": "durum → ",
+            "vurgulu": "Kaput je mokar, jakna je suva.",
+            "gosterMs": 117541
+          }
+        ],
+        "istisna": {
+          "kural": "Sıcaklık Uyumu: ",
+          "aciklama": "1 stepen · 2–4 stepena · 5+ ",
+          "ornekler": "dvadeset stepeni",
+          "gosterMs": 117902
+        }
+      }
+    },
+    {
+      "id": "u11_ozet",
+      "baslik": "5. Ünite 11 Özeti",
+      "altyaziBaslik": "Pada kiša · stepeni · leti / u proleće · toplije nego · nosim",
+      "ornekSr": "Zimi je hladno i pada sneg, zato nosim topao kaput.",
+      "startMs": 120066,
+      "endMs": 147050,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Eşsesli İki Kelime (Ü1 / Ü3 / Ü11)",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "grad (şehir / dolu) · vreme (zaman / hava)",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 120266
+          },
+          {
+            "baslik": "Üşüme & Sevgi Kalıbı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Hladno mi je. · Vruće mi je. · Volim proleće.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 127335
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 11 ALTIN ÖZET",
+        "ozetGosterMs": 138118,
+        "ozetParcalar": [
+          {
+            "metin": "Pada kiša · Vreme je lepo",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "leti / u proleće",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "toplije nego · nosim jaknu",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "hava_donusum",
+      "lang": "tr",
+      "text": "Türkçede yağmur yağıyor derken iki kelime kullanırız; Sırpçada da doğa olayı doğrudan özne olur: Pada kiša, Pada sneg, Duva vetar. ve Sija sunce. Hava anlamına gelen vreme nötr olduğu için sıfatı da nötr alır: Vreme je lepo.",
+      "startMs": 220,
+      "endMs": 15210
+    },
+    {
+      "index": 2,
+      "sahneId": "hava_donusum",
+      "lang": "tr",
+      "text": "Ancak bir ismi nitelersek sıfat cinsiyete uyar ve kök değişebilir. Sıcak gün derken topao dan olur ama gece anlamına gelen noć ünsüzle bitmesine rağmen dişil olduğundan topla noć denir.",
+      "startMs": 15450,
+      "endMs": 28750
+    },
+    {
+      "index": 3,
+      "sahneId": "mevsim_zaman_cizgisi",
+      "lang": "tr",
+      "text": "Türkçede tüm mevsimlere aynı ekle yazın, kışın, ilkbaharda deriz ama Sırpçada dört mevsim iki farklı kalıba ayrılır. Yaz ve kış edatsız zarf olarak leti ve zimi şeklinde söylenir.",
+      "startMs": 29110,
+      "endMs": 41883
+    },
+    {
+      "index": 4,
+      "sahneId": "mevsim_zaman_cizgisi",
+      "lang": "tr",
+      "text": "İlkbahar ve sonbaharda ise edat gerekir ve u proleće ile u jesen denir. Aylar ise daima bulunma hâlindedir: u januaru, u maju, u decembru.",
+      "startMs": 42123,
+      "endMs": 53015
+    },
+    {
+      "index": 5,
+      "sahneId": "karsilastirma_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki dünden daha sıcak ifadesindeki den ekini gören öğrenciler Sırpçada sıkça od edatını kullanmaya çalışır. Ancak iki günü veya durumu karşılaştırırken bağlaç kuralı değişir.",
+      "startMs": 53375,
+      "endMs": 65130
+    },
+    {
+      "index": 6,
+      "sahneId": "karsilastirma_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bugün dünden daha sıcak cümlesi hangisidir? Birinci seçenek: Danas je toplije od juče. İkinci seçenek: Danas je toplije nego juče. Hangisi doğru, düşün!",
+      "startMs": 65350,
+      "endMs": 77735
+    },
+    {
+      "index": 7,
+      "sahneId": "karsilastirma_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Danas je toplije nego juče. Zaman zarflarını ve durumları kıyaslarken her zaman nego bağlacı kullanılır. Aynı şekilde daha iyi bolje nego ve daha kötü gore nego olur.",
+      "startMs": 79285,
+      "endMs": 93359
+    },
+    {
+      "index": 8,
+      "sahneId": "giyim_sandvic",
+      "lang": "tr",
+      "text": "Türkçede kıyafet giymek ve şemsiye taşımak iki ayrı fiildir. Sırpçada ikisini de nositi fiili karşılar: ja nosim, oni nose. Doğrudan nesnede dişil giysiler u alır: Nosim jaknu i kapu.",
+      "startMs": 93719,
+      "endMs": 107441
+    },
+    {
+      "index": 9,
+      "sahneId": "giyim_sandvic",
+      "lang": "tr",
+      "text": "Cansız eril giysiler ve şemsiye ise nesne hâlinde değişmeden kalır: Nosim kaput, džemper i kišobran. Yağmur yağarken arkadaşımıza şemsiyeni al demek için Ponesi kišobran! deriz.",
+      "startMs": 107681,
+      "endMs": 119706
+    },
+    {
+      "index": 10,
+      "sahneId": "u11_ozet",
+      "lang": "tr",
+      "text": "Hava durumu ile mevsimleri birbirine bağlarken küçük bir kuralı unutma. İlkbaharı seviyorum derken edat konmaz, doğrudan Volim proleće. denir. Üşüyorum için ise Hladno mi je. kullanılır.",
+      "startMs": 120066,
+      "endMs": 133284
+    },
+    {
+      "index": 11,
+      "sahneId": "u11_ozet",
+      "lang": "tr",
+      "text": "Özetle doğa olayında Pada kiša, derecede dvadeset stepeni, mevsimde leti, zimi, u proleće, u jesen, kıyasta toplije nego juče ve giyimde nosim jaknu kurallarını uygularız.",
+      "startMs": 133524,
+      "endMs": 146650
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Mevsim, Hava & Giyim Laboratuvarı",
+    "aciklama": "Mevsimi ve ifadeyi seç; mevsim kalıbını, karşılaştırmayı ve kıyafet uyumunu canlı gör.",
+    "gruplar": [
+      {
+        "etiket": "Mevsim",
+        "secenekler": [
+          {
+            "id": "yaz",
+            "etiket": "Yaz (leto)"
+          },
+          {
+            "id": "kis",
+            "etiket": "Kış (zima)"
+          },
+          {
+            "id": "ilkbahar",
+            "etiket": "İlkbahar (proleće)"
+          },
+          {
+            "id": "sonbahar",
+            "etiket": "Sonbahar (jesen)"
+          }
+        ]
+      },
+      {
+        "etiket": "İfade Türü",
+        "secenekler": [
+          {
+            "id": "hava",
+            "etiket": "Hava & Derece"
+          },
+          {
+            "id": "giyim",
+            "etiket": "Ne giyiyorum? (nosim)"
+          },
+          {
+            "id": "kiyas",
+            "etiket": "Karşılaştırma & Sevgi"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "yaz|hava": {
+        "sr": "Leti je vruće, ima trideset pet stepeni.",
+        "cins": "notr",
+        "vurgu": "Leti",
+        "tr": "Yazın çok sıcak, 35 derece var.",
+        "kural": "Yazın = leti (edatsız); 5+ sonrası stepeni."
+      },
+      "yaz|giyim": {
+        "sr": "Nosim belu majicu i naočare za sunce.",
+        "cins": "disil",
+        "vurgu": "belu majicu",
+        "tr": "Beyaz tişört giyiyor ve güneş gözlüğü takıyorum.",
+        "kural": "Dişil nesnede sıfat ve isim -u alır (belu majicu)."
+      },
+      "yaz|kiyas": {
+        "sr": "Danas je toplije nego juče. Vruće mi je!",
+        "cins": "notr",
+        "vurgu": "toplije nego",
+        "tr": "Bugün dünden daha sıcak. Sıcakladım!",
+        "kural": "Karşılaştırmada nego; his için Vruće mi je."
+      },
+      "kis|hava": {
+        "sr": "Zimi pada sneg, minus pet stepeni je.",
+        "cins": "eril",
+        "vurgu": "Zimi",
+        "tr": "Kışın kar yağar, eksi 5 derecedir.",
+        "kural": "Kışın = zimi (edatsız); doğa olayı pada sneg."
+      },
+      "kis|giyim": {
+        "sr": "Nosim topao kaput i tople čizme.",
+        "cins": "eril",
+        "vurgu": "topao kaput",
+        "tr": "Sıcak palto ve sıcak çizmeler giyiyorum.",
+        "kural": "kaput cansız eril (değişmez); l→o topao."
+      },
+      "kis|kiyas": {
+        "sr": "U Beogradu je zimi hladnije nego u Istanbulu.",
+        "cins": "eril",
+        "vurgu": "hladnije nego",
+        "tr": "Belgrad'da kışın İstanbul'dan daha soğuk.",
+        "kural": "hladno → hladnije + nego."
+      },
+      "ilkbahar|hava": {
+        "sr": "U proleće je vreme sveže i sija sunce.",
+        "cins": "notr",
+        "vurgu": "U proleće",
+        "tr": "İlkbaharda hava serin ve güneş parlıyor.",
+        "kural": "İlkbaharda = u proleće; vreme nötr → sveže."
+      },
+      "ilkbahar|giyim": {
+        "sr": "Nosim laganu jaknu u aprilu.",
+        "cins": "disil",
+        "vurgu": "laganu jaknu",
+        "tr": "Nisanda hafif bir ceket giyiyorum.",
+        "kural": "Dişil nesne laganu jaknu; ay u aprilu (Lokativ)."
+      },
+      "ilkbahar|kiyas": {
+        "sr": "Najviše volim proleće! Vreme je bolje nego juče.",
+        "cins": "notr",
+        "vurgu": "volim proleće",
+        "tr": "En çok ilkbaharı severim! Hava dünden daha iyi.",
+        "kural": "voleti sonrası u konmaz; dobro → bolje nego."
+      },
+      "sonbahar|hava": {
+        "sr": "U jesen često pada kiša i duva vetar.",
+        "cins": "disil",
+        "vurgu": "U jesen",
+        "tr": "Sonbaharda sık sık yağmur yağar ve rüzgâr eser.",
+        "kural": "Sonbaharda = u jesen; pada kiša / duva vetar."
+      },
+      "sonbahar|giyim": {
+        "sr": "Pada kiša, nosim toplu jaknu i kišobran.",
+        "cins": "disil",
+        "vurgu": "kišobran",
+        "tr": "Yağmur yağıyor, sıcak mont ve şemsiye taşıyorum.",
+        "kural": "nositi hem giymek hem taşımaktır; jaknu (-u), kišobran (Ø)."
+      },
+      "sonbahar|kiyas": {
+        "sr": "Ovo je topla noć, ali sutra je hladnije nego danas.",
+        "cins": "disil",
+        "vurgu": "topla noć",
+        "tr": "Bu ılık bir gece ama yarın bugünden daha soğuk.",
+        "kural": "noć ünsüzle bitse de dişildir (topla noć)!"
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İlkbaharda hava serin ve güneşli.",
+        "kelimeler": [
+          "U",
+          "proleće",
+          "je",
+          "vreme",
+          "sveže",
+          "i",
+          "sunčano."
+        ],
+        "alternatifler": [
+          "U proleće je sveže i sunčano."
+        ],
+        "kural": "u proleće + klitik je 2. sırada + nötr sıfatlar."
+      },
+      {
+        "tr": "Şemsiyeni al, yağmur yağıyor! (samimi)",
+        "kelimeler": [
+          "Ponesi",
+          "kišobran,",
+          "pada",
+          "kiša!"
+        ],
+        "kural": "Samimi emir Ponesi kišobran! + pada kiša."
+      },
+      {
+        "tr": "Bugün dünden daha sıcak.",
+        "kelimeler": [
+          "Danas",
+          "je",
+          "toplije",
+          "nego",
+          "juče."
+        ],
+        "alternatifler": [
+          "Toplije je danas nego juče."
+        ],
+        "kural": "Karşılaştırmada od yerine nego kullanılır."
+      }
+    ]
+  }
+}

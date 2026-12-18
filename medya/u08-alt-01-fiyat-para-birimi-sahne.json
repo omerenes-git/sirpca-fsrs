@@ -1,0 +1,413 @@
+{
+  "surum": 3,
+  "id": "u08-alt-01-fiyat-para-birimi",
+  "unite": "unite-08",
+  "sahneler": [
+    {
+      "id": "fiyat_tekil_cogul",
+      "baslik": "1. košta / koštaju",
+      "altyaziBaslik": "Tekil košta · Çoğul koštaju · pantalone & cipele daima çoğul",
+      "ornekSr": "Koliko košta ova jakna? · Koliko koštaju ove cipele?",
+      "startMs": 220,
+      "endMs": 31958,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Tekil košta · Çoğul koštaju · pantalone & cipele daima çoğul",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Tekil Ürün → Koliko košta?",
+            "aciklama": "Tek bir ürünün fiyatını sorarken fiil tekildir (košta); Türkçedeki 'kaç para' kalıbıdır.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Koliko košta",
+                "alt": "tekil fiil",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "ova jakna?",
+                "alt": "tekil dişil özne",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 13904,
+            "etiket": "Çoğul & Pantolon → Koliko koštaju?",
+            "aciklama": "pantalone Türkçede tekil olsa da Sırpçada yalnızca çoğuldur ve koštaju alır!",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Koliko koštaju",
+                "alt": "3. çoğul fiil",
+                "rol": "warn"
+              },
+              {
+                "id": "p2",
+                "metin": "ove cipele / pantalone?",
+                "alt": "daima çoğul!",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "para_birimi_tahmin",
+      "baslik": "2. Para Birimi Tuzağı",
+      "altyaziBaslik": "1 dinar · 2–4 / 5+ dinara · 1.000 hiljadu dinara (Aktif Tahmin)",
+      "ornekSr": "Ova jakna košta hiljadu dinara.",
+      "startMs": 31958,
+      "endMs": 83007,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ 5+ Sayıda Yalın / -i Çoğul Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ pet hiljada ",
+                "rol": "bad"
+              },
+              {
+                "metin": "dinari",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 32208
+          },
+          {
+            "baslik": "✓ 1 dinar · 2–4 & 5+ dinara · 1.000 hiljadu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ petsto ",
+                "rol": "ok"
+              },
+              {
+                "metin": "dinara",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · hiljadu dinara",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 40408
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: '5.000 dinar' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Pet hiljada dinari."
+            },
+            {
+              "id": "dogru",
+              "metin": "Pet hiljada dinara."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 5+ sayılardan sonra para birimi Genitiv çoğul -a alır: Pet hiljada dinara.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Sayıdan sonra -i yalın çoğulu gelmez → Pet hiljada dinara.",
+          "kilitDurum": "Cevap: Pet hiljada dinara.",
+          "kilitMesaj": "Doğru cevap: Pet hiljada dinara. (200 için Ekavski: dvesta dinara).",
+          "soruBasMs": 48428,
+          "geriSayimBasMs": 66069,
+          "geriSayimBitMs": 67619,
+          "cevapBasMs": 67619
+        }
+      }
+    },
+    {
+      "id": "fiyat_tepki_ozet",
+      "baslik": "3. Fiyat Tepkisi & Özet",
+      "altyaziBaslik": "Skupo je / Jeftino je · Ove cipele su skupe · Altın Özet",
+      "ornekSr": "Skupo je! · Ove cipele su veoma skupe.",
+      "startMs": 83007,
+      "endMs": 111824,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Genel Değerlendirme (Nötr)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Skupo je. · Jeftino je.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 83207
+          },
+          {
+            "baslik": "İsme Göre Sıfat Uyumu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Ova cena je jeftina.",
+                "cins": "disil"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ove cipele su skupe.",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 88738
+          }
+        ],
+        "ozetBaslik": "FİYAT & PARA BİRİMİ ÖZETİ",
+        "ozetGosterMs": 99882,
+        "ozetParcalar": [
+          {
+            "metin": "košta / koštaju",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "jedan dinar",
+            "rol": "notr"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "petsto / hiljadu dinara",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "fiyat_tekil_cogul",
+      "lang": "tr",
+      "text": "Mağazada fiyat sorarken Türkçede kaç para deriz. Sırpçada tekil üründe Koliko košta? kalıbı kullanılır. Örneğin bu ceket kaç para derken Koliko košta ova jakna? sorusunu sorarız.",
+      "startMs": 220,
+      "endMs": 13664
+    },
+    {
+      "index": 2,
+      "sahneId": "fiyat_tekil_cogul",
+      "lang": "tr",
+      "text": "Birden fazla üründe fiil çoğul çekime geçer ve Koliko koštaju? olur. Türkçede tekil kullandığımız pantolon sözcüğü Sırpçada yalnızca çoğuldur. Bu yüzden ayakkabılar için Koliko koštaju ove cipele? ve pantolon için Koliko koštaju ove pantalone? deriz.",
+      "startMs": 13904,
+      "endMs": 31598
+    },
+    {
+      "index": 3,
+      "sahneId": "para_birimi_tahmin",
+      "lang": "tr",
+      "text": "Türkçede sayı büyüdükçe lira sözcüğü ek almaz. Sırpçada ise yalnız bir sayısında jedan dinar ve jedan evro denir. İki ve daha büyük tüm sayılarda sonuna a eki gelir: dva dinara, petsto dinara, dvadeset evra.",
+      "startMs": 31958,
+      "endMs": 48208
+    },
+    {
+      "index": 4,
+      "sahneId": "para_birimi_tahmin",
+      "lang": "tr",
+      "text": "Bin dinar fiyatında ise özel kalıp olarak hiljadu dinara söylenir. Şimdi tahmin et. Beş bin dinar doğru biçimde nasıl söylenir? Birinci seçenek: Pet hiljada dinari. İkinci seçenek: Pet hiljada dinara. Hangisi doğru, düşün!",
+      "startMs": 48428,
+      "endMs": 66069
+    },
+    {
+      "index": 5,
+      "sahneId": "para_birimi_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Pet hiljada dinara. Çünkü beş ve üzeri sayılardan sonra para birimi tamlama çoğulunda kalır, sonu i ile bitmez. İki yüz için de Ekavski standardında dvesta dinara kullanılır.",
+      "startMs": 67619,
+      "endMs": 82647
+    },
+    {
+      "index": 6,
+      "sahneId": "fiyat_tepki_ozet",
+      "lang": "tr",
+      "text": "Türkçedeki pahalı veya ucuz tepkisi Sırpçada genel nötr sıfatla verilir: Skupo je. ve Jeftino je. Belirli bir ürünü nitelersek sıfat ismin cinsiyetine ve sayısına uyar.",
+      "startMs": 83007,
+      "endMs": 93428
+    },
+    {
+      "index": 7,
+      "sahneId": "fiyat_tepki_ozet",
+      "lang": "tr",
+      "text": "Fiyat ucuz derken dişil uyumla Ova cena je jeftina. Ayakkabılar çok pahalı derken çoğul uyumla Ove cipele su veoma skupe. denir. Özetle tekilde košta, çoğulda ve pantolonda koštaju, büyük sayılarda ise dinara ve hiljadu dinara kullanırız.",
+      "startMs": 93668,
+      "endMs": 111424
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Fiyat & Sayı Uyumu Laboratuvarı",
+    "aciklama": "Miktarı ve ürünü değiştir; košta/koštaju ve dinar/dinara değişimini canlı gör.",
+    "gruplar": [
+      {
+        "etiket": "Sayı / Miktar",
+        "secenekler": [
+          {
+            "id": "bir",
+            "etiket": "1 (tekil)"
+          },
+          {
+            "id": "dort",
+            "etiket": "2–4 (iki–dört)"
+          },
+          {
+            "id": "bes",
+            "etiket": "500 / 5.000"
+          },
+          {
+            "id": "bin",
+            "etiket": "1.000 (hiljadu)"
+          }
+        ]
+      },
+      {
+        "etiket": "Ürün / Birim",
+        "secenekler": [
+          {
+            "id": "jakna",
+            "etiket": "jakna (tekil dişil)"
+          },
+          {
+            "id": "pantalone",
+            "etiket": "pantalone (çoğul)"
+          },
+          {
+            "id": "evro",
+            "etiket": "evro (avro)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "bir|jakna": {
+        "sr": "Ova jakna košta jedan evro? Jeftino je!",
+        "cins": "disil",
+        "vurgu": "košta",
+        "tr": "Bu ceket 1 avro mu? Ucuz!",
+        "kural": "1 sonrası yalın tekil: jedan evro; tekil ürün → košta."
+      },
+      "bir|pantalone": {
+        "sr": "Koliko koštaju ove pantalone?",
+        "cins": "disil",
+        "vurgu": "koštaju ove",
+        "tr": "Bu pantolon kaç para?",
+        "kural": "pantalone her zaman çoğuldur → koštaju ove."
+      },
+      "bir|evro": {
+        "sr": "Jedan dinar i jedan evro.",
+        "cins": "eril",
+        "vurgu": "jedan",
+        "tr": "Bir dinar ve bir avro.",
+        "kural": "1 sayısında dinar ve evro yalın tekil kalır."
+      },
+      "dort|jakna": {
+        "sr": "Ova jakna košta četiri hiljade dinara.",
+        "cins": "disil",
+        "vurgu": "četiri hiljade",
+        "tr": "Bu ceket dört bin dinar.",
+        "kural": "2–4 sonrası dişil hiljada → hiljade dinara."
+      },
+      "dort|pantalone": {
+        "sr": "Ove pantalone koštaju četiri evra.",
+        "cins": "disil",
+        "vurgu": "četiri evra",
+        "tr": "Bu pantolon dört avro.",
+        "kural": "2–4 sonrası eril para birimi -a alır (evra)."
+      },
+      "dort|evro": {
+        "sr": "Dva dinara, tri evra, četiri evra.",
+        "cins": "eril",
+        "vurgu": "dinara",
+        "tr": "İki dinar, üç avro, dört avro.",
+        "kural": "2–4 arası sayı sonrası dinara / evra."
+      },
+      "bes|jakna": {
+        "sr": "Ova jakna košta pet hiljada dinara.",
+        "cins": "disil",
+        "vurgu": "pet hiljada",
+        "tr": "Bu ceket beş bin dinar.",
+        "kural": "5+ sonrası hiljada ve dinara Genitiv çoğul olur."
+      },
+      "bes|pantalone": {
+        "sr": "Ove pantalone koštaju petsto dinara.",
+        "cins": "disil",
+        "vurgu": "koštaju",
+        "tr": "Bu pantolon beş yüz dinar.",
+        "kural": "çoğul özne → koštaju; 500 → petsto dinara."
+      },
+      "bes|evro": {
+        "sr": "Dvadeset evra i dvesta dinara.",
+        "cins": "eril",
+        "vurgu": "dvesta",
+        "tr": "Yirmi avro ve iki yüz dinar.",
+        "kural": "Ekavski 200 = dvesta; 5+ → evra / dinara."
+      },
+      "bin|jakna": {
+        "sr": "Ova jakna košta hiljadu dinara.",
+        "cins": "disil",
+        "vurgu": "hiljadu",
+        "tr": "Bu ceket bin dinar.",
+        "kural": "Tek 1.000 fiyatında hiljadu dinara kalıbı kullanılır."
+      },
+      "bin|pantalone": {
+        "sr": "Ove pantalone koštaju hiljadu i petsto dinara.",
+        "cins": "disil",
+        "vurgu": "hiljadu",
+        "tr": "Bu pantolon bin beş yüz dinar.",
+        "kural": "1.000 → hiljadu; pantalone → koštaju."
+      },
+      "bin|evro": {
+        "sr": "Hiljadu dinara je oko osam evra.",
+        "cins": "eril",
+        "vurgu": "hiljadu dinara",
+        "tr": "Bin dinar yaklaşık sekiz avrodur.",
+        "kural": "hiljadu dinara + 5+ sonrası evra."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu gömlek kaç para?",
+        "kelimeler": [
+          "Koliko",
+          "košta",
+          "ova",
+          "košulja?"
+        ],
+        "kural": "Tekil dişil özne → košta ova košulja."
+      },
+      {
+        "tr": "Bu ayakkabılar dört bin dinar tutuyor.",
+        "kelimeler": [
+          "Ove",
+          "cipele",
+          "koštaju",
+          "četiri",
+          "hiljade",
+          "dinara."
+        ],
+        "kural": "cipele çoğul → koštaju; 4 → četiri hiljade dinara."
+      }
+    ]
+  }
+}

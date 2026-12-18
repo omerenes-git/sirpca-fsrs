@@ -1,0 +1,349 @@
+{
+  "surum": 3,
+  "id": "u14-alt-04-eski-yeni-hobiler-davet",
+  "unite": "unite-14",
+  "sahneler": [
+    {
+      "id": "eski_yeni_zaman",
+      "baslik": "1. Eskiden vs Şimdi",
+      "altyaziBaslik": "Pre / U detinjstvu sam + -o/-la (Perfekat) → Sad + Prezent",
+      "ornekSr": "Pre sam igrao fudbal, a sad idem u teretanu.",
+      "startMs": 220,
+      "endMs": 32819,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Geçmiş Alışkanlık → Bugünkü Hobi Zaman Çizgisi",
+        "etiket": "Pre + Perfekat (-o / -la) → Sad + Prezent",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Çocukluk / Eskiden",
+            "ornekSr": "U detinjstvu sam svirala.",
+            "gosterMs": 420
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Ara (Olumsuz)",
+            "ornekSr": "Nisam svirao 2 godine.",
+            "gosterMs": 8980
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Şimdi (Prezent)",
+            "ornekSr": "Sad više volim da čitam.",
+            "gosterMs": 17507
+          }
+        ]
+      }
+    },
+    {
+      "id": "davet_tahmin",
+      "baslik": "2. Davet & Klitik Tuzağı",
+      "altyaziBaslik": "sam Başta Olmaz · Kadın: Slobodna / Zauzeta · Konsere: na koncert (Tahmin)",
+      "ornekSr": "Slobodna sam u pet.",
+      "startMs": 32819,
+      "endMs": 65434,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Başta sam ve Yanlış Cinsiyet",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Sam slobodan",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " u pet. (kadın)",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 33069
+          },
+          {
+            "baslik": "✓ Cinsiyet + 2. Konum sam",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Slobodna sam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " u pet.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 37242
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Saat beşte müsaitim' (kadın konuşmacı)",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sam slobodan u pet."
+            },
+            {
+              "id": "dogru",
+              "metin": "Slobodna sam u pet."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Kadın → slobodna; kısa sam daima 2. konumda durur: Slobodna sam u pet.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sam başta duramaz ve kadın konuşmacıda slobodna kullanılır.",
+          "kilitDurum": "Cevap: Slobodna sam u pet.",
+          "kilitMesaj": "Doğru cevap: Slobodna sam u pet.",
+          "soruBasMs": 41546,
+          "geriSayimBasMs": 54469,
+          "geriSayimBitMs": 56019,
+          "cevapBasMs": 56019
+        }
+      }
+    },
+    {
+      "id": "davet_ozet",
+      "baslik": "3. Davet Kalıpları & Özet",
+      "altyaziBaslik": "Hoćeš li da ideš na koncert? · Zauzet / Zauzeta sam · Hvala na pozivu!",
+      "ornekSr": "Hoćeš li da ideš na koncert u subotu? Hvala na pozivu!",
+      "startMs": 65434,
+      "endMs": 91798,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Etkinlik Daveti (u vs na)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "u bioskop (bina) · na koncert (etkinlik)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 65634
+          },
+          {
+            "baslik": "Kabul & Nazik Ret",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Može, hvala! · Ne mogu, zauzet/a sam. · Hvala na pozivu!",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 73739
+          }
+        ],
+        "ozetBaslik": "ESKİ/YENİ HOBİ & DAVET ÖZETİ",
+        "ozetGosterMs": 84492,
+        "ozetParcalar": [
+          {
+            "metin": "Pre sam -o/-la, sad…",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "slobodan/a · zauzet/a",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Hvala na pozivu!",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "eski_yeni_zaman",
+      "lang": "tr",
+      "text": "Türkçede eskiden futbol oynardım, şimdi spor salonuna gidiyorum derken geçmiş alışkanlığı şimdiki zamanla kıyaslarız. Sırpçada da ilk yarıda Pre veya çocukken anlamında U detinjstvu ile Perfekat, ikinci yarıda ise sad ile geniş zaman kurulur.",
+      "startMs": 220,
+      "endMs": 17067
+    },
+    {
+      "index": 2,
+      "sahneId": "eski_yeni_zaman",
+      "lang": "tr",
+      "text": "Konuşmacı cinsiyeti burada da geçerlidir: erkek Pre sam mnogo gledao televiziju, kadın ise çocukken keman çalardım derken U detinjstvu sam svirala violinu. der. Olumsuz devamda ise Nisam svirao već dve godine. kullanılır.",
+      "startMs": 17307,
+      "endMs": 32459
+    },
+    {
+      "index": 3,
+      "sahneId": "davet_tahmin",
+      "lang": "tr",
+      "text": "Davete yanıt verirken müsait veya meşgul sıfatını cinsiyetimize göre seçeriz ve kısa sam yardımcı fiilini asla cümle başına koymayız.",
+      "startMs": 32819,
+      "endMs": 41326
+    },
+    {
+      "index": 4,
+      "sahneId": "davet_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kadın konuşmacı saat beşte müsaitim cümlesini nasıl söyler? Birinci seçenek: Sam slobodan u pet. İkinci seçenek: Slobodna sam u pet. Hangisi doğru, düşün!",
+      "startMs": 41546,
+      "endMs": 54469
+    },
+    {
+      "index": 5,
+      "sahneId": "davet_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Slobodna sam u pet. Hem kadın cinsiyeti için slobodna seçilir hem de kısa sam ikinci sıraya yerleşir.",
+      "startMs": 56019,
+      "endMs": 65074
+    },
+    {
+      "index": 6,
+      "sahneId": "davet_ozet",
+      "lang": "tr",
+      "text": "Konser bir etkinlik olduğu için na edatı ister: cumartesi konsere gitmek ister misin Hoćeš li da ideš na koncert u subotu? Geri çevirirken meşgulüm Ne mogu danas, zauzet sam. ve davet için teşekkürler Hvala na pozivu! deriz.",
+      "startMs": 65434,
+      "endMs": 80534
+    },
+    {
+      "index": 7,
+      "sahneId": "davet_ozet",
+      "lang": "tr",
+      "text": "Özetle geçmişte Pre sam svirao, şimdide sad više volim da čitam, davette ise Hoćeš li da ideš?, Slobodna sam. ve Hvala na pozivu! kalıplarını kuruyoruz.",
+      "startMs": 80774,
+      "endMs": 91398
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Eski/Yeni Hobi & Davet Dizilim Laboratuvarı",
+    "aciklama": "Durumu seç; Pre/Sad zaman geçişini ve müsaitlik klitik sırasını gör.",
+    "durumlar": [
+      {
+        "id": "erkek_gecmis",
+        "etiket": "Erkek: Eskiden → Şimdi",
+        "kural": "Pre + Perfekat (-o); sad + da + prezent; sam 2. sırada.",
+        "parcalar": [
+          {
+            "id": "z",
+            "metin": "Pre sam",
+            "alt": "eskiden + 2. sıra",
+            "rol": "warn"
+          },
+          {
+            "id": "g",
+            "metin": "gledao TV,",
+            "alt": "erkek ortacı (-o)",
+            "rol": "acc"
+          },
+          {
+            "id": "s",
+            "metin": "sad više volim da čitam.",
+            "alt": "şimdi + tercih",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "kadin_cocuk",
+        "etiket": "Kadın: Çocukluk",
+        "kural": "U detinjstvu sonrası sam 2. sırada; kadın ortacı -la (svirala, crtala).",
+        "parcalar": [
+          {
+            "id": "z",
+            "metin": "U detinjstvu",
+            "alt": "çocuklukta (1. öbek)",
+            "rol": "notr"
+          },
+          {
+            "id": "g",
+            "metin": "sam svirala",
+            "alt": "2. sıra sam + -la",
+            "rol": "warn"
+          },
+          {
+            "id": "s",
+            "metin": "violinu.",
+            "alt": "dişil nesne (-u)",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "davet_yanit",
+        "etiket": "Davet & Ret",
+        "kural": "Etkinlik na koncert; kabul Može! / Slobodna sam; ret Zauzet/Zauzeta sam.",
+        "parcalar": [
+          {
+            "id": "z",
+            "metin": "Hvala na pozivu,",
+            "alt": "na + Lokativ",
+            "rol": "ok"
+          },
+          {
+            "id": "g",
+            "metin": "ali sam",
+            "alt": "ali + sam 2.",
+            "rol": "warn"
+          },
+          {
+            "id": "s",
+            "metin": "danas zauzeta.",
+            "alt": "kadın sıfat (-a)",
+            "rol": "acc"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Cumartesi konsere gitmek ister misin? (samimi)",
+        "kelimeler": [
+          "Hoćeš",
+          "li",
+          "da",
+          "ideš",
+          "na",
+          "koncert",
+          "u",
+          "subotu?"
+        ],
+        "alternatifler": [
+          "Da li hoćeš da ideš na koncert u subotu?"
+        ],
+        "kural": "koncert etkinlik → na koncert; u subotu (dişil gün)."
+      },
+      {
+        "tr": "Davet için teşekkürler, olur!",
+        "kelimeler": [
+          "Hvala",
+          "na",
+          "pozivu,",
+          "može!"
+        ],
+        "kural": "na + Lokativ pozivu + kabul može."
+      }
+    ]
+  }
+}

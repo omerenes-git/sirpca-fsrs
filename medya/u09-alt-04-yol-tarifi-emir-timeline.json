@@ -1,0 +1,189 @@
+{
+  "id": "u09-alt-04-yol-tarifi-emir",
+  "unite": "unite-09",
+  "baslik": "Yol Tarifi ve Emir Kipi (Idite · Skrenite · Pređite + na semaforu)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 89143,
+  "durationInFrames": 2675,
+  "sahneler": [
+    {
+      "id": "emir_kopru",
+      "baslik": "1. Resmî vs Samimi Emir",
+      "altyaziBaslik": "Idite / Skrenite / Pređite (-te) · Idi / Skreni / Pređi",
+      "ornekSr": "Idite pravo, pa skrenite levo.",
+      "startMs": 220,
+      "endMs": 28280,
+      "startFrame": 7,
+      "endFrame": 848,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "emir_kopru",
+          "lang": "tr",
+          "text": "Türkçede tanımadığımız birine yol tarif ederken gidin veya dönün deriz. Sırpçada bunun karşılığı emir kökünün sonuna gelen te ekidir: düz gidin Idite pravo, sola dönün Skrenite levo, sokağı geçin Pređite ulicu.",
+          "startMs": 220,
+          "endMs": 14583,
+          "startFrame": 7,
+          "endFrame": 437
+        },
+        {
+          "index": 2,
+          "sahneId": "emir_kopru",
+          "lang": "tr",
+          "text": "Samimi olduğumuz bir arkadaşımıza hitap ederken ise sonundaki te ekini atarız: Idi pravo, Skreni desno. ve Pređi ulicu. Dönüş noktasında sabit konum belirttiğimiz için na edatıyla bulunma hâli kullanırız.",
+          "startMs": 14823,
+          "endMs": 27920,
+          "startFrame": 445,
+          "endFrame": 838
+        }
+      ]
+    },
+    {
+      "id": "emir_konum_tahmin",
+      "baslik": "2. Emir & Konum Tuzağı",
+      "altyaziBaslik": "skrenite (emir) ≠ skrenete (şimdiki zaman) · na raskrsnici (Aktif Tahmin)",
+      "ornekSr": "Skrenite levo na raskrsnici.",
+      "startMs": 28280,
+      "endMs": 65372,
+      "startFrame": 848,
+      "endFrame": 1961,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "emir_konum_tahmin",
+          "lang": "tr",
+          "text": "Burada iki önemli tuzağa dikkat edelim. İlk tuzak i harfi yerine e yazarak skrenete demek, ikincisi ise kavşakta veya ışıkta derken dönüş noktasını yalın bırakmaktır.",
+          "startMs": 28280,
+          "endMs": 39390,
+          "startFrame": 848,
+          "endFrame": 1182
+        },
+        {
+          "index": 4,
+          "sahneId": "emir_konum_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Kavşakta sola dönün cümlesi hangisidir? Birinci seçenek: Skrenete levo na raskrsnica. İkinci seçenek: Skrenite levo na raskrsnici. Hangisi doğru, düşün!",
+          "startMs": 39610,
+          "endMs": 52493,
+          "startFrame": 1188,
+          "endFrame": 1575
+        },
+        {
+          "index": 5,
+          "sahneId": "emir_konum_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Skrenite levo na raskrsnici. Emir kipi skrenite biçimindedir ve kavşak anlamına gelen dişil raskrsnica kelimesi bulunma hâlinde i alır.",
+          "startMs": 54043,
+          "endMs": 65012,
+          "startFrame": 1621,
+          "endFrame": 1950
+        }
+      ]
+    },
+    {
+      "id": "tarif_ozet",
+      "baslik": "3. Dönüş Noktaları & Özet",
+      "altyaziBaslik": "na semaforu · na raskrsnici · na drugom uglu · stanica je pored parka",
+      "ornekSr": "Stanica je pored parka, a izlaz je desno.",
+      "startMs": 65372,
+      "endMs": 89143,
+      "startFrame": 1961,
+      "endFrame": 2675,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "tarif_ozet",
+          "lang": "tr",
+          "text": "Üç temel dönüş noktasını ezberleyelim: trafik ışığında na semaforu, kavşakta na raskrsnici, ikinci köşede na drugom uglu. Durak parkın yanında derken ise yanında edatıyla Stanica je pored parka. deriz.",
+          "startMs": 65372,
+          "endMs": 78820,
+          "startFrame": 1961,
+          "endFrame": 2365
+        },
+        {
+          "index": 7,
+          "sahneId": "tarif_ozet",
+          "lang": "tr",
+          "text": "Özetle resmî emirler Idite, Skrenite, Pređite, dönüş noktaları ise bulunma hâlinde na semaforu ve na raskrsnici olarak kurulur.",
+          "startMs": 79060,
+          "endMs": 88743,
+          "startFrame": 2372,
+          "endFrame": 2662
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "emir_kopru",
+      "lang": "tr",
+      "text": "Türkçede tanımadığımız birine yol tarif ederken gidin veya dönün deriz. Sırpçada bunun karşılığı emir kökünün sonuna gelen te ekidir: düz gidin Idite pravo, sola dönün Skrenite levo, sokağı geçin Pređite ulicu.",
+      "startMs": 220,
+      "endMs": 14583,
+      "startFrame": 7,
+      "endFrame": 437
+    },
+    {
+      "index": 2,
+      "sahneId": "emir_kopru",
+      "lang": "tr",
+      "text": "Samimi olduğumuz bir arkadaşımıza hitap ederken ise sonundaki te ekini atarız: Idi pravo, Skreni desno. ve Pređi ulicu. Dönüş noktasında sabit konum belirttiğimiz için na edatıyla bulunma hâli kullanırız.",
+      "startMs": 14823,
+      "endMs": 27920,
+      "startFrame": 445,
+      "endFrame": 838
+    },
+    {
+      "index": 3,
+      "sahneId": "emir_konum_tahmin",
+      "lang": "tr",
+      "text": "Burada iki önemli tuzağa dikkat edelim. İlk tuzak i harfi yerine e yazarak skrenete demek, ikincisi ise kavşakta veya ışıkta derken dönüş noktasını yalın bırakmaktır.",
+      "startMs": 28280,
+      "endMs": 39390,
+      "startFrame": 848,
+      "endFrame": 1182
+    },
+    {
+      "index": 4,
+      "sahneId": "emir_konum_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kavşakta sola dönün cümlesi hangisidir? Birinci seçenek: Skrenete levo na raskrsnica. İkinci seçenek: Skrenite levo na raskrsnici. Hangisi doğru, düşün!",
+      "startMs": 39610,
+      "endMs": 52493,
+      "startFrame": 1188,
+      "endFrame": 1575
+    },
+    {
+      "index": 5,
+      "sahneId": "emir_konum_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Skrenite levo na raskrsnici. Emir kipi skrenite biçimindedir ve kavşak anlamına gelen dişil raskrsnica kelimesi bulunma hâlinde i alır.",
+      "startMs": 54043,
+      "endMs": 65012,
+      "startFrame": 1621,
+      "endFrame": 1950
+    },
+    {
+      "index": 6,
+      "sahneId": "tarif_ozet",
+      "lang": "tr",
+      "text": "Üç temel dönüş noktasını ezberleyelim: trafik ışığında na semaforu, kavşakta na raskrsnici, ikinci köşede na drugom uglu. Durak parkın yanında derken ise yanında edatıyla Stanica je pored parka. deriz.",
+      "startMs": 65372,
+      "endMs": 78820,
+      "startFrame": 1961,
+      "endFrame": 2365
+    },
+    {
+      "index": 7,
+      "sahneId": "tarif_ozet",
+      "lang": "tr",
+      "text": "Özetle resmî emirler Idite, Skrenite, Pređite, dönüş noktaları ise bulunma hâlinde na semaforu ve na raskrsnici olarak kurulur.",
+      "startMs": 79060,
+      "endMs": 88743,
+      "startFrame": 2372,
+      "endFrame": 2662
+    }
+  ]
+}

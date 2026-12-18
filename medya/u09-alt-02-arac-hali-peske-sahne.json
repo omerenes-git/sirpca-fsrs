@@ -1,0 +1,419 @@
+{
+  "surum": 3,
+  "id": "u09-alt-02-arac-hali-peske",
+  "unite": "unite-09",
+  "sahneler": [
+    {
+      "id": "arac_donusum",
+      "baslik": "1. Araç Ekleri",
+      "altyaziBaslik": "autobus → autobusom · taksi → taksijem · kola → kolima",
+      "ornekSr": "Idem autobusom, taksijem ili kolima.",
+      "startMs": 220,
+      "endMs": 28718,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "autobus → autobusom · taksi → taksijem · kola → kolima",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Düzenli Araçlar (-om) & metro → metroom",
+            "aciklama": "Türkçedeki '-le/-la' eki Sırpçada ismin sonuna doğrudan eklenir.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "autobusom",
+                "alt": "otobüsle",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "vozom · avionom",
+                "alt": "trenle · uçakla",
+                "rol": "ok"
+              },
+              {
+                "id": "p3",
+                "metin": "metroom",
+                "alt": "metroyla (iki o)",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 12421,
+            "etiket": "Özel Araç Biçimleri & Yürüyerek",
+            "aciklama": "taksi → taksijem (-jem); kola → kolima (çoğul); yürüyerek → peške (ek almaz).",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "taksijem",
+                "alt": "taksiyle (-i + jem)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "kolima",
+                "alt": "arabayla (çoğul!)",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "peške",
+                "alt": "yürüyerek (zarf)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "peske_tahmin",
+      "baslik": "2. peške & sa Tuzağı",
+      "altyaziBaslik": "Yürüyerek peške Değişmez · Araçta sa Konmaz (Aktif Tahmin)",
+      "ornekSr": "Ne idem autobusom, idem peške.",
+      "startMs": 28718,
+      "endMs": 63336,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ sa + Araç ve *peškom Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "sa autobusom",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "peškom",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 28968
+          },
+          {
+            "baslik": "✓ Edatsız Instrumental & peške",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "autobusom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "peške",
+                "rol": "warn",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 32716
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Otobüsle gitmiyorum, yürüyerek gidiyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ne idem sa autobusom, idem peškom."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ne idem autobusom, idem peške."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Araçta sa yok (autobusom), yürüyerek değişmez zarf peške.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Araç hâline sa eklenmez ve peškom denmez → Ne idem autobusom, idem peške.",
+          "kilitDurum": "Cevap: Ne idem autobusom, idem peške.",
+          "kilitMesaj": "Doğru cevap: Ne idem autobusom, idem peške.",
+          "soruBasMs": 36627,
+          "geriSayimBasMs": 51404,
+          "geriSayimBitMs": 52954,
+          "cevapBasMs": 52954
+        }
+      }
+    },
+    {
+      "id": "arac_ozet",
+      "baslik": "3. Tam Liste & Özet",
+      "altyaziBaslik": "sa Olmadan Instrumental · Okula/İşe Ulaşım Özeti",
+      "ornekSr": "Idu u centar metroom.",
+      "startMs": 63336,
+      "endMs": 84520,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "sa Konan vs Konmayan",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "kafa sa mlekom (içerik)",
+                "rol": "acc"
+              },
+              {
+                "metin": " ≠ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "autobusom / kolima (araç)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 63536
+          },
+          {
+            "baslik": "Yürüyerek",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Idem peške. (daima değişmez)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 70748
+          }
+        ],
+        "ozetBaslik": "ARAÇ HÂLİ ÖZETİ",
+        "ozetGosterMs": 79526,
+        "ozetParcalar": [
+          {
+            "metin": "autobusom · vozom",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "taksijem · kolima",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "peške (sa yok!)",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "arac_donusum",
+      "lang": "tr",
+      "text": "Türkçede bir taşıta binip giderken otobüsle veya trenle deriz. Sırpçada bu anlam aracın sonuna getirilen om ya da em ekiyle verilir: autobusom, vozom, avionom, biciklom, brodom.",
+      "startMs": 220,
+      "endMs": 12181
+    },
+    {
+      "index": 2,
+      "sahneId": "arac_donusum",
+      "lang": "tr",
+      "text": "İki özel biçime dikkat et. Sonu i ile biten taksi sözcüğü taksijem olur. Arabayla derken kullandığımız kola ise zaten çoğul biçimdir ve kolima alır; metro ise iki o ile metroom yazılır.",
+      "startMs": 12421,
+      "endMs": 28358
+    },
+    {
+      "index": 3,
+      "sahneId": "peske_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki yürüyerek ifadesi Sırpçada değişmeyen bir zarftır ve peške ya da pešice denir; buna om eki eklenmez.",
+      "startMs": 28718,
+      "endMs": 36407
+    },
+    {
+      "index": 4,
+      "sahneId": "peske_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Otobüsle gitmiyorum, yürüyerek gidiyorum cümlesi hangisidir? Birinci seçenek: Ne idem sa autobusom, idem peškom. İkinci seçenek: Ne idem autobusom, idem peške. Hangisi doğru, düşün!",
+      "startMs": 36627,
+      "endMs": 51404
+    },
+    {
+      "index": 5,
+      "sahneId": "peske_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ne idem autobusom, idem peške. Çünkü ulaşım araçlarında sa kullanılmaz ve yürüyerek sözcüğünün doğru biçimi peške olur.",
+      "startMs": 52954,
+      "endMs": 62976
+    },
+    {
+      "index": 6,
+      "sahneId": "arac_ozet",
+      "lang": "tr",
+      "text": "Kısa bir eşleştirme hatırlayalım. Türkçedeki ile anlamını veren sa edatını yalnız bir insanla veya kahveye süt katarken kullanırız; araçlarda ise her zaman edatsız taksijem ve biciklom deriz.",
+      "startMs": 63336,
+      "endMs": 76813
+    },
+    {
+      "index": 7,
+      "sahneId": "arac_ozet",
+      "lang": "tr",
+      "text": "Özetle araç hâli autobusom, vozom, avionom, taksijem, kolima, yürüyerek ise peške ile kurulur.",
+      "startMs": 77053,
+      "endMs": 84120
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Ulaşım Aracı Dönüştürücüsü",
+    "aciklama": "Hedefi ve aracı seç; edatsız Instrumental biçimini dinle.",
+    "gruplar": [
+      {
+        "etiket": "Kişi & Fiil",
+        "secenekler": [
+          {
+            "id": "ben",
+            "etiket": "Ja idem (Ben gidiyorum)"
+          },
+          {
+            "id": "biz",
+            "etiket": "Mi putujemo (Seyahat ediyoruz)"
+          },
+          {
+            "id": "onlar",
+            "etiket": "Oni idu (Onlar gidiyor)"
+          }
+        ]
+      },
+      {
+        "etiket": "Araç",
+        "secenekler": [
+          {
+            "id": "otobus",
+            "etiket": "autobus / metro"
+          },
+          {
+            "id": "taksi",
+            "etiket": "taksi / kola"
+          },
+          {
+            "id": "yuru",
+            "etiket": "peške (yürüyerek)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ben|otobus": {
+        "sr": "Idem na posao autobusom.",
+        "cins": "eril",
+        "vurgu": "autobusom",
+        "tr": "İşe otobüsle gidiyorum.",
+        "kural": "autobus → autobusom (sa kullanılmaz)."
+      },
+      "ben|taksi": {
+        "sr": "Idem na aerodrom taksijem.",
+        "cins": "eril",
+        "vurgu": "taksijem",
+        "tr": "Havalimanına taksiyle gidiyorum.",
+        "kural": "-i bitişli taksi → taksijem."
+      },
+      "ben|yuru": {
+        "sr": "Ne idem autobusom, idem peške.",
+        "cins": "eril",
+        "vurgu": "peške",
+        "tr": "Otobüsle gitmiyorum, yürüyerek gidiyorum.",
+        "kural": "peške değişmeyen zarftır."
+      },
+      "biz|otobus": {
+        "sr": "Putujemo u Novi Sad vozom.",
+        "cins": "eril",
+        "vurgu": "vozom",
+        "tr": "Novi Sad'a trenle seyahat ediyoruz.",
+        "kural": "voz → vozom; 1. çoğul putujemo."
+      },
+      "biz|taksi": {
+        "sr": "Putujemo na more kolima.",
+        "cins": "eril",
+        "vurgu": "kolima",
+        "tr": "Denize arabayla seyahat ediyoruz.",
+        "kural": "kola çoğul biçim → kolima."
+      },
+      "biz|yuru": {
+        "sr": "Mi idemo u centar peške.",
+        "cins": "eril",
+        "vurgu": "peške",
+        "tr": "Merkeze yürüyerek gidiyoruz.",
+        "kural": "u centar (yön) + peške."
+      },
+      "onlar|otobus": {
+        "sr": "Oni idu u centar metroom.",
+        "cins": "eril",
+        "vurgu": "metroom",
+        "tr": "Merkeze metroyla gidiyorlar.",
+        "kural": "metro → metroom (iki o)."
+      },
+      "onlar|taksi": {
+        "sr": "Oni putuju na ostrvo brodom.",
+        "cins": "eril",
+        "vurgu": "brodom",
+        "tr": "Adaya gemiyle seyahat ediyorlar.",
+        "kural": "brod → brodom."
+      },
+      "onlar|yuru": {
+        "sr": "Oni idu u park biciklom ili peške.",
+        "cins": "eril",
+        "vurgu": "biciklom",
+        "tr": "Parka bisikletle ya da yürüyerek gidiyorlar.",
+        "kural": "bicikl → biciklom; yürüyerek → peške."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Metroyla merkeze gidiyorlar.",
+        "kelimeler": [
+          "Idu",
+          "u",
+          "centar",
+          "metroom."
+        ],
+        "alternatifler": [
+          "Idu metroom u centar.",
+          "Oni idu u centar metroom."
+        ],
+        "kural": "3. çoğul ići → idu; metro → metroom."
+      },
+      {
+        "tr": "Denize arabayla seyahat ediyorum.",
+        "kelimeler": [
+          "Putujem",
+          "na",
+          "more",
+          "kolima."
+        ],
+        "alternatifler": [
+          "Ja putujem na more kolima."
+        ],
+        "kural": "kola → kolima (sa yok)."
+      }
+    ]
+  }
+}

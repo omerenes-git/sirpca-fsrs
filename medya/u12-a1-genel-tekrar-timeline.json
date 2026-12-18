@@ -1,0 +1,293 @@
+{
+  "id": "u12-a1-genel-tekrar",
+  "unite": "unite-12",
+  "baslik": "A1 Genel Tekrar (Ünite 1–11): Tüm Hâller, Klitikler, 10 Klasik Hata ve Sentez",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 150710,
+  "durationInFrames": 4522,
+  "sahneler": [
+    {
+      "id": "a1_harita_tablo",
+      "baslik": "1. A1 Gramer Haritası",
+      "altyaziBaslik": "Ü1–11 Çekirdek Tablosu: Klitikler, Olumsuzlar ve Hâller",
+      "ornekSr": "Ujutru sam umoran, ali moram da idem na posao autobusom.",
+      "startMs": 220,
+      "endMs": 27829,
+      "startFrame": 7,
+      "endFrame": 835,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "a1_harita_tablo",
+          "lang": "tr",
+          "text": "On bir üniteyi tek çatıda topluyoruz. Sırpçanın omurgası üç temelden oluşur. Birincisi kısa kelimelerin ikinci sıraya oturmasıdır: Student sam, Mi se tuširamo. ve Treba mi lek.",
+          "startMs": 220,
+          "endMs": 13243,
+          "startFrame": 7,
+          "endFrame": 397
+        },
+        {
+          "index": 2,
+          "sahneId": "a1_harita_tablo",
+          "lang": "tr",
+          "text": "İkincisi olumsuz birleşmelerdir: olmak değilim nisam, sahip değilim nemam, istemiyorum neću ve asla yapmam kalıbında çift olumsuz nikad ne. Üçüncüsü ise hâl sistemidir: yer, yön, miktar ve araç.",
+          "startMs": 13483,
+          "endMs": 27469,
+          "startFrame": 404,
+          "endFrame": 824
+        }
+      ]
+    },
+    {
+      "id": "a1_haller_donusum",
+      "baslik": "2. Dört Hâl Sentezi",
+      "altyaziBaslik": "Lokativ (Konum) · Akuzativ (Yön/Nesne) · Genitiv (Kaynak/Miktar) · Instrumental (Araç)",
+      "ornekSr": "Na poslu sam. · Idem u Beograd. · Čaša vode. · Plaćam karticom.",
+      "startMs": 27829,
+      "endMs": 56084,
+      "startFrame": 835,
+      "endFrame": 1683,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "a1_haller_donusum",
+          "lang": "tr",
+          "text": "Türkçedeki de, i, in ve ile eklerinin Sırpçadaki dört temel karşılığını birleştirelim. Sabit yer bildirirken bulunma hâli gelir: Na poslu sam. ve Ključ je na stolu.",
+          "startMs": 27829,
+          "endMs": 38621,
+          "startFrame": 835,
+          "endFrame": 1159
+        },
+        {
+          "index": 4,
+          "sahneId": "a1_haller_donusum",
+          "lang": "tr",
+          "text": "Doğrudan nesnede dişil u alır: Kupujem ovu crvenu majicu, cansız eril çoğulda ise sendviče olur. Kaynak ve miktarda tamlama hâli iz Novog Sada ve šoljica kafe, araçta ise edatsız autobusom ve karticom kullanılır.",
+          "startMs": 38861,
+          "endMs": 55724,
+          "startFrame": 1166,
+          "endFrame": 1672
+        }
+      ]
+    },
+    {
+      "id": "a1_on_hata_tahmin",
+      "baslik": "3. Kritik Hata Tahmini",
+      "altyaziBaslik": "godina (5+) · na poslu · nikad ne · Boli me / Treba mi (Aktif Tahmin)",
+      "ornekSr": "Imam dvadeset osam godina i na poslu sam.",
+      "startMs": 56084,
+      "endMs": 97247,
+      "startFrame": 1683,
+      "endFrame": 2917,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "a1_on_hata_tahmin",
+          "lang": "tr",
+          "text": "İkinci aşamaya geçmeden önce Türk öğrencilerin en sık yaptığı dört büyük tuzağı tek cümlede yakalayalım: imati olumsuzu, yirmi sekiz yaş uyumu, çift olumsuz ve iş yeri edatı.",
+          "startMs": 56084,
+          "endMs": 66593,
+          "startFrame": 1683,
+          "endFrame": 1998
+        },
+        {
+          "index": 6,
+          "sahneId": "a1_on_hata_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yirmi sekiz yaşındayım ve asla kahve içmem cümlesi hangisidir? Birinci seçenek: Imam dvadeset osam godine i nikad pijem kafu. İkinci seçenek: Imam dvadeset osam godina i nikad ne pijem kafu. Hangisi doğru, düşün!",
+          "startMs": 66813,
+          "endMs": 83497,
+          "startFrame": 2004,
+          "endFrame": 2505
+        },
+        {
+          "index": 7,
+          "sahneId": "a1_on_hata_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Imam dvadeset osam godina i nikad ne pijem kafu. Sekizle biten yirmi sekiz godina alır ve nikad kelimesi fiil önünde mutlaka ne ister.",
+          "startMs": 85047,
+          "endMs": 96887,
+          "startFrame": 2551,
+          "endFrame": 2907
+        }
+      ]
+    },
+    {
+      "id": "a1_butunleme_kopru",
+      "baslik": "4. Bütünleme Çerçeveleri",
+      "altyaziBaslik": "Boli/Bole me · Treba/Trebaju mi · moram da se · Skrenite · svežije nego",
+      "ornekSr": "Boli me glava i treba mi lek, pa moram da se odmaram.",
+      "startMs": 97247,
+      "endMs": 125684,
+      "startFrame": 2917,
+      "endFrame": 3771,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "a1_butunleme_kopru",
+          "lang": "tr",
+          "text": "Günlük iletişim cümleleri bu yapıların birleşiminden doğar. Sağlıkta Boli me glava. ve Bole me oči, ihtiyaçta Treba mi recept. ve Trebaju mi lekovi, gereklilikte ise Treba da se odmaram. kalıplarını kurarız.",
+          "startMs": 97247,
+          "endMs": 112104,
+          "startFrame": 2917,
+          "endFrame": 3363
+        },
+        {
+          "index": 9,
+          "sahneId": "a1_butunleme_kopru",
+          "lang": "tr",
+          "text": "Yol tarifinde resmî Skrenite levo, hava kıyaslamasında svežije nego juče ve kız kardeşimizin yaşını söylerken iki sonrası dvadeset dve godine uyumu ile başlangıç seviyesini sağlamca kapatırız.",
+          "startMs": 112344,
+          "endMs": 125324,
+          "startFrame": 3370,
+          "endFrame": 3760
+        }
+      ]
+    },
+    {
+      "id": "u12_ozet",
+      "baslik": "5. A1 Final Özeti",
+      "altyaziBaslik": "Ünite 1–11 Tam Başarı Kontrol Listesi · A2'ye Geçiş",
+      "ornekSr": "Zovem se Enes, iz Turske sam, živim u Beogradu i učim srpski svaki dan.",
+      "startMs": 125684,
+      "endMs": 150710,
+      "startFrame": 3771,
+      "endFrame": 4522,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u12_ozet",
+          "lang": "tr",
+          "text": "İkinci aşamada geçmiş zaman olan Perfekat ve gelecek zaman olan Futur seni bekliyor. Ama temel olmadan üst kat yükselmez; bu yüzden on bir ünitelik başlangıç haritasını hatasız kullanabilmek çok önemlidir.",
+          "startMs": 125684,
+          "endMs": 138190,
+          "startFrame": 3771,
+          "endFrame": 4146
+        },
+        {
+          "index": 11,
+          "sahneId": "u12_ozet",
+          "lang": "tr",
+          "text": "Özetle ikinci konum klitikleri sam, se, mi, me, bih, birleşik olumsuzlar nisam, nemam, neću, nikad ne ve dört temel hâlle A1 seviyesini güvenle tamamlamış oluyoruz.",
+          "startMs": 138430,
+          "endMs": 150310,
+          "startFrame": 4153,
+          "endFrame": 4509
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "a1_harita_tablo",
+      "lang": "tr",
+      "text": "On bir üniteyi tek çatıda topluyoruz. Sırpçanın omurgası üç temelden oluşur. Birincisi kısa kelimelerin ikinci sıraya oturmasıdır: Student sam, Mi se tuširamo. ve Treba mi lek.",
+      "startMs": 220,
+      "endMs": 13243,
+      "startFrame": 7,
+      "endFrame": 397
+    },
+    {
+      "index": 2,
+      "sahneId": "a1_harita_tablo",
+      "lang": "tr",
+      "text": "İkincisi olumsuz birleşmelerdir: olmak değilim nisam, sahip değilim nemam, istemiyorum neću ve asla yapmam kalıbında çift olumsuz nikad ne. Üçüncüsü ise hâl sistemidir: yer, yön, miktar ve araç.",
+      "startMs": 13483,
+      "endMs": 27469,
+      "startFrame": 404,
+      "endFrame": 824
+    },
+    {
+      "index": 3,
+      "sahneId": "a1_haller_donusum",
+      "lang": "tr",
+      "text": "Türkçedeki de, i, in ve ile eklerinin Sırpçadaki dört temel karşılığını birleştirelim. Sabit yer bildirirken bulunma hâli gelir: Na poslu sam. ve Ključ je na stolu.",
+      "startMs": 27829,
+      "endMs": 38621,
+      "startFrame": 835,
+      "endFrame": 1159
+    },
+    {
+      "index": 4,
+      "sahneId": "a1_haller_donusum",
+      "lang": "tr",
+      "text": "Doğrudan nesnede dişil u alır: Kupujem ovu crvenu majicu, cansız eril çoğulda ise sendviče olur. Kaynak ve miktarda tamlama hâli iz Novog Sada ve šoljica kafe, araçta ise edatsız autobusom ve karticom kullanılır.",
+      "startMs": 38861,
+      "endMs": 55724,
+      "startFrame": 1166,
+      "endFrame": 1672
+    },
+    {
+      "index": 5,
+      "sahneId": "a1_on_hata_tahmin",
+      "lang": "tr",
+      "text": "İkinci aşamaya geçmeden önce Türk öğrencilerin en sık yaptığı dört büyük tuzağı tek cümlede yakalayalım: imati olumsuzu, yirmi sekiz yaş uyumu, çift olumsuz ve iş yeri edatı.",
+      "startMs": 56084,
+      "endMs": 66593,
+      "startFrame": 1683,
+      "endFrame": 1998
+    },
+    {
+      "index": 6,
+      "sahneId": "a1_on_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yirmi sekiz yaşındayım ve asla kahve içmem cümlesi hangisidir? Birinci seçenek: Imam dvadeset osam godine i nikad pijem kafu. İkinci seçenek: Imam dvadeset osam godina i nikad ne pijem kafu. Hangisi doğru, düşün!",
+      "startMs": 66813,
+      "endMs": 83497,
+      "startFrame": 2004,
+      "endFrame": 2505
+    },
+    {
+      "index": 7,
+      "sahneId": "a1_on_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Imam dvadeset osam godina i nikad ne pijem kafu. Sekizle biten yirmi sekiz godina alır ve nikad kelimesi fiil önünde mutlaka ne ister.",
+      "startMs": 85047,
+      "endMs": 96887,
+      "startFrame": 2551,
+      "endFrame": 2907
+    },
+    {
+      "index": 8,
+      "sahneId": "a1_butunleme_kopru",
+      "lang": "tr",
+      "text": "Günlük iletişim cümleleri bu yapıların birleşiminden doğar. Sağlıkta Boli me glava. ve Bole me oči, ihtiyaçta Treba mi recept. ve Trebaju mi lekovi, gereklilikte ise Treba da se odmaram. kalıplarını kurarız.",
+      "startMs": 97247,
+      "endMs": 112104,
+      "startFrame": 2917,
+      "endFrame": 3363
+    },
+    {
+      "index": 9,
+      "sahneId": "a1_butunleme_kopru",
+      "lang": "tr",
+      "text": "Yol tarifinde resmî Skrenite levo, hava kıyaslamasında svežije nego juče ve kız kardeşimizin yaşını söylerken iki sonrası dvadeset dve godine uyumu ile başlangıç seviyesini sağlamca kapatırız.",
+      "startMs": 112344,
+      "endMs": 125324,
+      "startFrame": 3370,
+      "endFrame": 3760
+    },
+    {
+      "index": 10,
+      "sahneId": "u12_ozet",
+      "lang": "tr",
+      "text": "İkinci aşamada geçmiş zaman olan Perfekat ve gelecek zaman olan Futur seni bekliyor. Ama temel olmadan üst kat yükselmez; bu yüzden on bir ünitelik başlangıç haritasını hatasız kullanabilmek çok önemlidir.",
+      "startMs": 125684,
+      "endMs": 138190,
+      "startFrame": 3771,
+      "endFrame": 4146
+    },
+    {
+      "index": 11,
+      "sahneId": "u12_ozet",
+      "lang": "tr",
+      "text": "Özetle ikinci konum klitikleri sam, se, mi, me, bih, birleşik olumsuzlar nisam, nemam, neću, nikad ne ve dört temel hâlle A1 seviyesini güvenle tamamlamış oluyoruz.",
+      "startMs": 138430,
+      "endMs": 150310,
+      "startFrame": 4153,
+      "endFrame": 4509
+    }
+  ]
+}

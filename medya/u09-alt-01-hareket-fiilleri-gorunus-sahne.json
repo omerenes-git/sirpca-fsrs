@@ -1,0 +1,355 @@
+{
+  "surum": 3,
+  "id": "u09-alt-01-hareket-fiilleri-gorunus",
+  "unite": "unite-09",
+  "sahneler": [
+    {
+      "id": "hareket_kopru",
+      "baslik": "1. Süreç vs Tek Varış",
+      "altyaziBaslik": "dolaziti (süreç/tekrar) ↔ doći & stići (tamamlanmış varış)",
+      "ornekSr": "Svaki dan dolazim autobusom. · Mogu da dođem u pet.",
+      "startMs": 220,
+      "endMs": 30273,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Görünüş Farkı: dolazim (Süreç) vs dođem / stignem (Varış)",
+        "etiket": "Türkçe Tek Fiil → Sırpça İki Ayrı Görünüş",
+        "trParca": "Saat 5'te gelebilirim →",
+        "trFiil": "dolazim vs dođem",
+        "slotlar": [
+          {
+            "metin": "dolazim",
+            "alt": "şu an / her gün",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "Mogu da dođem.",
+            "alt": "tek sefer varış!",
+            "rol": "ok",
+            "gosterMs": 8474
+          },
+          {
+            "metin": "Kako da stignem?",
+            "alt": "ulaşım / yetişme",
+            "rol": "warn",
+            "gosterMs": 16534
+          }
+        ],
+        "parantezBaslik": "Süreçte dolazim, Tek Randevuda da + dođem",
+        "parantezBasMs": 22037,
+        "parantezBitMs": 24437
+      }
+    },
+    {
+      "id": "gorunus_tahmin",
+      "baslik": "2. Görünüş Tuzağı",
+      "altyaziBaslik": "Randevuya Varışta dolazim Yerine dođem (Aktif Tahmin)",
+      "ornekSr": "Mogu da dođem danas u šest.",
+      "startMs": 30273,
+      "endMs": 68673,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Tek Randevuda Süreç Fiili Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Mogu da ",
+                "rol": "bad"
+              },
+              {
+                "metin": "dolazim",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " u šest.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 30523
+          },
+          {
+            "baslik": "✓ Tek Varışta Bitmiş Fiil (dođem)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Mogu da ",
+                "rol": "ok"
+              },
+              {
+                "metin": "dođem",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " danas u šest.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 35491
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bugün altıda gelebilirim' (tek randevu)",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Mogu da dolazim danas u šest."
+            },
+            {
+              "id": "dogru",
+              "metin": "Mogu da dođem danas u šest."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Tek seferlik randevu varışında tamamlanmış doći (dođem) kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! dolazim şu anki geliş veya rutin içindir → Mogu da dođem danas u šest.",
+          "kilitDurum": "Cevap: Mogu da dođem danas u šest.",
+          "kilitMesaj": "Doğru cevap: Mogu da dođem danas u šest.",
+          "soruBasMs": 40529,
+          "geriSayimBasMs": 53780,
+          "geriSayimBitMs": 55330,
+          "cevapBasMs": 55330
+        }
+      }
+    },
+    {
+      "id": "hareket_ozet",
+      "baslik": "3. Çekimler & Özet",
+      "altyaziBaslik": "ići (idu) · putovati (putuju) · stići (stignem) · polazi",
+      "ornekSr": "Oni putuju vozom, a mi idemo peške.",
+      "startMs": 68673,
+      "endMs": 92591,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "1. Tekil / 3. Çoğul Kökler",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "idem/idu · putujem/putuju · dolazim/dolaze",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 68873
+          },
+          {
+            "baslik": "Varış & Kalkış",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "stignem · stignemo · Voz polazi.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 76203
+          }
+        ],
+        "ozetBaslik": "HAREKET & GÖRÜNÜŞ ÖZETİ",
+        "ozetGosterMs": 85960,
+        "ozetParcalar": [
+          {
+            "metin": "dolazim (şimdi/rutin)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "da dođem / stignem",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "idem / putujem",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "hareket_kopru",
+      "lang": "tr",
+      "text": "Türkçede her durumda gelmek fiilini kullanırız ama Sırpçada eylemin niteliği fiili değiştirir. Düzenli tekrarlanan veya şu an süren geliş için bitmemiş fiil dolaziti seçilir: her gün dokuza geliyorum derken Svaki dan dolazim u devet. denir.",
+      "startMs": 220,
+      "endMs": 16094
+    },
+    {
+      "index": 2,
+      "sahneId": "hareket_kopru",
+      "lang": "tr",
+      "text": "Tek bir buluşmaya ya da hedefe ulaşmaya odaklanıyorsak tamamlanmış varış fiili doći veya yetişmek anlamına gelen stići kullanılır. Bu yüzden saat beşte gelebilirim cümlesi Mogu da dođem u pet. olur.",
+      "startMs": 16334,
+      "endMs": 29913
+    },
+    {
+      "index": 3,
+      "sahneId": "gorunus_tahmin",
+      "lang": "tr",
+      "text": "Türk öğrenciler doći ve dolaziti fiillerini sıkça karıştırır. Unutma, tek seferlik bir buluşmaya saat altıda gelebilirim derken hedef sonuçtur.",
+      "startMs": 30273,
+      "endMs": 40309
+    },
+    {
+      "index": 4,
+      "sahneId": "gorunus_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bugün saat altıda gelebilirim cümlesi hangisidir? Birinci seçenek: Mogu da dolazim danas u šest. İkinci seçenek: Mogu da dođem danas u šest. Hangisi doğru, düşün!",
+      "startMs": 40529,
+      "endMs": 53780
+    },
+    {
+      "index": 5,
+      "sahneId": "gorunus_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Mogu da dođem danas u šest. Çünkü tek seferlik varışta bitmiş fiil dođem seçilir. Otobüsle şu an geliyorum deseydik o zaman Dolazim autobusom. derdik.",
+      "startMs": 55330,
+      "endMs": 68313
+    },
+    {
+      "index": 6,
+      "sahneId": "hareket_ozet",
+      "lang": "tr",
+      "text": "Üçüncü çoğulda gitmek oni idu ve seyahat etmek oni putuju biçimini alır. Tren kalkıyor cümlesi için Voz polazi, vardığımızda ararız derken Kada stignemo, zovemo te. kalıbını kullanırız.",
+      "startMs": 68673,
+      "endMs": 82365
+    },
+    {
+      "index": 7,
+      "sahneId": "hareket_ozet",
+      "lang": "tr",
+      "text": "Özetle gitmek idem, seyahat putujem, şu anki geliş dolazim, tek varış ise Mogu da dođem. ve Kako da stignem? yapılarıyla kurulur.",
+      "startMs": 82605,
+      "endMs": 92191
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Görünüş Seçici: dolaziti vs doći / stići",
+    "aciklama": "Durumu seç; Sırpçada aynı Türkçe fiilin nasıl iki ayrı fiile ayrıldığını gör.",
+    "durumlar": [
+      {
+        "id": "rutin",
+        "etiket": "Düzenli / Şu An (dolaziti)",
+        "kural": "Şu an süren veya her gün tekrarlanan gelişte bitmemiş fiil dolazim seçilir.",
+        "parcalar": [
+          {
+            "id": "z",
+            "metin": "Svaki dan",
+            "alt": "her gün",
+            "rol": "notr"
+          },
+          {
+            "id": "f",
+            "metin": "dolazim",
+            "alt": "süreç / tekrar",
+            "rol": "acc"
+          },
+          {
+            "id": "y",
+            "metin": "na posao",
+            "alt": "yön",
+            "rol": "ok"
+          },
+          {
+            "id": "a",
+            "metin": "autobusom.",
+            "alt": "araç",
+            "rol": "warn"
+          }
+        ]
+      },
+      {
+        "id": "tek_varis",
+        "etiket": "Tek Varış (doći)",
+        "kural": "dođem tek başına şimdiki zaman olmaz; da ile tek seferlik varışı anlatır.",
+        "parcalar": [
+          {
+            "id": "m",
+            "metin": "Mogu",
+            "alt": "modal",
+            "rol": "acc"
+          },
+          {
+            "id": "d",
+            "metin": "da dođem",
+            "alt": "tamamlanmış varış",
+            "rol": "ok"
+          },
+          {
+            "id": "z",
+            "metin": "danas u pet.",
+            "alt": "saat 5'te",
+            "rol": "notr"
+          }
+        ]
+      },
+      {
+        "id": "hedef_ulasma",
+        "etiket": "Yol Sorma (stići)",
+        "kural": "Hedefe ulaşmada da + stignem + do + Genitiv kalıbı kullanılır.",
+        "parcalar": [
+          {
+            "id": "k",
+            "metin": "Kako",
+            "alt": "nasıl",
+            "rol": "notr"
+          },
+          {
+            "id": "d",
+            "metin": "da stignem",
+            "alt": "1. tekil stići",
+            "rol": "ok"
+          },
+          {
+            "id": "h",
+            "metin": "do muzeja?",
+            "alt": "do + Genitiv",
+            "rol": "warn"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Her hafta trenle seyahat ediyoruz.",
+        "kelimeler": [
+          "Svake",
+          "nedelje",
+          "putujemo",
+          "vozom."
+        ],
+        "alternatifler": [
+          "Putujemo vozom svake nedelje."
+        ],
+        "kural": "1. çoğul putovati → putujemo + edatsız vozom."
+      },
+      {
+        "tr": "Otele vardığımızda seni arıyoruz.",
+        "kelimeler": [
+          "Kada",
+          "stignemo",
+          "u",
+          "hotel,",
+          "zovemo",
+          "te."
+        ],
+        "kural": "1. çoğul stići → stignemo; u hotel (yön Akuzativ)."
+      }
+    ]
+  }
+}

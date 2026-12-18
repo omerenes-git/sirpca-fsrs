@@ -1,0 +1,293 @@
+{
+  "id": "u11-hava-mevsim-giyim",
+  "unite": "unite-11",
+  "baslik": "Hava Durumu, Mevsimler ve Giyim: Pada kiša, Mevsimler, topao/topla ve nositi",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 147050,
+  "durationInFrames": 4412,
+  "sahneler": [
+    {
+      "id": "hava_donusum",
+      "baslik": "1. Hava Olayları & Sıfat",
+      "altyaziBaslik": "Pada kiša · Hladno je / Vreme je dobro · topao dan vs topla noć",
+      "ornekSr": "Pada kiša i hladno je, ali sutra je toplije nego danas.",
+      "startMs": 220,
+      "endMs": 29110,
+      "startFrame": 7,
+      "endFrame": 873,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "hava_donusum",
+          "lang": "tr",
+          "text": "Türkçede yağmur yağıyor derken iki kelime kullanırız; Sırpçada da doğa olayı doğrudan özne olur: Pada kiša, Pada sneg, Duva vetar. ve Sija sunce. Hava anlamına gelen vreme nötr olduğu için sıfatı da nötr alır: Vreme je lepo.",
+          "startMs": 220,
+          "endMs": 15210,
+          "startFrame": 7,
+          "endFrame": 456
+        },
+        {
+          "index": 2,
+          "sahneId": "hava_donusum",
+          "lang": "tr",
+          "text": "Ancak bir ismi nitelersek sıfat cinsiyete uyar ve kök değişebilir. Sıcak gün derken topao dan olur ama gece anlamına gelen noć ünsüzle bitmesine rağmen dişil olduğundan topla noć denir.",
+          "startMs": 15450,
+          "endMs": 28750,
+          "startFrame": 464,
+          "endFrame": 862
+        }
+      ]
+    },
+    {
+      "id": "mevsim_zaman_cizgisi",
+      "baslik": "2. Mevsimler & Aylar",
+      "altyaziBaslik": "leti · zimi · u proleće · u jesen ve u + Ay (u maju / u decembru)",
+      "ornekSr": "Leti je vruće, a zimi često pada sneg.",
+      "startMs": 29110,
+      "endMs": 53375,
+      "startFrame": 873,
+      "endFrame": 1601,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "mevsim_zaman_cizgisi",
+          "lang": "tr",
+          "text": "Türkçede tüm mevsimlere aynı ekle yazın, kışın, ilkbaharda deriz ama Sırpçada dört mevsim iki farklı kalıba ayrılır. Yaz ve kış edatsız zarf olarak leti ve zimi şeklinde söylenir.",
+          "startMs": 29110,
+          "endMs": 41883,
+          "startFrame": 873,
+          "endFrame": 1256
+        },
+        {
+          "index": 4,
+          "sahneId": "mevsim_zaman_cizgisi",
+          "lang": "tr",
+          "text": "İlkbahar ve sonbaharda ise edat gerekir ve u proleće ile u jesen denir. Aylar ise daima bulunma hâlindedir: u januaru, u maju, u decembru.",
+          "startMs": 42123,
+          "endMs": 53015,
+          "startFrame": 1264,
+          "endFrame": 1590
+        }
+      ]
+    },
+    {
+      "id": "karsilastirma_tahmin",
+      "baslik": "3. Karşılaştırma Tuzağı",
+      "altyaziBaslik": "toplije nego juče · Vreme je dobro (Aktif Tahmin)",
+      "ornekSr": "Danas je toplije nego juče.",
+      "startMs": 53375,
+      "endMs": 93719,
+      "startFrame": 1601,
+      "endFrame": 2812,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "karsilastirma_tahmin",
+          "lang": "tr",
+          "text": "Türkçedeki dünden daha sıcak ifadesindeki den ekini gören öğrenciler Sırpçada sıkça od edatını kullanmaya çalışır. Ancak iki günü veya durumu karşılaştırırken bağlaç kuralı değişir.",
+          "startMs": 53375,
+          "endMs": 65130,
+          "startFrame": 1601,
+          "endFrame": 1954
+        },
+        {
+          "index": 6,
+          "sahneId": "karsilastirma_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bugün dünden daha sıcak cümlesi hangisidir? Birinci seçenek: Danas je toplije od juče. İkinci seçenek: Danas je toplije nego juče. Hangisi doğru, düşün!",
+          "startMs": 65350,
+          "endMs": 77735,
+          "startFrame": 1960,
+          "endFrame": 2332
+        },
+        {
+          "index": 7,
+          "sahneId": "karsilastirma_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Danas je toplije nego juče. Zaman zarflarını ve durumları kıyaslarken her zaman nego bağlacı kullanılır. Aynı şekilde daha iyi bolje nego ve daha kötü gore nego olur.",
+          "startMs": 79285,
+          "endMs": 93359,
+          "startFrame": 2379,
+          "endFrame": 2801
+        }
+      ]
+    },
+    {
+      "id": "giyim_sandvic",
+      "baslik": "4. Giyim & Hava Gerekçesi",
+      "altyaziBaslik": "nositi (giymek & taşımak) · jaknu vs kaput / kišobran",
+      "ornekSr": "Pada kiša, zato nosim toplu jaknu i kišobran.",
+      "startMs": 93719,
+      "endMs": 120066,
+      "startFrame": 2812,
+      "endFrame": 3602,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "giyim_sandvic",
+          "lang": "tr",
+          "text": "Türkçede kıyafet giymek ve şemsiye taşımak iki ayrı fiildir. Sırpçada ikisini de nositi fiili karşılar: ja nosim, oni nose. Doğrudan nesnede dişil giysiler u alır: Nosim jaknu i kapu.",
+          "startMs": 93719,
+          "endMs": 107441,
+          "startFrame": 2812,
+          "endFrame": 3223
+        },
+        {
+          "index": 9,
+          "sahneId": "giyim_sandvic",
+          "lang": "tr",
+          "text": "Cansız eril giysiler ve şemsiye ise nesne hâlinde değişmeden kalır: Nosim kaput, džemper i kišobran. Yağmur yağarken arkadaşımıza şemsiyeni al demek için Ponesi kišobran! deriz.",
+          "startMs": 107681,
+          "endMs": 119706,
+          "startFrame": 3230,
+          "endFrame": 3591
+        }
+      ]
+    },
+    {
+      "id": "u11_ozet",
+      "baslik": "5. Ünite 11 Özeti",
+      "altyaziBaslik": "Pada kiša · stepeni · leti / u proleće · toplije nego · nosim",
+      "ornekSr": "Zimi je hladno i pada sneg, zato nosim topao kaput.",
+      "startMs": 120066,
+      "endMs": 147050,
+      "startFrame": 3602,
+      "endFrame": 4412,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u11_ozet",
+          "lang": "tr",
+          "text": "Hava durumu ile mevsimleri birbirine bağlarken küçük bir kuralı unutma. İlkbaharı seviyorum derken edat konmaz, doğrudan Volim proleće. denir. Üşüyorum için ise Hladno mi je. kullanılır.",
+          "startMs": 120066,
+          "endMs": 133284,
+          "startFrame": 3602,
+          "endFrame": 3999
+        },
+        {
+          "index": 11,
+          "sahneId": "u11_ozet",
+          "lang": "tr",
+          "text": "Özetle doğa olayında Pada kiša, derecede dvadeset stepeni, mevsimde leti, zimi, u proleće, u jesen, kıyasta toplije nego juče ve giyimde nosim jaknu kurallarını uygularız.",
+          "startMs": 133524,
+          "endMs": 146650,
+          "startFrame": 4006,
+          "endFrame": 4400
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "hava_donusum",
+      "lang": "tr",
+      "text": "Türkçede yağmur yağıyor derken iki kelime kullanırız; Sırpçada da doğa olayı doğrudan özne olur: Pada kiša, Pada sneg, Duva vetar. ve Sija sunce. Hava anlamına gelen vreme nötr olduğu için sıfatı da nötr alır: Vreme je lepo.",
+      "startMs": 220,
+      "endMs": 15210,
+      "startFrame": 7,
+      "endFrame": 456
+    },
+    {
+      "index": 2,
+      "sahneId": "hava_donusum",
+      "lang": "tr",
+      "text": "Ancak bir ismi nitelersek sıfat cinsiyete uyar ve kök değişebilir. Sıcak gün derken topao dan olur ama gece anlamına gelen noć ünsüzle bitmesine rağmen dişil olduğundan topla noć denir.",
+      "startMs": 15450,
+      "endMs": 28750,
+      "startFrame": 464,
+      "endFrame": 862
+    },
+    {
+      "index": 3,
+      "sahneId": "mevsim_zaman_cizgisi",
+      "lang": "tr",
+      "text": "Türkçede tüm mevsimlere aynı ekle yazın, kışın, ilkbaharda deriz ama Sırpçada dört mevsim iki farklı kalıba ayrılır. Yaz ve kış edatsız zarf olarak leti ve zimi şeklinde söylenir.",
+      "startMs": 29110,
+      "endMs": 41883,
+      "startFrame": 873,
+      "endFrame": 1256
+    },
+    {
+      "index": 4,
+      "sahneId": "mevsim_zaman_cizgisi",
+      "lang": "tr",
+      "text": "İlkbahar ve sonbaharda ise edat gerekir ve u proleće ile u jesen denir. Aylar ise daima bulunma hâlindedir: u januaru, u maju, u decembru.",
+      "startMs": 42123,
+      "endMs": 53015,
+      "startFrame": 1264,
+      "endFrame": 1590
+    },
+    {
+      "index": 5,
+      "sahneId": "karsilastirma_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki dünden daha sıcak ifadesindeki den ekini gören öğrenciler Sırpçada sıkça od edatını kullanmaya çalışır. Ancak iki günü veya durumu karşılaştırırken bağlaç kuralı değişir.",
+      "startMs": 53375,
+      "endMs": 65130,
+      "startFrame": 1601,
+      "endFrame": 1954
+    },
+    {
+      "index": 6,
+      "sahneId": "karsilastirma_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bugün dünden daha sıcak cümlesi hangisidir? Birinci seçenek: Danas je toplije od juče. İkinci seçenek: Danas je toplije nego juče. Hangisi doğru, düşün!",
+      "startMs": 65350,
+      "endMs": 77735,
+      "startFrame": 1960,
+      "endFrame": 2332
+    },
+    {
+      "index": 7,
+      "sahneId": "karsilastirma_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Danas je toplije nego juče. Zaman zarflarını ve durumları kıyaslarken her zaman nego bağlacı kullanılır. Aynı şekilde daha iyi bolje nego ve daha kötü gore nego olur.",
+      "startMs": 79285,
+      "endMs": 93359,
+      "startFrame": 2379,
+      "endFrame": 2801
+    },
+    {
+      "index": 8,
+      "sahneId": "giyim_sandvic",
+      "lang": "tr",
+      "text": "Türkçede kıyafet giymek ve şemsiye taşımak iki ayrı fiildir. Sırpçada ikisini de nositi fiili karşılar: ja nosim, oni nose. Doğrudan nesnede dişil giysiler u alır: Nosim jaknu i kapu.",
+      "startMs": 93719,
+      "endMs": 107441,
+      "startFrame": 2812,
+      "endFrame": 3223
+    },
+    {
+      "index": 9,
+      "sahneId": "giyim_sandvic",
+      "lang": "tr",
+      "text": "Cansız eril giysiler ve şemsiye ise nesne hâlinde değişmeden kalır: Nosim kaput, džemper i kišobran. Yağmur yağarken arkadaşımıza şemsiyeni al demek için Ponesi kišobran! deriz.",
+      "startMs": 107681,
+      "endMs": 119706,
+      "startFrame": 3230,
+      "endFrame": 3591
+    },
+    {
+      "index": 10,
+      "sahneId": "u11_ozet",
+      "lang": "tr",
+      "text": "Hava durumu ile mevsimleri birbirine bağlarken küçük bir kuralı unutma. İlkbaharı seviyorum derken edat konmaz, doğrudan Volim proleće. denir. Üşüyorum için ise Hladno mi je. kullanılır.",
+      "startMs": 120066,
+      "endMs": 133284,
+      "startFrame": 3602,
+      "endFrame": 3999
+    },
+    {
+      "index": 11,
+      "sahneId": "u11_ozet",
+      "lang": "tr",
+      "text": "Özetle doğa olayında Pada kiša, derecede dvadeset stepeni, mevsimde leti, zimi, u proleće, u jesen, kıyasta toplije nego juče ve giyimde nosim jaknu kurallarını uygularız.",
+      "startMs": 133524,
+      "endMs": 146650,
+      "startFrame": 4006,
+      "endFrame": 4400
+    }
+  ]
+}

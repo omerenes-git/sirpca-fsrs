@@ -1,0 +1,558 @@
+{
+  "surum": 3,
+  "id": "u12-a1-genel-tekrar",
+  "unite": "unite-12",
+  "sahneler": [
+    {
+      "id": "a1_harita_tablo",
+      "baslik": "1. A1 Gramer Haritası",
+      "altyaziBaslik": "Ü1–11 Çekirdek Tablosu: Klitikler, Olumsuzlar ve Hâller",
+      "ornekSr": "Ujutru sam umoran, ali moram da idem na posao autobusom.",
+      "startMs": 220,
+      "endMs": 27829,
+      "sablon": "tablo_vurgu",
+      "veri": {
+        "ustBaslik": "A1 Tam Omurga (Ünite 1–11 Tek Bakışta)",
+        "etiket": "Klitik 2. Konum · Birleşik Olumsuz · 4 Temel Hâl",
+        "sutunlar": [
+          "Alan",
+          "Anahtar Kural",
+          "Doğru Örnek"
+        ],
+        "satirlar": [
+          {
+            "rol": "acc",
+            "hucreler": [
+              "Klitikler (Ü1, 4, 10)",
+              "2. konumda durur (başta yok)",
+              {
+                "metin": "Student sam. · Mi se tuširamo.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 420,
+            "odakBasMs": 470,
+            "odakBitMs": 6991
+          },
+          {
+            "rol": "warn",
+            "hucreler": [
+              "Olumsuzlar (Ü1, 2, 4, 7)",
+              "nisam / nemam / neću + nikad ne",
+              {
+                "metin": "Nemam brata. · Nikad ne kasnim.",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 6991,
+            "odakBasMs": 6991,
+            "odakBitMs": 13483
+          },
+          {
+            "rol": "ok",
+            "hucreler": [
+              "4 Hâl (Ü5, 7, 8, 9)",
+              "Lok (-u/-i) · Aku (-u) · Gen · Inst",
+              {
+                "metin": "u sobi · kafu · vode · autobusom",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 13483,
+            "odakBasMs": 13633,
+            "odakBitMs": 22573
+          }
+        ],
+        "altNot": {
+          "rol": "ok",
+          "parcalar": [
+            {
+              "metin": "Modal & Durum: ",
+              "rol": "acc"
+            },
+            {
+              "metin": "Boli me glava · Treba mi lek · Moram da idem",
+              "rol": "ok"
+            }
+          ],
+          "gosterMs": 22573
+        }
+      }
+    },
+    {
+      "id": "a1_haller_donusum",
+      "baslik": "2. Dört Hâl Sentezi",
+      "altyaziBaslik": "Lokativ (Konum) · Akuzativ (Yön/Nesne) · Genitiv (Kaynak/Miktar) · Instrumental (Araç)",
+      "ornekSr": "Na poslu sam. · Idem u Beograd. · Čaša vode. · Plaćam karticom.",
+      "startMs": 27829,
+      "endMs": 56084,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Lokativ (Konum) · Akuzativ (Yön/Nesne) · Genitiv (Kaynak/Miktar) · Instrumental (Araç)",
+        "durumlar": [
+          {
+            "ms": 27829,
+            "etiket": "Lokativ (Nerede?) & Akuzativ (Nereye / Nesne)",
+            "aciklama": "Konum: na poslu, u kuhinji; Yön/Nesne: u Novi Sad,ovu crvenu majicu, sendviče.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Na poslu sam.",
+                "alt": "Lokativ (etkinlik: na)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Idem u Novi Sad.",
+                "alt": "Akuzativ (yön)",
+                "rol": "ok"
+              },
+              {
+                "id": "p3",
+                "metin": "Kupujem sendviče.",
+                "alt": "eril çoğul nesne -e",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 38861,
+            "etiket": "Genitiv (Kaynak / Miktar) & Instrumental (Araç)",
+            "aciklama": "Kaynak/miktar: iz Beograda, pored parka, čaša vode; Araç/ödeme: taksijem, karticom.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "šoljica kafe",
+                "alt": "Genitiv (miktar)",
+                "rol": "warn"
+              },
+              {
+                "id": "p2",
+                "metin": "pored parka",
+                "alt": "Genitiv (yer edatı)",
+                "rol": "acc"
+              },
+              {
+                "id": "p3",
+                "metin": "autobusom · karticom",
+                "alt": "Instrumental (sa yok!)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1_on_hata_tahmin",
+      "baslik": "3. Kritik Hata Tahmini",
+      "altyaziBaslik": "godina (5+) · na poslu · nikad ne · Boli me / Treba mi (Aktif Tahmin)",
+      "ornekSr": "Imam dvadeset osam godina i na poslu sam.",
+      "startMs": 56084,
+      "endMs": 97247,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ 5+ Sayıda godine & Tekil Olumsuz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ dvadeset osam ",
+                "rol": "bad"
+              },
+              {
+                "metin": "godine",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "nikad pijem",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 56334
+          },
+          {
+            "baslik": "✓ Genitiv Çoğul godina + nikad ne",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ dvadeset osam ",
+                "rol": "ok"
+              },
+              {
+                "metin": "godina",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · ✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "nikad ne",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " pijem",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 61548
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: '28 yaşındayım ve asla kahve içmem'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Imam dvadeset osam godine i nikad pijem kafu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Imam dvadeset osam godina i nikad ne pijem kafu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 28 (5+) → godina; Sırpçada çift olumsuz şarttır: nikad ne pijem.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! 28 godine değil godina alır ve nikad tek başına yetmez (nikad ne).",
+          "kilitDurum": "Cevap: Imam dvadeset osam godina i nikad ne pijem kafu.",
+          "kilitMesaj": "Doğru cevap: Imam dvadeset osam godina i nikad ne pijem kafu.",
+          "soruBasMs": 66813,
+          "geriSayimBasMs": 83497,
+          "geriSayimBitMs": 85047,
+          "cevapBasMs": 85047
+        }
+      }
+    },
+    {
+      "id": "a1_butunleme_kopru",
+      "baslik": "4. Bütünleme Çerçeveleri",
+      "altyaziBaslik": "Boli/Bole me · Treba/Trebaju mi · moram da se · Skrenite · svežije nego",
+      "ornekSr": "Boli me glava i treba mi lek, pa moram da se odmaram.",
+      "startMs": 97247,
+      "endMs": 125684,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "A1 İleri Düzey Sentez Köprüsü",
+        "etiket": "Sağlık · Ulaşım · Alışveriş · Hava Tek Cümlede",
+        "trParca": "Bütünleme →",
+        "trFiil": "A1'den A2'ye Köprü",
+        "slotlar": [
+          {
+            "metin": "Bole me oči i treba mi lek.",
+            "alt": "çoğul bole + treba mi",
+            "rol": "acc",
+            "gosterMs": 97447
+          },
+          {
+            "metin": "Moram da se odmaram.",
+            "alt": "da + se 2. sıra",
+            "rol": "warn",
+            "gosterMs": 104972
+          },
+          {
+            "metin": "svežije nego juče",
+            "alt": "nego karşılaştırması",
+            "rol": "ok",
+            "gosterMs": 112544
+          }
+        ],
+        "parantezBaslik": "Her Kalıp Doğru Yerde: A2 (Perfekat & Futur) Hazır!",
+        "parantezBasMs": 117795,
+        "parantezBitMs": 120195
+      }
+    },
+    {
+      "id": "u12_ozet",
+      "baslik": "5. A1 Final Özeti",
+      "altyaziBaslik": "Ünite 1–11 Tam Başarı Kontrol Listesi · A2'ye Geçiş",
+      "ornekSr": "Zovem se Enes, iz Turske sam, živim u Beogradu i učim srpski svaki dan.",
+      "startMs": 125684,
+      "endMs": 150710,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "A1 Mezun Profili",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Iz Turske sam · Nemam brata · Na poslu sam · Hteo bih kafu.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 125884
+          },
+          {
+            "baslik": "A2'de Seni Bekleyenler",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Perfekat (Radio sam) · Futur I (Radiću) · 7 Hâl",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 132562
+          }
+        ],
+        "ozetBaslik": "A1 GENEL TEKRAR ALTIN ÖZETİ",
+        "ozetGosterMs": 142588,
+        "ozetParcalar": [
+          {
+            "metin": "Klitik 2. Konum",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "nisam / nemam / nikad ne",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Lok · Aku · Gen · Inst",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "a1_harita_tablo",
+      "lang": "tr",
+      "text": "On bir üniteyi tek çatıda topluyoruz. Sırpçanın omurgası üç temelden oluşur. Birincisi kısa kelimelerin ikinci sıraya oturmasıdır: Student sam, Mi se tuširamo. ve Treba mi lek.",
+      "startMs": 220,
+      "endMs": 13243
+    },
+    {
+      "index": 2,
+      "sahneId": "a1_harita_tablo",
+      "lang": "tr",
+      "text": "İkincisi olumsuz birleşmelerdir: olmak değilim nisam, sahip değilim nemam, istemiyorum neću ve asla yapmam kalıbında çift olumsuz nikad ne. Üçüncüsü ise hâl sistemidir: yer, yön, miktar ve araç.",
+      "startMs": 13483,
+      "endMs": 27469
+    },
+    {
+      "index": 3,
+      "sahneId": "a1_haller_donusum",
+      "lang": "tr",
+      "text": "Türkçedeki de, i, in ve ile eklerinin Sırpçadaki dört temel karşılığını birleştirelim. Sabit yer bildirirken bulunma hâli gelir: Na poslu sam. ve Ključ je na stolu.",
+      "startMs": 27829,
+      "endMs": 38621
+    },
+    {
+      "index": 4,
+      "sahneId": "a1_haller_donusum",
+      "lang": "tr",
+      "text": "Doğrudan nesnede dişil u alır: Kupujem ovu crvenu majicu, cansız eril çoğulda ise sendviče olur. Kaynak ve miktarda tamlama hâli iz Novog Sada ve šoljica kafe, araçta ise edatsız autobusom ve karticom kullanılır.",
+      "startMs": 38861,
+      "endMs": 55724
+    },
+    {
+      "index": 5,
+      "sahneId": "a1_on_hata_tahmin",
+      "lang": "tr",
+      "text": "İkinci aşamaya geçmeden önce Türk öğrencilerin en sık yaptığı dört büyük tuzağı tek cümlede yakalayalım: imati olumsuzu, yirmi sekiz yaş uyumu, çift olumsuz ve iş yeri edatı.",
+      "startMs": 56084,
+      "endMs": 66593
+    },
+    {
+      "index": 6,
+      "sahneId": "a1_on_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yirmi sekiz yaşındayım ve asla kahve içmem cümlesi hangisidir? Birinci seçenek: Imam dvadeset osam godine i nikad pijem kafu. İkinci seçenek: Imam dvadeset osam godina i nikad ne pijem kafu. Hangisi doğru, düşün!",
+      "startMs": 66813,
+      "endMs": 83497
+    },
+    {
+      "index": 7,
+      "sahneId": "a1_on_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Imam dvadeset osam godina i nikad ne pijem kafu. Sekizle biten yirmi sekiz godina alır ve nikad kelimesi fiil önünde mutlaka ne ister.",
+      "startMs": 85047,
+      "endMs": 96887
+    },
+    {
+      "index": 8,
+      "sahneId": "a1_butunleme_kopru",
+      "lang": "tr",
+      "text": "Günlük iletişim cümleleri bu yapıların birleşiminden doğar. Sağlıkta Boli me glava. ve Bole me oči, ihtiyaçta Treba mi recept. ve Trebaju mi lekovi, gereklilikte ise Treba da se odmaram. kalıplarını kurarız.",
+      "startMs": 97247,
+      "endMs": 112104
+    },
+    {
+      "index": 9,
+      "sahneId": "a1_butunleme_kopru",
+      "lang": "tr",
+      "text": "Yol tarifinde resmî Skrenite levo, hava kıyaslamasında svežije nego juče ve kız kardeşimizin yaşını söylerken iki sonrası dvadeset dve godine uyumu ile başlangıç seviyesini sağlamca kapatırız.",
+      "startMs": 112344,
+      "endMs": 125324
+    },
+    {
+      "index": 10,
+      "sahneId": "u12_ozet",
+      "lang": "tr",
+      "text": "İkinci aşamada geçmiş zaman olan Perfekat ve gelecek zaman olan Futur seni bekliyor. Ama temel olmadan üst kat yükselmez; bu yüzden on bir ünitelik başlangıç haritasını hatasız kullanabilmek çok önemlidir.",
+      "startMs": 125684,
+      "endMs": 138190
+    },
+    {
+      "index": 11,
+      "sahneId": "u12_ozet",
+      "lang": "tr",
+      "text": "Özetle ikinci konum klitikleri sam, se, mi, me, bih, birleşik olumsuzlar nisam, nemam, neću, nikad ne ve dört temel hâlle A1 seviyesini güvenle tamamlamış oluyoruz.",
+      "startMs": 138430,
+      "endMs": 150310
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "A1 Tekrar & Hata Düzeltme Laboratuvarı",
+    "aciklama": "Bölümü seç; yanlış cümlenin nasıl doğru Sırpça yapıya dönüştüğünü FLIP ile gör.",
+    "durumlar": [
+      {
+        "id": "klitik_olumsuz",
+        "etiket": "Klitik & Çift Olumsuz",
+        "kural": "sam başta kalamaz (Student sam); nikad mutlaka ne ile çift olumsuz kurar.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Student sam",
+            "alt": "klitik 2. sıra",
+            "rol": "acc"
+          },
+          {
+            "id": "b",
+            "metin": "iz Turske",
+            "alt": "iz + Genitiv",
+            "rol": "notr"
+          },
+          {
+            "id": "c",
+            "metin": "i nikad ne pijem kafu.",
+            "alt": "çift olumsuz!",
+            "rol": "warn"
+          }
+        ]
+      },
+      {
+        "id": "yer_arac",
+        "etiket": "Yer, Yön & Araç",
+        "kural": "İş yerinde na poslu (Lokativ); işe giderken na posao (Akuzativ) + edatsız autobusom.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Idem na posao",
+            "alt": "yön (na + Aku)",
+            "rol": "acc"
+          },
+          {
+            "id": "b",
+            "metin": "autobusom",
+            "alt": "edatsız araç!",
+            "rol": "ok"
+          },
+          {
+            "id": "c",
+            "metin": "i plaćam gotovinom.",
+            "alt": "ödeme (Inst)",
+            "rol": "warn"
+          }
+        ]
+      },
+      {
+        "id": "saglik_modal",
+        "etiket": "Sağlık & Modal",
+        "kural": "leđa çoğul → bole me; zorunluluk moram + da se odmaram (se da ardında).",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Bole me leđa,",
+            "alt": "leđa çoğul → bole",
+            "rol": "warn"
+          },
+          {
+            "id": "b",
+            "metin": "zato moram",
+            "alt": "bu yüzden",
+            "rol": "notr"
+          },
+          {
+            "id": "c",
+            "metin": "da se odmaram.",
+            "alt": "da + se + çekim",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Ben Türkiye'denim ve Belgrad'da yaşıyorum.",
+        "kelimeler": [
+          "Ja",
+          "sam",
+          "iz",
+          "Turske",
+          "i",
+          "živim",
+          "u",
+          "Beogradu."
+        ],
+        "alternatifler": [
+          "Iz Turske sam i živim u Beogradu."
+        ],
+        "kural": "iz + Genitiv (Turske); u + Lokativ (Beogradu)."
+      },
+      {
+        "tr": "İşe otobüsle gidiyorum, nakit ödüyorum.",
+        "kelimeler": [
+          "Idem",
+          "na",
+          "posao",
+          "autobusom",
+          "i",
+          "plaćam",
+          "gotovinom."
+        ],
+        "alternatifler": [
+          "Na posao idem autobusom, a plaćam gotovinom."
+        ],
+        "kural": "Araç ve ödemede sa yok: autobusom, gotovinom."
+      },
+      {
+        "tr": "Kışın hava soğuktur ve kar yağar.",
+        "kelimeler": [
+          "Zimi",
+          "je",
+          "hladno",
+          "i",
+          "pada",
+          "sneg."
+        ],
+        "alternatifler": [
+          "Zimi je vreme hladno i pada sneg."
+        ],
+        "kural": "zimi + klitik je 2. sırada + pada sneg."
+      }
+    ]
+  }
+}

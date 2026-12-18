@@ -1,0 +1,189 @@
+{
+  "id": "u09-alt-03-yer-yon-kaynak",
+  "unite": "unite-09",
+  "baslik": "Nerede, Nereye, Nereden? (gde · kuda · odakle ve u/na/iz/do)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 92236,
+  "durationInFrames": 2768,
+  "sahneler": [
+    {
+      "id": "uc_hal_donusum",
+      "baslik": "1. Yer, Yön ve Çıkış",
+      "altyaziBaslik": "u Beogradu (de) · u Beograd (e) · iz Beograda (den)",
+      "ornekSr": "Živim u Beogradu. · Idem u Beograd. · Dolazim iz Beograda.",
+      "startMs": 220,
+      "endMs": 31118,
+      "startFrame": 7,
+      "endFrame": 934,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "uc_hal_donusum",
+          "lang": "tr",
+          "text": "Türkçede aynı yer adına de, e veya den ekini ekleriz. Sırpçada ise bu üç soru üç farklı hâle bağlanır. Nerede sorusu Gde si? sabit yer ister: Belgrad'dayım U Beogradu sam, havalimanındayım Na aerodromu sam.",
+          "startMs": 220,
+          "endMs": 15845,
+          "startFrame": 7,
+          "endFrame": 475
+        },
+        {
+          "index": 2,
+          "sahneId": "uc_hal_donusum",
+          "lang": "tr",
+          "text": "Nereye sorusu Kuda ideš? yön ister: Belgrad'a gidiyorum Idem u Beograd, eczaneye u apoteku. Nereden sorusu Odakle dolaziš? ise çıkış ister: Belgrad'dan iz Beograda, üçüncü perondan sa perona.",
+          "startMs": 16085,
+          "endMs": 30758,
+          "startFrame": 483,
+          "endFrame": 923
+        }
+      ]
+    },
+    {
+      "id": "yon_lokativ_tahmin",
+      "baslik": "2. Yön vs Konum Tuzağı",
+      "altyaziBaslik": "Idem fiilinde u Beograd (Akuzativ), u Beogradu değil (Aktif Tahmin)",
+      "ornekSr": "Sutra idem u Beograd.",
+      "startMs": 31118,
+      "endMs": 66904,
+      "startFrame": 934,
+      "endFrame": 2007,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "yon_lokativ_tahmin",
+          "lang": "tr",
+          "text": "En çok yapılan hata şudur: Şehir adlarında u Beogradu kalıbını ezberleyip, giderken de sonuna u eklemektir. Ayrıca şehirlerde her zaman u kullanılır, asla na konmaz.",
+          "startMs": 31118,
+          "endMs": 43866,
+          "startFrame": 934,
+          "endFrame": 1316
+        },
+        {
+          "index": 4,
+          "sahneId": "yon_lokativ_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yarın Belgrad'a gidiyorum cümlesi hangisidir? Birinci seçenek: Idemo u Beogradu sutra. İkinci seçenek: Idemo u Beograd sutra. Hangisi doğru, düşün!",
+          "startMs": 44086,
+          "endMs": 56257,
+          "startFrame": 1323,
+          "endFrame": 1688
+        },
+        {
+          "index": 5,
+          "sahneId": "yon_lokativ_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Idemo u Beograd sutra. Çünkü gitmek hareket ve yön bildirir; eril şehir adı yönelmede ek almadan yalın hâliyle kalır.",
+          "startMs": 57807,
+          "endMs": 66544,
+          "startFrame": 1734,
+          "endFrame": 1996
+        }
+      ]
+    },
+    {
+      "id": "u_na_ozet",
+      "baslik": "3. u vs na & Özet",
+      "altyaziBaslik": "u (şehir/bina) vs na (aerodrom/posao/trg/stanica) · do stanice",
+      "ornekSr": "Idemo na trg, a zatim do stanice.",
+      "startMs": 66904,
+      "endMs": 92236,
+      "startFrame": 2007,
+      "endFrame": 2768,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u_na_ozet",
+          "lang": "tr",
+          "text": "Edat seçimini hatırlayalım. Şehirler ve kapalı binalar u ister; iş, fakülte, havalimanı, meydan ve durak ise açık ya da etkinlik alanı olduğu için na ister: na posao, na trg, na stanicu.",
+          "startMs": 66904,
+          "endMs": 80183,
+          "startFrame": 2007,
+          "endFrame": 2405
+        },
+        {
+          "index": 7,
+          "sahneId": "u_na_ozet",
+          "lang": "tr",
+          "text": "Kadar anlamında da do edatı daima tamlama hâli alır: durağa kadar do stanice. Özetle sabit yer u Beogradu, yön u Beograd, çıkış ise iz Beograda biçimindedir.",
+          "startMs": 80423,
+          "endMs": 91836,
+          "startFrame": 2413,
+          "endFrame": 2755
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "uc_hal_donusum",
+      "lang": "tr",
+      "text": "Türkçede aynı yer adına de, e veya den ekini ekleriz. Sırpçada ise bu üç soru üç farklı hâle bağlanır. Nerede sorusu Gde si? sabit yer ister: Belgrad'dayım U Beogradu sam, havalimanındayım Na aerodromu sam.",
+      "startMs": 220,
+      "endMs": 15845,
+      "startFrame": 7,
+      "endFrame": 475
+    },
+    {
+      "index": 2,
+      "sahneId": "uc_hal_donusum",
+      "lang": "tr",
+      "text": "Nereye sorusu Kuda ideš? yön ister: Belgrad'a gidiyorum Idem u Beograd, eczaneye u apoteku. Nereden sorusu Odakle dolaziš? ise çıkış ister: Belgrad'dan iz Beograda, üçüncü perondan sa perona.",
+      "startMs": 16085,
+      "endMs": 30758,
+      "startFrame": 483,
+      "endFrame": 923
+    },
+    {
+      "index": 3,
+      "sahneId": "yon_lokativ_tahmin",
+      "lang": "tr",
+      "text": "En çok yapılan hata şudur: Şehir adlarında u Beogradu kalıbını ezberleyip, giderken de sonuna u eklemektir. Ayrıca şehirlerde her zaman u kullanılır, asla na konmaz.",
+      "startMs": 31118,
+      "endMs": 43866,
+      "startFrame": 934,
+      "endFrame": 1316
+    },
+    {
+      "index": 4,
+      "sahneId": "yon_lokativ_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın Belgrad'a gidiyorum cümlesi hangisidir? Birinci seçenek: Idemo u Beogradu sutra. İkinci seçenek: Idemo u Beograd sutra. Hangisi doğru, düşün!",
+      "startMs": 44086,
+      "endMs": 56257,
+      "startFrame": 1323,
+      "endFrame": 1688
+    },
+    {
+      "index": 5,
+      "sahneId": "yon_lokativ_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Idemo u Beograd sutra. Çünkü gitmek hareket ve yön bildirir; eril şehir adı yönelmede ek almadan yalın hâliyle kalır.",
+      "startMs": 57807,
+      "endMs": 66544,
+      "startFrame": 1734,
+      "endFrame": 1996
+    },
+    {
+      "index": 6,
+      "sahneId": "u_na_ozet",
+      "lang": "tr",
+      "text": "Edat seçimini hatırlayalım. Şehirler ve kapalı binalar u ister; iş, fakülte, havalimanı, meydan ve durak ise açık ya da etkinlik alanı olduğu için na ister: na posao, na trg, na stanicu.",
+      "startMs": 66904,
+      "endMs": 80183,
+      "startFrame": 2007,
+      "endFrame": 2405
+    },
+    {
+      "index": 7,
+      "sahneId": "u_na_ozet",
+      "lang": "tr",
+      "text": "Kadar anlamında da do edatı daima tamlama hâli alır: durağa kadar do stanice. Özetle sabit yer u Beogradu, yön u Beograd, çıkış ise iz Beograda biçimindedir.",
+      "startMs": 80423,
+      "endMs": 91836,
+      "startFrame": 2413,
+      "endFrame": 2755
+    }
+  ]
+}

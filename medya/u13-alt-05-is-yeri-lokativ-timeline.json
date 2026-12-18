@@ -1,0 +1,189 @@
+{
+  "id": "u13-alt-05-is-yeri-lokativ",
+  "unite": "unite-13",
+  "baslik": "İş Yeri Kalıpları — Lokativ ve Edat Seçimi (na poslu / u kancelariji / na sastanku)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 89783,
+  "durationInFrames": 2694,
+  "sahneler": [
+    {
+      "id": "isyeri_donusum",
+      "baslik": "1. na vs u & Ses Düşmesi",
+      "altyaziBaslik": "Etkinlik (na poslu/sastanku/pauzi) vs Kapalı Alan (u kancelariji/firmi)",
+      "ornekSr": "Šef je na sastanku, a koleginica u kancelariji.",
+      "startMs": 220,
+      "endMs": 29334,
+      "startFrame": 7,
+      "endFrame": 880,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "isyeri_donusum",
+          "lang": "tr",
+          "text": "Türkçede işte, toplantıda, molada ve ofiste derken hepsine aynı de ekini koyarız. Sırpçada ise mekân fiziksel olarak kapalı bir oda ise u, bir görev veya etkinlik ise na edatı kullanılır.",
+          "startMs": 220,
+          "endMs": 13481,
+          "startFrame": 7,
+          "endFrame": 404
+        },
+        {
+          "index": 2,
+          "sahneId": "isyeri_donusum",
+          "lang": "tr",
+          "text": "Bu yüzden ofiste u kancelariji ve şirkette u firmi derken, işte na poslu, molada na pauzi ve toplantıda na sastanku denir. Dikkat et, sastanak son ek alırken ortadaki a sesi düşer.",
+          "startMs": 13721,
+          "endMs": 28974,
+          "startFrame": 412,
+          "endFrame": 869
+        }
+      ]
+    },
+    {
+      "id": "isyeri_tahmin",
+      "baslik": "2. İş Yeri Edat Tuzağı",
+      "altyaziBaslik": "İşe Gidiyorum = Idem na posao (u poslu Değil — Aktif Tahmin)",
+      "ornekSr": "Idem na posao i imam sastanak u tri.",
+      "startMs": 29334,
+      "endMs": 68560,
+      "startFrame": 880,
+      "endFrame": 2057,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "isyeri_tahmin",
+          "lang": "tr",
+          "text": "İş ve saat edatlarını karıştırmak da sık görülür. Saat üçte toplantım var derken saat başına u tri konur; işe gidiyorum derken ise u değil mutlaka na kullanılır.",
+          "startMs": 29334,
+          "endMs": 41021,
+          "startFrame": 880,
+          "endFrame": 1231
+        },
+        {
+          "index": 4,
+          "sahneId": "isyeri_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Saat üçte toplantım var ve işe gidiyorum cümlesi hangisidir? Birinci seçenek: Idem u poslu i imam sastanak na tri. İkinci seçenek: Idem na posao i imam sastanak u tri. Hangisi doğru, düşün!",
+          "startMs": 41241,
+          "endMs": 56294,
+          "startFrame": 1237,
+          "endFrame": 1689
+        },
+        {
+          "index": 5,
+          "sahneId": "isyeri_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Idem na posao i imam sastanak u tri. Çünkü yönelmede işe gidiyorum na posao, saatlerin başında ise her zaman u edatı kullanılır.",
+          "startMs": 57844,
+          "endMs": 68200,
+          "startFrame": 1735,
+          "endFrame": 2046
+        }
+      ]
+    },
+    {
+      "id": "isyeri_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Sad sam na pauzi, uskoro se vraćam · rad od kuće",
+      "ornekSr": "Sad sam na pauzi, uskoro se vraćam.",
+      "startMs": 68560,
+      "endMs": 89783,
+      "startFrame": 2057,
+      "endFrame": 2694,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "isyeri_ozet",
+          "lang": "tr",
+          "text": "Molada arkadaşına mesaj atarken kısa kelimelerin yerini unutma: şu anda moladayım, birazdan dönüyorum Sad sam na pauzi, uskoro se vraćam. biçiminde kurulur.",
+          "startMs": 68560,
+          "endMs": 78306,
+          "startFrame": 2057,
+          "endFrame": 2349
+        },
+        {
+          "index": 7,
+          "sahneId": "isyeri_ozet",
+          "lang": "tr",
+          "text": "Özetle ofiste u kancelariji, şirkette u firmi, işte na poslu, toplantıda na sastanku, molada na pauzi ve evde ise kod kuće diyoruz.",
+          "startMs": 78546,
+          "endMs": 89383,
+          "startFrame": 2356,
+          "endFrame": 2681
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "isyeri_donusum",
+      "lang": "tr",
+      "text": "Türkçede işte, toplantıda, molada ve ofiste derken hepsine aynı de ekini koyarız. Sırpçada ise mekân fiziksel olarak kapalı bir oda ise u, bir görev veya etkinlik ise na edatı kullanılır.",
+      "startMs": 220,
+      "endMs": 13481,
+      "startFrame": 7,
+      "endFrame": 404
+    },
+    {
+      "index": 2,
+      "sahneId": "isyeri_donusum",
+      "lang": "tr",
+      "text": "Bu yüzden ofiste u kancelariji ve şirkette u firmi derken, işte na poslu, molada na pauzi ve toplantıda na sastanku denir. Dikkat et, sastanak son ek alırken ortadaki a sesi düşer.",
+      "startMs": 13721,
+      "endMs": 28974,
+      "startFrame": 412,
+      "endFrame": 869
+    },
+    {
+      "index": 3,
+      "sahneId": "isyeri_tahmin",
+      "lang": "tr",
+      "text": "İş ve saat edatlarını karıştırmak da sık görülür. Saat üçte toplantım var derken saat başına u tri konur; işe gidiyorum derken ise u değil mutlaka na kullanılır.",
+      "startMs": 29334,
+      "endMs": 41021,
+      "startFrame": 880,
+      "endFrame": 1231
+    },
+    {
+      "index": 4,
+      "sahneId": "isyeri_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Saat üçte toplantım var ve işe gidiyorum cümlesi hangisidir? Birinci seçenek: Idem u poslu i imam sastanak na tri. İkinci seçenek: Idem na posao i imam sastanak u tri. Hangisi doğru, düşün!",
+      "startMs": 41241,
+      "endMs": 56294,
+      "startFrame": 1237,
+      "endFrame": 1689
+    },
+    {
+      "index": 5,
+      "sahneId": "isyeri_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Idem na posao i imam sastanak u tri. Çünkü yönelmede işe gidiyorum na posao, saatlerin başında ise her zaman u edatı kullanılır.",
+      "startMs": 57844,
+      "endMs": 68200,
+      "startFrame": 1735,
+      "endFrame": 2046
+    },
+    {
+      "index": 6,
+      "sahneId": "isyeri_ozet",
+      "lang": "tr",
+      "text": "Molada arkadaşına mesaj atarken kısa kelimelerin yerini unutma: şu anda moladayım, birazdan dönüyorum Sad sam na pauzi, uskoro se vraćam. biçiminde kurulur.",
+      "startMs": 68560,
+      "endMs": 78306,
+      "startFrame": 2057,
+      "endFrame": 2349
+    },
+    {
+      "index": 7,
+      "sahneId": "isyeri_ozet",
+      "lang": "tr",
+      "text": "Özetle ofiste u kancelariji, şirkette u firmi, işte na poslu, toplantıda na sastanku, molada na pauzi ve evde ise kod kuće diyoruz.",
+      "startMs": 78546,
+      "endMs": 89383,
+      "startFrame": 2356,
+      "endFrame": 2681
+    }
+  ]
+}

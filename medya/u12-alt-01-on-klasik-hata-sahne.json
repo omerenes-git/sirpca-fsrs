@@ -1,0 +1,427 @@
+{
+  "surum": 3,
+  "id": "u12-alt-01-on-klasik-hata",
+  "unite": "unite-12",
+  "sahneler": [
+    {
+      "id": "ilk_bes_hata",
+      "baslik": "1. İlk 5 Kritik Hata",
+      "altyaziBaslik": "1. Klitik · 2. nemam · 3. godina · 4. se Sırası · 5. nikad ne",
+      "ornekSr": "Student sam, nemam brata, imam 28 godina i nikad ne kasnim.",
+      "startMs": 220,
+      "endMs": 30318,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "1. Klitik · 2. nemam · 3. godina · 4. se Sırası · 5. nikad ne",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Hata 1–3: Klitik Başta Olmaz · nemam · 28 godina",
+            "aciklama": "✗ Sam student → Student sam | ✗ ne imam → nemam | ✗ 28 godine → 28 godina",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Student sam.",
+                "alt": "1. klitik 2. sıra",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Nemam brata.",
+                "alt": "2. kaynaşık nemam",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "28 godina",
+                "alt": "3. 5+ → godina",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 15098,
+            "etiket": "Hata 4–5: se 2. Konumda · nikad ne Çift Olumsuz",
+            "aciklama": "✗ Mi tuširamo se → Mi se tuširamo | ✗ Nikad pijem → Nikad ne pijem",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Mi se tuširamo.",
+                "alt": "4. se 2. konumda!",
+                "rol": "ok"
+              },
+              {
+                "id": "p2",
+                "metin": "Nikad ne pijem.",
+                "alt": "5. çift olumsuz!",
+                "rol": "warn"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "son_bes_tahmin",
+      "baslik": "2. Son 5 Hata Tuzağı",
+      "altyaziBaslik": "6. na poslu · 7. kafu · 8. autobusom · 9. u Beograd · 10. Boli/Treba (Tahmin)",
+      "ornekSr": "Na poslu sam, pijem kafu i bole me leđa.",
+      "startMs": 30318,
+      "endMs": 73384,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ 3 Klasik Hata Birden",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "U poslu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam, hoću ",
+                "rol": "notr"
+              },
+              {
+                "metin": "kafa",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " i ",
+                "rol": "notr"
+              },
+              {
+                "metin": "boli",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " me leđa.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 30568
+          },
+          {
+            "baslik": "✓ Sıfır Hata: na poslu · kafu · bole",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Na poslu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam, hoću ",
+                "rol": "notr"
+              },
+              {
+                "metin": "kafu",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " i ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bole",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " me leđa.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 37148
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İşteyim, kahve istiyorum ve sırtım ağrıyor'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "U poslu sam, hoću kafa i boli me leđa."
+            },
+            {
+              "id": "dogru",
+              "metin": "Na poslu sam, hoću kafu i bole me leđa."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! na poslu (Lokativ), kafu (dişil Akuzativ), bole me leđa (çoğul).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! İş na poslu, kahve nesne kafu, leđa çoğul bole olur.",
+          "kilitDurum": "Cevap: Na poslu sam, hoću kafu i bole me leđa.",
+          "kilitMesaj": "Doğru cevap: Na poslu sam, hoću kafu i bole me leđa.",
+          "soruBasMs": 43674,
+          "geriSayimBasMs": 59866,
+          "geriSayimBitMs": 61416,
+          "cevapBasMs": 61416
+        }
+      }
+    },
+    {
+      "id": "on_hata_ozet",
+      "baslik": "3. 10 Hata Özeti",
+      "altyaziBaslik": "Idem u Beograd · Plaćam karticom · Trebaju mi lekovi",
+      "ornekSr": "Idem u Beograd autobusom i trebaju mi lekovi.",
+      "startMs": 73384,
+      "endMs": 93276,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Son 3 Kritik Doğru",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Idem u Beograd. · Plaćam karticom. · Trebaju mi lekovi.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 73584
+          },
+          {
+            "baslik": "Kural Özeti",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "sam/se 2. sıra · nemam · nikad ne · na poslu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 80533
+          }
+        ],
+        "ozetBaslik": "10 KLASİK HATA FİLTRESİ",
+        "ozetGosterMs": 88811,
+        "ozetParcalar": [
+          {
+            "metin": "Student sam · nemam",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "nikad ne · na poslu",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "kafu · autobusom · bole",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "ilk_bes_hata",
+      "lang": "tr",
+      "text": "Türkçedeki düşünce kalıbını doğrudan çevirince ortaya çıkan ilk beş büyük hatayı temizleyelim. Kısa sam ve se cümle başında veya fiil sonunda kalmaz; mutlaka ikinci konuma oturur: Student sam. ve Mi se tuširamo.",
+      "startMs": 220,
+      "endMs": 14858
+    },
+    {
+      "index": 2,
+      "sahneId": "ilk_bes_hata",
+      "lang": "tr",
+      "text": "Sahip değilim anlamında ne imam denmez, birleşik Nemam brata. denir. Yirmi sekiz yaş gibi beşten büyük sayılarda dvadeset osam godina kullanılır ve asla anlamında çift olumsuz şarttır: Nikad ne pijem kafu.",
+      "startMs": 15098,
+      "endMs": 29958
+    },
+    {
+      "index": 3,
+      "sahneId": "son_bes_tahmin",
+      "lang": "tr",
+      "text": "Son beş hatada ise yer edatı, dişil nesne ve ağrı fiili bir arada sınanır. İş yerinde na poslu, kahve içerken dişil nesne kafu, otobüsle giderken ise edatsız autobusom deriz.",
+      "startMs": 30318,
+      "endMs": 43454
+    },
+    {
+      "index": 4,
+      "sahneId": "son_bes_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İşteyim, sütlü kahve istiyorum ve sırtım ağrıyor cümlesi hangisidir? Birinci seçenek: U poslu sam, hoću kafa i boli me leđa. İkinci seçenek: Na poslu sam, hoću kafu i bole me leđa. Hangisi doğru, düşün!",
+      "startMs": 43674,
+      "endMs": 59866
+    },
+    {
+      "index": 5,
+      "sahneId": "son_bes_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Na poslu sam, hoću kafu i bole me leđa. Çünkü iş yeri na poslu, dişil nesne kafu ve çoğul sırt kelimesi bole me leđa biçimindedir.",
+      "startMs": 61416,
+      "endMs": 73024
+    },
+    {
+      "index": 6,
+      "sahneId": "on_hata_ozet",
+      "lang": "tr",
+      "text": "Son üç kontrolümüzü de söyleyelim: şehre giderken Idem u Beograd, araçta ve ödemede edatsız autobusom ve karticom, çoğul ilaçlara ihtiyacım var derken ise Trebaju mi lekovi. kullanırız.",
+      "startMs": 73384,
+      "endMs": 86383
+    },
+    {
+      "index": 7,
+      "sahneId": "on_hata_ozet",
+      "lang": "tr",
+      "text": "Özetle bu on hata filtresini geçtiğinde artık temel Sırpçanın tüm tuzaklarına karşı bağışıklık kazanmış olursun.",
+      "startMs": 86623,
+      "endMs": 92876
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "10 Hata Avcısı Laboratuvarı",
+    "aciklama": "Hata grubunu ve görünümü seç; sık hatayı ve hatasız Sırpça karşılığını incele.",
+    "gruplar": [
+      {
+        "etiket": "Hata Grubu",
+        "secenekler": [
+          {
+            "id": "klitik",
+            "etiket": "1–2. Klitik & nemam"
+          },
+          {
+            "id": "sayi",
+            "etiket": "3–5. 28 godina · se · nikad ne"
+          },
+          {
+            "id": "yer",
+            "etiket": "6–9. na poslu · kafu · autobusom · u BG"
+          },
+          {
+            "id": "saglik",
+            "etiket": "10. Boli / Treba uyumu"
+          }
+        ]
+      },
+      {
+        "etiket": "Görünüm",
+        "secenekler": [
+          {
+            "id": "yanlis",
+            "etiket": "✗ Tipik Hata"
+          },
+          {
+            "id": "dogru",
+            "etiket": "✓ Doğru Sırpça"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "klitik|yanlis": {
+        "sr": "Sam student. · Ja imam ne brata.",
+        "cins": "eril",
+        "vurgu": "Sam",
+        "tr": "Hatalı klitik ve olumsuz biçimi.",
+        "kural": "sam başta kalamaz; ne + imam birleşir!"
+      },
+      "klitik|dogru": {
+        "sr": "Ja sam student. · Nemam brata.",
+        "cins": "eril",
+        "vurgu": "Nemam",
+        "tr": "Öğrenciyim. · Erkek kardeşim yok.",
+        "kural": "Student sam veya Ja sam student; birleşik nemam."
+      },
+      "sayi|yanlis": {
+        "sr": "Imam 28 godine. · Mi tuširamo se. · Nikad pijem.",
+        "cins": "disil",
+        "vurgu": "godine",
+        "tr": "5+ sayı, se yeri ve tekil olumsuz hatası.",
+        "kural": "28 → godina; se 2. konum; nikad + ne şart."
+      },
+      "sayi|dogru": {
+        "sr": "Imam 28 godina. · Mi se tuširamo. · Nikad ne pijem.",
+        "cins": "disil",
+        "vurgu": "nikad ne",
+        "tr": "28 yaşındayım. · Duş alıyoruz. · Asla içmem.",
+        "kural": "Üç kural da eksiksiz uygulanır."
+      },
+      "yer|yanlis": {
+        "sr": "U poslu sam. · Hoću kafa. · Idem autobus na Beograd.",
+        "cins": "disil",
+        "vurgu": "U poslu",
+        "tr": "Edat, nesne ve araç hâli hataları.",
+        "kural": "İş na poslu, kafa nesne kafu, araç -om, şehir u Beograd."
+      },
+      "yer|dogru": {
+        "sr": "Na poslu sam. · Hoću kafu. · Idem u Beograd autobusom.",
+        "cins": "disil",
+        "vurgu": "autobusom",
+        "tr": "İşteyim. · Kahve istiyorum. · Belgrad'a otobüsle gidiyorum.",
+        "kural": "Tüm 4 hâl hatasız."
+      },
+      "saglik|yanlis": {
+        "sr": "Boli moja glava, boli me leđa, treba meni lekovi.",
+        "cins": "notr",
+        "vurgu": "boli me leđa",
+        "tr": "Ağrı kalıbı ve çoğul uyum hataları.",
+        "kural": "Doğal kalıp Boli me; leđa çoğul bole; lekovi çoğul trebaju mi."
+      },
+      "saglik|dogru": {
+        "sr": "Boli me glava, bole me leđa i trebaju mi lekovi.",
+        "cins": "notr",
+        "vurgu": "bole me leđa",
+        "tr": "Başım ve sırtım ağrıyor, ilaçlara ihtiyacım var.",
+        "kural": "Tekil/çoğul özne uyumu ve kısa zamirler tam."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Asla et yemem ve çok su içerim.",
+        "kelimeler": [
+          "Nikad",
+          "ne",
+          "jedem",
+          "meso",
+          "i",
+          "pijem",
+          "mnogo",
+          "vode."
+        ],
+        "alternatifler": [
+          "Ja nikad ne jedem meso i pijem mnogo vode."
+        ],
+        "kural": "nikad ne (çift olumsuz) + mnogo vode (Genitiv)."
+      },
+      {
+        "tr": "Başım ağrıyor ve ilaca ihtiyacım var.",
+        "kelimeler": [
+          "Boli",
+          "me",
+          "glava",
+          "i",
+          "treba",
+          "mi",
+          "lek."
+        ],
+        "kural": "Boli me + glava; Treba mi + lek (Nominativ)."
+      }
+    ]
+  }
+}

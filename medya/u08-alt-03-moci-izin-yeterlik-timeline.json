@@ -1,0 +1,189 @@
+{
+  "id": "u08-alt-03-moci-izin-yeterlik",
+  "unite": "unite-08",
+  "baslik": "İzin ve Yeterlik: moći (mogu / možeš…) + da + Çekimli Fiil",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 87014,
+  "durationInFrames": 2611,
+  "sahneler": [
+    {
+      "id": "moci_kopru",
+      "baslik": "1. moći + da + Fiil",
+      "altyaziBaslik": "Türkçedeki '-ebilmek': İki Fiil de Şahsa Göre Çekilir",
+      "ornekSr": "Mogu li da probam ovu suknju?",
+      "startMs": 220,
+      "endMs": 26026,
+      "startFrame": 7,
+      "endFrame": 781,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "moci_kopru",
+          "lang": "tr",
+          "text": "Türkçede deneyebilir miyim ya da ödeyebilir misiniz derken tek fiile ek getiririz. Sırpçada ise bunun karşılığı moći fiili, ardından da bağlacı ve şahsa göre çekilen ikinci fiildir.",
+          "startMs": 220,
+          "endMs": 12947,
+          "startFrame": 7,
+          "endFrame": 388
+        },
+        {
+          "index": 2,
+          "sahneId": "moci_kopru",
+          "lang": "tr",
+          "text": "Yani bu iki fiil özneye mutlaka uyar. Ben deneyebilirim derken Mogu da probam, sen ödeyebilirsin derken Možeš da platiš, biz görebilir miyiz derken Možemo li da vidimo? deriz.",
+          "startMs": 13187,
+          "endMs": 25666,
+          "startFrame": 396,
+          "endFrame": 770
+        }
+      ]
+    },
+    {
+      "id": "moci_li_tahmin",
+      "baslik": "2. Soru Parçacığı Tuzağı",
+      "altyaziBaslik": "Soruda li veya Da li Şarttır (Aktif Tahmin)",
+      "ornekSr": "Mogu li da probam ovu košulju?",
+      "startMs": 26026,
+      "endMs": 62862,
+      "startFrame": 781,
+      "endFrame": 1886,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "moci_li_tahmin",
+          "lang": "tr",
+          "text": "Sırpçada soru sorarken Türkçedeki mi parçacığı gibi çalışan li asla unutulmaz ve fiilin hemen ardından ikinci sıraya gelir.",
+          "startMs": 26026,
+          "endMs": 33493,
+          "startFrame": 781,
+          "endFrame": 1005
+        },
+        {
+          "index": 4,
+          "sahneId": "moci_li_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bu gömleği deneyebilir miyim sorusu hangisidir? Birinci seçenek: Mogu probati ovu košulju? İkinci seçenek: Mogu li da probam ovu košulju? Hangisi doğru, düşün!",
+          "startMs": 33713,
+          "endMs": 46294,
+          "startFrame": 1011,
+          "endFrame": 1389
+        },
+        {
+          "index": 5,
+          "sahneId": "moci_li_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Mogu li da probam ovu košulju? İstersen Mogu li probati ovu košulju? de diyebilirsin ama li olmadan bu cümle soru olmaz. Sırbistan'da da yapısı günlük dilde çok yaygındır.",
+          "startMs": 47844,
+          "endMs": 62502,
+          "startFrame": 1435,
+          "endFrame": 1875
+        }
+      ]
+    },
+    {
+      "id": "moci_gorunus_ozet",
+      "baslik": "3. Çekim & Görünüş",
+      "altyaziBaslik": "mogu/možete/mogu · kupovati vs kupiti · plaćati vs platiti",
+      "ornekSr": "Možete li da mi pomognete?",
+      "startMs": 62862,
+      "endMs": 87014,
+      "startFrame": 1886,
+      "endFrame": 2611,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "moci_gorunus_ozet",
+          "lang": "tr",
+          "text": "Üçüncü çoğulda hem ben hem onlar için mogu kullanıldığına dikkat et. Resmî olarak bana yardım edebilir misiniz derken Možete li da mi pomognete? deriz.",
+          "startMs": 62862,
+          "endMs": 73549,
+          "startFrame": 1886,
+          "endFrame": 2206
+        },
+        {
+          "index": 7,
+          "sahneId": "moci_gorunus_ozet",
+          "lang": "tr",
+          "text": "Bir işi tek seferde tamamlayıp bitirdiğimiz kalıplarda ise süreç yerine tamamlanmış fiil seçilir: Mogu li da kupim? ve Mogu li da platim karticom? Özetle moći, da ve çekimli fiil her zaman takım çalışır.",
+          "startMs": 73789,
+          "endMs": 86614,
+          "startFrame": 2214,
+          "endFrame": 2598
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "moci_kopru",
+      "lang": "tr",
+      "text": "Türkçede deneyebilir miyim ya da ödeyebilir misiniz derken tek fiile ek getiririz. Sırpçada ise bunun karşılığı moći fiili, ardından da bağlacı ve şahsa göre çekilen ikinci fiildir.",
+      "startMs": 220,
+      "endMs": 12947,
+      "startFrame": 7,
+      "endFrame": 388
+    },
+    {
+      "index": 2,
+      "sahneId": "moci_kopru",
+      "lang": "tr",
+      "text": "Yani bu iki fiil özneye mutlaka uyar. Ben deneyebilirim derken Mogu da probam, sen ödeyebilirsin derken Možeš da platiš, biz görebilir miyiz derken Možemo li da vidimo? deriz.",
+      "startMs": 13187,
+      "endMs": 25666,
+      "startFrame": 396,
+      "endFrame": 770
+    },
+    {
+      "index": 3,
+      "sahneId": "moci_li_tahmin",
+      "lang": "tr",
+      "text": "Sırpçada soru sorarken Türkçedeki mi parçacığı gibi çalışan li asla unutulmaz ve fiilin hemen ardından ikinci sıraya gelir.",
+      "startMs": 26026,
+      "endMs": 33493,
+      "startFrame": 781,
+      "endFrame": 1005
+    },
+    {
+      "index": 4,
+      "sahneId": "moci_li_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu gömleği deneyebilir miyim sorusu hangisidir? Birinci seçenek: Mogu probati ovu košulju? İkinci seçenek: Mogu li da probam ovu košulju? Hangisi doğru, düşün!",
+      "startMs": 33713,
+      "endMs": 46294,
+      "startFrame": 1011,
+      "endFrame": 1389
+    },
+    {
+      "index": 5,
+      "sahneId": "moci_li_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Mogu li da probam ovu košulju? İstersen Mogu li probati ovu košulju? de diyebilirsin ama li olmadan bu cümle soru olmaz. Sırbistan'da da yapısı günlük dilde çok yaygındır.",
+      "startMs": 47844,
+      "endMs": 62502,
+      "startFrame": 1435,
+      "endFrame": 1875
+    },
+    {
+      "index": 6,
+      "sahneId": "moci_gorunus_ozet",
+      "lang": "tr",
+      "text": "Üçüncü çoğulda hem ben hem onlar için mogu kullanıldığına dikkat et. Resmî olarak bana yardım edebilir misiniz derken Možete li da mi pomognete? deriz.",
+      "startMs": 62862,
+      "endMs": 73549,
+      "startFrame": 1886,
+      "endFrame": 2206
+    },
+    {
+      "index": 7,
+      "sahneId": "moci_gorunus_ozet",
+      "lang": "tr",
+      "text": "Bir işi tek seferde tamamlayıp bitirdiğimiz kalıplarda ise süreç yerine tamamlanmış fiil seçilir: Mogu li da kupim? ve Mogu li da platim karticom? Özetle moći, da ve çekimli fiil her zaman takım çalışır.",
+      "startMs": 73789,
+      "endMs": 86614,
+      "startFrame": 2214,
+      "endFrame": 2598
+    }
+  ]
+}

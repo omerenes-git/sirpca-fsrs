@@ -1,0 +1,189 @@
+{
+  "id": "u14-alt-03-tercih-svidja-sifat",
+  "unite": "unite-14",
+  "baslik": "Tercih Karşılaştırması (više volim … nego), sviđa/sviđaju mi se ve Sıfat Uyumu",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 84270,
+  "durationInFrames": 2529,
+  "sahneler": [
+    {
+      "id": "tercih_kopru",
+      "baslik": "1. Tercih & Sıfat Cinsiyeti",
+      "altyaziBaslik": "više volim X nego Y · Film je zanimljiv / Šetnja je zanimljiva / Druženje je dosadno",
+      "ornekSr": "Više volim košarku nego fudbal. · Šetnja je zanimljiva.",
+      "startMs": 220,
+      "endMs": 28921,
+      "startFrame": 7,
+      "endFrame": 868,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "tercih_kopru",
+          "lang": "tr",
+          "text": "Türkçede tenisi futboldan daha çok severim derken dan ekini kullanırız. Sırpçada iki nesne ya da iki eylem arasındaki tercih Više volim ve nego çerçevesiyle kurulur: Više volim košarku nego fudbal.",
+          "startMs": 220,
+          "endMs": 14673,
+          "startFrame": 7,
+          "endFrame": 440
+        },
+        {
+          "index": 2,
+          "sahneId": "tercih_kopru",
+          "lang": "tr",
+          "text": "Yorum sıfatları da anlattığı ismin cinsiyetine uyar: eril Film je zanimljiv, dişil Šetnja je zanimljiva, nötr Druženje je dosadno. Beğeni bildiren sviđati se fiili ise beğenilen şeye göre tekil ya da çoğul çekilir.",
+          "startMs": 14913,
+          "endMs": 28561,
+          "startFrame": 447,
+          "endFrame": 857
+        }
+      ]
+    },
+    {
+      "id": "svidja_tahmin",
+      "baslik": "2. Beğeni Çoğul Tuzağı",
+      "altyaziBaslik": "Sviđaju mi se filmovi (filmove Değil — Aktif Tahmin)",
+      "ornekSr": "Sviđaju mi se ovi filmovi.",
+      "startMs": 28921,
+      "endMs": 61949,
+      "startFrame": 868,
+      "endFrame": 1858,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "svidja_tahmin",
+          "lang": "tr",
+          "text": "Daha önce gördüğümüz ağrı ve ihtiyaç yapılarında olduğu gibi sviđati se kalıbında da beğenilen şey nesne değil, cümlenin öznesidir.",
+          "startMs": 28921,
+          "endMs": 36701,
+          "startFrame": 868,
+          "endFrame": 1101
+        },
+        {
+          "index": 4,
+          "sahneId": "svidja_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bu filmler hoşuma gidiyor cümlesi hangisidir? Birinci seçenek: Sviđa mi se ovi filmove. İkinci seçenek: Sviđaju mi se ovi filmovi. Hangisi doğru, düşün!",
+          "startMs": 36921,
+          "endMs": 49604,
+          "startFrame": 1108,
+          "endFrame": 1488
+        },
+        {
+          "index": 5,
+          "sahneId": "svidja_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Sviđaju mi se ovi filmovi. Çünkü filmler cümlenin çoğul öznesidir: hem fiil sviđaju olur hem de filmovi yalın çoğulda kalır.",
+          "startMs": 51154,
+          "endMs": 61589,
+          "startFrame": 1535,
+          "endFrame": 1848
+        }
+      ]
+    },
+    {
+      "id": "tercih_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "jer / zato što + Klitik · Film je dosadan, ali je knjiga zanimljiva",
+      "ornekSr": "Ova serija je veoma zanimljiva jer je priča lepa.",
+      "startMs": 61949,
+      "endMs": 84270,
+      "startFrame": 1858,
+      "endFrame": 2529,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "tercih_ozet",
+          "lang": "tr",
+          "text": "Tercihin nedenini açıklarken jer veya zato što bağlacını ekleriz: yürüyüşü severim çünkü doğayı severim Volim šetnju jer volim prirodu. Sıfatları da daima isme uydururuz.",
+          "startMs": 61949,
+          "endMs": 73238,
+          "startFrame": 1858,
+          "endFrame": 2197
+        },
+        {
+          "index": 7,
+          "sahneId": "tercih_ozet",
+          "lang": "tr",
+          "text": "Özetle tercihte više volim tenis nego fudbal, eylem kıyaslamasında da čitam nego da gledam, beğenide ise sviđa mi se ve sviđaju mi se kullanıyoruz.",
+          "startMs": 73478,
+          "endMs": 83870,
+          "startFrame": 2204,
+          "endFrame": 2516
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "tercih_kopru",
+      "lang": "tr",
+      "text": "Türkçede tenisi futboldan daha çok severim derken dan ekini kullanırız. Sırpçada iki nesne ya da iki eylem arasındaki tercih Više volim ve nego çerçevesiyle kurulur: Više volim košarku nego fudbal.",
+      "startMs": 220,
+      "endMs": 14673,
+      "startFrame": 7,
+      "endFrame": 440
+    },
+    {
+      "index": 2,
+      "sahneId": "tercih_kopru",
+      "lang": "tr",
+      "text": "Yorum sıfatları da anlattığı ismin cinsiyetine uyar: eril Film je zanimljiv, dişil Šetnja je zanimljiva, nötr Druženje je dosadno. Beğeni bildiren sviđati se fiili ise beğenilen şeye göre tekil ya da çoğul çekilir.",
+      "startMs": 14913,
+      "endMs": 28561,
+      "startFrame": 447,
+      "endFrame": 857
+    },
+    {
+      "index": 3,
+      "sahneId": "svidja_tahmin",
+      "lang": "tr",
+      "text": "Daha önce gördüğümüz ağrı ve ihtiyaç yapılarında olduğu gibi sviđati se kalıbında da beğenilen şey nesne değil, cümlenin öznesidir.",
+      "startMs": 28921,
+      "endMs": 36701,
+      "startFrame": 868,
+      "endFrame": 1101
+    },
+    {
+      "index": 4,
+      "sahneId": "svidja_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu filmler hoşuma gidiyor cümlesi hangisidir? Birinci seçenek: Sviđa mi se ovi filmove. İkinci seçenek: Sviđaju mi se ovi filmovi. Hangisi doğru, düşün!",
+      "startMs": 36921,
+      "endMs": 49604,
+      "startFrame": 1108,
+      "endFrame": 1488
+    },
+    {
+      "index": 5,
+      "sahneId": "svidja_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Sviđaju mi se ovi filmovi. Çünkü filmler cümlenin çoğul öznesidir: hem fiil sviđaju olur hem de filmovi yalın çoğulda kalır.",
+      "startMs": 51154,
+      "endMs": 61589,
+      "startFrame": 1535,
+      "endFrame": 1848
+    },
+    {
+      "index": 6,
+      "sahneId": "tercih_ozet",
+      "lang": "tr",
+      "text": "Tercihin nedenini açıklarken jer veya zato što bağlacını ekleriz: yürüyüşü severim çünkü doğayı severim Volim šetnju jer volim prirodu. Sıfatları da daima isme uydururuz.",
+      "startMs": 61949,
+      "endMs": 73238,
+      "startFrame": 1858,
+      "endFrame": 2197
+    },
+    {
+      "index": 7,
+      "sahneId": "tercih_ozet",
+      "lang": "tr",
+      "text": "Özetle tercihte više volim tenis nego fudbal, eylem kıyaslamasında da čitam nego da gledam, beğenide ise sviđa mi se ve sviđaju mi se kullanıyoruz.",
+      "startMs": 73478,
+      "endMs": 83870,
+      "startFrame": 2204,
+      "endFrame": 2516
+    }
+  ]
+}

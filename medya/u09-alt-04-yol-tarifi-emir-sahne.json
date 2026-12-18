@@ -1,0 +1,370 @@
+{
+  "surum": 3,
+  "id": "u09-alt-04-yol-tarifi-emir",
+  "unite": "unite-09",
+  "sahneler": [
+    {
+      "id": "emir_kopru",
+      "baslik": "1. Resmî vs Samimi Emir",
+      "altyaziBaslik": "Idite / Skrenite / Pređite (-te) · Idi / Skreni / Pređi",
+      "ornekSr": "Idite pravo, pa skrenite levo.",
+      "startMs": 220,
+      "endMs": 28280,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Emir Kipi Köprüsü: Samimi (Ti) → Resmî / Çoğul (Vi: + -te)",
+        "etiket": "Dikkat: skrenete Şimdiki Zaman, skrenite Emirdir!",
+        "trParca": "Düz gidin, dönün →",
+        "trFiil": "Samimi vs Resmî (-te)",
+        "slotlar": [
+          {
+            "metin": "Idite pravo.",
+            "alt": "Samimi: Idi pravo.",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "Skrenite levo.",
+            "alt": "Samimi: Skreni levo.",
+            "rol": "ok",
+            "gosterMs": 7688
+          },
+          {
+            "metin": "Pređite ulicu.",
+            "alt": "Samimi: Pređi ulicu.",
+            "rol": "warn",
+            "gosterMs": 15023
+          }
+        ],
+        "parantezBaslik": "Resmî / Çoğulda -te Eki (Idite · Skrenite · Pređite)",
+        "parantezBasMs": 20323,
+        "parantezBitMs": 22723
+      }
+    },
+    {
+      "id": "emir_konum_tahmin",
+      "baslik": "2. Emir & Konum Tuzağı",
+      "altyaziBaslik": "skrenite (emir) ≠ skrenete (şimdiki zaman) · na raskrsnici (Aktif Tahmin)",
+      "ornekSr": "Skrenite levo na raskrsnici.",
+      "startMs": 28280,
+      "endMs": 65372,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Şimdiki Zaman & Yalın Yer",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "bad"
+              },
+              {
+                "metin": "Skrenete",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " levo na ",
+                "rol": "notr"
+              },
+              {
+                "metin": "raskrsnica",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28530
+          },
+          {
+            "baslik": "✓ Emir (-ite) + na + Lokativ",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "ok"
+              },
+              {
+                "metin": "Skrenite",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " levo na ",
+                "rol": "notr"
+              },
+              {
+                "metin": "raskrsnici",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 34057
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Kavşakta sola dönün' (resmî)",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Skrenete levo na raskrsnica."
+            },
+            {
+              "id": "dogru",
+              "metin": "Skrenite levo na raskrsnici."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Emir Skrenite; kavşakta (na + Lokativ) → na raskrsnici.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Emir i ile Skrenite olur ve raskrsnica Lokativde raskrsnici alır.",
+          "kilitDurum": "Cevap: Skrenite levo na raskrsnici.",
+          "kilitMesaj": "Doğru cevap: Skrenite levo na raskrsnici.",
+          "soruBasMs": 39610,
+          "geriSayimBasMs": 52493,
+          "geriSayimBitMs": 54043,
+          "cevapBasMs": 54043
+        }
+      }
+    },
+    {
+      "id": "tarif_ozet",
+      "baslik": "3. Dönüş Noktaları & Özet",
+      "altyaziBaslik": "na semaforu · na raskrsnici · na drugom uglu · stanica je pored parka",
+      "ornekSr": "Stanica je pored parka, a izlaz je desno.",
+      "startMs": 65372,
+      "endMs": 89143,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Dönüş Noktaları (na + Lokativ)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "na semaforu · na raskrsnici · na drugom uglu",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 65572
+          },
+          {
+            "baslik": "Yön & Bilet Kalıbı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "pored parka · Jednu povratnu kartu za Novi Sad.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 72768
+          }
+        ],
+        "ozetBaslik": "YOL TARİFİ & EMİR ÖZETİ",
+        "ozetGosterMs": 82449,
+        "ozetParcalar": [
+          {
+            "metin": "Idite / Skrenite / Pređite",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "na semaforu / raskrsnici",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "levo / desno",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "emir_kopru",
+      "lang": "tr",
+      "text": "Türkçede tanımadığımız birine yol tarif ederken gidin veya dönün deriz. Sırpçada bunun karşılığı emir kökünün sonuna gelen te ekidir: düz gidin Idite pravo, sola dönün Skrenite levo, sokağı geçin Pređite ulicu.",
+      "startMs": 220,
+      "endMs": 14583
+    },
+    {
+      "index": 2,
+      "sahneId": "emir_kopru",
+      "lang": "tr",
+      "text": "Samimi olduğumuz bir arkadaşımıza hitap ederken ise sonundaki te ekini atarız: Idi pravo, Skreni desno. ve Pređi ulicu. Dönüş noktasında sabit konum belirttiğimiz için na edatıyla bulunma hâli kullanırız.",
+      "startMs": 14823,
+      "endMs": 27920
+    },
+    {
+      "index": 3,
+      "sahneId": "emir_konum_tahmin",
+      "lang": "tr",
+      "text": "Burada iki önemli tuzağa dikkat edelim. İlk tuzak i harfi yerine e yazarak skrenete demek, ikincisi ise kavşakta veya ışıkta derken dönüş noktasını yalın bırakmaktır.",
+      "startMs": 28280,
+      "endMs": 39390
+    },
+    {
+      "index": 4,
+      "sahneId": "emir_konum_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kavşakta sola dönün cümlesi hangisidir? Birinci seçenek: Skrenete levo na raskrsnica. İkinci seçenek: Skrenite levo na raskrsnici. Hangisi doğru, düşün!",
+      "startMs": 39610,
+      "endMs": 52493
+    },
+    {
+      "index": 5,
+      "sahneId": "emir_konum_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Skrenite levo na raskrsnici. Emir kipi skrenite biçimindedir ve kavşak anlamına gelen dişil raskrsnica kelimesi bulunma hâlinde i alır.",
+      "startMs": 54043,
+      "endMs": 65012
+    },
+    {
+      "index": 6,
+      "sahneId": "tarif_ozet",
+      "lang": "tr",
+      "text": "Üç temel dönüş noktasını ezberleyelim: trafik ışığında na semaforu, kavşakta na raskrsnici, ikinci köşede na drugom uglu. Durak parkın yanında derken ise yanında edatıyla Stanica je pored parka. deriz.",
+      "startMs": 65372,
+      "endMs": 78820
+    },
+    {
+      "index": 7,
+      "sahneId": "tarif_ozet",
+      "lang": "tr",
+      "text": "Özetle resmî emirler Idite, Skrenite, Pređite, dönüş noktaları ise bulunma hâlinde na semaforu ve na raskrsnici olarak kurulur.",
+      "startMs": 79060,
+      "endMs": 88743
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Yol Tarifi & Emir Kipi Laboratuvarı",
+    "aciklama": "Hitap biçimini ve yön adımını seç; resmî/samimi emir ve konum ekini gör.",
+    "gruplar": [
+      {
+        "etiket": "Hitap",
+        "secenekler": [
+          {
+            "id": "resmi",
+            "etiket": "Resmî / Çoğul (Vi: -te)"
+          },
+          {
+            "id": "samimi",
+            "etiket": "Samimi Tekil (Ti)"
+          }
+        ]
+      },
+      {
+        "etiket": "Komut",
+        "secenekler": [
+          {
+            "id": "duz",
+            "etiket": "Düz git + ışık"
+          },
+          {
+            "id": "don",
+            "etiket": "Sola/Sağa dön + kavşak"
+          },
+          {
+            "id": "gec",
+            "etiket": "Karşıya geç + park"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "resmi|duz": {
+        "sr": "Idite pravo do semafora.",
+        "cins": "eril",
+        "vurgu": "Idite",
+        "tr": "Trafik ışığına kadar düz gidin.",
+        "kural": "Resmî emir Idite + do + Genitiv semafora."
+      },
+      "resmi|don": {
+        "sr": "Skrenite levo na raskrsnici.",
+        "cins": "disil",
+        "vurgu": "Skrenite",
+        "tr": "Kavşakta sola dönün.",
+        "kural": "Resmî emir Skrenite + na + Lokativ raskrsnici."
+      },
+      "resmi|gec": {
+        "sr": "Pređite ulicu, stanica je pored parka.",
+        "cins": "disil",
+        "vurgu": "Pređite",
+        "tr": "Sokağı geçin, durak parkın yanında.",
+        "kural": "Resmî emir Pređite + dişil nesne ulicu."
+      },
+      "samimi|duz": {
+        "sr": "Idi pravo, pa skreni na uglu.",
+        "cins": "eril",
+        "vurgu": "Idi",
+        "tr": "Düz git, sonra köşeden dön.",
+        "kural": "Samimi tekil Idi / Skreni + na uglu."
+      },
+      "samimi|don": {
+        "sr": "Skreni desno na semaforu, brate!",
+        "cins": "eril",
+        "vurgu": "Skreni",
+        "tr": "Trafik ışığında sağa dön kardeşim!",
+        "kural": "Samimi tekil emir: Skreni + na semaforu."
+      },
+      "samimi|gec": {
+        "sr": "Pređi ulicu kod parka.",
+        "cins": "disil",
+        "vurgu": "Pređi",
+        "tr": "Parkın oradan karşıya geç.",
+        "kural": "Samimi tekil emir: Pređi ulicu."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Düz gidin, sonra kavşakta sola dönün. (resmî)",
+        "kelimeler": [
+          "Idite",
+          "pravo,",
+          "pa",
+          "skrenite",
+          "levo",
+          "na",
+          "raskrsnici."
+        ],
+        "alternatifler": [
+          "Idite pravo, zatim skrenite levo na raskrsnici."
+        ],
+        "kural": "Resmî emirler -te alır; kavşakta → na raskrsnici."
+      },
+      {
+        "tr": "Novi Sad'a bir gidiş-dönüş bilet, lütfen.",
+        "kelimeler": [
+          "Jednu",
+          "povratnu",
+          "kartu",
+          "za",
+          "Novi",
+          "Sad,",
+          "molim."
+        ],
+        "kural": "Dişil sıfatlı nesne: jednu povratnu kartu."
+      }
+    ]
+  }
+}

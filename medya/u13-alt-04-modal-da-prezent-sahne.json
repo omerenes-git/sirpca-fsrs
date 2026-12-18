@@ -1,0 +1,394 @@
+{
+  "surum": 3,
+  "id": "u13-alt-04-modal-da-prezent",
+  "unite": "unite-13",
+  "sahneler": [
+    {
+      "id": "modal_araya",
+      "baslik": "1. da + Çekimli Fiil",
+      "altyaziBaslik": "Mogu da radim · Moram da idem · Oni hoće da promene posao",
+      "ornekSr": "Hoću da promenim posao.",
+      "startMs": 220,
+      "endMs": 23855,
+      "sablon": "araya_sikis",
+      "veri": {
+        "ustBaslik": "Sırpça İki Fiil Kuralı: Fiil 1 + ",
+        "ustOnEk": "da",
+        "ustGovde": " + Çekimli Fiil 2",
+        "etiket": "Türkçedeki '-mek/-mak' Yerine da + Şahıs",
+        "onEk": {
+          "metin": "Moramo",
+          "alt": "1. fiil (mi)"
+        },
+        "ortaEk": {
+          "metin": "da",
+          "alt": "zorunlu bağlaç"
+        },
+        "govdeEk": {
+          "metin": "idemo",
+          "alt": "2. fiil (mi)"
+        },
+        "ayrilmaMs": 6440,
+        "sonuc": "Mi moramo da idemo.",
+        "ornekler": [
+          {
+            "bas": "Hoću da ",
+            "orta": "promenim",
+            "son": " posao"
+          },
+          {
+            "bas": "Oni hoće da ",
+            "orta": "promene",
+            "son": ""
+          }
+        ],
+        "ornekGosterMs": 13100,
+        "cumleParcalari": [
+          {
+            "metin": "Treba da pripremim izveštaj",
+            "rol": "acc"
+          },
+          {
+            "metin": " za ",
+            "rol": "notr"
+          },
+          {
+            "metin": "petak.",
+            "rol": "ok"
+          }
+        ],
+        "cumleGosterMs": 18409
+      }
+    },
+    {
+      "id": "modal_mastar_tahmin",
+      "baslik": "2. Mastar Tuzağı",
+      "altyaziBaslik": "Hoću promeniti Yerine Hoću da promenim (Aktif Tahmin)",
+      "ornekSr": "Hoću da promenim posao.",
+      "startMs": 23855,
+      "endMs": 55330,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Ekavski Standartta Mastar Bırakılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Hoću ",
+                "rol": "bad"
+              },
+              {
+                "metin": "promeniti",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " posao.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 24105
+          },
+          {
+            "baslik": "✓ Ekavski: Modal + da + Çekimli Fiil",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Hoću ",
+                "rol": "ok"
+              },
+              {
+                "metin": "da promenim",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " posao.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 27967
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İş değiştirmek istiyorum' (Belgrad Ekavski)",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Hoću promeniti posao."
+            },
+            {
+              "id": "dogru",
+              "metin": "Hoću da promenim posao."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Ekavski standartta modal sonrası da + çekimli fiil kullanılır: Hoću da promenim.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Mastar bırakılmaz → Hoću da promenim posao.",
+          "kilitDurum": "Cevap: Hoću da promenim posao.",
+          "kilitMesaj": "Doğru cevap: Hoću da promenim posao.",
+          "soruBasMs": 31984,
+          "geriSayimBasMs": 45673,
+          "geriSayimBitMs": 47223,
+          "cevapBasMs": 47223
+        }
+      }
+    },
+    {
+      "id": "modal_ozet",
+      "baslik": "3. Örnekler & Özet",
+      "altyaziBaslik": "Treba da nađem novi posao · razgovarati sa šefom o plati",
+      "ornekSr": "Hoću da razgovaram sa šefom o plati.",
+      "startMs": 55330,
+      "endMs": 75500,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sık İş Eylemleri (da + Çekim)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "da nađem novi posao · da pripremim izveštaj",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 55530
+          },
+          {
+            "baslik": "o + Lokativ (Hakkında)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "razgovaram sa šefom o plati (plata → plati)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 61737
+          }
+        ],
+        "ozetBaslik": "MODAL + DA + PREZENT ÖZETİ",
+        "ozetGosterMs": 69978,
+        "ozetParcalar": [
+          {
+            "metin": "mogu / moram / hoću",
+            "rol": "acc"
+          },
+          {
+            "metin": " + ",
+            "rol": "notr"
+          },
+          {
+            "metin": "da + aynı şahıs",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sa šefom o plati",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "modal_araya",
+      "lang": "tr",
+      "text": "Türkçede iş değiştirmek istiyorum dediğimizde ilk fiil mastar biçiminde kalır. Ekavski Sırpçada iki fiil yan yana gelirken araya mutlaka da bağlacı konur ve ikinci fiil de özneye göre çekilir.",
+      "startMs": 220,
+      "endMs": 12660
+    },
+    {
+      "index": 2,
+      "sahneId": "modal_araya",
+      "lang": "tr",
+      "text": "Yani ben için Hoću da promenim posao, biz için Mi moramo da idemo na sastanak, onlar için ise Oni hoće da promene posao. deriz; asla tek mastar bırakmayız.",
+      "startMs": 12900,
+      "endMs": 23495
+    },
+    {
+      "index": 3,
+      "sahneId": "modal_mastar_tahmin",
+      "lang": "tr",
+      "text": "Hırvatçada mastar kullanımı yaygındır ama Belgrad Ekavski standardında günlük ve yazılı dilde daima da ile şahıs çekimi kullanılır.",
+      "startMs": 23855,
+      "endMs": 31764
+    },
+    {
+      "index": 4,
+      "sahneId": "modal_mastar_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yeni bir iş değiştirmek istiyorum cümlesi Ekavski Sırpçada hangisidir? Birinci seçenek: Hoću promeniti posao. İkinci seçenek: Hoću da promenim posao. Hangisi doğru, düşün!",
+      "startMs": 31984,
+      "endMs": 45673
+    },
+    {
+      "index": 5,
+      "sahneId": "modal_mastar_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Hoću da promenim posao. İki fiil de birinci tekil şahsa çekilir ve araya da bağlacı gelir.",
+      "startMs": 47223,
+      "endMs": 54970
+    },
+    {
+      "index": 6,
+      "sahneId": "modal_ozet",
+      "lang": "tr",
+      "text": "İki kullanışlı iş cümlesini daha ekleyelim: yeni bir iş bulmam lazım Treba da nađem novi posao, patronla maaş hakkında konuşmak istiyorum ise Hoću da razgovaram sa šefom o plati. şeklinde kurulur.",
+      "startMs": 55330,
+      "endMs": 66980
+    },
+    {
+      "index": 7,
+      "sahneId": "modal_ozet",
+      "lang": "tr",
+      "text": "Özetle bir fiili moći, morati, hteti, voleti ile bağlarken araya da koyup ikinci fiili özneye uyarlıyoruz.",
+      "startMs": 67220,
+      "endMs": 75100
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Modal + da + Prezent Çekim Makinesi",
+    "aciklama": "Özne ve modal fiili seç; iki fiilin nasıl eş zamanlı çekildiğini gör.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "Ja (Ben)"
+          },
+          {
+            "id": "mi",
+            "etiket": "Mi (Biz)"
+          },
+          {
+            "id": "oni",
+            "etiket": "Oni (Onlar)"
+          }
+        ]
+      },
+      {
+        "etiket": "Modal + Eylem",
+        "secenekler": [
+          {
+            "id": "degis",
+            "etiket": "hteti + promeniti posao"
+          },
+          {
+            "id": "toplanti",
+            "etiket": "morati + ići na sastanak"
+          },
+          {
+            "id": "rapor",
+            "etiket": "treba da + pripremiti"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|degis": {
+        "sr": "Hoću da promenim posao.",
+        "cins": "eril",
+        "vurgu": "da promenim",
+        "tr": "İş değiştirmek istiyorum.",
+        "kural": "1. tekil hoću + da + promenim."
+      },
+      "ja|toplanti": {
+        "sr": "Moram da idem na sastanak.",
+        "cins": "eril",
+        "vurgu": "da idem",
+        "tr": "Toplantıya gitmek zorundayım.",
+        "kural": "1. tekil moram + da + idem."
+      },
+      "ja|rapor": {
+        "sr": "Treba da pripremim izveštaj za petak.",
+        "cins": "eril",
+        "vurgu": "da pripremim",
+        "tr": "Cuma için rapor hazırlamam gerekiyor.",
+        "kural": "Kişisiz treba + da + 1. tekil pripremim."
+      },
+      "mi|degis": {
+        "sr": "Hoćemo da promenimo posao i nađemo bolju platu.",
+        "cins": "disil",
+        "vurgu": "da promenimo",
+        "tr": "İş değiştirmek ve daha iyi maaş bulmak istiyoruz.",
+        "kural": "1. çoğulda tüm fiiller -mo alır."
+      },
+      "mi|toplanti": {
+        "sr": "Mi moramo da idemo na sastanak.",
+        "cins": "eril",
+        "vurgu": "da idemo",
+        "tr": "Toplantıya gitmek zorundayız.",
+        "kural": "moramo + da + idemo."
+      },
+      "mi|rapor": {
+        "sr": "Treba da pripremimo prezentaciju.",
+        "cins": "disil",
+        "vurgu": "da pripremimo",
+        "tr": "Sunumu hazırlamamız gerekiyor.",
+        "kural": "Kişisiz treba + da + 1. çoğul pripremimo."
+      },
+      "oni|degis": {
+        "sr": "Oni hoće da promene posao.",
+        "cins": "eril",
+        "vurgu": "da promene",
+        "tr": "İş değiştirmek istiyorlar.",
+        "kural": "3. çoğul oni → promene (-im grubu 3. çoğul -e!)."
+      },
+      "oni|toplanti": {
+        "sr": "Oni moraju da idu na sastanak.",
+        "cins": "eril",
+        "vurgu": "da idu",
+        "tr": "Toplantıya gitmek zorundalar.",
+        "kural": "3. çoğul moraju + da + idu."
+      },
+      "oni|rapor": {
+        "sr": "Treba da pripreme izveštaj za sutra.",
+        "cins": "eril",
+        "vurgu": "da pripreme",
+        "tr": "Yarın için rapor hazırlamaları gerekiyor.",
+        "kural": "Kişisiz treba + da + 3. çoğul pripreme."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yeni bir iş bulmam lazım. (treba da)",
+        "kelimeler": [
+          "Treba",
+          "da",
+          "nađem",
+          "novi",
+          "posao."
+        ],
+        "kural": "Kişisiz treba da + 1. tekil nađem."
+      },
+      {
+        "tr": "Patronla maaş hakkında konuşmak istiyorum.",
+        "kelimeler": [
+          "Hoću",
+          "da",
+          "razgovaram",
+          "sa",
+          "šefom",
+          "o",
+          "plati."
+        ],
+        "alternatifler": [
+          "Želim da razgovaram sa šefom o plati."
+        ],
+        "kural": "hoću da + razgovaram; o + dişil Lokativ plati."
+      }
+    ]
+  }
+}

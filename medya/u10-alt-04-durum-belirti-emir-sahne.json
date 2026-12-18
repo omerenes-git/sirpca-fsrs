@@ -1,0 +1,390 @@
+{
+  "surum": 3,
+  "id": "u10-alt-04-durum-belirti-emir",
+  "unite": "unite-10",
+  "sahneler": [
+    {
+      "id": "durum_donusum",
+      "baslik": "1. Sıfat vs Zarf Uyumu",
+      "altyaziBaslik": "Bolestan/Bolesna sam (cinsiyete uyar) vs Osećam se loše (zarf değişmez)",
+      "ornekSr": "Bolesna sam i osećam se loše.",
+      "startMs": 220,
+      "endMs": 27445,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Bolestan/Bolesna sam (cinsiyete uyar) vs Osećam se loše (zarf değişmez)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Sıfatla Durum (Konuşmacıya Göre Değişir)",
+            "aciklama": "Erkek: bolestan, umoran, alergičan · Kadın: bolesna, umorna, alergična.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Bolestan / Umoran sam.",
+                "alt": "Erkek konuşmacı",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Bolesna / Umorna sam.",
+                "alt": "Kadın konuşmacı",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 13991,
+            "etiket": "Zarf & Belirti (Değişmeyen Zarf + imam + Akuzativ)",
+            "aciklama": "Osećam se loše / dobro / bolje zarftır, kadın/erkek aynıdır; imam + temperaturu / alergiju.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Osećam se loše.",
+                "alt": "kadın & erkek aynı!",
+                "rol": "ok"
+              },
+              {
+                "id": "p2",
+                "metin": "Imam temperaturu.",
+                "alt": "dişil nesne (-u)",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "emir_belirti_tahmin",
+      "baslik": "2. Sıfat & Emir Tuzağı",
+      "altyaziBaslik": "se 2. Konumda · Resmî Emir -te: Pijte! Odmorite se! (Aktif Tahmin)",
+      "ornekSr": "Osećam se loše i imam temperaturu.",
+      "startMs": 27445,
+      "endMs": 64455,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ se Fiil Sonunda Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Da li osećate ",
+                "rol": "bad"
+              },
+              {
+                "metin": "se",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " dobro?",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 27695
+          },
+          {
+            "baslik": "✓ Klitik se Da li Ardında",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Da li ",
+                "rol": "ok"
+              },
+              {
+                "metin": "se",
+                "rol": "warn",
+                "altCizgi": true
+              },
+              {
+                "metin": " osećate dobro?",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 33855
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İyi hissediyor musunuz?' (resmî)",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Da li osećate se dobro?"
+            },
+            {
+              "id": "dogru",
+              "metin": "Da li se osećate dobro?"
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Klitik se 2. konumdadır: Da li se osećate dobro? (veya Kako se osećate?).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Da li sonrası se hemen ikinci sıraya gelir → Da li se osećate dobro?",
+          "kilitDurum": "Cevap: Da li se osećate dobro?",
+          "kilitMesaj": "Doğru cevap: Da li se osećate dobro?",
+          "soruBasMs": 39992,
+          "geriSayimBasMs": 52527,
+          "geriSayimBitMs": 54077,
+          "cevapBasMs": 54077
+        }
+      }
+    },
+    {
+      "id": "durum_ozet",
+      "baslik": "3. Belirti & Emir Özeti",
+      "altyaziBaslik": "Alergičan/na na… · Pij/Pijte! · Odmori/Odmorite se!",
+      "ornekSr": "Pijte mnogo čaja i odmarajte se!",
+      "startMs": 64455,
+      "endMs": 88382,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Samimi vs Resmî Emir",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Pij! / Pijte! · Jedi! / Jedite! · Odmori se! / Odmorite se!",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 64655
+          },
+          {
+            "baslik": "Belirtiler (imam + Akuzativ)",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "Imam temperaturu / prehladu / alergiju / kašalj.",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 71806
+          }
+        ],
+        "ozetBaslik": "SAĞLIK DURUMU & EMİR ÖZETİ",
+        "ozetGosterMs": 81533,
+        "ozetParcalar": [
+          {
+            "metin": "Bolestan / Bolesna sam",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Osećam se loše",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Pijte! / Odmorite se!",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "durum_donusum",
+      "lang": "tr",
+      "text": "Türkçede hasta veya yorgun derken kadın ve erkek aynı kelimeyi kullanır. Sırpçada sıfatla durum anlatırken konuşanın cinsiyeti mutlaka belli olur: erkek Bolestan sam, kadın ise Bolesna sam. der.",
+      "startMs": 220,
+      "endMs": 13751
+    },
+    {
+      "index": 2,
+      "sahneId": "durum_donusum",
+      "lang": "tr",
+      "text": "Buna karşılık kendini hissetmek fiilinden sonra gelen iyi veya kötü sözcüğü sıfat değil zarftır. Bu yüzden kadın da erkek de aynı biçimde Osećam se loše. veya Osećam se mnogo bolje. der.",
+      "startMs": 13991,
+      "endMs": 27085
+    },
+    {
+      "index": 3,
+      "sahneId": "emir_belirti_tahmin",
+      "lang": "tr",
+      "text": "Doktor veya eczacı resmî tavsiyede emir köküne te ekler: çok su için Pijte mnogo vode!, dinlenin Odmorite se! Kendini hissetmek cümlesinde ise se her zaman ikinci sıradadır.",
+      "startMs": 27445,
+      "endMs": 39772
+    },
+    {
+      "index": 4,
+      "sahneId": "emir_belirti_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İyi hissediyor musunuz resmî sorusu hangisidir? Birinci seçenek: Da li osećate se dobro? İkinci seçenek: Da li se osećate dobro? Hangisi doğru, düşün!",
+      "startMs": 39992,
+      "endMs": 52527
+    },
+    {
+      "index": 5,
+      "sahneId": "emir_belirti_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Da li se osećate dobro? Çünkü Da li soru öbeğinden sonra dönüşlü se hemen ikinci konuma yerleşir; fiilin sonuna atılmaz.",
+      "startMs": 54077,
+      "endMs": 64095
+    },
+    {
+      "index": 6,
+      "sahneId": "durum_ozet",
+      "lang": "tr",
+      "text": "Alerji söylerken Alergična sam na orahe. veya Imam alergiju na prašinu. kalıbını kullanırız. Öksürük için ise erkek veya nötr olmayıp cansız eril olduğundan Imam kašalj. değişmeden kalır.",
+      "startMs": 64455,
+      "endMs": 77821
+    },
+    {
+      "index": 7,
+      "sahneId": "durum_ozet",
+      "lang": "tr",
+      "text": "Özetle cinsiyete uyan bolestan ve bolesna, değişmeyen Osećam se loše, resmî tavsiyede ise Pijte mnogo vode i odmorite se! diyoruz.",
+      "startMs": 78061,
+      "endMs": 87982
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Durum, Belirti & Emir Laboratuvarı",
+    "aciklama": "Konuşmacıyı ve ifadeyi seç; sıfat/zarf farkını ve samimi/resmî emri gör.",
+    "gruplar": [
+      {
+        "etiket": "Kişi / Hitap",
+        "secenekler": [
+          {
+            "id": "erkek",
+            "etiket": "Erkek konuşmacı (ja)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "Kadın konuşmacı (ja)"
+          },
+          {
+            "id": "resmi",
+            "etiket": "Doktor Tavsiyesi (Vi)"
+          }
+        ]
+      },
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "hasta",
+            "etiket": "Hasta / Yorgun"
+          },
+          {
+            "id": "his",
+            "etiket": "His / Belirti"
+          },
+          {
+            "id": "alerji",
+            "etiket": "Alerji / Tavsiye"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "erkek|hasta": {
+        "sr": "Bolestan sam i veoma umoran.",
+        "cins": "eril",
+        "vurgu": "Bolestan",
+        "tr": "Hastayım ve çok yorgunum (erkek).",
+        "kural": "Erkek konuşmacı → bolestan, umoran; sam 2. sırada."
+      },
+      "erkek|his": {
+        "sr": "Osećam se loše i imam temperaturu.",
+        "cins": "eril",
+        "vurgu": "Osećam se loše",
+        "tr": "Kötü hissediyorum ve ateşim var.",
+        "kural": "loše zarftır, değişmez; temperatura → temperaturu."
+      },
+      "erkek|alerji": {
+        "sr": "Alergičan sam na orahe.",
+        "cins": "eril",
+        "vurgu": "Alergičan",
+        "tr": "Cevize/kuruyemişe alerjim var (erkek).",
+        "kural": "Erkek → alergičan + na + Akuzativ."
+      },
+      "kadin|hasta": {
+        "sr": "Bolesna sam i veoma umorna.",
+        "cins": "disil",
+        "vurgu": "Bolesna",
+        "tr": "Hastayım ve çok yorgunum (kadın).",
+        "kural": "Kadın konuşmacı → bolesna, umorna."
+      },
+      "kadin|his": {
+        "sr": "Osećam se loše i imam kašalj.",
+        "cins": "disil",
+        "vurgu": "loše",
+        "tr": "Kötü hissediyorum ve öksürüğüm var.",
+        "kural": "Osećam se loše kadın erkek fark etmez aynıdır."
+      },
+      "kadin|alerji": {
+        "sr": "Alergična sam na orahe.",
+        "cins": "disil",
+        "vurgu": "Alergična",
+        "tr": "Kuruyemişe alerjim var (kadın).",
+        "kural": "Kadın → alergična + na orahe."
+      },
+      "resmi|hasta": {
+        "sr": "Da li se osećate dobro? Pijte mnogo vode!",
+        "cins": "notr",
+        "vurgu": "Pijte",
+        "tr": "İyi hissediyor musunuz? Çok su için!",
+        "kural": "Da li se osećate (se 2. sırada) + resmî emir Pijte!"
+      },
+      "resmi|his": {
+        "sr": "Jedite toplu supu i odmorite se!",
+        "cins": "disil",
+        "vurgu": "odmorite se",
+        "tr": "Sıcak çorba yiyin ve dinlenin!",
+        "kural": "Resmî/çoğul emir: Jedite, Odmorite se!"
+      },
+      "resmi|alerji": {
+        "sr": "Uzimajte lek tri puta dnevno, posle jela.",
+        "cins": "eril",
+        "vurgu": "Uzimajte",
+        "tr": "İlacı günde üç kez, yemekten sonra alın.",
+        "kural": "Düzenli süreç emri: Uzimajte!"
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Çok su için ve dinlenin! (resmî)",
+        "kelimeler": [
+          "Pijte",
+          "mnogo",
+          "vode",
+          "i",
+          "odmarajte",
+          "se!"
+        ],
+        "alternatifler": [
+          "Pijte mnogo vode i odmorite se!"
+        ],
+        "kural": "Resmî emirler -te alır: Pijte + odmarajte se."
+      },
+      {
+        "tr": "Kuruyemişe alerjim var. (kadın)",
+        "kelimeler": [
+          "Alergična",
+          "sam",
+          "na",
+          "orahe."
+        ],
+        "alternatifler": [
+          "Ja sam alergična na orahe."
+        ],
+        "kural": "Kadın konuşmacı → alergična + klitik sam."
+      }
+    ]
+  }
+}

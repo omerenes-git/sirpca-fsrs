@@ -1,0 +1,610 @@
+{
+  "surum": 3,
+  "id": "u09-ulasim-yon",
+  "unite": "unite-09",
+  "sahneler": [
+    {
+      "id": "gorunus_kopru",
+      "baslik": "1. Hareket & Görünüş",
+      "altyaziBaslik": "ići / putovati / dolaziti (süreç) ↔ doći / stići (varış)",
+      "ornekSr": "Dolazim autobusom. · Mogu da dođem u pet.",
+      "startMs": 220,
+      "endMs": 29492,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Görünüş Köprüsü: Süreç (dolazim) vs Varış (dođem / stignem)",
+        "etiket": "dođem Tek Başına 'Şu An Geliyorum' Olmaz",
+        "trParca": "Süreç vs Varış →",
+        "trFiil": "dolaziti ↔ doći / stići",
+        "slotlar": [
+          {
+            "metin": "Dolazim autobusom.",
+            "alt": "şu an / düzenli",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "Mogu da dođem.",
+            "alt": "da + tekil varış!",
+            "rol": "warn",
+            "gosterMs": 7183
+          },
+          {
+            "metin": "Kako da stignem?",
+            "alt": "varış / yetişme",
+            "rol": "ok",
+            "gosterMs": 14051
+          }
+        ],
+        "parantezBaslik": "Süreçte dolazim, da ile Tekil Varışta dođem / stignem",
+        "parantezBasMs": 20269,
+        "parantezBitMs": 22669
+      }
+    },
+    {
+      "id": "yon_konum_donusum",
+      "baslik": "2. Nerede / Nereye / Nereden",
+      "altyaziBaslik": "gde (u/na + Lokativ) · kuda (u/na + Akuzativ) · odakle (iz/sa + Genitiv)",
+      "ornekSr": "Idem u Beograd. · U Beogradu sam. · Dolazim iz Beograda.",
+      "startMs": 29492,
+      "endMs": 58364,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "gde (u/na + Lokativ) · kuda (u/na + Akuzativ) · odakle (iz/sa + Genitiv)",
+        "durumlar": [
+          {
+            "ms": 29492,
+            "etiket": "Gde? (Konum: u/na + Lokativ)",
+            "aciklama": "Sabit konumda -u (Beogradu, poslu) veya dişil -i (apoteci) gelir.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "u Beogradu",
+                "alt": "Belgrad'da (Lokativ)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "na aerodromu",
+                "alt": "havalimanında",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "u apoteci",
+                "alt": "eczanede (dişil -i)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 44251,
+            "etiket": "Kuda? (Yön: u/na + Akuzativ) & Odakle? (iz/sa + Gen)",
+            "aciklama": "Yönelmede eril değişmez (u Beograd), dişil -u olur (u apoteku); çıkışta iz + -a/-e.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "u Beograd",
+                "alt": "Belgrad'a (yön)",
+                "rol": "ok"
+              },
+              {
+                "id": "p2",
+                "metin": "iz Beograda",
+                "alt": "Belgrad'dan (iz + Gen)",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "u apoteku",
+                "alt": "eczaneye (dişil -u)",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "arac_tahmin",
+      "baslik": "3. Araç Hâli Tuzağı",
+      "altyaziBaslik": "autobusom · taksijem · kolima · peške (Aktif Tahmin)",
+      "ornekSr": "Idem na posao autobusom.",
+      "startMs": 58364,
+      "endMs": 97871,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Araçtan Önce sa KONMAZ",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Idem na posao ",
+                "rol": "bad"
+              },
+              {
+                "metin": "sa autobusom",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 58614
+          },
+          {
+            "baslik": "✓ Edatsız Instrumental + peške",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Idem na posao ",
+                "rol": "ok"
+              },
+              {
+                "metin": "autobusom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " / ",
+                "rol": "notr"
+              },
+              {
+                "metin": "peške",
+                "rol": "warn"
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 64139
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İşe otobüsle gidiyorum' hangisi doğru?",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Idem na posao sa autobusom."
+            },
+            {
+              "id": "dogru",
+              "metin": "Idem na posao autobusom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Ulaşım aracında sa kullanılmaz; autobusom + na posao (yön).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Araç hâlinde sa edatı konmaz → Idem na posao autobusom.",
+          "kilitDurum": "Cevap: Idem na posao autobusom.",
+          "kilitMesaj": "Doğru cevap: Idem na posao autobusom. (taksijem, kolima, peške).",
+          "soruBasMs": 69690,
+          "geriSayimBasMs": 82631,
+          "geriSayimBitMs": 84181,
+          "cevapBasMs": 84181
+        }
+      }
+    },
+    {
+      "id": "emir_sandvic",
+      "baslik": "4. Yol Tarifi & Emir",
+      "altyaziBaslik": "Idite / Skrenite / Pređite + na semaforu / na raskrsnici",
+      "ornekSr": "Idite pravo, pa skrenite levo na semaforu.",
+      "startMs": 97871,
+      "endMs": 122043,
+      "sablon": "formul_sandvic",
+      "veri": {
+        "ustBaslik": "Yol Tarifi Formülü: Resmî Emir (-te) + Dönüş Konumu (na + Lokativ)",
+        "etiket": "Samimi: Idi / Skreni / Pređi",
+        "parcalar": [
+          {
+            "metin": "Idite / Skrenite",
+            "alt": "resmî emir (-te)",
+            "rol": "acc",
+            "gosterMs": 98071
+          },
+          {
+            "metin": "levo / desno",
+            "alt": "yön zarfı",
+            "rol": "ok",
+            "gosterMs": 110933
+          },
+          {
+            "metin": "na semaforu / raskrsnici",
+            "alt": "na + Lokativ",
+            "rol": "warn",
+            "gosterMs": 114695
+          }
+        ],
+        "sonuc": {
+          "metin": "Skrenite levo na semaforu.",
+          "alt": "Trafik ışığında sola dönün.",
+          "gosterMs": 116845
+        },
+        "ornekler": [
+          {
+            "on": "hedef → ",
+            "vurgulu": "do stanice",
+            "gosterMs": 118457
+          },
+          {
+            "on": "bilet → ",
+            "vurgulu": "povratnu kartu za Novi Sad",
+            "gosterMs": 119748
+          }
+        ],
+        "istisna": {
+          "kural": "Yalın vs Emir: ",
+          "aciklama": "Šimdiki zaman skrenete ≠ emir ",
+          "ornekler": "Skrenite levo!",
+          "gosterMs": 120070
+        }
+      }
+    },
+    {
+      "id": "u09_ozet",
+      "baslik": "5. Ünite 9 Özeti",
+      "altyaziBaslik": "sa perona · do stanice · Ünite 9 Altın Özet",
+      "ornekSr": "Idem u centar autobusom, a vraćam se peške.",
+      "startMs": 122043,
+      "endMs": 148439,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "İstasyon & Bilet",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Jednu povratnu kartu za Novi Sad.",
+                "rol": "acc"
+              },
+              {
+                "metin": " · ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa perona broj dva",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 122243
+          },
+          {
+            "baslik": "Ulaşım & Araç",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "vozom · taksijem · kolima · peške",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 128359
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 9 ALTIN ÖZET",
+        "ozetGosterMs": 138762,
+        "ozetParcalar": [
+          {
+            "metin": "autobusom / peške",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u Beograd (yön) vs u Beogradu",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Idite / Skrenite",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "gorunus_kopru",
+      "lang": "tr",
+      "text": "Türkçede geliyorum derken tek fiil kullanırız ama Sırpçada hareket fiilleri süreç ve tamamlanmış varış olarak ikiye ayrılır. Şu anda gelişi ve düzenli rutini dolaziti fiili anlatır: Dolazim autobusom.",
+      "startMs": 220,
+      "endMs": 13611
+    },
+    {
+      "index": 2,
+      "sahneId": "gorunus_kopru",
+      "lang": "tr",
+      "text": "Tek seferlik varış noktasını hedeflerken ise doći veya stići kullanılır ve bağlaç arkasından gelir. Saat beşte gelebilirim derken Mogu da dođem u pet, durağa nasıl ulaşırım derken Kako da stignem do stanice? deriz.",
+      "startMs": 13851,
+      "endMs": 29132
+    },
+    {
+      "index": 3,
+      "sahneId": "yon_konum_donusum",
+      "lang": "tr",
+      "text": "Türkçedeki de, e ve den hal eklerinin karşılığı Sırpçada edat ile son ekin birleşimidir. Sabit bir yerde isen bulunma hâli kullanılır: Belgrad'dayım derken U Beogradu sam, işteyim derken Na poslu sam. denir.",
+      "startMs": 29492,
+      "endMs": 44011
+    },
+    {
+      "index": 4,
+      "sahneId": "yon_konum_donusum",
+      "lang": "tr",
+      "text": "Hareket ve yön bildirirken ise son ek düşer ya da dişil kelimede u olur: Belgrad'a gidiyorum Idem u Beograd, eczaneye gidiyorum Idem u apoteku. Çıkış noktasında da iz edatı ile Dolazim iz Beograda. deriz.",
+      "startMs": 44251,
+      "endMs": 58004
+    },
+    {
+      "index": 5,
+      "sahneId": "arac_tahmin",
+      "lang": "tr",
+      "text": "Türkçede otobüsle, trenle, taksiyle derken araca le ekini getiririz. Sırpçada araç hâli yine edatsızdır ve yürüyerek anlamına gelen peške sözcüğü hiç ek almaz.",
+      "startMs": 58364,
+      "endMs": 69470
+    },
+    {
+      "index": 6,
+      "sahneId": "arac_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İşe otobüsle gidiyorum cümlesi hangisidir? Birinci seçenek: Idem na posao sa autobusom. İkinci seçenek: Idem na posao autobusom. Hangisi doğru, düşün!",
+      "startMs": 69690,
+      "endMs": 82631
+    },
+    {
+      "index": 7,
+      "sahneId": "arac_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Idem na posao autobusom. Ulaşım araçlarının önüne sa gelmez. Taksiyle için taksijem, arabayla için kolima, yürüyerek için ise peške kullanılır.",
+      "startMs": 84181,
+      "endMs": 97511
+    },
+    {
+      "index": 8,
+      "sahneId": "emir_sandvic",
+      "lang": "tr",
+      "text": "Sokakta tanımadığımız birine yol tarif ederken resmî çoğul emir eki kullanılır: düz gidin Idite pravo, sola veya sağa dönün Skrenite levo. veya Skrenite desno, sokağı geçin Pređite ulicu.",
+      "startMs": 97871,
+      "endMs": 110693
+    },
+    {
+      "index": 9,
+      "sahneId": "emir_sandvic",
+      "lang": "tr",
+      "text": "Dönüş yapılan yer sabit bir konum olduğu için na edatıyla bulunma hâline girer: trafik ışığında na semaforu, kavşakta na raskrsnici, ikinci köşede na drugom uglu.",
+      "startMs": 110933,
+      "endMs": 121683
+    },
+    {
+      "index": 10,
+      "sahneId": "u09_ozet",
+      "lang": "tr",
+      "text": "İstasyonda bilet alırken de küçük kalıpları bilmek işimizi kolaylaştırır. Gidiş dönüş bilet povratna karta, iki numaralı perondan ise sa perona broj dva şeklinde kurulur.",
+      "startMs": 122043,
+      "endMs": 133528
+    },
+    {
+      "index": 11,
+      "sahneId": "u09_ozet",
+      "lang": "tr",
+      "text": "Özetle ulaşım aracı edatsız autobusom ve peške, şehir içi yön u Beograd ve na posao, varış sınırı do stanice, resmî yol tarifi ise Idite pravo. ve Skrenite levo. kalıplarıyla söylenir.",
+      "startMs": 133768,
+      "endMs": 148039
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Yön, Konum ve Araç Laboratuvarı",
+    "aciklama": "Soru işlevini ve mekân/aracı seç; hâl eklerinin ve edatların nasıl değiştiğini canlı gör.",
+    "gruplar": [
+      {
+        "etiket": "Soru / İşlev",
+        "secenekler": [
+          {
+            "id": "konum",
+            "etiket": "Gde? (Nerede — Lokativ)"
+          },
+          {
+            "id": "yon",
+            "etiket": "Kuda? (Nereye — Akuzativ)"
+          },
+          {
+            "id": "kaynak",
+            "etiket": "Odakle / Do? (Genitiv)"
+          },
+          {
+            "id": "arac",
+            "etiket": "Araçla (Instrumental)"
+          }
+        ]
+      },
+      {
+        "etiket": "Mekân / Araç",
+        "secenekler": [
+          {
+            "id": "beograd",
+            "etiket": "Beograd (şehir)"
+          },
+          {
+            "id": "posao",
+            "etiket": "posao / aerodrom"
+          },
+          {
+            "id": "stanica",
+            "etiket": "stanica / apoteka"
+          },
+          {
+            "id": "taksi",
+            "etiket": "autobus / taksi / kola"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "konum|beograd": {
+        "sr": "Živim u Beogradu.",
+        "cins": "eril",
+        "vurgu": "u Beogradu",
+        "tr": "Belgrad'da yaşıyorum.",
+        "kural": "Sabit konum + şehir: u + Lokativ (-u)."
+      },
+      "konum|posao": {
+        "sr": "Na poslu sam. · Čekam te na aerodromu.",
+        "cins": "eril",
+        "vurgu": "na poslu",
+        "tr": "İşteyim. · Havalimanında seni bekliyorum.",
+        "kural": "İş ve ulaşım alanı na + Lokativ alır."
+      },
+      "konum|stanica": {
+        "sr": "U apoteci sam, pored stanice.",
+        "cins": "disil",
+        "vurgu": "u apoteci",
+        "tr": "Eczanedeyim, durağın yanında.",
+        "kural": "Dişil Lokativ -i alır (k → c: apoteka → apoteci)."
+      },
+      "konum|taksi": {
+        "sr": "Skrenite levo na semaforu.",
+        "cins": "eril",
+        "vurgu": "na semaforu",
+        "tr": "Trafik ışığında sola dönün.",
+        "kural": "Dönüş noktası konumdur → na + Lokativ."
+      },
+      "yon|beograd": {
+        "sr": "Idem u Beograd sutra.",
+        "cins": "eril",
+        "vurgu": "u Beograd",
+        "tr": "Yarın Belgrad'a gidiyorum.",
+        "kural": "Şehre yön: u + Akuzativ (ek gelmez!)."
+      },
+      "yon|posao": {
+        "sr": "Idem na posao i na aerodrom.",
+        "cins": "eril",
+        "vurgu": "na posao",
+        "tr": "İşe ve havalimanına gidiyorum.",
+        "kural": "İş ve havalimanı yönü na + Akuzativ ister."
+      },
+      "yon|stanica": {
+        "sr": "Idem u apoteku, pa na stanicu.",
+        "cins": "disil",
+        "vurgu": "u apoteku",
+        "tr": "Eczaneye, sonra durağa gidiyorum.",
+        "kural": "Dişil yönde Akuzativ -u alır (apoteku, stanicu)."
+      },
+      "yon|taksi": {
+        "sr": "Kasnim na voz!",
+        "cins": "eril",
+        "vurgu": "na voz",
+        "tr": "Trene geç kalıyorum!",
+        "kural": "kasniti na + Akuzativ."
+      },
+      "kaynak|beograd": {
+        "sr": "Dolazim iz Beograda.",
+        "cins": "eril",
+        "vurgu": "iz Beograda",
+        "tr": "Belgrad'dan geliyorum.",
+        "kural": "Çıkış noktası: iz + Genitiv (-a)."
+      },
+      "kaynak|posao": {
+        "sr": "Voz polazi sa perona broj tri.",
+        "cins": "eril",
+        "vurgu": "sa perona",
+        "tr": "Tren üç numaralı perondan kalkıyor.",
+        "kural": "Açık alandan/perondan çıkış: sa + Genitiv."
+      },
+      "kaynak|stanica": {
+        "sr": "Kako da stignem do stanice?",
+        "cins": "disil",
+        "vurgu": "do stanice",
+        "tr": "Durağa nasıl giderim?",
+        "kural": "...'a kadar: do + dişil Genitiv (-e)."
+      },
+      "kaynak|taksi": {
+        "sr": "Dolazim iz Turske avionom.",
+        "cins": "disil",
+        "vurgu": "iz Turske",
+        "tr": "Türkiye'den uçakla geliyorum.",
+        "kural": "iz + Turske (Genitiv) + edatsız avionom."
+      },
+      "arac|beograd": {
+        "sr": "Putujemo u Beograd vozom.",
+        "cins": "eril",
+        "vurgu": "vozom",
+        "tr": "Belgrad'a trenle seyahat ediyoruz.",
+        "kural": "Araç hâlinde sa konmaz: voz → vozom."
+      },
+      "arac|posao": {
+        "sr": "Idem na posao autobusom ili peške.",
+        "cins": "eril",
+        "vurgu": "autobusom",
+        "tr": "İşe otobüsle ya da yürüyerek gidiyorum.",
+        "kural": "autobusom (araç) + peške (değişmeyen zarf)."
+      },
+      "arac|stanica": {
+        "sr": "Idem na stanicu taksijem.",
+        "cins": "eril",
+        "vurgu": "taksijem",
+        "tr": "Durağa taksiyle gidiyorum.",
+        "kural": "-i ile biten yabancı köken → -jem (taksijem)."
+      },
+      "arac|taksi": {
+        "sr": "Putujem na more kolima.",
+        "cins": "eril",
+        "vurgu": "kolima",
+        "tr": "Denize arabayla seyahat ediyorum.",
+        "kural": "kola yalnız çoğuldur → Instrumental kolima."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İstanbul'dan uçakla geliyorum.",
+        "kelimeler": [
+          "Dolazim",
+          "iz",
+          "Istanbula",
+          "avionom."
+        ],
+        "alternatifler": [
+          "Ja dolazim iz Istanbula avionom."
+        ],
+        "kural": "iz + Genitiv (Istanbula) + edatsız araç avionom."
+      },
+      {
+        "tr": "Trafik ışığında sola dönün. (resmî)",
+        "kelimeler": [
+          "Skrenite",
+          "levo",
+          "na",
+          "semaforu."
+        ],
+        "kural": "Resmî emir -te (Skrenite) + na + Lokativ (semaforu)."
+      },
+      {
+        "tr": "Saat beşte gelebilirim.",
+        "kelimeler": [
+          "Mogu",
+          "da",
+          "dođem",
+          "u",
+          "pet."
+        ],
+        "alternatifler": [
+          "Ja mogu da dođem u pet."
+        ],
+        "kural": "Tek seferlik varışta da + dođem kullanılır."
+      }
+    ]
+  }
+}

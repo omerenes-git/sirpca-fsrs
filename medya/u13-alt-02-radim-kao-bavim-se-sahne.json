@@ -1,0 +1,360 @@
+{
+  "surum": 3,
+  "id": "u13-alt-02-radim-kao-bavim-se",
+  "unite": "unite-13",
+  "sahneler": [
+    {
+      "id": "uzmanlik_kopru",
+      "baslik": "1. Üç Meslek Kalıbı",
+      "altyaziBaslik": "Radim kao (+ Nom) · Po profesiji sam (+ Nom) · Bavim se (+ Inst)",
+      "ornekSr": "Radim kao programer i bavim se programiranjem.",
+      "startMs": 220,
+      "endMs": 29715,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "3 Meslek Kalıbı ve İstediği Hâl",
+        "etiket": "kao + Nominativ · Bavim se + Instrumental",
+        "trParca": "Meslek & Alan →",
+        "trFiil": "Nominativ vs Instrumental",
+        "slotlar": [
+          {
+            "metin": "Radim kao programer.",
+            "alt": "günlük (+ Nominativ)",
+            "rol": "acc",
+            "gosterMs": 420
+          },
+          {
+            "metin": "Po profesiji sam…",
+            "alt": "resmî (+ Nominativ)",
+            "rol": "notr",
+            "gosterMs": 8888
+          },
+          {
+            "metin": "Bavim se marketingom.",
+            "alt": "uğraşı (+ Instrumental!)",
+            "rol": "ok",
+            "gosterMs": 17330
+          }
+        ],
+        "parantezBaslik": "Resmî Soru: Šta ste po profesiji? (Mesleğiniz nedir?)",
+        "parantezBasMs": 22264,
+        "parantezBitMs": 24664
+      }
+    },
+    {
+      "id": "bavim_se_tahmin",
+      "baslik": "2. Bavim se Hâl Tuzağı",
+      "altyaziBaslik": "Bavim se + Instrumental: marketingom (marketing değil — Aktif Tahmin)",
+      "ornekSr": "Profesionalno se bavim marketingom.",
+      "startMs": 29715,
+      "endMs": 66914,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Bavim se Sonrası Yalın İsim Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Profesionalno se bavim ",
+                "rol": "bad"
+              },
+              {
+                "metin": "marketing",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 29965
+          },
+          {
+            "baslik": "✓ se 2. Sıra + Instrumental (-om / -em)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Profesionalno ",
+                "rol": "ok"
+              },
+              {
+                "metin": "se",
+                "rol": "warn"
+              },
+              {
+                "metin": " bavim ",
+                "rol": "ok"
+              },
+              {
+                "metin": "marketingom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 34493
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Profesyonel olarak pazarlamayla uğraşıyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Profesionalno se bavim marketing."
+            },
+            {
+              "id": "dogru",
+              "metin": "Profesionalno se bavim marketingom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! baviti se + Instrumental: marketing → marketingom (se 2. konumda).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! baviti se sonrası yalın isim kalmaz → Profesionalno se bavim marketingom.",
+          "kilitDurum": "Cevap: Profesionalno se bavim marketingom.",
+          "kilitMesaj": "Doğru cevap: Profesionalno se bavim marketingom.",
+          "soruBasMs": 39125,
+          "geriSayimBasMs": 53634,
+          "geriSayimBitMs": 55184,
+          "cevapBasMs": 55184
+        }
+      }
+    },
+    {
+      "id": "uzmanlik_ozet",
+      "baslik": "3. İş İfadeleri & Özet",
+      "altyaziBaslik": "pet godina iskustva · puno posla · rad od kuće · velika kompanija",
+      "ornekSr": "Imam pet godina iskustva i radim od kuće.",
+      "startMs": 66914,
+      "endMs": 89177,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Görüşme Genitiv Kalıpları",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "pet godina iskustva · puno posla · od kuće",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 67114
+          },
+          {
+            "baslik": "Şirkette Çalışmak",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Radim u velikoj kompaniji. (u + dişil Lokativ)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 74082
+          }
+        ],
+        "ozetBaslik": "MESLEK & UZMANLIK ÖZETİ",
+        "ozetGosterMs": 83194,
+        "ozetParcalar": [
+          {
+            "metin": "Radim kao + Nom",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Bavim se + Inst (-om/-em)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "puno posla · od kuće",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "uzmanlik_kopru",
+      "lang": "tr",
+      "text": "Türkçede mühendis olarak çalışıyorum, mesleğim öğretmenlik ya da pazarlamayla uğraşıyorum deriz. Sırpçada bu üç ifade üç ayrı yapıya denk gelir. Günlük dilde Radim kao inženjer, resmî ortamda ise Po profesiji sam inženjerka. deriz.",
+      "startMs": 220,
+      "endMs": 16890
+    },
+    {
+      "index": 2,
+      "sahneId": "uzmanlik_kopru",
+      "lang": "tr",
+      "text": "Alan ve uğraşı bildirirken ise Bavim se fiili mutlaka araç hâli ister. Yani sonuna om ya da em getirilir: Bavim se programiranjem. ve Bavim se marketingom i prodajom.",
+      "startMs": 17130,
+      "endMs": 29355
+    },
+    {
+      "index": 3,
+      "sahneId": "bavim_se_tahmin",
+      "lang": "tr",
+      "text": "Türkçede pazarlama ile uğraşıyorum derken ek getiririz. Sırpçada ise Bavim se sonrası ismi yalın bırakmak çok sık yapılan bir hatadır.",
+      "startMs": 29715,
+      "endMs": 38905
+    },
+    {
+      "index": 4,
+      "sahneId": "bavim_se_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Profesyonel olarak pazarlamayla uğraşıyorum cümlesi hangisidir? Birinci seçenek: Profesionalno se bavim marketing. İkinci seçenek: Profesionalno se bavim marketingom. Hangisi doğru, düşün!",
+      "startMs": 39125,
+      "endMs": 53634
+    },
+    {
+      "index": 5,
+      "sahneId": "bavim_se_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Profesionalno se bavim marketingom. Dikkat et, cümle başında zarf varken kısa se hemen ikinci sıraya geldi ve marketing ismi om eki aldı.",
+      "startMs": 55184,
+      "endMs": 66554
+    },
+    {
+      "index": 6,
+      "sahneId": "uzmanlik_ozet",
+      "lang": "tr",
+      "text": "İş görüşmesinde deneyim ve çalışma biçimi de çok sorulur: beş yıllık deneyim pet godina iskustva, çok işim var imam puno posla, iki yıldır evden çalışıyorum ise već dve godine radim od kuće diye kurulur.",
+      "startMs": 66914,
+      "endMs": 79948
+    },
+    {
+      "index": 7,
+      "sahneId": "uzmanlik_ozet",
+      "lang": "tr",
+      "text": "Özetle meslek için Radim kao veya Po profesiji sam, uğraşı alanı için ise araç hâliyle Bavim se programiranjem. diyoruz.",
+      "startMs": 80188,
+      "endMs": 88777
+    }
+  ],
+  "oyuncak": {
+    "tip": "soz_dizimi",
+    "baslik": "Meslek & Uzmanlık Kalıbı Seçicisi",
+    "aciklama": "Kalıbı seç; Nominativ ile Instrumental (-om/-em) ve klitik se sırasını gör.",
+    "durumlar": [
+      {
+        "id": "kao",
+        "etiket": "Radim kao (+ Nom)",
+        "kural": "kao sonrası meslek adı Nominativ'de ve artikelsiz gelir.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Radim kao",
+            "alt": "olarak çalışıyorum",
+            "rol": "acc"
+          },
+          {
+            "id": "b",
+            "metin": "programer",
+            "alt": "Nominativ (artikel yok)",
+            "rol": "ok"
+          },
+          {
+            "id": "c",
+            "metin": "u velikoj kompaniji.",
+            "alt": "dişil Lokativ (-oj -i)",
+            "rol": "notr"
+          }
+        ]
+      },
+      {
+        "id": "bavim",
+        "etiket": "Bavim se (+ Inst)",
+        "kural": "se 2. konumda durur; baviti se sonrası alan Instrumental (-om/-em) alır.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Bavim",
+            "alt": "fiil",
+            "rol": "acc"
+          },
+          {
+            "id": "b",
+            "metin": "se",
+            "alt": "2. konum klitik",
+            "rol": "warn"
+          },
+          {
+            "id": "c",
+            "metin": "programiranjem.",
+            "alt": "Instrumental (-em)",
+            "rol": "ok"
+          }
+        ]
+      },
+      {
+        "id": "prof",
+        "etiket": "Po profesiji (Resmî)",
+        "kural": "Resmî soru: Šta ste po profesiji? · Cevap: Po profesiji sam + meslek.",
+        "parcalar": [
+          {
+            "id": "a",
+            "metin": "Po profesiji",
+            "alt": "1. öbek",
+            "rol": "notr"
+          },
+          {
+            "id": "b",
+            "metin": "sam",
+            "alt": "2. konum klitik",
+            "rol": "warn"
+          },
+          {
+            "id": "c",
+            "metin": "inženjerka.",
+            "alt": "dişil meslek",
+            "rol": "ok"
+          }
+        ]
+      }
+    ],
+    "cumleKur": [
+      {
+        "tr": "Beş yıllık deneyimim var.",
+        "kelimeler": [
+          "Imam",
+          "pet",
+          "godina",
+          "iskustva."
+        ],
+        "alternatifler": [
+          "Ja imam pet godina iskustva."
+        ],
+        "kural": "5+ sonrası godina; Genitiv iskustva."
+      },
+      {
+        "tr": "İki yıldır evden çalışıyorum.",
+        "kelimeler": [
+          "Već",
+          "dve",
+          "godine",
+          "radim",
+          "od",
+          "kuće."
+        ],
+        "alternatifler": [
+          "Radim od kuće već dve godine."
+        ],
+        "kural": "dve + dişil çoğul godine; od kuće."
+      }
+    ]
+  }
+}

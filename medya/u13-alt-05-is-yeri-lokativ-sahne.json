@@ -1,0 +1,407 @@
+{
+  "surum": 3,
+  "id": "u13-alt-05-is-yeri-lokativ",
+  "unite": "unite-13",
+  "sahneler": [
+    {
+      "id": "isyeri_donusum",
+      "baslik": "1. na vs u & Ses Düşmesi",
+      "altyaziBaslik": "Etkinlik (na poslu/sastanku/pauzi) vs Kapalı Alan (u kancelariji/firmi)",
+      "ornekSr": "Šef je na sastanku, a koleginica u kancelariji.",
+      "startMs": 220,
+      "endMs": 29334,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Etkinlik (na poslu/sastanku/pauzi) vs Kapalı Alan (u kancelariji/firmi)",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Etkinlik / Görev → na + Lokativ",
+            "aciklama": "sastanak → na sastanku (a düştü!); posao → na poslu; pauza → na pauzi.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "na poslu",
+                "alt": "işte (etkinlik)",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "na sastanku",
+                "alt": "toplantıda (a düştü!)",
+                "rol": "warn"
+              },
+              {
+                "id": "p3",
+                "metin": "na pauzi",
+                "alt": "molada (dişil -i)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 13721,
+            "etiket": "Kapalı Mekân & Ev → u + Lokativ / kod kuće",
+            "aciklama": "Kapalı alanlar u + dişil Lokativ -i alır; evde daima kod kuće.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "u kancelariji",
+                "alt": "ofiste (-i)",
+                "rol": "ok"
+              },
+              {
+                "id": "p2",
+                "metin": "u firmi / kompaniji",
+                "alt": "şirkette (-i)",
+                "rol": "acc"
+              },
+              {
+                "id": "p3",
+                "metin": "kod kuće",
+                "alt": "evde (sabit kalıp)",
+                "rol": "notr"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isyeri_tahmin",
+      "baslik": "2. İş Yeri Edat Tuzağı",
+      "altyaziBaslik": "İşe Gidiyorum = Idem na posao (u poslu Değil — Aktif Tahmin)",
+      "ornekSr": "Idem na posao i imam sastanak u tri.",
+      "startMs": 29334,
+      "endMs": 68560,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ u poslu ve na tri (Saat) Yanlıştır",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Idem ",
+                "rol": "bad"
+              },
+              {
+                "metin": "u poslu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " · sastanak ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na tri",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 29584
+          },
+          {
+            "baslik": "✓ Yön na posao + Saatte u tri",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Idem ",
+                "rol": "ok"
+              },
+              {
+                "metin": "na posao",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " · sastanak ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u tri",
+                "rol": "warn",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 35411
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İşe gidiyorum ve saat 3'te toplantım var'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Idem u poslu i imam sastanak na tri."
+            },
+            {
+              "id": "dogru",
+              "metin": "Idem na posao i imam sastanak u tri."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! İş yönü na posao (konumu na poslu); saatlerde edat daima u (u tri).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! İş na, saat ise u edatı ister → Idem na posao i imam sastanak u tri.",
+          "kilitDurum": "Cevap: Idem na posao i imam sastanak u tri.",
+          "kilitMesaj": "Doğru cevap: Idem na posao i imam sastanak u tri.",
+          "soruBasMs": 41241,
+          "geriSayimBasMs": 56294,
+          "geriSayimBitMs": 57844,
+          "cevapBasMs": 57844
+        }
+      }
+    },
+    {
+      "id": "isyeri_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Sad sam na pauzi, uskoro se vraćam · rad od kuće",
+      "ornekSr": "Sad sam na pauzi, uskoro se vraćam.",
+      "startMs": 68560,
+      "endMs": 89783,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Mola & Evden Çalışma",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Sad sam na pauzi, uskoro se vraćam. · rad od kuće",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 68760
+          },
+          {
+            "baslik": "İş Yeri 6 Altın Kalıp",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "na poslu · na sastanku · na pauzi · u kancelariji · u firmi · kod kuće",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 73920
+          }
+        ],
+        "ozetBaslik": "İŞ YERİ LOKATİV ÖZETİ",
+        "ozetGosterMs": 82338,
+        "ozetParcalar": [
+          {
+            "metin": "na poslu / sastanku / pauzi",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u kancelariji / firmi",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "kod kuće · u tri",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "isyeri_donusum",
+      "lang": "tr",
+      "text": "Türkçede işte, toplantıda, molada ve ofiste derken hepsine aynı de ekini koyarız. Sırpçada ise mekân fiziksel olarak kapalı bir oda ise u, bir görev veya etkinlik ise na edatı kullanılır.",
+      "startMs": 220,
+      "endMs": 13481
+    },
+    {
+      "index": 2,
+      "sahneId": "isyeri_donusum",
+      "lang": "tr",
+      "text": "Bu yüzden ofiste u kancelariji ve şirkette u firmi derken, işte na poslu, molada na pauzi ve toplantıda na sastanku denir. Dikkat et, sastanak son ek alırken ortadaki a sesi düşer.",
+      "startMs": 13721,
+      "endMs": 28974
+    },
+    {
+      "index": 3,
+      "sahneId": "isyeri_tahmin",
+      "lang": "tr",
+      "text": "İş ve saat edatlarını karıştırmak da sık görülür. Saat üçte toplantım var derken saat başına u tri konur; işe gidiyorum derken ise u değil mutlaka na kullanılır.",
+      "startMs": 29334,
+      "endMs": 41021
+    },
+    {
+      "index": 4,
+      "sahneId": "isyeri_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Saat üçte toplantım var ve işe gidiyorum cümlesi hangisidir? Birinci seçenek: Idem u poslu i imam sastanak na tri. İkinci seçenek: Idem na posao i imam sastanak u tri. Hangisi doğru, düşün!",
+      "startMs": 41241,
+      "endMs": 56294
+    },
+    {
+      "index": 5,
+      "sahneId": "isyeri_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Idem na posao i imam sastanak u tri. Çünkü yönelmede işe gidiyorum na posao, saatlerin başında ise her zaman u edatı kullanılır.",
+      "startMs": 57844,
+      "endMs": 68200
+    },
+    {
+      "index": 6,
+      "sahneId": "isyeri_ozet",
+      "lang": "tr",
+      "text": "Molada arkadaşına mesaj atarken kısa kelimelerin yerini unutma: şu anda moladayım, birazdan dönüyorum Sad sam na pauzi, uskoro se vraćam. biçiminde kurulur.",
+      "startMs": 68560,
+      "endMs": 78306
+    },
+    {
+      "index": 7,
+      "sahneId": "isyeri_ozet",
+      "lang": "tr",
+      "text": "Özetle ofiste u kancelariji, şirkette u firmi, işte na poslu, toplantıda na sastanku, molada na pauzi ve evde ise kod kuće diyoruz.",
+      "startMs": 78546,
+      "endMs": 89383
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "İş Yeri Yer / Yön Laboratuvarı",
+    "aciklama": "İş yerini ve bağlamı seç; u / na edatını ve -i / -u Lokativ sonunu gör.",
+    "gruplar": [
+      {
+        "etiket": "Mekân / Etkinlik",
+        "secenekler": [
+          {
+            "id": "posao",
+            "etiket": "posao (iş)"
+          },
+          {
+            "id": "sastanak",
+            "etiket": "sastanak (toplantı)"
+          },
+          {
+            "id": "pauza",
+            "etiket": "pauza (mola)"
+          },
+          {
+            "id": "ofis",
+            "etiket": "kancelarija / firma"
+          }
+        ]
+      },
+      {
+        "etiket": "Bağlam",
+        "secenekler": [
+          {
+            "id": "konum",
+            "etiket": "Sabit Konum (Nerede?)"
+          },
+          {
+            "id": "yon",
+            "etiket": "Yön / Saat (Nereye?)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "posao|konum": {
+        "sr": "Na poslu sam do pet sati.",
+        "cins": "eril",
+        "vurgu": "Na poslu",
+        "tr": "Saat beşe kadar işteyim.",
+        "kural": "İş etkinliği na + Lokativ (-u): na poslu."
+      },
+      "posao|yon": {
+        "sr": "Moram da idem na posao u osam.",
+        "cins": "eril",
+        "vurgu": "na posao",
+        "tr": "Saat sekizde işe gitmek zorundayım.",
+        "kural": "İşe yön: na + Akuzativ posao; saatte u osam."
+      },
+      "sastanak|konum": {
+        "sr": "Šef je trenutno na sastanku.",
+        "cins": "eril",
+        "vurgu": "na sastanku",
+        "tr": "Patron şu anda toplantıda.",
+        "kural": "sastanak → sastanku (geçici -a- düşer!)."
+      },
+      "sastanak|yon": {
+        "sr": "Idemo na sastanak u tri.",
+        "cins": "eril",
+        "vurgu": "u tri",
+        "tr": "Saat üçte toplantıya gidiyoruz.",
+        "kural": "Yön na sastanak; saat daima u + saat."
+      },
+      "pauza|konum": {
+        "sr": "Sad sam na pauzi, uskoro se vraćam.",
+        "cins": "disil",
+        "vurgu": "na pauzi",
+        "tr": "Şu an moladayım, birazdan dönüyorum.",
+        "kural": "Mola etkinliği na + dişil Lokativ (-i): na pauzi."
+      },
+      "pauza|yon": {
+        "sr": "Idemo na pauzu za kafu?",
+        "cins": "disil",
+        "vurgu": "na pauzu",
+        "tr": "Kahve molasına çıkalım mı?",
+        "kural": "Dişil yön na + Akuzativ (-u): na pauzu."
+      },
+      "ofis|konum": {
+        "sr": "Koleginica radi u kancelariji, a ja kod kuće.",
+        "cins": "disil",
+        "vurgu": "u kancelariji",
+        "tr": "İş arkadaşım ofiste çalışıyor, ben ise evde.",
+        "kural": "Kapalı mekân u + dişil -i; evde → kod kuće."
+      },
+      "ofis|yon": {
+        "sr": "Dolazim u kancelariju u devet.",
+        "cins": "disil",
+        "vurgu": "u kancelariju",
+        "tr": "Saat dokuzda ofise geliyorum.",
+        "kural": "Kapalı mekâna yön: u + dişil Akuzativ (-u)."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Şu anda moladayım, birazdan dönüyorum.",
+        "kelimeler": [
+          "Sad",
+          "sam",
+          "na",
+          "pauzi,",
+          "uskoro",
+          "se",
+          "vraćam."
+        ],
+        "alternatifler": [
+          "Trenutno sam na pauzi, vraćam se uskoro."
+        ],
+        "kural": "klitik sam ve se kendi öbeklerinde 2. sıradadır; na pauzi."
+      },
+      {
+        "tr": "Toplantıya gitmek zorundayız.",
+        "kelimeler": [
+          "Moramo",
+          "da",
+          "idemo",
+          "na",
+          "sastanak."
+        ],
+        "alternatifler": [
+          "Mi moramo da idemo na sastanak."
+        ],
+        "kural": "1. çoğul moramo + da idemo + na sastanak."
+      }
+    ]
+  }
+}
