@@ -3,9 +3,9 @@
   "unite": "unite-11",
   "baslik": "Hava Durumuna Göre Giyim (Nosim jaknu / kaput / kišobran · Ponesi!)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 85035,
-  "durationInFrames": 2552,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr+cift_dil",
+  "totalMs": 117530,
+  "durationInFrames": 3526,
   "sahneler": [
     {
       "id": "nositi_sandvic",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "nositi = Hem Giymek Hem Taşımak · Dişil -u vs Eril Ø",
       "ornekSr": "Nosim toplu jaknu i kišobran.",
       "startMs": 220,
-      "endMs": 27510,
+      "endMs": 37970,
       "startFrame": 7,
-      "endFrame": 825,
+      "endFrame": 1139,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede mont giyiyorum ama şemsiye taşıyorum ya da şapka takıyorum deriz. Sırpçada kıyafet giymek de şemsiye taşımak da tek fiille anlatılır: nositi. Çekimi nosim, nosiš, nosi, nosimo, nosite, nose şeklindedir.",
           "startMs": 220,
-          "endMs": 15399,
+          "endMs": 21230,
           "startFrame": 7,
-          "endFrame": 462
+          "endFrame": 637
         },
         {
           "index": 2,
           "sahneId": "nositi_sandvic",
           "lang": "tr",
           "text": "Bu fiil doğrudan nesne aldığı için dişil kıyafetler u ekine döner: Nosim jaknu i kapu. Cansız eril kıyafetler ve şemsiye ise hiç değişmez: Nosim kaput, džemper i kišobran.",
-          "startMs": 15639,
-          "endMs": 27150,
-          "startFrame": 469,
-          "endFrame": 814
+          "startMs": 21470,
+          "endMs": 37610,
+          "startFrame": 644,
+          "endFrame": 1128
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Nesne & Sıfat Tuzağı",
       "altyaziBaslik": "Nosim jaknu (Dişil Nesne -u) · čizme su mokre (Aktif Tahmin)",
       "ornekSr": "Kada pada kiša, nosim jaknu.",
-      "startMs": 27510,
-      "endMs": 63496,
-      "startFrame": 825,
-      "endFrame": 1905,
+      "startMs": 37970,
+      "endMs": 85850,
+      "startFrame": 1139,
+      "endFrame": 2576,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "giyim_tahmin",
           "lang": "tr",
           "text": "Soğuk havalarda gerekçe cümlesi kurarken bağlaç olarak neden bildiren jer veya zato što kullanırız ve giydiğimiz dişil kıyafetin sonunu mutlaka değiştiririz.",
-          "startMs": 27510,
-          "endMs": 36943,
-          "startFrame": 825,
-          "endFrame": 1108
+          "startMs": 37970,
+          "endMs": 51760,
+          "startFrame": 1139,
+          "endFrame": 1553
         },
         {
           "index": 4,
           "sahneId": "giyim_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Hava soğuk olduğu için mont giyiyorum cümlesi hangisidir? Birinci seçenek: Nosim jakna jer je hladno. İkinci seçenek: Nosim jaknu jer je hladno. Hangisi doğru, düşün!",
-          "startMs": 37163,
-          "endMs": 50700,
-          "startFrame": 1115,
-          "endFrame": 1521
+          "startMs": 51980,
+          "endMs": 67190,
+          "startFrame": 1559,
+          "endFrame": 2016
         },
         {
           "index": 5,
           "sahneId": "giyim_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Nosim jaknu jer je hladno. Dişil isim olan jakna nesne konumunda jaknu olur; aynı şekilde bere için de Nosim kapu. denir.",
-          "startMs": 52250,
-          "endMs": 63136,
-          "startFrame": 1568,
-          "endFrame": 1894
+          "startMs": 68740,
+          "endMs": 85490,
+          "startFrame": 2062,
+          "endFrame": 2565
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Islak / Kuru & Özet",
       "altyaziBaslik": "čizme su mokre · jakna je suva · Ponesi / Ponesite kišobran!",
       "ornekSr": "Moje čizme su mokre, ali je jakna suva.",
-      "startMs": 63496,
-      "endMs": 85035,
-      "startFrame": 1905,
-      "endFrame": 2552,
+      "startMs": 85850,
+      "endMs": 117530,
+      "startFrame": 2576,
+      "endFrame": 3526,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "giyim_ozet",
           "lang": "tr",
           "text": "Kıyafetin ıslak ya da kuru olduğunu anlatırken cinsiyete ve çoğula uyarız: çizmeler dişil çoğul olduğu için Moje čizme su mokre, ama montum kuru derken Moja jakna je suva. deriz.",
-          "startMs": 63496,
-          "endMs": 74360,
-          "startFrame": 1905,
-          "endFrame": 2231
+          "startMs": 85850,
+          "endMs": 102280,
+          "startFrame": 2576,
+          "endFrame": 3068
         },
         {
           "index": 7,
           "sahneId": "giyim_ozet",
           "lang": "tr",
           "text": "Özetle giymek ve taşımak nosim, dişil nesneler jaknu, kapu, majicu, eril cansızlar kaput, džemper, kišobran olarak kalır.",
-          "startMs": 74600,
-          "endMs": 84635,
-          "startFrame": 2238,
-          "endFrame": 2539
+          "startMs": 102520,
+          "endMs": 117130,
+          "startFrame": 3076,
+          "endFrame": 3514
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede mont giyiyorum ama şemsiye taşıyorum ya da şapka takıyorum deriz. Sırpçada kıyafet giymek de şemsiye taşımak da tek fiille anlatılır: nositi. Çekimi nosim, nosiš, nosi, nosimo, nosite, nose şeklindedir.",
       "startMs": 220,
-      "endMs": 15399,
+      "endMs": 21230,
       "startFrame": 7,
-      "endFrame": 462
+      "endFrame": 637
     },
     {
       "index": 2,
       "sahneId": "nositi_sandvic",
       "lang": "tr",
       "text": "Bu fiil doğrudan nesne aldığı için dişil kıyafetler u ekine döner: Nosim jaknu i kapu. Cansız eril kıyafetler ve şemsiye ise hiç değişmez: Nosim kaput, džemper i kišobran.",
-      "startMs": 15639,
-      "endMs": 27150,
-      "startFrame": 469,
-      "endFrame": 814
+      "startMs": 21470,
+      "endMs": 37610,
+      "startFrame": 644,
+      "endFrame": 1128
     },
     {
       "index": 3,
       "sahneId": "giyim_tahmin",
       "lang": "tr",
       "text": "Soğuk havalarda gerekçe cümlesi kurarken bağlaç olarak neden bildiren jer veya zato što kullanırız ve giydiğimiz dişil kıyafetin sonunu mutlaka değiştiririz.",
-      "startMs": 27510,
-      "endMs": 36943,
-      "startFrame": 825,
-      "endFrame": 1108
+      "startMs": 37970,
+      "endMs": 51760,
+      "startFrame": 1139,
+      "endFrame": 1553
     },
     {
       "index": 4,
       "sahneId": "giyim_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Hava soğuk olduğu için mont giyiyorum cümlesi hangisidir? Birinci seçenek: Nosim jakna jer je hladno. İkinci seçenek: Nosim jaknu jer je hladno. Hangisi doğru, düşün!",
-      "startMs": 37163,
-      "endMs": 50700,
-      "startFrame": 1115,
-      "endFrame": 1521
+      "startMs": 51980,
+      "endMs": 67190,
+      "startFrame": 1559,
+      "endFrame": 2016
     },
     {
       "index": 5,
       "sahneId": "giyim_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Nosim jaknu jer je hladno. Dişil isim olan jakna nesne konumunda jaknu olur; aynı şekilde bere için de Nosim kapu. denir.",
-      "startMs": 52250,
-      "endMs": 63136,
-      "startFrame": 1568,
-      "endFrame": 1894
+      "startMs": 68740,
+      "endMs": 85490,
+      "startFrame": 2062,
+      "endFrame": 2565
     },
     {
       "index": 6,
       "sahneId": "giyim_ozet",
       "lang": "tr",
       "text": "Kıyafetin ıslak ya da kuru olduğunu anlatırken cinsiyete ve çoğula uyarız: çizmeler dişil çoğul olduğu için Moje čizme su mokre, ama montum kuru derken Moja jakna je suva. deriz.",
-      "startMs": 63496,
-      "endMs": 74360,
-      "startFrame": 1905,
-      "endFrame": 2231
+      "startMs": 85850,
+      "endMs": 102280,
+      "startFrame": 2576,
+      "endFrame": 3068
     },
     {
       "index": 7,
       "sahneId": "giyim_ozet",
       "lang": "tr",
       "text": "Özetle giymek ve taşımak nosim, dişil nesneler jaknu, kapu, majicu, eril cansızlar kaput, džemper, kišobran olarak kalır.",
-      "startMs": 74600,
-      "endMs": 84635,
-      "startFrame": 2238,
-      "endFrame": 2539
+      "startMs": 102520,
+      "endMs": 117130,
+      "startFrame": 3076,
+      "endFrame": 3514
     }
   ]
 }

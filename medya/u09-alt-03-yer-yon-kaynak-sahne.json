@@ -9,7 +9,7 @@
       "altyaziBaslik": "u Beogradu (de) · u Beograd (e) · iz Beograda (den)",
       "ornekSr": "Živim u Beogradu. · Idem u Beograd. · Dolazim iz Beograda.",
       "startMs": 220,
-      "endMs": 31118,
+      "endMs": 39550,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "u Beogradu (de) · u Beograd (e) · iz Beograda (den)",
@@ -40,7 +40,7 @@
             ]
           },
           {
-            "ms": 16085,
+            "ms": 17110,
             "etiket": "Kuda? → u/na + Akuzativ (Ø / -u)",
             "aciklama": "Yönelmede eril değişmez (u Beograd, na aerodrom), dişil -u olur (u apoteku).",
             "parcalar": [
@@ -65,7 +65,7 @@
             ]
           },
           {
-            "ms": 23714,
+            "ms": 28591,
             "etiket": "Odakle? → iz/sa + Genitiv & do + Genitiv",
             "aciklama": "Çıkış ve hedef sınırı: iz Beograda, sa perona, do stanice.",
             "parcalar": [
@@ -97,8 +97,8 @@
       "baslik": "2. Yön vs Konum Tuzağı",
       "altyaziBaslik": "Idem fiilinde u Beograd (Akuzativ), u Beogradu değil (Aktif Tahmin)",
       "ornekSr": "Sutra idem u Beograd.",
-      "startMs": 31118,
-      "endMs": 66904,
+      "startMs": 39550,
+      "endMs": 80090,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -120,7 +120,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 31368
+            "gosterMs": 39800
           },
           {
             "baslik": "✓ Hareket Yönü: u + Akuzativ",
@@ -140,7 +140,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 37746
+            "gosterMs": 46564
           }
         ],
         "soru": {
@@ -163,10 +163,10 @@
           "yanlisMesaj": "✗ Tuzak! Giderken u Beogradu denmez → Idemo u Beograd sutra.",
           "kilitDurum": "Cevap: Idemo u Beograd sutra.",
           "kilitMesaj": "Doğru cevap: Idemo u Beograd sutra.",
-          "soruBasMs": 44086,
-          "geriSayimBasMs": 56257,
-          "geriSayimBitMs": 57807,
-          "cevapBasMs": 57807
+          "soruBasMs": 53260,
+          "geriSayimBasMs": 66720,
+          "geriSayimBitMs": 68270,
+          "cevapBasMs": 68270
         }
       }
     },
@@ -175,8 +175,8 @@
       "baslik": "3. u vs na & Özet",
       "altyaziBaslik": "u (şehir/bina) vs na (aerodrom/posao/trg/stanica) · do stanice",
       "ornekSr": "Idemo na trg, a zatim do stanice.",
-      "startMs": 66904,
-      "endMs": 92236,
+      "startMs": 80090,
+      "endMs": 115140,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -197,7 +197,7 @@
                 "rol": "warn"
               }
             ],
-            "gosterMs": 67104
+            "gosterMs": 80290
           },
           {
             "baslik": "Kadar (do + Genitiv)",
@@ -208,11 +208,11 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 74207
+            "gosterMs": 90045
           }
         ],
         "ozetBaslik": "GDE · KUDA · ODAKLE ÖZETİ",
-        "ozetGosterMs": 84417,
+        "ozetGosterMs": 104138,
         "ozetParcalar": [
           {
             "metin": "Gde: u Beogradu",
@@ -245,55 +245,55 @@
       "lang": "tr",
       "text": "Türkçede aynı yer adına de, e veya den ekini ekleriz. Sırpçada ise bu üç soru üç farklı hâle bağlanır. Nerede sorusu Gde si? sabit yer ister: Belgrad'dayım U Beogradu sam, havalimanındayım Na aerodromu sam.",
       "startMs": 220,
-      "endMs": 15845
+      "endMs": 16870
     },
     {
       "index": 2,
       "sahneId": "uc_hal_donusum",
       "lang": "tr",
       "text": "Nereye sorusu Kuda ideš? yön ister: Belgrad'a gidiyorum Idem u Beograd, eczaneye u apoteku. Nereden sorusu Odakle dolaziš? ise çıkış ister: Belgrad'dan iz Beograda, üçüncü perondan sa perona.",
-      "startMs": 16085,
-      "endMs": 30758
+      "startMs": 17110,
+      "endMs": 39190
     },
     {
       "index": 3,
       "sahneId": "yon_lokativ_tahmin",
       "lang": "tr",
       "text": "En çok yapılan hata şudur: Şehir adlarında u Beogradu kalıbını ezberleyip, giderken de sonuna u eklemektir. Ayrıca şehirlerde her zaman u kullanılır, asla na konmaz.",
-      "startMs": 31118,
-      "endMs": 43866
+      "startMs": 39550,
+      "endMs": 53040
     },
     {
       "index": 4,
       "sahneId": "yon_lokativ_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Yarın Belgrad'a gidiyorum cümlesi hangisidir? Birinci seçenek: Idemo u Beogradu sutra. İkinci seçenek: Idemo u Beograd sutra. Hangisi doğru, düşün!",
-      "startMs": 44086,
-      "endMs": 56257
+      "startMs": 53260,
+      "endMs": 66720
     },
     {
       "index": 5,
       "sahneId": "yon_lokativ_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Idemo u Beograd sutra. Çünkü gitmek hareket ve yön bildirir; eril şehir adı yönelmede ek almadan yalın hâliyle kalır.",
-      "startMs": 57807,
-      "endMs": 66544
+      "startMs": 68270,
+      "endMs": 79730
     },
     {
       "index": 6,
       "sahneId": "u_na_ozet",
       "lang": "tr",
       "text": "Edat seçimini hatırlayalım. Şehirler ve kapalı binalar u ister; iş, fakülte, havalimanı, meydan ve durak ise açık ya da etkinlik alanı olduğu için na ister: na posao, na trg, na stanicu.",
-      "startMs": 66904,
-      "endMs": 80183
+      "startMs": 80090,
+      "endMs": 98190
     },
     {
       "index": 7,
       "sahneId": "u_na_ozet",
       "lang": "tr",
       "text": "Kadar anlamında da do edatı daima tamlama hâli alır: durağa kadar do stanice. Özetle sabit yer u Beogradu, yön u Beograd, çıkış ise iz Beograda biçimindedir.",
-      "startMs": 80423,
-      "endMs": 91836
+      "startMs": 98430,
+      "endMs": 114740
     }
   ],
   "oyuncak": {

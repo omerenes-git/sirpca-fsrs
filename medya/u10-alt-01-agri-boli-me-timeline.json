@@ -3,9 +3,9 @@
   "unite": "unite-10",
   "baslik": "Ağrı İfadesi ve Kısa Zamir (Boli me / Bole me + Nominativ)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 86037,
-  "durationInFrames": 2582,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr+cift_dil",
+  "totalMs": 101150,
+  "durationInFrames": 3035,
   "sahneler": [
     {
       "id": "boli_kopru",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "Boli me glava = 'Baş beni ağrıtıyor' · Tekil boli vs Çoğul bole",
       "ornekSr": "Boli me glava. · Bole me zubi.",
       "startMs": 220,
-      "endMs": 30007,
+      "endMs": 33040,
       "startFrame": 7,
-      "endFrame": 900,
+      "endFrame": 991,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede başım ağrıyor derken iyelik eki kullanırız. Sırpçada ise ağrıyan organ özne durumundadır ve kelimesi kelimesine baş beni ağrıtıyor denir. Buradaki me kısa zamiri bana değil, beni anlamına gelir.",
           "startMs": 220,
-          "endMs": 15081,
+          "endMs": 15390,
           "startFrame": 7,
-          "endFrame": 452
+          "endFrame": 462
         },
         {
           "index": 2,
           "sahneId": "boli_kopru",
           "lang": "tr",
           "text": "Fiil kişiye göre değil organın tekil veya çoğul oluşuna göre değişir. Baş, boğaz, karın ve tek dişte Boli me glava. ve Boli me grlo. deriz; dişler ve sırt gibi çoğul organlarda ise Bole me zubi. olur.",
-          "startMs": 15321,
-          "endMs": 29647,
-          "startFrame": 460,
-          "endFrame": 889
+          "startMs": 15630,
+          "endMs": 32680,
+          "startFrame": 469,
+          "endFrame": 980
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Çoğul Organ Tuzağı",
       "altyaziBaslik": "leđa, oči, uši, zubi → bole · me Başta Duramaz (Aktif Tahmin)",
       "ornekSr": "Bole me leđa.",
-      "startMs": 30007,
-      "endMs": 63622,
-      "startFrame": 900,
-      "endFrame": 1909,
+      "startMs": 33040,
+      "endMs": 73220,
+      "startFrame": 991,
+      "endFrame": 2197,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "leda_tahmin",
           "lang": "tr",
           "text": "Türkçede sırt tekil bir kelimedir ama Sırpçada leđa sözcüğü her zaman çoğuldur. Aynı şekilde göz ve kulak düzensiz çoğuldur: oči ve uši.",
-          "startMs": 30007,
-          "endMs": 40112,
-          "startFrame": 900,
-          "endFrame": 1203
+          "startMs": 33040,
+          "endMs": 46570,
+          "startFrame": 991,
+          "endFrame": 1397
         },
         {
           "index": 4,
           "sahneId": "leda_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Sırtım ve gözlerim ağrıyor cümlesi hangisidir? Birinci seçenek: Boli me leđa i oči. İkinci seçenek: Bole me leđa i oči. Hangisi doğru, düşün!",
-          "startMs": 40332,
-          "endMs": 53009,
-          "startFrame": 1210,
-          "endFrame": 1590
+          "startMs": 46790,
+          "endMs": 60360,
+          "startFrame": 1404,
+          "endFrame": 1811
         },
         {
           "index": 5,
           "sahneId": "leda_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Bole me leđa i oči. Hem leđa hem oči çoğul olduğu için fiil mutlaka bole olmalıdır.",
-          "startMs": 54559,
-          "endMs": 63262,
-          "startFrame": 1637,
-          "endFrame": 1898
+          "startMs": 61910,
+          "endMs": 72860,
+          "startFrame": 1857,
+          "endFrame": 2186
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Özet",
       "altyaziBaslik": "Tekil Organlar vs Çoğul Organlar · Wackernagel me",
       "ornekSr": "Boli me stomak, a bole me uši.",
-      "startMs": 63622,
-      "endMs": 86037,
-      "startFrame": 1909,
-      "endFrame": 2582,
+      "startMs": 73220,
+      "endMs": 101150,
+      "startFrame": 2197,
+      "endFrame": 3035,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "agri_ozet",
           "lang": "tr",
           "text": "Kısa zamir me asla cümlenin ilk kelimesi olmaz. Vurgulamak istersen uzun zamirle Mene boli glava. diyebilirsin ama günlük konuşmada en doğal biçim Boli me glava. kalıbıdır.",
-          "startMs": 63622,
-          "endMs": 75950,
-          "startFrame": 1909,
-          "endFrame": 2278
+          "startMs": 73220,
+          "endMs": 87790,
+          "startFrame": 2197,
+          "endFrame": 2634
         },
         {
           "index": 7,
           "sahneId": "agri_ozet",
           "lang": "tr",
           "text": "Özetle tekil organlarda boli me glava, grlo, stomak, zub, çoğullarda ise bole me leđa, zubi, oči, uši kullanırız.",
-          "startMs": 76190,
-          "endMs": 85637,
-          "startFrame": 2286,
-          "endFrame": 2569
+          "startMs": 88030,
+          "endMs": 100750,
+          "startFrame": 2641,
+          "endFrame": 3022
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede başım ağrıyor derken iyelik eki kullanırız. Sırpçada ise ağrıyan organ özne durumundadır ve kelimesi kelimesine baş beni ağrıtıyor denir. Buradaki me kısa zamiri bana değil, beni anlamına gelir.",
       "startMs": 220,
-      "endMs": 15081,
+      "endMs": 15390,
       "startFrame": 7,
-      "endFrame": 452
+      "endFrame": 462
     },
     {
       "index": 2,
       "sahneId": "boli_kopru",
       "lang": "tr",
       "text": "Fiil kişiye göre değil organın tekil veya çoğul oluşuna göre değişir. Baş, boğaz, karın ve tek dişte Boli me glava. ve Boli me grlo. deriz; dişler ve sırt gibi çoğul organlarda ise Bole me zubi. olur.",
-      "startMs": 15321,
-      "endMs": 29647,
-      "startFrame": 460,
-      "endFrame": 889
+      "startMs": 15630,
+      "endMs": 32680,
+      "startFrame": 469,
+      "endFrame": 980
     },
     {
       "index": 3,
       "sahneId": "leda_tahmin",
       "lang": "tr",
       "text": "Türkçede sırt tekil bir kelimedir ama Sırpçada leđa sözcüğü her zaman çoğuldur. Aynı şekilde göz ve kulak düzensiz çoğuldur: oči ve uši.",
-      "startMs": 30007,
-      "endMs": 40112,
-      "startFrame": 900,
-      "endFrame": 1203
+      "startMs": 33040,
+      "endMs": 46570,
+      "startFrame": 991,
+      "endFrame": 1397
     },
     {
       "index": 4,
       "sahneId": "leda_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Sırtım ve gözlerim ağrıyor cümlesi hangisidir? Birinci seçenek: Boli me leđa i oči. İkinci seçenek: Bole me leđa i oči. Hangisi doğru, düşün!",
-      "startMs": 40332,
-      "endMs": 53009,
-      "startFrame": 1210,
-      "endFrame": 1590
+      "startMs": 46790,
+      "endMs": 60360,
+      "startFrame": 1404,
+      "endFrame": 1811
     },
     {
       "index": 5,
       "sahneId": "leda_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Bole me leđa i oči. Hem leđa hem oči çoğul olduğu için fiil mutlaka bole olmalıdır.",
-      "startMs": 54559,
-      "endMs": 63262,
-      "startFrame": 1637,
-      "endFrame": 1898
+      "startMs": 61910,
+      "endMs": 72860,
+      "startFrame": 1857,
+      "endFrame": 2186
     },
     {
       "index": 6,
       "sahneId": "agri_ozet",
       "lang": "tr",
       "text": "Kısa zamir me asla cümlenin ilk kelimesi olmaz. Vurgulamak istersen uzun zamirle Mene boli glava. diyebilirsin ama günlük konuşmada en doğal biçim Boli me glava. kalıbıdır.",
-      "startMs": 63622,
-      "endMs": 75950,
-      "startFrame": 1909,
-      "endFrame": 2278
+      "startMs": 73220,
+      "endMs": 87790,
+      "startFrame": 2197,
+      "endFrame": 2634
     },
     {
       "index": 7,
       "sahneId": "agri_ozet",
       "lang": "tr",
       "text": "Özetle tekil organlarda boli me glava, grlo, stomak, zub, çoğullarda ise bole me leđa, zubi, oči, uši kullanırız.",
-      "startMs": 76190,
-      "endMs": 85637,
-      "startFrame": 2286,
-      "endFrame": 2569
+      "startMs": 88030,
+      "endMs": 100750,
+      "startFrame": 2641,
+      "endFrame": 3022
     }
   ]
 }

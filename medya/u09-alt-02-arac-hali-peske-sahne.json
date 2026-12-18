@@ -9,7 +9,7 @@
       "altyaziBaslik": "autobus → autobusom · taksi → taksijem · kola → kolima",
       "ornekSr": "Idem autobusom, taksijem ili kolima.",
       "startMs": 220,
-      "endMs": 28718,
+      "endMs": 33440,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "autobus → autobusom · taksi → taksijem · kola → kolima",
@@ -40,7 +40,7 @@
             ]
           },
           {
-            "ms": 12421,
+            "ms": 16550,
             "etiket": "Özel Araç Biçimleri & Yürüyerek",
             "aciklama": "taksi → taksijem (-jem); kola → kolima (çoğul); yürüyerek → peške (ek almaz).",
             "parcalar": [
@@ -72,8 +72,8 @@
       "baslik": "2. peške & sa Tuzağı",
       "altyaziBaslik": "Yürüyerek peške Değişmez · Araçta sa Konmaz (Aktif Tahmin)",
       "ornekSr": "Ne idem autobusom, idem peške.",
-      "startMs": 28718,
-      "endMs": 63336,
+      "startMs": 33440,
+      "endMs": 75010,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -100,7 +100,7 @@
                 "altCizgi": true
               }
             ],
-            "gosterMs": 28968
+            "gosterMs": 33690
           },
           {
             "baslik": "✓ Edatsız Instrumental & peške",
@@ -125,7 +125,7 @@
                 "altCizgi": true
               }
             ],
-            "gosterMs": 32716
+            "gosterMs": 38645
           }
         ],
         "soru": {
@@ -148,10 +148,10 @@
           "yanlisMesaj": "✗ Tuzak! Araç hâline sa eklenmez ve peškom denmez → Ne idem autobusom, idem peške.",
           "kilitDurum": "Cevap: Ne idem autobusom, idem peške.",
           "kilitMesaj": "Doğru cevap: Ne idem autobusom, idem peške.",
-          "soruBasMs": 36627,
-          "geriSayimBasMs": 51404,
-          "geriSayimBitMs": 52954,
-          "cevapBasMs": 52954
+          "soruBasMs": 43670,
+          "geriSayimBasMs": 61140,
+          "geriSayimBitMs": 62690,
+          "cevapBasMs": 62690
         }
       }
     },
@@ -160,8 +160,8 @@
       "baslik": "3. Tam Liste & Özet",
       "altyaziBaslik": "sa Olmadan Instrumental · Okula/İşe Ulaşım Özeti",
       "ornekSr": "Idu u centar metroom.",
-      "startMs": 63336,
-      "endMs": 84520,
+      "startMs": 75010,
+      "endMs": 101600,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -182,7 +182,7 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 63536
+            "gosterMs": 75210
           },
           {
             "baslik": "Yürüyerek",
@@ -193,11 +193,11 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 70748
+            "gosterMs": 82902
           }
         ],
         "ozetBaslik": "ARAÇ HÂLİ ÖZETİ",
-        "ozetGosterMs": 79526,
+        "ozetGosterMs": 93659,
         "ozetParcalar": [
           {
             "metin": "autobusom · vozom",
@@ -230,55 +230,55 @@
       "lang": "tr",
       "text": "Türkçede bir taşıta binip giderken otobüsle veya trenle deriz. Sırpçada bu anlam aracın sonuna getirilen om ya da em ekiyle verilir: autobusom, vozom, avionom, biciklom, brodom.",
       "startMs": 220,
-      "endMs": 12181
+      "endMs": 16310
     },
     {
       "index": 2,
       "sahneId": "arac_donusum",
       "lang": "tr",
       "text": "İki özel biçime dikkat et. Sonu i ile biten taksi sözcüğü taksijem olur. Arabayla derken kullandığımız kola ise zaten çoğul biçimdir ve kolima alır; metro ise iki o ile metroom yazılır.",
-      "startMs": 12421,
-      "endMs": 28358
+      "startMs": 16550,
+      "endMs": 33080
     },
     {
       "index": 3,
       "sahneId": "peske_tahmin",
       "lang": "tr",
       "text": "Türkçedeki yürüyerek ifadesi Sırpçada değişmeyen bir zarftır ve peške ya da pešice denir; buna om eki eklenmez.",
-      "startMs": 28718,
-      "endMs": 36407
+      "startMs": 33440,
+      "endMs": 43450
     },
     {
       "index": 4,
       "sahneId": "peske_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Otobüsle gitmiyorum, yürüyerek gidiyorum cümlesi hangisidir? Birinci seçenek: Ne idem sa autobusom, idem peškom. İkinci seçenek: Ne idem autobusom, idem peške. Hangisi doğru, düşün!",
-      "startMs": 36627,
-      "endMs": 51404
+      "startMs": 43670,
+      "endMs": 61140
     },
     {
       "index": 5,
       "sahneId": "peske_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Ne idem autobusom, idem peške. Çünkü ulaşım araçlarında sa kullanılmaz ve yürüyerek sözcüğünün doğru biçimi peške olur.",
-      "startMs": 52954,
-      "endMs": 62976
+      "startMs": 62690,
+      "endMs": 74650
     },
     {
       "index": 6,
       "sahneId": "arac_ozet",
       "lang": "tr",
       "text": "Kısa bir eşleştirme hatırlayalım. Türkçedeki ile anlamını veren sa edatını yalnız bir insanla veya kahveye süt katarken kullanırız; araçlarda ise her zaman edatsız taksijem ve biciklom deriz.",
-      "startMs": 63336,
-      "endMs": 76813
+      "startMs": 75010,
+      "endMs": 89360
     },
     {
       "index": 7,
       "sahneId": "arac_ozet",
       "lang": "tr",
       "text": "Özetle araç hâli autobusom, vozom, avionom, taksijem, kolima, yürüyerek ise peške ile kurulur.",
-      "startMs": 77053,
-      "endMs": 84120
+      "startMs": 89600,
+      "endMs": 101200
     }
   ],
   "oyuncak": {

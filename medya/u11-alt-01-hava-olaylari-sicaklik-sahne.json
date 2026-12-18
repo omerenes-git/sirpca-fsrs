@@ -9,7 +9,7 @@
       "altyaziBaslik": "Pada kiša / Duva vetar / Sija sunce · Vreme je (Nötr) · stepen/a/i",
       "ornekSr": "Pada kiša i sada je deset stepeni.",
       "startMs": 220,
-      "endMs": 28075,
+      "endMs": 38390,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "Pada kiša / Duva vetar / Sija sunce · Vreme je (Nötr) · stepen/a/i",
@@ -40,7 +40,7 @@
             ]
           },
           {
-            "ms": 14755,
+            "ms": 15780,
             "etiket": "Nötr Vreme & Derece Uyumu (1 / 2–4 / 5+)",
             "aciklama": "vreme nötrdür (dobro, lepo, oblačno); 1 stepen, 2–4 stepena, 5+ stepeni.",
             "parcalar": [
@@ -72,8 +72,8 @@
       "baslik": "2. Nötr Sıfat & Fiil Tuzağı",
       "altyaziBaslik": "vreme Nötr İsimdir: Vreme je dobro (dobar değil — Aktif Tahmin)",
       "ornekSr": "Vreme je dobro za šetnju.",
-      "startMs": 28075,
-      "endMs": 65019,
+      "startMs": 38390,
+      "endMs": 83302,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -95,7 +95,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 28325
+            "gosterMs": 38640
           },
           {
             "baslik": "✓ Nötr Sıfat (dobro / lepo / hladno)",
@@ -115,7 +115,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 33484
+            "gosterMs": 44797
           }
         ],
         "soru": {
@@ -138,10 +138,10 @@
           "yanlisMesaj": "✗ Tuzak! vreme eril değildir, nötrdür → Vreme je dobro za šetnju.",
           "kilitDurum": "Cevap: Vreme je dobro za šetnju.",
           "kilitMesaj": "Doğru cevap: Vreme je dobro za šetnju.",
-          "soruBasMs": 38697,
-          "geriSayimBasMs": 51007,
-          "geriSayimBitMs": 52557,
-          "cevapBasMs": 52557
+          "soruBasMs": 50932,
+          "geriSayimBasMs": 66302,
+          "geriSayimBitMs": 67852,
+          "cevapBasMs": 67852
         }
       }
     },
@@ -150,8 +150,8 @@
       "baslik": "3. Üşüme & Özet",
       "altyaziBaslik": "Hladno mi je (Üşüyorum) · Vruće mi je · Koliko ima stepeni?",
       "ornekSr": "Hladno mi je, danas su samo dva stepena.",
-      "startMs": 65019,
-      "endMs": 88270,
+      "startMs": 83302,
+      "endMs": 118272,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -172,7 +172,7 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 65219
+            "gosterMs": 83502
           },
           {
             "baslik": "Sıcaklık Sorusu",
@@ -183,11 +183,11 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 71663
+            "gosterMs": 92520
           }
         ],
         "ozetBaslik": "HAVA OLAYLARI & SICAKLIK ÖZETİ",
-        "ozetGosterMs": 81024,
+        "ozetGosterMs": 106451,
         "ozetParcalar": [
           {
             "metin": "Pada kiša / Duva vetar",
@@ -220,55 +220,55 @@
       "lang": "tr",
       "text": "Türkçede yağmur yağıyor veya rüzgâr esiyor derken doğa olayı özne konumundadır. Sırpçada da aynı mantıkla fiil doğrudan doğa olayına bağlanır: Pada kiša, Pada sneg, Duva vetar. ve Sija sunce.",
       "startMs": 220,
-      "endMs": 14515
+      "endMs": 15540
     },
     {
       "index": 2,
       "sahneId": "hava_olay_donusum",
       "lang": "tr",
       "text": "Hava güzel derken vreme nötr olduğu için sıfatlar hep o ile biter: Vreme je lepo. ve Danas je sunčano. Derecede ise sayı kuralı işler: jedan stepen, dva stepena, dvadeset stepeni.",
-      "startMs": 14755,
-      "endMs": 27715
+      "startMs": 15780,
+      "endMs": 38030
     },
     {
       "index": 3,
       "sahneId": "vreme_tahmin",
       "lang": "tr",
       "text": "Bazı öğrenciler vreme kelimesini ünsüzle bittiği gibi eril sanıp sıfatı erkek biçimde bırakır. Oysa sonu e ile biten vreme nötr cinsiyettedir.",
-      "startMs": 28075,
-      "endMs": 38477
+      "startMs": 38390,
+      "endMs": 50712
     },
     {
       "index": 4,
       "sahneId": "vreme_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Hava yürüyüş için iyi cümlesi hangisidir? Birinci seçenek: Vreme je dobar za šetnju. İkinci seçenek: Vreme je dobro za šetnju. Hangisi doğru, düşün!",
-      "startMs": 38697,
-      "endMs": 51007
+      "startMs": 50932,
+      "endMs": 66302
     },
     {
       "index": 5,
       "sahneId": "vreme_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Vreme je dobro za šetnju. Çünkü vreme nötr isimdir ve sıfatı da nötr o alır. Aynı şekilde Pada kiša. cümlesinde de yardımcı fiil konmaz.",
-      "startMs": 52557,
-      "endMs": 64659
+      "startMs": 67852,
+      "endMs": 82942
     },
     {
       "index": 6,
       "sahneId": "hava_his_ozet",
       "lang": "tr",
       "text": "Türkçede üşüyorum veya sıcakladım dediğimizde özne biziz; Sırpçada ise bana soğuk ve bana sıcak denir: Hladno mi je. ve Vruće mi je. Kısa zamir ve yardımcı fiil her zamanki gibi ortada birleşir.",
-      "startMs": 65019,
-      "endMs": 77099
+      "startMs": 83302,
+      "endMs": 100062
     },
     {
       "index": 7,
       "sahneId": "hava_his_ozet",
       "lang": "tr",
       "text": "Özetle doğa olayında Pada kiša, nötr yapıda Vreme je hladno, üşüyünce Hladno mi je, derecede ise dva stepena ve dvadeset stepeni kullanırız.",
-      "startMs": 77339,
-      "endMs": 87870
+      "startMs": 100302,
+      "endMs": 117872
     }
   ],
   "oyuncak": {

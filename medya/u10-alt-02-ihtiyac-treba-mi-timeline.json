@@ -3,9 +3,9 @@
   "unite": "unite-10",
   "baslik": "İhtiyaç İfadesi ve Dativ Zamir (Treba mi / Trebaju mi + Nominativ)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 84057,
-  "durationInFrames": 2522,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr+cift_dil",
+  "totalMs": 102630,
+  "durationInFrames": 3079,
   "sahneler": [
     {
       "id": "treba_donusum",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "mi/ti/mu/joj/nam/vam/im · Tekil treba vs Çoğul trebaju",
       "ornekSr": "Treba mi recept. · Trebaju mi lekovi.",
       "startMs": 220,
-      "endMs": 28508,
+      "endMs": 34930,
       "startFrame": 7,
-      "endFrame": 855,
+      "endFrame": 1048,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede ilaca ihtiyacım var veya bana reçete lazım deriz. Sırpçada bu yapı tam olarak bana lazım mantığıyla kurulur. İhtiyacı olan kişiyi mi, ti, mu, joj, nam, vam, im kısa Dativ zamirleri gösterir.",
           "startMs": 220,
-          "endMs": 15324,
+          "endMs": 19480,
           "startFrame": 7,
-          "endFrame": 460
+          "endFrame": 584
         },
         {
           "index": 2,
           "sahneId": "treba_donusum",
           "lang": "tr",
           "text": "Gereken şey tekilse Treba mi lek, çoğulsa Trebaju mi lekovi. kullanılır. Olumsuz yaparken ise başa ayrı olarak ne gelir: Ne treba mi recept. ve Ne trebaju nam tablete.",
-          "startMs": 15564,
-          "endMs": 28148,
-          "startFrame": 467,
-          "endFrame": 844
+          "startMs": 19720,
+          "endMs": 34570,
+          "startFrame": 592,
+          "endFrame": 1037
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Özne vs Nesne Tuzağı",
       "altyaziBaslik": "Pijem vodu (nesne) ≠ Treba mi voda (özne — Aktif Tahmin)",
       "ornekSr": "Treba mi voda sada.",
-      "startMs": 28508,
-      "endMs": 59654,
-      "startFrame": 855,
-      "endFrame": 1790,
+      "startMs": 34930,
+      "endMs": 73030,
+      "startFrame": 1048,
+      "endFrame": 2191,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "treba_nominativ_tahmin",
           "lang": "tr",
           "text": "Türkçede suyu istiyorum derken u eki getiririz ve Sırpçada Pijem vodu. deriz. Ancak Treba mi kalıbında gereken şey nesne değil, cümlenin öznesidir.",
-          "startMs": 28508,
-          "endMs": 39051,
-          "startFrame": 855,
-          "endFrame": 1172
+          "startMs": 34930,
+          "endMs": 49180,
+          "startFrame": 1048,
+          "endFrame": 1475
         },
         {
           "index": 4,
           "sahneId": "treba_nominativ_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Şimdi suya ihtiyacım var cümlesi hangisidir? Birinci seçenek: Treba mi vodu sada. İkinci seçenek: Treba mi voda sada. Hangisi doğru, düşün!",
-          "startMs": 39271,
-          "endMs": 51143,
-          "startFrame": 1178,
-          "endFrame": 1534
+          "startMs": 49400,
+          "endMs": 62770,
+          "startFrame": 1482,
+          "endFrame": 1883
         },
         {
           "index": 5,
           "sahneId": "treba_nominativ_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Treba mi voda sada. Çünkü su burada yalın özne konumundadır ve sonu a ile kalır.",
-          "startMs": 52693,
-          "endMs": 59294,
-          "startFrame": 1581,
-          "endFrame": 1779
+          "startMs": 64320,
+          "endMs": 72670,
+          "startFrame": 1930,
+          "endFrame": 2180
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Soru & Özet",
       "altyaziBaslik": "Treba li vam pomoć? · mi Başta Olmaz · Özet",
       "ornekSr": "Da li vam treba pomoć?",
-      "startMs": 59654,
-      "endMs": 84057,
-      "startFrame": 1790,
-      "endFrame": 2522,
+      "startMs": 73030,
+      "endMs": 102630,
+      "startFrame": 2191,
+      "endFrame": 3079,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "treba_soru_ozet",
           "lang": "tr",
           "text": "Yardıma ihtiyacınız var mı diye resmî sorarken ya Da li vam treba pomoć? ya da Treba li vam pomoć? deriz. Unutma, kısa mi zamiri başta kalamaz; günlük en doğal biçim Treba mi voda. şeklindedir.",
-          "startMs": 59654,
-          "endMs": 74148,
-          "startFrame": 1790,
-          "endFrame": 2224
+          "startMs": 73030,
+          "endMs": 87480,
+          "startFrame": 2191,
+          "endFrame": 2624
         },
         {
           "index": 7,
           "sahneId": "treba_soru_ozet",
           "lang": "tr",
           "text": "Özetle kişiyi mi, ti, joj, nam, vam, gereken şeyi yalın özne olarak koyarız: tekilde Treba mi termin, çoğulda Trebaju nam lekovi.",
-          "startMs": 74388,
-          "endMs": 83657,
-          "startFrame": 2232,
-          "endFrame": 2510
+          "startMs": 87720,
+          "endMs": 102230,
+          "startFrame": 2632,
+          "endFrame": 3067
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede ilaca ihtiyacım var veya bana reçete lazım deriz. Sırpçada bu yapı tam olarak bana lazım mantığıyla kurulur. İhtiyacı olan kişiyi mi, ti, mu, joj, nam, vam, im kısa Dativ zamirleri gösterir.",
       "startMs": 220,
-      "endMs": 15324,
+      "endMs": 19480,
       "startFrame": 7,
-      "endFrame": 460
+      "endFrame": 584
     },
     {
       "index": 2,
       "sahneId": "treba_donusum",
       "lang": "tr",
       "text": "Gereken şey tekilse Treba mi lek, çoğulsa Trebaju mi lekovi. kullanılır. Olumsuz yaparken ise başa ayrı olarak ne gelir: Ne treba mi recept. ve Ne trebaju nam tablete.",
-      "startMs": 15564,
-      "endMs": 28148,
-      "startFrame": 467,
-      "endFrame": 844
+      "startMs": 19720,
+      "endMs": 34570,
+      "startFrame": 592,
+      "endFrame": 1037
     },
     {
       "index": 3,
       "sahneId": "treba_nominativ_tahmin",
       "lang": "tr",
       "text": "Türkçede suyu istiyorum derken u eki getiririz ve Sırpçada Pijem vodu. deriz. Ancak Treba mi kalıbında gereken şey nesne değil, cümlenin öznesidir.",
-      "startMs": 28508,
-      "endMs": 39051,
-      "startFrame": 855,
-      "endFrame": 1172
+      "startMs": 34930,
+      "endMs": 49180,
+      "startFrame": 1048,
+      "endFrame": 1475
     },
     {
       "index": 4,
       "sahneId": "treba_nominativ_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Şimdi suya ihtiyacım var cümlesi hangisidir? Birinci seçenek: Treba mi vodu sada. İkinci seçenek: Treba mi voda sada. Hangisi doğru, düşün!",
-      "startMs": 39271,
-      "endMs": 51143,
-      "startFrame": 1178,
-      "endFrame": 1534
+      "startMs": 49400,
+      "endMs": 62770,
+      "startFrame": 1482,
+      "endFrame": 1883
     },
     {
       "index": 5,
       "sahneId": "treba_nominativ_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Treba mi voda sada. Çünkü su burada yalın özne konumundadır ve sonu a ile kalır.",
-      "startMs": 52693,
-      "endMs": 59294,
-      "startFrame": 1581,
-      "endFrame": 1779
+      "startMs": 64320,
+      "endMs": 72670,
+      "startFrame": 1930,
+      "endFrame": 2180
     },
     {
       "index": 6,
       "sahneId": "treba_soru_ozet",
       "lang": "tr",
       "text": "Yardıma ihtiyacınız var mı diye resmî sorarken ya Da li vam treba pomoć? ya da Treba li vam pomoć? deriz. Unutma, kısa mi zamiri başta kalamaz; günlük en doğal biçim Treba mi voda. şeklindedir.",
-      "startMs": 59654,
-      "endMs": 74148,
-      "startFrame": 1790,
-      "endFrame": 2224
+      "startMs": 73030,
+      "endMs": 87480,
+      "startFrame": 2191,
+      "endFrame": 2624
     },
     {
       "index": 7,
       "sahneId": "treba_soru_ozet",
       "lang": "tr",
       "text": "Özetle kişiyi mi, ti, joj, nam, vam, gereken şeyi yalın özne olarak koyarız: tekilde Treba mi termin, çoğulda Trebaju nam lekovi.",
-      "startMs": 74388,
-      "endMs": 83657,
-      "startFrame": 2232,
-      "endFrame": 2510
+      "startMs": 87720,
+      "endMs": 102230,
+      "startFrame": 2632,
+      "endFrame": 3067
     }
   ]
 }

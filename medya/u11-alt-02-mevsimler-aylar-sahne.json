@@ -9,7 +9,7 @@
       "altyaziBaslik": "leti / zimi (edatsız) · u proleće / u jesen · u + Lokativ Aylar",
       "ornekSr": "Leti je vruće, u proleće je sveže, a u decembru pada sneg.",
       "startMs": 220,
-      "endMs": 29535,
+      "endMs": 41920,
       "sablon": "zaman_cizgisi",
       "veri": {
         "ustBaslik": "Mevsimler & Aylar Zaman Çizgisi",
@@ -27,14 +27,14 @@
             "rol": "warn",
             "etiket": "u + Mevsim",
             "ornekSr": "u proleće · u jesen",
-            "gosterMs": 8504
+            "gosterMs": 11857
           },
           {
             "konumYuzde": 82,
             "rol": "ok",
             "etiket": "u + Ay (-u)",
             "ornekSr": "u maju · u decembru",
-            "gosterMs": 16591
+            "gosterMs": 23040
           }
         ]
       }
@@ -44,8 +44,8 @@
       "baslik": "2. Edat Tuzağı",
       "altyaziBaslik": "Volim proleće (voleti Nesnesinde u Konmaz — Aktif Tahmin)",
       "ornekSr": "Najviše volim proleće.",
-      "startMs": 29535,
-      "endMs": 64316,
+      "startMs": 41920,
+      "endMs": 82970,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -67,7 +67,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 29785
+            "gosterMs": 42170
           },
           {
             "baslik": "✓ Doğrudan Nesne (Volim proleće.)",
@@ -87,7 +87,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 35375
+            "gosterMs": 48529
           }
         ],
         "soru": {
@@ -110,10 +110,10 @@
           "yanlisMesaj": "✗ Tuzak! voleti fiilinden sonra u konmaz → Volim proleće.",
           "kilitDurum": "Cevap: Volim proleće.",
           "kilitMesaj": "Doğru cevap: Volim proleće.",
-          "soruBasMs": 40987,
-          "geriSayimBasMs": 52124,
-          "geriSayimBitMs": 53674,
-          "cevapBasMs": 53674
+          "soruBasMs": 54850,
+          "geriSayimBasMs": 66980,
+          "geriSayimBitMs": 68530,
+          "cevapBasMs": 68530
         }
       }
     },
@@ -122,8 +122,8 @@
       "baslik": "3. Özet",
       "altyaziBaslik": "leti · zimi · u proleće · u jesen · u maju · u decembru",
       "ornekSr": "Zimi nosim kaput, a leti idem na more.",
-      "startMs": 64316,
-      "endMs": 87146,
+      "startMs": 82970,
+      "endMs": 117280,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -136,7 +136,7 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 64516
+            "gosterMs": 83170
           },
           {
             "baslik": "Aylarda Geçici -a- Düşmesi",
@@ -147,11 +147,11 @@
                 "rol": "warn"
               }
             ],
-            "gosterMs": 71309
+            "gosterMs": 92974
           }
         ],
         "ozetBaslik": "MEVSİM & AY ÖZETİ",
-        "ozetGosterMs": 80587,
+        "ozetGosterMs": 106818,
         "ozetParcalar": [
           {
             "metin": "leti / zimi",
@@ -184,55 +184,55 @@
       "lang": "tr",
       "text": "Türkçede yazın, kışın, ilkbaharda ve sonbaharda ifadeleri zaman zarfı gibi çalışır. Sırpçada yaz ve kış doğrudan tek kelime hâline gelir: leti ve zimi. İlkbahar ve sonbaharda ise başa u edatı gelir: u proleće ve u jesen.",
       "startMs": 220,
-      "endMs": 16151
+      "endMs": 22600
     },
     {
       "index": 2,
       "sahneId": "mevsim_cizgisi",
       "lang": "tr",
       "text": "On iki ayın tamamı ise u edatıyla bulunma hâli alır ve sonuna u eki eklenir: ocakta u januaru, mayısta u maju, aralıkta u decembru. Burada aralık kelimesindeki a sesinin düştüğüne dikkat et.",
-      "startMs": 16391,
-      "endMs": 29175
+      "startMs": 22840,
+      "endMs": 41560
     },
     {
       "index": 3,
       "sahneId": "voleti_mevsim_tahmin",
       "lang": "tr",
       "text": "İki tuzağı birden önleyelim. İlkbaharda derken u proleće kullanırız ama ilkbaharı seviyorum derken voleti fiili doğrudan nesne ister, önüne u gelmez.",
-      "startMs": 29535,
-      "endMs": 40767
+      "startMs": 41920,
+      "endMs": 54630
     },
     {
       "index": 4,
       "sahneId": "voleti_mevsim_tahmin",
       "lang": "tr",
       "text": "Tahmin et. İlkbaharı seviyorum cümlesi hangisidir? Birinci seçenek: Volim u proleću. İkinci seçenek: Volim proleće. Hangisi doğru, düşün!",
-      "startMs": 40987,
-      "endMs": 52124
+      "startMs": 54850,
+      "endMs": 66980
     },
     {
       "index": 5,
       "sahneId": "voleti_mevsim_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Volim proleće. Çünkü voleti fiilinin ardından doğrudan yalın veya nesne biçimi gelir; edat yalnızca zaman öbeği kurarken konur.",
-      "startMs": 53674,
-      "endMs": 63956
+      "startMs": 68530,
+      "endMs": 82610
     },
     {
       "index": 6,
       "sahneId": "mevsim_ozet",
       "lang": "tr",
       "text": "Kışın kar yağar derken Zimi pada sneg, yazın denize gideriz derken Leti idemo na more. deriz. Kış sözcüğü zima tek başına özne iken zaman anlamında zimi olur.",
-      "startMs": 64316,
-      "endMs": 77032
+      "startMs": 82970,
+      "endMs": 101160
     },
     {
       "index": 7,
       "sahneId": "mevsim_ozet",
       "lang": "tr",
       "text": "Özetle mevsim zamanları leti, zimi, u proleće, u jesen ve aylar ise daima u januaru, u maju, u avgustu şeklinde kurulur.",
-      "startMs": 77272,
-      "endMs": 86746
+      "startMs": 101400,
+      "endMs": 116880
     }
   ],
   "oyuncak": {

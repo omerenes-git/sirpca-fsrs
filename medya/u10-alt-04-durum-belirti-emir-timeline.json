@@ -3,9 +3,9 @@
   "unite": "unite-10",
   "baslik": "Sağlık Durumu, Belirtiler ve Emir Kipi (osećati se · bolestan · Pijte!)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 88382,
-  "durationInFrames": 2652,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr+cift_dil",
+  "totalMs": 103658,
+  "durationInFrames": 3110,
   "sahneler": [
     {
       "id": "durum_donusum",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "Bolestan/Bolesna sam (cinsiyete uyar) vs Osećam se loše (zarf değişmez)",
       "ornekSr": "Bolesna sam i osećam se loše.",
       "startMs": 220,
-      "endMs": 27445,
+      "endMs": 32910,
       "startFrame": 7,
-      "endFrame": 823,
+      "endFrame": 987,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede hasta veya yorgun derken kadın ve erkek aynı kelimeyi kullanır. Sırpçada sıfatla durum anlatırken konuşanın cinsiyeti mutlaka belli olur: erkek Bolestan sam, kadın ise Bolesna sam. der.",
           "startMs": 220,
-          "endMs": 13751,
+          "endMs": 17570,
           "startFrame": 7,
-          "endFrame": 413
+          "endFrame": 527
         },
         {
           "index": 2,
           "sahneId": "durum_donusum",
           "lang": "tr",
           "text": "Buna karşılık kendini hissetmek fiilinden sonra gelen iyi veya kötü sözcüğü sıfat değil zarftır. Bu yüzden kadın da erkek de aynı biçimde Osećam se loše. veya Osećam se mnogo bolje. der.",
-          "startMs": 13991,
-          "endMs": 27085,
-          "startFrame": 420,
-          "endFrame": 813
+          "startMs": 17810,
+          "endMs": 32550,
+          "startFrame": 534,
+          "endFrame": 976
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Sıfat & Emir Tuzağı",
       "altyaziBaslik": "se 2. Konumda · Resmî Emir -te: Pijte! Odmorite se! (Aktif Tahmin)",
       "ornekSr": "Osećam se loše i imam temperaturu.",
-      "startMs": 27445,
-      "endMs": 64455,
-      "startFrame": 823,
-      "endFrame": 1934,
+      "startMs": 32910,
+      "endMs": 76418,
+      "startFrame": 987,
+      "endFrame": 2293,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "emir_belirti_tahmin",
           "lang": "tr",
           "text": "Doktor veya eczacı resmî tavsiyede emir köküne te ekler: çok su için Pijte mnogo vode!, dinlenin Odmorite se! Kendini hissetmek cümlesinde ise se her zaman ikinci sıradadır.",
-          "startMs": 27445,
-          "endMs": 39772,
-          "startFrame": 823,
-          "endFrame": 1193
+          "startMs": 32910,
+          "endMs": 48068,
+          "startFrame": 987,
+          "endFrame": 1442
         },
         {
           "index": 4,
           "sahneId": "emir_belirti_tahmin",
           "lang": "tr",
           "text": "Tahmin et. İyi hissediyor musunuz resmî sorusu hangisidir? Birinci seçenek: Da li osećate se dobro? İkinci seçenek: Da li se osećate dobro? Hangisi doğru, düşün!",
-          "startMs": 39992,
-          "endMs": 52527,
-          "startFrame": 1200,
-          "endFrame": 1576
+          "startMs": 48288,
+          "endMs": 62228,
+          "startFrame": 1449,
+          "endFrame": 1867
         },
         {
           "index": 5,
           "sahneId": "emir_belirti_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Da li se osećate dobro? Çünkü Da li soru öbeğinden sonra dönüşlü se hemen ikinci konuma yerleşir; fiilin sonuna atılmaz.",
-          "startMs": 54077,
-          "endMs": 64095,
-          "startFrame": 1622,
-          "endFrame": 1923
+          "startMs": 63778,
+          "endMs": 76058,
+          "startFrame": 1913,
+          "endFrame": 2282
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Belirti & Emir Özeti",
       "altyaziBaslik": "Alergičan/na na… · Pij/Pijte! · Odmori/Odmorite se!",
       "ornekSr": "Pijte mnogo čaja i odmarajte se!",
-      "startMs": 64455,
-      "endMs": 88382,
-      "startFrame": 1934,
-      "endFrame": 2652,
+      "startMs": 76418,
+      "endMs": 103658,
+      "startFrame": 2293,
+      "endFrame": 3110,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "durum_ozet",
           "lang": "tr",
           "text": "Alerji söylerken Alergična sam na orahe. veya Imam alergiju na prašinu. kalıbını kullanırız. Öksürük için ise erkek veya nötr olmayıp cansız eril olduğundan Imam kašalj. değişmeden kalır.",
-          "startMs": 64455,
-          "endMs": 77821,
-          "startFrame": 1934,
-          "endFrame": 2335
+          "startMs": 76418,
+          "endMs": 92698,
+          "startFrame": 2293,
+          "endFrame": 2781
         },
         {
           "index": 7,
           "sahneId": "durum_ozet",
           "lang": "tr",
           "text": "Özetle cinsiyete uyan bolestan ve bolesna, değişmeyen Osećam se loše, resmî tavsiyede ise Pijte mnogo vode i odmorite se! diyoruz.",
-          "startMs": 78061,
-          "endMs": 87982,
-          "startFrame": 2342,
-          "endFrame": 2639
+          "startMs": 92938,
+          "endMs": 103258,
+          "startFrame": 2788,
+          "endFrame": 3098
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede hasta veya yorgun derken kadın ve erkek aynı kelimeyi kullanır. Sırpçada sıfatla durum anlatırken konuşanın cinsiyeti mutlaka belli olur: erkek Bolestan sam, kadın ise Bolesna sam. der.",
       "startMs": 220,
-      "endMs": 13751,
+      "endMs": 17570,
       "startFrame": 7,
-      "endFrame": 413
+      "endFrame": 527
     },
     {
       "index": 2,
       "sahneId": "durum_donusum",
       "lang": "tr",
       "text": "Buna karşılık kendini hissetmek fiilinden sonra gelen iyi veya kötü sözcüğü sıfat değil zarftır. Bu yüzden kadın da erkek de aynı biçimde Osećam se loše. veya Osećam se mnogo bolje. der.",
-      "startMs": 13991,
-      "endMs": 27085,
-      "startFrame": 420,
-      "endFrame": 813
+      "startMs": 17810,
+      "endMs": 32550,
+      "startFrame": 534,
+      "endFrame": 976
     },
     {
       "index": 3,
       "sahneId": "emir_belirti_tahmin",
       "lang": "tr",
       "text": "Doktor veya eczacı resmî tavsiyede emir köküne te ekler: çok su için Pijte mnogo vode!, dinlenin Odmorite se! Kendini hissetmek cümlesinde ise se her zaman ikinci sıradadır.",
-      "startMs": 27445,
-      "endMs": 39772,
-      "startFrame": 823,
-      "endFrame": 1193
+      "startMs": 32910,
+      "endMs": 48068,
+      "startFrame": 987,
+      "endFrame": 1442
     },
     {
       "index": 4,
       "sahneId": "emir_belirti_tahmin",
       "lang": "tr",
       "text": "Tahmin et. İyi hissediyor musunuz resmî sorusu hangisidir? Birinci seçenek: Da li osećate se dobro? İkinci seçenek: Da li se osećate dobro? Hangisi doğru, düşün!",
-      "startMs": 39992,
-      "endMs": 52527,
-      "startFrame": 1200,
-      "endFrame": 1576
+      "startMs": 48288,
+      "endMs": 62228,
+      "startFrame": 1449,
+      "endFrame": 1867
     },
     {
       "index": 5,
       "sahneId": "emir_belirti_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Da li se osećate dobro? Çünkü Da li soru öbeğinden sonra dönüşlü se hemen ikinci konuma yerleşir; fiilin sonuna atılmaz.",
-      "startMs": 54077,
-      "endMs": 64095,
-      "startFrame": 1622,
-      "endFrame": 1923
+      "startMs": 63778,
+      "endMs": 76058,
+      "startFrame": 1913,
+      "endFrame": 2282
     },
     {
       "index": 6,
       "sahneId": "durum_ozet",
       "lang": "tr",
       "text": "Alerji söylerken Alergična sam na orahe. veya Imam alergiju na prašinu. kalıbını kullanırız. Öksürük için ise erkek veya nötr olmayıp cansız eril olduğundan Imam kašalj. değişmeden kalır.",
-      "startMs": 64455,
-      "endMs": 77821,
-      "startFrame": 1934,
-      "endFrame": 2335
+      "startMs": 76418,
+      "endMs": 92698,
+      "startFrame": 2293,
+      "endFrame": 2781
     },
     {
       "index": 7,
       "sahneId": "durum_ozet",
       "lang": "tr",
       "text": "Özetle cinsiyete uyan bolestan ve bolesna, değişmeyen Osećam se loše, resmî tavsiyede ise Pijte mnogo vode i odmorite se! diyoruz.",
-      "startMs": 78061,
-      "endMs": 87982,
-      "startFrame": 2342,
-      "endFrame": 2639
+      "startMs": 92938,
+      "endMs": 103258,
+      "startFrame": 2788,
+      "endFrame": 3098
     }
   ]
 }

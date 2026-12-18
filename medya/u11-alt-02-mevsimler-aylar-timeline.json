@@ -3,9 +3,9 @@
   "unite": "unite-11",
   "baslik": "Mevsimler (leti, zimi, u proleće, u jesen) ve Aylar (u + Lokativ)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 87146,
-  "durationInFrames": 2615,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr+cift_dil",
+  "totalMs": 117280,
+  "durationInFrames": 3519,
   "sahneler": [
     {
       "id": "mevsim_cizgisi",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "leti / zimi (edatsız) · u proleće / u jesen · u + Lokativ Aylar",
       "ornekSr": "Leti je vruće, u proleće je sveže, a u decembru pada sneg.",
       "startMs": 220,
-      "endMs": 29535,
+      "endMs": 41920,
       "startFrame": 7,
-      "endFrame": 886,
+      "endFrame": 1258,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede yazın, kışın, ilkbaharda ve sonbaharda ifadeleri zaman zarfı gibi çalışır. Sırpçada yaz ve kış doğrudan tek kelime hâline gelir: leti ve zimi. İlkbahar ve sonbaharda ise başa u edatı gelir: u proleće ve u jesen.",
           "startMs": 220,
-          "endMs": 16151,
+          "endMs": 22600,
           "startFrame": 7,
-          "endFrame": 485
+          "endFrame": 678
         },
         {
           "index": 2,
           "sahneId": "mevsim_cizgisi",
           "lang": "tr",
           "text": "On iki ayın tamamı ise u edatıyla bulunma hâli alır ve sonuna u eki eklenir: ocakta u januaru, mayısta u maju, aralıkta u decembru. Burada aralık kelimesindeki a sesinin düştüğüne dikkat et.",
-          "startMs": 16391,
-          "endMs": 29175,
-          "startFrame": 492,
-          "endFrame": 875
+          "startMs": 22840,
+          "endMs": 41560,
+          "startFrame": 685,
+          "endFrame": 1247
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Edat Tuzağı",
       "altyaziBaslik": "Volim proleće (voleti Nesnesinde u Konmaz — Aktif Tahmin)",
       "ornekSr": "Najviše volim proleće.",
-      "startMs": 29535,
-      "endMs": 64316,
-      "startFrame": 886,
-      "endFrame": 1929,
+      "startMs": 41920,
+      "endMs": 82970,
+      "startFrame": 1258,
+      "endFrame": 2489,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "voleti_mevsim_tahmin",
           "lang": "tr",
           "text": "İki tuzağı birden önleyelim. İlkbaharda derken u proleće kullanırız ama ilkbaharı seviyorum derken voleti fiili doğrudan nesne ister, önüne u gelmez.",
-          "startMs": 29535,
-          "endMs": 40767,
-          "startFrame": 886,
-          "endFrame": 1223
+          "startMs": 41920,
+          "endMs": 54630,
+          "startFrame": 1258,
+          "endFrame": 1639
         },
         {
           "index": 4,
           "sahneId": "voleti_mevsim_tahmin",
           "lang": "tr",
           "text": "Tahmin et. İlkbaharı seviyorum cümlesi hangisidir? Birinci seçenek: Volim u proleću. İkinci seçenek: Volim proleće. Hangisi doğru, düşün!",
-          "startMs": 40987,
-          "endMs": 52124,
-          "startFrame": 1230,
-          "endFrame": 1564
+          "startMs": 54850,
+          "endMs": 66980,
+          "startFrame": 1646,
+          "endFrame": 2009
         },
         {
           "index": 5,
           "sahneId": "voleti_mevsim_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Volim proleće. Çünkü voleti fiilinin ardından doğrudan yalın veya nesne biçimi gelir; edat yalnızca zaman öbeği kurarken konur.",
-          "startMs": 53674,
-          "endMs": 63956,
-          "startFrame": 1610,
-          "endFrame": 1919
+          "startMs": 68530,
+          "endMs": 82610,
+          "startFrame": 2056,
+          "endFrame": 2478
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Özet",
       "altyaziBaslik": "leti · zimi · u proleće · u jesen · u maju · u decembru",
       "ornekSr": "Zimi nosim kaput, a leti idem na more.",
-      "startMs": 64316,
-      "endMs": 87146,
-      "startFrame": 1929,
-      "endFrame": 2615,
+      "startMs": 82970,
+      "endMs": 117280,
+      "startFrame": 2489,
+      "endFrame": 3519,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "mevsim_ozet",
           "lang": "tr",
           "text": "Kışın kar yağar derken Zimi pada sneg, yazın denize gideriz derken Leti idemo na more. deriz. Kış sözcüğü zima tek başına özne iken zaman anlamında zimi olur.",
-          "startMs": 64316,
-          "endMs": 77032,
-          "startFrame": 1929,
-          "endFrame": 2311
+          "startMs": 82970,
+          "endMs": 101160,
+          "startFrame": 2489,
+          "endFrame": 3035
         },
         {
           "index": 7,
           "sahneId": "mevsim_ozet",
           "lang": "tr",
           "text": "Özetle mevsim zamanları leti, zimi, u proleće, u jesen ve aylar ise daima u januaru, u maju, u avgustu şeklinde kurulur.",
-          "startMs": 77272,
-          "endMs": 86746,
-          "startFrame": 2318,
-          "endFrame": 2602
+          "startMs": 101400,
+          "endMs": 116880,
+          "startFrame": 3042,
+          "endFrame": 3506
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede yazın, kışın, ilkbaharda ve sonbaharda ifadeleri zaman zarfı gibi çalışır. Sırpçada yaz ve kış doğrudan tek kelime hâline gelir: leti ve zimi. İlkbahar ve sonbaharda ise başa u edatı gelir: u proleće ve u jesen.",
       "startMs": 220,
-      "endMs": 16151,
+      "endMs": 22600,
       "startFrame": 7,
-      "endFrame": 485
+      "endFrame": 678
     },
     {
       "index": 2,
       "sahneId": "mevsim_cizgisi",
       "lang": "tr",
       "text": "On iki ayın tamamı ise u edatıyla bulunma hâli alır ve sonuna u eki eklenir: ocakta u januaru, mayısta u maju, aralıkta u decembru. Burada aralık kelimesindeki a sesinin düştüğüne dikkat et.",
-      "startMs": 16391,
-      "endMs": 29175,
-      "startFrame": 492,
-      "endFrame": 875
+      "startMs": 22840,
+      "endMs": 41560,
+      "startFrame": 685,
+      "endFrame": 1247
     },
     {
       "index": 3,
       "sahneId": "voleti_mevsim_tahmin",
       "lang": "tr",
       "text": "İki tuzağı birden önleyelim. İlkbaharda derken u proleće kullanırız ama ilkbaharı seviyorum derken voleti fiili doğrudan nesne ister, önüne u gelmez.",
-      "startMs": 29535,
-      "endMs": 40767,
-      "startFrame": 886,
-      "endFrame": 1223
+      "startMs": 41920,
+      "endMs": 54630,
+      "startFrame": 1258,
+      "endFrame": 1639
     },
     {
       "index": 4,
       "sahneId": "voleti_mevsim_tahmin",
       "lang": "tr",
       "text": "Tahmin et. İlkbaharı seviyorum cümlesi hangisidir? Birinci seçenek: Volim u proleću. İkinci seçenek: Volim proleće. Hangisi doğru, düşün!",
-      "startMs": 40987,
-      "endMs": 52124,
-      "startFrame": 1230,
-      "endFrame": 1564
+      "startMs": 54850,
+      "endMs": 66980,
+      "startFrame": 1646,
+      "endFrame": 2009
     },
     {
       "index": 5,
       "sahneId": "voleti_mevsim_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Volim proleće. Çünkü voleti fiilinin ardından doğrudan yalın veya nesne biçimi gelir; edat yalnızca zaman öbeği kurarken konur.",
-      "startMs": 53674,
-      "endMs": 63956,
-      "startFrame": 1610,
-      "endFrame": 1919
+      "startMs": 68530,
+      "endMs": 82610,
+      "startFrame": 2056,
+      "endFrame": 2478
     },
     {
       "index": 6,
       "sahneId": "mevsim_ozet",
       "lang": "tr",
       "text": "Kışın kar yağar derken Zimi pada sneg, yazın denize gideriz derken Leti idemo na more. deriz. Kış sözcüğü zima tek başına özne iken zaman anlamında zimi olur.",
-      "startMs": 64316,
-      "endMs": 77032,
-      "startFrame": 1929,
-      "endFrame": 2311
+      "startMs": 82970,
+      "endMs": 101160,
+      "startFrame": 2489,
+      "endFrame": 3035
     },
     {
       "index": 7,
       "sahneId": "mevsim_ozet",
       "lang": "tr",
       "text": "Özetle mevsim zamanları leti, zimi, u proleće, u jesen ve aylar ise daima u januaru, u maju, u avgustu şeklinde kurulur.",
-      "startMs": 77272,
-      "endMs": 86746,
-      "startFrame": 2318,
-      "endFrame": 2602
+      "startMs": 101400,
+      "endMs": 116880,
+      "startFrame": 3042,
+      "endFrame": 3506
     }
   ]
 }

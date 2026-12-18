@@ -9,7 +9,7 @@
       "altyaziBaslik": "košta / koštaju · ovaj/ova/ovo → ovu crvenu majicu",
       "ornekSr": "Koliko košta ova crvena majica? Kupujem ovu crvenu majicu.",
       "startMs": 220,
-      "endMs": 31571,
+      "endMs": 37660,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "košta / koštaju · ovaj/ova/ovo → ovu crvenu majicu",
@@ -40,7 +40,7 @@
             ]
           },
           {
-            "ms": 15993,
+            "ms": 19740,
             "etiket": "Doğrudan Nesne (Dişil -a → -u, Eril/Nötr Ø)",
             "aciklama": "Türkçedeki belirtme hâli '-i/-yı' için dişilde hem işaret hem sıfat hem isim -u alır.",
             "parcalar": [
@@ -72,8 +72,8 @@
       "baslik": "2. İzin & Yeterlik",
       "altyaziBaslik": "moći (mogu, možeš…) + da + çekimli fiil",
       "ornekSr": "Mogu li da probam ovu jaknu?",
-      "startMs": 31571,
-      "endMs": 59660,
+      "startMs": 37660,
+      "endMs": 70640,
       "sablon": "formul_sandvic",
       "veri": {
         "ustBaslik": "İzin & Yeterlik Kalıbı: moći + da + Çekimli Fiil",
@@ -83,43 +83,43 @@
             "metin": "Mogu / Možete",
             "alt": "moći çekimi",
             "rol": "acc",
-            "gosterMs": 31771
+            "gosterMs": 37860
           },
           {
             "metin": "li da",
             "alt": "soru + bağlaç",
             "rol": "warn",
-            "gosterMs": 44406
+            "gosterMs": 53970
           },
           {
             "metin": "probam / platite",
             "alt": "aynı şahıs çekimi",
             "rol": "ok",
-            "gosterMs": 49618
+            "gosterMs": 59678
           }
         ],
         "sonuc": {
           "metin": "Mogu li da probam ovu jaknu?",
           "alt": "Bu ceketi deneyebilir miyim?",
-          "gosterMs": 52597
+          "gosterMs": 62940
         },
         "ornekler": [
           {
             "on": "kasada → ",
             "vurgulu": "Mogu li da dobijem račun?",
-            "gosterMs": 54831
+            "gosterMs": 65387
           },
           {
             "on": "yardım → ",
             "vurgulu": "Možete li da mi pomognete?",
-            "gosterMs": 56619
+            "gosterMs": 67344
           }
         ],
         "istisna": {
           "kural": "Görünüş Farkı: ",
           "aciklama": "Süreç kupovati / plaćati vs tek sefer ",
           "ornekler": "kupiti · platiti",
-          "gosterMs": 57065
+          "gosterMs": 67833
         }
       }
     },
@@ -128,8 +128,8 @@
       "baslik": "3. Ödeme Aracı Tuzağı",
       "altyaziBaslik": "Instrumental Araç Hâli: sa Konmaz (Aktif Tahmin)",
       "ornekSr": "Plaćam karticom.",
-      "startMs": 59660,
-      "endMs": 99789,
+      "startMs": 70640,
+      "endMs": 115200,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -151,7 +151,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 59910
+            "gosterMs": 70890
           },
           {
             "baslik": "✓ Edatsız Instrumental (-om)",
@@ -179,7 +179,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 67404
+            "gosterMs": 78991
           }
         ],
         "soru": {
@@ -202,10 +202,10 @@
           "yanlisMesaj": "✗ Tuzak! Ödeme aracında sa kullanılmaz → Plaćam karticom.",
           "kilitDurum": "Cevap: Plaćam karticom.",
           "kilitMesaj": "Doğru cevap: Plaćam karticom. / Plaćam gotovinom.",
-          "soruBasMs": 74773,
-          "geriSayimBasMs": 86351,
-          "geriSayimBitMs": 87901,
-          "cevapBasMs": 87901
+          "soruBasMs": 86920,
+          "geriSayimBasMs": 99110,
+          "geriSayimBitMs": 100660,
+          "cevapBasMs": 100660
         }
       }
     },
@@ -214,8 +214,8 @@
       "baslik": "4. Çoğul Nesne & Sayı",
       "altyaziBaslik": "Dişil -e (majice) vs Cansız Eril -e (sendviče) vs 2–4 (-a)",
       "ornekSr": "Kupujem sveže sendviče i dve jabuke.",
-      "startMs": 99789,
-      "endMs": 125654,
+      "startMs": 115200,
+      "endMs": 143400,
       "sablon": "kopru",
       "veri": {
         "ustBaslik": "Çoğul Nesne Köprüsü (Sayı Yok vs 2–4 Sayısı)",
@@ -227,24 +227,24 @@
             "metin": "Kupujem majice.",
             "alt": "Dişil çoğul: -e",
             "rol": "acc",
-            "gosterMs": 99989
+            "gosterMs": 115400
           },
           {
             "metin": "Kupujem sendviče.",
             "alt": "Eril nesne çoğulu: -e",
             "rol": "ok",
-            "gosterMs": 105288
+            "gosterMs": 120602
           },
           {
             "metin": "Kupujem dva sendviča.",
             "alt": "2–4 sayısı → -a",
             "rol": "warn",
-            "gosterMs": 110804
+            "gosterMs": 126030
           }
         ],
         "parantezBaslik": "Sayı Varsa Sayı Kuralı (dva sendviča), Yoksa -e (sendviče)",
-        "parantezBasMs": 116773,
-        "parantezBitMs": 119173
+        "parantezBasMs": 133058,
+        "parantezBitMs": 135458
       }
     },
     {
@@ -252,8 +252,8 @@
       "baslik": "5. Ünite 8 Özeti",
       "altyaziBaslik": "beo/bela · u plavoj boji · Ünite 8 Altın Özet",
       "ornekSr": "Imate li ovo u plavoj boji? Uzimam je, plaćam karticom.",
-      "startMs": 125654,
-      "endMs": 152221,
+      "startMs": 143400,
+      "endMs": 174580,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -274,7 +274,7 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 125854
+            "gosterMs": 143600
           },
           {
             "baslik": "Kasada 3 Altın İfade",
@@ -285,11 +285,11 @@
                 "rol": "warn"
               }
             ],
-            "gosterMs": 133692
+            "gosterMs": 152018
           }
         ],
         "ozetBaslik": "ÜNİTE 8 ALTIN ÖZET",
-        "ozetGosterMs": 144468,
+        "ozetGosterMs": 164514,
         "ozetParcalar": [
           {
             "metin": "košta / koštaju",
@@ -322,87 +322,87 @@
       "lang": "tr",
       "text": "Alışverişte fiyat sorarken tekil üründe Koliko košta?, ayakkabı ve pantolon gibi çoğul giysilerde ise Koliko koštaju? deriz. Türkçedeki bu, şu, o ayrımı Sırpçada yakınlık ve cinsiyete göre ovaj, ova, ovo olarak kurulur.",
       "startMs": 220,
-      "endMs": 15753
+      "endMs": 19500
     },
     {
       "index": 2,
       "sahneId": "fiyat_ve_isaret_donusum",
       "lang": "tr",
       "text": "Türkçede sıfatlar isimle ek paylaşmaz ama Sırpçada nesne yaparken dişil işaret sıfatı, renk ve isim birlikte u sesine döner. Örneğin özne Ova crvena majica iken, onu alıyorum derken Kupujem ovu crvenu majicu. deriz.",
-      "startMs": 15993,
-      "endMs": 31211
+      "startMs": 19740,
+      "endMs": 37300
     },
     {
       "index": 3,
       "sahneId": "moci_sandvic",
       "lang": "tr",
       "text": "Mağazada deneyebilir miyim veya ödeyebilir miyim demek için Türkçedeki ebilmek karşılığı olan moći fiili kullanılır. Bu fiil şahsa göre mogu, možeš, može, možemo, možete diye çekilir.",
-      "startMs": 31571,
-      "endMs": 44166
+      "startMs": 37660,
+      "endMs": 53730
     },
     {
       "index": 4,
       "sahneId": "moci_sandvic",
       "lang": "tr",
       "text": "Önemli fark şudur: Belgrad Sırpçasında arkadan gelen fiil mastar kalmaz, da bağlacından sonra o da çekimlenir. Bu ceket için Mogu li da probam ovu jaknu? veya kartla ödemek için Mogu li da platim karticom? deriz.",
-      "startMs": 44406,
-      "endMs": 59300
+      "startMs": 53970,
+      "endMs": 70280
     },
     {
       "index": 5,
       "sahneId": "odeme_tahmin",
       "lang": "tr",
       "text": "Kasada ödeme şeklini söylerken Türkçedeki kartla ve nakitle ifadeleri Sırpçada edatsız araç hâliyle kurulur. Türk öğrenciler sıkça araçtan önce sa koyma hatası yapar ama ödeme yönteminde sa kesinlikle kullanılmaz.",
-      "startMs": 59660,
-      "endMs": 74553
+      "startMs": 70640,
+      "endMs": 86700
     },
     {
       "index": 6,
       "sahneId": "odeme_tahmin",
       "lang": "tr",
       "text": "Şimdi tahmin et. Kartla ödüyorum cümlesi hangisidir? Birinci seçenek: Plaćam sa kartica. İkinci seçenek: Plaćam karticom. Hangisi doğru, düşün!",
-      "startMs": 74773,
-      "endMs": 86351
+      "startMs": 86920,
+      "endMs": 99110
     },
     {
       "index": 7,
       "sahneId": "odeme_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Plaćam karticom. İsim sonuna gelen om eki Türkçedeki ile anlamını zaten verir. Aynı şekilde nakit ödüyorum derken Plaćam gotovinom. denir.",
-      "startMs": 87901,
-      "endMs": 99429
+      "startMs": 100660,
+      "endMs": 114840
     },
     {
       "index": 8,
       "sahneId": "cogul_nesne_kopru",
       "lang": "tr",
       "text": "Birden fazla ürünü satın alırken çoğul nesne ekine dikkat etmeliyiz. Dişil isimlerde yalın çoğul da nesne çoğulu da aynıdır: majice, cipele, jabuke.",
-      "startMs": 99789,
-      "endMs": 110364
+      "startMs": 115200,
+      "endMs": 125590
     },
     {
       "index": 9,
       "sahneId": "cogul_nesne_kopru",
       "lang": "tr",
       "text": "Cansız eril isimlerde ise yalın çoğul sendviči iken, doğrudan nesneye dönünce e alır ve Kupujem sendviče. olur. Ancak önünde iki gibi bir sayı varsa sayı kuralı ağır basar ve Kupujem dva sendviča. denir.",
-      "startMs": 110604,
-      "endMs": 125294
+      "startMs": 125830,
+      "endMs": 143040
     },
     {
       "index": 10,
       "sahneId": "u08_ozet",
       "lang": "tr",
       "text": "İki küçük ama kritik mağaza ayrıntısını daha ekleyelim. Beyaz sıfatı erkek biçimde beo iken dişilde bela košulja olur. Renk sorarken içinde anlamındaki edatla u plavoj boji kalıbını kullanırız.",
-      "startMs": 125654,
-      "endMs": 140269
+      "startMs": 143400,
+      "endMs": 159070
     },
     {
       "index": 11,
       "sahneId": "u08_ozet",
       "lang": "tr",
       "text": "Özetle tekilde Koliko košta?, çoğulda Koliko koštaju?, beş bin dinarda pet hiljada dinara, dişil nesnede ovu crvenu majicu ve ödemede karticom diyoruz.",
-      "startMs": 140509,
-      "endMs": 151821
+      "startMs": 159310,
+      "endMs": 174180
     }
   ],
   "oyuncak": {

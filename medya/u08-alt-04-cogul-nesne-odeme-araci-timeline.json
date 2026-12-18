@@ -3,9 +3,9 @@
   "unite": "unite-08",
   "baslik": "Çoğul Nesne (Akuzativ çoğul) ve Ödeme Aracı (Instrumental)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 85975,
-  "durationInFrames": 2580,
+  "motor": "gemini-3.8-flash-tts/Zephyr+cift_dil",
+  "totalMs": 100270,
+  "durationInFrames": 3009,
   "sahneler": [
     {
       "id": "cogul_nesne_donusum",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "Dişil -e (majice) · Cansız Eril Yalın -i → Nesne -e (sendviče)",
       "ornekSr": "Kupujem sveže jabuke i sendviče.",
       "startMs": 220,
-      "endMs": 28238,
+      "endMs": 31220,
       "startFrame": 7,
-      "endFrame": 847,
+      "endFrame": 937,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede sandviçler taze dediğimizde de sandviçleri alıyorum dediğimizde de aynı ler çoğulu kullanılır. Sırpçada dişilde bu kolaydır: hem özne hem nesne majice, jabuke, cipele olarak e ile biter.",
           "startMs": 220,
-          "endMs": 14678,
+          "endMs": 15650,
           "startFrame": 7,
-          "endFrame": 440
+          "endFrame": 470
         },
         {
           "index": 2,
           "sahneId": "cogul_nesne_donusum",
           "lang": "tr",
           "text": "Cansız erilde ise önemli bir ayrım vardır. Özne iken i ile Sendviči su sveži. deriz, ama satın alınan nesne olunca sonu e olur: Kupujem sendviče. ve Imate li sveže paradajze?",
-          "startMs": 14918,
-          "endMs": 27878,
-          "startFrame": 448,
-          "endFrame": 836
+          "startMs": 15890,
+          "endMs": 30860,
+          "startFrame": 477,
+          "endFrame": 926
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Ödeme Aracı Tuzağı",
       "altyaziBaslik": "karticom / gotovinom (Edatsız Instrumental — Aktif Tahmin)",
       "ornekSr": "Plaćam gotovinom na kasi.",
-      "startMs": 28238,
-      "endMs": 62027,
-      "startFrame": 847,
-      "endFrame": 1861,
+      "startMs": 31220,
+      "endMs": 68730,
+      "startFrame": 937,
+      "endFrame": 2062,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "odeme_instrumental_tahmin",
           "lang": "tr",
           "text": "Kasada ödeme yaparken Türkçedeki ile sözcüğünün karşılığı Sırpçada kelimenin sonundaki om ekidir; önüne sa koymak yaygın bir hatadır.",
-          "startMs": 28238,
-          "endMs": 36238,
-          "startFrame": 847,
-          "endFrame": 1087
+          "startMs": 31220,
+          "endMs": 40570,
+          "startFrame": 937,
+          "endFrame": 1217
         },
         {
           "index": 4,
           "sahneId": "odeme_instrumental_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Nakit ödüyorum cümlesi hangisidir? Birinci seçenek: Plaćam sa gotovina. İkinci seçenek: Plaćam gotovinom. Hangisi doğru, düşün!",
-          "startMs": 36458,
-          "endMs": 47546,
-          "startFrame": 1094,
-          "endFrame": 1426
+          "startMs": 40790,
+          "endMs": 53210,
+          "startFrame": 1224,
+          "endFrame": 1596
         },
         {
           "index": 5,
           "sahneId": "odeme_instrumental_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Plaćam gotovinom. Araç ve ödeme yönteminde edat konmaz. Kartla öderken Plaćam karticom, onlar fatura öderken Oni plaćaju račun. kullanılır.",
-          "startMs": 49096,
-          "endMs": 61667,
-          "startFrame": 1473,
-          "endFrame": 1850
+          "startMs": 54760,
+          "endMs": 68370,
+          "startFrame": 1643,
+          "endFrame": 2051
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Sayı Farkı & Özet",
       "altyaziBaslik": "dva sendviča vs sendviče · pantalone su · Özet",
       "ornekSr": "Kupujem dva sendviča i plaćam karticom.",
-      "startMs": 62027,
-      "endMs": 85975,
-      "startFrame": 1861,
-      "endFrame": 2580,
+      "startMs": 68730,
+      "endMs": 100270,
+      "startFrame": 2062,
+      "endFrame": 3009,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "cogul_odeme_ozet",
           "lang": "tr",
           "text": "Küçük bir pekiştirme yapalım. Önünde sayı yoksa çoğul nesnede Kupujem sendviče, ama iki sandviç derken sayı kuralıyla Kupujem dva sendviča. deriz.",
-          "startMs": 62027,
-          "endMs": 72596,
-          "startFrame": 1861,
-          "endFrame": 2178
+          "startMs": 68730,
+          "endMs": 81080,
+          "startFrame": 2062,
+          "endFrame": 2432
         },
         {
           "index": 7,
           "sahneId": "cogul_odeme_ozet",
           "lang": "tr",
           "text": "Pantolon sözcüğünün de daima çoğul fiil ve çoğul sıfat aldığını hatırla: Ove plave pantalone su veoma jeftine. Özetle çoğul nesnede sendviče, ödemede ise karticom ve gotovinom diyoruz.",
-          "startMs": 72836,
-          "endMs": 85575,
-          "startFrame": 2185,
-          "endFrame": 2567
+          "startMs": 81320,
+          "endMs": 99870,
+          "startFrame": 2440,
+          "endFrame": 2996
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede sandviçler taze dediğimizde de sandviçleri alıyorum dediğimizde de aynı ler çoğulu kullanılır. Sırpçada dişilde bu kolaydır: hem özne hem nesne majice, jabuke, cipele olarak e ile biter.",
       "startMs": 220,
-      "endMs": 14678,
+      "endMs": 15650,
       "startFrame": 7,
-      "endFrame": 440
+      "endFrame": 470
     },
     {
       "index": 2,
       "sahneId": "cogul_nesne_donusum",
       "lang": "tr",
       "text": "Cansız erilde ise önemli bir ayrım vardır. Özne iken i ile Sendviči su sveži. deriz, ama satın alınan nesne olunca sonu e olur: Kupujem sendviče. ve Imate li sveže paradajze?",
-      "startMs": 14918,
-      "endMs": 27878,
-      "startFrame": 448,
-      "endFrame": 836
+      "startMs": 15890,
+      "endMs": 30860,
+      "startFrame": 477,
+      "endFrame": 926
     },
     {
       "index": 3,
       "sahneId": "odeme_instrumental_tahmin",
       "lang": "tr",
       "text": "Kasada ödeme yaparken Türkçedeki ile sözcüğünün karşılığı Sırpçada kelimenin sonundaki om ekidir; önüne sa koymak yaygın bir hatadır.",
-      "startMs": 28238,
-      "endMs": 36238,
-      "startFrame": 847,
-      "endFrame": 1087
+      "startMs": 31220,
+      "endMs": 40570,
+      "startFrame": 937,
+      "endFrame": 1217
     },
     {
       "index": 4,
       "sahneId": "odeme_instrumental_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Nakit ödüyorum cümlesi hangisidir? Birinci seçenek: Plaćam sa gotovina. İkinci seçenek: Plaćam gotovinom. Hangisi doğru, düşün!",
-      "startMs": 36458,
-      "endMs": 47546,
-      "startFrame": 1094,
-      "endFrame": 1426
+      "startMs": 40790,
+      "endMs": 53210,
+      "startFrame": 1224,
+      "endFrame": 1596
     },
     {
       "index": 5,
       "sahneId": "odeme_instrumental_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Plaćam gotovinom. Araç ve ödeme yönteminde edat konmaz. Kartla öderken Plaćam karticom, onlar fatura öderken Oni plaćaju račun. kullanılır.",
-      "startMs": 49096,
-      "endMs": 61667,
-      "startFrame": 1473,
-      "endFrame": 1850
+      "startMs": 54760,
+      "endMs": 68370,
+      "startFrame": 1643,
+      "endFrame": 2051
     },
     {
       "index": 6,
       "sahneId": "cogul_odeme_ozet",
       "lang": "tr",
       "text": "Küçük bir pekiştirme yapalım. Önünde sayı yoksa çoğul nesnede Kupujem sendviče, ama iki sandviç derken sayı kuralıyla Kupujem dva sendviča. deriz.",
-      "startMs": 62027,
-      "endMs": 72596,
-      "startFrame": 1861,
-      "endFrame": 2178
+      "startMs": 68730,
+      "endMs": 81080,
+      "startFrame": 2062,
+      "endFrame": 2432
     },
     {
       "index": 7,
       "sahneId": "cogul_odeme_ozet",
       "lang": "tr",
       "text": "Pantolon sözcüğünün de daima çoğul fiil ve çoğul sıfat aldığını hatırla: Ove plave pantalone su veoma jeftine. Özetle çoğul nesnede sendviče, ödemede ise karticom ve gotovinom diyoruz.",
-      "startMs": 72836,
-      "endMs": 85575,
-      "startFrame": 2185,
-      "endFrame": 2567
+      "startMs": 81320,
+      "endMs": 99870,
+      "startFrame": 2440,
+      "endFrame": 2996
     }
   ]
 }

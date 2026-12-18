@@ -9,7 +9,7 @@
       "altyaziBaslik": "ovaj (yakın) · taj (orta) · onaj (uzak) ve Sıfatlı Nesne",
       "ornekSr": "Ova crvena majica → Kupujem ovu crvenu majicu.",
       "startMs": 220,
-      "endMs": 31455,
+      "endMs": 34146,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "ovaj (yakın) · taj (orta) · onaj (uzak) ve Sıfatlı Nesne",
@@ -40,7 +40,7 @@
             ]
           },
           {
-            "ms": 17796,
+            "ms": 19616,
             "etiket": "Akuzativ Nesne (Kupujem / Uzimam…)",
             "aciklama": "Cansız eril ve nötr aynı kalır; dişil takımda hepsi -u olur (ovu / tu / onu + -u + -u)!",
             "parcalar": [
@@ -72,8 +72,8 @@
       "baslik": "2. Uyum Tuzağı",
       "altyaziBaslik": "İşaret Sıfatı İsimle Aynı Hâle Girer (Aktif Tahmin)",
       "ornekSr": "Uzimam ovu crnu jaknu.",
-      "startMs": 31455,
-      "endMs": 63019,
+      "startMs": 34146,
+      "endMs": 68359,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -95,7 +95,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 31705
+            "gosterMs": 34396
           },
           {
             "baslik": "✓ Üçlü Dişil Nesne Uyumu (-u)",
@@ -115,7 +115,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 34930
+            "gosterMs": 37718
           }
         ],
         "soru": {
@@ -138,10 +138,10 @@
           "yanlisMesaj": "✗ Tuzak! jakna dişil olduğu için ovaj crna kalmaz → Uzimam ovu crnu jaknu.",
           "kilitDurum": "Cevap: Uzimam ovu crnu jaknu.",
           "kilitMesaj": "Doğru cevap: Uzimam ovu crnu jaknu.",
-          "soruBasMs": 38358,
-          "geriSayimBasMs": 50813,
-          "geriSayimBitMs": 52363,
-          "cevapBasMs": 52363
+          "soruBasMs": 41236,
+          "geriSayimBasMs": 54289,
+          "geriSayimBitMs": 55839,
+          "cevapBasMs": 55839
         }
       }
     },
@@ -150,8 +150,8 @@
       "baslik": "3. beo & Renk Lokativi",
       "altyaziBaslik": "beo / bela / belo · u plavoj boji · Özet",
       "ornekSr": "Imate li ovo u plavoj boji?",
-      "startMs": 63019,
-      "endMs": 89109,
+      "startMs": 68359,
+      "endMs": 98579,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -180,7 +180,7 @@
                 "cins": "notr"
               }
             ],
-            "gosterMs": 63219
+            "gosterMs": 68559
           },
           {
             "baslik": "Renk Sorma (u + Lokativ)",
@@ -191,11 +191,11 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 69440
+            "gosterMs": 75800
           }
         ],
         "ozetBaslik": "İŞARET SIFATI & UYUM ÖZETİ",
-        "ozetGosterMs": 79755,
+        "ozetGosterMs": 87746,
         "ozetParcalar": [
           {
             "metin": "ovaj / taj / onaj",
@@ -228,55 +228,55 @@
       "lang": "tr",
       "text": "Türkçedeki bu, şu ve o kelimeleri Sırpçada hem mesafeye hem de gösterdiğin nesnenin cinsiyetine göre şekillenir. Yakınındaki için ovaj, ova, ovo, dinleyene yakın olan için taj, ta, to, uzaktaki için ise onaj, ona, ono kullanılır.",
       "startMs": 220,
-      "endMs": 17556
+      "endMs": 19376
     },
     {
       "index": 2,
       "sahneId": "isaret_mesafe_donusum",
       "lang": "tr",
       "text": "Türkçede bu kırmızı tişörtü alıyorum dediğimizde yalnızca tişört sözcüğü ek alır. Sırpçada ise dişil bir nesnede işaret sıfatı, renk sıfatı ve isim hep birlikte u sesine dönüşür: Kupujem ovu crvenu majicu.",
-      "startMs": 17796,
-      "endMs": 31095
+      "startMs": 19616,
+      "endMs": 33786
     },
     {
       "index": 3,
       "sahneId": "disil_uyum_tahmin",
       "lang": "tr",
       "text": "Türk öğrencilerin en sık yaptığı hata, ismin sonunu değiştirip başındaki işaret veya renk sıfatını yalın bırakmaktır.",
-      "startMs": 31455,
-      "endMs": 38138
+      "startMs": 34146,
+      "endMs": 41016
     },
     {
       "index": 4,
       "sahneId": "disil_uyum_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Bu siyah ceketi alıyorum cümlesi hangisidir? Birinci seçenek: Uzimam ovaj crna jaknu. İkinci seçenek: Uzimam ovu crnu jaknu. Hangisi doğru, düşün!",
-      "startMs": 38358,
-      "endMs": 50813
+      "startMs": 41236,
+      "endMs": 54289
     },
     {
       "index": 5,
       "sahneId": "disil_uyum_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Uzimam ovu crnu jaknu. Çünkü ceket anlamına gelen jakna dişildir; bu yüzden baştaki işaret de renk de onunla birlikte u ekini alır.",
-      "startMs": 52363,
-      "endMs": 62659
+      "startMs": 55839,
+      "endMs": 67999
     },
     {
       "index": 6,
       "sahneId": "beo_renk_ozet",
       "lang": "tr",
       "text": "İki özel noktayı da unutmayalım. Beyaz sözcüğü erkek yalında beo sir gibi o ile biter ama dişil ve nötrde asıl kök ortaya çıkar: bela košulja ve belo mleko.",
-      "startMs": 63019,
-      "endMs": 74695
+      "startMs": 68359,
+      "endMs": 81889
     },
     {
       "index": 7,
       "sahneId": "beo_renk_ozet",
       "lang": "tr",
       "text": "Mavi rengi var mı diye sorarken de içinde anlamındaki bulunma hâli kullanılır: Imate li ovo u plavoj boji? Özetle yakın ovaj, orta taj, uzak onaj ve dişil nesnede hepsi ovu crvenu majicu gibi uyumludur.",
-      "startMs": 74935,
-      "endMs": 88709
+      "startMs": 82129,
+      "endMs": 98179
     }
   ],
   "oyuncak": {

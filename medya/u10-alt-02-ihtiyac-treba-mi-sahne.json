@@ -9,7 +9,7 @@
       "altyaziBaslik": "mi/ti/mu/joj/nam/vam/im · Tekil treba vs Çoğul trebaju",
       "ornekSr": "Treba mi recept. · Trebaju mi lekovi.",
       "startMs": 220,
-      "endMs": 28508,
+      "endMs": 34930,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "mi/ti/mu/joj/nam/vam/im · Tekil treba vs Çoğul trebaju",
@@ -40,7 +40,7 @@
             ]
           },
           {
-            "ms": 15564,
+            "ms": 19720,
             "etiket": "Tekil (treba) vs Çoğul (trebaju) & Olumsuz",
             "aciklama": "Fiil gereken şeyin sayısına uyar: recept → treba; lekovi → trebaju.",
             "parcalar": [
@@ -72,8 +72,8 @@
       "baslik": "2. Özne vs Nesne Tuzağı",
       "altyaziBaslik": "Pijem vodu (nesne) ≠ Treba mi voda (özne — Aktif Tahmin)",
       "ornekSr": "Treba mi voda sada.",
-      "startMs": 28508,
-      "endMs": 59654,
+      "startMs": 34930,
+      "endMs": 73030,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -95,7 +95,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 28758
+            "gosterMs": 35180
           },
           {
             "baslik": "✓ Gereken Şey Yalın Öznedir (Nominativ)",
@@ -115,7 +115,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 33990
+            "gosterMs": 42340
           }
         ],
         "soru": {
@@ -138,10 +138,10 @@
           "yanlisMesaj": "✗ Tuzak! Treba mi sonrası nesne -u kullanılmaz → Treba mi voda sada.",
           "kilitDurum": "Cevap: Treba mi voda sada.",
           "kilitMesaj": "Doğru cevap: Treba mi voda sada. (Pijem vodu vs Treba mi voda).",
-          "soruBasMs": 39271,
-          "geriSayimBasMs": 51143,
-          "geriSayimBitMs": 52693,
-          "cevapBasMs": 52693
+          "soruBasMs": 49400,
+          "geriSayimBasMs": 62770,
+          "geriSayimBitMs": 64320,
+          "cevapBasMs": 64320
         }
       }
     },
@@ -150,8 +150,8 @@
       "baslik": "3. Soru & Özet",
       "altyaziBaslik": "Treba li vam pomoć? · mi Başta Olmaz · Özet",
       "ornekSr": "Da li vam treba pomoć?",
-      "startMs": 59654,
-      "endMs": 84057,
+      "startMs": 73030,
+      "endMs": 102630,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -172,7 +172,7 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 59854
+            "gosterMs": 73230
           },
           {
             "baslik": "Soru Kalıbı",
@@ -183,11 +183,11 @@
                 "rol": "warn"
               }
             ],
-            "gosterMs": 67625
+            "gosterMs": 80977
           }
         ],
         "ozetBaslik": "İHTİYAÇ İFADESİ ÖZETİ",
-        "ozetGosterMs": 77632,
+        "ozetGosterMs": 92798,
         "ozetParcalar": [
           {
             "metin": "mi/ti/mu/joj/nam/vam/im",
@@ -220,55 +220,55 @@
       "lang": "tr",
       "text": "Türkçede ilaca ihtiyacım var veya bana reçete lazım deriz. Sırpçada bu yapı tam olarak bana lazım mantığıyla kurulur. İhtiyacı olan kişiyi mi, ti, mu, joj, nam, vam, im kısa Dativ zamirleri gösterir.",
       "startMs": 220,
-      "endMs": 15324
+      "endMs": 19480
     },
     {
       "index": 2,
       "sahneId": "treba_donusum",
       "lang": "tr",
       "text": "Gereken şey tekilse Treba mi lek, çoğulsa Trebaju mi lekovi. kullanılır. Olumsuz yaparken ise başa ayrı olarak ne gelir: Ne treba mi recept. ve Ne trebaju nam tablete.",
-      "startMs": 15564,
-      "endMs": 28148
+      "startMs": 19720,
+      "endMs": 34570
     },
     {
       "index": 3,
       "sahneId": "treba_nominativ_tahmin",
       "lang": "tr",
       "text": "Türkçede suyu istiyorum derken u eki getiririz ve Sırpçada Pijem vodu. deriz. Ancak Treba mi kalıbında gereken şey nesne değil, cümlenin öznesidir.",
-      "startMs": 28508,
-      "endMs": 39051
+      "startMs": 34930,
+      "endMs": 49180
     },
     {
       "index": 4,
       "sahneId": "treba_nominativ_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Şimdi suya ihtiyacım var cümlesi hangisidir? Birinci seçenek: Treba mi vodu sada. İkinci seçenek: Treba mi voda sada. Hangisi doğru, düşün!",
-      "startMs": 39271,
-      "endMs": 51143
+      "startMs": 49400,
+      "endMs": 62770
     },
     {
       "index": 5,
       "sahneId": "treba_nominativ_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Treba mi voda sada. Çünkü su burada yalın özne konumundadır ve sonu a ile kalır.",
-      "startMs": 52693,
-      "endMs": 59294
+      "startMs": 64320,
+      "endMs": 72670
     },
     {
       "index": 6,
       "sahneId": "treba_soru_ozet",
       "lang": "tr",
       "text": "Yardıma ihtiyacınız var mı diye resmî sorarken ya Da li vam treba pomoć? ya da Treba li vam pomoć? deriz. Unutma, kısa mi zamiri başta kalamaz; günlük en doğal biçim Treba mi voda. şeklindedir.",
-      "startMs": 59654,
-      "endMs": 74148
+      "startMs": 73030,
+      "endMs": 87480
     },
     {
       "index": 7,
       "sahneId": "treba_soru_ozet",
       "lang": "tr",
       "text": "Özetle kişiyi mi, ti, joj, nam, vam, gereken şeyi yalın özne olarak koyarız: tekilde Treba mi termin, çoğulda Trebaju nam lekovi.",
-      "startMs": 74388,
-      "endMs": 83657
+      "startMs": 87720,
+      "endMs": 102230
     }
   ],
   "oyuncak": {

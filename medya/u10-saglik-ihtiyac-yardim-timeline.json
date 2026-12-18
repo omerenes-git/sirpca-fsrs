@@ -3,9 +3,9 @@
   "unite": "unite-10",
   "baslik": "Sağlık, İhtiyaç ve Yardım: Boli me, Treba mi, morati/treba da ve Emir Kipi",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 141912,
-  "durationInFrames": 4258,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr+cift_dil",
+  "totalMs": 190389,
+  "durationInFrames": 5712,
   "sahneler": [
     {
       "id": "boli_treba_kopru",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "Türkçe vs Sırpça Mantığı: Organ ve Gereken Şey Öznedir!",
       "ornekSr": "Boli me glava i treba mi odmor.",
       "startMs": 220,
-      "endMs": 30876,
+      "endMs": 36588,
       "startFrame": 7,
-      "endFrame": 926,
+      "endFrame": 1098,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede başım ağrıyor veya suya ihtiyacım var derken özne benimdir. Sırpçada mantık tamamen tersidir. Ağrıyan organ ve gereken şey cümlenin öznesidir; kelimesi kelimesine baş beni ağrıtıyor ve bana su lazım denir.",
           "startMs": 220,
-          "endMs": 15561,
+          "endMs": 16890,
           "startFrame": 7,
-          "endFrame": 467
+          "endFrame": 507
         },
         {
           "index": 2,
           "sahneId": "boli_treba_kopru",
           "lang": "tr",
           "text": "Bu yüzden ağrıda beni anlamına gelen me, ihtiyaçta ise bana anlamına gelen mi zamiri kullanılır. Özne tekilse Boli me glava. ve Treba mi voda, çoğulsa Bole me zubi. ve Trebaju mi lekovi. olur.",
-          "startMs": 15801,
-          "endMs": 30516,
-          "startFrame": 474,
-          "endFrame": 915
+          "startMs": 17130,
+          "endMs": 36228,
+          "startFrame": 514,
+          "endFrame": 1087
         }
       ]
     },
@@ -44,30 +44,30 @@
       "baslik": "2. morati da vs treba da",
       "altyaziBaslik": "moram/moramo da + çekim · Kişisiz treba da + se 2. Sıra",
       "ornekSr": "Moram da pijem vodu i treba da se odmaram.",
-      "startMs": 30876,
-      "endMs": 55192,
-      "startFrame": 926,
-      "endFrame": 1656,
+      "startMs": 36588,
+      "endMs": 71398,
+      "startFrame": 1098,
+      "endFrame": 2142,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "zorunluluk_donusum",
           "lang": "tr",
           "text": "Doktor önerisinde zorunluluk için morati fiili özneye göre çekilir ve ardından da ile çekimli fiil gelir: Moram da idem kod zubara. Olumsuz Ne moram da radim. yasak değil, zorunda değilim demektir.",
-          "startMs": 30876,
-          "endMs": 43632,
-          "startFrame": 926,
-          "endFrame": 1309
+          "startMs": 36588,
+          "endMs": 56558,
+          "startFrame": 1098,
+          "endFrame": 1697
         },
         {
           "index": 4,
           "sahneId": "zorunluluk_donusum",
           "lang": "tr",
           "text": "Gereklilik anlatan treba da kalıbı ise kişisizdir ve daima tekil kalır; dönüşlü se parçası bağlaçtan hemen sonra gelir: Treba da se odmaram. ve Treba da pijemo vodu.",
-          "startMs": 43872,
-          "endMs": 54832,
-          "startFrame": 1316,
-          "endFrame": 1645
+          "startMs": 56798,
+          "endMs": 71038,
+          "startFrame": 1704,
+          "endFrame": 2131
         }
       ]
     },
@@ -76,40 +76,40 @@
       "baslik": "3. Klitik & Hâl Tuzağı",
       "altyaziBaslik": "Treba mi voda (Nominativ) · leđa → bole · mi/me Başta Duramaz",
       "ornekSr": "Bole me leđa i treba mi voda.",
-      "startMs": 55192,
-      "endMs": 93520,
-      "startFrame": 1656,
-      "endFrame": 2806,
+      "startMs": 71398,
+      "endMs": 118538,
+      "startFrame": 2142,
+      "endFrame": 3556,
       "segmentler": [
         {
           "index": 5,
           "sahneId": "ihtiyac_tahmin",
           "lang": "tr",
           "text": "Öğrenciler iki şeyi sık karıştırır. Birincisi sırt anlamına gelen leđa sözcüğünü tekil sanmak, ikincisi ise ihtiyaç cümlesindeki suya u eki koyup nesne yapmaktır.",
-          "startMs": 55192,
-          "endMs": 66165,
-          "startFrame": 1656,
-          "endFrame": 1985
+          "startMs": 71398,
+          "endMs": 85158,
+          "startFrame": 2142,
+          "endFrame": 2555
         },
         {
           "index": 6,
           "sahneId": "ihtiyac_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Sırtım ağrıyor ve suya ihtiyacım var cümlesi hangisidir? Birinci seçenek: Boli me leđa i treba mi vodu. İkinci seçenek: Bole me leđa i treba mi voda. Hangisi doğru, düşün!",
-          "startMs": 66385,
-          "endMs": 80264,
-          "startFrame": 1992,
-          "endFrame": 2408
+          "startMs": 85378,
+          "endMs": 102778,
+          "startFrame": 2561,
+          "endFrame": 3083
         },
         {
           "index": 7,
           "sahneId": "ihtiyac_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Bole me leđa i treba mi voda. Çünkü leđa daima çoğuldur ve bole alır; su ise ihtiyaç kalıbında özne olduğu için voda olarak kalır.",
-          "startMs": 81814,
-          "endMs": 93160,
-          "startFrame": 2454,
-          "endFrame": 2795
+          "startMs": 104328,
+          "endMs": 118178,
+          "startFrame": 3130,
+          "endFrame": 3545
         }
       ]
     },
@@ -118,30 +118,30 @@
       "baslik": "4. Belirti, Sıfat & Emir",
       "altyaziBaslik": "Osećam se loše · Bolestan/Bolesna sam · Pijte! / Odmorite se!",
       "ornekSr": "Bolesna sam i osećam se loše.",
-      "startMs": 93520,
-      "endMs": 120039,
-      "startFrame": 2806,
-      "endFrame": 3601,
+      "startMs": 118538,
+      "endMs": 155228,
+      "startFrame": 3556,
+      "endFrame": 4657,
       "segmentler": [
         {
           "index": 8,
           "sahneId": "durum_araya_sikis",
           "lang": "tr",
           "text": "Kendini nasıl hissettiğini anlatırken Osećam se loše. veya Osećam se dobro. deriz; buradaki zarf kadın erkek fark etmez aynı kalır. Sıfat kullanırsak erkek Bolestan sam, kadın ise Bolesna sam. der.",
-          "startMs": 93520,
-          "endMs": 108005,
-          "startFrame": 2806,
-          "endFrame": 3240
+          "startMs": 118538,
+          "endMs": 139178,
+          "startFrame": 3556,
+          "endFrame": 4175
         },
         {
           "index": 9,
           "sahneId": "durum_araya_sikis",
           "lang": "tr",
           "text": "Belirtilerde ise Imam temperaturu. ve Imam kašalj. kalıpları kullanılır. Doktor ya da eczacı resmî tavsiyede çoğul emir verir: Pijte mnogo vode i odmarajte se!",
-          "startMs": 108245,
-          "endMs": 119679,
-          "startFrame": 3247,
-          "endFrame": 3590
+          "startMs": 139418,
+          "endMs": 154868,
+          "startFrame": 4183,
+          "endFrame": 4646
         }
       ]
     },
@@ -150,30 +150,30 @@
       "baslik": "5. Ünite 10 Özeti",
       "altyaziBaslik": "Boli/Bole me · Treba/Trebaju mi · Ünite 10 Altın Özet",
       "ornekSr": "Bole me zubi i treba mi lekar.",
-      "startMs": 120039,
-      "endMs": 141912,
-      "startFrame": 3601,
-      "endFrame": 4258,
+      "startMs": 155228,
+      "endMs": 190389,
+      "startFrame": 4657,
+      "endFrame": 5712,
       "segmentler": [
         {
           "index": 10,
           "sahneId": "u10_ozet",
           "lang": "tr",
           "text": "Düzensiz organ çoğullarını da cebimize koyalım: gözler oči, kulaklar uši, dişler zubi ve sırt leđa her zaman çoğul fiil bole ile kullanılır.",
-          "startMs": 120039,
-          "endMs": 130640,
-          "startFrame": 3601,
-          "endFrame": 3919
+          "startMs": 155228,
+          "endMs": 172478,
+          "startFrame": 4657,
+          "endFrame": 5174
         },
         {
           "index": 11,
           "sahneId": "u10_ozet",
           "lang": "tr",
           "text": "Özetle ağrıda Boli me glava. ve Bole me leđa, ihtiyaçta Treba mi lek. ve Trebaju mi lekovi, zorunlulukta Moram da se odmaram. kalıbını kurarız.",
-          "startMs": 130880,
-          "endMs": 141512,
-          "startFrame": 3926,
-          "endFrame": 4245
+          "startMs": 172718,
+          "endMs": 189989,
+          "startFrame": 5182,
+          "endFrame": 5700
         }
       ]
     }
@@ -185,109 +185,109 @@
       "lang": "tr",
       "text": "Türkçede başım ağrıyor veya suya ihtiyacım var derken özne benimdir. Sırpçada mantık tamamen tersidir. Ağrıyan organ ve gereken şey cümlenin öznesidir; kelimesi kelimesine baş beni ağrıtıyor ve bana su lazım denir.",
       "startMs": 220,
-      "endMs": 15561,
+      "endMs": 16890,
       "startFrame": 7,
-      "endFrame": 467
+      "endFrame": 507
     },
     {
       "index": 2,
       "sahneId": "boli_treba_kopru",
       "lang": "tr",
       "text": "Bu yüzden ağrıda beni anlamına gelen me, ihtiyaçta ise bana anlamına gelen mi zamiri kullanılır. Özne tekilse Boli me glava. ve Treba mi voda, çoğulsa Bole me zubi. ve Trebaju mi lekovi. olur.",
-      "startMs": 15801,
-      "endMs": 30516,
-      "startFrame": 474,
-      "endFrame": 915
+      "startMs": 17130,
+      "endMs": 36228,
+      "startFrame": 514,
+      "endFrame": 1087
     },
     {
       "index": 3,
       "sahneId": "zorunluluk_donusum",
       "lang": "tr",
       "text": "Doktor önerisinde zorunluluk için morati fiili özneye göre çekilir ve ardından da ile çekimli fiil gelir: Moram da idem kod zubara. Olumsuz Ne moram da radim. yasak değil, zorunda değilim demektir.",
-      "startMs": 30876,
-      "endMs": 43632,
-      "startFrame": 926,
-      "endFrame": 1309
+      "startMs": 36588,
+      "endMs": 56558,
+      "startFrame": 1098,
+      "endFrame": 1697
     },
     {
       "index": 4,
       "sahneId": "zorunluluk_donusum",
       "lang": "tr",
       "text": "Gereklilik anlatan treba da kalıbı ise kişisizdir ve daima tekil kalır; dönüşlü se parçası bağlaçtan hemen sonra gelir: Treba da se odmaram. ve Treba da pijemo vodu.",
-      "startMs": 43872,
-      "endMs": 54832,
-      "startFrame": 1316,
-      "endFrame": 1645
+      "startMs": 56798,
+      "endMs": 71038,
+      "startFrame": 1704,
+      "endFrame": 2131
     },
     {
       "index": 5,
       "sahneId": "ihtiyac_tahmin",
       "lang": "tr",
       "text": "Öğrenciler iki şeyi sık karıştırır. Birincisi sırt anlamına gelen leđa sözcüğünü tekil sanmak, ikincisi ise ihtiyaç cümlesindeki suya u eki koyup nesne yapmaktır.",
-      "startMs": 55192,
-      "endMs": 66165,
-      "startFrame": 1656,
-      "endFrame": 1985
+      "startMs": 71398,
+      "endMs": 85158,
+      "startFrame": 2142,
+      "endFrame": 2555
     },
     {
       "index": 6,
       "sahneId": "ihtiyac_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Sırtım ağrıyor ve suya ihtiyacım var cümlesi hangisidir? Birinci seçenek: Boli me leđa i treba mi vodu. İkinci seçenek: Bole me leđa i treba mi voda. Hangisi doğru, düşün!",
-      "startMs": 66385,
-      "endMs": 80264,
-      "startFrame": 1992,
-      "endFrame": 2408
+      "startMs": 85378,
+      "endMs": 102778,
+      "startFrame": 2561,
+      "endFrame": 3083
     },
     {
       "index": 7,
       "sahneId": "ihtiyac_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Bole me leđa i treba mi voda. Çünkü leđa daima çoğuldur ve bole alır; su ise ihtiyaç kalıbında özne olduğu için voda olarak kalır.",
-      "startMs": 81814,
-      "endMs": 93160,
-      "startFrame": 2454,
-      "endFrame": 2795
+      "startMs": 104328,
+      "endMs": 118178,
+      "startFrame": 3130,
+      "endFrame": 3545
     },
     {
       "index": 8,
       "sahneId": "durum_araya_sikis",
       "lang": "tr",
       "text": "Kendini nasıl hissettiğini anlatırken Osećam se loše. veya Osećam se dobro. deriz; buradaki zarf kadın erkek fark etmez aynı kalır. Sıfat kullanırsak erkek Bolestan sam, kadın ise Bolesna sam. der.",
-      "startMs": 93520,
-      "endMs": 108005,
-      "startFrame": 2806,
-      "endFrame": 3240
+      "startMs": 118538,
+      "endMs": 139178,
+      "startFrame": 3556,
+      "endFrame": 4175
     },
     {
       "index": 9,
       "sahneId": "durum_araya_sikis",
       "lang": "tr",
       "text": "Belirtilerde ise Imam temperaturu. ve Imam kašalj. kalıpları kullanılır. Doktor ya da eczacı resmî tavsiyede çoğul emir verir: Pijte mnogo vode i odmarajte se!",
-      "startMs": 108245,
-      "endMs": 119679,
-      "startFrame": 3247,
-      "endFrame": 3590
+      "startMs": 139418,
+      "endMs": 154868,
+      "startFrame": 4183,
+      "endFrame": 4646
     },
     {
       "index": 10,
       "sahneId": "u10_ozet",
       "lang": "tr",
       "text": "Düzensiz organ çoğullarını da cebimize koyalım: gözler oči, kulaklar uši, dişler zubi ve sırt leđa her zaman çoğul fiil bole ile kullanılır.",
-      "startMs": 120039,
-      "endMs": 130640,
-      "startFrame": 3601,
-      "endFrame": 3919
+      "startMs": 155228,
+      "endMs": 172478,
+      "startFrame": 4657,
+      "endFrame": 5174
     },
     {
       "index": 11,
       "sahneId": "u10_ozet",
       "lang": "tr",
       "text": "Özetle ağrıda Boli me glava. ve Bole me leđa, ihtiyaçta Treba mi lek. ve Trebaju mi lekovi, zorunlulukta Moram da se odmaram. kalıbını kurarız.",
-      "startMs": 130880,
-      "endMs": 141512,
-      "startFrame": 3926,
-      "endFrame": 4245
+      "startMs": 172718,
+      "endMs": 189989,
+      "startFrame": 5182,
+      "endFrame": 5700
     }
   ]
 }

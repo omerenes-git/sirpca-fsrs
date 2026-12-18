@@ -9,7 +9,7 @@
       "altyaziBaslik": "morati Şahsa Çekilir · treba da Kişisizdir (Değişmez)",
       "ornekSr": "Moram da pijem vodu. · Treba da se odmaram.",
       "startMs": 220,
-      "endMs": 28845,
+      "endMs": 34720,
       "sablon": "formul_sandvic",
       "veri": {
         "ustBaslik": "Zorunluluk vs Gereklilik Formülü",
@@ -25,37 +25,37 @@
             "metin": "da (+ se)",
             "alt": "se hemen da ardında",
             "rol": "warn",
-            "gosterMs": 14054
+            "gosterMs": 16890
           },
           {
             "metin": "pijem / idemo",
             "alt": "çekimli fiil!",
             "rol": "ok",
-            "gosterMs": 19104
+            "gosterMs": 23004
           }
         ],
         "sonuc": {
           "metin": "Treba da se odmaram.",
           "alt": "Dinlenmem gerekiyor (kişisiz treba)",
-          "gosterMs": 21991
+          "gosterMs": 26498
         },
         "ornekler": [
           {
             "on": "biz → ",
             "vurgulu": "Moramo da se odmaramo.",
-            "gosterMs": 24155
+            "gosterMs": 29119
           },
           {
             "on": "onlar → ",
             "vurgulu": "Oni moraju da piju vodu.",
-            "gosterMs": 25887
+            "gosterMs": 31215
           }
         ],
         "istisna": {
           "kural": "ne moram da ≠ Yasak: ",
           "aciklama": "Yalnızca zorunluluk yokluğu → ",
           "ornekler": "Ne moram da radim danas.",
-          "gosterMs": 26320
+          "gosterMs": 31739
         }
       }
     },
@@ -64,8 +64,8 @@
       "baslik": "2. Mastar & se Sırası Tuzağı",
       "altyaziBaslik": "da + Çekimli Fiil ve se da'dan Hemen Sonra (Aktif Tahmin)",
       "ornekSr": "Sutra moram da idem kod zubara.",
-      "startMs": 28845,
-      "endMs": 61878,
+      "startMs": 34720,
+      "endMs": 72510,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -87,7 +87,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 29095
+            "gosterMs": 34970
           },
           {
             "baslik": "✓ moramo + da + se + odmaramo",
@@ -107,7 +107,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 34393
+            "gosterMs": 40700
           }
         ],
         "soru": {
@@ -130,10 +130,10 @@
           "yanlisMesaj": "✗ Tuzak! Ekavski kalıpta da + se + çekimli fiil gerekir → Moramo da se odmaramo.",
           "kilitDurum": "Cevap: Moramo da se odmaramo.",
           "kilitMesaj": "Doğru cevap: Moramo da se odmaramo.",
-          "soruBasMs": 39735,
-          "geriSayimBasMs": 51285,
-          "geriSayimBitMs": 52835,
-          "cevapBasMs": 52835
+          "soruBasMs": 46440,
+          "geriSayimBasMs": 60550,
+          "geriSayimBitMs": 62100,
+          "cevapBasMs": 62100
         }
       }
     },
@@ -142,8 +142,8 @@
       "baslik": "3. Olumsuz Farkı & Özet",
       "altyaziBaslik": "ne moram da (zorunda değilim) · treba da · moći da",
       "ornekSr": "Ne moram da radim danas, pa mogu da idem u apoteku.",
-      "startMs": 61878,
-      "endMs": 84127,
+      "startMs": 72510,
+      "endMs": 100200,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -156,7 +156,7 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 62078
+            "gosterMs": 72710
           },
           {
             "baslik": "Diş Hekimi & Olumsuz",
@@ -167,11 +167,11 @@
                 "rol": "warn"
               }
             ],
-            "gosterMs": 68830
+            "gosterMs": 80721
           }
         ],
         "ozetBaslik": "ZORUNLULUK & GEREKLİLİK ÖZETİ",
-        "ozetGosterMs": 77897,
+        "ozetGosterMs": 91922,
         "ozetParcalar": [
           {
             "metin": "moram da + çekimli fiil",
@@ -204,55 +204,55 @@
       "lang": "tr",
       "text": "Türkçedeki zorundayım veya malıyım anlamını Sırpçada morati fiili verir ve özneye göre çekilir: moram, moraš, mora, moramo, morate, moraju. Arkasından da bağlacı ve yine şahsa göre çekilen fiil gelir.",
       "startMs": 220,
-      "endMs": 13814
+      "endMs": 16650
     },
     {
       "index": 2,
       "sahneId": "morati_sandvic",
       "lang": "tr",
       "text": "Türkçedeki gerekiyor karşılığı ise treba da yapısıdır ve eylemle kullanıldığında kişisiz kalıp hiç değişmez. Bu yüzden biz için Moramo da idemo. deriz ama gereklilikte hep Treba da pijemo vodu. kalıbını kullanırız.",
-      "startMs": 14054,
-      "endMs": 28485
+      "startMs": 16890,
+      "endMs": 34360
     },
     {
       "index": 3,
       "sahneId": "treba_se_tahmin",
       "lang": "tr",
       "text": "Burada iki ayrı tuzağa dikkat edelim. Birincisi Ekavski konuşmada da olmadan mastar bırakmak, ikincisi ise dönüşlü se parçasını fiilin sonuna atmaktır.",
-      "startMs": 28845,
-      "endMs": 39515
+      "startMs": 34720,
+      "endMs": 46220
     },
     {
       "index": 4,
       "sahneId": "treba_se_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Dinlenmek zorundayız cümlesi hangisidir? Birinci seçenek: Moramo odmarati se. İkinci seçenek: Moramo da se odmaramo. Hangisi doğru, düşün!",
-      "startMs": 39735,
-      "endMs": 51285
+      "startMs": 46440,
+      "endMs": 60550
     },
     {
       "index": 5,
       "sahneId": "treba_se_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Moramo da se odmaramo. Bağlaçtan hemen sonra kısa se gelir ve fiil biz kişisine göre odmaramo olur.",
-      "startMs": 52835,
-      "endMs": 61518
+      "startMs": 62100,
+      "endMs": 72150
     },
     {
       "index": 6,
       "sahneId": "zorunluluk_ozet",
       "lang": "tr",
       "text": "Türkçede çalışmamalıyım ile çalışmak zorunda değilim ayrı şeylerdir. Sırpçada Ne moram da radim danas. daima bugün çalışmak zorunda değilim demektir; yani yasak değil serbestlik bildirir.",
-      "startMs": 61878,
-      "endMs": 74518
+      "startMs": 72510,
+      "endMs": 87440
     },
     {
       "index": 7,
       "sahneId": "zorunluluk_ozet",
       "lang": "tr",
       "text": "Özetle zorunluluk moram da, zorunlu olmama ne moram da, kişisiz gereklilik ise treba da ve dönüşlü fiilde da se sırasıyla kurulur.",
-      "startMs": 74758,
-      "endMs": 83727
+      "startMs": 87680,
+      "endMs": 99800
     }
   ],
   "oyuncak": {

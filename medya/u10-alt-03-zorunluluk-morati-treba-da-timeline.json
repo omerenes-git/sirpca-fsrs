@@ -3,9 +3,9 @@
   "unite": "unite-10",
   "baslik": "Zorunluluk ve Gereklilik (morati da vs treba da vs ne moram da)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 84127,
-  "durationInFrames": 2524,
+  "motor": "gemini-3.8-flash-lite-tts/Zephyr+cift_dil",
+  "totalMs": 100200,
+  "durationInFrames": 3006,
   "sahneler": [
     {
       "id": "morati_sandvic",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "morati Şahsa Çekilir · treba da Kişisizdir (Değişmez)",
       "ornekSr": "Moram da pijem vodu. · Treba da se odmaram.",
       "startMs": 220,
-      "endMs": 28845,
+      "endMs": 34720,
       "startFrame": 7,
-      "endFrame": 865,
+      "endFrame": 1042,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçedeki zorundayım veya malıyım anlamını Sırpçada morati fiili verir ve özneye göre çekilir: moram, moraš, mora, moramo, morate, moraju. Arkasından da bağlacı ve yine şahsa göre çekilen fiil gelir.",
           "startMs": 220,
-          "endMs": 13814,
+          "endMs": 16650,
           "startFrame": 7,
-          "endFrame": 414
+          "endFrame": 500
         },
         {
           "index": 2,
           "sahneId": "morati_sandvic",
           "lang": "tr",
           "text": "Türkçedeki gerekiyor karşılığı ise treba da yapısıdır ve eylemle kullanıldığında kişisiz kalıp hiç değişmez. Bu yüzden biz için Moramo da idemo. deriz ama gereklilikte hep Treba da pijemo vodu. kalıbını kullanırız.",
-          "startMs": 14054,
-          "endMs": 28485,
-          "startFrame": 422,
-          "endFrame": 855
+          "startMs": 16890,
+          "endMs": 34360,
+          "startFrame": 507,
+          "endFrame": 1031
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Mastar & se Sırası Tuzağı",
       "altyaziBaslik": "da + Çekimli Fiil ve se da'dan Hemen Sonra (Aktif Tahmin)",
       "ornekSr": "Sutra moram da idem kod zubara.",
-      "startMs": 28845,
-      "endMs": 61878,
-      "startFrame": 865,
-      "endFrame": 1856,
+      "startMs": 34720,
+      "endMs": 72510,
+      "startFrame": 1042,
+      "endFrame": 2175,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "treba_se_tahmin",
           "lang": "tr",
           "text": "Burada iki ayrı tuzağa dikkat edelim. Birincisi Ekavski konuşmada da olmadan mastar bırakmak, ikincisi ise dönüşlü se parçasını fiilin sonuna atmaktır.",
-          "startMs": 28845,
-          "endMs": 39515,
-          "startFrame": 865,
-          "endFrame": 1185
+          "startMs": 34720,
+          "endMs": 46220,
+          "startFrame": 1042,
+          "endFrame": 1387
         },
         {
           "index": 4,
           "sahneId": "treba_se_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Dinlenmek zorundayız cümlesi hangisidir? Birinci seçenek: Moramo odmarati se. İkinci seçenek: Moramo da se odmaramo. Hangisi doğru, düşün!",
-          "startMs": 39735,
-          "endMs": 51285,
-          "startFrame": 1192,
-          "endFrame": 1539
+          "startMs": 46440,
+          "endMs": 60550,
+          "startFrame": 1393,
+          "endFrame": 1816
         },
         {
           "index": 5,
           "sahneId": "treba_se_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Moramo da se odmaramo. Bağlaçtan hemen sonra kısa se gelir ve fiil biz kişisine göre odmaramo olur.",
-          "startMs": 52835,
-          "endMs": 61518,
-          "startFrame": 1585,
-          "endFrame": 1846
+          "startMs": 62100,
+          "endMs": 72150,
+          "startFrame": 1863,
+          "endFrame": 2164
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Olumsuz Farkı & Özet",
       "altyaziBaslik": "ne moram da (zorunda değilim) · treba da · moći da",
       "ornekSr": "Ne moram da radim danas, pa mogu da idem u apoteku.",
-      "startMs": 61878,
-      "endMs": 84127,
-      "startFrame": 1856,
-      "endFrame": 2524,
+      "startMs": 72510,
+      "endMs": 100200,
+      "startFrame": 2175,
+      "endFrame": 3006,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "zorunluluk_ozet",
           "lang": "tr",
           "text": "Türkçede çalışmamalıyım ile çalışmak zorunda değilim ayrı şeylerdir. Sırpçada Ne moram da radim danas. daima bugün çalışmak zorunda değilim demektir; yani yasak değil serbestlik bildirir.",
-          "startMs": 61878,
-          "endMs": 74518,
-          "startFrame": 1856,
-          "endFrame": 2236
+          "startMs": 72510,
+          "endMs": 87440,
+          "startFrame": 2175,
+          "endFrame": 2623
         },
         {
           "index": 7,
           "sahneId": "zorunluluk_ozet",
           "lang": "tr",
           "text": "Özetle zorunluluk moram da, zorunlu olmama ne moram da, kişisiz gereklilik ise treba da ve dönüşlü fiilde da se sırasıyla kurulur.",
-          "startMs": 74758,
-          "endMs": 83727,
-          "startFrame": 2243,
-          "endFrame": 2512
+          "startMs": 87680,
+          "endMs": 99800,
+          "startFrame": 2630,
+          "endFrame": 2994
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçedeki zorundayım veya malıyım anlamını Sırpçada morati fiili verir ve özneye göre çekilir: moram, moraš, mora, moramo, morate, moraju. Arkasından da bağlacı ve yine şahsa göre çekilen fiil gelir.",
       "startMs": 220,
-      "endMs": 13814,
+      "endMs": 16650,
       "startFrame": 7,
-      "endFrame": 414
+      "endFrame": 500
     },
     {
       "index": 2,
       "sahneId": "morati_sandvic",
       "lang": "tr",
       "text": "Türkçedeki gerekiyor karşılığı ise treba da yapısıdır ve eylemle kullanıldığında kişisiz kalıp hiç değişmez. Bu yüzden biz için Moramo da idemo. deriz ama gereklilikte hep Treba da pijemo vodu. kalıbını kullanırız.",
-      "startMs": 14054,
-      "endMs": 28485,
-      "startFrame": 422,
-      "endFrame": 855
+      "startMs": 16890,
+      "endMs": 34360,
+      "startFrame": 507,
+      "endFrame": 1031
     },
     {
       "index": 3,
       "sahneId": "treba_se_tahmin",
       "lang": "tr",
       "text": "Burada iki ayrı tuzağa dikkat edelim. Birincisi Ekavski konuşmada da olmadan mastar bırakmak, ikincisi ise dönüşlü se parçasını fiilin sonuna atmaktır.",
-      "startMs": 28845,
-      "endMs": 39515,
-      "startFrame": 865,
-      "endFrame": 1185
+      "startMs": 34720,
+      "endMs": 46220,
+      "startFrame": 1042,
+      "endFrame": 1387
     },
     {
       "index": 4,
       "sahneId": "treba_se_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Dinlenmek zorundayız cümlesi hangisidir? Birinci seçenek: Moramo odmarati se. İkinci seçenek: Moramo da se odmaramo. Hangisi doğru, düşün!",
-      "startMs": 39735,
-      "endMs": 51285,
-      "startFrame": 1192,
-      "endFrame": 1539
+      "startMs": 46440,
+      "endMs": 60550,
+      "startFrame": 1393,
+      "endFrame": 1816
     },
     {
       "index": 5,
       "sahneId": "treba_se_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Moramo da se odmaramo. Bağlaçtan hemen sonra kısa se gelir ve fiil biz kişisine göre odmaramo olur.",
-      "startMs": 52835,
-      "endMs": 61518,
-      "startFrame": 1585,
-      "endFrame": 1846
+      "startMs": 62100,
+      "endMs": 72150,
+      "startFrame": 1863,
+      "endFrame": 2164
     },
     {
       "index": 6,
       "sahneId": "zorunluluk_ozet",
       "lang": "tr",
       "text": "Türkçede çalışmamalıyım ile çalışmak zorunda değilim ayrı şeylerdir. Sırpçada Ne moram da radim danas. daima bugün çalışmak zorunda değilim demektir; yani yasak değil serbestlik bildirir.",
-      "startMs": 61878,
-      "endMs": 74518,
-      "startFrame": 1856,
-      "endFrame": 2236
+      "startMs": 72510,
+      "endMs": 87440,
+      "startFrame": 2175,
+      "endFrame": 2623
     },
     {
       "index": 7,
       "sahneId": "zorunluluk_ozet",
       "lang": "tr",
       "text": "Özetle zorunluluk moram da, zorunlu olmama ne moram da, kişisiz gereklilik ise treba da ve dönüşlü fiilde da se sırasıyla kurulur.",
-      "startMs": 74758,
-      "endMs": 83727,
-      "startFrame": 2243,
-      "endFrame": 2512
+      "startMs": 87680,
+      "endMs": 99800,
+      "startFrame": 2630,
+      "endFrame": 2994
     }
   ]
 }

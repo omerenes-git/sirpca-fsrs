@@ -1787,11 +1787,11 @@
         "kisaBaslik": "1. Fiyat & Para Birimi",
         "baslik": "Fiyat Sorma (košta / koštaju), Para Birimleri ve Büyük Sayılar",
         "altBaslik": "tekil košta · çoğul koštaju · pantalone su · dinar/dinara · hiljadu dinara",
-        "sureMs": 111824,
+        "sureMs": 118830,
         "mp3": "./medya/u08-alt-01-fiyat-para-birimi.mp3",
         "timelineUrl": "./medya/u08-alt-01-fiyat-para-birimi-timeline.json",
         "veriUrl": "./medya/u08-alt-01-fiyat-para-birimi-sahne.json",
-        "mp3Bayt": 895149,
+        "mp3Bayt": 951213,
         "konuBaslikEs": [
           "1) fiyat sorma",
           "para birimleri"
@@ -1807,21 +1807,21 @@
             "id": "fiyat_tekil_cogul",
             "baslik": "1. košta / koštaju",
             "startMs": 220,
-            "endMs": 31958,
+            "endMs": 34070,
             "ornekSr": "Koliko košta ova jakna? · Koliko koštaju ove cipele?"
           },
           {
             "id": "para_birimi_tahmin",
             "baslik": "2. Para Birimi Tuzağı",
-            "startMs": 31958,
-            "endMs": 83007,
+            "startMs": 34070,
+            "endMs": 83810,
             "ornekSr": "Ova jakna košta hiljadu dinara."
           },
           {
             "id": "fiyat_tepki_ozet",
             "baslik": "3. Fiyat Tepkisi & Özet",
-            "startMs": 83007,
-            "endMs": 111824,
+            "startMs": 83810,
+            "endMs": 118830,
             "ornekSr": "Skupo je! · Ove cipele su veoma skupe."
           }
         ]
@@ -1833,11 +1833,11 @@
         "kisaBaslik": "2. İşaret & Sıfatlı Nesne",
         "baslik": "İşaret Sıfatları (ovaj / taj / onaj) ve Sıfatlı Akuzativ Uyumu",
         "altBaslik": "ovaj/ova/ovo · taj/ta/to · onaj/ona/ono · ovu crvenu majicu · beo→bela · u plavoj boji",
-        "sureMs": 89109,
+        "sureMs": 98579,
         "mp3": "./medya/u08-alt-02-isaret-sifatlari-akuzativ.mp3",
         "timelineUrl": "./medya/u08-alt-02-isaret-sifatlari-akuzativ-timeline.json",
         "veriUrl": "./medya/u08-alt-02-isaret-sifatlari-akuzativ-sahne.json",
-        "mp3Bayt": 713325,
+        "mp3Bayt": 789165,
         "konuBaslikEs": [
           "2) işaret sıfatları",
           "sıfatlı nesne uyumu"
@@ -1853,21 +1853,21 @@
             "id": "isaret_mesafe_donusum",
             "baslik": "1. Bu / Şu / O & Nesne",
             "startMs": 220,
-            "endMs": 31455,
+            "endMs": 34146,
             "ornekSr": "Ova crvena majica → Kupujem ovu crvenu majicu."
           },
           {
             "id": "disil_uyum_tahmin",
             "baslik": "2. Uyum Tuzağı",
-            "startMs": 31455,
-            "endMs": 63019,
+            "startMs": 34146,
+            "endMs": 68359,
             "ornekSr": "Uzimam ovu crnu jaknu."
           },
           {
             "id": "beo_renk_ozet",
             "baslik": "3. beo & Renk Lokativi",
-            "startMs": 63019,
-            "endMs": 89109,
+            "startMs": 68359,
+            "endMs": 98579,
             "ornekSr": "Imate li ovo u plavoj boji?"
           }
         ]
@@ -1879,11 +1879,11 @@
         "kisaBaslik": "3. moći & İzin Sorusu",
         "baslik": "İzin ve Yeterlik: moći (mogu / možeš…) + da + Çekimli Fiil",
         "altBaslik": "mogu · možeš · može · možemo · možete · mogu · Mogu li da probam? vs Mogu li probati?",
-        "sureMs": 87014,
+        "sureMs": 97867,
         "mp3": "./medya/u08-alt-03-moci-izin-yeterlik.mp3",
         "timelineUrl": "./medya/u08-alt-03-moci-izin-yeterlik-timeline.json",
         "veriUrl": "./medya/u08-alt-03-moci-izin-yeterlik-sahne.json",
-        "mp3Bayt": 696621,
+        "mp3Bayt": 783405,
         "konuBaslikEs": [
           "3) izin ve yeterlik",
           "moći + da"
@@ -1899,21 +1899,21 @@
             "id": "moci_kopru",
             "baslik": "1. moći + da + Fiil",
             "startMs": 220,
-            "endMs": 26026,
+            "endMs": 30410,
             "ornekSr": "Mogu li da probam ovu suknju?"
           },
           {
             "id": "moci_li_tahmin",
             "baslik": "2. Soru Parçacığı Tuzağı",
-            "startMs": 26026,
-            "endMs": 62862,
+            "startMs": 30410,
+            "endMs": 71280,
             "ornekSr": "Mogu li da probam ovu košulju?"
           },
           {
             "id": "moci_gorunus_ozet",
             "baslik": "3. Çekim & Görünüş",
-            "startMs": 62862,
-            "endMs": 87014,
+            "startMs": 71280,
+            "endMs": 97867,
             "ornekSr": "Možete li da mi pomognete?"
           }
         ]
@@ -1925,11 +1925,11 @@
         "kisaBaslik": "4. Çoğul Nesne & Ödeme",
         "baslik": "Çoğul Nesne (Akuzativ çoğul) ve Ödeme Aracı (Instrumental)",
         "altBaslik": "majice / cipele · sendviči → sendviče · dva sendviča · karticom / gotovinom (sa yok)",
-        "sureMs": 85975,
+        "sureMs": 100270,
         "mp3": "./medya/u08-alt-04-cogul-nesne-odeme-araci.mp3",
         "timelineUrl": "./medya/u08-alt-04-cogul-nesne-odeme-araci-timeline.json",
         "veriUrl": "./medya/u08-alt-04-cogul-nesne-odeme-araci-sahne.json",
-        "mp3Bayt": 688365,
+        "mp3Bayt": 802605,
         "konuBaslikEs": [
           "4) çoğul nesne",
           "ödeme aracı"
@@ -1946,21 +1946,21 @@
             "id": "cogul_nesne_donusum",
             "baslik": "1. Çoğul Nesne Ekleri",
             "startMs": 220,
-            "endMs": 28238,
+            "endMs": 31220,
             "ornekSr": "Kupujem sveže jabuke i sendviče."
           },
           {
             "id": "odeme_instrumental_tahmin",
             "baslik": "2. Ödeme Aracı Tuzağı",
-            "startMs": 28238,
-            "endMs": 62027,
+            "startMs": 31220,
+            "endMs": 68730,
             "ornekSr": "Plaćam gotovinom na kasi."
           },
           {
             "id": "cogul_odeme_ozet",
             "baslik": "3. Sayı Farkı & Özet",
-            "startMs": 62027,
-            "endMs": 85975,
+            "startMs": 68730,
+            "endMs": 100270,
             "ornekSr": "Kupujem dva sendviča i plaćam karticom."
           }
         ]
@@ -1974,11 +1974,11 @@
         "kisaBaslik": "1. Hareket & Görünüş",
         "baslik": "Hareket Fiilleri ve Görünüş Farkı (ići, putovati, dolaziti ↔ doći, stići)",
         "altBaslik": "idem/idu · putujem/putuju · dolazim (süreç) vs dođem / stignem (tek varış)",
-        "sureMs": 92591,
+        "sureMs": 102656,
         "mp3": "./medya/u09-alt-01-hareket-fiilleri-gorunus.mp3",
         "timelineUrl": "./medya/u09-alt-01-hareket-fiilleri-gorunus-timeline.json",
         "veriUrl": "./medya/u09-alt-01-hareket-fiilleri-gorunus-sahne.json",
-        "mp3Bayt": 741357,
+        "mp3Bayt": 821805,
         "konuBaslikEs": [
           "1) hareket fiilleri",
           "görünüş farkı"
@@ -1994,21 +1994,21 @@
             "id": "hareket_kopru",
             "baslik": "1. Süreç vs Tek Varış",
             "startMs": 220,
-            "endMs": 30273,
+            "endMs": 34320,
             "ornekSr": "Svaki dan dolazim autobusom. · Mogu da dođem u pet."
           },
           {
             "id": "gorunus_tahmin",
             "baslik": "2. Görünüş Tuzağı",
-            "startMs": 30273,
-            "endMs": 68673,
+            "startMs": 34320,
+            "endMs": 73656,
             "ornekSr": "Mogu da dođem danas u šest."
           },
           {
             "id": "hareket_ozet",
             "baslik": "3. Çekimler & Özet",
-            "startMs": 68673,
-            "endMs": 92591,
+            "startMs": 73656,
+            "endMs": 102656,
             "ornekSr": "Oni putuju vozom, a mi idemo peške."
           }
         ]
@@ -2020,11 +2020,11 @@
         "kisaBaslik": "2. Araç Hâli & peške",
         "baslik": "Araç Hâli (Instrumental sredstva: autobusom, taksijem, kolima) ve peške",
         "altBaslik": "edatsız -om/-em · metroom · taksijem · kolima · yürüyerek peške",
-        "sureMs": 84520,
+        "sureMs": 101600,
         "mp3": "./medya/u09-alt-02-arac-hali-peske.mp3",
         "timelineUrl": "./medya/u09-alt-02-arac-hali-peske-timeline.json",
         "veriUrl": "./medya/u09-alt-02-arac-hali-peske-sahne.json",
-        "mp3Bayt": 676653,
+        "mp3Bayt": 813357,
         "konuBaslikEs": [
           "2) araç hâli",
           "Instrumental sredstva"
@@ -2040,21 +2040,21 @@
             "id": "arac_donusum",
             "baslik": "1. Araç Ekleri",
             "startMs": 220,
-            "endMs": 28718,
+            "endMs": 33440,
             "ornekSr": "Idem autobusom, taksijem ili kolima."
           },
           {
             "id": "peske_tahmin",
             "baslik": "2. peške & sa Tuzağı",
-            "startMs": 28718,
-            "endMs": 63336,
+            "startMs": 33440,
+            "endMs": 75010,
             "ornekSr": "Ne idem autobusom, idem peške."
           },
           {
             "id": "arac_ozet",
             "baslik": "3. Tam Liste & Özet",
-            "startMs": 63336,
-            "endMs": 84520,
+            "startMs": 75010,
+            "endMs": 101600,
             "ornekSr": "Idu u centar metroom."
           }
         ]
@@ -2066,11 +2066,11 @@
         "kisaBaslik": "3. Nerede / Nereye / Nereden",
         "baslik": "Nerede, Nereye, Nereden? (gde · kuda · odakle ve u/na/iz/do)",
         "altBaslik": "Gde (u/na + Lokativ) · Kuda (u/na + Akuzativ) · Odakle (iz/sa + Genitiv) · do + Genitiv",
-        "sureMs": 92236,
+        "sureMs": 115140,
         "mp3": "./medya/u09-alt-03-yer-yon-kaynak.mp3",
         "timelineUrl": "./medya/u09-alt-03-yer-yon-kaynak-timeline.json",
         "veriUrl": "./medya/u09-alt-03-yer-yon-kaynak-sahne.json",
-        "mp3Bayt": 738477,
+        "mp3Bayt": 921645,
         "konuBaslikEs": [
           "3) nerede, nereye, nereden",
           "gde, kuda, odakle"
@@ -2086,21 +2086,21 @@
             "id": "uc_hal_donusum",
             "baslik": "1. Yer, Yön ve Çıkış",
             "startMs": 220,
-            "endMs": 31118,
+            "endMs": 39550,
             "ornekSr": "Živim u Beogradu. · Idem u Beograd. · Dolazim iz Beograda."
           },
           {
             "id": "yon_lokativ_tahmin",
             "baslik": "2. Yön vs Konum Tuzağı",
-            "startMs": 31118,
-            "endMs": 66904,
+            "startMs": 39550,
+            "endMs": 80090,
             "ornekSr": "Sutra idem u Beograd."
           },
           {
             "id": "u_na_ozet",
             "baslik": "3. u vs na & Özet",
-            "startMs": 66904,
-            "endMs": 92236,
+            "startMs": 80090,
+            "endMs": 115140,
             "ornekSr": "Idemo na trg, a zatim do stanice."
           }
         ]
@@ -2112,11 +2112,11 @@
         "kisaBaslik": "4. Yol Tarifi & Emir",
         "baslik": "Yol Tarifi ve Emir Kipi (Idite · Skrenite · Pređite + na semaforu)",
         "altBaslik": "resmî -te (Idite / Skrenite / Pređite) vs samimi (Idi / Skreni / Pređi) · na + Lokativ",
-        "sureMs": 89143,
+        "sureMs": 114600,
         "mp3": "./medya/u09-alt-04-yol-tarifi-emir.mp3",
         "timelineUrl": "./medya/u09-alt-04-yol-tarifi-emir-timeline.json",
         "veriUrl": "./medya/u09-alt-04-yol-tarifi-emir-sahne.json",
-        "mp3Bayt": 713709,
+        "mp3Bayt": 917229,
         "konuBaslikEs": [
           "4) yol tarifi ve emir kipi",
           "idite, skrenite, pređite"
@@ -2132,21 +2132,21 @@
             "id": "emir_kopru",
             "baslik": "1. Resmî vs Samimi Emir",
             "startMs": 220,
-            "endMs": 28280,
+            "endMs": 34410,
             "ornekSr": "Idite pravo, pa skrenite levo."
           },
           {
             "id": "emir_konum_tahmin",
             "baslik": "2. Emir & Konum Tuzağı",
-            "startMs": 28280,
-            "endMs": 65372,
+            "startMs": 34410,
+            "endMs": 77250,
             "ornekSr": "Skrenite levo na raskrsnici."
           },
           {
             "id": "tarif_ozet",
             "baslik": "3. Dönüş Noktaları & Özet",
-            "startMs": 65372,
-            "endMs": 89143,
+            "startMs": 77250,
+            "endMs": 114600,
             "ornekSr": "Stanica je pored parka, a izlaz je desno."
           }
         ]
@@ -2160,11 +2160,11 @@
         "kisaBaslik": "1. Ağrı (Boli me)",
         "baslik": "Ağrı İfadesi ve Kısa Zamir (Boli me / Bole me + Nominativ)",
         "altBaslik": "me = beni (Akuzativ) · ağrıyan organ öznedir · tekil boli vs çoğul bole (leđa, oči, uši)",
-        "sureMs": 86037,
+        "sureMs": 101150,
         "mp3": "./medya/u10-alt-01-agri-boli-me.mp3",
         "timelineUrl": "./medya/u10-alt-01-agri-boli-me-timeline.json",
         "veriUrl": "./medya/u10-alt-01-agri-boli-me-sahne.json",
-        "mp3Bayt": 688941,
+        "mp3Bayt": 809709,
         "konuBaslikEs": [
           "1) ağrı ifadesi",
           "boli me / bole me"
@@ -2180,21 +2180,21 @@
             "id": "boli_kopru",
             "baslik": "1. Yapı Mantığı",
             "startMs": 220,
-            "endMs": 30007,
+            "endMs": 33040,
             "ornekSr": "Boli me glava. · Bole me zubi."
           },
           {
             "id": "leda_tahmin",
             "baslik": "2. Çoğul Organ Tuzağı",
-            "startMs": 30007,
-            "endMs": 63622,
+            "startMs": 33040,
+            "endMs": 73220,
             "ornekSr": "Bole me leđa."
           },
           {
             "id": "agri_ozet",
             "baslik": "3. Özet",
-            "startMs": 63622,
-            "endMs": 86037,
+            "startMs": 73220,
+            "endMs": 101150,
             "ornekSr": "Boli me stomak, a bole me uši."
           }
         ]
@@ -2206,11 +2206,11 @@
         "kisaBaslik": "2. İhtiyaç (Treba mi)",
         "baslik": "İhtiyaç İfadesi ve Dativ Zamir (Treba mi / Trebaju mi + Nominativ)",
         "altBaslik": "mi/ti/mu/joj/nam/vam/im = bana/sana/ona… · gereken şey Nominativ (voda, vodu değil!) · ne treba mi",
-        "sureMs": 84057,
+        "sureMs": 102630,
         "mp3": "./medya/u10-alt-02-ihtiyac-treba-mi.mp3",
         "timelineUrl": "./medya/u10-alt-02-ihtiyac-treba-mi-timeline.json",
         "veriUrl": "./medya/u10-alt-02-ihtiyac-treba-mi-sahne.json",
-        "mp3Bayt": 673005,
+        "mp3Bayt": 821613,
         "konuBaslikEs": [
           "2) ihtiyaç ifadesi",
           "treba mi / trebaju mi"
@@ -2226,21 +2226,21 @@
             "id": "treba_donusum",
             "baslik": "1. Dativ Zamir + Özne",
             "startMs": 220,
-            "endMs": 28508,
+            "endMs": 34930,
             "ornekSr": "Treba mi recept. · Trebaju mi lekovi."
           },
           {
             "id": "treba_nominativ_tahmin",
             "baslik": "2. Özne vs Nesne Tuzağı",
-            "startMs": 28508,
-            "endMs": 59654,
+            "startMs": 34930,
+            "endMs": 73030,
             "ornekSr": "Treba mi voda sada."
           },
           {
             "id": "treba_soru_ozet",
             "baslik": "3. Soru & Özet",
-            "startMs": 59654,
-            "endMs": 84057,
+            "startMs": 73030,
+            "endMs": 102630,
             "ornekSr": "Da li vam treba pomoć?"
           }
         ]
@@ -2252,11 +2252,11 @@
         "kisaBaslik": "3. morati da / treba da",
         "baslik": "Zorunluluk ve Gereklilik (morati da vs treba da vs ne moram da)",
         "altBaslik": "moram/moramo da + çekimli fiil · ne moram da (zorunda değilim) · kişisiz treba da + se",
-        "sureMs": 84127,
+        "sureMs": 100200,
         "mp3": "./medya/u10-alt-03-zorunluluk-morati-treba-da.mp3",
         "timelineUrl": "./medya/u10-alt-03-zorunluluk-morati-treba-da-timeline.json",
         "veriUrl": "./medya/u10-alt-03-zorunluluk-morati-treba-da-sahne.json",
-        "mp3Bayt": 673581,
+        "mp3Bayt": 802029,
         "konuBaslikEs": [
           "3) zorunluluk ve gereklilik",
           "morati da vs treba da"
@@ -2272,21 +2272,21 @@
             "id": "morati_sandvic",
             "baslik": "1. morati da vs treba da",
             "startMs": 220,
-            "endMs": 28845,
+            "endMs": 34720,
             "ornekSr": "Moram da pijem vodu. · Treba da se odmaram."
           },
           {
             "id": "treba_se_tahmin",
             "baslik": "2. Mastar & se Sırası Tuzağı",
-            "startMs": 28845,
-            "endMs": 61878,
+            "startMs": 34720,
+            "endMs": 72510,
             "ornekSr": "Sutra moram da idem kod zubara."
           },
           {
             "id": "zorunluluk_ozet",
             "baslik": "3. Olumsuz Farkı & Özet",
-            "startMs": 61878,
-            "endMs": 84127,
+            "startMs": 72510,
+            "endMs": 100200,
             "ornekSr": "Ne moram da radim danas, pa mogu da idem u apoteku."
           }
         ]
@@ -2298,11 +2298,11 @@
         "kisaBaslik": "4. Durum, Belirti & Emir",
         "baslik": "Sağlık Durumu, Belirtiler ve Emir Kipi (osećati se · bolestan · Pijte!)",
         "altBaslik": "Osećam se loše (zarf) vs Bolestan/Bolesna sam (sıfat) · Imam temperaturu · Pijte! / Odmorite se!",
-        "sureMs": 88382,
+        "sureMs": 103658,
         "mp3": "./medya/u10-alt-04-durum-belirti-emir.mp3",
         "timelineUrl": "./medya/u10-alt-04-durum-belirti-emir-timeline.json",
         "veriUrl": "./medya/u10-alt-04-durum-belirti-emir-sahne.json",
-        "mp3Bayt": 707565,
+        "mp3Bayt": 829869,
         "konuBaslikEs": [
           "4) durum, belirtiler ve emir kipi",
           "osećati se, bolestan"
@@ -2318,21 +2318,21 @@
             "id": "durum_donusum",
             "baslik": "1. Sıfat vs Zarf Uyumu",
             "startMs": 220,
-            "endMs": 27445,
+            "endMs": 32910,
             "ornekSr": "Bolesna sam i osećam se loše."
           },
           {
             "id": "emir_belirti_tahmin",
             "baslik": "2. Sıfat & Emir Tuzağı",
-            "startMs": 27445,
-            "endMs": 64455,
+            "startMs": 32910,
+            "endMs": 76418,
             "ornekSr": "Osećam se loše i imam temperaturu."
           },
           {
             "id": "durum_ozet",
             "baslik": "3. Belirti & Emir Özeti",
-            "startMs": 64455,
-            "endMs": 88382,
+            "startMs": 76418,
+            "endMs": 103658,
             "ornekSr": "Pijte mnogo čaja i odmarajte se!"
           }
         ]
@@ -2346,11 +2346,11 @@
         "kisaBaslik": "1. Hava & Sıcaklık",
         "baslik": "Hava Olayları, Sıcaklık ve Kişisiz Yapılar (Pada kiša / Vreme je / stepeni)",
         "altBaslik": "Pada kiša/sneg · Duva vetar · Sija sunce · Vreme je lepo · Hladno mi je · 1 stepen / 2–4 stepena / 5+ stepeni",
-        "sureMs": 88270,
+        "sureMs": 118272,
         "mp3": "./medya/u11-alt-01-hava-olaylari-sicaklik.mp3",
         "timelineUrl": "./medya/u11-alt-01-hava-olaylari-sicaklik-timeline.json",
         "veriUrl": "./medya/u11-alt-01-hava-olaylari-sicaklik-sahne.json",
-        "mp3Bayt": 706605,
+        "mp3Bayt": 946797,
         "konuBaslikEs": [
           "1) hava olayları",
           "2) sıcaklık"
@@ -2366,21 +2366,21 @@
             "id": "hava_olay_donusum",
             "baslik": "1. Hava & Derece",
             "startMs": 220,
-            "endMs": 28075,
+            "endMs": 38390,
             "ornekSr": "Pada kiša i sada je deset stepeni."
           },
           {
             "id": "vreme_tahmin",
             "baslik": "2. Nötr Sıfat & Fiil Tuzağı",
-            "startMs": 28075,
-            "endMs": 65019,
+            "startMs": 38390,
+            "endMs": 83302,
             "ornekSr": "Vreme je dobro za šetnju."
           },
           {
             "id": "hava_his_ozet",
             "baslik": "3. Üşüme & Özet",
-            "startMs": 65019,
-            "endMs": 88270,
+            "startMs": 83302,
+            "endMs": 118272,
             "ornekSr": "Hladno mi je, danas su samo dva stepena."
           }
         ]
@@ -2392,11 +2392,11 @@
         "kisaBaslik": "2. Mevsimler & Aylar",
         "baslik": "Mevsimler (leti, zimi, u proleće, u jesen) ve Aylar (u + Lokativ)",
         "altBaslik": "leti (yazın) · zimi (kışın) · u proleće (ilkbaharda) · u jesen (sonbaharda) · u maju · Volim proleće",
-        "sureMs": 87146,
+        "sureMs": 117280,
         "mp3": "./medya/u11-alt-02-mevsimler-aylar.mp3",
         "timelineUrl": "./medya/u11-alt-02-mevsimler-aylar-timeline.json",
         "veriUrl": "./medya/u11-alt-02-mevsimler-aylar-sahne.json",
-        "mp3Bayt": 697773,
+        "mp3Bayt": 938733,
         "konuBaslikEs": [
           "4) mevsimler"
         ],
@@ -2411,21 +2411,21 @@
             "id": "mevsim_cizgisi",
             "baslik": "1. Dört Mevsim & Aylar",
             "startMs": 220,
-            "endMs": 29535,
+            "endMs": 41920,
             "ornekSr": "Leti je vruće, u proleće je sveže, a u decembru pada sneg."
           },
           {
             "id": "voleti_mevsim_tahmin",
             "baslik": "2. Edat Tuzağı",
-            "startMs": 29535,
-            "endMs": 64316,
+            "startMs": 41920,
+            "endMs": 82970,
             "ornekSr": "Najviše volim proleće."
           },
           {
             "id": "mevsim_ozet",
             "baslik": "3. Özet",
-            "startMs": 64316,
-            "endMs": 87146,
+            "startMs": 82970,
+            "endMs": 117280,
             "ornekSr": "Zimi nosim kaput, a leti idem na more."
           }
         ]
@@ -2437,11 +2437,11 @@
         "kisaBaslik": "3. Sıfat Uyumu & Kıyas",
         "baslik": "Sıfatların Cinsiyet Uyumu (topao/topla · mokar/mokra) ve Karşılaştırma (nego)",
         "altBaslik": "topao dan · topla noć (noć dişil!) · mokar/mokra · toplije / hladnije / bolje / gore + nego",
-        "sureMs": 88854,
+        "sureMs": 110280,
         "mp3": "./medya/u11-alt-03-sifat-uyumu-karsilastirma.mp3",
         "timelineUrl": "./medya/u11-alt-03-sifat-uyumu-karsilastirma-timeline.json",
         "veriUrl": "./medya/u11-alt-03-sifat-uyumu-karsilastirma-sahne.json",
-        "mp3Bayt": 711405,
+        "mp3Bayt": 882669,
         "konuBaslikEs": [
           "3) sıfatların cinsiyet uyumu",
           "5) temel karşılaştırma"
@@ -2457,21 +2457,21 @@
             "id": "sifat_kok_donusum",
             "baslik": "1. Sıfat Uyumu & Ses Değişimi",
             "startMs": 220,
-            "endMs": 32778,
+            "endMs": 39420,
             "ornekSr": "Danas je topao dan, a ovo je topla noć."
           },
           {
             "id": "nego_tahmin",
             "baslik": "2. Karşılaştırma Tuzağı",
-            "startMs": 32778,
-            "endMs": 69168,
+            "startMs": 39420,
+            "endMs": 81430,
             "ornekSr": "Sutra je hladnije nego danas."
           },
           {
             "id": "kiyas_ozet",
             "baslik": "3. Özet",
-            "startMs": 69168,
-            "endMs": 88854,
+            "startMs": 81430,
+            "endMs": 110280,
             "ornekSr": "Vreme je bolje nego juče, a ova noć je topla i lepa."
           }
         ]
@@ -2483,11 +2483,11 @@
         "kisaBaslik": "4. Giyim & nositi",
         "baslik": "Hava Durumuna Göre Giyim (Nosim jaknu / kaput / kišobran · Ponesi!)",
         "altBaslik": "nositi = giymek & taşımak · dişil -u (jaknu) · eril Ø (kaput, kišobran) · Ponesi / Ponesite kišobran!",
-        "sureMs": 85035,
+        "sureMs": 117530,
         "mp3": "./medya/u11-alt-04-giyim-nositi.mp3",
         "timelineUrl": "./medya/u11-alt-04-giyim-nositi-timeline.json",
         "veriUrl": "./medya/u11-alt-04-giyim-nositi-sahne.json",
-        "mp3Bayt": 680877,
+        "mp3Bayt": 940845,
         "konuBaslikEs": [
           "6) hava durumuna göre giyim"
         ],
@@ -2502,21 +2502,21 @@
             "id": "nositi_sandvic",
             "baslik": "1. Giymek & Taşımak",
             "startMs": 220,
-            "endMs": 27510,
+            "endMs": 37970,
             "ornekSr": "Nosim toplu jaknu i kišobran."
           },
           {
             "id": "giyim_tahmin",
             "baslik": "2. Nesne & Sıfat Tuzağı",
-            "startMs": 27510,
-            "endMs": 63496,
+            "startMs": 37970,
+            "endMs": 85850,
             "ornekSr": "Kada pada kiša, nosim jaknu."
           },
           {
             "id": "giyim_ozet",
             "baslik": "3. Islak / Kuru & Özet",
-            "startMs": 63496,
-            "endMs": 85035,
+            "startMs": 85850,
+            "endMs": 117530,
             "ornekSr": "Moje čizme su mokre, ali je jakna suva."
           }
         ]

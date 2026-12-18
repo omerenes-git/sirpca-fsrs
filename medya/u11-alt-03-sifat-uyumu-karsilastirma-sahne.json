@@ -9,7 +9,7 @@
       "altyaziBaslik": "topao/topla/toplo (l→o) · hladan/hladna · mokar/mokra · noć Dişildir!",
       "ornekSr": "Danas je topao dan, a ovo je topla noć.",
       "startMs": 220,
-      "endMs": 32778,
+      "endMs": 39420,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "topao/topla/toplo (l→o) · hladan/hladna · mokar/mokra · noć Dişildir!",
@@ -34,7 +34,7 @@
             ]
           },
           {
-            "ms": 17746,
+            "ms": 21510,
             "etiket": "Dişil & Nötr (noć = Dişil İstisna!)",
             "aciklama": "noć ünsüzle bitse de dişildir → topla noć, lepa noć; vreme nötr → toplo vreme.",
             "parcalar": [
@@ -66,8 +66,8 @@
       "baslik": "2. Karşılaştırma Tuzağı",
       "altyaziBaslik": "toplije, hladnije, bolje, gore + nego (od değil — Aktif Tahmin)",
       "ornekSr": "Sutra je hladnije nego danas.",
-      "startMs": 32778,
-      "endMs": 69168,
+      "startMs": 39420,
+      "endMs": 81430,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -89,7 +89,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 33028
+            "gosterMs": 39670
           },
           {
             "baslik": "✓ Karşılaştırma Bağlacı: nego",
@@ -109,7 +109,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 38576
+            "gosterMs": 45972
           }
         ],
         "soru": {
@@ -132,10 +132,10 @@
           "yanlisMesaj": "✗ Tuzak! Gün ve durum karşılaştırmasında od değil nego gelir → hladnije nego danas.",
           "kilitDurum": "Cevap: Sutra je hladnije nego danas.",
           "kilitMesaj": "Doğru cevap: Sutra je hladnije nego danas.",
-          "soruBasMs": 44148,
-          "geriSayimBasMs": 56917,
-          "geriSayimBitMs": 58467,
-          "cevapBasMs": 58467
+          "soruBasMs": 52240,
+          "geriSayimBasMs": 67080,
+          "geriSayimBitMs": 68630,
+          "cevapBasMs": 68630
         }
       }
     },
@@ -144,8 +144,8 @@
       "baslik": "3. Özet",
       "altyaziBaslik": "topao/topla/toplo · noć dişil · toplije/hladnije/bolje/gore nego",
       "ornekSr": "Vreme je bolje nego juče, a ova noć je topla i lepa.",
-      "startMs": 69168,
-      "endMs": 88854,
+      "startMs": 81430,
+      "endMs": 110280,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -158,7 +158,7 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 69368
+            "gosterMs": 81630
           },
           {
             "baslik": "Gün Kıyaslama Kalıbı",
@@ -169,11 +169,11 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 74922
+            "gosterMs": 90037
           }
         ],
         "ozetBaslik": "SIFAT UYUMU & KARŞILAŞTIRMA ÖZETİ",
-        "ozetGosterMs": 82875,
+        "ozetGosterMs": 101716,
         "ozetParcalar": [
           {
             "metin": "topao / topla noć",
@@ -206,55 +206,55 @@
       "lang": "tr",
       "text": "Türkçede sıcak veya ıslak sıfatı hangi kelimenin önüne gelirse gelsin değişmez. Sırpçada ise sıfat ismin cinsiyetine uyar ve bazen ünlü düşmesi olur: sıcak topao dan, topla noć, toplo vreme; ıslak mokar kaput ve mokra jakna.",
       "startMs": 220,
-      "endMs": 17506
+      "endMs": 21270
     },
     {
       "index": 2,
       "sahneId": "sifat_kok_donusum",
       "lang": "tr",
       "text": "Burada altın bir kurala dikkat et. Gece anlamına gelen noć kelimesi ünsüzle biter ama cinsiyeti dişildir. Bu yüzden sıcak gece derken topla noć, soğuk gece derken ise hladna noć deriz.",
-      "startMs": 17746,
-      "endMs": 32418
+      "startMs": 21510,
+      "endMs": 39060
     },
     {
       "index": 3,
       "sahneId": "nego_tahmin",
       "lang": "tr",
       "text": "Türkçede dünden daha soğuk derken den ekini kullanırız. Sırpçada iki günü, iki saati veya iki durumu karşılaştırırken daha sıfatının ardından nego bağlacı gelir.",
-      "startMs": 32778,
-      "endMs": 43928
+      "startMs": 39420,
+      "endMs": 52020
     },
     {
       "index": 4,
       "sahneId": "nego_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Yarın bugünden daha soğuk cümlesi hangisidir? Birinci seçenek: Sutra je hladnije od danas. İkinci seçenek: Sutra je hladnije nego danas. Hangisi doğru, düşün!",
-      "startMs": 44148,
-      "endMs": 56917
+      "startMs": 52240,
+      "endMs": 67080
     },
     {
       "index": 5,
       "sahneId": "nego_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Sutra je hladnije nego danas. Ayrıca iki düzensiz karşılaştırmayı unutma: daha iyi bolje nego ve daha kötü gore nego olur.",
-      "startMs": 58467,
-      "endMs": 68808
+      "startMs": 68630,
+      "endMs": 81070
     },
     {
       "index": 6,
       "sahneId": "kiyas_ozet",
       "lang": "tr",
       "text": "Haftanın günlerini kıyaslarken de iki gün başına u alır ve araya nego girer: cumartesi pazardan daha sıcak derken U subotu je toplije nego u nedelju. denir.",
-      "startMs": 69168,
-      "endMs": 79631
+      "startMs": 81430,
+      "endMs": 97080
     },
     {
       "index": 7,
       "sahneId": "kiyas_ozet",
       "lang": "tr",
       "text": "Özetle cinsiyette topao dan, topla noć, karşılaştırmada ise toplije, hladnije, bolje, gore ve nego kalıbını kullanırız.",
-      "startMs": 79871,
-      "endMs": 88454
+      "startMs": 97320,
+      "endMs": 109880
     }
   ],
   "oyuncak": {

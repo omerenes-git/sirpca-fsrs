@@ -9,7 +9,7 @@
       "altyaziBaslik": "Dişil -e (majice) · Cansız Eril Yalın -i → Nesne -e (sendviče)",
       "ornekSr": "Kupujem sveže jabuke i sendviče.",
       "startMs": 220,
-      "endMs": 28238,
+      "endMs": 31220,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "Dişil -e (majice) · Cansız Eril Yalın -i → Nesne -e (sendviče)",
@@ -34,7 +34,7 @@
             ]
           },
           {
-            "ms": 14918,
+            "ms": 15890,
             "etiket": "Akuzativ Çoğul Nesne (Kupujem…)",
             "aciklama": "Eril çoğul nesne -i'den -e'ye döner (sendviče); 2–4 sayısı varsa dva sendviča olur.",
             "parcalar": [
@@ -60,8 +60,8 @@
       "baslik": "2. Ödeme Aracı Tuzağı",
       "altyaziBaslik": "karticom / gotovinom (Edatsız Instrumental — Aktif Tahmin)",
       "ornekSr": "Plaćam gotovinom na kasi.",
-      "startMs": 28238,
-      "endMs": 62027,
+      "startMs": 31220,
+      "endMs": 68730,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -83,7 +83,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 28488
+            "gosterMs": 31470
           },
           {
             "baslik": "✓ Instrumental -om (Edatsız)",
@@ -111,7 +111,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 32398
+            "gosterMs": 36082
           }
         ],
         "soru": {
@@ -134,10 +134,10 @@
           "yanlisMesaj": "✗ Tuzak! Araç bildiren Instrumental edatsızdır → Plaćam gotovinom.",
           "kilitDurum": "Cevap: Plaćam gotovinom.",
           "kilitMesaj": "Doğru cevap: Plaćam gotovinom. | Plaćam karticom.",
-          "soruBasMs": 36458,
-          "geriSayimBasMs": 47546,
-          "geriSayimBitMs": 49096,
-          "cevapBasMs": 49096
+          "soruBasMs": 40790,
+          "geriSayimBasMs": 53210,
+          "geriSayimBitMs": 54760,
+          "cevapBasMs": 54760
         }
       }
     },
@@ -146,8 +146,8 @@
       "baslik": "3. Sayı Farkı & Özet",
       "altyaziBaslik": "dva sendviča vs sendviče · pantalone su · Özet",
       "ornekSr": "Kupujem dva sendviča i plaćam karticom.",
-      "startMs": 62027,
-      "endMs": 85975,
+      "startMs": 68730,
+      "endMs": 100270,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -168,7 +168,7 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 62227
+            "gosterMs": 68930
           },
           {
             "baslik": "Daima Çoğul Giysi",
@@ -179,11 +179,11 @@
                 "rol": "warn"
               }
             ],
-            "gosterMs": 67839
+            "gosterMs": 75522
           }
         ],
         "ozetBaslik": "ÇOĞUL NESNE & ÖDEME ÖZETİ",
-        "ozetGosterMs": 77294,
+        "ozetGosterMs": 87812,
         "ozetParcalar": [
           {
             "metin": "sendviče / paradajze",
@@ -216,55 +216,55 @@
       "lang": "tr",
       "text": "Türkçede sandviçler taze dediğimizde de sandviçleri alıyorum dediğimizde de aynı ler çoğulu kullanılır. Sırpçada dişilde bu kolaydır: hem özne hem nesne majice, jabuke, cipele olarak e ile biter.",
       "startMs": 220,
-      "endMs": 14678
+      "endMs": 15650
     },
     {
       "index": 2,
       "sahneId": "cogul_nesne_donusum",
       "lang": "tr",
       "text": "Cansız erilde ise önemli bir ayrım vardır. Özne iken i ile Sendviči su sveži. deriz, ama satın alınan nesne olunca sonu e olur: Kupujem sendviče. ve Imate li sveže paradajze?",
-      "startMs": 14918,
-      "endMs": 27878
+      "startMs": 15890,
+      "endMs": 30860
     },
     {
       "index": 3,
       "sahneId": "odeme_instrumental_tahmin",
       "lang": "tr",
       "text": "Kasada ödeme yaparken Türkçedeki ile sözcüğünün karşılığı Sırpçada kelimenin sonundaki om ekidir; önüne sa koymak yaygın bir hatadır.",
-      "startMs": 28238,
-      "endMs": 36238
+      "startMs": 31220,
+      "endMs": 40570
     },
     {
       "index": 4,
       "sahneId": "odeme_instrumental_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Nakit ödüyorum cümlesi hangisidir? Birinci seçenek: Plaćam sa gotovina. İkinci seçenek: Plaćam gotovinom. Hangisi doğru, düşün!",
-      "startMs": 36458,
-      "endMs": 47546
+      "startMs": 40790,
+      "endMs": 53210
     },
     {
       "index": 5,
       "sahneId": "odeme_instrumental_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Plaćam gotovinom. Araç ve ödeme yönteminde edat konmaz. Kartla öderken Plaćam karticom, onlar fatura öderken Oni plaćaju račun. kullanılır.",
-      "startMs": 49096,
-      "endMs": 61667
+      "startMs": 54760,
+      "endMs": 68370
     },
     {
       "index": 6,
       "sahneId": "cogul_odeme_ozet",
       "lang": "tr",
       "text": "Küçük bir pekiştirme yapalım. Önünde sayı yoksa çoğul nesnede Kupujem sendviče, ama iki sandviç derken sayı kuralıyla Kupujem dva sendviča. deriz.",
-      "startMs": 62027,
-      "endMs": 72596
+      "startMs": 68730,
+      "endMs": 81080
     },
     {
       "index": 7,
       "sahneId": "cogul_odeme_ozet",
       "lang": "tr",
       "text": "Pantolon sözcüğünün de daima çoğul fiil ve çoğul sıfat aldığını hatırla: Ove plave pantalone su veoma jeftine. Özetle çoğul nesnede sendviče, ödemede ise karticom ve gotovinom diyoruz.",
-      "startMs": 72836,
-      "endMs": 85575
+      "startMs": 81320,
+      "endMs": 99870
     }
   ],
   "oyuncak": {
