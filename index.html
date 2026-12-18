@@ -1075,7 +1075,8 @@ const sesVar = () => Boolean('speechSynthesis' in window || globalThis.sesMotoru
 
 function cinsiyetBelirle(not) {
   const n = String(not || '');
-  if (!n || /yalnız\s+çoğul|çoğul\s+biçim|sadece\s+çoğul|\b(eril|dişil|nötr)\s+çoğul\b|^çoğul\b|zamir/iu.test(n)) return null;
+  // "sıfat" ile başlayan not bir sıfattır; içindeki cins adları (e./d./n. biçimleri) isim cinsiyeti değildir.
+  if (!n || /yalnız\s+çoğul|çoğul\s+biçim|sadece\s+çoğul|\b(eril|dişil|nötr)\s+çoğul\b|^çoğul\b|^sıfat(?!\p{L})|zamir/iu.test(n)) return null;
   const eril = /(?:^|[^\p{L}])eril(?=$|[^\p{L}])/iu.test(n);
   const disil = /(?:^|[^\p{L}])dişil(?=$|[^\p{L}])/iu.test(n);
   const notr = /(?:^|[^\p{L}])nötr(?=$|[^\p{L}])/iu.test(n);
