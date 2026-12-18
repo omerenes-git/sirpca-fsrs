@@ -3543,7 +3543,11 @@ function kartGoster(geri = null) {
     : kart.tur === 'kural' ? (ipucuVar ? 'İpucu için altı çizili kelimeye tıkla' : '')
     : (ipucuVar ? 'Sırpçasını yaz · ipucu için altı çizili kelimeye tıkla' : 'Sırpçasını yaz');
   const yon = yonYazi ? `<span class="small muted">${yonYazi}</span>` : '';
-  const talimat = kart.tur === 'kural' ? kart.talimat.join(' ') : '';
+  // Karma havuzun genel yönergesi ("boşluk doldur, düzelt veya çevir") yerine bu sorunun kendi türü gösterilir.
+  const ogeYonergesi = kart.tur === 'kural' ? (CY?.kuralOgeYonergesi?.(oge) || '') : '';
+  const talimat = kart.tur !== 'kural' ? ''
+    : ogeYonergesi ? [kart.otomatik ? kart.talimat.join(' ') : '', ogeYonergesi].filter(Boolean).join(' ')
+    : kart.talimat.join(' ');
   const boslukNotu = oge.tip === 'bosluk' ? '<p class="talimat">Boşluğu (birden çoksa sırayla) ya da cümlenin tamamını yaz.</p>' : '';
   const dikteUyariHtml = `<p id="dikte-ses-uyari" class="small yuk-uyari" style="margin-top:8px"${sirpcaSesYok ? '' : ' hidden'}>Tarayıcıda Sırpça/Hırvatça/Boşnakça ses bulunamadı. Ayarlar’dan uygun ses seçebilir veya Dikte kartlarını kapalı tutabilirsin.</p>`;
   const ozSoruMetin = anlamaAsamasi ? oge.cevap : oge.soru;

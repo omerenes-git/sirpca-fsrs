@@ -529,6 +529,48 @@ globalThis.calismaYardim = (() => {
     return Boolean(ozMod) && ayar?.onceDinle !== false && !sessiz;
   }
 
+  // Karma kural havuzlarında ("boşluk doldur, düzelt veya çevir") her sorunun kendi türü.
+  const TURKCE_HARF = /[ıİğĞşŞüÜöÖçÇ]/;
+  // Türkçede ayrı sözcük olarak geçmeyen Sırpça işlev sözcükleri (on, ona, su, da, mi, ne bilerek yok).
+  const SIRPCA_ISLEV = new Set(['je', 'sam', 'si', 'smo', 'ste', 'se', 'li', 'na', 'ja', 'ti', 'vi', 'oni', 'i', 'u', 'sa', 'od', 'za', 'ova', 'ovo', 'ovaj', 'to', 'nije', 'ima', 'imam']);
+  const sozcukler = metin => String(metin || '').toLowerCase().replace(/[^\p{L}\s]/gu, ' ').split(/\s+/).filter(Boolean);
+  const isaretsiz = metin => String(metin || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  function kuralOgeTuru(oge) {
+    if (!oge) return null;
+    if (oge.tip === 'bosluk') return 'bosluk';
+    const soru = String(oge.soru || '').trim();
+    if (/^✗/.test(soru)) return 'duzelt';
+    const govde = soru.replace(/\([^()]*\)/g, ' ').trim();
+    // Türkçe harf ya da özel ada kesme işaretiyle ek (Novi Sad'a) Türkçe cümle işaretidir.
+    if (TURKCE_HARF.test(govde) || /\p{L}['’]\p{L}/u.test(govde)) return 'cevir';
+    const cevaplar = Array.isArray(oge.cevaplar) && oge.cevaplar.length ? oge.cevaplar : [oge.cevap];
+    const govdeSoz = new Set(sozcukler(govde));
+    // Tek bir ortak sözcük (özel ad, "doktora") yetmez: Sırpça düzeltme sorusunda sözcüklerin çoğu cevapta da geçer.
+    // En az bir sözcük aynen geçmeli; oran için çekim değişse de kalan kök (volim → vole, ilk 3 harf) sayılır.
+    const kok = w => isaretsiz(w).slice(0, 3);
+    const ortak = govdeSoz.size > 0 && cevaplar.some(c => { const cs = sozcukler(c), ck = new Set(cs.map(kok)); if (!cs.some(w => govdeSoz.has(w))) return false; const oran = [...govdeSoz].filter(w => ck.has(kok(w))).length / govdeSoz.size; return govdeSoz.size >= 4 ? oran >= 0.5 : oran > 0.5; });
+    // Tek sözcüklük yazım hatası (vezba → vežba)
+    const yazim = cevaplar.some(c => { const a = isaretsiz(c), b = isaretsiz(govde); return a === b || (a.length > 3 && Math.abs(a.length - b.length) <= 1 && a.slice(0, 3) === b.slice(0, 3)); });
+    const sirpcaIz = /[čćšžđ]/i.test(govde) || sozcukler(govde).some(w => SIRPCA_ISLEV.has(w));
+    const parantez = /\([^()]+\)/.test(soru);
+    if (!govde) return parantez ? 'donustur' : 'cevir';
+    if (!ortak && !yazim && !sirpcaIz) return 'cevir';
+    return parantez ? 'donustur' : 'duzelt';
+  }
+
+  const OGE_YONERGESI = {
+    duzelt: 'Bu Sırpça cümlede bir hata var; doğrusunu yaz.',
+    donustur: 'Cümleyi parantezdeki yönergeye göre yeniden yaz.',
+    cevir: 'Türkçe cümleyi Sırpçaya çevir.',
+    bosluk: 'Boşluğu doğru biçimle doldur.',
+  };
+  function kuralOgeYonergesi(oge) {
+    const tur = kuralOgeTuru(oge);
+    if (tur === 'cevir' && /\([^()]+\)/.test(String(oge?.soru || ''))) return 'Türkçe cümleyi Sırpçaya çevir; parantezdeki ipucuna uy.';
+    if (tur === 'donustur' && !String(oge?.soru || '').replace(/\([^()]*\)/g, '').trim()) return 'Parantezdeki yönergeye göre Sırpça biçimi yaz.';
+    return OGE_YONERGESI[tur] || '';
+  }
+
   function sesleYazmaDestegi() {
     return typeof window !== 'undefined' && Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
   }
@@ -553,6 +595,8 @@ globalThis.calismaYardim = (() => {
     kelimeAsamasi,
     sesleYazmaDestegi,
     onceDinleAcikMi,
+    kuralOgeTuru,
+    kuralOgeYonergesi,
   };
 })();
 
