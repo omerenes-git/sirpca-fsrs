@@ -3515,6 +3515,8 @@ function kartGoster(geri = null) {
   if (!geri && yeni && !o.eleme && !anlamaAsamasi && D.ayar.onceGoster !== false && (kart.tur === 'kelime' || kart.tur === 'kalip') && !(o.tanitildi ||= new Set()).has(kart.id)) return kelimeTanit(kart, oge);
   const tanima = kart.tur === 'tanima', ozMod = tanima || anlamaAsamasi, dikte = kart.tur === 'dikte' && sesVar();
   const onceDinle = Boolean(CY?.onceDinleAcikMi?.({ ozMod, ayar: D.ayar, sessiz: sessizModMu() }));
+  // Duraklat/devam gibi yeniden çizimlerde açılmış yazı açık kalır.
+  const onceDinleYaziAcik = Boolean(geri?.cevaplandi || geri?.yaziAcik);
   const sesler = dikte ? (window.speechSynthesis?.getVoices?.() || []) : [];
   const sirpcaSesYok = dikte && (globalThis.sesMotoru ? !globalThis.sesMotoru.sirpcaSesHazirMi() : (sesler.length === 0 || !sirpcaSes));
   const ipuclu = !dikte && !ozMod ? globalThis.kelimeIpucu?.soruHtml?.(kart, oge, esc) : null;
@@ -3530,7 +3532,7 @@ function kartGoster(geri = null) {
   const ozSoruMetin = anlamaAsamasi ? oge.cevap : oge.soru;
   const soruIcerik = dikte
     ? `<div class="dinle-satir"><button class="btn primary" id="dinle" type="button" aria-label="Dinle" title="Dinle">${SES_SVG} Dinle</button><button class="btn" id="yavas" type="button" title="Yavaş dinle (Alt+Y)">Yavaş dinle <kbd>Alt+Y</kbd></button>${!o.pratik && !o.eleme && !ekPratikAdim ? '<button class="btn" id="dikte-ertele" type="button" title="Puan kırmadan ertele ve Sessiz Modu aç">Şimdi dinleyemiyorum</button>' : ''}</div>${dikteUyariHtml}`
-    : ozMod && onceDinle ? `<div class="dinle-satir" id="once-dinle-satir"><button class="btn" id="once-dinle" type="button" title="Tekrar dinle">${SES_SVG} Tekrar dinle</button><button class="btn" id="yazi-goster" type="button">Yazıyı göster</button></div><span id="once-dinle-metin" hidden><span lang="sr">${cinsiyetRenklendir(ozSoruMetin, oge.not)}</span> <button class="ses simge" id="ses-soru" aria-label="Dinle" title="Dinle">${SES_SVG}</button></span>`
+    : ozMod && onceDinle ? `<div class="dinle-satir" id="once-dinle-satir"${geri?.cevaplandi ? ' hidden' : ''}><button class="btn" id="once-dinle" type="button" title="Tekrar dinle">${SES_SVG} Tekrar dinle</button><button class="btn" id="yazi-goster" type="button"${onceDinleYaziAcik ? ' hidden' : ''}>Yazıyı göster</button></div><span id="once-dinle-metin"${onceDinleYaziAcik ? '' : ' hidden'}><span lang="sr">${cinsiyetRenklendir(ozSoruMetin, oge.not)}</span> <button class="ses simge" id="ses-soru" aria-label="Dinle" title="Dinle">${SES_SVG}</button></span>`
     : ozMod ? `<span lang="sr">${cinsiyetRenklendir(ozSoruMetin, oge.not)}</span> <button class="ses simge" id="ses-soru" aria-label="Dinle" title="Dinle">${SES_SVG}</button>`
     : (ipuclu ? ipuclu.html : soruHtml(oge));
   const tasUygun = !ozMod && Boolean(CY?.tasUygunMu?.(kart, oge));
@@ -3800,6 +3802,7 @@ function kartGoster(geri = null) {
 }
 
 function onceDinleYaziGoster() {
+  if (D.oturum?.aktif) D.oturum.aktif.yaziAcik = true;
   const metin = $('#once-dinle-metin');
   if (metin) metin.hidden = false;
   const btn = $('#yazi-goster');
