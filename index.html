@@ -3990,10 +3990,17 @@ function kelimeTanit(kart, oge) {
   if (D.ayar.sesOto && sesVar()) seslendir(dikteMetni(oge), 0.95, { oto: true });
 }
 
+// Otomatik kişisel hata kartındaki soru, asıl ünite dosyasındaki soruya itiraz olarak kaydedilir.
+function itirazKaydi(a) {
+  const k = a.oge.kaynak;
+  return { t: new Date().toISOString(), c: k?.kart || a.kart.id, i: k ? k.oge : a.oge.id,
+    dosya: k?.dosya || a.kart.unite.dosya, satir: a.oge.satir || 0,
+    bolum: a.kart.baslik || TUR_AD[a.kart.tur], soru: a.oge.soru || a.oge.iskelet || '', girdi: a.girdi, beklenen: a.oge.cevap };
+}
+
 async function itirazEt(a, btn) {
   btn.disabled = true;
-  const kayit = { t: new Date().toISOString(), c: a.kart.id, i: a.oge.id, dosya: a.kart.unite.dosya, satir: a.oge.satir || 0,
-    bolum: a.kart.baslik || TUR_AD[a.kart.tur], soru: a.oge.soru || a.oge.iskelet || '', girdi: a.girdi, beklenen: a.oge.cevap };
+  const kayit = itirazKaydi(a);
   try { await api('/api/itiraz', kayit); }
   catch { btn.disabled = false; return toast('Bildirim kaydedilemedi'); }
   btn.textContent = 'Bildirildi ✓';

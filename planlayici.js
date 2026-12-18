@@ -1267,7 +1267,8 @@ globalThis.planlayiciMotor = (() => {
       for (const h of [...liste].reverse()) {
         if (gorulen.has(h.ogeAnahtar)) continue;
         gorulen.add(h.ogeAnahtar);
-        ogeler.push({ ...h.oge, id: h.ogeAnahtar });
+        // İtiraz ("Cevabım da doğru") asıl soruya gidebilsin diye kaynak korunur.
+        ogeler.push({ ...h.oge, id: h.ogeAnahtar, kaynak: { dosya: h.kart.unite?.dosya || '', kart: h.kart.id, oge: h.oge.id } });
         if (ogeler.length >= enCokOge) break;
       }
       const baslik = detay.baslik || detay.kural || kalipAnahtar;
