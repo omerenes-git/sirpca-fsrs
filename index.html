@@ -1373,10 +1373,27 @@ function kayitUygula(l) {
   }
   D.durum.set(l.c, st);
 }
+// Tekrarlanan hata kalıplarından üretilen kişisel kartları "Hatalarım" ünitesine yerleştirir.
+// Kayıtlar uygulanmadan önce çalışır ki bu kartların kendi FSRS kayıtları da işlensin.
+function otomatikHataKartlariniKur() {
+  const kisisel = (D.uniteler || []).find(u => u.no === null);
+  const uret = globalThis.planlayiciMotor?.otomatikHataKartlariUret;
+  if (!kisisel || typeof uret !== 'function') return;
+  const eskiler = new Map(kisisel.kartlar.filter(k => k.otomatik).map(k => [k.id, k]));
+  let yeniler = [];
+  try { yeniler = uret({ D, kayitlar: D.kayitlar }); } catch { yeniler = []; }
+  // Var olan kart nesnesi korunur (açık oturumdaki başvurular bozulmasın), içeriği güncellenir.
+  const kartlar = yeniler.map(y => Object.assign(eskiler.get(y.id) || {}, y, { unite: kisisel }));
+  if (!kartlar.length && !eskiler.size) return;
+  kisisel.kartlar = [...kisisel.kartlar.filter(k => !k.otomatik), ...kartlar];
+  D.kartlar = new Map(); D.sira = [];
+  for (const u of D.uniteler) for (const k of u.kartlar) { D.kartlar.set(k.id, k); D.sira.push(k); }
+}
 function durumuKur() {
   D.durum = new Map();
   D.ogeBilinen = new Map();
   D.kayitlar.sort((a, b) => Date.parse(a.t) - Date.parse(b.t));
+  otomatikHataKartlariniKur();
   for (const l of D.kayitlar) kayitUygula(l);
 }
 function onizle(kart, g, simdi = Date.now()) {
@@ -4840,6 +4857,8 @@ function oturumBitti() {
   sonBitenOturum = o?.geriAl && !o.pratik ? o : null;
   if (o?.planli) yarimOturumTemizle();
   D.oturum = null;
+  // Oturumda biriken hatalardan yeni kişisel kart doğduysa sıradaki plana girsin.
+  durumuKur();
   if (o?.eleme) {
     $('#app').innerHTML = `<div class="panel bitti"><h2>Kelime eleme tamamlandı</h2>
       <p>${o.eleme.bilinen} kelime biliniyor olarak işaretlendi, ${o.eleme.kalan} kelime çalışma kuyruğunda kaldı</p>

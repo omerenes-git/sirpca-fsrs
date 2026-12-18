@@ -1214,6 +1214,77 @@ globalThis.planlayiciMotor = (() => {
     return out;
   }
 
+  const OTO_HATA_ONEK = 'hatalarim:oto:';
+
+  function kisaOzet(metin) {
+    let h = 5381;
+    for (const ch of String(metin)) h = ((h * 33) ^ ch.codePointAt(0)) >>> 0;
+    return h.toString(36);
+  }
+
+  // Aynı hata kalıbı `pencereGun` içinde `esik` kez yardımsız tekrarlanınca, hata yapılan
+  // asıl sorulardan "Hatalarım" için kişisel kural kartı üretir. Yalnız kayıtlardan türetilir;
+  // böylece her cihazda aynı kimlikle oluşur ve FSRS geçmişi senkronla korunur.
+  function otomatikHataKartlariUret({ D, kayitlar = null, simdi = Date.now(), esik = 3, pencereGun = 30, enCokOge = 8 } = {}) {
+    const motor = bm();
+    if (!motor?.hataAcikla || !D) return [];
+    const bugun = gunNoAl(simdi);
+    const aktifKayitlar = Array.isArray(kayitlar) ? kayitlar : (Array.isArray(D.kayitlar) ? D.kayitlar : []);
+    const norm = motor.kayitlariNormalizeEt ? motor.kayitlariNormalizeEt(aktifKayitlar, D.iptalIdler) : aktifKayitlar;
+    const kartMap = kartHaritasiYap(D);
+    const gruplar = new Map();
+    for (const k of norm) {
+      if (!k || typeof k.c !== 'string' || k.c.startsWith(OTO_HATA_ONEK)) continue;
+      if (k.ok === 'dogru' || k.ok === 'biliyorum' || k.ok === 'oge_biliyorum' || k.ok === 'geri' || k.ok === 'oz') continue;
+      if (k.y && k.y !== 'yok') continue;
+      const girdi = typeof k.g === 'string' ? k.g.trim() : '';
+      if (!girdi) continue;
+      const kart = kartMap.get(k.c);
+      if (!kart) continue;
+      const ogeId = motor.kayitOgeDegeri ? motor.kayitOgeDegeri(k) : String(k.i ?? '0');
+      const oge = kart.ogeler?.find(x => String(x.id) === String(ogeId)) || kart.ogeler?.[0];
+      if (!oge?.cevap) continue;
+      const gun = k._gun ?? gunNoAl(k.t);
+      if (gun === null || gun > bugun) continue;
+      const detay = motor.hataAcikla(girdi, oge.cevap, kart, oge);
+      if (!detay?.kalipAnahtar || detay.kalipAnahtar === 'genel:fark') continue;
+      if (!gruplar.has(detay.kalipAnahtar)) gruplar.set(detay.kalipAnahtar, { detay, hatalar: new Map() });
+      // Aynı gün aynı soruda yinelenen yanlış tek hata sayılır (oturum içi tekrar şişirmesin).
+      const ogeAnahtar = `${kart.id}#${oge.id}`;
+      gruplar.get(detay.kalipAnahtar).hatalar.set(`${gun}|${ogeAnahtar}`, { gun, tMs: Date.parse(k.t || 0) || 0, kart, oge, ogeAnahtar });
+    }
+
+    const sonuc = [];
+    for (const [kalipAnahtar, { detay, hatalar }] of gruplar) {
+      const liste = [...hatalar.values()].sort((a, b) => a.gun - b.gun || a.tMs - b.tMs);
+      let esikAsildi = false;
+      for (let j = 0; j + esik - 1 < liste.length; j++) {
+        if (liste[j + esik - 1].gun - liste[j].gun < pencereGun) { esikAsildi = true; break; }
+      }
+      if (!esikAsildi) continue;
+      const ogeler = [];
+      const gorulen = new Set();
+      for (const h of [...liste].reverse()) {
+        if (gorulen.has(h.ogeAnahtar)) continue;
+        gorulen.add(h.ogeAnahtar);
+        ogeler.push({ ...h.oge, id: h.ogeAnahtar });
+        if (ogeler.length >= enCokOge) break;
+      }
+      const baslik = detay.baslik || detay.kural || kalipAnahtar;
+      sonuc.push({
+        id: OTO_HATA_ONEK + kisaOzet(kalipAnahtar),
+        tur: 'kural',
+        otomatik: true,
+        kalipAnahtar,
+        baslik: `Hatam: ${baslik}`,
+        talimat: [`Bu kalıpta ${liste.length} kez yanıldın; doğru Sırpçasını yaz.`],
+        hatirlatma: detay.neden ? [detay.neden] : [],
+        ogeler: ogeler.reverse(),
+      });
+    }
+    return sonuc;
+  }
+
   function hataTakipleriniGuncelle({
     D,
     kayitlar = null,
@@ -2093,6 +2164,7 @@ globalThis.planlayiciMotor = (() => {
     vadesiGelenKartlariSec,
     yeniKartlariSec,
     garantiDinlemeKonusmaSec,
+    otomatikHataKartlariUret,
     bugunYeniSayisi,
     yukCarpaniHesapla,
     dunIlkDogruOraniHesapla,
