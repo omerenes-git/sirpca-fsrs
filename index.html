@@ -2674,6 +2674,8 @@ function ayarEkran() {
       <input type="checkbox" id="so" ${a.sesOto ? 'checked' : ''}></label>
     <label class="ayar"><span>Dikte kartları (Slušanje · varsayılan kapalı)<br><span class="small muted">Her kalıp cümlesi ayrıca dinlenip yazılır. Değişince sayfa yenilenir.</span></span>
       <input type="checkbox" id="dk" ${a.dikte === true ? 'checked' : ''}></label>
+    <label class="ayar"><span>Anlam kartlarında önce dinle<br><span class="small muted">Sırpça → anlam kartlarında yazı gizli başlar ve cümle seslendirilir; gerekirse “Yazıyı göster”e basarsın. Sessiz modda kapalıdır.</span></span>
+      <input type="checkbox" id="od" ${a.onceDinle !== false ? 'checked' : ''}></label>
     <label class="ayar"><span>Yeni kelimeyi önce göster<br><span class="small muted">Yeni kelime ve kalıp önce anlamı ve sesiyle tanıtılır, bir kez yazılır; asıl soru birkaç kart sonra gelir.</span></span>
       <input type="checkbox" id="og" ${a.onceGoster !== false ? 'checked' : ''}></label>
     <label class="ayar"><span>Kelimelerde çift aşamalı yol (SR → TR → Üretim)<br><span class="small muted">Yeni kelimeler önce hızlı anlama (Sırpça → Türkçe) olarak gelir; S ≥ 7 gün olunca otomatik Türkçe → Sırpça üretime geçer.</span></span>
@@ -2723,6 +2725,7 @@ function ayarEkran() {
   $('#hd').onchange = e => { a.hedef = parseFloat(e.target.value); ayarKaydet(); durumuKur(); };
   $('#ys').onchange = e => { a.yeniSira = e.target.value; ayarKaydet(); };
   $('#so').onchange = e => { a.sesOto = e.target.checked; ayarKaydet(); };
+  $('#od').onchange = e => { a.onceDinle = e.target.checked; ayarKaydet(); };
   $('#og').onchange = e => { a.onceGoster = e.target.checked; ayarKaydet(); };
   $('#ca').onchange = e => { a.ciftAsama = e.target.checked; ayarKaydet(); };
   $('#kt').onchange = e => { a.kuralTur = e.target.checked; ayarKaydet(); };
@@ -3108,6 +3111,7 @@ function yarimOturumKaydet(oturum = D.oturum) {
         aciklama: ad.aciklama || '',
         tahminiMs: Number(ad.tahminiMs) || 0,
         yaziliEsdeger: Boolean(ad.yaziliEsdeger),
+        garanti: Boolean(ad.garanti),
       })).filter(x => x.kartId || x.adimTuru === 'studyo'),
       yapilan: oturum.yapilan || 0,
       dogru: oturum.yardimsizIlkDogru || 0,
@@ -3188,6 +3192,7 @@ function yarimOturumuSurdur(yarim) {
         aciklama: x.aciklama || '',
         tahminiMs: Number(x.tahminiMs) || 180000,
         yaziliEsdeger: Boolean(x.yaziliEsdeger),
+        garanti: Boolean(x.garanti),
         konuId: null,
       });
       continue;
@@ -3305,6 +3310,7 @@ function studyoAdimGoster(adim) {
   <div class="panel kart">
     <div class="meta">
       <span class="chip new">Stüdyo görevi · FSRS dışı</span>
+      ${adim.garanti ? '<span class="chip">Günlük dinleme/konuşma payı</span>' : ''}
       ${adim.yaziliEsdeger ? '<span class="chip">Yazılı / Sessiz</span>' : ''}
       <span class="chip">~${tahminiDk} dk</span>
     </div>
@@ -3505,11 +3511,12 @@ function kartGoster(geri = null) {
   if (!geri && yeni && kart.tur === 'kural' && !(o.tanitildi ||= new Set()).has(kart.id)) return kuralTanit(kart, oge);
   if (!geri && yeni && !o.eleme && !anlamaAsamasi && D.ayar.onceGoster !== false && (kart.tur === 'kelime' || kart.tur === 'kalip') && !(o.tanitildi ||= new Set()).has(kart.id)) return kelimeTanit(kart, oge);
   const tanima = kart.tur === 'tanima', ozMod = tanima || anlamaAsamasi, dikte = kart.tur === 'dikte' && sesVar();
+  const onceDinle = Boolean(CY?.onceDinleAcikMi?.({ ozMod, ayar: D.ayar, sessiz: sessizModMu() }));
   const sesler = dikte ? (window.speechSynthesis?.getVoices?.() || []) : [];
   const sirpcaSesYok = dikte && (globalThis.sesMotoru ? !globalThis.sesMotoru.sirpcaSesHazirMi() : (sesler.length === 0 || !sirpcaSes));
   const ipuclu = !dikte && !ozMod ? globalThis.kelimeIpucu?.soruHtml?.(kart, oge, esc) : null;
   const ipucuVar = Boolean(ipuclu?.ipucuVar);
-  const yonYazi = ozMod ? 'Anlamını aklından söyle, sonra göster'
+  const yonYazi = ozMod ? (onceDinle ? 'Önce dinle · anlamını aklından söyle, sonra göster' : 'Anlamını aklından söyle, sonra göster')
     : dikte ? 'Dinle ve duyduğun Sırpça cümleyi yaz'
     : kart.tur === 'kural' ? (ipucuVar ? 'İpucu için altı çizili kelimeye tıkla' : '')
     : (ipucuVar ? 'Sırpçasını yaz · ipucu için altı çizili kelimeye tıkla' : 'Sırpçasını yaz');
@@ -3520,6 +3527,7 @@ function kartGoster(geri = null) {
   const ozSoruMetin = anlamaAsamasi ? oge.cevap : oge.soru;
   const soruIcerik = dikte
     ? `<div class="dinle-satir"><button class="btn primary" id="dinle" type="button" aria-label="Dinle" title="Dinle">${SES_SVG} Dinle</button><button class="btn" id="yavas" type="button" title="Yavaş dinle (Alt+Y)">Yavaş dinle <kbd>Alt+Y</kbd></button>${!o.pratik && !o.eleme && !ekPratikAdim ? '<button class="btn" id="dikte-ertele" type="button" title="Puan kırmadan ertele ve Sessiz Modu aç">Şimdi dinleyemiyorum</button>' : ''}</div>${dikteUyariHtml}`
+    : ozMod && onceDinle ? `<div class="dinle-satir" id="once-dinle-satir"><button class="btn" id="once-dinle" type="button" title="Tekrar dinle">${SES_SVG} Tekrar dinle</button><button class="btn" id="yazi-goster" type="button">Yazıyı göster</button></div><span id="once-dinle-metin" hidden><span lang="sr">${cinsiyetRenklendir(ozSoruMetin, oge.not)}</span> <button class="ses simge" id="ses-soru" aria-label="Dinle" title="Dinle">${SES_SVG}</button></span>`
     : ozMod ? `<span lang="sr">${cinsiyetRenklendir(ozSoruMetin, oge.not)}</span> <button class="ses simge" id="ses-soru" aria-label="Dinle" title="Dinle">${SES_SVG}</button>`
     : (ipuclu ? ipuclu.html : soruHtml(oge));
   const tasUygun = !ozMod && Boolean(CY?.tasUygunMu?.(kart, oge));
@@ -3527,7 +3535,7 @@ function kartGoster(geri = null) {
   const kademe = CY?.zorlukKademesi?.(kart, D.durum) || null;
   const zorTas = girisModu === 'mezuniyet' && kademe?.kademe === 'orta';
   let tasModu = tasUygun && Boolean(CY.karttaTasAcikMi(kart, oge, D.durum));
-  o.aktif = geri || { kart, oge, basla: Date.now(), cevaplandi: false, ipucuSeviye: 0, tasModu, tasSeciliSayisi: 0, taslaCevaplandi: false, anlamaAsamasi, duraklatmaMs: 0, ekPratik: ekPratikAdim, aktifAdim: aktifPlanAdim };
+  o.aktif = geri || { kart, oge, basla: Date.now(), cevaplandi: false, ipucuSeviye: 0, tasModu, tasSeciliSayisi: 0, taslaCevaplandi: false, anlamaAsamasi, onceDinle, duraklatmaMs: 0, ekPratik: ekPratikAdim, aktifAdim: aktifPlanAdim };
   const hedefZamirVar = /^(moj|moja|moje)\s+/i.test((oge?.cevaplar?.[0] || oge?.cevap || '').trim());
   const isimCinsHizli = !ozMod && kart.tur === 'kelime' && hedefZamirVar ? CY?.isimCinsiyeti?.(oge) : null;
   const mikDestek = !ozMod && !dikte && Boolean(CY?.sesleYazmaDestegi?.());
@@ -3657,7 +3665,13 @@ function kartGoster(geri = null) {
     $('#goster').focus({ preventScroll: true });
     const ozSes = anlamaAsamasi ? oge.cevap : oge.soru;
     $('#ses-soru').onclick = () => seslendir(ozSes);
-    if (D.ayar.sesOto) seslendir(ozSes, 0.95, { oto: true });
+    if (onceDinle) {
+      $('#once-dinle').onclick = () => seslendir(ozSes);
+      $('#yazi-goster').onclick = onceDinleYaziGoster;
+      // Ses çalınamazsa (kayıt yok, cihaz sesi yok) kart takılı kalmasın: yazı kendiliğinden açılır.
+      const buKart = o.aktif;
+      seslendir(ozSes, 0.95, { oto: true, onBitti: r => { if (r && r.ok === false && D.oturum?.aktif === buKart) onceDinleYaziGoster(); } });
+    } else if (D.ayar.sesOto) seslendir(ozSes, 0.95, { oto: true });
     return;
   }
   if (dikte) {
@@ -3782,9 +3796,17 @@ function kartGoster(geri = null) {
   });
 }
 
+function onceDinleYaziGoster() {
+  const metin = $('#once-dinle-metin');
+  if (metin) metin.hidden = false;
+  const btn = $('#yazi-goster');
+  if (btn) btn.hidden = true;
+}
+
 function cevapla(girdi) {
   kartMikTemizle();
   const o = D.oturum, a = o?.aktif; if (!a || a.cevaplandi || o?.duraklatildi) return;
+  if (a.onceDinle) onceDinleYaziGoster();
   a.cevaplandi = true; a.ms = Math.max(0, Date.now() - a.basla - (a.duraklatmaMs || 0));
   a.girdi = girdi ?? '';
   a.taslaCevaplandi = Boolean(a.tasModu && (a.tasSeciliSayisi || 0) > 0 && String(a.girdi).trim());

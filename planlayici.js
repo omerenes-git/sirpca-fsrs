@@ -239,6 +239,58 @@ globalThis.planlayiciMotor = (() => {
     return temelMs;
   }
 
+  // Tekrarlar bütçeyi doldursa bile her gün kulak ve ağız çalışsın: bütçenin %20'si
+  // (en az 2 dk) dinlemeye veya konuşmaya ayrılır. ≤30 dk'da günden güne sırayla
+  // dinleme/konuşma, 60 dk'da ikisi birden. Sessiz modda ses gerektirdiği için eklenmez.
+  function garantiDinlemeKonusmaSec({ sureButcesiDk, D, sessiz = false, tumYeni = [], tumVade = [], bugun = 0 } = {}) {
+    if (sessiz) return [];
+    const okumaLib = globalThis.okumaKutuphanesi || null;
+    const studyoLib = globalThis.studyoMotor || null;
+    const payMs = Math.max(120000, Math.round(sureButcesiDk * 60000 * 0.2));
+    const pasifSet = new Set(D?.ayar?.pasif || []);
+    const aktifUnite = tumYeni.find(k => !pasifSet.has(k.unite?.id))?.unite
+      || tumVade.find(k => !pasifSet.has(k.unite?.id))?.unite
+      || (D?.uniteler || []).find(u => !pasifSet.has(u.id))
+      || null;
+    const parca = okumaLib?.uniteIcinParca ? okumaLib.uniteIcinParca(Number.isInteger(aktifUnite?.no) ? aktifUnite.no : 0) : null;
+    const dinleme = ms => (parca ? {
+      id: `studyo:garanti:dinleme:${parca.id}`,
+      sekme: 'okuma',
+      parcaId: parca.id,
+      baslik: `Günlük dinleme (${parca.seviye}) · ~${Math.round(ms / 60000)} dk`,
+      aciklama: `${parca.baslik} — önce “Metni Gizle (Slušanje)” ile yalnız dinle, sonra metni açıp soruları yanıtla.`,
+      tahminiMs: ms,
+    } : null);
+    const konusma = ms => (studyoLib ? {
+      id: 'studyo:garanti:konusma',
+      sekme: 'konusma',
+      parcaId: null,
+      baslik: `Günlük konuşma · ~${Math.round(ms / 60000)} dk`,
+      aciklama: 'Gölgeleme: birkaç cümleyi dinle ve yüksek sesle tekrar et ya da mikrofonla söyle.',
+      tahminiMs: ms,
+    } : null);
+    let gorevler;
+    if (sureButcesiDk >= 60) {
+      gorevler = [dinleme(payMs / 2), konusma(payMs / 2)];
+    } else {
+      const sira = Math.abs(Number(bugun) || 0) % 2 === 0 ? [dinleme, konusma] : [konusma, dinleme];
+      gorevler = [sira[0](payMs) || sira[1](payMs)];
+    }
+    return gorevler.filter(Boolean).map(g => ({
+      ...g,
+      kart: null,
+      oge: null,
+      ogeId: null,
+      adimTuru: 'studyo',
+      garanti: true,
+      ekPratik: true,
+      aktarim: false,
+      fsrsKayit: false,
+      yaziliEsdeger: false,
+      konuId: null,
+    }));
+  }
+
   function studyoGorevleriSec({
     sureButcesiDk,
     kalanMs,
@@ -488,7 +540,10 @@ globalThis.planlayiciMotor = (() => {
 
     const adimlar = [];
     const secilenKartIds = new Set();
-    let harcananMs = 0;
+    const garantiAdimlar = garantiDinlemeKonusmaSec({ sureButcesiDk, D, sessiz, tumYeni, tumVade, bugun });
+    const garantiMs = garantiAdimlar.reduce((t, g) => t + g.tahminiMs, 0);
+    // Pay en baştan harcanmış sayılır; kart adımları kalan bütçeye sığdırılır.
+    let harcananMs = garantiMs;
 
     for (const kart of tumVade) {
       const kartMs = sureGetir(kart.tur);
@@ -661,6 +716,9 @@ globalThis.planlayiciMotor = (() => {
       }
     }
 
+    // Oturum yarıda bırakılsa da kaçmasın diye pay kart adımlarının ortasına yerleşir.
+    adimlar.splice(Math.ceil(adimlar.length / 2), 0, ...garantiAdimlar);
+
     if (adimlar.length > 0 && kalanTekrar === 0 && (butceMs - harcananMs) >= 180000) {
       const studyoGorevler = studyoGorevleriSec({
         sureButcesiDk,
@@ -670,7 +728,9 @@ globalThis.planlayiciMotor = (() => {
         tumYeni,
         tumVade,
       });
+      const garantiSekmeler = new Set(garantiAdimlar.map(g => g.sekme));
       for (const g of studyoGorevler) {
+        if (garantiSekmeler.has(g.sekme)) continue;
         if (harcananMs + g.tahminiMs > butceMs) break;
         adimlar.push(g);
         harcananMs += g.tahminiMs;
@@ -694,7 +754,7 @@ globalThis.planlayiciMotor = (() => {
       else if (adim.adimTuru === 'kalicilik') kalicilikSayisi++;
       else if (adim.adimTuru === 'aktarim') aktarimSayisi++;
       else if (adim.adimTuru === 'studyo') studyoSayisi++;
-      if (adim.kart?.tur === 'dikte') dinlemeSayisi++;
+      if (adim.kart?.tur === 'dikte' || (adim.garanti && adim.sekme === 'okuma')) dinlemeSayisi++;
       if (['kural', 'kalip', 'yazma'].includes(adim.kart?.tur) || adim.sekme === 'yazma' || adim.sekme === 'konusma') uretimSayisi++;
       if (adim.ekPratik) ekPratikSayisi++;
       else fsrsSayisi++;
@@ -738,6 +798,7 @@ globalThis.planlayiciMotor = (() => {
         ? 'Bugünkü vadesi gelen tekrarların ve hedeflerin tamamı temiz.'
         : 'Henüz yeterli veri yok; vadesi gelen veya yeni kart bulunduğunda burada planlanır.';
     }
+    if (garantiMs > 0) gerekce += ` Her gün dinleme/konuşma için ~${Math.round(garantiMs / 60000)} dk ayrıldı.`;
 
     const sonrakiHedef = adayZayif
       ? `${adayZayif.etiket} konusunda yardımsız başarıyı yükseltmek`
@@ -2026,6 +2087,7 @@ globalThis.planlayiciMotor = (() => {
     studyoGorevleriSec,
     vadesiGelenKartlariSec,
     yeniKartlariSec,
+    garantiDinlemeKonusmaSec,
     bugunYeniSayisi,
     yukCarpaniHesapla,
     dunIlkDogruOraniHesapla,

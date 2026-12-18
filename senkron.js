@@ -16,7 +16,7 @@
   const SKALER_ALANLAR = [
     'yeniLimit', 'hedef', 'sesOto', 'yeniSira', 'dikte', 'onceGoster',
     'kuralTur', 'yukKoruma', 'ciftAsama', 'kisiselProgram',
-    'ilerlemeHedefi', 'tahminYeniGunluk', 'calismaGunleri',
+    'ilerlemeHedefi', 'tahminYeniGunluk', 'calismaGunleri', 'onceDinle',
   ];
 
   const VARSAYILAN_AYAR = {

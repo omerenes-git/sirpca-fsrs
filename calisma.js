@@ -524,6 +524,11 @@ globalThis.calismaYardim = (() => {
     return { asama: 2, tur: 'uretim', S, etiket: 'Aşama 2/2 · Üretim (TR → SR)', sonrakiGun: null };
   }
 
+  // Anlam kartlarında (SR → anlam) Sırpça yazı önce gizlenir, kart sesle açılır.
+  function onceDinleAcikMi({ ozMod = false, ayar = {}, sessiz = false } = {}) {
+    return Boolean(ozMod) && ayar?.onceDinle !== false && !sessiz;
+  }
+
   function sesleYazmaDestegi() {
     return typeof window !== 'undefined' && Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
   }
@@ -547,6 +552,7 @@ globalThis.calismaYardim = (() => {
     ornekCumleBul,
     kelimeAsamasi,
     sesleYazmaDestegi,
+    onceDinleAcikMi,
   };
 })();
 
