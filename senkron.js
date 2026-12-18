@@ -17,6 +17,7 @@
     'yeniLimit', 'hedef', 'sesOto', 'yeniSira', 'dikte', 'onceGoster',
     'kuralTur', 'yukKoruma', 'ciftAsama', 'kisiselProgram',
     'ilerlemeHedefi', 'tahminYeniGunluk', 'calismaGunleri', 'onceDinle', 'konusmaGorevi',
+    'yontemAdimlari', 'hizOnerisi', 'fsrsW',
   ];
 
   const VARSAYILAN_AYAR = {

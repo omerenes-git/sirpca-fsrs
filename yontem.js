@@ -1,0 +1,630 @@
+'use strict';
+
+/* Öğrenme yöntemleri motoru (Bugün planı için FSRS dışı ek adımlar + FSRS kişisel ağırlıkları).
+   Saf işlevlerdir: DOM'a dokunmaz, D'yi değiştirmez. Planlayıcı (planlayici.js) adımları buradan alır,
+   calis.html bunları gösterir.
+
+   Adım türleri:
+     ayirt       — Ayırt etme: karıştırılan iki kuralın soruları iç içe, kural adı gizli.
+     baglam      — Bağlamda kelime: olgun kelime, örnek cümlede doğru çekimiyle yazılır.
+     hiz         — Hızlı tur: iyi bilinen temel kartlar, hedef süreyle (otomatikleşme).
+     ontahmin    — Ön tahmin: yeni kural tanıtılmadan önce bir soru tahmin edilir.
+     dinle_anla  — Dinleyip anlama: Sırpça cümle dinlenir, dört Türkçe anlamdan doğrusu seçilir.
+     durum       — Durum görevi: ünitenin kalıplarıyla 2–4 cümlelik kısa üretim (isteğe bağlı YZ geri bildirimi). */
+globalThis.yontemMotoru = (() => {
+  const GUN_MS = 86400000;
+
+  // Türk öğrencilerin en sık karıştırdığı kural çiftleri (kural başlıklarına göre).
+  const AYIRT_CIFTLERI = [
+    { a: /^Lokativ Ekleri/, b: /^Akuzativ \(Tekil/, etiket: 'Konum (Lokativ) mı, nesne/yön (Akuzativ) mı?' },
+    { a: /^Yer Edatı Seçimi/, b: /^Yer, Yön ve Kaynak/, etiket: 'u/na + konum mu, yön mü?' },
+    { a: /^Ağrı İfadesi/, b: /^İhtiyaç İfadesi/, etiket: 'Boli me mi, treba mi mi?' },
+    { a: /^Onun — njegov/, b: /^İsim Cinsiyeti ve İyelik/, etiket: 'njegov/njena mı, moj/tvoj mu?' },
+    { a: /^Araç Hâli/, b: /^Miktar Genitivi/, etiket: 'Instrumental mı, Genitiv mi?' },
+    { a: /^sa \+ Instrumental ve bez/, b: /^Sayılarla Yiyecek İçecek ve Akuzativ/, etiket: 'sa/bez mi, Akuzativ mi?' },
+    { a: /^Seyahat geçmişi — Perfekat/, b: /^Siparişte Futur I/, etiket: 'Perfekat mı, Futur I mi?' },
+    { a: /^Perfekat — düzenli ve düzensiz/, b: /^Futur I yazımı/, etiket: 'Geçmiş mi, gelecek mi?' },
+    { a: /^Bojim se \/ Plašim se/, b: /^Žalim se na/, etiket: 'se + Genitiv mi, se na + Akuzativ mı?' },
+    { a: /^Zato što \/ jer/, b: /^Bağlaçlar \(iako/, etiket: 'Sebep mi, karşıtlık mı?' },
+    { a: /^Treba da \/ Trebalo bi da/, b: /^Emir kipi \(Imperativ\)/, etiket: 'Tavsiye mi, emir mi?' },
+    { a: /^Futur I yazımı/, b: /^Da sam ja na tvom mestu/, etiket: 'Futur I mi, Potencijal mı?' },
+    { a: /^Pluskvamperfekat/, b: /^Perfekat — düzenli ve düzensiz/, etiket: 'Pluskvamperfekat mı, Perfekat mı?' },
+    { a: /^Ako budem/, b: /^II\. tip şart/, etiket: 'Gerçek şart (ako) mı, gerçek dışı (da …, bih) mı?' },
+    { a: /^Pasif yapı/, b: /^Anonim pasif/, etiket: 'Ortaçlı pasif mi, se-pasif mi?' },
+    { a: /^Hat Sorunları ve Zamir Klitikleri/, b: /^İhtiyaç İfadesi/, etiket: 'Akuzativ (me) mi, Dativ (mi) mi?' },
+  ];
+  const KARMA_BASLIK = /Karma|Sentez|Bütünle|Hata Filtresi|Hata Düzeltme|Final|Tuzak|sık hata|Sık Tuzak|hatası/i;
+
+  // ---------------------------------------------------------------- yardımcılar
+  function durumAl(D, id) {
+    const d = D?.durum;
+    if (!d || !id) return null;
+    return typeof d.get === 'function' ? (d.get(id) || null) : (d[id] || null);
+  }
+
+  function pasifMi(D, kart) {
+    return (D?.ayar?.pasif || []).includes(kart?.unite?.id);
+  }
+
+  // Gün içinde sabit, günden güne değişen sözde rastgele sayı (testlerde tekrarlanabilir).
+  function tohumluRastgele(tohum) {
+    let s = (Number(tohum) >>> 0) || 1;
+    return () => {
+      s ^= s << 13; s >>>= 0;
+      s ^= s >>> 17;
+      s ^= s << 5; s >>>= 0;
+      return (s >>> 0) / 4294967296;
+    };
+  }
+
+  function karistir(dizi, rnd) {
+    const a = [...dizi];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(rnd() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  const isaretsiz = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  const sozcukler = s => isaretsiz(s).replace(/[^\p{L}\s'-]/gu, ' ').split(/\s+/).filter(Boolean);
+  const temizMetin = s => String(s || '').replace(/\([^()]*\)/g, ' ').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+
+  function ogeSonGorulme(st, ogeId) {
+    const t = st?.ogeSon?.[ogeId];
+    return Number.isFinite(Number(t)) ? Number(t) : (typeof t === 'string' ? Date.parse(t) || 0 : 0);
+  }
+
+  // ---------------------------------------------------------------- 1) Ayırt etme
+  function kuralKartlari(D) {
+    return (D?.sira || []).filter(k => k?.tur === 'kural' && (k.ogeler || []).length >= 2 && !pasifMi(D, k));
+  }
+
+  function ayirtCiftleriBul(D) {
+    const kurallar = kuralKartlari(D).filter(k => durumAl(D, k.id));
+    const ciftler = [];
+    const gorulen = new Set();
+    for (const tanim of AYIRT_CIFTLERI) {
+      const a = kurallar.find(k => tanim.a.test(k.baslik || ''));
+      const b = kurallar.find(k => tanim.b.test(k.baslik || ''));
+      if (!a || !b || a.id === b.id) continue;
+      const anahtar = [a.id, b.id].sort().join('|');
+      if (gorulen.has(anahtar)) continue;
+      gorulen.add(anahtar);
+      ciftler.push({ a, b, etiket: tanim.etiket, kaynak: 'liste' });
+    }
+    // Yedek: aynı ünitede çalışılmış iki ayrı (karma olmayan) kural.
+    const uniteGrup = new Map();
+    for (const k of kurallar) {
+      if (KARMA_BASLIK.test(k.baslik || '')) continue;
+      const u = k.unite?.id;
+      if (!uniteGrup.has(u)) uniteGrup.set(u, []);
+      uniteGrup.get(u).push(k);
+    }
+    for (const grup of uniteGrup.values()) {
+      for (let i = 0; i + 1 < grup.length; i++) {
+        const a = grup[i], b = grup[i + 1];
+        const anahtar = [a.id, b.id].sort().join('|');
+        if (gorulen.has(anahtar)) continue;
+        gorulen.add(anahtar);
+        ciftler.push({ a, b, etiket: 'Hangi kural gerekiyor?', kaynak: 'unite' });
+      }
+    }
+    return ciftler;
+  }
+
+  function enEskiOgeler(D, kart, adet) {
+    const st = durumAl(D, kart.id);
+    const bilinen = D?.ogeBilinen?.get?.(kart.id);
+    return (kart.ogeler || [])
+      .filter(o => !bilinen?.has?.(o.id))
+      .map((o, i) => ({ o, t: ogeSonGorulme(st, o.id), i }))
+      .sort((x, y) => (x.t - y.t) || (x.i - y.i))
+      .slice(0, adet)
+      .map(x => x.o);
+  }
+
+  function ayirtAdimlariSec({ D, adet = 4, gun = 0, haricKartIds = null } = {}) {
+    const ciftler = ayirtCiftleriBul(D)
+      .filter(c => !haricKartIds?.has?.(c.a.id) && !haricKartIds?.has?.(c.b.id));
+    if (!ciftler.length) return [];
+    // Listedeki öncelikli çiftler önce; içlerinde en uzun süredir birlikte görülmeyen.
+    const sonGorulme = c => Math.max(Number(durumAl(D, c.a.id)?.son) || 0, Number(durumAl(D, c.b.id)?.son) || 0);
+    const sirali = [...ciftler].sort((x, y) => {
+      if (x.kaynak !== y.kaynak) return x.kaynak === 'liste' ? -1 : 1;
+      return sonGorulme(x) - sonGorulme(y);
+    });
+    // Aynı çift her gün gelmesin: öncelikli ilk üç çift arasında gün sırasıyla dön.
+    const havuz = sirali.slice(0, Math.min(3, sirali.length));
+    const cift = havuz[Math.abs(Number(gun) || 0) % havuz.length];
+    const yari = Math.max(1, Math.floor(adet / 2));
+    const aOgeler = enEskiOgeler(D, cift.a, yari);
+    const bOgeler = enEskiOgeler(D, cift.b, adet - yari);
+    if (!aOgeler.length || !bOgeler.length) return [];
+    const rnd = tohumluRastgele((Number(gun) || 1) * 7919 + aOgeler.length);
+    const karisik = karistir([
+      ...aOgeler.map(oge => ({ kart: cift.a, oge })),
+      ...bOgeler.map(oge => ({ kart: cift.b, oge })),
+    ], rnd);
+    return karisik.map(({ kart, oge }) => ({
+      id: `ayirt:${kart.id}#${oge.id}`,
+      kart,
+      oge,
+      ogeId: oge.id,
+      adimTuru: 'ayirt',
+      ekPratik: true,
+      fsrsKayit: false,
+      kuralGizle: true,
+      etiket: 'Ayırt etme · FSRS dışı',
+      talimat: `${cift.etiket} Kuralın adı gizli: hangisinin gerektiğine sen karar ver.`,
+      ciftEtiket: cift.etiket,
+    }));
+  }
+
+  // ---------------------------------------------------------------- 2) Bağlamda kelime
+  function kelimeGovdesi(lw) {
+    if (lw.endsWith('ovati') && lw.length >= 6) return lw.slice(0, -5) + 'uj';
+    if (lw.endsWith('ti') && lw.length >= 5) return lw.slice(0, -3);
+    if (lw.length >= 4) return /[aeio]$/.test(lw) ? lw.slice(0, -1) : lw;
+    return null;
+  }
+
+  // Cümlede kelimenin (çekimli) biçimini bulur: { bas, son, bicim }.
+  function cumledeBicimBul(cumle, kelime) {
+    const metin = String(cumle || '');
+    const lw = String(kelime || '').toLowerCase();
+    if (!metin || lw.length < 2) return null;
+    const govde = kelimeGovdesi(lw);
+    const re = /[\p{L}]+/gu;
+    let m;
+    let aday = null;
+    while ((m = re.exec(metin))) {
+      const p = m[0].toLowerCase();
+      const tam = p === lw;
+      const kok = govde && govde.length >= 3 && p.startsWith(govde) && p.length <= govde.length + 5;
+      if (tam || kok) {
+        aday = { bas: m.index, son: m.index + m[0].length, bicim: m[0] };
+        if (tam) break;
+      }
+    }
+    return aday;
+  }
+
+  function baglamOgesiYap({ kart, oge, ornek, kelime, ayristir }) {
+    if (!kart || !oge || !ornek?.cumle || typeof ayristir !== 'function') return null;
+    const cumle = String(ornek.cumle).replace(/[{}]/g, '').trim();
+    const yer = cumledeBicimBul(cumle, kelime);
+    if (!yer) return null;
+    const lemma = String(kelime || '').trim();
+    const anlamTr = temizMetin(oge.soru).replace(/[()]/g, '');
+    // Biçim lemmadan farklıysa ipucu lemma (çekimi sınar); aynıysa ipucu Türkçe anlam (kelimeyi sınar).
+    const ipucu = (yer.bicim.toLowerCase() !== lemma.toLowerCase() ? lemma : anlamTr).replace(/[()]/g, '').trim();
+    if (!ipucu) return null;
+    const govde = `${cumle.slice(0, yer.bas)}{${yer.bicim}}${cumle.slice(yer.son)} (${ipucu})`;
+    let b;
+    try { b = ayristir(govde); } catch { return null; }
+    if (!b?.tamlar?.length) return null;
+    return {
+      ...b,
+      id: `baglam:${oge.id}`,
+      tip: 'bosluk',
+      cevap: b.tamlar[0],
+      cevaplar: b.tamlar,
+      not: oge.not || '',
+      anlam: String(ornek.anlam || '').trim(),
+      hedefBicim: yer.bicim,
+      lemma,
+    };
+  }
+
+  function baglamAdimlariSec({ D, adet = 3, ornekBul, ayristir, simdi = Date.now(), haricKartIds = null } = {}) {
+    if (typeof ornekBul !== 'function' || typeof ayristir !== 'function') return [];
+    const adaylar = [];
+    for (const k of D?.sira || []) {
+      if (k?.tur !== 'kelime' || pasifMi(D, k) || haricKartIds?.has?.(k.id)) continue;
+      const st = durumAl(D, k.id);
+      if (!st || !(Number(st.S) >= 7)) continue;
+      adaylar.push({ k, st });
+    }
+    // En uzun süredir görülmeyen olgun kelimeler önce (bağlam tekrarı unutulmaya yakın olana).
+    adaylar.sort((x, y) => (Number(x.st.son) || 0) - (Number(y.st.son) || 0));
+    const sonuc = [];
+    for (const { k } of adaylar) {
+      if (sonuc.length >= adet) break;
+      const oge = k.ogeler?.[0];
+      if (!oge) continue;
+      let ornek = null;
+      try { ornek = ornekBul(k, oge); } catch { ornek = null; }
+      if (!ornek?.cumle) continue;
+      const sanal = baglamOgesiYap({ kart: k, oge, ornek, kelime: ornek.kelime || '', ayristir });
+      if (!sanal) continue;
+      sonuc.push({
+        id: `baglam:${k.id}`,
+        kart: k,
+        oge: sanal,
+        ogeId: sanal.id,
+        sanalOge: sanal,
+        adimTuru: 'baglam',
+        ekPratik: true,
+        fsrsKayit: false,
+        etiket: 'Bağlamda kelime · FSRS dışı',
+        talimat: `Boşluğa kelimenin bu cümleye uyan biçimini yaz.${sanal.anlam ? ` Anlamı: ${sanal.anlam}` : ''}`,
+      });
+    }
+    void simdi;
+    return sonuc;
+  }
+
+  // ---------------------------------------------------------------- 3) Hız / akıcılık
+  function hizHedefMs(cevap) {
+    const n = [...String(cevap || '')].length;
+    return Math.round(2500 + 300 * Math.min(60, n));
+  }
+
+  // Doğru ve yardımsız cevapta süreye göre puan önerisi.
+  function hizPuanOnerisi({ kod, ms, cevap, yardimsiz = true, mevcutOneri = 3 } = {}) {
+    const hedefMs = hizHedefMs(cevap);
+    const sure = Number(ms);
+    if (kod !== 'dogru' || !yardimsiz || !Number.isFinite(sure) || sure <= 0) {
+      return { oneri: mevcutOneri, durum: null, hedefMs };
+    }
+    if (sure <= hedefMs * 0.6) return { oneri: 4, durum: 'hizli', hedefMs };
+    if (sure > hedefMs * 1.6) return { oneri: Math.min(3, mevcutOneri), durum: 'yavas', hedefMs };
+    return { oneri: mevcutOneri, durum: 'normal', hedefMs };
+  }
+
+  function hizAdimlariSec({ D, adet = 5, gun = 0, haricKartIds = null } = {}) {
+    const adaylar = [];
+    for (const k of D?.sira || []) {
+      if (!k || !['kelime', 'kalip'].includes(k.tur) || pasifMi(D, k) || haricKartIds?.has?.(k.id)) continue;
+      if (!Number.isInteger(k.unite?.no)) continue;
+      const st = durumAl(D, k.id);
+      if (!st || !(Number(st.S) >= 14) || (Number(st.tekrar) || 0) < 2 || Number(st.sonPuan) === 1) continue;
+      const oge = k.ogeler?.[0];
+      if (!oge?.cevap || oge.tip === 'tanima') continue;
+      adaylar.push({ k, oge, no: k.unite.no, uzunluk: [...String(oge.cevap)].length });
+    }
+    // Temel üniteler (sıklık vekili) ve kısa cevaplar önce; aynı güne aynı set gelmesin diye döndürülür.
+    adaylar.sort((x, y) => (x.no - y.no) || (x.uzunluk - y.uzunluk));
+    const havuz = adaylar.slice(0, Math.max(adet * 6, 30));
+    const rnd = tohumluRastgele((Number(gun) || 1) * 104729 + havuz.length);
+    return karistir(havuz, rnd).slice(0, adet).map(({ k, oge }) => ({
+      id: `hiz:${k.id}`,
+      kart: k,
+      oge,
+      ogeId: oge.id,
+      adimTuru: 'hiz',
+      ekPratik: true,
+      fsrsKayit: false,
+      hedefMs: hizHedefMs(oge.cevap),
+      etiket: 'Hızlı tur · FSRS dışı',
+      talimat: `İyi bildiğin bir kart: düşünmeden, hızlıca yaz (hedef ~${Math.round(hizHedefMs(oge.cevap) / 1000)} sn).`,
+    }));
+  }
+
+  // ---------------------------------------------------------------- 4) Ön tahmin (pretest)
+  function onTahminOgesiSec(kart, haricOgeId = null) {
+    const ogeler = (kart?.ogeler || []).filter(o => o && String(o.id) !== String(haricOgeId));
+    if (ogeler.length < 2) return null;
+    // Tanıtım örnekleri baştan alındığı için sondaki öğe seçilir.
+    return ogeler[ogeler.length - 1];
+  }
+
+  function onTahminAdimi(kart, yeniOge) {
+    if (kart?.tur !== 'kural') return null;
+    const oge = onTahminOgesiSec(kart, yeniOge?.id);
+    if (!oge) return null;
+    return {
+      id: `ontahmin:${kart.id}#${oge.id}`,
+      kart,
+      oge,
+      ogeId: oge.id,
+      adimTuru: 'ontahmin',
+      ekPratik: true,
+      fsrsKayit: false,
+      etiket: 'Ön tahmin · FSRS dışı',
+      talimat: 'Bu kuralı henüz öğrenmedin: bir tahmin yap. Yanlış olması sorun değil; birazdan kural anlatılacak ve tahmin etmek öğrendiğini daha kalıcı yapar.',
+    };
+  }
+
+  // ---------------------------------------------------------------- 5) Dinleyip anlama
+  function dinleAnlaSorusuYap(kart, havuz, rnd) {
+    const oge = kart?.ogeler?.[0];
+    const sr = temizMetin(oge?.cevap);
+    const dogru = temizMetin(oge?.soru);
+    if (!sr || !dogru) return null;
+    const dogruNorm = isaretsiz(dogru);
+    const uzunluk = dogru.length;
+    const celdiriciler = [];
+    const gorulen = new Set([dogruNorm]);
+    const adaylar = (havuz || [])
+      .filter(k => k && k.id !== kart.id && k.ogeler?.[0]?.soru)
+      .map(k => ({ k, tr: temizMetin(k.ogeler[0].soru), ayniUnite: k.unite?.id === kart.unite?.id }))
+      .filter(x => x.tr)
+      .sort((x, y) => (Number(y.ayniUnite) - Number(x.ayniUnite)) || (Math.abs(x.tr.length - uzunluk) - Math.abs(y.tr.length - uzunluk)));
+    for (const x of adaylar.slice(0, 12)) {
+      const n = isaretsiz(x.tr);
+      if (gorulen.has(n)) continue;
+      gorulen.add(n);
+      celdiriciler.push(x.tr);
+    }
+    const secilen = karistir(celdiriciler.slice(0, 8), rnd).slice(0, 3);
+    if (secilen.length < 3) return null;
+    const secenekler = karistir([dogru, ...secilen], rnd);
+    return { sr, dogru, secenekler, dogruIndeks: secenekler.indexOf(dogru) };
+  }
+
+  function dinleAnlaAdimlariSec({ D, adet = 3, gun = 0, haricKartIds = null } = {}) {
+    const kaliplar = (D?.sira || []).filter(k => k?.tur === 'kalip' && !pasifMi(D, k));
+    const gorulmus = kaliplar.filter(k => durumAl(D, k.id) && !haricKartIds?.has?.(k.id));
+    if (!gorulmus.length) return [];
+    const rnd = tohumluRastgele((Number(gun) || 1) * 15485863 + gorulmus.length);
+    // Hatırlama olasılığı orta düzeydeki (ne çok yeni ne çok olgun) kalıplar önce.
+    const sirali = [...gorulmus].sort((a, b) => {
+      const sa = Number(durumAl(D, a.id)?.S) || 0;
+      const sb = Number(durumAl(D, b.id)?.S) || 0;
+      return Math.abs(Math.log(sa + 1) - Math.log(15)) - Math.abs(Math.log(sb + 1) - Math.log(15));
+    });
+    const sonuc = [];
+    for (const k of karistir(sirali.slice(0, adet * 5), rnd)) {
+      if (sonuc.length >= adet) break;
+      const soru = dinleAnlaSorusuYap(k, kaliplar, rnd);
+      if (!soru) continue;
+      sonuc.push({
+        id: `dinle_anla:${k.id}`,
+        kart: k,
+        oge: k.ogeler[0],
+        ogeId: k.ogeler[0].id,
+        adimTuru: 'dinle_anla',
+        ekPratik: true,
+        fsrsKayit: false,
+        dinleme: true,
+        etiket: 'Dinleyip anlama · FSRS dışı',
+        yontemVeri: soru,
+      });
+    }
+    return sonuc;
+  }
+
+  // ---------------------------------------------------------------- 6) Durum görevi (rol yapma)
+  function durumGoreviHazirla({ D, gun = 0 } = {}) {
+    // En son çalışılan ünitenin (en çok çalışılmış kalıbı olan) kalıplarından görev kurulur.
+    const uniteSkor = new Map();
+    for (const k of D?.sira || []) {
+      if (k?.tur !== 'kalip' || pasifMi(D, k) || !Number.isInteger(k.unite?.no)) continue;
+      const st = durumAl(D, k.id);
+      if (!st) continue;
+      const u = k.unite;
+      const kayit = uniteSkor.get(u.id) || { u, kaliplar: [], son: 0 };
+      kayit.kaliplar.push(k);
+      kayit.son = Math.max(kayit.son, Number(st.son) || 0);
+      uniteSkor.set(u.id, kayit);
+    }
+    const uygun = [...uniteSkor.values()].filter(x => x.kaliplar.length >= 3).sort((a, b) => b.son - a.son);
+    if (!uygun.length) return null;
+    const secim = uygun[Math.abs(Number(gun) || 0) % Math.min(2, uygun.length)];
+    const rnd = tohumluRastgele((Number(gun) || 1) * 2654435761 + secim.kaliplar.length);
+    const hedefler = karistir(secim.kaliplar, rnd).slice(0, 3).map(k => ({
+      kartId: k.id,
+      tr: temizMetin(k.ogeler?.[0]?.soru),
+      sr: temizMetin(k.ogeler?.[0]?.cevap),
+    })).filter(h => h.tr && h.sr);
+    if (hedefler.length < 2) return null;
+    const baslik = String(secim.u.baslik || '').replace(/^Ünite\s+\d+\s+—\s+/, '').replace(/\s*\((A1|A2|B1)\)\s*$/, '').trim();
+    const seviye = (String(secim.u.baslik || '').match(/\((A1|A2|B1)\)\s*$/) || [])[1]
+      || (secim.u.no <= 12 ? 'A1' : secim.u.no <= 24 ? 'A2' : 'B1');
+    return {
+      uniteId: secim.u.id,
+      baslik,
+      seviye,
+      senaryo: `Durum: „${baslik}“. Karşındaki kişiyle konuşuyorsun. Aşağıdakileri Sırpça söyle ya da yaz (2–4 cümle); kalıpları kendi cümlene uyarlayabilirsin.`,
+      hedefler,
+      ilkAdim: secim.u.ilkAdim ? { soru: secim.u.ilkAdim.soru, yanit: secim.u.ilkAdim.yanit } : null,
+    };
+  }
+
+  function durumAdimiSec({ D, gun = 0 } = {}) {
+    const gorev = durumGoreviHazirla({ D, gun });
+    if (!gorev) return null;
+    return {
+      id: `durum:${gorev.uniteId}`,
+      kart: null,
+      oge: null,
+      ogeId: null,
+      adimTuru: 'durum',
+      ekPratik: true,
+      fsrsKayit: false,
+      uretim: true,
+      etiket: 'Durum görevi · FSRS dışı',
+      baslik: `Durum görevi: ${gorev.baslik}`,
+      yontemVeri: gorev,
+    };
+  }
+
+  // Yerel değerlendirme: her hedef kalıbın içerik sözcüklerinin ne kadarı metinde geçiyor.
+  const DURAK = new Set(['je', 'sam', 'si', 'smo', 'ste', 'su', 'se', 'li', 'da', 'i', 'a', 'u', 'na', 'za', 'od', 'do', 'sa', 'mi', 'me', 'ti', 'te', 'ja', 'vi', 'to', 'ne']);
+  function durumMetniDegerlendir(metin, hedefler) {
+    const girdiSoz = sozcukler(metin);
+    const kume = new Set(girdiSoz);
+    const kokler = new Set(girdiSoz.map(w => w.slice(0, 4)));
+    const sonuc = (hedefler || []).map(h => {
+      const icerik = sozcukler(h.sr).filter(w => w.length >= 3 && !DURAK.has(w));
+      if (!icerik.length) return { ...h, oran: 0, kullanildi: false };
+      const tutan = icerik.filter(w => kume.has(w) || (w.length >= 5 && kokler.has(w.slice(0, 4)))).length;
+      const oran = tutan / icerik.length;
+      return { ...h, oran, kullanildi: oran >= 0.5 };
+    });
+    const cumleSayisi = String(metin || '').split(/[.!?]+/).map(s => s.trim()).filter(s => s.split(/\s+/).length >= 2).length;
+    return {
+      hedefler: sonuc,
+      kullanilan: sonuc.filter(x => x.kullanildi).length,
+      cumleSayisi,
+      sozcukSayisi: girdiSoz.length,
+    };
+  }
+
+  // ---------------------------------------------------------------- 7) FSRS-6 kişisel ağırlıklar
+  const SINIRLAR = [
+    [0.001, 100], [0.001, 100], [0.001, 100], [0.001, 100],
+    [1, 10], [0.001, 4], [0.001, 4], [0.001, 0.75], [0, 4.5], [0, 0.8], [0.001, 3.5],
+    [0.001, 5], [0.001, 0.25], [0.001, 0.9], [0, 4], [0, 1], [1, 6], [0, 2], [0, 2], [0, 0.8], [0.1, 0.8],
+  ];
+  const AYARLANAN = [0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16];
+
+  function agirlikGecerliMi(w) {
+    return Array.isArray(w) && w.length === 21 && w.every((x, i) => typeof x === 'number' && Number.isFinite(x) && x >= SINIRLAR[i][0] && x <= SINIRLAR[i][1]);
+  }
+
+  // calis.html'deki FSRS-6 ile aynı formüller, ağırlık parametreli.
+  function fsrsYap(w) {
+    const DECAY = -w[20], FACTOR = Math.pow(0.9, 1 / DECAY) - 1;
+    const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+    const R = (t, S) => Math.pow(1 + FACTOR * t / S, DECAY);
+    const ilkS = g => Math.max(w[g - 1], 0.001);
+    const hamD = g => w[4] - Math.exp(w[5] * (g - 1)) + 1;
+    const ilkD = g => clamp(hamD(g), 1, 10);
+    const sonrakiD = (D, g) => { const d2 = D + (-w[6] * (g - 3)) * (10 - D) / 9; return clamp(w[7] * hamD(4) + (1 - w[7]) * d2, 1, 10); };
+    const kisaS = (S, g) => { let inc = Math.exp(w[17] * (g - 3 + w[18])) * Math.pow(S, -w[19]); if (g >= 3) inc = Math.max(inc, 1); return Math.max(S * inc, 0.001); };
+    const hatirlaS = (D, S, r, g) => S * (1 + Math.exp(w[8]) * (11 - D) * Math.pow(S, -w[9]) * (Math.exp((1 - r) * w[10]) - 1) * (g === 2 ? w[15] : 1) * (g === 4 ? w[16] : 1));
+    const unutS = (D, S, r) => Math.max(Math.min(w[11] * Math.pow(D, -w[12]) * (Math.pow(S + 1, w[13]) - 1) * Math.exp((1 - r) * w[14]), S / Math.exp(w[17] * w[18])), 0.001);
+    function adim(st, g, gecen) {
+      if (!st) return { S: ilkS(g), D: ilkD(g) };
+      let S;
+      if (gecen < 1) S = kisaS(st.S, g);
+      else { const r = R(gecen, st.S); S = g === 1 ? unutS(st.D, st.S, r) : hatirlaS(st.D, st.S, r, g); }
+      return { S, D: sonrakiD(st.D, g) };
+    }
+    return { adim, R };
+  }
+
+  // Kayıtları kart başına { g, gecen } dizilerine çevirir (uygulamanın kayitUygula sırasıyla aynı).
+  function tekrarDizileri(kayitlar, gunNoFn, kartVarMi = null) {
+    const sirali = (kayitlar || [])
+      .filter(l => l && l.r >= 1 && l.r <= 4 && l.ok !== 'oge_biliyorum' && Number.isFinite(Date.parse(l.t)) && (!kartVarMi || kartVarMi(l.c)))
+      .slice()
+      .sort((a, b) => Date.parse(a.t) - Date.parse(b.t));
+    const diziler = new Map();
+    const kesik = new Set();
+    for (const l of sirali) {
+      if (kesik.has(l.c)) continue;
+      // "Zaten biliyorum" durumu elle 365 güne çeker; sonrası FSRS'in kendi seyri değildir.
+      if (l.ok === 'biliyorum') { kesik.add(l.c); continue; }
+      const gun = gunNoFn(Date.parse(l.t));
+      if (!diziler.has(l.c)) diziler.set(l.c, { kartId: l.c, olaylar: [], sonGun: gun });
+      const d = diziler.get(l.c);
+      d.olaylar.push({ g: l.r, gecen: d.olaylar.length ? Math.max(0, gun - d.sonGun) : 0 });
+      d.sonGun = gun;
+    }
+    return [...diziler.values()].filter(d => d.olaylar.length >= 2);
+  }
+
+  function kayipHesapla(w, diziler) {
+    const f = fsrsYap(w);
+    let ll = 0, n = 0;
+    for (const d of diziler) {
+      let st = null;
+      for (const o of d.olaylar) {
+        if (st && o.gecen >= 1) {
+          const r = Math.min(0.9999, Math.max(0.0001, f.R(o.gecen, st.S)));
+          const y = o.g > 1 ? 1 : 0;
+          ll += -(y * Math.log(r) + (1 - y) * Math.log(1 - r));
+          n++;
+        }
+        st = f.adim(st, o.g, st ? o.gecen : 0);
+      }
+    }
+    return { kayip: n ? ll / n : null, n };
+  }
+
+  function testeAyir(diziler) {
+    const egitim = [], test = [];
+    for (const d of diziler) {
+      let h = 2166136261;
+      for (const ch of String(d.kartId)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+      (h % 5 === 0 ? test : egitim).push(d);
+    }
+    return { egitim, test };
+  }
+
+  // Koordinat inişiyle FSRS ağırlıklarını kişisel kayıtlara uydurur; test bölümünde iyileşmezse önermez.
+  function fsrsOptimizeEt({ kayitlar, w, gunNoFn, kartVarMi = null, enAzGozlem = 1000, turSayisi = 4 } = {}) {
+    if (!agirlikGecerliMi(w)) return { ok: false, neden: 'Başlangıç ağırlıkları geçersiz.' };
+    const diziler = tekrarDizileri(kayitlar, gunNoFn, kartVarMi);
+    const { egitim, test } = testeAyir(diziler);
+    const tumOnce = kayipHesapla(w, diziler);
+    if (tumOnce.n < enAzGozlem) {
+      return { ok: false, gozlem: tumOnce.n, enAzGozlem, neden: `Kişisel ayar için en az ${enAzGozlem} çok günlü tekrar gerekir (şu an ${tumOnce.n}).` };
+    }
+    let enIyi = [...w];
+    let enIyiKayip = kayipHesapla(enIyi, egitim).kayip;
+    let carpanlar = [0.6, 0.8, 1.25, 1.6];
+    for (let tur = 0; tur < turSayisi; tur++) {
+      for (const i of AYARLANAN) {
+        for (const c of carpanlar) {
+          const aday = [...enIyi];
+          const [alt, ust] = SINIRLAR[i];
+          aday[i] = Math.min(ust, Math.max(alt, (aday[i] === 0 ? 0.05 : aday[i]) * c));
+          if (aday[i] === enIyi[i]) continue;
+          if (!(aday[0] <= aday[1] && aday[1] <= aday[2] && aday[2] <= aday[3])) continue;
+          const k = kayipHesapla(aday, egitim).kayip;
+          if (k !== null && k < enIyiKayip - 1e-6) { enIyi = aday; enIyiKayip = k; }
+        }
+      }
+      carpanlar = carpanlar.map(c => 1 + (c - 1) / 2);
+    }
+    const yuvarla = x => Math.round(x * 10000) / 10000;
+    enIyi = enIyi.map(yuvarla);
+    const egitimOnce = kayipHesapla(w, egitim).kayip;
+    const egitimSonra = kayipHesapla(enIyi, egitim).kayip;
+    const testOnce = test.length ? kayipHesapla(w, test).kayip : null;
+    const testSonra = test.length ? kayipHesapla(enIyi, test).kayip : null;
+    const iyilesti = testOnce !== null && testSonra !== null ? testSonra < testOnce - 0.001 : false;
+    return {
+      ok: true,
+      w: enIyi,
+      gozlem: tumOnce.n,
+      egitimOnce, egitimSonra, testOnce, testSonra,
+      iyilesti: iyilesti && agirlikGecerliMi(enIyi),
+      neden: iyilesti
+        ? 'Kişisel ağırlıklar ayrılmış test kayıtlarında tahmini iyileştirdi.'
+        : 'Kişisel ağırlıklar ayrılmış test kayıtlarında belirgin iyileşme sağlamadı; varsayılan ağırlıklar kalmalı.',
+    };
+  }
+
+  // ---------------------------------------------------------------- planlayıcı için toplu seçim
+  // Bütçeye göre hangi yöntemlerin ve kaç adımın ekleneceği.
+  function yontemPayi(sureDk) {
+    const dk = Number(sureDk) || 10;
+    if (dk >= 60) return { ayirt: 6, baglam: 4, dinle: 3, hiz: 8, durum: 1, ontahmin: 2 };
+    if (dk >= 30) return { ayirt: 4, baglam: 3, dinle: 3, hiz: 5, durum: 1, ontahmin: 2 };
+    if (dk >= 20) return { ayirt: 4, baglam: 2, dinle: 2, hiz: 4, durum: 1, ontahmin: 1 };
+    return { ayirt: 2, baglam: 2, dinle: 2, hiz: 0, durum: 0, ontahmin: 1 };
+  }
+
+  return {
+    AYIRT_CIFTLERI,
+    tohumluRastgele,
+    ayirtCiftleriBul,
+    ayirtAdimlariSec,
+    cumledeBicimBul,
+    baglamOgesiYap,
+    baglamAdimlariSec,
+    hizHedefMs,
+    hizPuanOnerisi,
+    hizAdimlariSec,
+    onTahminAdimi,
+    dinleAnlaSorusuYap,
+    dinleAnlaAdimlariSec,
+    durumGoreviHazirla,
+    durumAdimiSec,
+    durumMetniDegerlendir,
+    agirlikGecerliMi,
+    fsrsYap,
+    tekrarDizileri,
+    kayipHesapla,
+    fsrsOptimizeEt,
+    yontemPayi,
+  };
+})();
+
+if (typeof module !== 'undefined' && module.exports) module.exports = globalThis.yontemMotoru;
