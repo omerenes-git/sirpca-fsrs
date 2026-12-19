@@ -1,0 +1,189 @@
+{
+  "id": "u16-alt-03-sayilar-akuzativ",
+  "unite": "unite-16",
+  "baslik": "Yiyecek Sayıları ve Sıfatlı Akuzativ Uyumu",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 53093,
+  "durationInFrames": 1593,
+  "sahneler": [
+    {
+      "id": "u16a3_kopru",
+      "baslik": "1. Cinsiyet + Miktar",
+      "altyaziBaslik": "dva soka · dve kafe · pet ćevapa · svežu ribu",
+      "ornekSr": "Molim jednu svežu ribu i dve kafe.",
+      "startMs": 220,
+      "endMs": 14657,
+      "startFrame": 7,
+      "endFrame": 440,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u16a3_kopru",
+          "lang": "tr",
+          "text": "Sayıp sipariş verirken: eril/nötr ikide dva soka, dva piva; dişil ikide dve kafe, beşten itibaren pet ćevapa.",
+          "startMs": 220,
+          "endMs": 8811,
+          "startFrame": 7,
+          "endFrame": 264
+        },
+        {
+          "index": 2,
+          "sahneId": "u16a3_kopru",
+          "lang": "tr",
+          "text": "Dişil sıfat da isimle birlikte u alır: taze deniz balığı svežu morsku ribu.",
+          "startMs": 9051,
+          "endMs": 14337,
+          "startFrame": 272,
+          "endFrame": 430
+        }
+      ]
+    },
+    {
+      "id": "u16a3_tahmin",
+      "baslik": "2. Sıfatlı Akuzativ Tuzağı",
+      "altyaziBaslik": "svežu ribu (sveža riba değil) · Aktif Tahmin",
+      "ornekSr": "Uzimam svežu ribu.",
+      "startMs": 14657,
+      "endMs": 37937,
+      "startFrame": 440,
+      "endFrame": 1138,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u16a3_tahmin",
+          "lang": "tr",
+          "text": "Öğrenciler bazen ismi ribu yapıp sıfatı yalın bırakabiliyor.",
+          "startMs": 14657,
+          "endMs": 18620,
+          "startFrame": 440,
+          "endFrame": 559
+        },
+        {
+          "index": 4,
+          "sahneId": "u16a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Taze balık alıyorum cümlesi hangisidir? Birinci seçenek: Uzimam sveža ribu. İkinci seçenek: Uzimam svežu ribu. Hangisi doğru, düşün!",
+          "startMs": 18840,
+          "endMs": 30465,
+          "startFrame": 565,
+          "endFrame": 914
+        },
+        {
+          "index": 5,
+          "sahneId": "u16a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Uzimam svežu ribu. Hem sıfat hem isim -u eki alır.",
+          "startMs": 32015,
+          "endMs": 37617,
+          "startFrame": 960,
+          "endFrame": 1129
+        }
+      ]
+    },
+    {
+      "id": "u16a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "jednu · dva/dve · pet+",
+      "ornekSr": "Dva soka, dve kafe i pet ćevapa.",
+      "startMs": 37937,
+      "endMs": 53093,
+      "startFrame": 1138,
+      "endFrame": 1593,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u16a3_ozet",
+          "lang": "tr",
+          "text": "Tekil dişil nesnede jednu hladnu vodu gibi tüm zinciri u ile kur.",
+          "startMs": 37937,
+          "endMs": 42830,
+          "startFrame": 1138,
+          "endFrame": 1285
+        },
+        {
+          "index": 7,
+          "sahneId": "u16a3_ozet",
+          "lang": "tr",
+          "text": "Özetle dva/dve cinsiyeti ayırır, beşten sonra Genitiv çoğul gelir; örneğin dve kafe, tri soka, pet jabuka i dve porcije.",
+          "startMs": 43070,
+          "endMs": 52773,
+          "startFrame": 1292,
+          "endFrame": 1583
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16a3_kopru",
+      "lang": "tr",
+      "text": "Sayıp sipariş verirken: eril/nötr ikide dva soka, dva piva; dişil ikide dve kafe, beşten itibaren pet ćevapa.",
+      "startMs": 220,
+      "endMs": 8811,
+      "startFrame": 7,
+      "endFrame": 264
+    },
+    {
+      "index": 2,
+      "sahneId": "u16a3_kopru",
+      "lang": "tr",
+      "text": "Dişil sıfat da isimle birlikte u alır: taze deniz balığı svežu morsku ribu.",
+      "startMs": 9051,
+      "endMs": 14337,
+      "startFrame": 272,
+      "endFrame": 430
+    },
+    {
+      "index": 3,
+      "sahneId": "u16a3_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler bazen ismi ribu yapıp sıfatı yalın bırakabiliyor.",
+      "startMs": 14657,
+      "endMs": 18620,
+      "startFrame": 440,
+      "endFrame": 559
+    },
+    {
+      "index": 4,
+      "sahneId": "u16a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Taze balık alıyorum cümlesi hangisidir? Birinci seçenek: Uzimam sveža ribu. İkinci seçenek: Uzimam svežu ribu. Hangisi doğru, düşün!",
+      "startMs": 18840,
+      "endMs": 30465,
+      "startFrame": 565,
+      "endFrame": 914
+    },
+    {
+      "index": 5,
+      "sahneId": "u16a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Uzimam svežu ribu. Hem sıfat hem isim -u eki alır.",
+      "startMs": 32015,
+      "endMs": 37617,
+      "startFrame": 960,
+      "endFrame": 1129
+    },
+    {
+      "index": 6,
+      "sahneId": "u16a3_ozet",
+      "lang": "tr",
+      "text": "Tekil dişil nesnede jednu hladnu vodu gibi tüm zinciri u ile kur.",
+      "startMs": 37937,
+      "endMs": 42830,
+      "startFrame": 1138,
+      "endFrame": 1285
+    },
+    {
+      "index": 7,
+      "sahneId": "u16a3_ozet",
+      "lang": "tr",
+      "text": "Özetle dva/dve cinsiyeti ayırır, beşten sonra Genitiv çoğul gelir; örneğin dve kafe, tri soka, pet jabuka i dve porcije.",
+      "startMs": 43070,
+      "endMs": 52773,
+      "startFrame": 1292,
+      "endFrame": 1583
+    }
+  ]
+}

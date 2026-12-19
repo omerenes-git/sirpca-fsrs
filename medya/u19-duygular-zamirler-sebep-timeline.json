@@ -1,0 +1,293 @@
+{
+  "id": "u19-duygular-zamirler-sebep",
+  "unite": "unite-19",
+  "baslik": "Duygular ve İfade Etme: Sıfat/Zarf, mi je vs me je, Bojim se ve Belgisiz Zamirler",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 89267,
+  "durationInFrames": 2679,
+  "sahneler": [
+    {
+      "id": "u19_sifat_kopru",
+      "baslik": "1. biti vs osećati se",
+      "altyaziBaslik": "Srećna sam (sıfat) vs Osećam se srećno (zarf) · Deca su tužna",
+      "ornekSr": "Srećna sam i osećam se veoma dobro danas.",
+      "startMs": 220,
+      "endMs": 19350,
+      "startFrame": 7,
+      "endFrame": 580,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u19_sifat_kopru",
+          "lang": "tr",
+          "text": "Duygularımızı iki şekilde söyleriz: biti ile sıfat özneye uyar ve ortadaki a düşer: erkek srećan sam, kadın srećna sam, çocuklar Deca su tužna.",
+          "startMs": 220,
+          "endMs": 10938,
+          "startFrame": 7,
+          "endFrame": 328
+        },
+        {
+          "index": 2,
+          "sahneId": "u19_sifat_kopru",
+          "lang": "tr",
+          "text": "Osećam se ise her zaman cinsiyetsiz zarf alır: kadın da erkek de Osećam se dobro. ve Osećam se srećno. der.",
+          "startMs": 11178,
+          "endMs": 19030,
+          "startFrame": 335,
+          "endFrame": 571
+        }
+      ]
+    },
+    {
+      "id": "u19_kisisiz_donusum",
+      "baslik": "2. mi je vs me je",
+      "altyaziBaslik": "Drago mi je / Žao mi je (Dat) vs Stid me je (Akz) · Bojim se + Gen",
+      "ornekSr": "Žao mi je, ali stid me je i bojim se mraka.",
+      "startMs": 19350,
+      "endMs": 37912,
+      "startFrame": 580,
+      "endFrame": 1137,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u19_kisisiz_donusum",
+          "lang": "tr",
+          "text": "Kişisiz duygu kalıplarında iki zamir grubunu ayır: Drago mi je, Žao mi je, Hladno mi je Dativ mi ister.",
+          "startMs": 19350,
+          "endMs": 26351,
+          "startFrame": 580,
+          "endFrame": 791
+        },
+        {
+          "index": 4,
+          "sahneId": "u19_kisisiz_donusum",
+          "lang": "tr",
+          "text": "Utanç ifadeleri ise Akuzativ me alır: Stid me je. ve Sramota me je. Korkmak fiili bojim se ise Genitiv ister: Bojim se psa., Bojim se visine.",
+          "startMs": 26591,
+          "endMs": 37592,
+          "startFrame": 798,
+          "endFrame": 1128
+        }
+      ]
+    },
+    {
+      "id": "u19_niko_tahmin",
+      "baslik": "3. Çift Olumsuzluk Tuzağı",
+      "altyaziBaslik": "Niko ne zna (Niko zna değil) · ni sa kim (Aktif Tahmin)",
+      "ornekSr": "Niko ne zna i ne vidim nikoga.",
+      "startMs": 37912,
+      "endMs": 63870,
+      "startFrame": 1137,
+      "endFrame": 1916,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u19_niko_tahmin",
+          "lang": "tr",
+          "text": "Belgisiz ve olumsuz zamirlerde Türkçedeki gibi çift olumsuzluk zorunludur: niko, ništa varsa fiil de olumsuz olur.",
+          "startMs": 37912,
+          "endMs": 45019,
+          "startFrame": 1137,
+          "endFrame": 1351
+        },
+        {
+          "index": 6,
+          "sahneId": "u19_niko_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Kimse bilmiyor cümlesi hangisidir? Birinci seçenek: Niko zna. İkinci seçenek: Niko ne zna. Hangisi doğru, düşün!",
+          "startMs": 45239,
+          "endMs": 55723,
+          "startFrame": 1357,
+          "endFrame": 1672
+        },
+        {
+          "index": 7,
+          "sahneId": "u19_niko_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Niko ne zna. Edat gelince de araya girer: ni sa kim, ni o čemu.",
+          "startMs": 57273,
+          "endMs": 63550,
+          "startFrame": 1718,
+          "endFrame": 1906
+        }
+      ]
+    },
+    {
+      "id": "u19_sebep_zaman",
+      "baslik": "4. zato što vs jer",
+      "altyaziBaslik": "zato što (başta/ortada) · jer (yalnız ortada) · nedostaje mi",
+      "ornekSr": "Zato što sam umorna, ostajem kući jer mi nedostaje odmor.",
+      "startMs": 63870,
+      "endMs": 77316,
+      "startFrame": 1916,
+      "endFrame": 2319,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u19_sebep_zaman",
+          "lang": "tr",
+          "text": "Sebep bağlacı zato što hem cümle başında hem ortasında durabilir; jer ise yalnız iki cümle arasında kullanılır.",
+          "startMs": 63870,
+          "endMs": 71248,
+          "startFrame": 1916,
+          "endFrame": 2137
+        },
+        {
+          "index": 9,
+          "sahneId": "u19_sebep_zaman",
+          "lang": "tr",
+          "text": "Özlemek fiili ters kurulur: Nedostaje mi porodica. Burada araya je eklenmez.",
+          "startMs": 71488,
+          "endMs": 76996,
+          "startFrame": 2145,
+          "endFrame": 2310
+        }
+      ]
+    },
+    {
+      "id": "u19_ozet",
+      "baslik": "5. Ünite 19 Özeti",
+      "altyaziBaslik": "srećna / srećno · mi je / me je · ni sa kim",
+      "ornekSr": "Ne pričam ni sa kim zato što sam tužna.",
+      "startMs": 77316,
+      "endMs": 89267,
+      "startFrame": 2319,
+      "endFrame": 2679,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u19_ozet",
+          "lang": "tr",
+          "text": "Edatlı olumsuz zamirlerde edat tam ortadadır: ni sa kim, ni o čemu, ni za koga.",
+          "startMs": 77316,
+          "endMs": 82697,
+          "startFrame": 2319,
+          "endFrame": 2481
+        },
+        {
+          "index": 11,
+          "sahneId": "u19_ozet",
+          "lang": "tr",
+          "text": "Özetle Osećam se dobro, Drago mi je, Stid me je, Bojim se psa ve Niko ne zna.",
+          "startMs": 82937,
+          "endMs": 88907,
+          "startFrame": 2488,
+          "endFrame": 2667
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19_sifat_kopru",
+      "lang": "tr",
+      "text": "Duygularımızı iki şekilde söyleriz: biti ile sıfat özneye uyar ve ortadaki a düşer: erkek srećan sam, kadın srećna sam, çocuklar Deca su tužna.",
+      "startMs": 220,
+      "endMs": 10938,
+      "startFrame": 7,
+      "endFrame": 328
+    },
+    {
+      "index": 2,
+      "sahneId": "u19_sifat_kopru",
+      "lang": "tr",
+      "text": "Osećam se ise her zaman cinsiyetsiz zarf alır: kadın da erkek de Osećam se dobro. ve Osećam se srećno. der.",
+      "startMs": 11178,
+      "endMs": 19030,
+      "startFrame": 335,
+      "endFrame": 571
+    },
+    {
+      "index": 3,
+      "sahneId": "u19_kisisiz_donusum",
+      "lang": "tr",
+      "text": "Kişisiz duygu kalıplarında iki zamir grubunu ayır: Drago mi je, Žao mi je, Hladno mi je Dativ mi ister.",
+      "startMs": 19350,
+      "endMs": 26351,
+      "startFrame": 580,
+      "endFrame": 791
+    },
+    {
+      "index": 4,
+      "sahneId": "u19_kisisiz_donusum",
+      "lang": "tr",
+      "text": "Utanç ifadeleri ise Akuzativ me alır: Stid me je. ve Sramota me je. Korkmak fiili bojim se ise Genitiv ister: Bojim se psa., Bojim se visine.",
+      "startMs": 26591,
+      "endMs": 37592,
+      "startFrame": 798,
+      "endFrame": 1128
+    },
+    {
+      "index": 5,
+      "sahneId": "u19_niko_tahmin",
+      "lang": "tr",
+      "text": "Belgisiz ve olumsuz zamirlerde Türkçedeki gibi çift olumsuzluk zorunludur: niko, ništa varsa fiil de olumsuz olur.",
+      "startMs": 37912,
+      "endMs": 45019,
+      "startFrame": 1137,
+      "endFrame": 1351
+    },
+    {
+      "index": 6,
+      "sahneId": "u19_niko_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kimse bilmiyor cümlesi hangisidir? Birinci seçenek: Niko zna. İkinci seçenek: Niko ne zna. Hangisi doğru, düşün!",
+      "startMs": 45239,
+      "endMs": 55723,
+      "startFrame": 1357,
+      "endFrame": 1672
+    },
+    {
+      "index": 7,
+      "sahneId": "u19_niko_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Niko ne zna. Edat gelince de araya girer: ni sa kim, ni o čemu.",
+      "startMs": 57273,
+      "endMs": 63550,
+      "startFrame": 1718,
+      "endFrame": 1906
+    },
+    {
+      "index": 8,
+      "sahneId": "u19_sebep_zaman",
+      "lang": "tr",
+      "text": "Sebep bağlacı zato što hem cümle başında hem ortasında durabilir; jer ise yalnız iki cümle arasında kullanılır.",
+      "startMs": 63870,
+      "endMs": 71248,
+      "startFrame": 1916,
+      "endFrame": 2137
+    },
+    {
+      "index": 9,
+      "sahneId": "u19_sebep_zaman",
+      "lang": "tr",
+      "text": "Özlemek fiili ters kurulur: Nedostaje mi porodica. Burada araya je eklenmez.",
+      "startMs": 71488,
+      "endMs": 76996,
+      "startFrame": 2145,
+      "endFrame": 2310
+    },
+    {
+      "index": 10,
+      "sahneId": "u19_ozet",
+      "lang": "tr",
+      "text": "Edatlı olumsuz zamirlerde edat tam ortadadır: ni sa kim, ni o čemu, ni za koga.",
+      "startMs": 77316,
+      "endMs": 82697,
+      "startFrame": 2319,
+      "endFrame": 2481
+    },
+    {
+      "index": 11,
+      "sahneId": "u19_ozet",
+      "lang": "tr",
+      "text": "Özetle Osećam se dobro, Drago mi je, Stid me je, Bojim se psa ve Niko ne zna.",
+      "startMs": 82937,
+      "endMs": 88907,
+      "startFrame": 2488,
+      "endFrame": 2667
+    }
+  ]
+}

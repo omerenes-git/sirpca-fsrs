@@ -1,0 +1,517 @@
+{
+  "surum": 3,
+  "id": "u15-seyahat-tatil-otel",
+  "unite": "unite-15",
+  "sahneler": [
+    {
+      "id": "u15_perfekat_kopru",
+      "baslik": "1. Seyahat Perfekatı",
+      "altyaziBaslik": "Putovao sam / Putovala sam · Vratili smo se · je düşüşü",
+      "ornekSr": "Prošlog leta sam putovao u Novi Sad i vratio se vozom.",
+      "startMs": 220,
+      "endMs": 20694,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Geçmiş Tatil Anısı: Perfekat + Dönüşlü Fiiller",
+        "etiket": "sam/si/je 2. konumda · 3. tekil dönüşlüde je düşer",
+        "trParca": "Seyahat ettim →",
+        "trFiil": "putovao/putovala sam",
+        "slotlar": [
+          {
+            "metin": "Putovao sam.",
+            "alt": "erkek -o",
+            "rol": "acc",
+            "gosterMs": 449
+          },
+          {
+            "metin": "Putovala sam.",
+            "alt": "kadın -la",
+            "rol": "ok",
+            "gosterMs": 5566
+          },
+          {
+            "metin": "Prijavio se.",
+            "alt": "je düşer!",
+            "rol": "warn",
+            "gosterMs": 10684
+          }
+        ],
+        "parantezBaslik": "✗ Ana se je prijavila → ✓ Ana se prijavila.",
+        "parantezBasMs": 14960,
+        "parantezBitMs": 17622
+      }
+    },
+    {
+      "id": "u15_yon_yer_donusum",
+      "baslik": "2. Yön vs Yer & Araç",
+      "altyaziBaslik": "Idem u Beograd (Akuzativ) · Bio sam u Beogradu (Lokativ) · vozom",
+      "ornekSr": "Putovao sam vozom u Suboticu, a bio sam u centru.",
+      "startMs": 20694,
+      "endMs": 42229,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Yön (Akuzativ) ↔ Yer (Lokativ) ↔ Araç (Instrumental)",
+        "durumlar": [
+          {
+            "ms": 20694,
+            "etiket": "Hareket Yönü (kuda? → Akuzativ)",
+            "aciklama": "Gitmek ve yola çıkmak fiilleriyle u/na + Akuzativ.",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Putujem u Suboticu.",
+                "alt": "dişil -u",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Idem vozom na more.",
+                "alt": "araç -om + yön",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 31462,
+            "etiket": "Bulunulan Yer (gde? → Lokativ)",
+            "aciklama": "Olmak ve kalmak fiilleriyle u/na + Lokativ (-u/-i).",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Bio sam u Subotici.",
+                "alt": "c yumuşaması",
+                "rol": "warn"
+              },
+              {
+                "id": "p2",
+                "metin": "Odseli smo u hotelu.",
+                "alt": "eril -u",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u15_yon_tahmin",
+      "baslik": "3. Yön & Lokativ Tuzağı",
+      "altyaziBaslik": "Putujem u Beograd (u Beogradu değil) · dve noći (Aktif Tahmin)",
+      "ornekSr": "Putujem u Beograd na tri dana.",
+      "startMs": 42229,
+      "endMs": 71095,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Harekette Lokativ Kullanılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Putujem ",
+                "rol": "bad"
+              },
+              {
+                "metin": "u Beogradu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 42478
+          },
+          {
+            "baslik": "✓ Hareket = u + Akuzativ",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Putujem ",
+                "rol": "ok"
+              },
+              {
+                "metin": "u Beograd",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 48252
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Yarın Belgrad'a gidiyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sutra putujem u Beogradu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Sutra putujem u Beograd."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Hareket yönü Akuzativ ister: Sutra putujem u Beograd.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! u Beogradu bulunma hâlidir; doğrusu u Beograd.",
+          "kilitDurum": "Cevap: Sutra putujem u Beograd.",
+          "kilitMesaj": "Cevap: Sutra putujem u Beograd.",
+          "soruBasMs": 48392,
+          "geriSayimBasMs": 60801,
+          "geriSayimBitMs": 62351,
+          "cevapBasMs": 62351
+        }
+      }
+    },
+    {
+      "id": "u15_sure_zaman",
+      "baslik": "4. Süre & Topluluk Sayıları",
+      "altyaziBaslik": "jednu noć · dve noći · pet dana · dvoje dece / oboje",
+      "ornekSr": "Ostali smo dve noći, a putovalo je nas dvoje.",
+      "startMs": 71095,
+      "endMs": 92208,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Süre Uyumu & Topluluk Sayıları Çizgisi",
+        "etiket": "1 → 2–4 → 5+ · dvoje / troje / oboje",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "1 / 2–4 Gün-Gece",
+            "ornekSr": "dve noći · tri dana",
+            "gosterMs": 71300
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "ok",
+            "etiket": "5+ Genitiv Çoğul",
+            "ornekSr": "pet dana · sedam noći",
+            "gosterMs": 76578
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "warn",
+            "etiket": "Topluluk & Çift",
+            "ornekSr": "dvoje · oboje",
+            "gosterMs": 81856
+          }
+        ]
+      }
+    },
+    {
+      "id": "u15_ozet",
+      "baslik": "5. Ünite 15 Özeti",
+      "altyaziBaslik": "rezervacija · pasoš · u hotelu · Oboje smo tu",
+      "ornekSr": "Imam rezervaciju na dve noći za dvoje odraslih.",
+      "startMs": 92208,
+      "endMs": 110847,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Otel & Kayıt",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Imam rezervaciju na dve noći. · prijava · odjava",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 92444
+          },
+          {
+            "baslik": "Ulaşım & Topluluk",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "vozom u Niš · dvoje prijatelja · oboje",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 97103
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 15 ALTIN ÖZET",
+        "ozetGosterMs": 105628,
+        "ozetParcalar": [
+          {
+            "metin": "u + Akz (yön)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u + Lok (yer)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dve noći · dvoje",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15_perfekat_kopru",
+      "lang": "tr",
+      "text": "Seyahat anılarını anlatırken geçmiş zaman yani Perfekat kullanırız. Erkek konuşmacı Putovao sam ve Išao sam, kadın konuşmacı ise Putovala sam ve Išla sam der.",
+      "startMs": 220,
+      "endMs": 12409
+    },
+    {
+      "index": 2,
+      "sahneId": "u15_perfekat_kopru",
+      "lang": "tr",
+      "text": "Dönüşlü fiillerde üçüncü tekil şahısta je yardımcı fiili düşer: Prijavio se u hotel. ve Odmorila se na plaži.",
+      "startMs": 12649,
+      "endMs": 20374
+    },
+    {
+      "index": 3,
+      "sahneId": "u15_yon_yer_donusum",
+      "lang": "tr",
+      "text": "Sırpçada hareket yönü ve bulunulan yer aynı edatla ama farklı hâlle anlatılır. Bir yere giderken u Beograd ve na more gibi Akuzativ kullanılır.",
+      "startMs": 20694,
+      "endMs": 30924
+    },
+    {
+      "index": 4,
+      "sahneId": "u15_yon_yer_donusum",
+      "lang": "tr",
+      "text": "Orada bulunurken ise Lokativ devreye girer: Bio sam u Beogradu. ve Bili smo na moru. Ulaşım aracı ise edatsız Instrumental alır: vozom, avionom, autobusom.",
+      "startMs": 31164,
+      "endMs": 41909
+    },
+    {
+      "index": 5,
+      "sahneId": "u15_yon_tahmin",
+      "lang": "tr",
+      "text": "Türkçede yönelme ve bulunma ekleri farklıdır; Sırpçada da hareket fiiliyle Lokativ eklemek en yaygın hatadır.",
+      "startMs": 42229,
+      "endMs": 48172
+    },
+    {
+      "index": 6,
+      "sahneId": "u15_yon_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın Belgrad'a gidiyorum cümlesi hangisidir? Birinci seçenek: Sutra putujem u Beogradu. İkinci seçenek: Sutra putujem u Beograd. Hangisi doğru, düşün!",
+      "startMs": 48392,
+      "endMs": 60801
+    },
+    {
+      "index": 7,
+      "sahneId": "u15_yon_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Sutra putujem u Beograd. Hareket yönünde cansız eril isim yalın kalır; Lokativ yalnız orada bulunurken kullanılır.",
+      "startMs": 62351,
+      "endMs": 70775
+    },
+    {
+      "index": 8,
+      "sahneId": "u15_sure_zaman",
+      "lang": "tr",
+      "text": "Süre belirtirken sayı uyumu çok nettir: jednu noć, dve noći, tri dana ve beşten itibaren Genitiv çoğul pet dana, sedam noći.",
+      "startMs": 71095,
+      "endMs": 80071
+    },
+    {
+      "index": 9,
+      "sahneId": "u15_sure_zaman",
+      "lang": "tr",
+      "text": "Karma cinsiyetli kişilerde ve çift ifadelerinde topluluk sayıları devreye girer: dvoje dece, troje prijatelja ve ikisi de anlamında oboje. Fiil genelde tekil nötr gelir: Oboje je došlo.",
+      "startMs": 80311,
+      "endMs": 91888
+    },
+    {
+      "index": 10,
+      "sahneId": "u15_ozet",
+      "lang": "tr",
+      "text": "Otel resepsiyonunda Imam rezervaciju na dve noći. ve Mogu li da se prijavim? kalıpları işini hemen çözer.",
+      "startMs": 92208,
+      "endMs": 99241
+    },
+    {
+      "index": 11,
+      "sahneId": "u15_ozet",
+      "lang": "tr",
+      "text": "Özetle geçmişte putovao/putovala sam, yönde u Beograd, yerde u Beogradu, araçta vozom ve karma çiftte dvoje / oboje kullanıyoruz.",
+      "startMs": 99481,
+      "endMs": 110487
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Seyahat, Yön/Yer ve Süre Laboratuvarı",
+    "aciklama": "Zamanı ve kalıbı seç; Perfekat, Akuzativ/Lokativ ve topluluk sayıları arasındaki geçişi gör.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "erkek",
+            "etiket": "Erkek (ja)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "Kadın (ja)"
+          },
+          {
+            "id": "cift",
+            "etiket": "Çift (dvoje)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "yon",
+            "etiket": "Yön + Araç"
+          },
+          {
+            "id": "yer",
+            "etiket": "Yer (Lokativ)"
+          },
+          {
+            "id": "sure",
+            "etiket": "Süre (2 / 5+)"
+          },
+          {
+            "id": "otel",
+            "etiket": "Otel Kaydı"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "erkek|yon": {
+        "sr": "Putovao sam vozom u Novi Sad.",
+        "cins": "eril",
+        "vurgu": "u Novi Sad",
+        "tr": "Trenle Novi Sad'a seyahat ettim.",
+        "kural": "Hareket yönü Akuzativ; vozom Instrumental."
+      },
+      "erkek|yer": {
+        "sr": "Bio sam tri dana u Novom Sadu.",
+        "cins": "eril",
+        "vurgu": "u Novom Sadu",
+        "tr": "Üç gün Novi Sad'daydım.",
+        "kural": "Bulunma hâli Lokativ (-u)."
+      },
+      "erkek|sure": {
+        "sr": "Ostao sam u hotelu pet dana.",
+        "cins": "eril",
+        "vurgu": "pet dana",
+        "tr": "Otelde beş gün kaldım.",
+        "kural": "5+ sayıdan sonra Genitiv çoğul dana."
+      },
+      "erkek|otel": {
+        "sr": "Prijavio sam se na recepciji.",
+        "cins": "eril",
+        "vurgu": "Prijavio sam se",
+        "tr": "Resepsiyonda kayıt oldum.",
+        "kural": "Erkek ortacı -o; sam se 2. konumda."
+      },
+      "kadin|yon": {
+        "sr": "Putovala sam avionom u Tursku.",
+        "cins": "disil",
+        "vurgu": "u Tursku",
+        "tr": "Uçakla Türkiye'ye seyahat ettim.",
+        "kural": "Dişil Akuzativ -u; avionom."
+      },
+      "kadin|yer": {
+        "sr": "Bila sam dve nedelje u Istanbulu.",
+        "cins": "eril",
+        "vurgu": "u Istanbulu",
+        "tr": "İki hafta İstanbul'daydım.",
+        "kural": "Kadın ortacı bila; Lokativ Istanbulu."
+      },
+      "kadin|sure": {
+        "sr": "Rezervisala sam sobu na dve noći.",
+        "cins": "disil",
+        "vurgu": "dve noći",
+        "tr": "İki geceliğine oda ayırttım.",
+        "kural": "2–4 dişil noć → dve noći."
+      },
+      "kadin|otel": {
+        "sr": "Odmorila se u mirnom apartmanu.",
+        "cins": "disil",
+        "vurgu": "Odmorila se",
+        "tr": "Sakin apart dairede dinlendi (kadın).",
+        "kural": "3. tekil dönüşlüde je düşer."
+      },
+      "cift|yon": {
+        "sr": "Nas dvoje putujemo autobusom na more.",
+        "cins": "notr",
+        "vurgu": "Nas dvoje",
+        "tr": "İkimiz otobüsle denize gidiyoruz.",
+        "kural": "Karma çiftte dvoje kullanılır."
+      },
+      "cift|yer": {
+        "sr": "Oboje je bilo veoma zadovoljno u hotelu.",
+        "cins": "notr",
+        "vurgu": "Oboje",
+        "tr": "İkisi de otelde çok memnundu.",
+        "kural": "oboje tekil nötr fiille kurulabilir."
+      },
+      "cift|sure": {
+        "sr": "Imamo rezervaciju za dvoje na sedam noći.",
+        "cins": "disil",
+        "vurgu": "sedam noći",
+        "tr": "İki kişi için yedi gecelik rezervasyonumuz var.",
+        "kural": "7+ Genitiv çoğul: sedam noći."
+      },
+      "cift|otel": {
+        "sr": "Prijavili smo se u sobu za dvoje.",
+        "cins": "notr",
+        "vurgu": "za dvoje",
+        "tr": "İki kişilik odaya giriş yaptık.",
+        "kural": "za dvoje = iki kişilik / iki kişi için."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İki geceliğine otel odası ayırttım. (erkek)",
+        "kelimeler": [
+          "Rezervisao",
+          "sam",
+          "sobu",
+          "na",
+          "dve",
+          "noći."
+        ],
+        "kural": "Erkek ortacı rezervisao; dve noći."
+      },
+      {
+        "tr": "İkimiz de trenle Subotica'ya gittik.",
+        "kelimeler": [
+          "Oboje",
+          "smo",
+          "išli",
+          "vozom",
+          "u",
+          "Suboticu."
+        ],
+        "kural": "Topluluk oboje; vozom; u Suboticu (Akz)."
+      }
+    ]
+  }
+}

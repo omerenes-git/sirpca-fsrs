@@ -1,0 +1,318 @@
+{
+  "surum": 3,
+  "id": "u18-alt-01-karma-perfekat",
+  "unite": "unite-18",
+  "sahneler": [
+    {
+      "id": "u18a1_kopru",
+      "baslik": "1. Klitik ve Dönüşlü",
+      "altyaziBaslik": "Radio sam · Prijavila se · Nisam",
+      "ornekSr": "Juče sam radio, a Ana se prijavila u hotel.",
+      "startMs": 220,
+      "endMs": 14534,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Perfekat Kontrol Listesi (Ü13–17)",
+        "etiket": "2. konum + cinsiyet + se/Ø",
+        "trParca": "Kontrol →",
+        "trFiil": "sam / -o,-la / se",
+        "slotlar": [
+          {
+            "metin": "Radio sam.",
+            "alt": "2. sıra",
+            "rol": "acc",
+            "gosterMs": 442
+          },
+          {
+            "metin": "Putovala sam.",
+            "alt": "dişil -la",
+            "rol": "ok",
+            "gosterMs": 4020
+          },
+          {
+            "metin": "Javio se.",
+            "alt": "je yok",
+            "rol": "warn",
+            "gosterMs": 7598
+          }
+        ],
+        "parantezBaslik": "Olumsuz vurgulu: Nisam bio u Beogradu.",
+        "parantezBasMs": 10526,
+        "parantezBitMs": 12386
+      }
+    },
+    {
+      "id": "u18a1_tahmin",
+      "baslik": "2. Klitik Başta Tuzağı",
+      "altyaziBaslik": "Radio sam ceo dan (Sam radio değil) · Aktif Tahmin",
+      "ornekSr": "Radio sam ceo dan.",
+      "startMs": 14534,
+      "endMs": 37975,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Kısa sam Başta Olamaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Sam",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " radio ceo dan.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14811
+          },
+          {
+            "baslik": "✓ 2. Konum: Radio sam",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Radio ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ceo dan.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 19499
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bütün gün çalıştım'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sam radio ceo dan."
+            },
+            {
+              "id": "dogru",
+              "metin": "Radio sam ceo dan."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Wackernagel kuralı: Radio sam ceo dan.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Sam radio yanlıştır → Radio sam ceo dan.",
+          "kilitDurum": "Cevap: Radio sam ceo dan.",
+          "kilitMesaj": "Cevap: Radio sam ceo dan.",
+          "soruBasMs": 18970,
+          "geriSayimBasMs": 30567,
+          "geriSayimBitMs": 32117,
+          "cevapBasMs": 32117
+        }
+      }
+    },
+    {
+      "id": "u18a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sam 2. sırada · je düşer",
+      "ornekSr": "Bila sam na sastanku i javila sam se.",
+      "startMs": 37975,
+      "endMs": 52430,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "1. Tekil Dönüşlü",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Javio sam se. / Javila sam se.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38195
+          },
+          {
+            "baslik": "3. Tekil Dönüşlü",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Javio se. / Javila se.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41808
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 48382,
+        "ozetParcalar": [
+          {
+            "metin": "sam 2. konum",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "3. tekil se+Ø",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18a1_kopru",
+      "lang": "tr",
+      "text": "Karma geçmiş zaman cümlelerinde üç altın kontrol var: sam/si/je ikinci sırada, cinsiyet ortaçta, üçüncü tekil dönüşlüde je düşmüş.",
+      "startMs": 220,
+      "endMs": 9978
+    },
+    {
+      "index": 2,
+      "sahneId": "u18a1_kopru",
+      "lang": "tr",
+      "text": "Olumsuzda ise vurgulu nisam rahatça cümle başında durabilir.",
+      "startMs": 10218,
+      "endMs": 14214
+    },
+    {
+      "index": 3,
+      "sahneId": "u18a1_tahmin",
+      "lang": "tr",
+      "text": "En temel ama en sık tekrarlanan hata yardımcı fiille cümleye başlamaktır.",
+      "startMs": 14534,
+      "endMs": 18750
+    },
+    {
+      "index": 4,
+      "sahneId": "u18a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bütün gün çalıştım cümlesi hangisidir? Birinci seçenek: Sam radio ceo dan. İkinci seçenek: Radio sam ceo dan. Hangisi doğru, düşün!",
+      "startMs": 18970,
+      "endMs": 30567
+    },
+    {
+      "index": 5,
+      "sahneId": "u18a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Radio sam ceo dan. Kısa sam cümle başında kalamaz.",
+      "startMs": 32117,
+      "endMs": 37655
+    },
+    {
+      "index": 6,
+      "sahneId": "u18a1_ozet",
+      "lang": "tr",
+      "text": "Dönüşlü fiilde birinci tekilde sam ile se birlikte bulunur: Javila sam se.",
+      "startMs": 37975,
+      "endMs": 43328
+    },
+    {
+      "index": 7,
+      "sahneId": "u18a1_ozet",
+      "lang": "tr",
+      "text": "Üçüncü tekilde ise yalnız se kalır: Javila se. İş ve tatilde sık kullanılan putovao sam, radio sam kalıplarını pekiştir.",
+      "startMs": 43568,
+      "endMs": 52110
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Karma Perfekat Seçici",
+    "aciklama": "Özne ve olumluluğu seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja_m",
+            "etiket": "Erkek (ja)"
+          },
+          {
+            "id": "ona",
+            "etiket": "O (kadın)"
+          }
+        ]
+      },
+      {
+        "etiket": "Biçim",
+        "secenekler": [
+          {
+            "id": "pos",
+            "etiket": "Olumlu"
+          },
+          {
+            "id": "neg",
+            "etiket": "Olumsuz"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja_m|pos": {
+        "sr": "Prijavio sam se na konkurs.",
+        "cins": "eril",
+        "vurgu": "sam se",
+        "tr": "İlâna başvurdum.",
+        "kural": "sam + se 2. sırada."
+      },
+      "ja_m|neg": {
+        "sr": "Nisam se prijavio na konkurs.",
+        "cins": "eril",
+        "vurgu": "Nisam se",
+        "tr": "İlâna başvurmadım.",
+        "kural": "nisam vurgulu başta."
+      },
+      "ona|pos": {
+        "sr": "Prijavila se u hotel.",
+        "cins": "disil",
+        "vurgu": "se prijavila",
+        "tr": "Otele giriş yaptı.",
+        "kural": "3. tekil dönüşlüde je düşer."
+      },
+      "ona|neg": {
+        "sr": "Nije se prijavila u hotel.",
+        "cins": "disil",
+        "vurgu": "Nije se",
+        "tr": "Otele giriş yapmadı.",
+        "kural": "Olumsuzda nije korunur!"
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Dün ofiste çalıştım. (kadın)",
+        "kelimeler": [
+          "Juče",
+          "sam",
+          "radila",
+          "u",
+          "kancelariji."
+        ],
+        "kural": "Juče + sam + radila + Lokativ."
+      },
+      {
+        "tr": "Marko akşam haber verdi.",
+        "kelimeler": [
+          "Marko",
+          "se",
+          "javio",
+          "uveče."
+        ],
+        "kural": "3. tekil dönüşlüde je düşer."
+      }
+    ]
+  }
+}

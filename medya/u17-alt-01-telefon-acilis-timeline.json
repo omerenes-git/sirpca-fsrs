@@ -1,0 +1,189 @@
+{
+  "id": "u17-alt-01-telefon-acilis",
+  "unite": "unite-17",
+  "baslik": "Telefon Açılışı, Birini İsteme ve Aktarma",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50484,
+  "durationInFrames": 1515,
+  "sahneler": [
+    {
+      "id": "u17a1_kopru",
+      "baslik": "1. Ovde & dobiti",
+      "altyaziBaslik": "Ovde Ana. · dobiti Marka (canlı -a)",
+      "ornekSr": "Ovde Enes, mogu li da dobijem Marka?",
+      "startMs": 220,
+      "endMs": 12494,
+      "startFrame": 7,
+      "endFrame": 375,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u17a1_kopru",
+          "lang": "tr",
+          "text": "Telefonda adımızı söylerken Ovde kullanırız: Dobar dan, ovde Ana.",
+          "startMs": 220,
+          "endMs": 5230,
+          "startFrame": 7,
+          "endFrame": 157
+        },
+        {
+          "index": 2,
+          "sahneId": "u17a1_kopru",
+          "lang": "tr",
+          "text": "Birini bağlamalarını isterken dobiti canlı eril isimlere -a ekler: dobiti gospodina Petrovića.",
+          "startMs": 5470,
+          "endMs": 12174,
+          "startFrame": 164,
+          "endFrame": 365
+        }
+      ]
+    },
+    {
+      "id": "u17a1_tahmin",
+      "baslik": "2. Canlı Eril Tuzağı",
+      "altyaziBaslik": "dobiti gospodina (gospodin değil) · Aktif Tahmin",
+      "ornekSr": "Mogu li da dobijem Marka?",
+      "startMs": 12494,
+      "endMs": 40042,
+      "startFrame": 375,
+      "endFrame": 1201,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u17a1_tahmin",
+          "lang": "tr",
+          "text": "Erkek ad ve unvanları nesne olduğunda mutlaka -a eki alır.",
+          "startMs": 12494,
+          "endMs": 16365,
+          "startFrame": 375,
+          "endFrame": 491
+        },
+        {
+          "index": 4,
+          "sahneId": "u17a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bay Petrović ile görüşebilir miyim cümlesi hangisidir? Birinci seçenek: Mogu li da dobijem gospodin Petrović? İkinci seçenek: Mogu li da dobijem gospodina Petrovića? Hangisi doğru, düşün!",
+          "startMs": 16585,
+          "endMs": 30665,
+          "startFrame": 498,
+          "endFrame": 920
+        },
+        {
+          "index": 5,
+          "sahneId": "u17a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Mogu li da dobijem gospodina Petrovića? Canlı eril isimde hem unvan hem soyadı -a alır.",
+          "startMs": 32215,
+          "endMs": 39722,
+          "startFrame": 966,
+          "endFrame": 1192
+        }
+      ]
+    },
+    {
+      "id": "u17a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Ovde · pričati sa · ostaviti poruku",
+      "ornekSr": "Možete li da ostavite poruku?",
+      "startMs": 40042,
+      "endMs": 50484,
+      "startFrame": 1201,
+      "endFrame": 1515,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u17a1_ozet",
+          "lang": "tr",
+          "text": "Kişi yoksa Mogu li da ostavim poruku? diyerek mesaj bırakabilirsin.",
+          "startMs": 40042,
+          "endMs": 44534,
+          "startFrame": 1201,
+          "endFrame": 1336
+        },
+        {
+          "index": 7,
+          "sahneId": "u17a1_ozet",
+          "lang": "tr",
+          "text": "Özetle Ovde, canlı eril -a ve pričati sa + Inst kalıplarını koru.",
+          "startMs": 44774,
+          "endMs": 50164,
+          "startFrame": 1343,
+          "endFrame": 1505
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17a1_kopru",
+      "lang": "tr",
+      "text": "Telefonda adımızı söylerken Ovde kullanırız: Dobar dan, ovde Ana.",
+      "startMs": 220,
+      "endMs": 5230,
+      "startFrame": 7,
+      "endFrame": 157
+    },
+    {
+      "index": 2,
+      "sahneId": "u17a1_kopru",
+      "lang": "tr",
+      "text": "Birini bağlamalarını isterken dobiti canlı eril isimlere -a ekler: dobiti gospodina Petrovića.",
+      "startMs": 5470,
+      "endMs": 12174,
+      "startFrame": 164,
+      "endFrame": 365
+    },
+    {
+      "index": 3,
+      "sahneId": "u17a1_tahmin",
+      "lang": "tr",
+      "text": "Erkek ad ve unvanları nesne olduğunda mutlaka -a eki alır.",
+      "startMs": 12494,
+      "endMs": 16365,
+      "startFrame": 375,
+      "endFrame": 491
+    },
+    {
+      "index": 4,
+      "sahneId": "u17a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bay Petrović ile görüşebilir miyim cümlesi hangisidir? Birinci seçenek: Mogu li da dobijem gospodin Petrović? İkinci seçenek: Mogu li da dobijem gospodina Petrovića? Hangisi doğru, düşün!",
+      "startMs": 16585,
+      "endMs": 30665,
+      "startFrame": 498,
+      "endFrame": 920
+    },
+    {
+      "index": 5,
+      "sahneId": "u17a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Mogu li da dobijem gospodina Petrovića? Canlı eril isimde hem unvan hem soyadı -a alır.",
+      "startMs": 32215,
+      "endMs": 39722,
+      "startFrame": 966,
+      "endFrame": 1192
+    },
+    {
+      "index": 6,
+      "sahneId": "u17a1_ozet",
+      "lang": "tr",
+      "text": "Kişi yoksa Mogu li da ostavim poruku? diyerek mesaj bırakabilirsin.",
+      "startMs": 40042,
+      "endMs": 44534,
+      "startFrame": 1201,
+      "endFrame": 1336
+    },
+    {
+      "index": 7,
+      "sahneId": "u17a1_ozet",
+      "lang": "tr",
+      "text": "Özetle Ovde, canlı eril -a ve pričati sa + Inst kalıplarını koru.",
+      "startMs": 44774,
+      "endMs": 50164,
+      "startFrame": 1343,
+      "endFrame": 1505
+    }
+  ]
+}

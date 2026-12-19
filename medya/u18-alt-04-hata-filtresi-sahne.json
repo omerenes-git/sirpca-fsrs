@@ -1,0 +1,340 @@
+{
+  "surum": 3,
+  "id": "u18-alt-04-hata-filtresi",
+  "unite": "unite-18",
+  "sahneler": [
+    {
+      "id": "u18a4_donusum",
+      "baslik": "1. Hızlı Hata Avcısı",
+      "altyaziBaslik": "da + prezent · Ovde... · Odmaraj se! · ayrı sayı",
+      "ornekSr": "Ovde Ana. Volim da čitam i odmaraj se danas!",
+      "startMs": 220,
+      "endMs": 13966,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "4 İletişim Tuzağı: Yanlış → Doğru",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "da + Çekimli Fiil",
+            "aciklama": "Mastar yasaktır.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "✗ Volim da plivati",
+                "alt": "yanlış",
+                "rol": "bad"
+              },
+              {
+                "id": "b",
+                "metin": "✓ Volim da plivam.",
+                "alt": "doğru",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 7093,
+            "etiket": "Telefon & Emir & Sayı",
+            "aciklama": "Günlük iletişim standardı.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Ovde Marko. · Odmaraj se!",
+                "alt": "se düşmez",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "šezdeset četiri",
+                "alt": "ayrı yazım",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u18a4_tahmin",
+      "baslik": "2. da + Mastar Tuzağı",
+      "altyaziBaslik": "Volim da plivam (plivati değil) · Aktif Tahmin",
+      "ornekSr": "Volim da plivam.",
+      "startMs": 13966,
+      "endMs": 37615,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ da + Mastar Yasak",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Volim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da plivati",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14237
+          },
+          {
+            "baslik": "✓ da + Şahıs Çekimi",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Volim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da plivam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18966
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Yüzmeyi seviyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Volim da plivati."
+            },
+            {
+              "id": "dogru",
+              "metin": "Volim da plivam."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! da sonrası fiil çekilir: Volim da plivam.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! da plivati yanlıştır → Volim da plivam.",
+          "kilitDurum": "Cevap: Volim da plivam.",
+          "kilitMesaj": "Cevap: Volim da plivam.",
+          "soruBasMs": 19561,
+          "geriSayimBasMs": 30567,
+          "geriSayimBitMs": 32117,
+          "cevapBasMs": 32117
+        }
+      }
+    },
+    {
+      "id": "u18a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "A2 Hata Filtresi Tamam!",
+      "ornekSr": "Učim da govorim tečno i pravilno.",
+      "startMs": 37615,
+      "endMs": 50445,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Fiil & Telefon",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Volim da plivam. · Ovde Marko.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37817
+          },
+          {
+            "baslik": "Emir & Sayı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Odmaraj se! · šezdeset četiri",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41024
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 46852,
+        "ozetParcalar": [
+          {
+            "metin": "da + prezent",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Ovde…",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Odmaraj se!",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18a4_donusum",
+      "lang": "tr",
+      "text": "Dört hızlı tuzak daha: da sonrası asla mastar bırakma, Volim da čitam. de.",
+      "startMs": 220,
+      "endMs": 5828
+    },
+    {
+      "index": 2,
+      "sahneId": "u18a4_donusum",
+      "lang": "tr",
+      "text": "Telefonda Ovde Marko, dönüşlü emirde Odmaraj se!, bileşik sayılarda ayrı yazım šezdeset četiri kullan.",
+      "startMs": 6068,
+      "endMs": 13646
+    },
+    {
+      "index": 3,
+      "sahneId": "u18a4_tahmin",
+      "lang": "tr",
+      "text": "Sırpça konuşurken da bağlacından sonra fiili mastar bırakmak en göze batan hatadır.",
+      "startMs": 13966,
+      "endMs": 19341
+    },
+    {
+      "index": 4,
+      "sahneId": "u18a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yüzmeyi seviyorum cümlesi hangisidir? Birinci seçenek: Volim da plivati. İkinci seçenek: Volim da plivam. Hangisi doğru, düşün!",
+      "startMs": 19561,
+      "endMs": 30567
+    },
+    {
+      "index": 5,
+      "sahneId": "u18a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Volim da plivam. İkinci fiil de özneye göre çekimlenir.",
+      "startMs": 32117,
+      "endMs": 37295
+    },
+    {
+      "index": 6,
+      "sahneId": "u18a4_ozet",
+      "lang": "tr",
+      "text": "Konuşurken bu dört kısa kontrolü uygulamak cümlelerini bir anda doğal hâle getirir.",
+      "startMs": 37615,
+      "endMs": 42045
+    },
+    {
+      "index": 7,
+      "sahneId": "u18a4_ozet",
+      "lang": "tr",
+      "text": "Özetle da plivam, Ovde Marko, Odmaraj se! ve šezdeset četiri. Bu yedi kuralı her konuşmada hızlıca tara.",
+      "startMs": 42285,
+      "endMs": 50125
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hata Düzeltme Seçici",
+    "aciklama": "Durumu ve kipi seç.",
+    "gruplar": [
+      {
+        "etiket": "Alan",
+        "secenekler": [
+          {
+            "id": "hobi",
+            "etiket": "Hobi (da)"
+          },
+          {
+            "id": "telefon",
+            "etiket": "Telefon / Emir"
+          }
+        ]
+      },
+      {
+        "etiket": "Tür",
+        "secenekler": [
+          {
+            "id": "yanlis",
+            "etiket": "Sık Hata"
+          },
+          {
+            "id": "dogru",
+            "etiket": "Doğru Sırpça"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "hobi|yanlis": {
+        "sr": "✗ Volim da čitati.",
+        "cins": "eril",
+        "vurgu": "čitati",
+        "tr": "da sonrası mastar hatası.",
+        "kural": "✗ da sonrası şimdiki zaman şart!"
+      },
+      "hobi|dogru": {
+        "sr": "✓ Volim da čitam.",
+        "cins": "eril",
+        "vurgu": "da čitam",
+        "tr": "Okumayı seviyorum.",
+        "kural": "Doğru: da + çekimli fiil."
+      },
+      "telefon|yanlis": {
+        "sr": "✗ Odmaraj! Ja sam Marko.",
+        "cins": "eril",
+        "vurgu": "Odmaraj",
+        "tr": "Eksik dönüşlü ve doğal olmayan açılış.",
+        "kural": "✗ Telefonda Ovde; emirde se şart!"
+      },
+      "telefon|dogru": {
+        "sr": "✓ Ovde Marko. Odmaraj se!",
+        "cins": "eril",
+        "vurgu": "Ovde / se",
+        "tr": "Ben Marko. Dinlen!",
+        "kural": "Doğal açılış ve dönüşlü emir."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kitap okumayı seviyorum.",
+        "kelimeler": [
+          "Volim",
+          "da",
+          "čitam",
+          "knjige."
+        ],
+        "kural": "da + prezent: čitam."
+      },
+      {
+        "tr": "Altmış dört ve dinlen!",
+        "kelimeler": [
+          "Šezdeset",
+          "četiri",
+          "i",
+          "odmaraj",
+          "se!"
+        ],
+        "kural": "Ayrı sayı ve dönüşlü emir."
+      }
+    ]
+  }
+}

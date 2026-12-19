@@ -1,0 +1,189 @@
+{
+  "id": "u16-alt-04-yorum-hesap",
+  "unite": "unite-16",
+  "baslik": "Hesap İsteme, Yorumlama ve Nazik Şikâyet",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51786,
+  "durationInFrames": 1554,
+  "sahneler": [
+    {
+      "id": "u16a4_donusum",
+      "baslik": "1. Cinsiyet & Hesap",
+      "altyaziBaslik": "čorba je hladna · meso je slano · Ima nas troje",
+      "ornekSr": "Izvinite, ovo meso je malo slano.",
+      "startMs": 220,
+      "endMs": 15168,
+      "startFrame": 7,
+      "endFrame": 455,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u16a4_donusum",
+          "lang": "tr",
+          "text": "Yemeği överken ya da nazikçe uyarırken sıfat yemeğe uyar: čaj je odličan, čorba je hladna, meso je slano.",
+          "startMs": 220,
+          "endMs": 6964,
+          "startFrame": 7,
+          "endFrame": 209
+        },
+        {
+          "index": 2,
+          "sahneId": "u16a4_donusum",
+          "lang": "tr",
+          "text": "Kişi sayısını söylerken smo ile cümleye başlanmaz: doğrusu Ima nas dvoje veya Nas troje plaćamo odvojeno.",
+          "startMs": 7204,
+          "endMs": 14848,
+          "startFrame": 216,
+          "endFrame": 445
+        }
+      ]
+    },
+    {
+      "id": "u16a4_tahmin",
+      "baslik": "2. Smo troje Tuzağı",
+      "altyaziBaslik": "Ima nas troje (Smo troje değil) · Aktif Tahmin",
+      "ornekSr": "Ima nas troje.",
+      "startMs": 15168,
+      "endMs": 37930,
+      "startFrame": 455,
+      "endFrame": 1138,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u16a4_tahmin",
+          "lang": "tr",
+          "text": "Üç kişiyiz derken en yaygın hata smo klitik fiilini başa koymaktır.",
+          "startMs": 15168,
+          "endMs": 19761,
+          "startFrame": 455,
+          "endFrame": 593
+        },
+        {
+          "index": 4,
+          "sahneId": "u16a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Üç kişiyiz cümlesi hangisidir? Birinci seçenek: Smo troje. İkinci seçenek: Ima nas troje. Hangisi doğru, düşün!",
+          "startMs": 19981,
+          "endMs": 30358,
+          "startFrame": 599,
+          "endFrame": 911
+        },
+        {
+          "index": 5,
+          "sahneId": "u16a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ima nas troje. Bu hem klitik kuralına hem doğal Sırpçaya uyar.",
+          "startMs": 31908,
+          "endMs": 37610,
+          "startFrame": 957,
+          "endFrame": 1128
+        }
+      ]
+    },
+    {
+      "id": "u16a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Račun, molim. · karticom / gotovinom",
+      "ornekSr": "Možemo li da platimo karticom?",
+      "startMs": 37930,
+      "endMs": 51786,
+      "startFrame": 1138,
+      "endFrame": 1554,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u16a4_ozet",
+          "lang": "tr",
+          "text": "Nazik ödeme: Račun, molim. ve Plaćamo zajedno. ya da Plaćamo odvojeno.",
+          "startMs": 37930,
+          "endMs": 43616,
+          "startFrame": 1138,
+          "endFrame": 1308
+        },
+        {
+          "index": 7,
+          "sahneId": "u16a4_ozet",
+          "lang": "tr",
+          "text": "Özetle yemek sıfatını cinsiyete uydur ve kişi sayısında Ima nas kalıbını kullan; hesapta Račun, molim. de.",
+          "startMs": 43856,
+          "endMs": 51466,
+          "startFrame": 1316,
+          "endFrame": 1544
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16a4_donusum",
+      "lang": "tr",
+      "text": "Yemeği överken ya da nazikçe uyarırken sıfat yemeğe uyar: čaj je odličan, čorba je hladna, meso je slano.",
+      "startMs": 220,
+      "endMs": 6964,
+      "startFrame": 7,
+      "endFrame": 209
+    },
+    {
+      "index": 2,
+      "sahneId": "u16a4_donusum",
+      "lang": "tr",
+      "text": "Kişi sayısını söylerken smo ile cümleye başlanmaz: doğrusu Ima nas dvoje veya Nas troje plaćamo odvojeno.",
+      "startMs": 7204,
+      "endMs": 14848,
+      "startFrame": 216,
+      "endFrame": 445
+    },
+    {
+      "index": 3,
+      "sahneId": "u16a4_tahmin",
+      "lang": "tr",
+      "text": "Üç kişiyiz derken en yaygın hata smo klitik fiilini başa koymaktır.",
+      "startMs": 15168,
+      "endMs": 19761,
+      "startFrame": 455,
+      "endFrame": 593
+    },
+    {
+      "index": 4,
+      "sahneId": "u16a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Üç kişiyiz cümlesi hangisidir? Birinci seçenek: Smo troje. İkinci seçenek: Ima nas troje. Hangisi doğru, düşün!",
+      "startMs": 19981,
+      "endMs": 30358,
+      "startFrame": 599,
+      "endFrame": 911
+    },
+    {
+      "index": 5,
+      "sahneId": "u16a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ima nas troje. Bu hem klitik kuralına hem doğal Sırpçaya uyar.",
+      "startMs": 31908,
+      "endMs": 37610,
+      "startFrame": 957,
+      "endFrame": 1128
+    },
+    {
+      "index": 6,
+      "sahneId": "u16a4_ozet",
+      "lang": "tr",
+      "text": "Nazik ödeme: Račun, molim. ve Plaćamo zajedno. ya da Plaćamo odvojeno.",
+      "startMs": 37930,
+      "endMs": 43616,
+      "startFrame": 1138,
+      "endFrame": 1308
+    },
+    {
+      "index": 7,
+      "sahneId": "u16a4_ozet",
+      "lang": "tr",
+      "text": "Özetle yemek sıfatını cinsiyete uydur ve kişi sayısında Ima nas kalıbını kullan; hesapta Račun, molim. de.",
+      "startMs": 43856,
+      "endMs": 51466,
+      "startFrame": 1316,
+      "endFrame": 1544
+    }
+  ]
+}

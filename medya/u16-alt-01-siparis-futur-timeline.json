@@ -1,0 +1,189 @@
+{
+  "id": "u16-alt-01-siparis-futur",
+  "unite": "unite-16",
+  "baslik": "Siparişte Futur I ve Wackernagel Konumu",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50743,
+  "durationInFrames": 1523,
+  "sahneler": [
+    {
+      "id": "u16a1_kopru",
+      "baslik": "1. -ti Bitişik vs Özneyle",
+      "altyaziBaslik": "Uzeću / Ja ću uzeti · Ću başta durmaz",
+      "ornekSr": "Ja ću uzeti supu, a ona će salatu.",
+      "startMs": 220,
+      "endMs": 13328,
+      "startFrame": 7,
+      "endFrame": 400,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u16a1_kopru",
+          "lang": "tr",
+          "text": "Restoranda sipariş için mastar sonundaki ti düşürülüp yardımcı bitişik yazılır: uzeću, piću, naručiću.",
+          "startMs": 220,
+          "endMs": 7407,
+          "startFrame": 7,
+          "endFrame": 222
+        },
+        {
+          "index": 2,
+          "sahneId": "u16a1_kopru",
+          "lang": "tr",
+          "text": "Cümle özneyle başlarsa ću öznenin hemen arkasına gelir: Ja ću uzeti supu.",
+          "startMs": 7647,
+          "endMs": 13008,
+          "startFrame": 229,
+          "endFrame": 390
+        }
+      ]
+    },
+    {
+      "id": "u16a1_tahmin",
+      "baslik": "2. Sipariş Futur Tuzağı",
+      "altyaziBaslik": "Uzeću salatu (Uzeti ću değil) · Aktif Tahmin",
+      "ornekSr": "Uzeću šopsku salatu.",
+      "startMs": 13328,
+      "endMs": 38204,
+      "startFrame": 400,
+      "endFrame": 1146,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u16a1_tahmin",
+          "lang": "tr",
+          "text": "Öğrenciler uzeti mastarını olduğu gibi bırakıp yanına ću yazabiliyor.",
+          "startMs": 13328,
+          "endMs": 18206,
+          "startFrame": 400,
+          "endFrame": 546
+        },
+        {
+          "index": 4,
+          "sahneId": "u16a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Salata alacağım cümlesi hangisidir? Birinci seçenek: Uzeti ću salatu. İkinci seçenek: Uzeću salatu. Hangisi doğru, düşün!",
+          "startMs": 18426,
+          "endMs": 29471,
+          "startFrame": 553,
+          "endFrame": 884
+        },
+        {
+          "index": 5,
+          "sahneId": "u16a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Uzeću salatu. Standart Sırpçada -ti fiilleri gelecek zamanda birleşik yazılır.",
+          "startMs": 31021,
+          "endMs": 37884,
+          "startFrame": 931,
+          "endFrame": 1137
+        }
+      ]
+    },
+    {
+      "id": "u16a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "uzeću · piću · ješću",
+      "ornekSr": "Piću domaću kafu i ješću pitu.",
+      "startMs": 38204,
+      "endMs": 50743,
+      "startFrame": 1146,
+      "endFrame": 1523,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u16a1_ozet",
+          "lang": "tr",
+          "text": "Özetle uzeću, piću, ješću bitişik yazılır.",
+          "startMs": 38204,
+          "endMs": 41723,
+          "startFrame": 1146,
+          "endFrame": 1252
+        },
+        {
+          "index": 7,
+          "sahneId": "u16a1_ozet",
+          "lang": "tr",
+          "text": "Özne kullanırsan ja ću uzeti şeklinde ayırıp ikinci konuma koy; örneğin Ja ću uzeti čorbu, a on će uzeti ribu za večeru.",
+          "startMs": 41963,
+          "endMs": 50423,
+          "startFrame": 1259,
+          "endFrame": 1513
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16a1_kopru",
+      "lang": "tr",
+      "text": "Restoranda sipariş için mastar sonundaki ti düşürülüp yardımcı bitişik yazılır: uzeću, piću, naručiću.",
+      "startMs": 220,
+      "endMs": 7407,
+      "startFrame": 7,
+      "endFrame": 222
+    },
+    {
+      "index": 2,
+      "sahneId": "u16a1_kopru",
+      "lang": "tr",
+      "text": "Cümle özneyle başlarsa ću öznenin hemen arkasına gelir: Ja ću uzeti supu.",
+      "startMs": 7647,
+      "endMs": 13008,
+      "startFrame": 229,
+      "endFrame": 390
+    },
+    {
+      "index": 3,
+      "sahneId": "u16a1_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler uzeti mastarını olduğu gibi bırakıp yanına ću yazabiliyor.",
+      "startMs": 13328,
+      "endMs": 18206,
+      "startFrame": 400,
+      "endFrame": 546
+    },
+    {
+      "index": 4,
+      "sahneId": "u16a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Salata alacağım cümlesi hangisidir? Birinci seçenek: Uzeti ću salatu. İkinci seçenek: Uzeću salatu. Hangisi doğru, düşün!",
+      "startMs": 18426,
+      "endMs": 29471,
+      "startFrame": 553,
+      "endFrame": 884
+    },
+    {
+      "index": 5,
+      "sahneId": "u16a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Uzeću salatu. Standart Sırpçada -ti fiilleri gelecek zamanda birleşik yazılır.",
+      "startMs": 31021,
+      "endMs": 37884,
+      "startFrame": 931,
+      "endFrame": 1137
+    },
+    {
+      "index": 6,
+      "sahneId": "u16a1_ozet",
+      "lang": "tr",
+      "text": "Özetle uzeću, piću, ješću bitişik yazılır.",
+      "startMs": 38204,
+      "endMs": 41723,
+      "startFrame": 1146,
+      "endFrame": 1252
+    },
+    {
+      "index": 7,
+      "sahneId": "u16a1_ozet",
+      "lang": "tr",
+      "text": "Özne kullanırsan ja ću uzeti şeklinde ayırıp ikinci konuma koy; örneğin Ja ću uzeti čorbu, a on će uzeti ribu za večeru.",
+      "startMs": 41963,
+      "endMs": 50423,
+      "startFrame": 1259,
+      "endFrame": 1513
+    }
+  ]
+}

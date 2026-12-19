@@ -1,0 +1,189 @@
+{
+  "id": "u15-alt-04-topluluk-sayilari",
+  "unite": "unite-15",
+  "baslik": "Topluluk Sayıları ve Çift İfadeleri (dvoje / troje / oboje)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 57494,
+  "durationInFrames": 1725,
+  "sahneler": [
+    {
+      "id": "u15a4_donusum",
+      "baslik": "1. oba / obe / oboje",
+      "altyaziBaslik": "oba brata · obe sestre · oboje (karma)",
+      "ornekSr": "Imamo dvoje dece i oboje su dobro.",
+      "startMs": 220,
+      "endMs": 18466,
+      "startFrame": 7,
+      "endFrame": 554,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u15a4_donusum",
+          "lang": "tr",
+          "text": "Sırpçada iki sayısı gibi her ikisi anlamına gelen çift ifadesi de cinsiyete ayrılır: iki erkek oba veya obojica, iki kadın obe, kadın erkek karışık grup ise oboje.",
+          "startMs": 220,
+          "endMs": 11598,
+          "startFrame": 7,
+          "endFrame": 348
+        },
+        {
+          "index": 2,
+          "sahneId": "u15a4_donusum",
+          "lang": "tr",
+          "text": "Karma grup ve çocuk sayısında topluluk sayıları kullanılır: dvoje dece, troje prijatelja, četvoro gostiju.",
+          "startMs": 11838,
+          "endMs": 18146,
+          "startFrame": 355,
+          "endFrame": 544
+        }
+      ]
+    },
+    {
+      "id": "u15a4_tahmin",
+      "baslik": "2. Çocuklar Sayısı Tuzağı",
+      "altyaziBaslik": "dvoje dece (dva deca değil) · Aktif Tahmin",
+      "ornekSr": "Imamo dvoje dece.",
+      "startMs": 18466,
+      "endMs": 45402,
+      "startFrame": 554,
+      "endFrame": 1362,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u15a4_tahmin",
+          "lang": "tr",
+          "text": "Çocuklar kelimesi deca ile normal dva veya dve sayıları kullanılmaz.",
+          "startMs": 18466,
+          "endMs": 24169,
+          "startFrame": 554,
+          "endFrame": 725
+        },
+        {
+          "index": 4,
+          "sahneId": "u15a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İki çocuğumuz var cümlesi hangisidir? Birinci seçenek: Imamo dva deca. İkinci seçenek: Imamo dvoje dece. Hangisi doğru, düşün!",
+          "startMs": 24389,
+          "endMs": 35670,
+          "startFrame": 732,
+          "endFrame": 1070
+        },
+        {
+          "index": 5,
+          "sahneId": "u15a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Imamo dvoje dece. Deca sözcüğü her zaman topluluk sayısı ve Genitiv dece ister.",
+          "startMs": 37220,
+          "endMs": 45082,
+          "startFrame": 1117,
+          "endFrame": 1352
+        }
+      ]
+    },
+    {
+      "id": "u15a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "dvoje · troje · oboje · oba / obe",
+      "ornekSr": "Nas troje putujemo zajedno u Beograd.",
+      "startMs": 45402,
+      "endMs": 57494,
+      "startFrame": 1362,
+      "endFrame": 1725,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u15a4_ozet",
+          "lang": "tr",
+          "text": "Üç arkadaş gidiyoruz demek için Nas troje putujemo. ya da Ima nas troje. kalıbını kur.",
+          "startMs": 45402,
+          "endMs": 51238,
+          "startFrame": 1362,
+          "endFrame": 1537
+        },
+        {
+          "index": 7,
+          "sahneId": "u15a4_ozet",
+          "lang": "tr",
+          "text": "Özetle dvoje dece, oba dana, obe sobe ve karma çiftte oboje diyoruz.",
+          "startMs": 51478,
+          "endMs": 57174,
+          "startFrame": 1544,
+          "endFrame": 1715
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15a4_donusum",
+      "lang": "tr",
+      "text": "Sırpçada iki sayısı gibi her ikisi anlamına gelen çift ifadesi de cinsiyete ayrılır: iki erkek oba veya obojica, iki kadın obe, kadın erkek karışık grup ise oboje.",
+      "startMs": 220,
+      "endMs": 11598,
+      "startFrame": 7,
+      "endFrame": 348
+    },
+    {
+      "index": 2,
+      "sahneId": "u15a4_donusum",
+      "lang": "tr",
+      "text": "Karma grup ve çocuk sayısında topluluk sayıları kullanılır: dvoje dece, troje prijatelja, četvoro gostiju.",
+      "startMs": 11838,
+      "endMs": 18146,
+      "startFrame": 355,
+      "endFrame": 544
+    },
+    {
+      "index": 3,
+      "sahneId": "u15a4_tahmin",
+      "lang": "tr",
+      "text": "Çocuklar kelimesi deca ile normal dva veya dve sayıları kullanılmaz.",
+      "startMs": 18466,
+      "endMs": 24169,
+      "startFrame": 554,
+      "endFrame": 725
+    },
+    {
+      "index": 4,
+      "sahneId": "u15a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İki çocuğumuz var cümlesi hangisidir? Birinci seçenek: Imamo dva deca. İkinci seçenek: Imamo dvoje dece. Hangisi doğru, düşün!",
+      "startMs": 24389,
+      "endMs": 35670,
+      "startFrame": 732,
+      "endFrame": 1070
+    },
+    {
+      "index": 5,
+      "sahneId": "u15a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Imamo dvoje dece. Deca sözcüğü her zaman topluluk sayısı ve Genitiv dece ister.",
+      "startMs": 37220,
+      "endMs": 45082,
+      "startFrame": 1117,
+      "endFrame": 1352
+    },
+    {
+      "index": 6,
+      "sahneId": "u15a4_ozet",
+      "lang": "tr",
+      "text": "Üç arkadaş gidiyoruz demek için Nas troje putujemo. ya da Ima nas troje. kalıbını kur.",
+      "startMs": 45402,
+      "endMs": 51238,
+      "startFrame": 1362,
+      "endFrame": 1537
+    },
+    {
+      "index": 7,
+      "sahneId": "u15a4_ozet",
+      "lang": "tr",
+      "text": "Özetle dvoje dece, oba dana, obe sobe ve karma çiftte oboje diyoruz.",
+      "startMs": 51478,
+      "endMs": 57174,
+      "startFrame": 1544,
+      "endFrame": 1715
+    }
+  ]
+}

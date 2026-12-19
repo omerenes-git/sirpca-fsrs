@@ -1,0 +1,189 @@
+{
+  "id": "u19-alt-01-duygu-sifatlari",
+  "unite": "unite-19",
+  "baslik": "Duygu Sıfatları — Cinsiyet, Sayı ve -a- Düşmesi",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 54296,
+  "durationInFrames": 1629,
+  "sahneler": [
+    {
+      "id": "u19a1_kopru",
+      "baslik": "1. -a- Düşmesi & deca",
+      "altyaziBaslik": "srećan → srećna · karma srećni · Deca su tužna",
+      "ornekSr": "Marko i Ana su srećni, a deca su umorna.",
+      "startMs": 220,
+      "endMs": 18616,
+      "startFrame": 7,
+      "endFrame": 558,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u19a1_kopru",
+          "lang": "tr",
+          "text": "Eril -an ile biten duygu sıfatlarında ek gelince ortadaki a düşer: srećan → srećna, tužan → tužna, umoran → umorna.",
+          "startMs": 220,
+          "endMs": 8684,
+          "startFrame": 7,
+          "endFrame": 261
+        },
+        {
+          "index": 2,
+          "sahneId": "u19a1_kopru",
+          "lang": "tr",
+          "text": "Karma grupta eril çoğul (srećni), yalnız kadınlarda dişil çoğul (srećne), deca ile çoğul fiil ve -a sıfat (Deca su tužna.) gelir.",
+          "startMs": 8924,
+          "endMs": 18296,
+          "startFrame": 268,
+          "endFrame": 549
+        }
+      ]
+    },
+    {
+      "id": "u19a1_tahmin",
+      "baslik": "2. deca Tuzağı",
+      "altyaziBaslik": "Deca su srećna (srećni değil) · Aktif Tahmin",
+      "ornekSr": "Deca su srećna.",
+      "startMs": 18616,
+      "endMs": 44869,
+      "startFrame": 558,
+      "endFrame": 1346,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u19a1_tahmin",
+          "lang": "tr",
+          "text": "Deca çoğul fiil su aldığı için öğrenciler sıfatı da srećni yapabiliyor.",
+          "startMs": 18616,
+          "endMs": 24109,
+          "startFrame": 558,
+          "endFrame": 723
+        },
+        {
+          "index": 4,
+          "sahneId": "u19a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Çocuklar mutlu cümlesi hangisidir? Birinci seçenek: Deca su srećni. İkinci seçenek: Deca su srećna. Hangisi doğru, düşün!",
+          "startMs": 24329,
+          "endMs": 35333,
+          "startFrame": 730,
+          "endFrame": 1060
+        },
+        {
+          "index": 5,
+          "sahneId": "u19a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Deca su srećna. Deca toplu dişil görünümlü sözcüktür, fiil çoğul ama sıfat -a kalır.",
+          "startMs": 36883,
+          "endMs": 44549,
+          "startFrame": 1106,
+          "endFrame": 1336
+        }
+      ]
+    },
+    {
+      "id": "u19a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "srećan · srećna · srećni · srećne",
+      "ornekSr": "Ana i Mira su srećne.",
+      "startMs": 44869,
+      "endMs": 54296,
+      "startFrame": 1346,
+      "endFrame": 1629,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u19a1_ozet",
+          "lang": "tr",
+          "text": "Bir kişi kadın ise umorna sam, karma grupsa umorni smo.",
+          "startMs": 44869,
+          "endMs": 48889,
+          "startFrame": 1346,
+          "endFrame": 1467
+        },
+        {
+          "index": 7,
+          "sahneId": "u19a1_ozet",
+          "lang": "tr",
+          "text": "Özetle -a- düşmesini ve Deca su tužna istisnasını hep hatırla.",
+          "startMs": 49129,
+          "endMs": 53976,
+          "startFrame": 1474,
+          "endFrame": 1619
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19a1_kopru",
+      "lang": "tr",
+      "text": "Eril -an ile biten duygu sıfatlarında ek gelince ortadaki a düşer: srećan → srećna, tužan → tužna, umoran → umorna.",
+      "startMs": 220,
+      "endMs": 8684,
+      "startFrame": 7,
+      "endFrame": 261
+    },
+    {
+      "index": 2,
+      "sahneId": "u19a1_kopru",
+      "lang": "tr",
+      "text": "Karma grupta eril çoğul (srećni), yalnız kadınlarda dişil çoğul (srećne), deca ile çoğul fiil ve -a sıfat (Deca su tužna.) gelir.",
+      "startMs": 8924,
+      "endMs": 18296,
+      "startFrame": 268,
+      "endFrame": 549
+    },
+    {
+      "index": 3,
+      "sahneId": "u19a1_tahmin",
+      "lang": "tr",
+      "text": "Deca çoğul fiil su aldığı için öğrenciler sıfatı da srećni yapabiliyor.",
+      "startMs": 18616,
+      "endMs": 24109,
+      "startFrame": 558,
+      "endFrame": 723
+    },
+    {
+      "index": 4,
+      "sahneId": "u19a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Çocuklar mutlu cümlesi hangisidir? Birinci seçenek: Deca su srećni. İkinci seçenek: Deca su srećna. Hangisi doğru, düşün!",
+      "startMs": 24329,
+      "endMs": 35333,
+      "startFrame": 730,
+      "endFrame": 1060
+    },
+    {
+      "index": 5,
+      "sahneId": "u19a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Deca su srećna. Deca toplu dişil görünümlü sözcüktür, fiil çoğul ama sıfat -a kalır.",
+      "startMs": 36883,
+      "endMs": 44549,
+      "startFrame": 1106,
+      "endFrame": 1336
+    },
+    {
+      "index": 6,
+      "sahneId": "u19a1_ozet",
+      "lang": "tr",
+      "text": "Bir kişi kadın ise umorna sam, karma grupsa umorni smo.",
+      "startMs": 44869,
+      "endMs": 48889,
+      "startFrame": 1346,
+      "endFrame": 1467
+    },
+    {
+      "index": 7,
+      "sahneId": "u19a1_ozet",
+      "lang": "tr",
+      "text": "Özetle -a- düşmesini ve Deca su tužna istisnasını hep hatırla.",
+      "startMs": 49129,
+      "endMs": 53976,
+      "startFrame": 1474,
+      "endFrame": 1619
+    }
+  ]
+}

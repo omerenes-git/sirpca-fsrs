@@ -1,0 +1,344 @@
+{
+  "surum": 3,
+  "id": "u16-alt-03-sayilar-akuzativ",
+  "unite": "unite-16",
+  "sahneler": [
+    {
+      "id": "u16a3_kopru",
+      "baslik": "1. Cinsiyet + Miktar",
+      "altyaziBaslik": "dva soka · dve kafe · pet ćevapa · svežu ribu",
+      "ornekSr": "Molim jednu svežu ribu i dve kafe.",
+      "startMs": 220,
+      "endMs": 14657,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Yemeklerde Sayı ve Sıfatlı Akuzativ",
+        "etiket": "dişil nesnede sıfat + isim = -u",
+        "trParca": "Taze balık →",
+        "trFiil": "svežu ribu",
+        "slotlar": [
+          {
+            "metin": "jednu kafu",
+            "alt": "1 dişil",
+            "rol": "acc",
+            "gosterMs": 451
+          },
+          {
+            "metin": "dve čorbe",
+            "alt": "2–4 dişil",
+            "rol": "warn",
+            "gosterMs": 4060
+          },
+          {
+            "metin": "pet ćevapa",
+            "alt": "5+ Gen ç.",
+            "rol": "ok",
+            "gosterMs": 7669
+          }
+        ],
+        "parantezBaslik": "✓ Naručio sam svežu morsku ribu.",
+        "parantezBasMs": 10614,
+        "parantezBitMs": 12491
+      }
+    },
+    {
+      "id": "u16a3_tahmin",
+      "baslik": "2. Sıfatlı Akuzativ Tuzağı",
+      "altyaziBaslik": "svežu ribu (sveža riba değil) · Aktif Tahmin",
+      "ornekSr": "Uzimam svežu ribu.",
+      "startMs": 14657,
+      "endMs": 37937,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Sıfat Yalın Kalamaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Uzimam ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sveža ribu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14943
+          },
+          {
+            "baslik": "✓ Sıfat + İsim = -u",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Uzimam ",
+                "rol": "notr"
+              },
+              {
+                "metin": "svežu ribu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 19599
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Taze balık alıyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Uzimam sveža ribu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Uzimam svežu ribu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Dişil sıfat da -u alır: svežu ribu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sveža ribu değil → svežu ribu.",
+          "kilitDurum": "Cevap: Uzimam svežu ribu.",
+          "kilitMesaj": "Cevap: Uzimam svežu ribu.",
+          "soruBasMs": 18840,
+          "geriSayimBasMs": 30465,
+          "geriSayimBitMs": 32015,
+          "cevapBasMs": 32015
+        }
+      }
+    },
+    {
+      "id": "u16a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "jednu · dva/dve · pet+",
+      "ornekSr": "Dva soka, dve kafe i pet ćevapa.",
+      "startMs": 37937,
+      "endMs": 53093,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "1 Dişil Nesne",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "jednu svežu morsku ribu",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38178
+          },
+          {
+            "baslik": "2–4 vs 5+",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "dve kafe · dva soka · pet ćevapa",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41967
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 48849,
+        "ozetParcalar": [
+          {
+            "metin": "dişil -u",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dva / dve",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "5+ Gen ç.",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16a3_kopru",
+      "lang": "tr",
+      "text": "Sayıp sipariş verirken: eril/nötr ikide dva soka, dva piva; dişil ikide dve kafe, beşten itibaren pet ćevapa.",
+      "startMs": 220,
+      "endMs": 8811
+    },
+    {
+      "index": 2,
+      "sahneId": "u16a3_kopru",
+      "lang": "tr",
+      "text": "Dişil sıfat da isimle birlikte u alır: taze deniz balığı svežu morsku ribu.",
+      "startMs": 9051,
+      "endMs": 14337
+    },
+    {
+      "index": 3,
+      "sahneId": "u16a3_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler bazen ismi ribu yapıp sıfatı yalın bırakabiliyor.",
+      "startMs": 14657,
+      "endMs": 18620
+    },
+    {
+      "index": 4,
+      "sahneId": "u16a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Taze balık alıyorum cümlesi hangisidir? Birinci seçenek: Uzimam sveža ribu. İkinci seçenek: Uzimam svežu ribu. Hangisi doğru, düşün!",
+      "startMs": 18840,
+      "endMs": 30465
+    },
+    {
+      "index": 5,
+      "sahneId": "u16a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Uzimam svežu ribu. Hem sıfat hem isim -u eki alır.",
+      "startMs": 32015,
+      "endMs": 37617
+    },
+    {
+      "index": 6,
+      "sahneId": "u16a3_ozet",
+      "lang": "tr",
+      "text": "Tekil dişil nesnede jednu hladnu vodu gibi tüm zinciri u ile kur.",
+      "startMs": 37937,
+      "endMs": 42830
+    },
+    {
+      "index": 7,
+      "sahneId": "u16a3_ozet",
+      "lang": "tr",
+      "text": "Özetle dva/dve cinsiyeti ayırır, beşten sonra Genitiv çoğul gelir; örneğin dve kafe, tri soka, pet jabuka i dve porcije.",
+      "startMs": 43070,
+      "endMs": 52773
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Miktar & Yemek Seçici",
+    "aciklama": "Sayıyı ve yemeği seç.",
+    "gruplar": [
+      {
+        "etiket": "Miktar",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "1"
+          },
+          {
+            "id": "2",
+            "etiket": "2"
+          },
+          {
+            "id": "5",
+            "etiket": "5"
+          }
+        ]
+      },
+      {
+        "etiket": "Yemek",
+        "secenekler": [
+          {
+            "id": "kafa",
+            "etiket": "kafa (dişil)"
+          },
+          {
+            "id": "sok",
+            "etiket": "sok (eril)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "1|kafa": {
+        "sr": "jednu toplu kafu",
+        "cins": "disil",
+        "vurgu": "jednu",
+        "tr": "bir sıcak kahve",
+        "kural": "Dişil Akuzativ -u."
+      },
+      "1|sok": {
+        "sr": "jedan hladan sok",
+        "cins": "eril",
+        "vurgu": "jedan",
+        "tr": "bir soğuk meyve suyu",
+        "kural": "Cansız eril yalın."
+      },
+      "2|kafa": {
+        "sr": "dve tople kafe",
+        "cins": "disil",
+        "vurgu": "dve",
+        "tr": "iki sıcak kahve",
+        "kural": "2–4 dişil: dve + -e."
+      },
+      "2|sok": {
+        "sr": "dva hladna soka",
+        "cins": "eril",
+        "vurgu": "dva",
+        "tr": "iki soğuk meyve suyu",
+        "kural": "2–4 eril: dva + -a."
+      },
+      "5|kafa": {
+        "sr": "pet toplih kafa",
+        "cins": "disil",
+        "vurgu": "pet",
+        "tr": "beş sıcak kahve",
+        "kural": "5+ Genitiv çoğul."
+      },
+      "5|sok": {
+        "sr": "pet hladnih sokova",
+        "cins": "eril",
+        "vurgu": "pet",
+        "tr": "beş soğuk meyve suyu",
+        "kural": "5+ Genitiv çoğul -ova."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bir sıcak Türk kahvesi istiyorum.",
+        "kelimeler": [
+          "Želim",
+          "jednu",
+          "toplu",
+          "domaću",
+          "kafu."
+        ],
+        "kural": "Tüm zincir -u eki alır."
+      },
+      {
+        "tr": "İki porsiyon çorba lütfen.",
+        "kelimeler": [
+          "Dve",
+          "porcije",
+          "čorbe,",
+          "molim."
+        ],
+        "kural": "porcija dişil → dve porcije + Genitiv čorbe."
+      }
+    ]
+  }
+}

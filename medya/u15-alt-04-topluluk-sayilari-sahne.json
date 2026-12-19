@@ -1,0 +1,357 @@
+{
+  "surum": 3,
+  "id": "u15-alt-04-topluluk-sayilari",
+  "unite": "unite-15",
+  "sahneler": [
+    {
+      "id": "u15a4_donusum",
+      "baslik": "1. oba / obe / oboje",
+      "altyaziBaslik": "oba brata · obe sestre · oboje (karma)",
+      "ornekSr": "Imamo dvoje dece i oboje su dobro.",
+      "startMs": 220,
+      "endMs": 18466,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Çift & Topluluk Sayıları Ayrımı",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Aynı Cinsiyet: oba / obe",
+            "aciklama": "Eril/nötr oba; dişil obe.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "oba prijatelja / brata",
+                "alt": "2 eril",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "obe sestre / sobe",
+                "alt": "2 dişil",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 9342,
+            "etiket": "Karma & Çocuklar: dvoje / oboje",
+            "aciklama": "Genitiv çoğul + nötr tekil / çoğul fiil.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "dvoje dece / troje ljudi",
+                "alt": "karma",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "oboje (ikisi de)",
+                "alt": "kadın+erkek",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u15a4_tahmin",
+      "baslik": "2. Çocuklar Sayısı Tuzağı",
+      "altyaziBaslik": "dvoje dece (dva deca değil) · Aktif Tahmin",
+      "ornekSr": "Imamo dvoje dece.",
+      "startMs": 18466,
+      "endMs": 45402,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ dva deca Denmez",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Imamo ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dva deca",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18767
+          },
+          {
+            "baslik": "✓ Topluluk Sayısı + Genitiv",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Imamo ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dvoje dece",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 24154
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İki çocuğumuz var'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Imamo dva deca."
+            },
+            {
+              "id": "dogru",
+              "metin": "Imamo dvoje dece."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! deca her zaman topluluk sayısı alır: dvoje dece.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! dva deca yanlıştır → dvoje dece.",
+          "kilitDurum": "Cevap: Imamo dvoje dece.",
+          "kilitMesaj": "Cevap: Imamo dvoje dece.",
+          "soruBasMs": 24389,
+          "geriSayimBasMs": 35670,
+          "geriSayimBitMs": 37220,
+          "cevapBasMs": 37220
+        }
+      }
+    },
+    {
+      "id": "u15a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "dvoje · troje · oboje · oba / obe",
+      "ornekSr": "Nas troje putujemo zajedno u Beograd.",
+      "startMs": 45402,
+      "endMs": 57494,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Çift: oba / obe / oboje",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "oba (eril) · obe (dişil) · oboje (karma)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 45631
+          },
+          {
+            "baslik": "Topluluk Sayısı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "dvoje dece · troje prijatelja · Ima nas troje.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 48653
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 54108,
+        "ozetParcalar": [
+          {
+            "metin": "dva/dve ≠ dvoje",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dvoje dece",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "oboje",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15a4_donusum",
+      "lang": "tr",
+      "text": "Sırpçada iki sayısı gibi her ikisi anlamına gelen çift ifadesi de cinsiyete ayrılır: iki erkek oba veya obojica, iki kadın obe, kadın erkek karışık grup ise oboje.",
+      "startMs": 220,
+      "endMs": 11598
+    },
+    {
+      "index": 2,
+      "sahneId": "u15a4_donusum",
+      "lang": "tr",
+      "text": "Karma grup ve çocuk sayısında topluluk sayıları kullanılır: dvoje dece, troje prijatelja, četvoro gostiju.",
+      "startMs": 11838,
+      "endMs": 18146
+    },
+    {
+      "index": 3,
+      "sahneId": "u15a4_tahmin",
+      "lang": "tr",
+      "text": "Çocuklar kelimesi deca ile normal dva veya dve sayıları kullanılmaz.",
+      "startMs": 18466,
+      "endMs": 24169
+    },
+    {
+      "index": 4,
+      "sahneId": "u15a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İki çocuğumuz var cümlesi hangisidir? Birinci seçenek: Imamo dva deca. İkinci seçenek: Imamo dvoje dece. Hangisi doğru, düşün!",
+      "startMs": 24389,
+      "endMs": 35670
+    },
+    {
+      "index": 5,
+      "sahneId": "u15a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Imamo dvoje dece. Deca sözcüğü her zaman topluluk sayısı ve Genitiv dece ister.",
+      "startMs": 37220,
+      "endMs": 45082
+    },
+    {
+      "index": 6,
+      "sahneId": "u15a4_ozet",
+      "lang": "tr",
+      "text": "Üç arkadaş gidiyoruz demek için Nas troje putujemo. ya da Ima nas troje. kalıbını kur.",
+      "startMs": 45402,
+      "endMs": 51238
+    },
+    {
+      "index": 7,
+      "sahneId": "u15a4_ozet",
+      "lang": "tr",
+      "text": "Özetle dvoje dece, oba dana, obe sobe ve karma çiftte oboje diyoruz.",
+      "startMs": 51478,
+      "endMs": 57174
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Topluluk & Çift Seçici",
+    "aciklama": "Grup türünü ve ifadeyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Grup",
+        "secenekler": [
+          {
+            "id": "eril",
+            "etiket": "2 erkek / eril"
+          },
+          {
+            "id": "disil",
+            "etiket": "2 kadın / dişil"
+          },
+          {
+            "id": "karma",
+            "etiket": "Karma / çocuk"
+          }
+        ]
+      },
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "cift",
+            "etiket": "İkisi de"
+          },
+          {
+            "id": "sayi",
+            "etiket": "Sayı + isim"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "eril|cift": {
+        "sr": "Oba brata su stigla.",
+        "cins": "eril",
+        "vurgu": "Oba brata",
+        "tr": "İki erkek kardeş de geldi.",
+        "kural": "Eril çift = oba."
+      },
+      "eril|sayi": {
+        "sr": "Stigla su obojica.",
+        "cins": "eril",
+        "vurgu": "obojica",
+        "tr": "İkisi de (erkek) geldi.",
+        "kural": "İki erkek kişi için obojica."
+      },
+      "disil|cift": {
+        "sr": "Obe sobe su čiste.",
+        "cins": "disil",
+        "vurgu": "Obe sobe",
+        "tr": "İki oda da temiz.",
+        "kural": "Dişil çift = obe."
+      },
+      "disil|sayi": {
+        "sr": "Imamo dve sobe.",
+        "cins": "disil",
+        "vurgu": "dve sobe",
+        "tr": "İki odamız var.",
+        "kural": "Aynı cinsiyet dişil = dve."
+      },
+      "karma|cift": {
+        "sr": "Oboje je spremno za put.",
+        "cins": "notr",
+        "vurgu": "Oboje",
+        "tr": "İkisi de yolculuğa hazır.",
+        "kural": "Karma çiftte oboje."
+      },
+      "karma|sayi": {
+        "sr": "Imamo dvoje dece i troje gostiju.",
+        "cins": "notr",
+        "vurgu": "dvoje dece",
+        "tr": "İki çocuğumuz ve üç misafirimiz var.",
+        "kural": "deca & karma grup = topluluk sayısı."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İki erkek kardeş de burada.",
+        "kelimeler": [
+          "Oba",
+          "brata",
+          "su",
+          "ovde."
+        ],
+        "kural": "İki eril → oba brata."
+      },
+      {
+        "tr": "Üçümüz birlikte seyahat ediyoruz.",
+        "kelimeler": [
+          "Nas",
+          "troje",
+          "putujemo",
+          "zajedno."
+        ],
+        "kural": "Karma grup: nas troje + çoğul fiil."
+      }
+    ]
+  }
+}

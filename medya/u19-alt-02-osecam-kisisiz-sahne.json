@@ -1,0 +1,350 @@
+{
+  "surum": 3,
+  "id": "u19-alt-02-osecam-kisisiz",
+  "unite": "unite-19",
+  "sahneler": [
+    {
+      "id": "u19a2_donusum",
+      "baslik": "1. Zarf & mi/me je",
+      "altyaziBaslik": "Osećam se dobro/srećno · Drago mi je · Stid me je",
+      "ornekSr": "Osećam se dobro, ali stid me je.",
+      "startMs": 220,
+      "endMs": 16623,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Osećam se + Zarf & Kişisiz Duygu Kalıpları",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "osećati se → Daima Zarf (-o / -e)",
+            "aciklama": "Kadında da erkekte de aynı.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Osećam se dobro.",
+                "alt": "zarf",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Osećam se srećno.",
+                "alt": "-a değil!",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 8421,
+            "etiket": "mi je (Dativ) ↔ me je (Akuzativ)",
+            "aciklama": "Ayrıca sam eklenmez.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Drago mi je. / Žao mi je.",
+                "alt": "Dativ",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "Stid me je. / Sramota me je.",
+                "alt": "Akuzativ",
+                "rol": "warn"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u19a2_tahmin",
+      "baslik": "2. Stid mi je Tuzağı",
+      "altyaziBaslik": "Stid me je (Stid mi je değil) · Aktif Tahmin",
+      "ornekSr": "Stid me je zbog greške.",
+      "startMs": 16623,
+      "endMs": 37916,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Stid / Sramota Dativ Almaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Stid ",
+                "rol": "notr"
+              },
+              {
+                "metin": "mi",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16912
+          },
+          {
+            "baslik": "✓ Doğru: Akuzativ me",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Stid ",
+                "rol": "notr"
+              },
+              {
+                "metin": "me",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 21171
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Utanıyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Stid mi je."
+            },
+            {
+              "id": "dogru",
+              "metin": "Stid me je."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Stid me je / Sramota me je Akuzativ alır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! mi değil me gerekir: Stid me je.",
+          "kilitDurum": "Cevap: Stid me je.",
+          "kilitMesaj": "Cevap: Stid me je.",
+          "soruBasMs": 20479,
+          "geriSayimBasMs": 30569,
+          "geriSayimBitMs": 32119,
+          "cevapBasMs": 32119
+        }
+      }
+    },
+    {
+      "id": "u19a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "osećam se -o · mi je · me je",
+      "ornekSr": "Žao mi je što kasnim.",
+      "startMs": 37916,
+      "endMs": 55328,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Dativ mi je",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Drago mi je · Žao mi je · Hladno mi je",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38168
+          },
+          {
+            "baslik": "Akuzativ me je",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "Stid me je · Sramota me je · Strah me je",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 42521
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 50452,
+        "ozetParcalar": [
+          {
+            "metin": "osećam se -o",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "mi je vs me je",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19a2_donusum",
+      "lang": "tr",
+      "text": "Osećam se fiilinde cinsiyet değişmez, daima zarf gelir: kadın da erkek de Osećam se srećno. der.",
+      "startMs": 220,
+      "endMs": 6842
+    },
+    {
+      "index": 2,
+      "sahneId": "u19a2_donusum",
+      "lang": "tr",
+      "text": "Kişisiz ifadelerde Drago, Žao, Dosadno Dativ mi je ister; Stid ve Sramota ise Akuzativ me je ister.",
+      "startMs": 7082,
+      "endMs": 16303
+    },
+    {
+      "index": 3,
+      "sahneId": "u19a2_tahmin",
+      "lang": "tr",
+      "text": "Her kişisiz kalıpta mi kullanmak sık yapılan bir hatadır.",
+      "startMs": 16623,
+      "endMs": 20259
+    },
+    {
+      "index": 4,
+      "sahneId": "u19a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Utanıyorum cümlesi hangisidir? Birinci seçenek: Stid mi je. İkinci seçenek: Stid me je. Hangisi doğru, düşün!",
+      "startMs": 20479,
+      "endMs": 30569
+    },
+    {
+      "index": 5,
+      "sahneId": "u19a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Stid me je. Utanç ifadeleri Akuzativ me ister.",
+      "startMs": 32119,
+      "endMs": 37596
+    },
+    {
+      "index": 6,
+      "sahneId": "u19a2_ozet",
+      "lang": "tr",
+      "text": "Kişisiz kalıplarda zaten je vardır; asla ekstra sam ekleme.",
+      "startMs": 37916,
+      "endMs": 42933
+    },
+    {
+      "index": 7,
+      "sahneId": "u19a2_ozet",
+      "lang": "tr",
+      "text": "Özetle Osećam se dobro, Žao mi je ve Stid me je. Unutma: mi Dativ, me ise Akuzativdir; dosadno mi je ve hladno mi je, ama strah me je. (Akuzativ)",
+      "startMs": 43173,
+      "endMs": 55008
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Kişisiz Duygu Seçici",
+    "aciklama": "Duyguyu ve kişiyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Duygu",
+        "secenekler": [
+          {
+            "id": "drago",
+            "etiket": "Drago / Žao (Dat)"
+          },
+          {
+            "id": "stid",
+            "etiket": "Stid / Sramota (Akz)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kişi",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "ben"
+          },
+          {
+            "id": "ti",
+            "etiket": "sen"
+          },
+          {
+            "id": "on",
+            "etiket": "o (erkek)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "drago|ja": {
+        "sr": "Drago mi je.",
+        "cins": "notr",
+        "vurgu": "mi je",
+        "tr": "Memnun oldum.",
+        "kural": "Dativ kısa mi + je."
+      },
+      "drago|ti": {
+        "sr": "Žao ti je.",
+        "cins": "notr",
+        "vurgu": "ti je",
+        "tr": "Üzülüyorsun / yazık sana.",
+        "kural": "Dativ kısa ti + je."
+      },
+      "drago|on": {
+        "sr": "Dosadno mu je.",
+        "cins": "notr",
+        "vurgu": "mu je",
+        "tr": "Canı sıkılıyor.",
+        "kural": "Dativ kısa mu + je."
+      },
+      "stid|ja": {
+        "sr": "Stid me je.",
+        "cins": "notr",
+        "vurgu": "me je",
+        "tr": "Utanıyorum.",
+        "kural": "Akuzativ kısa me + je."
+      },
+      "stid|ti": {
+        "sr": "Sramota te je.",
+        "cins": "notr",
+        "vurgu": "te je",
+        "tr": "Utanıyorsun.",
+        "kural": "Akuzativ kısa te + je."
+      },
+      "stid|on": {
+        "sr": "Strah ga je.",
+        "cins": "notr",
+        "vurgu": "ga je",
+        "tr": "Korkuyor.",
+        "kural": "Akuzativ kısa ga + je."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bugün kendimi gergin hissediyorum.",
+        "kelimeler": [
+          "Danas",
+          "se",
+          "osećam",
+          "nervozno."
+        ],
+        "kural": "osećam se → cinsiyetsiz zarf nervozno."
+      },
+      {
+        "tr": "Geciktiğim için üzgünüm.",
+        "kelimeler": [
+          "Žao",
+          "mi",
+          "je",
+          "što",
+          "kasnim."
+        ],
+        "kural": "Žao mi je (ekstra sam yok!)."
+      }
+    ]
+  }
+}

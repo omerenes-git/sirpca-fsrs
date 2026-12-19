@@ -1,0 +1,506 @@
+{
+  "surum": 3,
+  "id": "u17-telefon-mesaj-zamirler",
+  "unite": "unite-17",
+  "sahneler": [
+    {
+      "id": "u17_acilis_kopru",
+      "baslik": "1. Telefon Açılışı",
+      "altyaziBaslik": "Ovde Marko. · Možete li da mi date…? · gospodina Petrovića",
+      "ornekSr": "Dobar dan, ovde Marko. Mogu li da dobijem gospodina Petrovića?",
+      "startMs": 220,
+      "endMs": 16360,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Telefon Açılışı & Birini İsteme",
+        "etiket": "Telefonda: Ovde + isim · dobiti + canlı -a",
+        "trParca": "Ben Marko →",
+        "trFiil": "Ovde Marko.",
+        "slotlar": [
+          {
+            "metin": "Ovde Ana.",
+            "alt": "kendini tanıt",
+            "rol": "acc",
+            "gosterMs": 437
+          },
+          {
+            "metin": "pričati sa Petrom",
+            "alt": "sa + Inst",
+            "rol": "ok",
+            "gosterMs": 4472
+          },
+          {
+            "metin": "dobiti Marka",
+            "alt": "canlı -a!",
+            "rol": "warn",
+            "gosterMs": 8507
+          }
+        ],
+        "parantezBaslik": "✗ Ja sam Marko na telefonu. → ✓ Ovde Marko.",
+        "parantezBasMs": 11841,
+        "parantezBitMs": 13939
+      }
+    },
+    {
+      "id": "u17_zamir_donusum",
+      "baslik": "2. te vs ti & Tam Zamir",
+      "altyaziBaslik": "Pozvaću te (Akz) vs Javiću ti se (Dat) · za mene (edat + tam!)",
+      "ornekSr": "Pozvaću te sutra, a ovo je za tebe.",
+      "startMs": 16360,
+      "endMs": 35055,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Kısa Klitik (Akz / Dat) ↔ Edat Sonrası Tam Zamir",
+        "durumlar": [
+          {
+            "ms": 16360,
+            "etiket": "Fiile Göre Klitik (2. konum)",
+            "aciklama": "pozvati/čuti → Akz (te/vas) · javiti se/reći → Dat (ti/vam).",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "Pozvaću te. / Ne čujem vas.",
+                "alt": "Akuzativ",
+                "rol": "acc"
+              },
+              {
+                "id": "p2",
+                "metin": "Javiću ti se. / Poslaću vam.",
+                "alt": "Dativ",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 25707,
+            "etiket": "Edat & Vurgu → Tam Biçim",
+            "aciklama": "za, kod, bez, od sonrası kısa zamir yasak!",
+            "parcalar": [
+              {
+                "id": "p1",
+                "metin": "za mene / kod tebe / bez nje",
+                "alt": "tam biçim",
+                "rol": "warn"
+              },
+              {
+                "id": "p2",
+                "metin": "Meni se sviđa, a njemu ne.",
+                "alt": "vurgu",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u17_edat_tahmin",
+      "baslik": "3. Edat & Zamir Tuzağı",
+      "altyaziBaslik": "za mene (za me değil) · Pozvaću te (Aktif Tahmin)",
+      "ornekSr": "Ovo je poruka za mene.",
+      "startMs": 35055,
+      "endMs": 61921,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Edat + Kısa Klitik Yasak",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ poruka ",
+                "rol": "notr"
+              },
+              {
+                "metin": "za me",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 35345
+          },
+          {
+            "baslik": "✓ Edat + Tam Biçim",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ poruka ",
+                "rol": "notr"
+              },
+              {
+                "metin": "za mene",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 40718
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bu mesaj benim için'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ovo je poruka za me."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ovo je poruka za mene."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Edat sonrası tam zamir gerekir: za mene.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! za me denmez → za mene.",
+          "kilitDurum": "Cevap: Ovo je poruka za mene.",
+          "kilitMesaj": "Cevap: Ovo je poruka za mene.",
+          "soruBasMs": 42221,
+          "geriSayimBasMs": 53838,
+          "geriSayimBitMs": 55388,
+          "cevapBasMs": 55388
+        }
+      }
+    },
+    {
+      "id": "u17_randevu_zaman",
+      "baslik": "4. Randevu & Sayılar",
+      "altyaziBaslik": "šezdeset četiri (ayrı!) · Odmaraj se! · vidimo se uživo",
+      "ornekSr": "Moj broj je nula šest četiri. Možemo li da se vidimo uživo?",
+      "startMs": 61921,
+      "endMs": 75604,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Görüşme & Randevu Akışı",
+        "etiket": "Klitik sırası: yardımcı + zamir + se",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Numara (ayrı)",
+            "ornekSr": "šezdeset četiri",
+            "gosterMs": 62133
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Söz & Sıra",
+            "ornekSr": "Javiću ti se sutra.",
+            "gosterMs": 65553
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Dönüşlü & Buluşma",
+            "ornekSr": "Odmaraj se! · uživo",
+            "gosterMs": 68973
+          }
+        ]
+      }
+    },
+    {
+      "id": "u17_ozet",
+      "baslik": "5. Ünite 17 Özeti",
+      "altyaziBaslik": "Ovde... · te/vas vs ti/vam · za mene / njemu",
+      "ornekSr": "Javiću vam se čim proverim kod njega.",
+      "startMs": 75604,
+      "endMs": 91863,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Akz vs Dat",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "pozvati/čuti → te/vas · javiti se/reći → ti/vam",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 75840
+          },
+          {
+            "baslik": "Tam Zamir (Edat/Vurgu)",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "za mene · kod tebe · od njega · bez nje",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 79904
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 17 ALTIN ÖZET",
+        "ozetGosterMs": 87310,
+        "ozetParcalar": [
+          {
+            "metin": "Ovde…",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "te vs ti",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "edat + tam zamir",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17_acilis_kopru",
+      "lang": "tr",
+      "text": "Telefonda kendini tanıtırken Türkçedeki gibi ben demiyoruz: daima Ovde Marko. veya Ana kraj telefona. denir.",
+      "startMs": 220,
+      "endMs": 7832
+    },
+    {
+      "index": 2,
+      "sahneId": "u17_acilis_kopru",
+      "lang": "tr",
+      "text": "Erkek birini isterken dobiti fiili canlı eril Akuzativ alır: Mogu li da dobijem Marka? veya gospodina Petrovića.",
+      "startMs": 8072,
+      "endMs": 16040
+    },
+    {
+      "index": 3,
+      "sahneId": "u17_zamir_donusum",
+      "lang": "tr",
+      "text": "Sırpçada fiilin istediği zamir hâli çok belirleyicidir: aramak pozvati Akuzativ ister (Pozvaću te), haber vermek javiti se Dativ ister (Javiću ti se.)",
+      "startMs": 16360,
+      "endMs": 26646
+    },
+    {
+      "index": 4,
+      "sahneId": "u17_zamir_donusum",
+      "lang": "tr",
+      "text": "Bir edattan sonra veya cümle başı vurguda kısa klitik yerine mutlaka tam biçim kullanılır: za mene, kod nje, Meni se ovo sviđa.",
+      "startMs": 26886,
+      "endMs": 34735
+    },
+    {
+      "index": 5,
+      "sahneId": "u17_edat_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler za, kod, bez gibi edatlardan sonra kısa me/te/ga koymaya çalışıyor.",
+      "startMs": 35055,
+      "endMs": 42001
+    },
+    {
+      "index": 6,
+      "sahneId": "u17_edat_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu mesaj benim için cümlesi hangisidir? Birinci seçenek: Ovo je poruka za me. İkinci seçenek: Ovo je poruka za mene. Hangisi doğru, düşün!",
+      "startMs": 42221,
+      "endMs": 53838
+    },
+    {
+      "index": 7,
+      "sahneId": "u17_edat_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ovo je poruka za mene. Edatlardan sonra asla kısa klitik kullanılmaz.",
+      "startMs": 55388,
+      "endMs": 61601
+    },
+    {
+      "index": 8,
+      "sahneId": "u17_randevu_zaman",
+      "lang": "tr",
+      "text": "Telefon numarası ve bileşik sayılar ayrı yazılır: nula šest četiri, šezdeset četiri.",
+      "startMs": 61921,
+      "endMs": 67439
+    },
+    {
+      "index": 9,
+      "sahneId": "u17_randevu_zaman",
+      "lang": "tr",
+      "text": "Dönüşlü odmarati se emirde de zamirini taşır: Odmaraj se! Yüz yüze buluşmak için da se vidimo uživo deriz.",
+      "startMs": 67679,
+      "endMs": 75284
+    },
+    {
+      "index": 10,
+      "sahneId": "u17_ozet",
+      "lang": "tr",
+      "text": "Klitik diziliminde sıra sabittir: önce yardımcı fiil (sam, ću), sonra nesne zamiri (mi, ti, vam), en sonda se.",
+      "startMs": 75604,
+      "endMs": 83924
+    },
+    {
+      "index": 11,
+      "sahneId": "u17_ozet",
+      "lang": "tr",
+      "text": "Özetle Ovde Marko, Pozvaću te, Javiću ti se ve edat sonrası za mene / kod njega kullanıyoruz.",
+      "startMs": 84164,
+      "endMs": 91503
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Kısa Klitik ↔ Tam Zamir Laboratuvarı",
+    "aciklama": "Kişiyi ve yapıyı seç.",
+    "gruplar": [
+      {
+        "etiket": "Kişi",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "Ben (ja)"
+          },
+          {
+            "id": "ti",
+            "etiket": "Sen (ti)"
+          },
+          {
+            "id": "on",
+            "etiket": "O erkek (on)"
+          }
+        ]
+      },
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "akz",
+            "etiket": "pozvati (Akz)"
+          },
+          {
+            "id": "dat",
+            "etiket": "javiti se (Dat)"
+          },
+          {
+            "id": "edat",
+            "etiket": "za + tam"
+          },
+          {
+            "id": "vurgu",
+            "etiket": "Vurgu"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|akz": {
+        "sr": "Ne čuješ me dobro.",
+        "cins": "eril",
+        "vurgu": "me",
+        "tr": "Beni iyi duymuyorsun.",
+        "kural": "čuti → Akuzativ kısa me."
+      },
+      "ja|dat": {
+        "sr": "Javi mi se večeras.",
+        "cins": "eril",
+        "vurgu": "mi se",
+        "tr": "Bu akşam bana haber ver.",
+        "kural": "javiti se → Dativ mi + se."
+      },
+      "ja|edat": {
+        "sr": "Ova poruka je za mene.",
+        "cins": "disil",
+        "vurgu": "za mene",
+        "tr": "Bu mesaj benim için.",
+        "kural": "Edat sonrası tam mene."
+      },
+      "ja|vurgu": {
+        "sr": "Meni se to veoma sviđa.",
+        "cins": "notr",
+        "vurgu": "Meni",
+        "tr": "Benim (özellikle) çok hoşuma gidiyor.",
+        "kural": "Cümle başı vurgu → Meni."
+      },
+      "ti|akz": {
+        "sr": "Pozvaću te za pet minuta.",
+        "cins": "eril",
+        "vurgu": "te",
+        "tr": "Beş dakika sonra seni arayacağım.",
+        "kural": "pozvati → Akuzativ te."
+      },
+      "ti|dat": {
+        "sr": "Javiću ti se sutra ujutru.",
+        "cins": "eril",
+        "vurgu": "ti se",
+        "tr": "Yarın sabah sana döneceğim.",
+        "kural": "javiti se → ću + ti + se."
+      },
+      "ti|edat": {
+        "sr": "Zvao je bez tebe.",
+        "cins": "eril",
+        "vurgu": "bez tebe",
+        "tr": "Sensiz aradı.",
+        "kural": "bez + Genitiv tam tebe."
+      },
+      "ti|vurgu": {
+        "sr": "Tebi sam poslao imejl.",
+        "cins": "eril",
+        "vurgu": "Tebi",
+        "tr": "E-postayı sana gönderdim.",
+        "kural": "Vurgulu Dativ Tebi."
+      },
+      "on|akz": {
+        "sr": "Nazvaću ga posle sastanka.",
+        "cins": "eril",
+        "vurgu": "ga",
+        "tr": "Toplantıdan sonra onu arayacağım.",
+        "kural": "Akuzativ 3. tekil kısa ga."
+      },
+      "on|dat": {
+        "sr": "Prenesi mu moju poruku.",
+        "cins": "disil",
+        "vurgu": "mu",
+        "tr": "Mesajımı ona ilet.",
+        "kural": "preneti → Dativ mu."
+      },
+      "on|edat": {
+        "sr": "Ovo je poziv od njega.",
+        "cins": "eril",
+        "vurgu": "od njega",
+        "tr": "Bu ondan gelen bir arama.",
+        "kural": "od + Genitiv tam njega."
+      },
+      "on|vurgu": {
+        "sr": "Njemu ne radi telefon.",
+        "cins": "eril",
+        "vurgu": "Njemu",
+        "tr": "Onun telefonu çalışmıyor.",
+        "kural": "Cümle başı vurgu → Njemu."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sana yarın haber vereceğim.",
+        "kelimeler": [
+          "Javiću",
+          "ti",
+          "se",
+          "sutra."
+        ],
+        "kural": "Sıra: yardımcı + Dativ ti + se."
+      },
+      {
+        "tr": "Bu mesaj onun (erkek) için.",
+        "kelimeler": [
+          "Ova",
+          "poruka",
+          "je",
+          "za",
+          "njega."
+        ],
+        "kural": "za sonrası tam zamir njega."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u17-alt-02-klitik-te-ti",
+  "unite": "unite-17",
+  "baslik": "Hat Sorunları ve Zamir Klitikleri (Akuzativ / Dativ)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52084,
+  "durationInFrames": 1563,
+  "sahneler": [
+    {
+      "id": "u17a2_donusum",
+      "baslik": "1. Akuzativ ↔ Dativ",
+      "altyaziBaslik": "čuti / pozvati → te, vas · javiti se / poslati → ti, vam",
+      "ornekSr": "Slabo te čujem, javiću ti se opet.",
+      "startMs": 220,
+      "endMs": 12873,
+      "startFrame": 7,
+      "endFrame": 386,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u17a2_donusum",
+          "lang": "tr",
+          "text": "Sırpçada duymak ve aramak doğrudan nesne ister: Ne čujem te. ve Pozvaću vas.",
+          "startMs": 220,
+          "endMs": 5530,
+          "startFrame": 7,
+          "endFrame": 166
+        },
+        {
+          "index": 2,
+          "sahneId": "u17a2_donusum",
+          "lang": "tr",
+          "text": "Haber vermek, göndermek ve söylemek ise yönelme yani Dativ ister: Javiću ti se. ve Poslaću vam poruku.",
+          "startMs": 5770,
+          "endMs": 12553,
+          "startFrame": 173,
+          "endFrame": 377
+        }
+      ]
+    },
+    {
+      "id": "u17a2_tahmin",
+      "baslik": "2. Pozvaću ti Tuzağı",
+      "altyaziBaslik": "Pozvaću te (Pozvaću ti değil) · Aktif Tahmin",
+      "ornekSr": "Pozvaću te sutra.",
+      "startMs": 12873,
+      "endMs": 35922,
+      "startFrame": 386,
+      "endFrame": 1078,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u17a2_tahmin",
+          "lang": "tr",
+          "text": "Seni arayacağım ile sana döneceğim Türkçede yakın görünür ama Sırpçada hâlleri farklıdır.",
+          "startMs": 12873,
+          "endMs": 17729,
+          "startFrame": 386,
+          "endFrame": 532
+        },
+        {
+          "index": 4,
+          "sahneId": "u17a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yarın seni arayacağım cümlesi hangisidir? Birinci seçenek: Pozvaću ti sutra. İkinci seçenek: Pozvaću te sutra. Hangisi doğru, düşün!",
+          "startMs": 17949,
+          "endMs": 29203,
+          "startFrame": 538,
+          "endFrame": 876
+        },
+        {
+          "index": 5,
+          "sahneId": "u17a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Pozvaću te sutra. pozvati Akuzativ ister.",
+          "startMs": 30753,
+          "endMs": 35602,
+          "startFrame": 923,
+          "endFrame": 1068
+        }
+      ]
+    },
+    {
+      "id": "u17a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "yardımcı + zamir + se",
+      "ornekSr": "Poslaću vam broj čim proverim.",
+      "startMs": 35922,
+      "endMs": 52084,
+      "startFrame": 1078,
+      "endFrame": 1563,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u17a2_ozet",
+          "lang": "tr",
+          "text": "Klitik sırası asla bozulmaz: Javiću ti se örneğinde önce ću, sonra ti, en sonda se gelir.",
+          "startMs": 35922,
+          "endMs": 43489,
+          "startFrame": 1078,
+          "endFrame": 1305
+        },
+        {
+          "index": 7,
+          "sahneId": "u17a2_ozet",
+          "lang": "tr",
+          "text": "Özetle Pozvaću te ama Javiću ti se. Resmî konuşmada ise aynı sırayı koru: Pozvaću vas ve Javiću vam se.",
+          "startMs": 43729,
+          "endMs": 51764,
+          "startFrame": 1312,
+          "endFrame": 1553
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada duymak ve aramak doğrudan nesne ister: Ne čujem te. ve Pozvaću vas.",
+      "startMs": 220,
+      "endMs": 5530,
+      "startFrame": 7,
+      "endFrame": 166
+    },
+    {
+      "index": 2,
+      "sahneId": "u17a2_donusum",
+      "lang": "tr",
+      "text": "Haber vermek, göndermek ve söylemek ise yönelme yani Dativ ister: Javiću ti se. ve Poslaću vam poruku.",
+      "startMs": 5770,
+      "endMs": 12553,
+      "startFrame": 173,
+      "endFrame": 377
+    },
+    {
+      "index": 3,
+      "sahneId": "u17a2_tahmin",
+      "lang": "tr",
+      "text": "Seni arayacağım ile sana döneceğim Türkçede yakın görünür ama Sırpçada hâlleri farklıdır.",
+      "startMs": 12873,
+      "endMs": 17729,
+      "startFrame": 386,
+      "endFrame": 532
+    },
+    {
+      "index": 4,
+      "sahneId": "u17a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın seni arayacağım cümlesi hangisidir? Birinci seçenek: Pozvaću ti sutra. İkinci seçenek: Pozvaću te sutra. Hangisi doğru, düşün!",
+      "startMs": 17949,
+      "endMs": 29203,
+      "startFrame": 538,
+      "endFrame": 876
+    },
+    {
+      "index": 5,
+      "sahneId": "u17a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Pozvaću te sutra. pozvati Akuzativ ister.",
+      "startMs": 30753,
+      "endMs": 35602,
+      "startFrame": 923,
+      "endFrame": 1068
+    },
+    {
+      "index": 6,
+      "sahneId": "u17a2_ozet",
+      "lang": "tr",
+      "text": "Klitik sırası asla bozulmaz: Javiću ti se örneğinde önce ću, sonra ti, en sonda se gelir.",
+      "startMs": 35922,
+      "endMs": 43489,
+      "startFrame": 1078,
+      "endFrame": 1305
+    },
+    {
+      "index": 7,
+      "sahneId": "u17a2_ozet",
+      "lang": "tr",
+      "text": "Özetle Pozvaću te ama Javiću ti se. Resmî konuşmada ise aynı sırayı koru: Pozvaću vas ve Javiću vam se.",
+      "startMs": 43729,
+      "endMs": 51764,
+      "startFrame": 1312,
+      "endFrame": 1553
+    }
+  ]
+}

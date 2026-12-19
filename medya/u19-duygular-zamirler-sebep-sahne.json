@@ -1,0 +1,519 @@
+{
+  "surum": 3,
+  "id": "u19-duygular-zamirler-sebep",
+  "unite": "unite-19",
+  "sahneler": [
+    {
+      "id": "u19_sifat_kopru",
+      "baslik": "1. biti vs osećati se",
+      "altyaziBaslik": "Srećna sam (sıfat) vs Osećam se srećno (zarf) · Deca su tužna",
+      "ornekSr": "Srećna sam i osećam se veoma dobro danas.",
+      "startMs": 220,
+      "endMs": 19350,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "biti + Sıfat ↔ osećati se + Zarf",
+        "etiket": "srećan → srećna (-a- düşer!) · zarf hep -o/-e",
+        "trParca": "Mutlu hissediyorum →",
+        "trFiil": "Osećam se srećno.",
+        "slotlar": [
+          {
+            "metin": "Srećna sam.",
+            "alt": "biti + sıfat",
+            "rol": "acc",
+            "gosterMs": 448
+          },
+          {
+            "metin": "Osećam se srećno.",
+            "alt": "zarf (değişmez)",
+            "rol": "ok",
+            "gosterMs": 5230
+          },
+          {
+            "metin": "Deca su tužna.",
+            "alt": "su + -a!",
+            "rol": "warn",
+            "gosterMs": 10011
+          }
+        ],
+        "parantezBaslik": "✗ Osećam se srećna. → ✓ Osećam se srećno.",
+        "parantezBasMs": 13993,
+        "parantezBitMs": 16480
+      }
+    },
+    {
+      "id": "u19_kisisiz_donusum",
+      "baslik": "2. mi je vs me je",
+      "altyaziBaslik": "Drago mi je / Žao mi je (Dat) vs Stid me je (Akz) · Bojim se + Gen",
+      "ornekSr": "Žao mi je, ali stid me je i bojim se mraka.",
+      "startMs": 19350,
+      "endMs": 37912,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Kişisiz Duygu (mi je ↔ me je) & Bojim se + Genitiv",
+        "durumlar": [
+          {
+            "ms": 19350,
+            "etiket": "Dativ mi je / Akuzativ me je",
+            "aciklama": "Ayrıca sam eklenmez (je zaten vardır).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Drago mi je. / Žao mi je.",
+                "alt": "Dativ mi",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Stid me je. / Sramota me je.",
+                "alt": "Akuzativ me",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 28631,
+            "etiket": "Bojim se / Plašim se + Genitiv",
+            "aciklama": "eril/nötr -a · dişil -e.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Bojim se aviona / psa.",
+                "alt": "eril -a",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "Plašim se visine.",
+                "alt": "dişil -e",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u19_niko_tahmin",
+      "baslik": "3. Çift Olumsuzluk Tuzağı",
+      "altyaziBaslik": "Niko ne zna (Niko zna değil) · ni sa kim (Aktif Tahmin)",
+      "ornekSr": "Niko ne zna i ne vidim nikoga.",
+      "startMs": 37912,
+      "endMs": 63870,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Olumlu Fiille niko Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Niko zna",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 38189
+          },
+          {
+            "baslik": "✓ Çift Olumsuzluk Şart",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Niko ne zna",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 43381
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Kimse bilmiyor'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Niko zna."
+            },
+            {
+              "id": "dogru",
+              "metin": "Niko ne zna."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Sırpçada çift olumsuzluk zorunludur: Niko ne zna.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Niko zna yanlıştır → Niko ne zna.",
+          "kilitDurum": "Cevap: Niko ne zna.",
+          "kilitMesaj": "Cevap: Niko ne zna.",
+          "soruBasMs": 45239,
+          "geriSayimBasMs": 55723,
+          "geriSayimBitMs": 57273,
+          "cevapBasMs": 57273
+        }
+      }
+    },
+    {
+      "id": "u19_sebep_zaman",
+      "baslik": "4. zato što vs jer",
+      "altyaziBaslik": "zato što (başta/ortada) · jer (yalnız ortada) · nedostaje mi",
+      "ornekSr": "Zato što sam umorna, ostajem kući jer mi nedostaje odmor.",
+      "startMs": 63870,
+      "endMs": 77316,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Sebep Bağlaçları & Özleme Kalıbı",
+        "etiket": "zato što (baş/orta) · jer (orta) · nedostaje mi",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "zato što (Baş/Orta)",
+            "ornekSr": "Zato što sam umoran…",
+            "gosterMs": 64081
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "jer (Yalnız Orta)",
+            "ornekSr": "Srećan sam jer…",
+            "gosterMs": 67442
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Özlemek (Dativ)",
+            "ornekSr": "Nedostaje mi dom.",
+            "gosterMs": 70803
+          }
+        ]
+      }
+    },
+    {
+      "id": "u19_ozet",
+      "baslik": "5. Ünite 19 Özeti",
+      "altyaziBaslik": "srećna / srećno · mi je / me je · ni sa kim",
+      "ornekSr": "Ne pričam ni sa kim zato što sam tužna.",
+      "startMs": 77316,
+      "endMs": 89267,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Duygular",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Srećna sam · Osećam se srećno · mi je / me je",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 77539
+          },
+          {
+            "baslik": "Olumsuz Zamirler",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Niko ne zna · ni sa kim · ni o čemu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 80526
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 19 ALTIN ÖZET",
+        "ozetGosterMs": 85920,
+        "ozetParcalar": [
+          {
+            "metin": "zarf -o",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "mi/me je",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Niko ne + ni sa kim",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19_sifat_kopru",
+      "lang": "tr",
+      "text": "Duygularımızı iki şekilde söyleriz: biti ile sıfat özneye uyar ve ortadaki a düşer: erkek srećan sam, kadın srećna sam, çocuklar Deca su tužna.",
+      "startMs": 220,
+      "endMs": 10938
+    },
+    {
+      "index": 2,
+      "sahneId": "u19_sifat_kopru",
+      "lang": "tr",
+      "text": "Osećam se ise her zaman cinsiyetsiz zarf alır: kadın da erkek de Osećam se dobro. ve Osećam se srećno. der.",
+      "startMs": 11178,
+      "endMs": 19030
+    },
+    {
+      "index": 3,
+      "sahneId": "u19_kisisiz_donusum",
+      "lang": "tr",
+      "text": "Kişisiz duygu kalıplarında iki zamir grubunu ayır: Drago mi je, Žao mi je, Hladno mi je Dativ mi ister.",
+      "startMs": 19350,
+      "endMs": 26351
+    },
+    {
+      "index": 4,
+      "sahneId": "u19_kisisiz_donusum",
+      "lang": "tr",
+      "text": "Utanç ifadeleri ise Akuzativ me alır: Stid me je. ve Sramota me je. Korkmak fiili bojim se ise Genitiv ister: Bojim se psa., Bojim se visine.",
+      "startMs": 26591,
+      "endMs": 37592
+    },
+    {
+      "index": 5,
+      "sahneId": "u19_niko_tahmin",
+      "lang": "tr",
+      "text": "Belgisiz ve olumsuz zamirlerde Türkçedeki gibi çift olumsuzluk zorunludur: niko, ništa varsa fiil de olumsuz olur.",
+      "startMs": 37912,
+      "endMs": 45019
+    },
+    {
+      "index": 6,
+      "sahneId": "u19_niko_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kimse bilmiyor cümlesi hangisidir? Birinci seçenek: Niko zna. İkinci seçenek: Niko ne zna. Hangisi doğru, düşün!",
+      "startMs": 45239,
+      "endMs": 55723
+    },
+    {
+      "index": 7,
+      "sahneId": "u19_niko_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Niko ne zna. Edat gelince de araya girer: ni sa kim, ni o čemu.",
+      "startMs": 57273,
+      "endMs": 63550
+    },
+    {
+      "index": 8,
+      "sahneId": "u19_sebep_zaman",
+      "lang": "tr",
+      "text": "Sebep bağlacı zato što hem cümle başında hem ortasında durabilir; jer ise yalnız iki cümle arasında kullanılır.",
+      "startMs": 63870,
+      "endMs": 71248
+    },
+    {
+      "index": 9,
+      "sahneId": "u19_sebep_zaman",
+      "lang": "tr",
+      "text": "Özlemek fiili ters kurulur: Nedostaje mi porodica. Burada araya je eklenmez.",
+      "startMs": 71488,
+      "endMs": 76996
+    },
+    {
+      "index": 10,
+      "sahneId": "u19_ozet",
+      "lang": "tr",
+      "text": "Edatlı olumsuz zamirlerde edat tam ortadadır: ni sa kim, ni o čemu, ni za koga.",
+      "startMs": 77316,
+      "endMs": 82697
+    },
+    {
+      "index": 11,
+      "sahneId": "u19_ozet",
+      "lang": "tr",
+      "text": "Özetle Osećam se dobro, Drago mi je, Stid me je, Bojim se psa ve Niko ne zna.",
+      "startMs": 82937,
+      "endMs": 88907
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Duygu, Kişisiz Kalıp & Zamir Laboratuvarı",
+    "aciklama": "Konuyu ve durumu seç.",
+    "gruplar": [
+      {
+        "etiket": "Konuşan",
+        "secenekler": [
+          {
+            "id": "erkek",
+            "etiket": "Erkek (ja)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "Kadın (ja)"
+          },
+          {
+            "id": "kimse",
+            "etiket": "Kimse (niko)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "sifat",
+            "etiket": "biti + sıfat"
+          },
+          {
+            "id": "zarf",
+            "etiket": "osećam se"
+          },
+          {
+            "id": "kork",
+            "etiket": "bojim se / zamir"
+          },
+          {
+            "id": "sebep",
+            "etiket": "sebep"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "erkek|sifat": {
+        "sr": "Srećan sam danas.",
+        "cins": "eril",
+        "vurgu": "Srećan",
+        "tr": "Bugün mutluyum (erkek).",
+        "kural": "Eril sıfat; sam 2. sırada."
+      },
+      "erkek|zarf": {
+        "sr": "Osećam se srećno i mirno.",
+        "cins": "notr",
+        "vurgu": "srećno",
+        "tr": "Mutlu ve sakin hissediyorum.",
+        "kural": "osećam se → zarf (-o)."
+      },
+      "erkek|kork": {
+        "sr": "Bojim se aviona i mraka.",
+        "cins": "eril",
+        "vurgu": "aviona",
+        "tr": "Uçaktan ve karanlıktan korkuyorum.",
+        "kural": "bojati se + Genitiv (-a)."
+      },
+      "erkek|sebep": {
+        "sr": "Umoran sam zato što sam radio.",
+        "cins": "eril",
+        "vurgu": "zato što",
+        "tr": "Yorgunum çünkü çalıştım.",
+        "kural": "zato što baş/orta."
+      },
+      "kadin|sifat": {
+        "sr": "Tužna sam jer mi nedostaje dom.",
+        "cins": "disil",
+        "vurgu": "Tužna",
+        "tr": "Üzgünüm çünkü evimi özlüyorum.",
+        "kural": "Geçici -a- düşer: tužan→tužna."
+      },
+      "kadin|zarf": {
+        "sr": "Osećam se veoma dobro.",
+        "cins": "notr",
+        "vurgu": "dobro",
+        "tr": "Kendimi çok iyi hissediyorum.",
+        "kural": "Kadın da zarf kullanır."
+      },
+      "kadin|kork": {
+        "sr": "Plašim se visine.",
+        "cins": "disil",
+        "vurgu": "visine",
+        "tr": "Yükseklikten korkuyorum.",
+        "kural": "Dişil Genitiv -e."
+      },
+      "kadin|sebep": {
+        "sr": "Zato što je hladno, ostajem kući.",
+        "cins": "notr",
+        "vurgu": "Zato što",
+        "tr": "Hava soğuk olduğu için evde kalıyorum.",
+        "kural": "Cümle başında zato što (jer değil)."
+      },
+      "kimse|sifat": {
+        "sr": "Niko nije tužan ovde.",
+        "cins": "eril",
+        "vurgu": "Niko nije",
+        "tr": "Burada kimse üzgün değil.",
+        "kural": "Çift olumsuzluk: niko + nije."
+      },
+      "kimse|zarf": {
+        "sr": "Ne želim ništa da kažem.",
+        "cins": "notr",
+        "vurgu": "Ne ... ništa",
+        "tr": "Hiçbir şey söylemek istemiyorum.",
+        "kural": "Fiil daima olumsuz."
+      },
+      "kimse|kork": {
+        "sr": "Ne pričam ni sa kim.",
+        "cins": "eril",
+        "vurgu": "ni sa kim",
+        "tr": "Hiç kimseyle konuşmuyorum.",
+        "kural": "Edat araya girer: ni sa kim."
+      },
+      "kimse|sebep": {
+        "sr": "Ne bojim se ničega.",
+        "cins": "notr",
+        "vurgu": "ničega",
+        "tr": "Hiçbir şeyden korkmuyorum.",
+        "kural": "ništa Genitiv → ničega."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Utanıyorum ama memnunum.",
+        "kelimeler": [
+          "Stid",
+          "me",
+          "je,",
+          "ali",
+          "drago",
+          "mi",
+          "je."
+        ],
+        "kural": "Stid → Akz me; Drago → Dat mi."
+      },
+      {
+        "tr": "Hiç kimseyle bu konudan konuşmuyorum.",
+        "kelimeler": [
+          "Ne",
+          "pričam",
+          "ni",
+          "sa",
+          "kim",
+          "o",
+          "tome."
+        ],
+        "kural": "Edatlı olumsuz: ni sa kim."
+      }
+    ]
+  }
+}

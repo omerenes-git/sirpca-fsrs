@@ -1,0 +1,315 @@
+{
+  "surum": 3,
+  "id": "u19-alt-03-bojim-se-sebep",
+  "unite": "unite-19",
+  "sahneler": [
+    {
+      "id": "u19a3_kopru",
+      "baslik": "1. Korku & Sebep",
+      "altyaziBaslik": "Bojim se psa/visine · zato što (baş/orta) · jer (orta)",
+      "ornekSr": "Ostajem kod kuće zato što se bojim mraka.",
+      "startMs": 220,
+      "endMs": 15272,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Bojim se + Genitiv & zato što / jer",
+        "etiket": "eril/nötr -a · dişil -e · jer cümle başında olmaz",
+        "trParca": "Uçaktan korkuyorum →",
+        "trFiil": "Bojim se aviona.",
+        "slotlar": [
+          {
+            "metin": "Bojim se psa.",
+            "alt": "eril Gen -a",
+            "rol": "acc",
+            "gosterMs": 449
+          },
+          {
+            "metin": "Plašim se visine.",
+            "alt": "dişil Gen -e",
+            "rol": "warn",
+            "gosterMs": 4211
+          },
+          {
+            "metin": "jer (yalnız orta)",
+            "alt": "zato što (her yer)",
+            "rol": "ok",
+            "gosterMs": 7973
+          }
+        ],
+        "parantezBaslik": "Özlemek: Nedostaje mi porodica. (araya je konmaz)",
+        "parantezBasMs": 11057,
+        "parantezBitMs": 13014
+      }
+    },
+    {
+      "id": "u19a3_tahmin",
+      "baslik": "2. jer Başta Tuzağı",
+      "altyaziBaslik": "Zato što sam umoran… (Jer başta değil) · Aktif Tahmin",
+      "ornekSr": "Zato što sam umoran, spavam.",
+      "startMs": 15272,
+      "endMs": 43193,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ jer Cümle Başında Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Jer",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam umoran, ostajem kući.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15544
+          },
+          {
+            "baslik": "✓ Başta zato što",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Zato što",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam umoran, ostajem kući.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 21129
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Yorgun olduğum için evde kalıyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Jer sam umoran, ostajem kući."
+            },
+            {
+              "id": "dogru",
+              "metin": "Zato što sam umoran, ostajem kući."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Cümle başında zato što kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! jer yalnız ortada kullanılır → Zato što sam umoran…",
+          "kilitDurum": "Cevap: Zato što sam umoran, ostajem kući.",
+          "kilitMesaj": "Cevap: Zato što sam umoran, ostajem kući.",
+          "soruBasMs": 20293,
+          "geriSayimBasMs": 34571,
+          "geriSayimBitMs": 36121,
+          "cevapBasMs": 36121
+        }
+      }
+    },
+    {
+      "id": "u19a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "bojim se + Gen · nedostaje mi",
+      "ornekSr": "Tužan sam jer mi nedostaje more.",
+      "startMs": 43193,
+      "endMs": 54881,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Korku + Genitiv",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "aviona · psa · mraka · visine · vode",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 43440
+          },
+          {
+            "baslik": "Sebep & Özlem",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Zato što… · …jer… · Nedostaje mi dom.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 46362
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 51607,
+        "ozetParcalar": [
+          {
+            "metin": "bojim se + Gen",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "zato što / jer",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19a3_kopru",
+      "lang": "tr",
+      "text": "Bir şeyden korkmak Bojim se veya Plašim se ile kurulur ve nesne Genitiv alır: aviona, psa, mraka, visine.",
+      "startMs": 220,
+      "endMs": 8538
+    },
+    {
+      "index": 2,
+      "sahneId": "u19a3_kopru",
+      "lang": "tr",
+      "text": "Sebep bağlacı zato što cümle başında da olabilir ama jer yalnız iki cümle arasında durur.",
+      "startMs": 8778,
+      "endMs": 14952
+    },
+    {
+      "index": 3,
+      "sahneId": "u19a3_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki olduğu için yapısını doğrudan jer ile cümle başına taşımak yanlıştır.",
+      "startMs": 15272,
+      "endMs": 20073
+    },
+    {
+      "index": 4,
+      "sahneId": "u19a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yorgun olduğum için evde kalıyorum cümlesi hangisidir? Birinci seçenek: Jer sam umoran, ostajem kući. İkinci seçenek: Zato što sam umoran, ostajem kući. Hangisi doğru, düşün!",
+      "startMs": 20293,
+      "endMs": 34571
+    },
+    {
+      "index": 5,
+      "sahneId": "u19a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Zato što sam umoran, ostajem kući. Cümle başında zato što kullanılır.",
+      "startMs": 36121,
+      "endMs": 42873
+    },
+    {
+      "index": 6,
+      "sahneId": "u19a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: özlemek fiili şimdiki zamanda Nedostaje mi olur, araya je eklenmez.",
+      "startMs": 43193,
+      "endMs": 49283
+    },
+    {
+      "index": 7,
+      "sahneId": "u19a3_ozet",
+      "lang": "tr",
+      "text": "Özetle Bojim se + Genitiv ve başta Zato što, ortada jer.",
+      "startMs": 49523,
+      "endMs": 54561
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Korku & Sebep Laboratuvarı",
+    "aciklama": "Durumu ve bağlacı seç.",
+    "gruplar": [
+      {
+        "etiket": "İfade",
+        "secenekler": [
+          {
+            "id": "avion",
+            "etiket": "uçaktan (eril)"
+          },
+          {
+            "id": "visina",
+            "etiket": "yükseklikten (dişil)"
+          }
+        ]
+      },
+      {
+        "etiket": "Cümle",
+        "secenekler": [
+          {
+            "id": "tek",
+            "etiket": "Tek cümle"
+          },
+          {
+            "id": "sebep",
+            "etiket": "Sebepli (jer)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "avion|tek": {
+        "sr": "Bojim se aviona.",
+        "cins": "eril",
+        "vurgu": "aviona",
+        "tr": "Uçaktan korkuyorum.",
+        "kural": "eril Genitiv -a."
+      },
+      "avion|sebep": {
+        "sr": "Ne letim jer se bojim aviona.",
+        "cins": "eril",
+        "vurgu": "jer se bojim",
+        "tr": "Uçmuyorum çünkü uçaktan korkuyorum.",
+        "kural": "jer cümle ortasında."
+      },
+      "visina|tek": {
+        "sr": "Plašim se visine.",
+        "cins": "disil",
+        "vurgu": "visine",
+        "tr": "Yükseklikten korkuyorum.",
+        "kural": "dişil Genitiv -e."
+      },
+      "visina|sebep": {
+        "sr": "Ne gledam dole jer se plašim visine.",
+        "cins": "disil",
+        "vurgu": "visine",
+        "tr": "Aşağı bakmıyorum çünkü yükseklikten korkuyorum.",
+        "kural": "se 2. konumda + Genitiv."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Uçaktan korkuyorum.",
+        "kelimeler": [
+          "Bojim",
+          "se",
+          "aviona."
+        ],
+        "kural": "se 2. konumda + Genitiv aviona."
+      },
+      {
+        "tr": "Ailemi özlüyorum.",
+        "kelimeler": [
+          "Nedostaje",
+          "mi",
+          "porodica."
+        ],
+        "kural": "Dativ mi; araya je eklenmez."
+      }
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "surum": 3,
+  "id": "u15-alt-01-seyahat-perfekat",
+  "unite": "unite-15",
+  "sahneler": [
+    {
+      "id": "u15a1_kopru",
+      "baslik": "1. Cinsiyet & je Düşüşü",
+      "altyaziBaslik": "Putovao sam · Putovala sam · Vratio se (je Yok)",
+      "ornekSr": "Vratio sam se juče, a Marko se vratio danas.",
+      "startMs": 220,
+      "endMs": 17644,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Seyahat Perfekatı: -o / -la / -li ve je Düşüşü",
+        "etiket": "sam 2. konumda · 3. tekil se → je düşer",
+        "trParca": "Döndüm →",
+        "trFiil": "vratio/vratila sam se",
+        "slotlar": [
+          {
+            "metin": "Otišao sam.",
+            "alt": "erkek -o",
+            "rol": "acc",
+            "gosterMs": 439
+          },
+          {
+            "metin": "Otišla sam.",
+            "alt": "kadın -la",
+            "rol": "ok",
+            "gosterMs": 4795
+          },
+          {
+            "metin": "Vratio se.",
+            "alt": "je yok!",
+            "rol": "warn",
+            "gosterMs": 9151
+          }
+        ],
+        "parantezBaslik": "✗ Ana se je vratila → ✓ Ana se vratila.",
+        "parantezBasMs": 12765,
+        "parantezBitMs": 15030
+      }
+    },
+    {
+      "id": "u15a1_tahmin",
+      "baslik": "2. Dönüşlü je Tuzağı",
+      "altyaziBaslik": "Prijavila se u hotel (je yok) · Aktif Tahmin",
+      "ornekSr": "Ana se prijavila u hotel.",
+      "startMs": 17644,
+      "endMs": 42806,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ se + je Birlikte Kullanılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ana ",
+                "rol": "notr"
+              },
+              {
+                "metin": "se je",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " prijavila.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17914
+          },
+          {
+            "baslik": "✓ Doğru: Yalnız se",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ana ",
+                "rol": "notr"
+              },
+              {
+                "metin": "se",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " prijavila.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 22947
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Ana otele giriş yaptı'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ana se je prijavila u hotel."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ana se prijavila u hotel."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 3. tekil dönüşlüde je düşer: Ana se prijavila u hotel.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! se je yanlıştır → Ana se prijavila u hotel.",
+          "kilitDurum": "Cevap: Ana se prijavila u hotel.",
+          "kilitMesaj": "Cevap: Ana se prijavila u hotel.",
+          "soruBasMs": 22500,
+          "geriSayimBasMs": 34952,
+          "geriSayimBitMs": 36502,
+          "cevapBasMs": 36502
+        }
+      }
+    },
+    {
+      "id": "u15a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "putovao/putovala · odmorio/odmorila se",
+      "ornekSr": "Lepo smo se odmorili na Tari.",
+      "startMs": 42806,
+      "endMs": 53232,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Tekil & Çoğul",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "išao / išla / išli / išle",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 43010
+          },
+          {
+            "baslik": "Dönüşlü 3. Tekil",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Odmorio se. · Vratila se.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 45616
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 50312,
+        "ozetParcalar": [
+          {
+            "metin": "sam 2. sırada",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "se + Ø (je yok)",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15a1_kopru",
+      "lang": "tr",
+      "text": "Seyahat fiillerini geçmişte kurarken konuşanın cinsiyeti ortaca yansır: erkek putovao sam ve otišao sam, kadın putovala sam ve otišla sam.",
+      "startMs": 220,
+      "endMs": 9845
+    },
+    {
+      "index": 2,
+      "sahneId": "u15a1_kopru",
+      "lang": "tr",
+      "text": "Üçüncü tekil dönüşlüde je yardımcı fiili yazılmaz: Marko se vratio, asla Marko se je vratio değil.",
+      "startMs": 10085,
+      "endMs": 17324
+    },
+    {
+      "index": 3,
+      "sahneId": "u15a1_tahmin",
+      "lang": "tr",
+      "text": "Çoğu öğrenci diğer şahıslara bakıp üçüncü tekilde de araya je koymaya çalışır.",
+      "startMs": 17644,
+      "endMs": 22280
+    },
+    {
+      "index": 4,
+      "sahneId": "u15a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Ana otele giriş yaptı cümlesi hangisidir? Birinci seçenek: Ana se je prijavila u hotel. İkinci seçenek: Ana se prijavila u hotel. Hangisi doğru, düşün!",
+      "startMs": 22500,
+      "endMs": 34952
+    },
+    {
+      "index": 5,
+      "sahneId": "u15a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ana se prijavila u hotel. Üçüncü tekil dönüşlüde je düşer.",
+      "startMs": 36502,
+      "endMs": 42486
+    },
+    {
+      "index": 6,
+      "sahneId": "u15a1_ozet",
+      "lang": "tr",
+      "text": "Çoğulda karma grup Putovali smo, yalnız kadınlar Putovale smo der.",
+      "startMs": 42806,
+      "endMs": 47461
+    },
+    {
+      "index": 7,
+      "sahneId": "u15a1_ozet",
+      "lang": "tr",
+      "text": "Özetle cinsiyeti ortaçta gösterip üçüncü tekil dönüşlüde je kelimesini düşürüyoruz.",
+      "startMs": 47701,
+      "endMs": 52912
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Seyahat Perfekatı Seçici",
+    "aciklama": "Özne ve fiili seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja_m",
+            "etiket": "Erkek (ja)"
+          },
+          {
+            "id": "ja_f",
+            "etiket": "Kadın (ja)"
+          },
+          {
+            "id": "on",
+            "etiket": "O (eril)"
+          },
+          {
+            "id": "ona",
+            "etiket": "O (dişil)"
+          }
+        ]
+      },
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "ici",
+            "etiket": "gitmek"
+          },
+          {
+            "id": "vratiti",
+            "etiket": "dönmek (se)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja_m|ici": {
+        "sr": "Išao sam u Niš.",
+        "cins": "eril",
+        "vurgu": "Išao sam",
+        "tr": "Niş'e gittim.",
+        "kural": "Erkek ortacı -o."
+      },
+      "ja_m|vratiti": {
+        "sr": "Vratio sam se sinoć.",
+        "cins": "eril",
+        "vurgu": "sam se",
+        "tr": "Dün gece döndüm.",
+        "kural": "sam + se 2. sırada."
+      },
+      "ja_f|ici": {
+        "sr": "Išla sam u Niš.",
+        "cins": "disil",
+        "vurgu": "Išla sam",
+        "tr": "Niş'e gittim (kadın).",
+        "kural": "Kadın ortacı -la."
+      },
+      "ja_f|vratiti": {
+        "sr": "Vratila sam se sinoć.",
+        "cins": "disil",
+        "vurgu": "sam se",
+        "tr": "Dün gece döndüm (kadın).",
+        "kural": "Kadın ortacı vratila."
+      },
+      "on|ici": {
+        "sr": "Otišao je vozom.",
+        "cins": "eril",
+        "vurgu": "Otišao je",
+        "tr": "Trenle gitti.",
+        "kural": "Düzensiz değilse de je kalır."
+      },
+      "on|vratiti": {
+        "sr": "Vratio se vozom.",
+        "cins": "eril",
+        "vurgu": "Vratio se",
+        "tr": "Trenle döndü.",
+        "kural": "3. tekil dönüşlü → je düşer."
+      },
+      "ona|ici": {
+        "sr": "Otišla je avionom.",
+        "cins": "disil",
+        "vurgu": "Otišla je",
+        "tr": "Uçakla gitti.",
+        "kural": "Dönüşlü olmayan fiilde je durur."
+      },
+      "ona|vratiti": {
+        "sr": "Vratila se avionom.",
+        "cins": "disil",
+        "vurgu": "Vratila se",
+        "tr": "Uçakla döndü.",
+        "kural": "3. tekil dönüşlü → je düşer."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Geçen hafta trenle döndüm. (kadın)",
+        "kelimeler": [
+          "Vratila",
+          "sam",
+          "se",
+          "vozom",
+          "prošle",
+          "nedelje."
+        ],
+        "kural": "sam se 2. konumda; kadın vratila."
+      },
+      {
+        "tr": "Marko otele giriş yaptı.",
+        "kelimeler": [
+          "Marko",
+          "se",
+          "prijavio",
+          "u",
+          "hotel."
+        ],
+        "kural": "3. tekil dönüşlüde je düşer."
+      }
+    ]
+  }
+}

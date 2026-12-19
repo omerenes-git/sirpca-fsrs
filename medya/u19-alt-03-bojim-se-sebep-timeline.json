@@ -1,0 +1,189 @@
+{
+  "id": "u19-alt-03-bojim-se-sebep",
+  "unite": "unite-19",
+  "baslik": "Bojim se + Genitiv ve zato što / jer",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 54881,
+  "durationInFrames": 1647,
+  "sahneler": [
+    {
+      "id": "u19a3_kopru",
+      "baslik": "1. Korku & Sebep",
+      "altyaziBaslik": "Bojim se psa/visine · zato što (baş/orta) · jer (orta)",
+      "ornekSr": "Ostajem kod kuće zato što se bojim mraka.",
+      "startMs": 220,
+      "endMs": 15272,
+      "startFrame": 7,
+      "endFrame": 458,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u19a3_kopru",
+          "lang": "tr",
+          "text": "Bir şeyden korkmak Bojim se veya Plašim se ile kurulur ve nesne Genitiv alır: aviona, psa, mraka, visine.",
+          "startMs": 220,
+          "endMs": 8538,
+          "startFrame": 7,
+          "endFrame": 256
+        },
+        {
+          "index": 2,
+          "sahneId": "u19a3_kopru",
+          "lang": "tr",
+          "text": "Sebep bağlacı zato što cümle başında da olabilir ama jer yalnız iki cümle arasında durur.",
+          "startMs": 8778,
+          "endMs": 14952,
+          "startFrame": 263,
+          "endFrame": 449
+        }
+      ]
+    },
+    {
+      "id": "u19a3_tahmin",
+      "baslik": "2. jer Başta Tuzağı",
+      "altyaziBaslik": "Zato što sam umoran… (Jer başta değil) · Aktif Tahmin",
+      "ornekSr": "Zato što sam umoran, spavam.",
+      "startMs": 15272,
+      "endMs": 43193,
+      "startFrame": 458,
+      "endFrame": 1296,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u19a3_tahmin",
+          "lang": "tr",
+          "text": "Türkçedeki olduğu için yapısını doğrudan jer ile cümle başına taşımak yanlıştır.",
+          "startMs": 15272,
+          "endMs": 20073,
+          "startFrame": 458,
+          "endFrame": 602
+        },
+        {
+          "index": 4,
+          "sahneId": "u19a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yorgun olduğum için evde kalıyorum cümlesi hangisidir? Birinci seçenek: Jer sam umoran, ostajem kući. İkinci seçenek: Zato što sam umoran, ostajem kući. Hangisi doğru, düşün!",
+          "startMs": 20293,
+          "endMs": 34571,
+          "startFrame": 609,
+          "endFrame": 1037
+        },
+        {
+          "index": 5,
+          "sahneId": "u19a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Zato što sam umoran, ostajem kući. Cümle başında zato što kullanılır.",
+          "startMs": 36121,
+          "endMs": 42873,
+          "startFrame": 1084,
+          "endFrame": 1286
+        }
+      ]
+    },
+    {
+      "id": "u19a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "bojim se + Gen · nedostaje mi",
+      "ornekSr": "Tužan sam jer mi nedostaje more.",
+      "startMs": 43193,
+      "endMs": 54881,
+      "startFrame": 1296,
+      "endFrame": 1647,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u19a3_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: özlemek fiili şimdiki zamanda Nedostaje mi olur, araya je eklenmez.",
+          "startMs": 43193,
+          "endMs": 49283,
+          "startFrame": 1296,
+          "endFrame": 1478
+        },
+        {
+          "index": 7,
+          "sahneId": "u19a3_ozet",
+          "lang": "tr",
+          "text": "Özetle Bojim se + Genitiv ve başta Zato što, ortada jer.",
+          "startMs": 49523,
+          "endMs": 54561,
+          "startFrame": 1486,
+          "endFrame": 1637
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19a3_kopru",
+      "lang": "tr",
+      "text": "Bir şeyden korkmak Bojim se veya Plašim se ile kurulur ve nesne Genitiv alır: aviona, psa, mraka, visine.",
+      "startMs": 220,
+      "endMs": 8538,
+      "startFrame": 7,
+      "endFrame": 256
+    },
+    {
+      "index": 2,
+      "sahneId": "u19a3_kopru",
+      "lang": "tr",
+      "text": "Sebep bağlacı zato što cümle başında da olabilir ama jer yalnız iki cümle arasında durur.",
+      "startMs": 8778,
+      "endMs": 14952,
+      "startFrame": 263,
+      "endFrame": 449
+    },
+    {
+      "index": 3,
+      "sahneId": "u19a3_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki olduğu için yapısını doğrudan jer ile cümle başına taşımak yanlıştır.",
+      "startMs": 15272,
+      "endMs": 20073,
+      "startFrame": 458,
+      "endFrame": 602
+    },
+    {
+      "index": 4,
+      "sahneId": "u19a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yorgun olduğum için evde kalıyorum cümlesi hangisidir? Birinci seçenek: Jer sam umoran, ostajem kući. İkinci seçenek: Zato što sam umoran, ostajem kući. Hangisi doğru, düşün!",
+      "startMs": 20293,
+      "endMs": 34571,
+      "startFrame": 609,
+      "endFrame": 1037
+    },
+    {
+      "index": 5,
+      "sahneId": "u19a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Zato što sam umoran, ostajem kući. Cümle başında zato što kullanılır.",
+      "startMs": 36121,
+      "endMs": 42873,
+      "startFrame": 1084,
+      "endFrame": 1286
+    },
+    {
+      "index": 6,
+      "sahneId": "u19a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: özlemek fiili şimdiki zamanda Nedostaje mi olur, araya je eklenmez.",
+      "startMs": 43193,
+      "endMs": 49283,
+      "startFrame": 1296,
+      "endFrame": 1478
+    },
+    {
+      "index": 7,
+      "sahneId": "u19a3_ozet",
+      "lang": "tr",
+      "text": "Özetle Bojim se + Genitiv ve başta Zato što, ortada jer.",
+      "startMs": 49523,
+      "endMs": 54561,
+      "startFrame": 1486,
+      "endFrame": 1637
+    }
+  ]
+}

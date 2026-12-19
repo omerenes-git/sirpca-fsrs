@@ -1,0 +1,189 @@
+{
+  "id": "u15-alt-02-yon-yer-arac",
+  "unite": "unite-15",
+  "baslik": "Yön (Akuzativ), Yer (Lokativ) ve Araç (Instrumental)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51625,
+  "durationInFrames": 1549,
+  "sahneler": [
+    {
+      "id": "u15a2_donusum",
+      "baslik": "1. kuda? vs gde?",
+      "altyaziBaslik": "u Beograd (Akz) ↔ u Beogradu (Lok) · vozom (Inst)",
+      "ornekSr": "Idem vozom u Beograd i ostajem u centru.",
+      "startMs": 220,
+      "endMs": 16605,
+      "startFrame": 7,
+      "endFrame": 498,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u15a2_donusum",
+          "lang": "tr",
+          "text": "Sırpçada kuda yani nereye sorusu hareket ister ve u Beograd, na more gibi Akuzativ alır.",
+          "startMs": 220,
+          "endMs": 6559,
+          "startFrame": 7,
+          "endFrame": 197
+        },
+        {
+          "index": 2,
+          "sahneId": "u15a2_donusum",
+          "lang": "tr",
+          "text": "Gde yani nerede sorusu ise durma bildirir ve Lokativ alır: u Beogradu, na moru. Ulaşım aracı ise edatsız Instrumental gelir: vozom, avionom.",
+          "startMs": 6799,
+          "endMs": 16285,
+          "startFrame": 204,
+          "endFrame": 489
+        }
+      ]
+    },
+    {
+      "id": "u15a2_tahmin",
+      "baslik": "2. sa + Araç Tuzağı",
+      "altyaziBaslik": "Putujem vozom (sa vozom değil) · Aktif Tahmin",
+      "ornekSr": "Putujem vozom u Novi Sad.",
+      "startMs": 16605,
+      "endMs": 42150,
+      "startFrame": 498,
+      "endFrame": 1264,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u15a2_tahmin",
+          "lang": "tr",
+          "text": "Ulaşım aracını söylerken Türkçedeki ile ekine kapılıp sa eklemek sık yapılan bir hatadır.",
+          "startMs": 16605,
+          "endMs": 21921,
+          "startFrame": 498,
+          "endFrame": 658
+        },
+        {
+          "index": 4,
+          "sahneId": "u15a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Otobüsle seyahat ediyorum cümlesi hangisidir? Birinci seçenek: Putujem sa autobusom. İkinci seçenek: Putujem autobusom. Hangisi doğru, düşün!",
+          "startMs": 22141,
+          "endMs": 34209,
+          "startFrame": 664,
+          "endFrame": 1026
+        },
+        {
+          "index": 5,
+          "sahneId": "u15a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Putujem autobusom. Ulaşım araçları edatsız Instrumental ile söylenir.",
+          "startMs": 35759,
+          "endMs": 41830,
+          "startFrame": 1073,
+          "endFrame": 1255
+        }
+      ]
+    },
+    {
+      "id": "u15a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "u + Akz (yön) · u + Lok (yer) · araç -om",
+      "ornekSr": "Bili smo na moru i vratili smo se avionom.",
+      "startMs": 42150,
+      "endMs": 51625,
+      "startFrame": 1264,
+      "endFrame": 1549,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u15a2_ozet",
+          "lang": "tr",
+          "text": "Her zaman önce fiile bak: hareket varsa Akuzativ, bulunma varsa Lokativ seç.",
+          "startMs": 42150,
+          "endMs": 46872,
+          "startFrame": 1264,
+          "endFrame": 1406
+        },
+        {
+          "index": 7,
+          "sahneId": "u15a2_ozet",
+          "lang": "tr",
+          "text": "Özetle vozom u Beograd gideriz ve u Beogradu kalırız.",
+          "startMs": 47112,
+          "endMs": 51305,
+          "startFrame": 1413,
+          "endFrame": 1539
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada kuda yani nereye sorusu hareket ister ve u Beograd, na more gibi Akuzativ alır.",
+      "startMs": 220,
+      "endMs": 6559,
+      "startFrame": 7,
+      "endFrame": 197
+    },
+    {
+      "index": 2,
+      "sahneId": "u15a2_donusum",
+      "lang": "tr",
+      "text": "Gde yani nerede sorusu ise durma bildirir ve Lokativ alır: u Beogradu, na moru. Ulaşım aracı ise edatsız Instrumental gelir: vozom, avionom.",
+      "startMs": 6799,
+      "endMs": 16285,
+      "startFrame": 204,
+      "endFrame": 489
+    },
+    {
+      "index": 3,
+      "sahneId": "u15a2_tahmin",
+      "lang": "tr",
+      "text": "Ulaşım aracını söylerken Türkçedeki ile ekine kapılıp sa eklemek sık yapılan bir hatadır.",
+      "startMs": 16605,
+      "endMs": 21921,
+      "startFrame": 498,
+      "endFrame": 658
+    },
+    {
+      "index": 4,
+      "sahneId": "u15a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Otobüsle seyahat ediyorum cümlesi hangisidir? Birinci seçenek: Putujem sa autobusom. İkinci seçenek: Putujem autobusom. Hangisi doğru, düşün!",
+      "startMs": 22141,
+      "endMs": 34209,
+      "startFrame": 664,
+      "endFrame": 1026
+    },
+    {
+      "index": 5,
+      "sahneId": "u15a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Putujem autobusom. Ulaşım araçları edatsız Instrumental ile söylenir.",
+      "startMs": 35759,
+      "endMs": 41830,
+      "startFrame": 1073,
+      "endFrame": 1255
+    },
+    {
+      "index": 6,
+      "sahneId": "u15a2_ozet",
+      "lang": "tr",
+      "text": "Her zaman önce fiile bak: hareket varsa Akuzativ, bulunma varsa Lokativ seç.",
+      "startMs": 42150,
+      "endMs": 46872,
+      "startFrame": 1264,
+      "endFrame": 1406
+    },
+    {
+      "index": 7,
+      "sahneId": "u15a2_ozet",
+      "lang": "tr",
+      "text": "Özetle vozom u Beograd gideriz ve u Beogradu kalırız.",
+      "startMs": 47112,
+      "endMs": 51305,
+      "startFrame": 1413,
+      "endFrame": 1539
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "surum": 3,
+  "id": "u18-alt-02-karma-futur",
+  "unite": "unite-18",
+  "sahneler": [
+    {
+      "id": "u18a2_donusum",
+      "baslik": "1. -ti vs -ći & neću",
+      "altyaziBaslik": "Uzeću / Poslaću · Doći ću / Ići ću · Neću doći",
+      "ornekSr": "Poslaću ti poruku i doći ću sutra.",
+      "startMs": 220,
+      "endMs": 13826,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Futur I Yazım Ayrımı: -ti Bitişik ↔ -ći Ayrı",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "-ti Mastarlar (Bitişik)",
+            "aciklama": "-ti düşer, ek birleşir.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "uzeti → uzeću",
+                "alt": "sipariş",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "poslati → poslaću",
+                "alt": "telefon",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 7023,
+            "etiket": "-ći Mastarlar (Ayrı) & neću",
+            "aciklama": "Mastara dokunulmaz, yardımcı ayrı.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "doći ću / ići ću",
+                "alt": "ayrı yazım",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Neću doći sutra.",
+                "alt": "olumsuz",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u18a2_tahmin",
+      "baslik": "2. Doćiću Tuzağı",
+      "altyaziBaslik": "Doći ću u pet (Doćiću değil) · Aktif Tahmin",
+      "ornekSr": "Doći ću u pet sati.",
+      "startMs": 13826,
+      "endMs": 37435,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ -ći Bitişik Yazılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Doćiću",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " u pet sati.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14111
+          },
+          {
+            "baslik": "✓ -ći Daima Ayrı Yazılır",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Doći ću",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " u pet sati.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18833
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Saat beşte geleceğim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Doćiću u pet sati."
+            },
+            {
+              "id": "dogru",
+              "metin": "Doći ću u pet sati."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! -ći fiilinde yardımcı ayrıdır: Doći ću u pet sati.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Doćiću yanlıştır → Doći ću u pet sati.",
+          "kilitDurum": "Cevap: Doći ću u pet sati.",
+          "kilitMesaj": "Cevap: Doći ću u pet sati.",
+          "soruBasMs": 18617,
+          "geriSayimBasMs": 30490,
+          "geriSayimBitMs": 32040,
+          "cevapBasMs": 32040
+        }
+      }
+    },
+    {
+      "id": "u18a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "radiću · ići ću · neću",
+      "ornekSr": "Neću kasniti, doći ću na vreme.",
+      "startMs": 37435,
+      "endMs": 51732,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Bitişik (-ti)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "uzeću · radiću · poslaću · javiću",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37666
+          },
+          {
+            "baslik": "Ayrı (-ći) & Olumsuz",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "doći ću · ići ću · neću doći",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 41239
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 47728,
+        "ozetParcalar": [
+          {
+            "metin": "-ti bitişik",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-ći ayrı",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "neću başta",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18a2_donusum",
+      "lang": "tr",
+      "text": "Gelecek zamanda tüm -ti fiilleri bitişik yazılır: uzeću, radiću, poslaću.",
+      "startMs": 220,
+      "endMs": 5542
+    },
+    {
+      "index": 2,
+      "sahneId": "u18a2_donusum",
+      "lang": "tr",
+      "text": "-ći ile bitenlerde yardımcı fiil ayrı yazılır: doći ću, ići ću, naći ću. Olumsuzda neću + mastar kurulur.",
+      "startMs": 5782,
+      "endMs": 13506
+    },
+    {
+      "index": 3,
+      "sahneId": "u18a2_tahmin",
+      "lang": "tr",
+      "text": "-ti kuralına alışan öğrenciler doći fiilini de bitişik yazabiliyor.",
+      "startMs": 13826,
+      "endMs": 18397
+    },
+    {
+      "index": 4,
+      "sahneId": "u18a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Saat beşte geleceğim cümlesi hangisidir? Birinci seçenek: Doćiću u pet sati. İkinci seçenek: Doći ću u pet sati. Hangisi doğru, düşün!",
+      "startMs": 18617,
+      "endMs": 30490
+    },
+    {
+      "index": 5,
+      "sahneId": "u18a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Doći ću u pet sati. -ći fiilleri ayrı yazılır.",
+      "startMs": 32040,
+      "endMs": 37115
+    },
+    {
+      "index": 6,
+      "sahneId": "u18a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: son harfler ti ise birleştir, ći ise boşluk bırak.",
+      "startMs": 37435,
+      "endMs": 42594
+    },
+    {
+      "index": 7,
+      "sahneId": "u18a2_ozet",
+      "lang": "tr",
+      "text": "Özetle Uzeću, Poslaću, Doći ću ve Neću doći. Bütün sipariş, toplantı ve telefon sözlerinde bu ayrım en temel kuraldır.",
+      "startMs": 42834,
+      "endMs": 51412
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Futur I Yazım Laboratuvarı",
+    "aciklama": "Fiili ve biçimi seç.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "poslati",
+            "etiket": "poslati (-ti)"
+          },
+          {
+            "id": "doci",
+            "etiket": "doći (-ći)"
+          }
+        ]
+      },
+      {
+        "etiket": "Biçim",
+        "secenekler": [
+          {
+            "id": "pos",
+            "etiket": "Olumlu"
+          },
+          {
+            "id": "neg",
+            "etiket": "Olumsuz"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "poslati|pos": {
+        "sr": "Poslaću ti poruku.",
+        "cins": "disil",
+        "vurgu": "Poslaću",
+        "tr": "Sana mesaj göndereceğim.",
+        "kural": "-ti düşer, bitişik."
+      },
+      "poslati|neg": {
+        "sr": "Neću ti poslati poruku.",
+        "cins": "disil",
+        "vurgu": "Neću",
+        "tr": "Sana mesaj göndermeyeceğim.",
+        "kural": "neću + ti + mastar."
+      },
+      "doci|pos": {
+        "sr": "Doći ću u pet sati.",
+        "cins": "eril",
+        "vurgu": "Doći ću",
+        "tr": "Saat beşte geleceğim.",
+        "kural": "-ći ayrı yazılır."
+      },
+      "doci|neg": {
+        "sr": "Neću doći u pet sati.",
+        "cins": "eril",
+        "vurgu": "Neću doći",
+        "tr": "Saat beşte gelmeyeceğim.",
+        "kural": "neću başta + mastar."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sana akşam e-posta göndereceğim.",
+        "kelimeler": [
+          "Poslaću",
+          "ti",
+          "imejl",
+          "uveče."
+        ],
+        "kural": "poslati → poslaću + Dativ ti."
+      },
+      {
+        "tr": "Yarın ofise gitmeyeceğim.",
+        "kelimeler": [
+          "Sutra",
+          "neću",
+          "ići",
+          "u",
+          "kancelariju."
+        ],
+        "kural": "neću + ići + Akuzativ."
+      }
+    ]
+  }
+}

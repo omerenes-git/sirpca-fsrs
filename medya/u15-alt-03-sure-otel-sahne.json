@@ -1,0 +1,345 @@
+{
+  "surum": 3,
+  "id": "u15-alt-03-sure-otel",
+  "unite": "unite-15",
+  "sahneler": [
+    {
+      "id": "u15a3_kopru",
+      "baslik": "1. Gün & Gece Uyumu",
+      "altyaziBaslik": "jednu noć · dve noći · pet dana · na + süre",
+      "ornekSr": "Imam rezervaciju na dve noći za jednu osobu.",
+      "startMs": 220,
+      "endMs": 15013,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Süre İfadeleri & Otel Kalıpları",
+        "etiket": "noć (dişil!) · na + Akuzativ süre",
+        "trParca": "İki gecelik →",
+        "trFiil": "na dve noći",
+        "slotlar": [
+          {
+            "metin": "jednu noć",
+            "alt": "1 (dişil Akz)",
+            "rol": "acc",
+            "gosterMs": 452
+          },
+          {
+            "metin": "dve noći",
+            "alt": "2–4 (dve!)",
+            "rol": "warn",
+            "gosterMs": 4150
+          },
+          {
+            "metin": "pet dana",
+            "alt": "5+ Genitiv ç.",
+            "rol": "ok",
+            "gosterMs": 7848
+          }
+        ],
+        "parantezBaslik": "Otelde: Imam rezervaciju na dve noći.",
+        "parantezBasMs": 10870,
+        "parantezBitMs": 12794
+      }
+    },
+    {
+      "id": "u15a3_tahmin",
+      "baslik": "2. dva / dve noći Tuzağı",
+      "altyaziBaslik": "dve noći (dva noći değil) · Aktif Tahmin",
+      "ornekSr": "Ostajemo dve noći.",
+      "startMs": 15013,
+      "endMs": 40281,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ noć Eril Değil",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ostajemo ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dva noći",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15301
+          },
+          {
+            "baslik": "✓ noć Dişil → dve",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ostajemo ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dve noći",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 20355
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İki gece kalıyoruz'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ostajemo dva noći."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ostajemo dve noći."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! noć dişil olduğu için dve noći denir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! dva noći yanlıştır → dve noći.",
+          "kilitDurum": "Cevap: Ostajemo dve noći.",
+          "kilitMesaj": "Cevap: Ostajemo dve noći.",
+          "soruBasMs": 20679,
+          "geriSayimBasMs": 32365,
+          "geriSayimBitMs": 33915,
+          "cevapBasMs": 33915
+        }
+      }
+    },
+    {
+      "id": "u15a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "na dve noći · na recepciji · pasoš",
+      "ornekSr": "Evo pasoša, mogu li da se prijavim?",
+      "startMs": 40281,
+      "endMs": 52920,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "noć / dan / nedelja",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "dve noći · tri dana · pet nedelja",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 40517
+          },
+          {
+            "baslik": "Otel Kelimeleri",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "rezervacija · prijava · odjava · ključ",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 43677
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 49381,
+        "ozetParcalar": [
+          {
+            "metin": "noć = dişil",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "na + süre",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "5+ dana",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15a3_kopru",
+      "lang": "tr",
+      "text": "Sırpçada gece sözcüğü dişil ve ünsüzle biter: bir gece jednu noć, iki gece dve noći, beş gece pet noći.",
+      "startMs": 220,
+      "endMs": 7923
+    },
+    {
+      "index": 2,
+      "sahneId": "u15a3_kopru",
+      "lang": "tr",
+      "text": "Rezervasyon süresi na edatıyla söylenir: soba na tri dana ve rezervacija na dve noći.",
+      "startMs": 8163,
+      "endMs": 14693
+    },
+    {
+      "index": 3,
+      "sahneId": "u15a3_tahmin",
+      "lang": "tr",
+      "text": "Noć ünsüzle bittiği için öğrenciler onu eril sanıp dva der ama aslında dişildir.",
+      "startMs": 15013,
+      "endMs": 20459
+    },
+    {
+      "index": 4,
+      "sahneId": "u15a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İki gece kalıyoruz cümlesi hangisidir? Birinci seçenek: Ostajemo dva noći. İkinci seçenek: Ostajemo dve noći. Hangisi doğru, düşün!",
+      "startMs": 20679,
+      "endMs": 32365
+    },
+    {
+      "index": 5,
+      "sahneId": "u15a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ostajemo dve noći. Dişil iki sayısı her zaman dve olur.",
+      "startMs": 33915,
+      "endMs": 39961
+    },
+    {
+      "index": 6,
+      "sahneId": "u15a3_ozet",
+      "lang": "tr",
+      "text": "Resepsiyonda prijava giriş, odjava çıkış ve doručak uključen kahvaltı dâhil demektir.",
+      "startMs": 40281,
+      "endMs": 47024
+    },
+    {
+      "index": 7,
+      "sahneId": "u15a3_ozet",
+      "lang": "tr",
+      "text": "Özetle na dve noći, na pet dana ve dve nedelje uyumuna dikkat ediyoruz.",
+      "startMs": 47264,
+      "endMs": 52600
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Süre & Rezervasyon Seçici",
+    "aciklama": "Sayıyı ve birimi seç.",
+    "gruplar": [
+      {
+        "etiket": "Sayı",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "1"
+          },
+          {
+            "id": "2",
+            "etiket": "2"
+          },
+          {
+            "id": "5",
+            "etiket": "5"
+          }
+        ]
+      },
+      {
+        "etiket": "Birim",
+        "secenekler": [
+          {
+            "id": "dan",
+            "etiket": "gün (eril)"
+          },
+          {
+            "id": "noc",
+            "etiket": "gece (dişil)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "1|dan": {
+        "sr": "Ostajem jedan dan.",
+        "cins": "eril",
+        "vurgu": "jedan dan",
+        "tr": "Bir gün kalıyorum.",
+        "kural": "Eril 1 = jedan."
+      },
+      "1|noc": {
+        "sr": "Ostajem jednu noć.",
+        "cins": "disil",
+        "vurgu": "jednu noć",
+        "tr": "Bir gece kalıyorum.",
+        "kural": "Dişil Akuzativ = jednu."
+      },
+      "2|dan": {
+        "sr": "Ostajem dva dana.",
+        "cins": "eril",
+        "vurgu": "dva dana",
+        "tr": "İki gün kalıyorum.",
+        "kural": "2 eril = dva + -a."
+      },
+      "2|noc": {
+        "sr": "Ostajem dve noći.",
+        "cins": "disil",
+        "vurgu": "dve noći",
+        "tr": "İki gece kalıyorum.",
+        "kural": "2 dişil = dve noći."
+      },
+      "5|dan": {
+        "sr": "Ostajem pet dana.",
+        "cins": "eril",
+        "vurgu": "pet dana",
+        "tr": "Beş gün kalıyorum.",
+        "kural": "5+ Genitiv çoğul dana."
+      },
+      "5|noc": {
+        "sr": "Ostajem pet noći.",
+        "cins": "disil",
+        "vurgu": "pet noći",
+        "tr": "Beş gece kalıyorum.",
+        "kural": "5+ Genitiv çoğul noći."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İki gecelik bir oda istiyorum.",
+        "kelimeler": [
+          "Želim",
+          "sobu",
+          "na",
+          "dve",
+          "noći."
+        ],
+        "kural": "dişil sobu; na dve noći."
+      },
+      {
+        "tr": "Beş gün Belgrad'da kalıyoruz.",
+        "kelimeler": [
+          "Ostajemo",
+          "pet",
+          "dana",
+          "u",
+          "Beogradu."
+        ],
+        "kural": "5+ dana; Lokativ u Beogradu."
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "id": "u16-restoran-siparis-odeme",
+  "unite": "unite-16",
+  "baslik": "Restoranda Sipariş, İstek ve Ödeme: Futur I, sa/bez, Sayılar ve Şikâyet",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 93000,
+  "durationInFrames": 2790,
+  "sahneler": [
+    {
+      "id": "u16_futur_kopru",
+      "baslik": "1. Siparişte Futur I",
+      "altyaziBaslik": "Uzeću kafu. · Piću čaj. · Ja ću uzeti supu.",
+      "ornekSr": "Uzeću teleću čorbu i piću mineralnu vodu.",
+      "startMs": 220,
+      "endMs": 17664,
+      "startFrame": 7,
+      "endFrame": 530,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u16_futur_kopru",
+          "lang": "tr",
+          "text": "Sırpçada restoranda sipariş verirken doğrudan gelecek zaman yani Futur I kullanılır: alacağım Uzeću, içeceğim Piću ve yiyeceğim Ješću.",
+          "startMs": 220,
+          "endMs": 9156,
+          "startFrame": 7,
+          "endFrame": 275
+        },
+        {
+          "index": 2,
+          "sahneId": "u16_futur_kopru",
+          "lang": "tr",
+          "text": "Özne eklersen yardımcı fiil ću ikinci sıraya kayar: Ja ću uzeti salatu. Kısa ću asla cümle başına gelmez.",
+          "startMs": 9396,
+          "endMs": 17344,
+          "startFrame": 282,
+          "endFrame": 520
+        }
+      ]
+    },
+    {
+      "id": "u16_sa_bez_donusum",
+      "baslik": "2. sa (Inst) vs bez (Gen)",
+      "altyaziBaslik": "sa mlekom / sa pirinčem · bez šećera / bez luka",
+      "ornekSr": "Želim kafu sa mlekom, ali bez šećera.",
+      "startMs": 17664,
+      "endMs": 34538,
+      "startFrame": 530,
+      "endFrame": 1036,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u16_sa_bez_donusum",
+          "lang": "tr",
+          "text": "İçecek veya yemek içeriğinde iki edat altın değerindedir: ile anlamındaki sa her zaman Instrumental ister: kafa sa mlekom ve riba sa pirinčem.",
+          "startMs": 17664,
+          "endMs": 27364,
+          "startFrame": 530,
+          "endFrame": 821
+        },
+        {
+          "index": 4,
+          "sahneId": "u16_sa_bez_donusum",
+          "lang": "tr",
+          "text": "Olmadan anlamındaki bez ise her zaman Genitiv alır: kafa bez šećera ve salata bez luka.",
+          "startMs": 27604,
+          "endMs": 34218,
+          "startFrame": 828,
+          "endFrame": 1027
+        }
+      ]
+    },
+    {
+      "id": "u16_bez_tahmin",
+      "baslik": "3. bez + Genitiv & Smo Tuzağı",
+      "altyaziBaslik": "bez šećera (bez šećer değil) · Ima nas troje (Aktif Tahmin)",
+      "ornekSr": "Želim kafu bez šećera.",
+      "startMs": 34538,
+      "endMs": 61787,
+      "startFrame": 1036,
+      "endFrame": 1854,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u16_bez_tahmin",
+          "lang": "tr",
+          "text": "Siparişte en sık yapılan iki hata bez sonrası yalın isim bırakmak ve Smo troje demektir.",
+          "startMs": 34538,
+          "endMs": 40868,
+          "startFrame": 1036,
+          "endFrame": 1226
+        },
+        {
+          "index": 6,
+          "sahneId": "u16_bez_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Şekersiz kahve istiyorum cümlesi hangisidir? Birinci seçenek: Želim kafu bez šećer. İkinci seçenek: Želim kafu bez šećera. Hangisi doğru, düşün!",
+          "startMs": 41088,
+          "endMs": 53749,
+          "startFrame": 1233,
+          "endFrame": 1612
+        },
+        {
+          "index": 7,
+          "sahneId": "u16_bez_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Želim kafu bez šećera. Edat bez her zaman Genitiv ister.",
+          "startMs": 55299,
+          "endMs": 61467,
+          "startFrame": 1659,
+          "endFrame": 1844
+        }
+      ]
+    },
+    {
+      "id": "u16_sayilar_zaman",
+      "baslik": "4. Sayılar & Akuzativ",
+      "altyaziBaslik": "jednu kafu · dve kafe · pet ćevapa · svežu ribu",
+      "ornekSr": "Donesite nam dve kafe i pet ćevapa.",
+      "startMs": 61787,
+      "endMs": 78656,
+      "startFrame": 1854,
+      "endFrame": 2360,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u16_sayilar_zaman",
+          "lang": "tr",
+          "text": "Yiyecek sayarken cinsiyet ve sayı grubuna bak: jedan sok, jednu kafu, dva piva, dve kafe ve beşten sonra pet ćevapa.",
+          "startMs": 61787,
+          "endMs": 70560,
+          "startFrame": 1854,
+          "endFrame": 2117
+        },
+        {
+          "index": 9,
+          "sahneId": "u16_sayilar_zaman",
+          "lang": "tr",
+          "text": "Sipariş fiillerinden sonra dişil sıfat ve isim ikisi de u alır: svežu morsku ribu ve jednu slatku baklavu.",
+          "startMs": 70800,
+          "endMs": 78336,
+          "startFrame": 2124,
+          "endFrame": 2350
+        }
+      ]
+    },
+    {
+      "id": "u16_ozet",
+      "baslik": "5. Ünite 16 Özeti",
+      "altyaziBaslik": "čorba je hladna · meso je slano · Ima nas troje",
+      "ornekSr": "Izvinite, čorba je hladna. · Ima nas troje.",
+      "startMs": 78656,
+      "endMs": 93000,
+      "startFrame": 2360,
+      "endFrame": 2790,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u16_ozet",
+          "lang": "tr",
+          "text": "Yemek yorumlarken sıfat yemeğe uyar: čorba je hladna, meso je slano, čaj je odličan.",
+          "startMs": 78656,
+          "endMs": 84097,
+          "startFrame": 2360,
+          "endFrame": 2523
+        },
+        {
+          "index": 11,
+          "sahneId": "u16_ozet",
+          "lang": "tr",
+          "text": "Hesap isterken üç kişiyiz demek için asla Smo troje deme; doğrusu Ima nas troje. veya Nas troje plaćamo odvojeno.",
+          "startMs": 84337,
+          "endMs": 92640,
+          "startFrame": 2530,
+          "endFrame": 2779
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16_futur_kopru",
+      "lang": "tr",
+      "text": "Sırpçada restoranda sipariş verirken doğrudan gelecek zaman yani Futur I kullanılır: alacağım Uzeću, içeceğim Piću ve yiyeceğim Ješću.",
+      "startMs": 220,
+      "endMs": 9156,
+      "startFrame": 7,
+      "endFrame": 275
+    },
+    {
+      "index": 2,
+      "sahneId": "u16_futur_kopru",
+      "lang": "tr",
+      "text": "Özne eklersen yardımcı fiil ću ikinci sıraya kayar: Ja ću uzeti salatu. Kısa ću asla cümle başına gelmez.",
+      "startMs": 9396,
+      "endMs": 17344,
+      "startFrame": 282,
+      "endFrame": 520
+    },
+    {
+      "index": 3,
+      "sahneId": "u16_sa_bez_donusum",
+      "lang": "tr",
+      "text": "İçecek veya yemek içeriğinde iki edat altın değerindedir: ile anlamındaki sa her zaman Instrumental ister: kafa sa mlekom ve riba sa pirinčem.",
+      "startMs": 17664,
+      "endMs": 27364,
+      "startFrame": 530,
+      "endFrame": 821
+    },
+    {
+      "index": 4,
+      "sahneId": "u16_sa_bez_donusum",
+      "lang": "tr",
+      "text": "Olmadan anlamındaki bez ise her zaman Genitiv alır: kafa bez šećera ve salata bez luka.",
+      "startMs": 27604,
+      "endMs": 34218,
+      "startFrame": 828,
+      "endFrame": 1027
+    },
+    {
+      "index": 5,
+      "sahneId": "u16_bez_tahmin",
+      "lang": "tr",
+      "text": "Siparişte en sık yapılan iki hata bez sonrası yalın isim bırakmak ve Smo troje demektir.",
+      "startMs": 34538,
+      "endMs": 40868,
+      "startFrame": 1036,
+      "endFrame": 1226
+    },
+    {
+      "index": 6,
+      "sahneId": "u16_bez_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Şekersiz kahve istiyorum cümlesi hangisidir? Birinci seçenek: Želim kafu bez šećer. İkinci seçenek: Želim kafu bez šećera. Hangisi doğru, düşün!",
+      "startMs": 41088,
+      "endMs": 53749,
+      "startFrame": 1233,
+      "endFrame": 1612
+    },
+    {
+      "index": 7,
+      "sahneId": "u16_bez_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Želim kafu bez šećera. Edat bez her zaman Genitiv ister.",
+      "startMs": 55299,
+      "endMs": 61467,
+      "startFrame": 1659,
+      "endFrame": 1844
+    },
+    {
+      "index": 8,
+      "sahneId": "u16_sayilar_zaman",
+      "lang": "tr",
+      "text": "Yiyecek sayarken cinsiyet ve sayı grubuna bak: jedan sok, jednu kafu, dva piva, dve kafe ve beşten sonra pet ćevapa.",
+      "startMs": 61787,
+      "endMs": 70560,
+      "startFrame": 1854,
+      "endFrame": 2117
+    },
+    {
+      "index": 9,
+      "sahneId": "u16_sayilar_zaman",
+      "lang": "tr",
+      "text": "Sipariş fiillerinden sonra dişil sıfat ve isim ikisi de u alır: svežu morsku ribu ve jednu slatku baklavu.",
+      "startMs": 70800,
+      "endMs": 78336,
+      "startFrame": 2124,
+      "endFrame": 2350
+    },
+    {
+      "index": 10,
+      "sahneId": "u16_ozet",
+      "lang": "tr",
+      "text": "Yemek yorumlarken sıfat yemeğe uyar: čorba je hladna, meso je slano, čaj je odličan.",
+      "startMs": 78656,
+      "endMs": 84097,
+      "startFrame": 2360,
+      "endFrame": 2523
+    },
+    {
+      "index": 11,
+      "sahneId": "u16_ozet",
+      "lang": "tr",
+      "text": "Hesap isterken üç kişiyiz demek için asla Smo troje deme; doğrusu Ima nas troje. veya Nas troje plaćamo odvojeno.",
+      "startMs": 84337,
+      "endMs": 92640,
+      "startFrame": 2530,
+      "endFrame": 2779
+    }
+  ]
+}

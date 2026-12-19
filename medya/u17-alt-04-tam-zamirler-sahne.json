@@ -1,0 +1,369 @@
+{
+  "surum": 3,
+  "id": "u17-alt-04-tam-zamirler",
+  "unite": "unite-17",
+  "sahneler": [
+    {
+      "id": "u17a4_donusum",
+      "baslik": "1. Kısa ↔ Tam Biçim",
+      "altyaziBaslik": "me → mene · ti → tebi · mu → njemu (edat & vurgu)",
+      "ornekSr": "Meni se ovo sviđa, a njemu ne.",
+      "startMs": 220,
+      "endMs": 15807,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Kısa Klitik ↔ Tam (Vurgulu) Zamir",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Normal Cümle (2. konum klitik)",
+            "aciklama": "me, te, ga, je, mi, ti, mu, joj.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Vidim ga. / Sviđa mi se.",
+                "alt": "kısa",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Dajem mu poruku.",
+                "alt": "Dativ kısa",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 8013,
+            "etiket": "Edat Sonrası & Cümle Başı Vurgu",
+            "aciklama": "mene, tebe, njega, nje, meni, tebi, njemu.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "za mene / kod nje / od njega",
+                "alt": "edat + tam",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Meni se sviđa, a njemu ne.",
+                "alt": "karşıtlık",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u17a4_tahmin",
+      "baslik": "2. Cümle Başı Vurgu Tuzağı",
+      "altyaziBaslik": "Meni se sviđa (Mi se sviđa değil) · Aktif Tahmin",
+      "ornekSr": "Meni se ovo sviđa.",
+      "startMs": 15807,
+      "endMs": 43940,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Kısa Zamir Başta Olamaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Mi",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " se sviđa, a ",
+                "rol": "notr"
+              },
+              {
+                "metin": "mu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ne.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16089
+          },
+          {
+            "baslik": "✓ Vurgu: Meni / Njemu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Meni",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " se sviđa, a ",
+                "rol": "notr"
+              },
+              {
+                "metin": "njemu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ne.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 21716
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Benim hoşuma gidiyor, onun değil'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Mi se ovo sviđa, a mu ne."
+            },
+            {
+              "id": "dogru",
+              "metin": "Meni se ovo sviđa, a njemu ne."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Karşıtlık ve vurguda tam biçim: Meni ... a njemu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! mi/mu kısa klitiktir → Meni ... a njemu.",
+          "kilitDurum": "Cevap: Meni se ovo sviđa, a njemu ne.",
+          "kilitMesaj": "Cevap: Meni se ovo sviđa, a njemu ne.",
+          "soruBasMs": 20518,
+          "geriSayimBasMs": 35074,
+          "geriSayimBitMs": 36624,
+          "cevapBasMs": 36624
+        }
+      }
+    },
+    {
+      "id": "u17a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "za mene · kod njega · prema tebi",
+      "ornekSr": "Idem kod nje posle posla.",
+      "startMs": 43940,
+      "endMs": 51797,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Gen/Akz Tam",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "za mene · bez tebe · od njega · kod nje",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 44141
+          },
+          {
+            "baslik": "Dativ Tam",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "meni · tebi · njemu · njoj",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 46104
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 49596,
+        "ozetParcalar": [
+          {
+            "metin": "2. konum = kısa",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "edat/vurgu = tam",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17a4_donusum",
+      "lang": "tr",
+      "text": "Normal cümle içinde kısa zamirler ikinci sırada yaşar: Vidim ga. ve Dajem mu knjigu.",
+      "startMs": 220,
+      "endMs": 5843
+    },
+    {
+      "index": 2,
+      "sahneId": "u17a4_donusum",
+      "lang": "tr",
+      "text": "Ama za, kod, bez, od, o, prema edatlarından sonra ya da vurgu için cümle başında mutlaka tam biçim gelir: za mene, kod tebe, Meni se sviđa.",
+      "startMs": 6083,
+      "endMs": 15487
+    },
+    {
+      "index": 3,
+      "sahneId": "u17a4_tahmin",
+      "lang": "tr",
+      "text": "Kısa zamir asla cümle başına gelmez; karşıtlık yaparken tam biçime geçilir.",
+      "startMs": 15807,
+      "endMs": 20298
+    },
+    {
+      "index": 4,
+      "sahneId": "u17a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu benim hoşuma gidiyor ama onun gitmiyor cümlesi hangisidir? Birinci seçenek: Mi se ovo sviđa, a mu ne. İkinci seçenek: Meni se ovo sviđa, a njemu ne. Hangisi doğru, düşün!",
+      "startMs": 20518,
+      "endMs": 35074
+    },
+    {
+      "index": 5,
+      "sahneId": "u17a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Meni se ovo sviđa, a njemu ne. Vurgulu Dativ meni ve njemu olur.",
+      "startMs": 36624,
+      "endMs": 43620
+    },
+    {
+      "index": 6,
+      "sahneId": "u17a4_ozet",
+      "lang": "tr",
+      "text": "Tek bir kural hatırla: edat gördüğün anda uzun zamire geç.",
+      "startMs": 43940,
+      "endMs": 47504
+    },
+    {
+      "index": 7,
+      "sahneId": "u17a4_ozet",
+      "lang": "tr",
+      "text": "Özetle za mene, bez tebe, kod njega, prema njoj.",
+      "startMs": 47744,
+      "endMs": 51477
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Tam ↔ Kısa Zamir Dönüştürücü",
+    "aciklama": "Kişiyi ve konumu seç.",
+    "gruplar": [
+      {
+        "etiket": "Kişi",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "ja"
+          },
+          {
+            "id": "on",
+            "etiket": "on"
+          },
+          {
+            "id": "ona",
+            "etiket": "ona"
+          }
+        ]
+      },
+      {
+        "etiket": "Konum",
+        "secenekler": [
+          {
+            "id": "klitik",
+            "etiket": "Normal (kısa)"
+          },
+          {
+            "id": "edat",
+            "etiket": "kod + tam (Gen)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|klitik": {
+        "sr": "Sviđa mi se.",
+        "cins": "eril",
+        "vurgu": "mi",
+        "tr": "Hoşuma gidiyor.",
+        "kural": "Dativ kısa mi."
+      },
+      "ja|edat": {
+        "sr": "Ključ je kod mene.",
+        "cins": "eril",
+        "vurgu": "kod mene",
+        "tr": "Anahtar bende.",
+        "kural": "kod + Genitiv tam mene."
+      },
+      "on|klitik": {
+        "sr": "Sviđa mu se.",
+        "cins": "eril",
+        "vurgu": "mu",
+        "tr": "Onun (erkek) hoşuna gidiyor.",
+        "kural": "Dativ kısa mu."
+      },
+      "on|edat": {
+        "sr": "Ključ je kod njega.",
+        "cins": "eril",
+        "vurgu": "kod njega",
+        "tr": "Anahtar onda (erkek).",
+        "kural": "kod + Genitiv tam njega."
+      },
+      "ona|klitik": {
+        "sr": "Sviđa joj se.",
+        "cins": "disil",
+        "vurgu": "joj",
+        "tr": "Onun (kadın) hoşuna gidiyor.",
+        "kural": "Dativ kısa joj."
+      },
+      "ona|edat": {
+        "sr": "Ključ je kod nje.",
+        "cins": "disil",
+        "vurgu": "kod nje",
+        "tr": "Anahtar onda (kadın).",
+        "kural": "kod + Genitiv tam nje."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Benim hoşuma gidiyor ama onun (erkek) değil.",
+        "kelimeler": [
+          "Meni",
+          "se",
+          "sviđa,",
+          "a",
+          "njemu",
+          "ne."
+        ],
+        "kural": "Karşıtlıkta tam biçim: meni / njemu."
+      },
+      {
+        "tr": "Bugün onlarda (kadında) kalıyorum.",
+        "kelimeler": [
+          "Ostajem",
+          "kod",
+          "nje",
+          "danas."
+        ],
+        "kural": "kod sonrası tam Genitiv nje."
+      }
+    ]
+  }
+}

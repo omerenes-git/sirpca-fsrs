@@ -1,0 +1,293 @@
+{
+  "id": "u18-a2-ara-tekrar",
+  "unite": "unite-18",
+  "baslik": "A2 Ara Tekrar (13–17): Perfekat, Futur I, Hâller ve 7 Kritik Hata",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 93797,
+  "durationInFrames": 2814,
+  "sahneler": [
+    {
+      "id": "u18_harita_kopru",
+      "baslik": "1. 5 Ünite Köprüsü",
+      "altyaziBaslik": "İş (Ü13) · Hobi (Ü14) · Seyahat (Ü15) · Restoran (Ü16) · Telefon (Ü17)",
+      "ornekSr": "Juče sam radio, a sutra ću putovati u Niš i javiću ti se.",
+      "startMs": 220,
+      "endMs": 17285,
+      "startFrame": 7,
+      "endFrame": 519,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u18_harita_kopru",
+          "lang": "tr",
+          "text": "Bu ünite on üçten on yediye kadar öğrendiğimiz tüm yapıları tek cümlede birleştirir: geçmişte Juče sam radio, gelecekte Sutra ću putovati u Niš.",
+          "startMs": 220,
+          "endMs": 9497,
+          "startFrame": 7,
+          "endFrame": 285
+        },
+        {
+          "index": 2,
+          "sahneId": "u18_harita_kopru",
+          "lang": "tr",
+          "text": "Aynı akışta telefon sözünü ekleriz: i javiću ti se. Burada ću, ti ve se sırası hiç bozulmaz.",
+          "startMs": 9737,
+          "endMs": 16965,
+          "startFrame": 292,
+          "endFrame": 509
+        }
+      ]
+    },
+    {
+      "id": "u18_zaman_donusum",
+      "baslik": "2. Perfekat ↔ Futur I",
+      "altyaziBaslik": "-ti bitişik (uzeću, poslaću) · -ći ayrı (doći ću, ići ću)",
+      "ornekSr": "Juče sam uzeo kafu, sutra ću doći u pet.",
+      "startMs": 17285,
+      "endMs": 34212,
+      "startFrame": 519,
+      "endFrame": 1026,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u18_zaman_donusum",
+          "lang": "tr",
+          "text": "Dünü anlatırken yardımcı fiil sam ile ortaç kurarız: Radio sam., dönüşlü üçüncü tekilde Prijavila se.",
+          "startMs": 17285,
+          "endMs": 24398,
+          "startFrame": 519,
+          "endFrame": 732
+        },
+        {
+          "index": 4,
+          "sahneId": "u18_zaman_donusum",
+          "lang": "tr",
+          "text": "Yarını anlatırken -ti bitişik (Uzeću, Poslaću), -ći ayrı yazılır (Doći ću, Ići ću), olumsuzda ise neću başa gelebilir.",
+          "startMs": 24638,
+          "endMs": 33892,
+          "startFrame": 739,
+          "endFrame": 1017
+        }
+      ]
+    },
+    {
+      "id": "u18_hata_tahmin",
+      "baslik": "3. 7 Kritik Hata Tuzağı",
+      "altyaziBaslik": "Volim da čitam · Pozvaću te · bez šećera (Aktif Tahmin)",
+      "ornekSr": "Volim da čitam i pozvaću te.",
+      "startMs": 34212,
+      "endMs": 65220,
+      "startFrame": 1026,
+      "endFrame": 1957,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u18_hata_tahmin",
+          "lang": "tr",
+          "text": "İlk beş A2 ünitesindeki en sık yapılan hata hâl ve da bağlacını karıştırmaktır.",
+          "startMs": 34212,
+          "endMs": 39737,
+          "startFrame": 1026,
+          "endFrame": 1192
+        },
+        {
+          "index": 6,
+          "sahneId": "u18_hata_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yarın seni arayacağım ve kahveyi şekersiz içeceğim cümlesi hangisidir? Birinci seçenek: Pozvaću ti sutra i piću kafu bez šećer. İkinci seçenek: Pozvaću te sutra i piću kafu bez šećera. Hangisi doğru, düşün!",
+          "startMs": 39957,
+          "endMs": 55858,
+          "startFrame": 1199,
+          "endFrame": 1676
+        },
+        {
+          "index": 7,
+          "sahneId": "u18_hata_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Pozvaću te sutra i piću kafu bez šećera. pozvati Akuzativ, bez Genitiv ister.",
+          "startMs": 57408,
+          "endMs": 64900,
+          "startFrame": 1722,
+          "endFrame": 1947
+        }
+      ]
+    },
+    {
+      "id": "u18_hal_zaman",
+      "baslik": "4. Dört Hâl Çizgisi",
+      "altyaziBaslik": "bavim se (Inst) · bez (Gen) · u Beograd (Akz) · u Beogradu (Lok)",
+      "ornekSr": "Bavim se sportom u Beogradu i putujem u Novi Sad.",
+      "startMs": 65220,
+      "endMs": 81484,
+      "startFrame": 1957,
+      "endFrame": 2445,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u18_hal_zaman",
+          "lang": "tr",
+          "text": "A2 ara tekrarında dört hâli yan yana sabitle: uğraşı ve sa Instrumental (sportom, mlekom), bez ve beş üstü sayılar Genitiv (šećera, dana.)",
+          "startMs": 65220,
+          "endMs": 75721,
+          "startFrame": 1957,
+          "endFrame": 2272
+        },
+        {
+          "index": 9,
+          "sahneId": "u18_hal_zaman",
+          "lang": "tr",
+          "text": "Hareket yönü Akuzativ (u Beograd), bulunulan yer ise Lokativ (u Beogradu) alır.",
+          "startMs": 75961,
+          "endMs": 81164,
+          "startFrame": 2279,
+          "endFrame": 2435
+        }
+      ]
+    },
+    {
+      "id": "u18_ozet",
+      "baslik": "5. Ünite 18 Özeti",
+      "altyaziBaslik": "Ovde Marko · Odmaraj se! · šezdeset četiri",
+      "ornekSr": "Ovde Marko. Neću da kasnim, doći ću u pet.",
+      "startMs": 81484,
+      "endMs": 93797,
+      "startFrame": 2445,
+      "endFrame": 2814,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u18_ozet",
+          "lang": "tr",
+          "text": "Son üç altın kontrol: da sonrası çekimli fiil, telefonda Ovde... ve dönüşlü emirde Odmaraj se!",
+          "startMs": 81484,
+          "endMs": 88537,
+          "startFrame": 2445,
+          "endFrame": 2656
+        },
+        {
+          "index": 11,
+          "sahneId": "u18_ozet",
+          "lang": "tr",
+          "text": "Özetle bu yedi hatayı temizlediysen A2'nin ikinci yarısına tamamen hazırsın.",
+          "startMs": 88777,
+          "endMs": 93437,
+          "startFrame": 2663,
+          "endFrame": 2803
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18_harita_kopru",
+      "lang": "tr",
+      "text": "Bu ünite on üçten on yediye kadar öğrendiğimiz tüm yapıları tek cümlede birleştirir: geçmişte Juče sam radio, gelecekte Sutra ću putovati u Niš.",
+      "startMs": 220,
+      "endMs": 9497,
+      "startFrame": 7,
+      "endFrame": 285
+    },
+    {
+      "index": 2,
+      "sahneId": "u18_harita_kopru",
+      "lang": "tr",
+      "text": "Aynı akışta telefon sözünü ekleriz: i javiću ti se. Burada ću, ti ve se sırası hiç bozulmaz.",
+      "startMs": 9737,
+      "endMs": 16965,
+      "startFrame": 292,
+      "endFrame": 509
+    },
+    {
+      "index": 3,
+      "sahneId": "u18_zaman_donusum",
+      "lang": "tr",
+      "text": "Dünü anlatırken yardımcı fiil sam ile ortaç kurarız: Radio sam., dönüşlü üçüncü tekilde Prijavila se.",
+      "startMs": 17285,
+      "endMs": 24398,
+      "startFrame": 519,
+      "endFrame": 732
+    },
+    {
+      "index": 4,
+      "sahneId": "u18_zaman_donusum",
+      "lang": "tr",
+      "text": "Yarını anlatırken -ti bitişik (Uzeću, Poslaću), -ći ayrı yazılır (Doći ću, Ići ću), olumsuzda ise neću başa gelebilir.",
+      "startMs": 24638,
+      "endMs": 33892,
+      "startFrame": 739,
+      "endFrame": 1017
+    },
+    {
+      "index": 5,
+      "sahneId": "u18_hata_tahmin",
+      "lang": "tr",
+      "text": "İlk beş A2 ünitesindeki en sık yapılan hata hâl ve da bağlacını karıştırmaktır.",
+      "startMs": 34212,
+      "endMs": 39737,
+      "startFrame": 1026,
+      "endFrame": 1192
+    },
+    {
+      "index": 6,
+      "sahneId": "u18_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın seni arayacağım ve kahveyi şekersiz içeceğim cümlesi hangisidir? Birinci seçenek: Pozvaću ti sutra i piću kafu bez šećer. İkinci seçenek: Pozvaću te sutra i piću kafu bez šećera. Hangisi doğru, düşün!",
+      "startMs": 39957,
+      "endMs": 55858,
+      "startFrame": 1199,
+      "endFrame": 1676
+    },
+    {
+      "index": 7,
+      "sahneId": "u18_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Pozvaću te sutra i piću kafu bez šećera. pozvati Akuzativ, bez Genitiv ister.",
+      "startMs": 57408,
+      "endMs": 64900,
+      "startFrame": 1722,
+      "endFrame": 1947
+    },
+    {
+      "index": 8,
+      "sahneId": "u18_hal_zaman",
+      "lang": "tr",
+      "text": "A2 ara tekrarında dört hâli yan yana sabitle: uğraşı ve sa Instrumental (sportom, mlekom), bez ve beş üstü sayılar Genitiv (šećera, dana.)",
+      "startMs": 65220,
+      "endMs": 75721,
+      "startFrame": 1957,
+      "endFrame": 2272
+    },
+    {
+      "index": 9,
+      "sahneId": "u18_hal_zaman",
+      "lang": "tr",
+      "text": "Hareket yönü Akuzativ (u Beograd), bulunulan yer ise Lokativ (u Beogradu) alır.",
+      "startMs": 75961,
+      "endMs": 81164,
+      "startFrame": 2279,
+      "endFrame": 2435
+    },
+    {
+      "index": 10,
+      "sahneId": "u18_ozet",
+      "lang": "tr",
+      "text": "Son üç altın kontrol: da sonrası çekimli fiil, telefonda Ovde... ve dönüşlü emirde Odmaraj se!",
+      "startMs": 81484,
+      "endMs": 88537,
+      "startFrame": 2445,
+      "endFrame": 2656
+    },
+    {
+      "index": 11,
+      "sahneId": "u18_ozet",
+      "lang": "tr",
+      "text": "Özetle bu yedi hatayı temizlediysen A2'nin ikinci yarısına tamamen hazırsın.",
+      "startMs": 88777,
+      "endMs": 93437,
+      "startFrame": 2663,
+      "endFrame": 2803
+    }
+  ]
+}

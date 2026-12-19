@@ -1,0 +1,189 @@
+{
+  "id": "u15-alt-01-seyahat-perfekat",
+  "unite": "unite-15",
+  "baslik": "Seyahat Geçmişi — Perfekat ve Dönüşlü Fiiller",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 53232,
+  "durationInFrames": 1597,
+  "sahneler": [
+    {
+      "id": "u15a1_kopru",
+      "baslik": "1. Cinsiyet & je Düşüşü",
+      "altyaziBaslik": "Putovao sam · Putovala sam · Vratio se (je Yok)",
+      "ornekSr": "Vratio sam se juče, a Marko se vratio danas.",
+      "startMs": 220,
+      "endMs": 17644,
+      "startFrame": 7,
+      "endFrame": 529,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u15a1_kopru",
+          "lang": "tr",
+          "text": "Seyahat fiillerini geçmişte kurarken konuşanın cinsiyeti ortaca yansır: erkek putovao sam ve otišao sam, kadın putovala sam ve otišla sam.",
+          "startMs": 220,
+          "endMs": 9845,
+          "startFrame": 7,
+          "endFrame": 295
+        },
+        {
+          "index": 2,
+          "sahneId": "u15a1_kopru",
+          "lang": "tr",
+          "text": "Üçüncü tekil dönüşlüde je yardımcı fiili yazılmaz: Marko se vratio, asla Marko se je vratio değil.",
+          "startMs": 10085,
+          "endMs": 17324,
+          "startFrame": 303,
+          "endFrame": 520
+        }
+      ]
+    },
+    {
+      "id": "u15a1_tahmin",
+      "baslik": "2. Dönüşlü je Tuzağı",
+      "altyaziBaslik": "Prijavila se u hotel (je yok) · Aktif Tahmin",
+      "ornekSr": "Ana se prijavila u hotel.",
+      "startMs": 17644,
+      "endMs": 42806,
+      "startFrame": 529,
+      "endFrame": 1284,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u15a1_tahmin",
+          "lang": "tr",
+          "text": "Çoğu öğrenci diğer şahıslara bakıp üçüncü tekilde de araya je koymaya çalışır.",
+          "startMs": 17644,
+          "endMs": 22280,
+          "startFrame": 529,
+          "endFrame": 668
+        },
+        {
+          "index": 4,
+          "sahneId": "u15a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Ana otele giriş yaptı cümlesi hangisidir? Birinci seçenek: Ana se je prijavila u hotel. İkinci seçenek: Ana se prijavila u hotel. Hangisi doğru, düşün!",
+          "startMs": 22500,
+          "endMs": 34952,
+          "startFrame": 675,
+          "endFrame": 1049
+        },
+        {
+          "index": 5,
+          "sahneId": "u15a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ana se prijavila u hotel. Üçüncü tekil dönüşlüde je düşer.",
+          "startMs": 36502,
+          "endMs": 42486,
+          "startFrame": 1095,
+          "endFrame": 1275
+        }
+      ]
+    },
+    {
+      "id": "u15a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "putovao/putovala · odmorio/odmorila se",
+      "ornekSr": "Lepo smo se odmorili na Tari.",
+      "startMs": 42806,
+      "endMs": 53232,
+      "startFrame": 1284,
+      "endFrame": 1597,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u15a1_ozet",
+          "lang": "tr",
+          "text": "Çoğulda karma grup Putovali smo, yalnız kadınlar Putovale smo der.",
+          "startMs": 42806,
+          "endMs": 47461,
+          "startFrame": 1284,
+          "endFrame": 1424
+        },
+        {
+          "index": 7,
+          "sahneId": "u15a1_ozet",
+          "lang": "tr",
+          "text": "Özetle cinsiyeti ortaçta gösterip üçüncü tekil dönüşlüde je kelimesini düşürüyoruz.",
+          "startMs": 47701,
+          "endMs": 52912,
+          "startFrame": 1431,
+          "endFrame": 1587
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15a1_kopru",
+      "lang": "tr",
+      "text": "Seyahat fiillerini geçmişte kurarken konuşanın cinsiyeti ortaca yansır: erkek putovao sam ve otišao sam, kadın putovala sam ve otišla sam.",
+      "startMs": 220,
+      "endMs": 9845,
+      "startFrame": 7,
+      "endFrame": 295
+    },
+    {
+      "index": 2,
+      "sahneId": "u15a1_kopru",
+      "lang": "tr",
+      "text": "Üçüncü tekil dönüşlüde je yardımcı fiili yazılmaz: Marko se vratio, asla Marko se je vratio değil.",
+      "startMs": 10085,
+      "endMs": 17324,
+      "startFrame": 303,
+      "endFrame": 520
+    },
+    {
+      "index": 3,
+      "sahneId": "u15a1_tahmin",
+      "lang": "tr",
+      "text": "Çoğu öğrenci diğer şahıslara bakıp üçüncü tekilde de araya je koymaya çalışır.",
+      "startMs": 17644,
+      "endMs": 22280,
+      "startFrame": 529,
+      "endFrame": 668
+    },
+    {
+      "index": 4,
+      "sahneId": "u15a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Ana otele giriş yaptı cümlesi hangisidir? Birinci seçenek: Ana se je prijavila u hotel. İkinci seçenek: Ana se prijavila u hotel. Hangisi doğru, düşün!",
+      "startMs": 22500,
+      "endMs": 34952,
+      "startFrame": 675,
+      "endFrame": 1049
+    },
+    {
+      "index": 5,
+      "sahneId": "u15a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ana se prijavila u hotel. Üçüncü tekil dönüşlüde je düşer.",
+      "startMs": 36502,
+      "endMs": 42486,
+      "startFrame": 1095,
+      "endFrame": 1275
+    },
+    {
+      "index": 6,
+      "sahneId": "u15a1_ozet",
+      "lang": "tr",
+      "text": "Çoğulda karma grup Putovali smo, yalnız kadınlar Putovale smo der.",
+      "startMs": 42806,
+      "endMs": 47461,
+      "startFrame": 1284,
+      "endFrame": 1424
+    },
+    {
+      "index": 7,
+      "sahneId": "u15a1_ozet",
+      "lang": "tr",
+      "text": "Özetle cinsiyeti ortaçta gösterip üçüncü tekil dönüşlüde je kelimesini düşürüyoruz.",
+      "startMs": 47701,
+      "endMs": 52912,
+      "startFrame": 1431,
+      "endFrame": 1587
+    }
+  ]
+}

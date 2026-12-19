@@ -1,0 +1,339 @@
+{
+  "surum": 3,
+  "id": "u17-alt-02-klitik-te-ti",
+  "unite": "unite-17",
+  "sahneler": [
+    {
+      "id": "u17a2_donusum",
+      "baslik": "1. Akuzativ ↔ Dativ",
+      "altyaziBaslik": "čuti / pozvati → te, vas · javiti se / poslati → ti, vam",
+      "ornekSr": "Slabo te čujem, javiću ti se opet.",
+      "startMs": 220,
+      "endMs": 12873,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Klitik Zamir Seçimi: Akuzativ vs Dativ",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Akuzativ: te / vas / ga / je",
+            "aciklama": "čuti, pozvati, zvati.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Ne čujem te / vas.",
+                "alt": "duymak",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Pozvaću te sutra.",
+                "alt": "aramak",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6546,
+            "etiket": "Dativ: ti / vam / mu / joj",
+            "aciklama": "javiti se, poslati, reći.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Javiću ti se.",
+                "alt": "ću + ti + se",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Poslaću vam SMS.",
+                "alt": "ću + vam",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u17a2_tahmin",
+      "baslik": "2. Pozvaću ti Tuzağı",
+      "altyaziBaslik": "Pozvaću te (Pozvaću ti değil) · Aktif Tahmin",
+      "ornekSr": "Pozvaću te sutra.",
+      "startMs": 12873,
+      "endMs": 35922,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ pozvati Dativ Almaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Pozvaću ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ti",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " sutra.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13139
+          },
+          {
+            "baslik": "✓ pozvati + Akuzativ",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Pozvaću ",
+                "rol": "notr"
+              },
+              {
+                "metin": "te",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " sutra.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17749
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Yarın seni arayacağım'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Pozvaću ti sutra."
+            },
+            {
+              "id": "dogru",
+              "metin": "Pozvaću te sutra."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! pozvati Akuzativ ister: Pozvaću te sutra.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! ti javiti se iledir; doğrusu Pozvaću te.",
+          "kilitDurum": "Cevap: Pozvaću te sutra.",
+          "kilitMesaj": "Cevap: Pozvaću te sutra.",
+          "soruBasMs": 17949,
+          "geriSayimBasMs": 29203,
+          "geriSayimBitMs": 30753,
+          "cevapBasMs": 30753
+        }
+      }
+    },
+    {
+      "id": "u17a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "yardımcı + zamir + se",
+      "ornekSr": "Poslaću vam broj čim proverim.",
+      "startMs": 35922,
+      "endMs": 52084,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Akuzativ",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "pozvati · čuti → te / vas / ga",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 36170
+          },
+          {
+            "baslik": "Dativ + Sıra",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "javiti se · poslati → ti / vam + se",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40210
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 47558,
+        "ozetParcalar": [
+          {
+            "metin": "te/vas (Akz)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ti/vam (Dat)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ću+ti+se",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada duymak ve aramak doğrudan nesne ister: Ne čujem te. ve Pozvaću vas.",
+      "startMs": 220,
+      "endMs": 5530
+    },
+    {
+      "index": 2,
+      "sahneId": "u17a2_donusum",
+      "lang": "tr",
+      "text": "Haber vermek, göndermek ve söylemek ise yönelme yani Dativ ister: Javiću ti se. ve Poslaću vam poruku.",
+      "startMs": 5770,
+      "endMs": 12553
+    },
+    {
+      "index": 3,
+      "sahneId": "u17a2_tahmin",
+      "lang": "tr",
+      "text": "Seni arayacağım ile sana döneceğim Türkçede yakın görünür ama Sırpçada hâlleri farklıdır.",
+      "startMs": 12873,
+      "endMs": 17729
+    },
+    {
+      "index": 4,
+      "sahneId": "u17a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın seni arayacağım cümlesi hangisidir? Birinci seçenek: Pozvaću ti sutra. İkinci seçenek: Pozvaću te sutra. Hangisi doğru, düşün!",
+      "startMs": 17949,
+      "endMs": 29203
+    },
+    {
+      "index": 5,
+      "sahneId": "u17a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Pozvaću te sutra. pozvati Akuzativ ister.",
+      "startMs": 30753,
+      "endMs": 35602
+    },
+    {
+      "index": 6,
+      "sahneId": "u17a2_ozet",
+      "lang": "tr",
+      "text": "Klitik sırası asla bozulmaz: Javiću ti se örneğinde önce ću, sonra ti, en sonda se gelir.",
+      "startMs": 35922,
+      "endMs": 43489
+    },
+    {
+      "index": 7,
+      "sahneId": "u17a2_ozet",
+      "lang": "tr",
+      "text": "Özetle Pozvaću te ama Javiću ti se. Resmî konuşmada ise aynı sırayı koru: Pozvaću vas ve Javiću vam se.",
+      "startMs": 43729,
+      "endMs": 51764
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Akuzativ vs Dativ Klitik Seçici",
+    "aciklama": "Fiili ve muhatabı seç.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "pozvati",
+            "etiket": "pozvati (Akz)"
+          },
+          {
+            "id": "javiti",
+            "etiket": "javiti se (Dat)"
+          }
+        ]
+      },
+      {
+        "etiket": "Muhatap",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "sen (samimi)"
+          },
+          {
+            "id": "vi",
+            "etiket": "siz (kibar)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pozvati|ti": {
+        "sr": "Pozvaću te sutra.",
+        "cins": "eril",
+        "vurgu": "te",
+        "tr": "Yarın seni arayacağım.",
+        "kural": "Akuzativ kısa te."
+      },
+      "pozvati|vi": {
+        "sr": "Pozvaću vas sutra.",
+        "cins": "eril",
+        "vurgu": "vas",
+        "tr": "Yarın sizi arayacağım.",
+        "kural": "Akuzativ kibar vas."
+      },
+      "javiti|ti": {
+        "sr": "Javiću ti se sutra.",
+        "cins": "eril",
+        "vurgu": "ti se",
+        "tr": "Yarın sana haber vereceğim.",
+        "kural": "Dativ ti + se."
+      },
+      "javiti|vi": {
+        "sr": "Javiću vam se sutra.",
+        "cins": "eril",
+        "vurgu": "vam se",
+        "tr": "Yarın size haber vereceğim.",
+        "kural": "Dativ vam + se."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Seni iyi duyamıyorum.",
+        "kelimeler": [
+          "Ne",
+          "čujem",
+          "te",
+          "dobro."
+        ],
+        "kural": "čuti Akuzativ ister → te."
+      },
+      {
+        "tr": "Size yarın mesaj göndereceğim.",
+        "kelimeler": [
+          "Poslaću",
+          "vam",
+          "poruku",
+          "sutra."
+        ],
+        "kural": "poslati Dativ ister → vam."
+      }
+    ]
+  }
+}

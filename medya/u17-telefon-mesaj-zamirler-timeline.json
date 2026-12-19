@@ -1,0 +1,293 @@
+{
+  "id": "u17-telefon-mesaj-zamirler",
+  "unite": "unite-17",
+  "baslik": "Telefon, Mesajlar ve Randevu: Ovde…, Kısa ve Vurgulu Zamirler",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 91863,
+  "durationInFrames": 2756,
+  "sahneler": [
+    {
+      "id": "u17_acilis_kopru",
+      "baslik": "1. Telefon Açılışı",
+      "altyaziBaslik": "Ovde Marko. · Možete li da mi date…? · gospodina Petrovića",
+      "ornekSr": "Dobar dan, ovde Marko. Mogu li da dobijem gospodina Petrovića?",
+      "startMs": 220,
+      "endMs": 16360,
+      "startFrame": 7,
+      "endFrame": 491,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u17_acilis_kopru",
+          "lang": "tr",
+          "text": "Telefonda kendini tanıtırken Türkçedeki gibi ben demiyoruz: daima Ovde Marko. veya Ana kraj telefona. denir.",
+          "startMs": 220,
+          "endMs": 7832,
+          "startFrame": 7,
+          "endFrame": 235
+        },
+        {
+          "index": 2,
+          "sahneId": "u17_acilis_kopru",
+          "lang": "tr",
+          "text": "Erkek birini isterken dobiti fiili canlı eril Akuzativ alır: Mogu li da dobijem Marka? veya gospodina Petrovića.",
+          "startMs": 8072,
+          "endMs": 16040,
+          "startFrame": 242,
+          "endFrame": 481
+        }
+      ]
+    },
+    {
+      "id": "u17_zamir_donusum",
+      "baslik": "2. te vs ti & Tam Zamir",
+      "altyaziBaslik": "Pozvaću te (Akz) vs Javiću ti se (Dat) · za mene (edat + tam!)",
+      "ornekSr": "Pozvaću te sutra, a ovo je za tebe.",
+      "startMs": 16360,
+      "endMs": 35055,
+      "startFrame": 491,
+      "endFrame": 1052,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u17_zamir_donusum",
+          "lang": "tr",
+          "text": "Sırpçada fiilin istediği zamir hâli çok belirleyicidir: aramak pozvati Akuzativ ister (Pozvaću te), haber vermek javiti se Dativ ister (Javiću ti se.)",
+          "startMs": 16360,
+          "endMs": 26646,
+          "startFrame": 491,
+          "endFrame": 799
+        },
+        {
+          "index": 4,
+          "sahneId": "u17_zamir_donusum",
+          "lang": "tr",
+          "text": "Bir edattan sonra veya cümle başı vurguda kısa klitik yerine mutlaka tam biçim kullanılır: za mene, kod nje, Meni se ovo sviđa.",
+          "startMs": 26886,
+          "endMs": 34735,
+          "startFrame": 807,
+          "endFrame": 1042
+        }
+      ]
+    },
+    {
+      "id": "u17_edat_tahmin",
+      "baslik": "3. Edat & Zamir Tuzağı",
+      "altyaziBaslik": "za mene (za me değil) · Pozvaću te (Aktif Tahmin)",
+      "ornekSr": "Ovo je poruka za mene.",
+      "startMs": 35055,
+      "endMs": 61921,
+      "startFrame": 1052,
+      "endFrame": 1858,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u17_edat_tahmin",
+          "lang": "tr",
+          "text": "Öğrenciler za, kod, bez gibi edatlardan sonra kısa me/te/ga koymaya çalışıyor.",
+          "startMs": 35055,
+          "endMs": 42001,
+          "startFrame": 1052,
+          "endFrame": 1260
+        },
+        {
+          "index": 6,
+          "sahneId": "u17_edat_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bu mesaj benim için cümlesi hangisidir? Birinci seçenek: Ovo je poruka za me. İkinci seçenek: Ovo je poruka za mene. Hangisi doğru, düşün!",
+          "startMs": 42221,
+          "endMs": 53838,
+          "startFrame": 1267,
+          "endFrame": 1615
+        },
+        {
+          "index": 7,
+          "sahneId": "u17_edat_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ovo je poruka za mene. Edatlardan sonra asla kısa klitik kullanılmaz.",
+          "startMs": 55388,
+          "endMs": 61601,
+          "startFrame": 1662,
+          "endFrame": 1848
+        }
+      ]
+    },
+    {
+      "id": "u17_randevu_zaman",
+      "baslik": "4. Randevu & Sayılar",
+      "altyaziBaslik": "šezdeset četiri (ayrı!) · Odmaraj se! · vidimo se uživo",
+      "ornekSr": "Moj broj je nula šest četiri. Možemo li da se vidimo uživo?",
+      "startMs": 61921,
+      "endMs": 75604,
+      "startFrame": 1858,
+      "endFrame": 2268,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u17_randevu_zaman",
+          "lang": "tr",
+          "text": "Telefon numarası ve bileşik sayılar ayrı yazılır: nula šest četiri, šezdeset četiri.",
+          "startMs": 61921,
+          "endMs": 67439,
+          "startFrame": 1858,
+          "endFrame": 2023
+        },
+        {
+          "index": 9,
+          "sahneId": "u17_randevu_zaman",
+          "lang": "tr",
+          "text": "Dönüşlü odmarati se emirde de zamirini taşır: Odmaraj se! Yüz yüze buluşmak için da se vidimo uživo deriz.",
+          "startMs": 67679,
+          "endMs": 75284,
+          "startFrame": 2030,
+          "endFrame": 2259
+        }
+      ]
+    },
+    {
+      "id": "u17_ozet",
+      "baslik": "5. Ünite 17 Özeti",
+      "altyaziBaslik": "Ovde... · te/vas vs ti/vam · za mene / njemu",
+      "ornekSr": "Javiću vam se čim proverim kod njega.",
+      "startMs": 75604,
+      "endMs": 91863,
+      "startFrame": 2268,
+      "endFrame": 2756,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u17_ozet",
+          "lang": "tr",
+          "text": "Klitik diziliminde sıra sabittir: önce yardımcı fiil (sam, ću), sonra nesne zamiri (mi, ti, vam), en sonda se.",
+          "startMs": 75604,
+          "endMs": 83924,
+          "startFrame": 2268,
+          "endFrame": 2518
+        },
+        {
+          "index": 11,
+          "sahneId": "u17_ozet",
+          "lang": "tr",
+          "text": "Özetle Ovde Marko, Pozvaću te, Javiću ti se ve edat sonrası za mene / kod njega kullanıyoruz.",
+          "startMs": 84164,
+          "endMs": 91503,
+          "startFrame": 2525,
+          "endFrame": 2745
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17_acilis_kopru",
+      "lang": "tr",
+      "text": "Telefonda kendini tanıtırken Türkçedeki gibi ben demiyoruz: daima Ovde Marko. veya Ana kraj telefona. denir.",
+      "startMs": 220,
+      "endMs": 7832,
+      "startFrame": 7,
+      "endFrame": 235
+    },
+    {
+      "index": 2,
+      "sahneId": "u17_acilis_kopru",
+      "lang": "tr",
+      "text": "Erkek birini isterken dobiti fiili canlı eril Akuzativ alır: Mogu li da dobijem Marka? veya gospodina Petrovića.",
+      "startMs": 8072,
+      "endMs": 16040,
+      "startFrame": 242,
+      "endFrame": 481
+    },
+    {
+      "index": 3,
+      "sahneId": "u17_zamir_donusum",
+      "lang": "tr",
+      "text": "Sırpçada fiilin istediği zamir hâli çok belirleyicidir: aramak pozvati Akuzativ ister (Pozvaću te), haber vermek javiti se Dativ ister (Javiću ti se.)",
+      "startMs": 16360,
+      "endMs": 26646,
+      "startFrame": 491,
+      "endFrame": 799
+    },
+    {
+      "index": 4,
+      "sahneId": "u17_zamir_donusum",
+      "lang": "tr",
+      "text": "Bir edattan sonra veya cümle başı vurguda kısa klitik yerine mutlaka tam biçim kullanılır: za mene, kod nje, Meni se ovo sviđa.",
+      "startMs": 26886,
+      "endMs": 34735,
+      "startFrame": 807,
+      "endFrame": 1042
+    },
+    {
+      "index": 5,
+      "sahneId": "u17_edat_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler za, kod, bez gibi edatlardan sonra kısa me/te/ga koymaya çalışıyor.",
+      "startMs": 35055,
+      "endMs": 42001,
+      "startFrame": 1052,
+      "endFrame": 1260
+    },
+    {
+      "index": 6,
+      "sahneId": "u17_edat_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu mesaj benim için cümlesi hangisidir? Birinci seçenek: Ovo je poruka za me. İkinci seçenek: Ovo je poruka za mene. Hangisi doğru, düşün!",
+      "startMs": 42221,
+      "endMs": 53838,
+      "startFrame": 1267,
+      "endFrame": 1615
+    },
+    {
+      "index": 7,
+      "sahneId": "u17_edat_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ovo je poruka za mene. Edatlardan sonra asla kısa klitik kullanılmaz.",
+      "startMs": 55388,
+      "endMs": 61601,
+      "startFrame": 1662,
+      "endFrame": 1848
+    },
+    {
+      "index": 8,
+      "sahneId": "u17_randevu_zaman",
+      "lang": "tr",
+      "text": "Telefon numarası ve bileşik sayılar ayrı yazılır: nula šest četiri, šezdeset četiri.",
+      "startMs": 61921,
+      "endMs": 67439,
+      "startFrame": 1858,
+      "endFrame": 2023
+    },
+    {
+      "index": 9,
+      "sahneId": "u17_randevu_zaman",
+      "lang": "tr",
+      "text": "Dönüşlü odmarati se emirde de zamirini taşır: Odmaraj se! Yüz yüze buluşmak için da se vidimo uživo deriz.",
+      "startMs": 67679,
+      "endMs": 75284,
+      "startFrame": 2030,
+      "endFrame": 2259
+    },
+    {
+      "index": 10,
+      "sahneId": "u17_ozet",
+      "lang": "tr",
+      "text": "Klitik diziliminde sıra sabittir: önce yardımcı fiil (sam, ću), sonra nesne zamiri (mi, ti, vam), en sonda se.",
+      "startMs": 75604,
+      "endMs": 83924,
+      "startFrame": 2268,
+      "endFrame": 2518
+    },
+    {
+      "index": 11,
+      "sahneId": "u17_ozet",
+      "lang": "tr",
+      "text": "Özetle Ovde Marko, Pozvaću te, Javiću ti se ve edat sonrası za mene / kod njega kullanıyoruz.",
+      "startMs": 84164,
+      "endMs": 91503,
+      "startFrame": 2525,
+      "endFrame": 2745
+    }
+  ]
+}

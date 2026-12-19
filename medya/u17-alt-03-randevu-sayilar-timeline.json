@@ -1,0 +1,189 @@
+{
+  "id": "u17-alt-03-randevu-sayilar",
+  "unite": "unite-17",
+  "baslik": "Telefon Sözleri (Futur I), Randevu ve Sayılar",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50630,
+  "durationInFrames": 1519,
+  "sahneler": [
+    {
+      "id": "u17a3_zaman",
+      "baslik": "1. Sayılar & Emir",
+      "altyaziBaslik": "šezdeset četiri · Odmaraj se! · uživo",
+      "ornekSr": "Odmaraj se večeras, pa se vidimo uživo sutra.",
+      "startMs": 220,
+      "endMs": 13553,
+      "startFrame": 7,
+      "endFrame": 407,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u17a3_zaman",
+          "lang": "tr",
+          "text": "Sırpçada bileşik sayılar bitişik değil ayrı yazılır: šezdeset četiri, nula šest tri.",
+          "startMs": 220,
+          "endMs": 5517,
+          "startFrame": 7,
+          "endFrame": 166
+        },
+        {
+          "index": 2,
+          "sahneId": "u17a3_zaman",
+          "lang": "tr",
+          "text": "Dinlenmek dönüşlüdür: emirde de se korunur: Odmaraj se! Yüz yüze görüşmek için vidimo se uživo denir.",
+          "startMs": 5757,
+          "endMs": 13233,
+          "startFrame": 173,
+          "endFrame": 397
+        }
+      ]
+    },
+    {
+      "id": "u17a3_tahmin",
+      "baslik": "2. Odmaraj se! Tuzağı",
+      "altyaziBaslik": "Odmaraj se! (se düşmez) · Aktif Tahmin",
+      "ornekSr": "Odmaraj se danas!",
+      "startMs": 13553,
+      "endMs": 37063,
+      "startFrame": 407,
+      "endFrame": 1112,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u17a3_tahmin",
+          "lang": "tr",
+          "text": "Emir kipinde dönüşlü fiilin se parçasını unutmak çok yaygın bir hatadır.",
+          "startMs": 13553,
+          "endMs": 17985,
+          "startFrame": 407,
+          "endFrame": 540
+        },
+        {
+          "index": 4,
+          "sahneId": "u17a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bugün dinlen cümlesi hangisidir? Birinci seçenek: Odmaraj danas! İkinci seçenek: Odmaraj se danas! Hangisi doğru, düşün!",
+          "startMs": 18205,
+          "endMs": 29251,
+          "startFrame": 546,
+          "endFrame": 878
+        },
+        {
+          "index": 5,
+          "sahneId": "u17a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Odmaraj se danas! odmarati se her kipte se taşır.",
+          "startMs": 30801,
+          "endMs": 36743,
+          "startFrame": 924,
+          "endFrame": 1102
+        }
+      ]
+    },
+    {
+      "id": "u17a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "šezdeset četiri · Odmaraj se! · uživo",
+      "ornekSr": "Možda možemo da se vidimo uživo?",
+      "startMs": 37063,
+      "endMs": 50630,
+      "startFrame": 1112,
+      "endFrame": 1519,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u17a3_ozet",
+          "lang": "tr",
+          "text": "Randevu değiştirirken da pomerimo termin veya da se čujemo kasnije de.",
+          "startMs": 37063,
+          "endMs": 42426,
+          "startFrame": 1112,
+          "endFrame": 1273
+        },
+        {
+          "index": 7,
+          "sahneId": "u17a3_ozet",
+          "lang": "tr",
+          "text": "Özetle bileşik sayıları ayrı yaz ve dönüşlü emirde se ekle; örneğin čujemo se u pet ve javi se sutra ujutru.",
+          "startMs": 42666,
+          "endMs": 50310,
+          "startFrame": 1280,
+          "endFrame": 1509
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17a3_zaman",
+      "lang": "tr",
+      "text": "Sırpçada bileşik sayılar bitişik değil ayrı yazılır: šezdeset četiri, nula šest tri.",
+      "startMs": 220,
+      "endMs": 5517,
+      "startFrame": 7,
+      "endFrame": 166
+    },
+    {
+      "index": 2,
+      "sahneId": "u17a3_zaman",
+      "lang": "tr",
+      "text": "Dinlenmek dönüşlüdür: emirde de se korunur: Odmaraj se! Yüz yüze görüşmek için vidimo se uživo denir.",
+      "startMs": 5757,
+      "endMs": 13233,
+      "startFrame": 173,
+      "endFrame": 397
+    },
+    {
+      "index": 3,
+      "sahneId": "u17a3_tahmin",
+      "lang": "tr",
+      "text": "Emir kipinde dönüşlü fiilin se parçasını unutmak çok yaygın bir hatadır.",
+      "startMs": 13553,
+      "endMs": 17985,
+      "startFrame": 407,
+      "endFrame": 540
+    },
+    {
+      "index": 4,
+      "sahneId": "u17a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bugün dinlen cümlesi hangisidir? Birinci seçenek: Odmaraj danas! İkinci seçenek: Odmaraj se danas! Hangisi doğru, düşün!",
+      "startMs": 18205,
+      "endMs": 29251,
+      "startFrame": 546,
+      "endFrame": 878
+    },
+    {
+      "index": 5,
+      "sahneId": "u17a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Odmaraj se danas! odmarati se her kipte se taşır.",
+      "startMs": 30801,
+      "endMs": 36743,
+      "startFrame": 924,
+      "endFrame": 1102
+    },
+    {
+      "index": 6,
+      "sahneId": "u17a3_ozet",
+      "lang": "tr",
+      "text": "Randevu değiştirirken da pomerimo termin veya da se čujemo kasnije de.",
+      "startMs": 37063,
+      "endMs": 42426,
+      "startFrame": 1112,
+      "endFrame": 1273
+    },
+    {
+      "index": 7,
+      "sahneId": "u17a3_ozet",
+      "lang": "tr",
+      "text": "Özetle bileşik sayıları ayrı yaz ve dönüşlü emirde se ekle; örneğin čujemo se u pet ve javi se sutra ujutru.",
+      "startMs": 42666,
+      "endMs": 50310,
+      "startFrame": 1280,
+      "endFrame": 1509
+    }
+  ]
+}

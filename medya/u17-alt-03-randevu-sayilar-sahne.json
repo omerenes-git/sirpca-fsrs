@@ -1,0 +1,326 @@
+{
+  "surum": 3,
+  "id": "u17-alt-03-randevu-sayilar",
+  "unite": "unite-17",
+  "sahneler": [
+    {
+      "id": "u17a3_zaman",
+      "baslik": "1. Sayılar & Emir",
+      "altyaziBaslik": "šezdeset četiri · Odmaraj se! · uživo",
+      "ornekSr": "Odmaraj se večeras, pa se vidimo uživo sutra.",
+      "startMs": 220,
+      "endMs": 13553,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Telefon Numarası & Randevu İpuçları",
+        "etiket": "ayrı yazım · dönüşlü emir · uživo",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Ayrı Sayılar",
+            "ornekSr": "šezdeset četiri",
+            "gosterMs": 432
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Dönüşlü Emir",
+            "ornekSr": "Odmaraj se!",
+            "gosterMs": 3765
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Yüz Yüze",
+            "ornekSr": "vidimo se uživo",
+            "gosterMs": 7098
+          }
+        ]
+      }
+    },
+    {
+      "id": "u17a3_tahmin",
+      "baslik": "2. Odmaraj se! Tuzağı",
+      "altyaziBaslik": "Odmaraj se! (se düşmez) · Aktif Tahmin",
+      "ornekSr": "Odmaraj se danas!",
+      "startMs": 13553,
+      "endMs": 37063,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ se Parçası Unutulmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Odmaraj",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " danas!",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13843
+          },
+          {
+            "baslik": "✓ Dönüşlü Emir: Odmaraj se!",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Odmaraj se",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " danas!",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18545
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bugün dinlen!'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Odmaraj danas!"
+            },
+            {
+              "id": "dogru",
+              "metin": "Odmaraj se danas!"
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Dönüşlü fiil se korur: Odmaraj se danas!",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Odmaraj eksik kalır → Odmaraj se danas!",
+          "kilitDurum": "Cevap: Odmaraj se danas!",
+          "kilitMesaj": "Cevap: Odmaraj se danas!",
+          "soruBasMs": 18205,
+          "geriSayimBasMs": 29251,
+          "geriSayimBitMs": 30801,
+          "cevapBasMs": 30801
+        }
+      }
+    },
+    {
+      "id": "u17a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "šezdeset četiri · Odmaraj se! · uživo",
+      "ornekSr": "Možda možemo da se vidimo uživo?",
+      "startMs": 37063,
+      "endMs": 50630,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sayılar",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "nula šest četiri · šezdeset četiri",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37287
+          },
+          {
+            "baslik": "Emir & Buluşma",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Odmaraj se! · vidimo se uživo",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40678
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 46831,
+        "ozetParcalar": [
+          {
+            "metin": "ayrı sayılar",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Odmaraj se!",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "uživo",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17a3_zaman",
+      "lang": "tr",
+      "text": "Sırpçada bileşik sayılar bitişik değil ayrı yazılır: šezdeset četiri, nula šest tri.",
+      "startMs": 220,
+      "endMs": 5517
+    },
+    {
+      "index": 2,
+      "sahneId": "u17a3_zaman",
+      "lang": "tr",
+      "text": "Dinlenmek dönüşlüdür: emirde de se korunur: Odmaraj se! Yüz yüze görüşmek için vidimo se uživo denir.",
+      "startMs": 5757,
+      "endMs": 13233
+    },
+    {
+      "index": 3,
+      "sahneId": "u17a3_tahmin",
+      "lang": "tr",
+      "text": "Emir kipinde dönüşlü fiilin se parçasını unutmak çok yaygın bir hatadır.",
+      "startMs": 13553,
+      "endMs": 17985
+    },
+    {
+      "index": 4,
+      "sahneId": "u17a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bugün dinlen cümlesi hangisidir? Birinci seçenek: Odmaraj danas! İkinci seçenek: Odmaraj se danas! Hangisi doğru, düşün!",
+      "startMs": 18205,
+      "endMs": 29251
+    },
+    {
+      "index": 5,
+      "sahneId": "u17a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Odmaraj se danas! odmarati se her kipte se taşır.",
+      "startMs": 30801,
+      "endMs": 36743
+    },
+    {
+      "index": 6,
+      "sahneId": "u17a3_ozet",
+      "lang": "tr",
+      "text": "Randevu değiştirirken da pomerimo termin veya da se čujemo kasnije de.",
+      "startMs": 37063,
+      "endMs": 42426
+    },
+    {
+      "index": 7,
+      "sahneId": "u17a3_ozet",
+      "lang": "tr",
+      "text": "Özetle bileşik sayıları ayrı yaz ve dönüşlü emirde se ekle; örneğin čujemo se u pet ve javi se sutra ujutru.",
+      "startMs": 42666,
+      "endMs": 50310
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Randevu & Emir Seçici",
+    "aciklama": "Durumu ve hitabı seç.",
+    "gruplar": [
+      {
+        "etiket": "Hitap",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "Samimi (ti)"
+          },
+          {
+            "id": "vi",
+            "etiket": "Kibar (Vi)"
+          }
+        ]
+      },
+      {
+        "etiket": "İfade",
+        "secenekler": [
+          {
+            "id": "dinlen",
+            "etiket": "Dinlen!"
+          },
+          {
+            "id": "bulus",
+            "etiket": "Yüz yüze buluşma"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ti|dinlen": {
+        "sr": "Odmaraj se danas!",
+        "cins": "eril",
+        "vurgu": "Odmaraj se",
+        "tr": "Bugün dinlen!",
+        "kural": "Samimi dönüşlü emir."
+      },
+      "ti|bulus": {
+        "sr": "Možemo da se vidimo uživo?",
+        "cins": "eril",
+        "vurgu": "uživo",
+        "tr": "Yüz yüze görüşebilir miyiz?",
+        "kural": "se da sonrası."
+      },
+      "vi|dinlen": {
+        "sr": "Odmarajte se danas!",
+        "cins": "eril",
+        "vurgu": "Odmarajte se",
+        "tr": "Bugün dinleniniz!",
+        "kural": "Kibar -te + se."
+      },
+      "vi|bulus": {
+        "sr": "Možemo li da se vidimo uživo?",
+        "cins": "eril",
+        "vurgu": "Možemo li",
+        "tr": "Yüz yüze görüşebilir miyiz?",
+        "kural": "Kibar soru + uživo."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Numaram altmış dört.",
+        "kelimeler": [
+          "Moj",
+          "broj",
+          "je",
+          "šezdeset",
+          "četiri."
+        ],
+        "kural": "Bileşik sayılar ayrı yazılır."
+      },
+      {
+        "tr": "Belki yüz yüze görüşebiliriz?",
+        "kelimeler": [
+          "Možda",
+          "možemo",
+          "da",
+          "se",
+          "vidimo",
+          "uživo?"
+        ],
+        "kural": "da + se + vidimo."
+      }
+    ]
+  }
+}

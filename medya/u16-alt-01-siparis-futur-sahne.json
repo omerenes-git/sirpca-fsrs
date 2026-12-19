@@ -1,0 +1,344 @@
+{
+  "surum": 3,
+  "id": "u16-alt-01-siparis-futur",
+  "unite": "unite-16",
+  "sahneler": [
+    {
+      "id": "u16a1_kopru",
+      "baslik": "1. -ti Bitişik vs Özneyle",
+      "altyaziBaslik": "Uzeću / Ja ću uzeti · Ću başta durmaz",
+      "ornekSr": "Ja ću uzeti supu, a ona će salatu.",
+      "startMs": 220,
+      "endMs": 13328,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Siparişte Futur I Yazımı",
+        "etiket": "-ti bitişik · özne varsa ayrı ve 2. sırada",
+        "trParca": "Alacağım →",
+        "trFiil": "Uzeću / Ja ću uzeti",
+        "slotlar": [
+          {
+            "metin": "Uzeću",
+            "alt": "bitişik",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "Ja ću uzeti",
+            "alt": "2. konum",
+            "rol": "ok",
+            "gosterMs": 3716
+          },
+          {
+            "metin": "Doći ću",
+            "alt": "-ći ayrı",
+            "rol": "warn",
+            "gosterMs": 6992
+          }
+        ],
+        "parantezBaslik": "✗ Uzeti ću salatu. → ✓ Uzeću salatu.",
+        "parantezBasMs": 9658,
+        "parantezBitMs": 11361
+      }
+    },
+    {
+      "id": "u16a1_tahmin",
+      "baslik": "2. Sipariş Futur Tuzağı",
+      "altyaziBaslik": "Uzeću salatu (Uzeti ću değil) · Aktif Tahmin",
+      "ornekSr": "Uzeću šopsku salatu.",
+      "startMs": 13328,
+      "endMs": 38204,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Mastar + ću Ayrı Yazılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Uzeti ću",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " salatu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13610
+          },
+          {
+            "baslik": "✓ Bitişik: Uzeću",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Uzeću",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " salatu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18585
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Salata alacağım'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Uzeti ću salatu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Uzeću salatu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! -ti fiili birleşir: Uzeću salatu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Uzeti ću yerine bitişik Uzeću salatu.",
+          "kilitDurum": "Cevap: Uzeću salatu.",
+          "kilitMesaj": "Cevap: Uzeću salatu.",
+          "soruBasMs": 18426,
+          "geriSayimBasMs": 29471,
+          "geriSayimBitMs": 31021,
+          "cevapBasMs": 31021
+        }
+      }
+    },
+    {
+      "id": "u16a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "uzeću · piću · ješću",
+      "ornekSr": "Piću domaću kafu i ješću pitu.",
+      "startMs": 38204,
+      "endMs": 50743,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Bitişik",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Uzeću · Piću · Ješću · Daću",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38415
+          },
+          {
+            "baslik": "Özneyle",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Ja ću uzeti · Mi ćemo naručiti",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41550
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 47232,
+        "ozetParcalar": [
+          {
+            "metin": "-ti bitişik",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-ći ayrı",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ću 2. sırada",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16a1_kopru",
+      "lang": "tr",
+      "text": "Restoranda sipariş için mastar sonundaki ti düşürülüp yardımcı bitişik yazılır: uzeću, piću, naručiću.",
+      "startMs": 220,
+      "endMs": 7407
+    },
+    {
+      "index": 2,
+      "sahneId": "u16a1_kopru",
+      "lang": "tr",
+      "text": "Cümle özneyle başlarsa ću öznenin hemen arkasına gelir: Ja ću uzeti supu.",
+      "startMs": 7647,
+      "endMs": 13008
+    },
+    {
+      "index": 3,
+      "sahneId": "u16a1_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler uzeti mastarını olduğu gibi bırakıp yanına ću yazabiliyor.",
+      "startMs": 13328,
+      "endMs": 18206
+    },
+    {
+      "index": 4,
+      "sahneId": "u16a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Salata alacağım cümlesi hangisidir? Birinci seçenek: Uzeti ću salatu. İkinci seçenek: Uzeću salatu. Hangisi doğru, düşün!",
+      "startMs": 18426,
+      "endMs": 29471
+    },
+    {
+      "index": 5,
+      "sahneId": "u16a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Uzeću salatu. Standart Sırpçada -ti fiilleri gelecek zamanda birleşik yazılır.",
+      "startMs": 31021,
+      "endMs": 37884
+    },
+    {
+      "index": 6,
+      "sahneId": "u16a1_ozet",
+      "lang": "tr",
+      "text": "Özetle uzeću, piću, ješću bitişik yazılır.",
+      "startMs": 38204,
+      "endMs": 41723
+    },
+    {
+      "index": 7,
+      "sahneId": "u16a1_ozet",
+      "lang": "tr",
+      "text": "Özne kullanırsan ja ću uzeti şeklinde ayırıp ikinci konuma koy; örneğin Ja ću uzeti čorbu, a on će uzeti ribu za večeru.",
+      "startMs": 41963,
+      "endMs": 50423
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sipariş Futur Seçici",
+    "aciklama": "Biçimi ve fiili seç.",
+    "gruplar": [
+      {
+        "etiket": "Biçim",
+        "secenekler": [
+          {
+            "id": "kisa",
+            "etiket": "Öznesiz"
+          },
+          {
+            "id": "ozneli",
+            "etiket": "Özneyle (ja)"
+          }
+        ]
+      },
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "uzeti",
+            "etiket": "almak"
+          },
+          {
+            "id": "piti",
+            "etiket": "içmek"
+          },
+          {
+            "id": "jesti",
+            "etiket": "yemek"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "kisa|uzeti": {
+        "sr": "Uzeću čorbu.",
+        "cins": "disil",
+        "vurgu": "Uzeću",
+        "tr": "Çorba alacağım.",
+        "kural": "-ti düşer, bitişik."
+      },
+      "kisa|piti": {
+        "sr": "Piću vodu.",
+        "cins": "disil",
+        "vurgu": "Piću",
+        "tr": "Su içeceğim.",
+        "kural": "piti → piću."
+      },
+      "kisa|jesti": {
+        "sr": "Ješću pitu.",
+        "cins": "disil",
+        "vurgu": "Ješću",
+        "tr": "Börek yiyeceğim.",
+        "kural": "jesti → ješću."
+      },
+      "ozneli|uzeti": {
+        "sr": "Ja ću uzeti čorbu.",
+        "cins": "disil",
+        "vurgu": "ću uzeti",
+        "tr": "Ben çorba alacağım.",
+        "kural": "ću 2. sırada, mastar tam."
+      },
+      "ozneli|piti": {
+        "sr": "Ja ću piti vodu.",
+        "cins": "disil",
+        "vurgu": "ću piti",
+        "tr": "Ben su içeceğim.",
+        "kural": "ću 2. sırada."
+      },
+      "ozneli|jesti": {
+        "sr": "Ja ću jesti pitu.",
+        "cins": "disil",
+        "vurgu": "ću jesti",
+        "tr": "Ben börek yiyeceğim.",
+        "kural": "ću 2. sırada."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Çorba ve salata alacağım.",
+        "kelimeler": [
+          "Uzeću",
+          "čorbu",
+          "i",
+          "salatu."
+        ],
+        "kural": "Bitişik uzeću + dişil Akuzativ -u."
+      },
+      {
+        "tr": "Ben soğuk çay içeceğim.",
+        "kelimeler": [
+          "Ja",
+          "ću",
+          "piti",
+          "hladan",
+          "čaj."
+        ],
+        "kural": "ću 2. konumda."
+      }
+    ]
+  }
+}

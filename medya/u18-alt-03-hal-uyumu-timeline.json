@@ -1,0 +1,189 @@
+{
+  "id": "u18-alt-03-hal-uyumu",
+  "unite": "unite-18",
+  "baslik": "Hal Uyumu — Instrumental, Genitiv, Akuzativ ve Lokativ",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51659,
+  "durationInFrames": 1550,
+  "sahneler": [
+    {
+      "id": "u18a3_kopru",
+      "baslik": "1. Hâl Tetikleyicileri",
+      "altyaziBaslik": "bavim se/sa → Inst · bez/5+ → Gen · kuda → Akz · gde → Lok",
+      "ornekSr": "Bavim se sportom i pijem kafu bez šećera.",
+      "startMs": 220,
+      "endMs": 14809,
+      "startFrame": 7,
+      "endFrame": 444,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u18a3_kopru",
+          "lang": "tr",
+          "text": "Her edat ve fiil kendi hâlini ister: baviti se, sa ve araçlar Instrumental (fudbalom, mlekom, vozom.)",
+          "startMs": 220,
+          "endMs": 7465,
+          "startFrame": 7,
+          "endFrame": 224
+        },
+        {
+          "index": 2,
+          "sahneId": "u18a3_kopru",
+          "lang": "tr",
+          "text": "Bez ve beşten büyük sayılar Genitiv alır (bez šećera, pet dana), yön Akuzativ, konum Lokativ olur.",
+          "startMs": 7705,
+          "endMs": 14489,
+          "startFrame": 231,
+          "endFrame": 435
+        }
+      ]
+    },
+    {
+      "id": "u18a3_tahmin",
+      "baslik": "2. bavim se + Inst Tuzağı",
+      "altyaziBaslik": "Bavim se fudbalom (fudbal değil) · Aktif Tahmin",
+      "ornekSr": "Bavim se fudbalom.",
+      "startMs": 14809,
+      "endMs": 39585,
+      "startFrame": 444,
+      "endFrame": 1188,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u18a3_tahmin",
+          "lang": "tr",
+          "text": "Baviti se fiilini yalın isimle kurmak en sık rastlanan A2 hatasıdır.",
+          "startMs": 14809,
+          "endMs": 19305,
+          "startFrame": 444,
+          "endFrame": 579
+        },
+        {
+          "index": 4,
+          "sahneId": "u18a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Futbolla ilgileniyorum cümlesi hangisidir? Birinci seçenek: Bavim se fudbal. İkinci seçenek: Bavim se fudbalom. Hangisi doğru, düşün!",
+          "startMs": 19525,
+          "endMs": 31084,
+          "startFrame": 586,
+          "endFrame": 933
+        },
+        {
+          "index": 5,
+          "sahneId": "u18a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Bavim se fudbalom. Çünkü baviti se her zaman Instrumental ister.",
+          "startMs": 32634,
+          "endMs": 39265,
+          "startFrame": 979,
+          "endFrame": 1178
+        }
+      ]
+    },
+    {
+      "id": "u18a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Inst · Gen · Akz · Lok",
+      "ornekSr": "Putujem u Beograd, a živim u Novom Sadu.",
+      "startMs": 39585,
+      "endMs": 51659,
+      "startFrame": 1188,
+      "endFrame": 1550,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u18a3_ozet",
+          "lang": "tr",
+          "text": "Her cümlede önce fiile ve edata bak; ek otomatik olarak gelir.",
+          "startMs": 39585,
+          "endMs": 43270,
+          "startFrame": 1188,
+          "endFrame": 1298
+        },
+        {
+          "index": 7,
+          "sahneId": "u18a3_ozet",
+          "lang": "tr",
+          "text": "Özetle sportom, bez šećera, u Beograd ve u Beogradu. Her edatı ve fiili kendi hâl ekiyle birlikte söylemeye alış.",
+          "startMs": 43510,
+          "endMs": 51339,
+          "startFrame": 1305,
+          "endFrame": 1540
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18a3_kopru",
+      "lang": "tr",
+      "text": "Her edat ve fiil kendi hâlini ister: baviti se, sa ve araçlar Instrumental (fudbalom, mlekom, vozom.)",
+      "startMs": 220,
+      "endMs": 7465,
+      "startFrame": 7,
+      "endFrame": 224
+    },
+    {
+      "index": 2,
+      "sahneId": "u18a3_kopru",
+      "lang": "tr",
+      "text": "Bez ve beşten büyük sayılar Genitiv alır (bez šećera, pet dana), yön Akuzativ, konum Lokativ olur.",
+      "startMs": 7705,
+      "endMs": 14489,
+      "startFrame": 231,
+      "endFrame": 435
+    },
+    {
+      "index": 3,
+      "sahneId": "u18a3_tahmin",
+      "lang": "tr",
+      "text": "Baviti se fiilini yalın isimle kurmak en sık rastlanan A2 hatasıdır.",
+      "startMs": 14809,
+      "endMs": 19305,
+      "startFrame": 444,
+      "endFrame": 579
+    },
+    {
+      "index": 4,
+      "sahneId": "u18a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Futbolla ilgileniyorum cümlesi hangisidir? Birinci seçenek: Bavim se fudbal. İkinci seçenek: Bavim se fudbalom. Hangisi doğru, düşün!",
+      "startMs": 19525,
+      "endMs": 31084,
+      "startFrame": 586,
+      "endFrame": 933
+    },
+    {
+      "index": 5,
+      "sahneId": "u18a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Bavim se fudbalom. Çünkü baviti se her zaman Instrumental ister.",
+      "startMs": 32634,
+      "endMs": 39265,
+      "startFrame": 979,
+      "endFrame": 1178
+    },
+    {
+      "index": 6,
+      "sahneId": "u18a3_ozet",
+      "lang": "tr",
+      "text": "Her cümlede önce fiile ve edata bak; ek otomatik olarak gelir.",
+      "startMs": 39585,
+      "endMs": 43270,
+      "startFrame": 1188,
+      "endFrame": 1298
+    },
+    {
+      "index": 7,
+      "sahneId": "u18a3_ozet",
+      "lang": "tr",
+      "text": "Özetle sportom, bez šećera, u Beograd ve u Beogradu. Her edatı ve fiili kendi hâl ekiyle birlikte söylemeye alış.",
+      "startMs": 43510,
+      "endMs": 51339,
+      "startFrame": 1305,
+      "endFrame": 1540
+    }
+  ]
+}

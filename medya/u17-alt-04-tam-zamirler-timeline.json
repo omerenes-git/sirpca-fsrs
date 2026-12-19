@@ -1,0 +1,189 @@
+{
+  "id": "u17-alt-04-tam-zamirler",
+  "unite": "unite-17",
+  "baslik": "Vurgulu (Tam) ve Kısa (Klitik) Zamirler",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51797,
+  "durationInFrames": 1554,
+  "sahneler": [
+    {
+      "id": "u17a4_donusum",
+      "baslik": "1. Kısa ↔ Tam Biçim",
+      "altyaziBaslik": "me → mene · ti → tebi · mu → njemu (edat & vurgu)",
+      "ornekSr": "Meni se ovo sviđa, a njemu ne.",
+      "startMs": 220,
+      "endMs": 15807,
+      "startFrame": 7,
+      "endFrame": 474,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u17a4_donusum",
+          "lang": "tr",
+          "text": "Normal cümle içinde kısa zamirler ikinci sırada yaşar: Vidim ga. ve Dajem mu knjigu.",
+          "startMs": 220,
+          "endMs": 5843,
+          "startFrame": 7,
+          "endFrame": 175
+        },
+        {
+          "index": 2,
+          "sahneId": "u17a4_donusum",
+          "lang": "tr",
+          "text": "Ama za, kod, bez, od, o, prema edatlarından sonra ya da vurgu için cümle başında mutlaka tam biçim gelir: za mene, kod tebe, Meni se sviđa.",
+          "startMs": 6083,
+          "endMs": 15487,
+          "startFrame": 182,
+          "endFrame": 465
+        }
+      ]
+    },
+    {
+      "id": "u17a4_tahmin",
+      "baslik": "2. Cümle Başı Vurgu Tuzağı",
+      "altyaziBaslik": "Meni se sviđa (Mi se sviđa değil) · Aktif Tahmin",
+      "ornekSr": "Meni se ovo sviđa.",
+      "startMs": 15807,
+      "endMs": 43940,
+      "startFrame": 474,
+      "endFrame": 1318,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u17a4_tahmin",
+          "lang": "tr",
+          "text": "Kısa zamir asla cümle başına gelmez; karşıtlık yaparken tam biçime geçilir.",
+          "startMs": 15807,
+          "endMs": 20298,
+          "startFrame": 474,
+          "endFrame": 609
+        },
+        {
+          "index": 4,
+          "sahneId": "u17a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bu benim hoşuma gidiyor ama onun gitmiyor cümlesi hangisidir? Birinci seçenek: Mi se ovo sviđa, a mu ne. İkinci seçenek: Meni se ovo sviđa, a njemu ne. Hangisi doğru, düşün!",
+          "startMs": 20518,
+          "endMs": 35074,
+          "startFrame": 616,
+          "endFrame": 1052
+        },
+        {
+          "index": 5,
+          "sahneId": "u17a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Meni se ovo sviđa, a njemu ne. Vurgulu Dativ meni ve njemu olur.",
+          "startMs": 36624,
+          "endMs": 43620,
+          "startFrame": 1099,
+          "endFrame": 1309
+        }
+      ]
+    },
+    {
+      "id": "u17a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "za mene · kod njega · prema tebi",
+      "ornekSr": "Idem kod nje posle posla.",
+      "startMs": 43940,
+      "endMs": 51797,
+      "startFrame": 1318,
+      "endFrame": 1554,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u17a4_ozet",
+          "lang": "tr",
+          "text": "Tek bir kural hatırla: edat gördüğün anda uzun zamire geç.",
+          "startMs": 43940,
+          "endMs": 47504,
+          "startFrame": 1318,
+          "endFrame": 1425
+        },
+        {
+          "index": 7,
+          "sahneId": "u17a4_ozet",
+          "lang": "tr",
+          "text": "Özetle za mene, bez tebe, kod njega, prema njoj.",
+          "startMs": 47744,
+          "endMs": 51477,
+          "startFrame": 1432,
+          "endFrame": 1544
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u17a4_donusum",
+      "lang": "tr",
+      "text": "Normal cümle içinde kısa zamirler ikinci sırada yaşar: Vidim ga. ve Dajem mu knjigu.",
+      "startMs": 220,
+      "endMs": 5843,
+      "startFrame": 7,
+      "endFrame": 175
+    },
+    {
+      "index": 2,
+      "sahneId": "u17a4_donusum",
+      "lang": "tr",
+      "text": "Ama za, kod, bez, od, o, prema edatlarından sonra ya da vurgu için cümle başında mutlaka tam biçim gelir: za mene, kod tebe, Meni se sviđa.",
+      "startMs": 6083,
+      "endMs": 15487,
+      "startFrame": 182,
+      "endFrame": 465
+    },
+    {
+      "index": 3,
+      "sahneId": "u17a4_tahmin",
+      "lang": "tr",
+      "text": "Kısa zamir asla cümle başına gelmez; karşıtlık yaparken tam biçime geçilir.",
+      "startMs": 15807,
+      "endMs": 20298,
+      "startFrame": 474,
+      "endFrame": 609
+    },
+    {
+      "index": 4,
+      "sahneId": "u17a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu benim hoşuma gidiyor ama onun gitmiyor cümlesi hangisidir? Birinci seçenek: Mi se ovo sviđa, a mu ne. İkinci seçenek: Meni se ovo sviđa, a njemu ne. Hangisi doğru, düşün!",
+      "startMs": 20518,
+      "endMs": 35074,
+      "startFrame": 616,
+      "endFrame": 1052
+    },
+    {
+      "index": 5,
+      "sahneId": "u17a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Meni se ovo sviđa, a njemu ne. Vurgulu Dativ meni ve njemu olur.",
+      "startMs": 36624,
+      "endMs": 43620,
+      "startFrame": 1099,
+      "endFrame": 1309
+    },
+    {
+      "index": 6,
+      "sahneId": "u17a4_ozet",
+      "lang": "tr",
+      "text": "Tek bir kural hatırla: edat gördüğün anda uzun zamire geç.",
+      "startMs": 43940,
+      "endMs": 47504,
+      "startFrame": 1318,
+      "endFrame": 1425
+    },
+    {
+      "index": 7,
+      "sahneId": "u17a4_ozet",
+      "lang": "tr",
+      "text": "Özetle za mene, bez tebe, kod njega, prema njoj.",
+      "startMs": 47744,
+      "endMs": 51477,
+      "startFrame": 1432,
+      "endFrame": 1544
+    }
+  ]
+}

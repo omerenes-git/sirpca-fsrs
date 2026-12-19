@@ -1,0 +1,293 @@
+{
+  "id": "u15-seyahat-tatil-otel",
+  "unite": "unite-15",
+  "baslik": "Seyahat, Tatil ve Otel: Perfekat, Yön/Yer, Süre ve Topluluk Sayıları",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 110847,
+  "durationInFrames": 3326,
+  "sahneler": [
+    {
+      "id": "u15_perfekat_kopru",
+      "baslik": "1. Seyahat Perfekatı",
+      "altyaziBaslik": "Putovao sam / Putovala sam · Vratili smo se · je düşüşü",
+      "ornekSr": "Prošlog leta sam putovao u Novi Sad i vratio se vozom.",
+      "startMs": 220,
+      "endMs": 20694,
+      "startFrame": 7,
+      "endFrame": 621,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u15_perfekat_kopru",
+          "lang": "tr",
+          "text": "Seyahat anılarını anlatırken geçmiş zaman yani Perfekat kullanırız. Erkek konuşmacı Putovao sam ve Išao sam, kadın konuşmacı ise Putovala sam ve Išla sam der.",
+          "startMs": 220,
+          "endMs": 12409,
+          "startFrame": 7,
+          "endFrame": 372
+        },
+        {
+          "index": 2,
+          "sahneId": "u15_perfekat_kopru",
+          "lang": "tr",
+          "text": "Dönüşlü fiillerde üçüncü tekil şahısta je yardımcı fiili düşer: Prijavio se u hotel. ve Odmorila se na plaži.",
+          "startMs": 12649,
+          "endMs": 20374,
+          "startFrame": 379,
+          "endFrame": 611
+        }
+      ]
+    },
+    {
+      "id": "u15_yon_yer_donusum",
+      "baslik": "2. Yön vs Yer & Araç",
+      "altyaziBaslik": "Idem u Beograd (Akuzativ) · Bio sam u Beogradu (Lokativ) · vozom",
+      "ornekSr": "Putovao sam vozom u Suboticu, a bio sam u centru.",
+      "startMs": 20694,
+      "endMs": 42229,
+      "startFrame": 621,
+      "endFrame": 1267,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u15_yon_yer_donusum",
+          "lang": "tr",
+          "text": "Sırpçada hareket yönü ve bulunulan yer aynı edatla ama farklı hâlle anlatılır. Bir yere giderken u Beograd ve na more gibi Akuzativ kullanılır.",
+          "startMs": 20694,
+          "endMs": 30924,
+          "startFrame": 621,
+          "endFrame": 928
+        },
+        {
+          "index": 4,
+          "sahneId": "u15_yon_yer_donusum",
+          "lang": "tr",
+          "text": "Orada bulunurken ise Lokativ devreye girer: Bio sam u Beogradu. ve Bili smo na moru. Ulaşım aracı ise edatsız Instrumental alır: vozom, avionom, autobusom.",
+          "startMs": 31164,
+          "endMs": 41909,
+          "startFrame": 935,
+          "endFrame": 1257
+        }
+      ]
+    },
+    {
+      "id": "u15_yon_tahmin",
+      "baslik": "3. Yön & Lokativ Tuzağı",
+      "altyaziBaslik": "Putujem u Beograd (u Beogradu değil) · dve noći (Aktif Tahmin)",
+      "ornekSr": "Putujem u Beograd na tri dana.",
+      "startMs": 42229,
+      "endMs": 71095,
+      "startFrame": 1267,
+      "endFrame": 2133,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u15_yon_tahmin",
+          "lang": "tr",
+          "text": "Türkçede yönelme ve bulunma ekleri farklıdır; Sırpçada da hareket fiiliyle Lokativ eklemek en yaygın hatadır.",
+          "startMs": 42229,
+          "endMs": 48172,
+          "startFrame": 1267,
+          "endFrame": 1445
+        },
+        {
+          "index": 6,
+          "sahneId": "u15_yon_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yarın Belgrad'a gidiyorum cümlesi hangisidir? Birinci seçenek: Sutra putujem u Beogradu. İkinci seçenek: Sutra putujem u Beograd. Hangisi doğru, düşün!",
+          "startMs": 48392,
+          "endMs": 60801,
+          "startFrame": 1452,
+          "endFrame": 1824
+        },
+        {
+          "index": 7,
+          "sahneId": "u15_yon_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Sutra putujem u Beograd. Hareket yönünde cansız eril isim yalın kalır; Lokativ yalnız orada bulunurken kullanılır.",
+          "startMs": 62351,
+          "endMs": 70775,
+          "startFrame": 1871,
+          "endFrame": 2123
+        }
+      ]
+    },
+    {
+      "id": "u15_sure_zaman",
+      "baslik": "4. Süre & Topluluk Sayıları",
+      "altyaziBaslik": "jednu noć · dve noći · pet dana · dvoje dece / oboje",
+      "ornekSr": "Ostali smo dve noći, a putovalo je nas dvoje.",
+      "startMs": 71095,
+      "endMs": 92208,
+      "startFrame": 2133,
+      "endFrame": 2766,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u15_sure_zaman",
+          "lang": "tr",
+          "text": "Süre belirtirken sayı uyumu çok nettir: jednu noć, dve noći, tri dana ve beşten itibaren Genitiv çoğul pet dana, sedam noći.",
+          "startMs": 71095,
+          "endMs": 80071,
+          "startFrame": 2133,
+          "endFrame": 2402
+        },
+        {
+          "index": 9,
+          "sahneId": "u15_sure_zaman",
+          "lang": "tr",
+          "text": "Karma cinsiyetli kişilerde ve çift ifadelerinde topluluk sayıları devreye girer: dvoje dece, troje prijatelja ve ikisi de anlamında oboje. Fiil genelde tekil nötr gelir: Oboje je došlo.",
+          "startMs": 80311,
+          "endMs": 91888,
+          "startFrame": 2409,
+          "endFrame": 2757
+        }
+      ]
+    },
+    {
+      "id": "u15_ozet",
+      "baslik": "5. Ünite 15 Özeti",
+      "altyaziBaslik": "rezervacija · pasoš · u hotelu · Oboje smo tu",
+      "ornekSr": "Imam rezervaciju na dve noći za dvoje odraslih.",
+      "startMs": 92208,
+      "endMs": 110847,
+      "startFrame": 2766,
+      "endFrame": 3326,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u15_ozet",
+          "lang": "tr",
+          "text": "Otel resepsiyonunda Imam rezervaciju na dve noći. ve Mogu li da se prijavim? kalıpları işini hemen çözer.",
+          "startMs": 92208,
+          "endMs": 99241,
+          "startFrame": 2766,
+          "endFrame": 2977
+        },
+        {
+          "index": 11,
+          "sahneId": "u15_ozet",
+          "lang": "tr",
+          "text": "Özetle geçmişte putovao/putovala sam, yönde u Beograd, yerde u Beogradu, araçta vozom ve karma çiftte dvoje / oboje kullanıyoruz.",
+          "startMs": 99481,
+          "endMs": 110487,
+          "startFrame": 2984,
+          "endFrame": 3315
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15_perfekat_kopru",
+      "lang": "tr",
+      "text": "Seyahat anılarını anlatırken geçmiş zaman yani Perfekat kullanırız. Erkek konuşmacı Putovao sam ve Išao sam, kadın konuşmacı ise Putovala sam ve Išla sam der.",
+      "startMs": 220,
+      "endMs": 12409,
+      "startFrame": 7,
+      "endFrame": 372
+    },
+    {
+      "index": 2,
+      "sahneId": "u15_perfekat_kopru",
+      "lang": "tr",
+      "text": "Dönüşlü fiillerde üçüncü tekil şahısta je yardımcı fiili düşer: Prijavio se u hotel. ve Odmorila se na plaži.",
+      "startMs": 12649,
+      "endMs": 20374,
+      "startFrame": 379,
+      "endFrame": 611
+    },
+    {
+      "index": 3,
+      "sahneId": "u15_yon_yer_donusum",
+      "lang": "tr",
+      "text": "Sırpçada hareket yönü ve bulunulan yer aynı edatla ama farklı hâlle anlatılır. Bir yere giderken u Beograd ve na more gibi Akuzativ kullanılır.",
+      "startMs": 20694,
+      "endMs": 30924,
+      "startFrame": 621,
+      "endFrame": 928
+    },
+    {
+      "index": 4,
+      "sahneId": "u15_yon_yer_donusum",
+      "lang": "tr",
+      "text": "Orada bulunurken ise Lokativ devreye girer: Bio sam u Beogradu. ve Bili smo na moru. Ulaşım aracı ise edatsız Instrumental alır: vozom, avionom, autobusom.",
+      "startMs": 31164,
+      "endMs": 41909,
+      "startFrame": 935,
+      "endFrame": 1257
+    },
+    {
+      "index": 5,
+      "sahneId": "u15_yon_tahmin",
+      "lang": "tr",
+      "text": "Türkçede yönelme ve bulunma ekleri farklıdır; Sırpçada da hareket fiiliyle Lokativ eklemek en yaygın hatadır.",
+      "startMs": 42229,
+      "endMs": 48172,
+      "startFrame": 1267,
+      "endFrame": 1445
+    },
+    {
+      "index": 6,
+      "sahneId": "u15_yon_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın Belgrad'a gidiyorum cümlesi hangisidir? Birinci seçenek: Sutra putujem u Beogradu. İkinci seçenek: Sutra putujem u Beograd. Hangisi doğru, düşün!",
+      "startMs": 48392,
+      "endMs": 60801,
+      "startFrame": 1452,
+      "endFrame": 1824
+    },
+    {
+      "index": 7,
+      "sahneId": "u15_yon_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Sutra putujem u Beograd. Hareket yönünde cansız eril isim yalın kalır; Lokativ yalnız orada bulunurken kullanılır.",
+      "startMs": 62351,
+      "endMs": 70775,
+      "startFrame": 1871,
+      "endFrame": 2123
+    },
+    {
+      "index": 8,
+      "sahneId": "u15_sure_zaman",
+      "lang": "tr",
+      "text": "Süre belirtirken sayı uyumu çok nettir: jednu noć, dve noći, tri dana ve beşten itibaren Genitiv çoğul pet dana, sedam noći.",
+      "startMs": 71095,
+      "endMs": 80071,
+      "startFrame": 2133,
+      "endFrame": 2402
+    },
+    {
+      "index": 9,
+      "sahneId": "u15_sure_zaman",
+      "lang": "tr",
+      "text": "Karma cinsiyetli kişilerde ve çift ifadelerinde topluluk sayıları devreye girer: dvoje dece, troje prijatelja ve ikisi de anlamında oboje. Fiil genelde tekil nötr gelir: Oboje je došlo.",
+      "startMs": 80311,
+      "endMs": 91888,
+      "startFrame": 2409,
+      "endFrame": 2757
+    },
+    {
+      "index": 10,
+      "sahneId": "u15_ozet",
+      "lang": "tr",
+      "text": "Otel resepsiyonunda Imam rezervaciju na dve noći. ve Mogu li da se prijavim? kalıpları işini hemen çözer.",
+      "startMs": 92208,
+      "endMs": 99241,
+      "startFrame": 2766,
+      "endFrame": 2977
+    },
+    {
+      "index": 11,
+      "sahneId": "u15_ozet",
+      "lang": "tr",
+      "text": "Özetle geçmişte putovao/putovala sam, yönde u Beograd, yerde u Beogradu, araçta vozom ve karma çiftte dvoje / oboje kullanıyoruz.",
+      "startMs": 99481,
+      "endMs": 110487,
+      "startFrame": 2984,
+      "endFrame": 3315
+    }
+  ]
+}

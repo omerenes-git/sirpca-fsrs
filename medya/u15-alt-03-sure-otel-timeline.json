@@ -1,0 +1,189 @@
+{
+  "id": "u15-alt-03-sure-otel",
+  "unite": "unite-15",
+  "baslik": "Süre Uyumu (dve noći / pet dana) ve Otel Rezervasyonu",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52920,
+  "durationInFrames": 1588,
+  "sahneler": [
+    {
+      "id": "u15a3_kopru",
+      "baslik": "1. Gün & Gece Uyumu",
+      "altyaziBaslik": "jednu noć · dve noći · pet dana · na + süre",
+      "ornekSr": "Imam rezervaciju na dve noći za jednu osobu.",
+      "startMs": 220,
+      "endMs": 15013,
+      "startFrame": 7,
+      "endFrame": 450,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u15a3_kopru",
+          "lang": "tr",
+          "text": "Sırpçada gece sözcüğü dişil ve ünsüzle biter: bir gece jednu noć, iki gece dve noći, beş gece pet noći.",
+          "startMs": 220,
+          "endMs": 7923,
+          "startFrame": 7,
+          "endFrame": 238
+        },
+        {
+          "index": 2,
+          "sahneId": "u15a3_kopru",
+          "lang": "tr",
+          "text": "Rezervasyon süresi na edatıyla söylenir: soba na tri dana ve rezervacija na dve noći.",
+          "startMs": 8163,
+          "endMs": 14693,
+          "startFrame": 245,
+          "endFrame": 441
+        }
+      ]
+    },
+    {
+      "id": "u15a3_tahmin",
+      "baslik": "2. dva / dve noći Tuzağı",
+      "altyaziBaslik": "dve noći (dva noći değil) · Aktif Tahmin",
+      "ornekSr": "Ostajemo dve noći.",
+      "startMs": 15013,
+      "endMs": 40281,
+      "startFrame": 450,
+      "endFrame": 1208,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u15a3_tahmin",
+          "lang": "tr",
+          "text": "Noć ünsüzle bittiği için öğrenciler onu eril sanıp dva der ama aslında dişildir.",
+          "startMs": 15013,
+          "endMs": 20459,
+          "startFrame": 450,
+          "endFrame": 614
+        },
+        {
+          "index": 4,
+          "sahneId": "u15a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İki gece kalıyoruz cümlesi hangisidir? Birinci seçenek: Ostajemo dva noći. İkinci seçenek: Ostajemo dve noći. Hangisi doğru, düşün!",
+          "startMs": 20679,
+          "endMs": 32365,
+          "startFrame": 620,
+          "endFrame": 971
+        },
+        {
+          "index": 5,
+          "sahneId": "u15a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ostajemo dve noći. Dişil iki sayısı her zaman dve olur.",
+          "startMs": 33915,
+          "endMs": 39961,
+          "startFrame": 1017,
+          "endFrame": 1199
+        }
+      ]
+    },
+    {
+      "id": "u15a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "na dve noći · na recepciji · pasoš",
+      "ornekSr": "Evo pasoša, mogu li da se prijavim?",
+      "startMs": 40281,
+      "endMs": 52920,
+      "startFrame": 1208,
+      "endFrame": 1588,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u15a3_ozet",
+          "lang": "tr",
+          "text": "Resepsiyonda prijava giriş, odjava çıkış ve doručak uključen kahvaltı dâhil demektir.",
+          "startMs": 40281,
+          "endMs": 47024,
+          "startFrame": 1208,
+          "endFrame": 1411
+        },
+        {
+          "index": 7,
+          "sahneId": "u15a3_ozet",
+          "lang": "tr",
+          "text": "Özetle na dve noći, na pet dana ve dve nedelje uyumuna dikkat ediyoruz.",
+          "startMs": 47264,
+          "endMs": 52600,
+          "startFrame": 1418,
+          "endFrame": 1578
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15a3_kopru",
+      "lang": "tr",
+      "text": "Sırpçada gece sözcüğü dişil ve ünsüzle biter: bir gece jednu noć, iki gece dve noći, beş gece pet noći.",
+      "startMs": 220,
+      "endMs": 7923,
+      "startFrame": 7,
+      "endFrame": 238
+    },
+    {
+      "index": 2,
+      "sahneId": "u15a3_kopru",
+      "lang": "tr",
+      "text": "Rezervasyon süresi na edatıyla söylenir: soba na tri dana ve rezervacija na dve noći.",
+      "startMs": 8163,
+      "endMs": 14693,
+      "startFrame": 245,
+      "endFrame": 441
+    },
+    {
+      "index": 3,
+      "sahneId": "u15a3_tahmin",
+      "lang": "tr",
+      "text": "Noć ünsüzle bittiği için öğrenciler onu eril sanıp dva der ama aslında dişildir.",
+      "startMs": 15013,
+      "endMs": 20459,
+      "startFrame": 450,
+      "endFrame": 614
+    },
+    {
+      "index": 4,
+      "sahneId": "u15a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İki gece kalıyoruz cümlesi hangisidir? Birinci seçenek: Ostajemo dva noći. İkinci seçenek: Ostajemo dve noći. Hangisi doğru, düşün!",
+      "startMs": 20679,
+      "endMs": 32365,
+      "startFrame": 620,
+      "endFrame": 971
+    },
+    {
+      "index": 5,
+      "sahneId": "u15a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ostajemo dve noći. Dişil iki sayısı her zaman dve olur.",
+      "startMs": 33915,
+      "endMs": 39961,
+      "startFrame": 1017,
+      "endFrame": 1199
+    },
+    {
+      "index": 6,
+      "sahneId": "u15a3_ozet",
+      "lang": "tr",
+      "text": "Resepsiyonda prijava giriş, odjava çıkış ve doručak uključen kahvaltı dâhil demektir.",
+      "startMs": 40281,
+      "endMs": 47024,
+      "startFrame": 1208,
+      "endFrame": 1411
+    },
+    {
+      "index": 7,
+      "sahneId": "u15a3_ozet",
+      "lang": "tr",
+      "text": "Özetle na dve noći, na pet dana ve dve nedelje uyumuna dikkat ediyoruz.",
+      "startMs": 47264,
+      "endMs": 52600,
+      "startFrame": 1418,
+      "endFrame": 1578
+    }
+  ]
+}

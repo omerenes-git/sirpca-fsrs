@@ -1,0 +1,189 @@
+{
+  "id": "u16-alt-02-sa-bez",
+  "unite": "unite-16",
+  "baslik": "sa + Instrumental ve bez + Genitiv",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 54292,
+  "durationInFrames": 1629,
+  "sahneler": [
+    {
+      "id": "u16a2_donusum",
+      "baslik": "1. sa ↔ bez",
+      "altyaziBaslik": "sa mlekom / sa pirinčem · bez šećera / bez luka",
+      "ornekSr": "Sa kojim prilogom želite meso?",
+      "startMs": 220,
+      "endMs": 14492,
+      "startFrame": 7,
+      "endFrame": 435,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u16a2_donusum",
+          "lang": "tr",
+          "text": "Yanında olsun derken sa ile Instrumental kur: sa mlekom, sa sirom, yumuşak ünsüzde sa pirinčem.",
+          "startMs": 220,
+          "endMs": 7508,
+          "startFrame": 7,
+          "endFrame": 225
+        },
+        {
+          "index": 2,
+          "sahneId": "u16a2_donusum",
+          "lang": "tr",
+          "text": "Olmasın derken bez ile Genitiv kur: bez šećera, bez luka, dişil tuzda bez soli.",
+          "startMs": 7748,
+          "endMs": 14172,
+          "startFrame": 232,
+          "endFrame": 425
+        }
+      ]
+    },
+    {
+      "id": "u16a2_tahmin",
+      "baslik": "2. sa / bez Hâl Tuzağı",
+      "altyaziBaslik": "sa mlekom / bez luka · Aktif Tahmin",
+      "ornekSr": "Molim salatu bez luka.",
+      "startMs": 14492,
+      "endMs": 39037,
+      "startFrame": 435,
+      "endFrame": 1171,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u16a2_tahmin",
+          "lang": "tr",
+          "text": "sa ve bez edatlarını birbirinin hâliyle karıştırmak sık görülür.",
+          "startMs": 14492,
+          "endMs": 18756,
+          "startFrame": 435,
+          "endFrame": 563
+        },
+        {
+          "index": 4,
+          "sahneId": "u16a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Soğansız salata cümlesi hangisidir? Birinci seçenek: Salata bez lukom. İkinci seçenek: Salata bez luka. Hangisi doğru, düşün!",
+          "startMs": 18976,
+          "endMs": 30391,
+          "startFrame": 569,
+          "endFrame": 912
+        },
+        {
+          "index": 5,
+          "sahneId": "u16a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Salata bez luka. bez asla Instrumental almaz, her zaman Genitiv alır.",
+          "startMs": 31941,
+          "endMs": 38717,
+          "startFrame": 958,
+          "endFrame": 1162
+        }
+      ]
+    },
+    {
+      "id": "u16a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Sa kojim prilogom? · sa / bez",
+      "ornekSr": "Sa kojim prilogom? Sa krompirom.",
+      "startMs": 39037,
+      "endMs": 54292,
+      "startFrame": 1171,
+      "endFrame": 1629,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u16a2_ozet",
+          "lang": "tr",
+          "text": "Sırpçada prilog eril isimdir; bu yüzden garson Sa kojim prilogom? diye sorar.",
+          "startMs": 39037,
+          "endMs": 44707,
+          "startFrame": 1171,
+          "endFrame": 1341
+        },
+        {
+          "index": 7,
+          "sahneId": "u16a2_ozet",
+          "lang": "tr",
+          "text": "Özetle sa Instrumental, bez ise Genitiv ister; günlük örnekler: kafa sa mlekom, čaj bez šećera, salata bez luka.",
+          "startMs": 44947,
+          "endMs": 53972,
+          "startFrame": 1348,
+          "endFrame": 1619
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16a2_donusum",
+      "lang": "tr",
+      "text": "Yanında olsun derken sa ile Instrumental kur: sa mlekom, sa sirom, yumuşak ünsüzde sa pirinčem.",
+      "startMs": 220,
+      "endMs": 7508,
+      "startFrame": 7,
+      "endFrame": 225
+    },
+    {
+      "index": 2,
+      "sahneId": "u16a2_donusum",
+      "lang": "tr",
+      "text": "Olmasın derken bez ile Genitiv kur: bez šećera, bez luka, dişil tuzda bez soli.",
+      "startMs": 7748,
+      "endMs": 14172,
+      "startFrame": 232,
+      "endFrame": 425
+    },
+    {
+      "index": 3,
+      "sahneId": "u16a2_tahmin",
+      "lang": "tr",
+      "text": "sa ve bez edatlarını birbirinin hâliyle karıştırmak sık görülür.",
+      "startMs": 14492,
+      "endMs": 18756,
+      "startFrame": 435,
+      "endFrame": 563
+    },
+    {
+      "index": 4,
+      "sahneId": "u16a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Soğansız salata cümlesi hangisidir? Birinci seçenek: Salata bez lukom. İkinci seçenek: Salata bez luka. Hangisi doğru, düşün!",
+      "startMs": 18976,
+      "endMs": 30391,
+      "startFrame": 569,
+      "endFrame": 912
+    },
+    {
+      "index": 5,
+      "sahneId": "u16a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Salata bez luka. bez asla Instrumental almaz, her zaman Genitiv alır.",
+      "startMs": 31941,
+      "endMs": 38717,
+      "startFrame": 958,
+      "endFrame": 1162
+    },
+    {
+      "index": 6,
+      "sahneId": "u16a2_ozet",
+      "lang": "tr",
+      "text": "Sırpçada prilog eril isimdir; bu yüzden garson Sa kojim prilogom? diye sorar.",
+      "startMs": 39037,
+      "endMs": 44707,
+      "startFrame": 1171,
+      "endFrame": 1341
+    },
+    {
+      "index": 7,
+      "sahneId": "u16a2_ozet",
+      "lang": "tr",
+      "text": "Özetle sa Instrumental, bez ise Genitiv ister; günlük örnekler: kafa sa mlekom, čaj bez šećera, salata bez luka.",
+      "startMs": 44947,
+      "endMs": 53972,
+      "startFrame": 1348,
+      "endFrame": 1619
+    }
+  ]
+}

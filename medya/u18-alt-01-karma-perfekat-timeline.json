@@ -1,0 +1,189 @@
+{
+  "id": "u18-alt-01-karma-perfekat",
+  "unite": "unite-18",
+  "baslik": "Karma Perfekat — İş, Hobi ve Seyahat (Ü13–17)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52430,
+  "durationInFrames": 1573,
+  "sahneler": [
+    {
+      "id": "u18a1_kopru",
+      "baslik": "1. Klitik ve Dönüşlü",
+      "altyaziBaslik": "Radio sam · Prijavila se · Nisam",
+      "ornekSr": "Juče sam radio, a Ana se prijavila u hotel.",
+      "startMs": 220,
+      "endMs": 14534,
+      "startFrame": 7,
+      "endFrame": 436,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u18a1_kopru",
+          "lang": "tr",
+          "text": "Karma geçmiş zaman cümlelerinde üç altın kontrol var: sam/si/je ikinci sırada, cinsiyet ortaçta, üçüncü tekil dönüşlüde je düşmüş.",
+          "startMs": 220,
+          "endMs": 9978,
+          "startFrame": 7,
+          "endFrame": 299
+        },
+        {
+          "index": 2,
+          "sahneId": "u18a1_kopru",
+          "lang": "tr",
+          "text": "Olumsuzda ise vurgulu nisam rahatça cümle başında durabilir.",
+          "startMs": 10218,
+          "endMs": 14214,
+          "startFrame": 307,
+          "endFrame": 426
+        }
+      ]
+    },
+    {
+      "id": "u18a1_tahmin",
+      "baslik": "2. Klitik Başta Tuzağı",
+      "altyaziBaslik": "Radio sam ceo dan (Sam radio değil) · Aktif Tahmin",
+      "ornekSr": "Radio sam ceo dan.",
+      "startMs": 14534,
+      "endMs": 37975,
+      "startFrame": 436,
+      "endFrame": 1139,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u18a1_tahmin",
+          "lang": "tr",
+          "text": "En temel ama en sık tekrarlanan hata yardımcı fiille cümleye başlamaktır.",
+          "startMs": 14534,
+          "endMs": 18750,
+          "startFrame": 436,
+          "endFrame": 562
+        },
+        {
+          "index": 4,
+          "sahneId": "u18a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bütün gün çalıştım cümlesi hangisidir? Birinci seçenek: Sam radio ceo dan. İkinci seçenek: Radio sam ceo dan. Hangisi doğru, düşün!",
+          "startMs": 18970,
+          "endMs": 30567,
+          "startFrame": 569,
+          "endFrame": 917
+        },
+        {
+          "index": 5,
+          "sahneId": "u18a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Radio sam ceo dan. Kısa sam cümle başında kalamaz.",
+          "startMs": 32117,
+          "endMs": 37655,
+          "startFrame": 964,
+          "endFrame": 1130
+        }
+      ]
+    },
+    {
+      "id": "u18a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sam 2. sırada · je düşer",
+      "ornekSr": "Bila sam na sastanku i javila sam se.",
+      "startMs": 37975,
+      "endMs": 52430,
+      "startFrame": 1139,
+      "endFrame": 1573,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u18a1_ozet",
+          "lang": "tr",
+          "text": "Dönüşlü fiilde birinci tekilde sam ile se birlikte bulunur: Javila sam se.",
+          "startMs": 37975,
+          "endMs": 43328,
+          "startFrame": 1139,
+          "endFrame": 1300
+        },
+        {
+          "index": 7,
+          "sahneId": "u18a1_ozet",
+          "lang": "tr",
+          "text": "Üçüncü tekilde ise yalnız se kalır: Javila se. İş ve tatilde sık kullanılan putovao sam, radio sam kalıplarını pekiştir.",
+          "startMs": 43568,
+          "endMs": 52110,
+          "startFrame": 1307,
+          "endFrame": 1563
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18a1_kopru",
+      "lang": "tr",
+      "text": "Karma geçmiş zaman cümlelerinde üç altın kontrol var: sam/si/je ikinci sırada, cinsiyet ortaçta, üçüncü tekil dönüşlüde je düşmüş.",
+      "startMs": 220,
+      "endMs": 9978,
+      "startFrame": 7,
+      "endFrame": 299
+    },
+    {
+      "index": 2,
+      "sahneId": "u18a1_kopru",
+      "lang": "tr",
+      "text": "Olumsuzda ise vurgulu nisam rahatça cümle başında durabilir.",
+      "startMs": 10218,
+      "endMs": 14214,
+      "startFrame": 307,
+      "endFrame": 426
+    },
+    {
+      "index": 3,
+      "sahneId": "u18a1_tahmin",
+      "lang": "tr",
+      "text": "En temel ama en sık tekrarlanan hata yardımcı fiille cümleye başlamaktır.",
+      "startMs": 14534,
+      "endMs": 18750,
+      "startFrame": 436,
+      "endFrame": 562
+    },
+    {
+      "index": 4,
+      "sahneId": "u18a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bütün gün çalıştım cümlesi hangisidir? Birinci seçenek: Sam radio ceo dan. İkinci seçenek: Radio sam ceo dan. Hangisi doğru, düşün!",
+      "startMs": 18970,
+      "endMs": 30567,
+      "startFrame": 569,
+      "endFrame": 917
+    },
+    {
+      "index": 5,
+      "sahneId": "u18a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Radio sam ceo dan. Kısa sam cümle başında kalamaz.",
+      "startMs": 32117,
+      "endMs": 37655,
+      "startFrame": 964,
+      "endFrame": 1130
+    },
+    {
+      "index": 6,
+      "sahneId": "u18a1_ozet",
+      "lang": "tr",
+      "text": "Dönüşlü fiilde birinci tekilde sam ile se birlikte bulunur: Javila sam se.",
+      "startMs": 37975,
+      "endMs": 43328,
+      "startFrame": 1139,
+      "endFrame": 1300
+    },
+    {
+      "index": 7,
+      "sahneId": "u18a1_ozet",
+      "lang": "tr",
+      "text": "Üçüncü tekilde ise yalnız se kalır: Javila se. İş ve tatilde sık kullanılan putovao sam, radio sam kalıplarını pekiştir.",
+      "startMs": 43568,
+      "endMs": 52110,
+      "startFrame": 1307,
+      "endFrame": 1563
+    }
+  ]
+}

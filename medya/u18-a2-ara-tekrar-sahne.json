@@ -1,0 +1,530 @@
+{
+  "surum": 3,
+  "id": "u18-a2-ara-tekrar",
+  "unite": "unite-18",
+  "sahneler": [
+    {
+      "id": "u18_harita_kopru",
+      "baslik": "1. 5 Ünite Köprüsü",
+      "altyaziBaslik": "İş (Ü13) · Hobi (Ü14) · Seyahat (Ü15) · Restoran (Ü16) · Telefon (Ü17)",
+      "ornekSr": "Juče sam radio, a sutra ću putovati u Niš i javiću ti se.",
+      "startMs": 220,
+      "endMs": 17285,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Ünite 13–17 Büyük Sentez Köprüsü",
+        "etiket": "Perfekat + Futur I + Hâl + Klitik Sırası",
+        "trParca": "Büyük resim →",
+        "trFiil": "Zaman + Hâl + Klitik",
+        "slotlar": [
+          {
+            "metin": "Juče sam radio.",
+            "alt": "Perfekat",
+            "rol": "acc",
+            "gosterMs": 435
+          },
+          {
+            "metin": "Putovaću u Niš.",
+            "alt": "Futur + Akz",
+            "rol": "warn",
+            "gosterMs": 4701
+          },
+          {
+            "metin": "Javiću ti se.",
+            "alt": "ću+ti+se",
+            "rol": "ok",
+            "gosterMs": 8967
+          }
+        ],
+        "parantezBaslik": "5 ünitenin tamamı tek Wackernagel kuralına uyar.",
+        "parantezBasMs": 12507,
+        "parantezBitMs": 14725
+      }
+    },
+    {
+      "id": "u18_zaman_donusum",
+      "baslik": "2. Perfekat ↔ Futur I",
+      "altyaziBaslik": "-ti bitişik (uzeću, poslaću) · -ći ayrı (doći ću, ići ću)",
+      "ornekSr": "Juče sam uzeo kafu, sutra ću doći u pet.",
+      "startMs": 17285,
+      "endMs": 34212,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Perfekat ↔ Futur I Dönüşümü",
+        "durumlar": [
+          {
+            "ms": 17285,
+            "etiket": "Geçmiş Zaman (Perfekat)",
+            "aciklama": "Klitik sam 2. sırada; dönüşlü 3. tekilde je düşer.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Radio sam / Radila sam.",
+                "alt": "erkek/kadın",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Odmorio se. / Prijavila se.",
+                "alt": "je düşer",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 25748,
+            "etiket": "Gelecek Zaman (Futur I)",
+            "aciklama": "-ti bitişik · -ći ayrı · olumsuz neću.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Uzeću / Poslaću / Radiću.",
+                "alt": "-ti bitişik",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Doći ću / Ići ću / Neću doći.",
+                "alt": "-ći ayrı",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u18_hata_tahmin",
+      "baslik": "3. 7 Kritik Hata Tuzağı",
+      "altyaziBaslik": "Volim da čitam · Pozvaću te · bez šećera (Aktif Tahmin)",
+      "ornekSr": "Volim da čitam i pozvaću te.",
+      "startMs": 34212,
+      "endMs": 65220,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Hâl Hatası Çift Tuzağı",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Pozvaću ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ti",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ... bez ",
+                "rol": "notr"
+              },
+              {
+                "metin": "šećer",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 34488
+          },
+          {
+            "baslik": "✓ pozvati + Akz · bez + Gen",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Pozvaću ",
+                "rol": "notr"
+              },
+              {
+                "metin": "te",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ... bez ",
+                "rol": "notr"
+              },
+              {
+                "metin": "šećera",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 40690
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Seni arayacağım, şekersiz içeceğim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Pozvaću ti sutra i piću kafu bez šećer."
+            },
+            {
+              "id": "dogru",
+              "metin": "Pozvaću te sutra i piću kafu bez šećera."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! te (Akuzativ) ve šećera (Genitiv) birlikte tam doğru.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Doğrusu: Pozvaću te sutra i piću kafu bez šećera.",
+          "kilitDurum": "Cevap: Pozvaću te sutra i piću kafu bez šećera.",
+          "kilitMesaj": "Cevap: Pozvaću te sutra i piću kafu bez šećera.",
+          "soruBasMs": 39957,
+          "geriSayimBasMs": 55858,
+          "geriSayimBitMs": 57408,
+          "cevapBasMs": 57408
+        }
+      }
+    },
+    {
+      "id": "u18_hal_zaman",
+      "baslik": "4. Dört Hâl Çizgisi",
+      "altyaziBaslik": "bavim se (Inst) · bez (Gen) · u Beograd (Akz) · u Beogradu (Lok)",
+      "ornekSr": "Bavim se sportom u Beogradu i putujem u Novi Sad.",
+      "startMs": 65220,
+      "endMs": 81484,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Ünite 13–17 Hâl Pusulası",
+        "etiket": "Inst · Gen · Akz · Lok",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Instrumental",
+            "ornekSr": "fudbalom · vozom",
+            "gosterMs": 65442
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Genitiv",
+            "ornekSr": "bez šećera · pet dana",
+            "gosterMs": 69508
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Akz vs Lok",
+            "ornekSr": "u Beograd ↔ u Beogradu",
+            "gosterMs": 73573
+          }
+        ]
+      }
+    },
+    {
+      "id": "u18_ozet",
+      "baslik": "5. Ünite 18 Özeti",
+      "altyaziBaslik": "Ovde Marko · Odmaraj se! · šezdeset četiri",
+      "ornekSr": "Ovde Marko. Neću da kasnim, doći ću u pet.",
+      "startMs": 81484,
+      "endMs": 93797,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Zamanlar",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Radio sam · Uzeću · Doći ću · Neću",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 81695
+          },
+          {
+            "baslik": "7 Hata Kalkanı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "da čitam · te vs ti · Ovde… · Odmaraj se!",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 84773
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 18 ALTIN ÖZET",
+        "ozetGosterMs": 90349,
+        "ozetParcalar": [
+          {
+            "metin": "klitik 2. sıra",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-ti / -ći",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "4 hâl tam",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18_harita_kopru",
+      "lang": "tr",
+      "text": "Bu ünite on üçten on yediye kadar öğrendiğimiz tüm yapıları tek cümlede birleştirir: geçmişte Juče sam radio, gelecekte Sutra ću putovati u Niš.",
+      "startMs": 220,
+      "endMs": 9497
+    },
+    {
+      "index": 2,
+      "sahneId": "u18_harita_kopru",
+      "lang": "tr",
+      "text": "Aynı akışta telefon sözünü ekleriz: i javiću ti se. Burada ću, ti ve se sırası hiç bozulmaz.",
+      "startMs": 9737,
+      "endMs": 16965
+    },
+    {
+      "index": 3,
+      "sahneId": "u18_zaman_donusum",
+      "lang": "tr",
+      "text": "Dünü anlatırken yardımcı fiil sam ile ortaç kurarız: Radio sam., dönüşlü üçüncü tekilde Prijavila se.",
+      "startMs": 17285,
+      "endMs": 24398
+    },
+    {
+      "index": 4,
+      "sahneId": "u18_zaman_donusum",
+      "lang": "tr",
+      "text": "Yarını anlatırken -ti bitişik (Uzeću, Poslaću), -ći ayrı yazılır (Doći ću, Ići ću), olumsuzda ise neću başa gelebilir.",
+      "startMs": 24638,
+      "endMs": 33892
+    },
+    {
+      "index": 5,
+      "sahneId": "u18_hata_tahmin",
+      "lang": "tr",
+      "text": "İlk beş A2 ünitesindeki en sık yapılan hata hâl ve da bağlacını karıştırmaktır.",
+      "startMs": 34212,
+      "endMs": 39737
+    },
+    {
+      "index": 6,
+      "sahneId": "u18_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın seni arayacağım ve kahveyi şekersiz içeceğim cümlesi hangisidir? Birinci seçenek: Pozvaću ti sutra i piću kafu bez šećer. İkinci seçenek: Pozvaću te sutra i piću kafu bez šećera. Hangisi doğru, düşün!",
+      "startMs": 39957,
+      "endMs": 55858
+    },
+    {
+      "index": 7,
+      "sahneId": "u18_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Pozvaću te sutra i piću kafu bez šećera. pozvati Akuzativ, bez Genitiv ister.",
+      "startMs": 57408,
+      "endMs": 64900
+    },
+    {
+      "index": 8,
+      "sahneId": "u18_hal_zaman",
+      "lang": "tr",
+      "text": "A2 ara tekrarında dört hâli yan yana sabitle: uğraşı ve sa Instrumental (sportom, mlekom), bez ve beş üstü sayılar Genitiv (šećera, dana.)",
+      "startMs": 65220,
+      "endMs": 75721
+    },
+    {
+      "index": 9,
+      "sahneId": "u18_hal_zaman",
+      "lang": "tr",
+      "text": "Hareket yönü Akuzativ (u Beograd), bulunulan yer ise Lokativ (u Beogradu) alır.",
+      "startMs": 75961,
+      "endMs": 81164
+    },
+    {
+      "index": 10,
+      "sahneId": "u18_ozet",
+      "lang": "tr",
+      "text": "Son üç altın kontrol: da sonrası çekimli fiil, telefonda Ovde... ve dönüşlü emirde Odmaraj se!",
+      "startMs": 81484,
+      "endMs": 88537
+    },
+    {
+      "index": 11,
+      "sahneId": "u18_ozet",
+      "lang": "tr",
+      "text": "Özetle bu yedi hatayı temizlediysen A2'nin ikinci yarısına tamamen hazırsın.",
+      "startMs": 88777,
+      "endMs": 93437
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "A2 Ara Tekrar Sentez Laboratuvarı",
+    "aciklama": "Zamanı ve konuyu seç.",
+    "gruplar": [
+      {
+        "etiket": "Zaman",
+        "secenekler": [
+          {
+            "id": "gecmis",
+            "etiket": "Perfekat (dün)"
+          },
+          {
+            "id": "gelecek",
+            "etiket": "Futur I (yarın)"
+          },
+          {
+            "id": "olumsuz",
+            "etiket": "Olumsuz"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "is",
+            "etiket": "İş (Ü13)"
+          },
+          {
+            "id": "hobi",
+            "etiket": "Hobi (Ü14)"
+          },
+          {
+            "id": "seyahat",
+            "etiket": "Seyahat (Ü15)"
+          },
+          {
+            "id": "telefon",
+            "etiket": "Telefon (Ü17)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "gecmis|is": {
+        "sr": "Juče sam radio u kancelariji.",
+        "cins": "eril",
+        "vurgu": "sam radio",
+        "tr": "Dün ofiste çalıştım.",
+        "kural": "sam 2. sırada; Lokativ kancelariji."
+      },
+      "gecmis|hobi": {
+        "sr": "Bavio sam se sportom.",
+        "cins": "eril",
+        "vurgu": "sportom",
+        "tr": "Sporla uğraştım.",
+        "kural": "baviti se + Instrumental."
+      },
+      "gecmis|seyahat": {
+        "sr": "Putovala sam vozom u Niš.",
+        "cins": "disil",
+        "vurgu": "u Niš",
+        "tr": "Trenle Niş'e gittim.",
+        "kural": "Kadın -la; vozom; yön u Niš."
+      },
+      "gecmis|telefon": {
+        "sr": "Ana se javila sinoć.",
+        "cins": "disil",
+        "vurgu": "Ana se javila",
+        "tr": "Ana dün gece haber verdi.",
+        "kural": "3. tekil dönüşlüde je düşer."
+      },
+      "gelecek|is": {
+        "sr": "Sutra ću raditi od devet.",
+        "cins": "eril",
+        "vurgu": "ću raditi",
+        "tr": "Yarın dokuzdan itibaren çalışacağım.",
+        "kural": "Sutra + ću + raditi."
+      },
+      "gelecek|hobi": {
+        "sr": "Baviću se plivanjem dvaput nedeljno.",
+        "cins": "notr",
+        "vurgu": "Baviću se",
+        "tr": "Haftada iki kez yüzmeyle uğraşacağım.",
+        "kural": "-ti bitişik; nedeljno edatsız."
+      },
+      "gelecek|seyahat": {
+        "sr": "Doći ću u Beograd vozom.",
+        "cins": "eril",
+        "vurgu": "Doći ću",
+        "tr": "Belgrad'a trenle geleceğim.",
+        "kural": "-ći yardımcı ayrı."
+      },
+      "gelecek|telefon": {
+        "sr": "Javiću ti se i pozvaću te.",
+        "cins": "eril",
+        "vurgu": "ti se / te",
+        "tr": "Sana haber vereceğim ve arayacağım.",
+        "kural": "javiti se = Dativ, pozvati = Akuzativ."
+      },
+      "olumsuz|is": {
+        "sr": "Nisam radio juče.",
+        "cins": "eril",
+        "vurgu": "Nisam",
+        "tr": "Dün çalışmadım.",
+        "kural": "Olumsuz nisam başta durur."
+      },
+      "olumsuz|hobi": {
+        "sr": "Ne volim da gledam TV.",
+        "cins": "eril",
+        "vurgu": "da gledam",
+        "tr": "TV izlemeyi sevmiyorum.",
+        "kural": "da + çekimli fiil."
+      },
+      "olumsuz|seyahat": {
+        "sr": "Neću ići na more ove godine.",
+        "cins": "notr",
+        "vurgu": "Neću ići",
+        "tr": "Bu yıl denize gitmeyeceğim.",
+        "kural": "Olumsuz Futur I: neću + mastar."
+      },
+      "olumsuz|telefon": {
+        "sr": "Ne čujem te dobro.",
+        "cins": "eril",
+        "vurgu": "te",
+        "tr": "Seni iyi duymuyorum.",
+        "kural": "čuti + Akuzativ te."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Dün çalıştım, yarın Niş'e gideceğim.",
+        "kelimeler": [
+          "Juče",
+          "sam",
+          "radio,",
+          "sutra",
+          "ću",
+          "ići",
+          "u",
+          "Niš."
+        ],
+        "kural": "sam/ću 2. konumda; u Niš Akuzativ."
+      },
+      {
+        "tr": "Yarın seni arayacağım ve haber vereceğim.",
+        "kelimeler": [
+          "Pozvaću",
+          "te",
+          "sutra",
+          "i",
+          "javiću",
+          "ti",
+          "se."
+        ],
+        "kural": "pozvati + te, javiti se + ti se."
+      }
+    ]
+  }
+}

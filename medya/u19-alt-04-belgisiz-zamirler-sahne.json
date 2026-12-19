@@ -1,0 +1,350 @@
+{
+  "surum": 3,
+  "id": "u19-alt-04-belgisiz-zamirler",
+  "unite": "unite-19",
+  "sahneler": [
+    {
+      "id": "u19a4_donusum",
+      "baslik": "1. ne- / ni- / sva-",
+      "altyaziBaslik": "neko/nešto · niko/ništa (+ olumsuz fiil) · svako/sve",
+      "ornekSr": "Niko ne zna i ne pričam ni sa kim.",
+      "startMs": 220,
+      "endMs": 17212,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "ne- / sva- / ni- Zamir Aileleri & Edat Bölünmesi",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Olumlu vs Çift Olumsuzluk",
+            "aciklama": "niko / ništa fiili olumsuz yapar.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "neko / nešto / svako",
+                "alt": "olumlu fiil",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Niko ne zna. / Ništa ne vidim.",
+                "alt": "çift olumsuz",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 8715,
+            "etiket": "Edat Araya Girer!",
+            "aciklama": "✗ sa nikim → ✓ ni sa kim.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "ni sa kim",
+                "alt": "sa ortada",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "ni o čemu / ni za koga",
+                "alt": "o / za ortada",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u19a4_tahmin",
+      "baslik": "2. sa nikim Tuzağı",
+      "altyaziBaslik": "ni sa kim (sa nikim değil) · Aktif Tahmin",
+      "ornekSr": "Ne pričam ni sa kim.",
+      "startMs": 17212,
+      "endMs": 41154,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Edat Başta Kalmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ne pričam ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa nikim",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17487
+          },
+          {
+            "baslik": "✓ Edat Ortada: ni sa kim",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ne pričam ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ni sa kim",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 22275
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Hiç kimseyle konuşmuyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ne pričam sa nikim."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ne pričam ni sa kim."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Edat araya girer: Ne pričam ni sa kim.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sa nikim yanlıştır → ni sa kim.",
+          "kilitDurum": "Cevap: Ne pričam ni sa kim.",
+          "kilitMesaj": "Cevap: Ne pričam ni sa kim.",
+          "soruBasMs": 21325,
+          "geriSayimBasMs": 33132,
+          "geriSayimBitMs": 34682,
+          "cevapBasMs": 34682
+        }
+      }
+    },
+    {
+      "id": "u19a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Niko ne · ni sa kim · ni o čemu",
+      "ornekSr": "Ne mislim ni o čemu večeras.",
+      "startMs": 41154,
+      "endMs": 52567,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Kişi & Şey",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "neko / niko / svako · nešto / ništa / sve",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 41400
+          },
+          {
+            "baslik": "Edat Bölünmesi",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "ni sa kim · ni o čemu · ni za koga",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 44253
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 49371,
+        "ozetParcalar": [
+          {
+            "metin": "çift olumsuz",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ni + edat + kim/čemu",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19a4_donusum",
+      "lang": "tr",
+      "text": "Sırpçada üç paralel aile vardır: ne- belirsiz (neko, nešto), sva- hepsi (svako, sve), ni- olumsuz (niko, ništa.)",
+      "startMs": 220,
+      "endMs": 9716
+    },
+    {
+      "index": 2,
+      "sahneId": "u19a4_donusum",
+      "lang": "tr",
+      "text": "ni- ailesi daima olumsuz fiil ister ve edat geldiğinde araya girer: ni sa kim, ni o čemu, ni za koga.",
+      "startMs": 9956,
+      "endMs": 16892
+    },
+    {
+      "index": 3,
+      "sahneId": "u19a4_tahmin",
+      "lang": "tr",
+      "text": "Edatlı olumsuz zamirde en sık yapılan hata edatı başa yazmaktır.",
+      "startMs": 17212,
+      "endMs": 21105
+    },
+    {
+      "index": 4,
+      "sahneId": "u19a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hiç kimseyle konuşmuyorum cümlesi hangisidir? Birinci seçenek: Ne pričam sa nikim. İkinci seçenek: Ne pričam ni sa kim. Hangisi doğru, düşün!",
+      "startMs": 21325,
+      "endMs": 33132
+    },
+    {
+      "index": 5,
+      "sahneId": "u19a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ne pričam ni sa kim. Edat daima ni ile zamir arasına girer.",
+      "startMs": 34682,
+      "endMs": 40834
+    },
+    {
+      "index": 6,
+      "sahneId": "u19a4_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: ni öneki edattan önce atlar: ni sa kim, ni o čemu, ni kod koga.",
+      "startMs": 41154,
+      "endMs": 46928
+    },
+    {
+      "index": 7,
+      "sahneId": "u19a4_ozet",
+      "lang": "tr",
+      "text": "Özetle neko/niko/svako üçlüsü ve çift olumsuzluk cebinde.",
+      "startMs": 47168,
+      "endMs": 52247
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Zamir Aileleri Seçici",
+    "aciklama": "Türü ve anlamı seç.",
+    "gruplar": [
+      {
+        "etiket": "Tür",
+        "secenekler": [
+          {
+            "id": "kisi",
+            "etiket": "Kişi (ko)"
+          },
+          {
+            "id": "sey",
+            "etiket": "Şey (što)"
+          }
+        ]
+      },
+      {
+        "etiket": "Önek",
+        "secenekler": [
+          {
+            "id": "ne",
+            "etiket": "Belirsiz (ne-)"
+          },
+          {
+            "id": "sva",
+            "etiket": "Genel (sva-)"
+          },
+          {
+            "id": "ni",
+            "etiket": "Olumsuz (ni-)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "kisi|ne": {
+        "sr": "Neko kuca na vrata.",
+        "cins": "eril",
+        "vurgu": "Neko",
+        "tr": "Biri kapıyı çalıyor.",
+        "kural": "Olumlu fiil + neko."
+      },
+      "kisi|sva": {
+        "sr": "Svako uči svojim tempom.",
+        "cins": "eril",
+        "vurgu": "Svako",
+        "tr": "Herkes kendi hızında öğrenir.",
+        "kural": "Tekil fiil uči."
+      },
+      "kisi|ni": {
+        "sr": "Niko ne zna odgovor.",
+        "cins": "eril",
+        "vurgu": "Niko ne",
+        "tr": "Hiç kimse cevabı bilmiyor.",
+        "kural": "Çift olumsuzluk zorunlu."
+      },
+      "sey|ne": {
+        "sr": "Imam nešto važno.",
+        "cins": "notr",
+        "vurgu": "nešto",
+        "tr": "Önemli bir şeyim var.",
+        "kural": "Olumlu fiil + nešto."
+      },
+      "sey|sva": {
+        "sr": "Sve je spremno.",
+        "cins": "notr",
+        "vurgu": "Sve",
+        "tr": "Her şey hazır.",
+        "kural": "Tekil nötr je."
+      },
+      "sey|ni": {
+        "sr": "Ne vidim ništa.",
+        "cins": "notr",
+        "vurgu": "Ne ... ništa",
+        "tr": "Hiçbir şey görmüyorum.",
+        "kural": "Çift olumsuzluk zorunlu."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kimse bunu bilmiyor.",
+        "kelimeler": [
+          "Niko",
+          "ne",
+          "zna",
+          "ovo."
+        ],
+        "kural": "Çift olumsuzluk: niko + ne."
+      },
+      {
+        "tr": "Hiçbir şey hakkında konuşmuyoruz.",
+        "kelimeler": [
+          "Ne",
+          "pričamo",
+          "ni",
+          "o",
+          "čemu."
+        ],
+        "kural": "Edat araya girer: ni o čemu."
+      }
+    ]
+  }
+}

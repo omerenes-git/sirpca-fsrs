@@ -1,0 +1,189 @@
+{
+  "id": "u18-alt-04-hata-filtresi",
+  "unite": "unite-18",
+  "baslik": "A2 Hata Filtresi ve Karma İletişim",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50445,
+  "durationInFrames": 1514,
+  "sahneler": [
+    {
+      "id": "u18a4_donusum",
+      "baslik": "1. Hızlı Hata Avcısı",
+      "altyaziBaslik": "da + prezent · Ovde... · Odmaraj se! · ayrı sayı",
+      "ornekSr": "Ovde Ana. Volim da čitam i odmaraj se danas!",
+      "startMs": 220,
+      "endMs": 13966,
+      "startFrame": 7,
+      "endFrame": 419,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u18a4_donusum",
+          "lang": "tr",
+          "text": "Dört hızlı tuzak daha: da sonrası asla mastar bırakma, Volim da čitam. de.",
+          "startMs": 220,
+          "endMs": 5828,
+          "startFrame": 7,
+          "endFrame": 175
+        },
+        {
+          "index": 2,
+          "sahneId": "u18a4_donusum",
+          "lang": "tr",
+          "text": "Telefonda Ovde Marko, dönüşlü emirde Odmaraj se!, bileşik sayılarda ayrı yazım šezdeset četiri kullan.",
+          "startMs": 6068,
+          "endMs": 13646,
+          "startFrame": 182,
+          "endFrame": 409
+        }
+      ]
+    },
+    {
+      "id": "u18a4_tahmin",
+      "baslik": "2. da + Mastar Tuzağı",
+      "altyaziBaslik": "Volim da plivam (plivati değil) · Aktif Tahmin",
+      "ornekSr": "Volim da plivam.",
+      "startMs": 13966,
+      "endMs": 37615,
+      "startFrame": 419,
+      "endFrame": 1128,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u18a4_tahmin",
+          "lang": "tr",
+          "text": "Sırpça konuşurken da bağlacından sonra fiili mastar bırakmak en göze batan hatadır.",
+          "startMs": 13966,
+          "endMs": 19341,
+          "startFrame": 419,
+          "endFrame": 580
+        },
+        {
+          "index": 4,
+          "sahneId": "u18a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yüzmeyi seviyorum cümlesi hangisidir? Birinci seçenek: Volim da plivati. İkinci seçenek: Volim da plivam. Hangisi doğru, düşün!",
+          "startMs": 19561,
+          "endMs": 30567,
+          "startFrame": 587,
+          "endFrame": 917
+        },
+        {
+          "index": 5,
+          "sahneId": "u18a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Volim da plivam. İkinci fiil de özneye göre çekimlenir.",
+          "startMs": 32117,
+          "endMs": 37295,
+          "startFrame": 964,
+          "endFrame": 1119
+        }
+      ]
+    },
+    {
+      "id": "u18a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "A2 Hata Filtresi Tamam!",
+      "ornekSr": "Učim da govorim tečno i pravilno.",
+      "startMs": 37615,
+      "endMs": 50445,
+      "startFrame": 1128,
+      "endFrame": 1514,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u18a4_ozet",
+          "lang": "tr",
+          "text": "Konuşurken bu dört kısa kontrolü uygulamak cümlelerini bir anda doğal hâle getirir.",
+          "startMs": 37615,
+          "endMs": 42045,
+          "startFrame": 1128,
+          "endFrame": 1261
+        },
+        {
+          "index": 7,
+          "sahneId": "u18a4_ozet",
+          "lang": "tr",
+          "text": "Özetle da plivam, Ovde Marko, Odmaraj se! ve šezdeset četiri. Bu yedi kuralı her konuşmada hızlıca tara.",
+          "startMs": 42285,
+          "endMs": 50125,
+          "startFrame": 1269,
+          "endFrame": 1504
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18a4_donusum",
+      "lang": "tr",
+      "text": "Dört hızlı tuzak daha: da sonrası asla mastar bırakma, Volim da čitam. de.",
+      "startMs": 220,
+      "endMs": 5828,
+      "startFrame": 7,
+      "endFrame": 175
+    },
+    {
+      "index": 2,
+      "sahneId": "u18a4_donusum",
+      "lang": "tr",
+      "text": "Telefonda Ovde Marko, dönüşlü emirde Odmaraj se!, bileşik sayılarda ayrı yazım šezdeset četiri kullan.",
+      "startMs": 6068,
+      "endMs": 13646,
+      "startFrame": 182,
+      "endFrame": 409
+    },
+    {
+      "index": 3,
+      "sahneId": "u18a4_tahmin",
+      "lang": "tr",
+      "text": "Sırpça konuşurken da bağlacından sonra fiili mastar bırakmak en göze batan hatadır.",
+      "startMs": 13966,
+      "endMs": 19341,
+      "startFrame": 419,
+      "endFrame": 580
+    },
+    {
+      "index": 4,
+      "sahneId": "u18a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yüzmeyi seviyorum cümlesi hangisidir? Birinci seçenek: Volim da plivati. İkinci seçenek: Volim da plivam. Hangisi doğru, düşün!",
+      "startMs": 19561,
+      "endMs": 30567,
+      "startFrame": 587,
+      "endFrame": 917
+    },
+    {
+      "index": 5,
+      "sahneId": "u18a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Volim da plivam. İkinci fiil de özneye göre çekimlenir.",
+      "startMs": 32117,
+      "endMs": 37295,
+      "startFrame": 964,
+      "endFrame": 1119
+    },
+    {
+      "index": 6,
+      "sahneId": "u18a4_ozet",
+      "lang": "tr",
+      "text": "Konuşurken bu dört kısa kontrolü uygulamak cümlelerini bir anda doğal hâle getirir.",
+      "startMs": 37615,
+      "endMs": 42045,
+      "startFrame": 1128,
+      "endFrame": 1261
+    },
+    {
+      "index": 7,
+      "sahneId": "u18a4_ozet",
+      "lang": "tr",
+      "text": "Özetle da plivam, Ovde Marko, Odmaraj se! ve šezdeset četiri. Bu yedi kuralı her konuşmada hızlıca tara.",
+      "startMs": 42285,
+      "endMs": 50125,
+      "startFrame": 1269,
+      "endFrame": 1504
+    }
+  ]
+}

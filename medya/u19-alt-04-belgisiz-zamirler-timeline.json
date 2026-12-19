@@ -1,0 +1,189 @@
+{
+  "id": "u19-alt-04-belgisiz-zamirler",
+  "unite": "unite-19",
+  "baslik": "Belgisiz ve Olumsuz Zamirler (neko / niko / svako / nešto / ništa)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52567,
+  "durationInFrames": 1578,
+  "sahneler": [
+    {
+      "id": "u19a4_donusum",
+      "baslik": "1. ne- / ni- / sva-",
+      "altyaziBaslik": "neko/nešto · niko/ništa (+ olumsuz fiil) · svako/sve",
+      "ornekSr": "Niko ne zna i ne pričam ni sa kim.",
+      "startMs": 220,
+      "endMs": 17212,
+      "startFrame": 7,
+      "endFrame": 516,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u19a4_donusum",
+          "lang": "tr",
+          "text": "Sırpçada üç paralel aile vardır: ne- belirsiz (neko, nešto), sva- hepsi (svako, sve), ni- olumsuz (niko, ništa.)",
+          "startMs": 220,
+          "endMs": 9716,
+          "startFrame": 7,
+          "endFrame": 291
+        },
+        {
+          "index": 2,
+          "sahneId": "u19a4_donusum",
+          "lang": "tr",
+          "text": "ni- ailesi daima olumsuz fiil ister ve edat geldiğinde araya girer: ni sa kim, ni o čemu, ni za koga.",
+          "startMs": 9956,
+          "endMs": 16892,
+          "startFrame": 299,
+          "endFrame": 507
+        }
+      ]
+    },
+    {
+      "id": "u19a4_tahmin",
+      "baslik": "2. sa nikim Tuzağı",
+      "altyaziBaslik": "ni sa kim (sa nikim değil) · Aktif Tahmin",
+      "ornekSr": "Ne pričam ni sa kim.",
+      "startMs": 17212,
+      "endMs": 41154,
+      "startFrame": 516,
+      "endFrame": 1235,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u19a4_tahmin",
+          "lang": "tr",
+          "text": "Edatlı olumsuz zamirde en sık yapılan hata edatı başa yazmaktır.",
+          "startMs": 17212,
+          "endMs": 21105,
+          "startFrame": 516,
+          "endFrame": 633
+        },
+        {
+          "index": 4,
+          "sahneId": "u19a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Hiç kimseyle konuşmuyorum cümlesi hangisidir? Birinci seçenek: Ne pričam sa nikim. İkinci seçenek: Ne pričam ni sa kim. Hangisi doğru, düşün!",
+          "startMs": 21325,
+          "endMs": 33132,
+          "startFrame": 640,
+          "endFrame": 994
+        },
+        {
+          "index": 5,
+          "sahneId": "u19a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ne pričam ni sa kim. Edat daima ni ile zamir arasına girer.",
+          "startMs": 34682,
+          "endMs": 40834,
+          "startFrame": 1040,
+          "endFrame": 1225
+        }
+      ]
+    },
+    {
+      "id": "u19a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Niko ne · ni sa kim · ni o čemu",
+      "ornekSr": "Ne mislim ni o čemu večeras.",
+      "startMs": 41154,
+      "endMs": 52567,
+      "startFrame": 1235,
+      "endFrame": 1578,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u19a4_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: ni öneki edattan önce atlar: ni sa kim, ni o čemu, ni kod koga.",
+          "startMs": 41154,
+          "endMs": 46928,
+          "startFrame": 1235,
+          "endFrame": 1408
+        },
+        {
+          "index": 7,
+          "sahneId": "u19a4_ozet",
+          "lang": "tr",
+          "text": "Özetle neko/niko/svako üçlüsü ve çift olumsuzluk cebinde.",
+          "startMs": 47168,
+          "endMs": 52247,
+          "startFrame": 1415,
+          "endFrame": 1567
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19a4_donusum",
+      "lang": "tr",
+      "text": "Sırpçada üç paralel aile vardır: ne- belirsiz (neko, nešto), sva- hepsi (svako, sve), ni- olumsuz (niko, ništa.)",
+      "startMs": 220,
+      "endMs": 9716,
+      "startFrame": 7,
+      "endFrame": 291
+    },
+    {
+      "index": 2,
+      "sahneId": "u19a4_donusum",
+      "lang": "tr",
+      "text": "ni- ailesi daima olumsuz fiil ister ve edat geldiğinde araya girer: ni sa kim, ni o čemu, ni za koga.",
+      "startMs": 9956,
+      "endMs": 16892,
+      "startFrame": 299,
+      "endFrame": 507
+    },
+    {
+      "index": 3,
+      "sahneId": "u19a4_tahmin",
+      "lang": "tr",
+      "text": "Edatlı olumsuz zamirde en sık yapılan hata edatı başa yazmaktır.",
+      "startMs": 17212,
+      "endMs": 21105,
+      "startFrame": 516,
+      "endFrame": 633
+    },
+    {
+      "index": 4,
+      "sahneId": "u19a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hiç kimseyle konuşmuyorum cümlesi hangisidir? Birinci seçenek: Ne pričam sa nikim. İkinci seçenek: Ne pričam ni sa kim. Hangisi doğru, düşün!",
+      "startMs": 21325,
+      "endMs": 33132,
+      "startFrame": 640,
+      "endFrame": 994
+    },
+    {
+      "index": 5,
+      "sahneId": "u19a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ne pričam ni sa kim. Edat daima ni ile zamir arasına girer.",
+      "startMs": 34682,
+      "endMs": 40834,
+      "startFrame": 1040,
+      "endFrame": 1225
+    },
+    {
+      "index": 6,
+      "sahneId": "u19a4_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: ni öneki edattan önce atlar: ni sa kim, ni o čemu, ni kod koga.",
+      "startMs": 41154,
+      "endMs": 46928,
+      "startFrame": 1235,
+      "endFrame": 1408
+    },
+    {
+      "index": 7,
+      "sahneId": "u19a4_ozet",
+      "lang": "tr",
+      "text": "Özetle neko/niko/svako üçlüsü ve çift olumsuzluk cebinde.",
+      "startMs": 47168,
+      "endMs": 52247,
+      "startFrame": 1415,
+      "endFrame": 1567
+    }
+  ]
+}

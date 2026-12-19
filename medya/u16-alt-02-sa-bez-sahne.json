@@ -1,0 +1,343 @@
+{
+  "surum": 3,
+  "id": "u16-alt-02-sa-bez",
+  "unite": "unite-16",
+  "sahneler": [
+    {
+      "id": "u16a2_donusum",
+      "baslik": "1. sa ↔ bez",
+      "altyaziBaslik": "sa mlekom / sa pirinčem · bez šećera / bez luka",
+      "ornekSr": "Sa kojim prilogom želite meso?",
+      "startMs": 220,
+      "endMs": 14492,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "sa (+Inst) ↔ bez (+Gen) Hâl Değişimi",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "sa + Instrumental (-om/-em)",
+            "aciklama": "prilog eril → Sa kojim prilogom?",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "sa sirom / mlekom",
+                "alt": "-om",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "sa pirinčem",
+                "alt": "-em",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 7356,
+            "etiket": "bez + Genitiv (-a/-e/-i)",
+            "aciklama": "so (dişil) → soli.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "bez šećera / luka",
+                "alt": "-a",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "bez soli",
+                "alt": "-i",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u16a2_tahmin",
+      "baslik": "2. sa / bez Hâl Tuzağı",
+      "altyaziBaslik": "sa mlekom / bez luka · Aktif Tahmin",
+      "ornekSr": "Molim salatu bez luka.",
+      "startMs": 14492,
+      "endMs": 39037,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ bez + Instrumental Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Salata ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bez lukom",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 14779
+          },
+          {
+            "baslik": "✓ bez + Genitiv",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Salata ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bez luka",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 19688
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Soğansız salata'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Salata bez lukom."
+            },
+            {
+              "id": "dogru",
+              "metin": "Salata bez luka."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! bez Genitiv ister: Salata bez luka.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! lukom sa iledir; doğrusu bez luka.",
+          "kilitDurum": "Cevap: Salata bez luka.",
+          "kilitMesaj": "Cevap: Salata bez luka.",
+          "soruBasMs": 18976,
+          "geriSayimBasMs": 30391,
+          "geriSayimBitMs": 31941,
+          "cevapBasMs": 31941
+        }
+      }
+    },
+    {
+      "id": "u16a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Sa kojim prilogom? · sa / bez",
+      "ornekSr": "Sa kojim prilogom? Sa krompirom.",
+      "startMs": 39037,
+      "endMs": 54292,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "sa + Inst",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "sa mlekom · sa pirinčem · Sa kojim prilogom?",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39275
+          },
+          {
+            "baslik": "bez + Gen",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "bez šećera · bez luka · bez soli",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 43088
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 50020,
+        "ozetParcalar": [
+          {
+            "metin": "sa → -om/-em",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "bez → -a/-e/-i",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16a2_donusum",
+      "lang": "tr",
+      "text": "Yanında olsun derken sa ile Instrumental kur: sa mlekom, sa sirom, yumuşak ünsüzde sa pirinčem.",
+      "startMs": 220,
+      "endMs": 7508
+    },
+    {
+      "index": 2,
+      "sahneId": "u16a2_donusum",
+      "lang": "tr",
+      "text": "Olmasın derken bez ile Genitiv kur: bez šećera, bez luka, dişil tuzda bez soli.",
+      "startMs": 7748,
+      "endMs": 14172
+    },
+    {
+      "index": 3,
+      "sahneId": "u16a2_tahmin",
+      "lang": "tr",
+      "text": "sa ve bez edatlarını birbirinin hâliyle karıştırmak sık görülür.",
+      "startMs": 14492,
+      "endMs": 18756
+    },
+    {
+      "index": 4,
+      "sahneId": "u16a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Soğansız salata cümlesi hangisidir? Birinci seçenek: Salata bez lukom. İkinci seçenek: Salata bez luka. Hangisi doğru, düşün!",
+      "startMs": 18976,
+      "endMs": 30391
+    },
+    {
+      "index": 5,
+      "sahneId": "u16a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Salata bez luka. bez asla Instrumental almaz, her zaman Genitiv alır.",
+      "startMs": 31941,
+      "endMs": 38717
+    },
+    {
+      "index": 6,
+      "sahneId": "u16a2_ozet",
+      "lang": "tr",
+      "text": "Sırpçada prilog eril isimdir; bu yüzden garson Sa kojim prilogom? diye sorar.",
+      "startMs": 39037,
+      "endMs": 44707
+    },
+    {
+      "index": 7,
+      "sahneId": "u16a2_ozet",
+      "lang": "tr",
+      "text": "Özetle sa Instrumental, bez ise Genitiv ister; günlük örnekler: kafa sa mlekom, čaj bez šećera, salata bez luka.",
+      "startMs": 44947,
+      "endMs": 53972
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "sa / bez Laboratuvarı",
+    "aciklama": "Edatı ve malzemeyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Edat",
+        "secenekler": [
+          {
+            "id": "sa",
+            "etiket": "sa (+Inst)"
+          },
+          {
+            "id": "bez",
+            "etiket": "bez (+Gen)"
+          }
+        ]
+      },
+      {
+        "etiket": "Malzeme",
+        "secenekler": [
+          {
+            "id": "secer",
+            "etiket": "šećer"
+          },
+          {
+            "id": "mleko",
+            "etiket": "mleko"
+          },
+          {
+            "id": "luk",
+            "etiket": "luk"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "sa|secer": {
+        "sr": "sa šećerom",
+        "cins": "eril",
+        "vurgu": "šećerom",
+        "tr": "şekerli",
+        "kural": "eril Instrumental -om."
+      },
+      "sa|mleko": {
+        "sr": "sa mlekom",
+        "cins": "notr",
+        "vurgu": "mlekom",
+        "tr": "sütlü",
+        "kural": "nötr Instrumental -om."
+      },
+      "sa|luk": {
+        "sr": "sa lukom",
+        "cins": "eril",
+        "vurgu": "lukom",
+        "tr": "soğanlı",
+        "kural": "eril Instrumental -om."
+      },
+      "bez|secer": {
+        "sr": "bez šećera",
+        "cins": "eril",
+        "vurgu": "šećera",
+        "tr": "şekersiz",
+        "kural": "eril Genitiv -a."
+      },
+      "bez|mleko": {
+        "sr": "bez mleka",
+        "cins": "notr",
+        "vurgu": "mleka",
+        "tr": "sütsüz",
+        "kural": "nötr Genitiv -a."
+      },
+      "bez|luk": {
+        "sr": "bez luka",
+        "cins": "eril",
+        "vurgu": "luka",
+        "tr": "soğansız",
+        "kural": "eril Genitiv -a."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Hangi garnitürle istiyorsunuz?",
+        "kelimeler": [
+          "Sa",
+          "kojim",
+          "prilogom",
+          "želite?"
+        ],
+        "kural": "prilog eril → kojim prilogom."
+      },
+      {
+        "tr": "Tuzsuz ve soğansız salata istiyorum.",
+        "kelimeler": [
+          "Želim",
+          "salatu",
+          "bez",
+          "soli",
+          "i",
+          "luka."
+        ],
+        "kural": "bez + Genitiv: soli, luka."
+      }
+    ]
+  }
+}

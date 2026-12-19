@@ -1,0 +1,358 @@
+{
+  "surum": 3,
+  "id": "u15-alt-02-yon-yer-arac",
+  "unite": "unite-15",
+  "sahneler": [
+    {
+      "id": "u15a2_donusum",
+      "baslik": "1. kuda? vs gde?",
+      "altyaziBaslik": "u Beograd (Akz) ↔ u Beogradu (Lok) · vozom (Inst)",
+      "ornekSr": "Idem vozom u Beograd i ostajem u centru.",
+      "startMs": 220,
+      "endMs": 16605,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Yön ↔ Yer ↔ Araç Dönüşümü",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Hareket (kuda? → Akuzativ)",
+            "aciklama": "u/na + Akuzativ.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "u Tursku / u Beograd",
+                "alt": "yön",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "avionom / vozom",
+                "alt": "araç",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 8412,
+            "etiket": "Konum (gde? → Lokativ)",
+            "aciklama": "u/na + Lokativ.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "u Turskoj / u Beogradu",
+                "alt": "yer",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "na moru",
+                "alt": "nötr -u",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u15a2_tahmin",
+      "baslik": "2. sa + Araç Tuzağı",
+      "altyaziBaslik": "Putujem vozom (sa vozom değil) · Aktif Tahmin",
+      "ornekSr": "Putujem vozom u Novi Sad.",
+      "startMs": 16605,
+      "endMs": 42150,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Ulaşım Aracında sa Yok",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Putujem ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa autobusom",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16870
+          },
+          {
+            "baslik": "✓ Edatsız Instrumental",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Putujem ",
+                "rol": "notr"
+              },
+              {
+                "metin": "autobusom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 21979
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Otobüsle seyahat ediyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Putujem sa autobusom."
+            },
+            {
+              "id": "dogru",
+              "metin": "Putujem autobusom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Araçlarda sa kullanılmaz: Putujem autobusom.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sa autobusom denmez → Putujem autobusom.",
+          "kilitDurum": "Cevap: Putujem autobusom.",
+          "kilitMesaj": "Cevap: Putujem autobusom.",
+          "soruBasMs": 22141,
+          "geriSayimBasMs": 34209,
+          "geriSayimBitMs": 35759,
+          "cevapBasMs": 35759
+        }
+      }
+    },
+    {
+      "id": "u15a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "u + Akz (yön) · u + Lok (yer) · araç -om",
+      "ornekSr": "Bili smo na moru i vratili smo se avionom.",
+      "startMs": 42150,
+      "endMs": 51625,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Yön vs Yer",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "u Beograd → u Beogradu",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 42361
+          },
+          {
+            "baslik": "Ulaşım Aracı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "vozom · autobusom · avionom · peške",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 44729
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 48972,
+        "ozetParcalar": [
+          {
+            "metin": "kuda → Akz",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "gde → Lok",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "araç → Inst",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u15a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada kuda yani nereye sorusu hareket ister ve u Beograd, na more gibi Akuzativ alır.",
+      "startMs": 220,
+      "endMs": 6559
+    },
+    {
+      "index": 2,
+      "sahneId": "u15a2_donusum",
+      "lang": "tr",
+      "text": "Gde yani nerede sorusu ise durma bildirir ve Lokativ alır: u Beogradu, na moru. Ulaşım aracı ise edatsız Instrumental gelir: vozom, avionom.",
+      "startMs": 6799,
+      "endMs": 16285
+    },
+    {
+      "index": 3,
+      "sahneId": "u15a2_tahmin",
+      "lang": "tr",
+      "text": "Ulaşım aracını söylerken Türkçedeki ile ekine kapılıp sa eklemek sık yapılan bir hatadır.",
+      "startMs": 16605,
+      "endMs": 21921
+    },
+    {
+      "index": 4,
+      "sahneId": "u15a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Otobüsle seyahat ediyorum cümlesi hangisidir? Birinci seçenek: Putujem sa autobusom. İkinci seçenek: Putujem autobusom. Hangisi doğru, düşün!",
+      "startMs": 22141,
+      "endMs": 34209
+    },
+    {
+      "index": 5,
+      "sahneId": "u15a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Putujem autobusom. Ulaşım araçları edatsız Instrumental ile söylenir.",
+      "startMs": 35759,
+      "endMs": 41830
+    },
+    {
+      "index": 6,
+      "sahneId": "u15a2_ozet",
+      "lang": "tr",
+      "text": "Her zaman önce fiile bak: hareket varsa Akuzativ, bulunma varsa Lokativ seç.",
+      "startMs": 42150,
+      "endMs": 46872
+    },
+    {
+      "index": 7,
+      "sahneId": "u15a2_ozet",
+      "lang": "tr",
+      "text": "Özetle vozom u Beograd gideriz ve u Beogradu kalırız.",
+      "startMs": 47112,
+      "endMs": 51305
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Yön / Yer / Araç Laboratuvarı",
+    "aciklama": "Şehri ve eylemi seç.",
+    "gruplar": [
+      {
+        "etiket": "Eylem",
+        "secenekler": [
+          {
+            "id": "yon",
+            "etiket": "Yön (idem / putujem)"
+          },
+          {
+            "id": "yer",
+            "etiket": "Yer (bio sam)"
+          }
+        ]
+      },
+      {
+        "etiket": "Hedef",
+        "secenekler": [
+          {
+            "id": "bg",
+            "etiket": "Belgrad"
+          },
+          {
+            "id": "tr",
+            "etiket": "Türkiye"
+          },
+          {
+            "id": "more",
+            "etiket": "Deniz"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "yon|bg": {
+        "sr": "Idem vozom u Beograd.",
+        "cins": "eril",
+        "vurgu": "u Beograd",
+        "tr": "Trenle Belgrad'a gidiyorum.",
+        "kural": "Cansız eril yön yalın kalır."
+      },
+      "yon|tr": {
+        "sr": "Putujem avionom u Tursku.",
+        "cins": "disil",
+        "vurgu": "u Tursku",
+        "tr": "Uçakla Türkiye'ye gidiyorum.",
+        "kural": "Dişil yön -u."
+      },
+      "yon|more": {
+        "sr": "Idemo kolima na more.",
+        "cins": "notr",
+        "vurgu": "na more",
+        "tr": "Arabayla denize gidiyoruz.",
+        "kural": "na + nötr Akuzativ more."
+      },
+      "yer|bg": {
+        "sr": "Bio sam u Beogradu.",
+        "cins": "eril",
+        "vurgu": "u Beogradu",
+        "tr": "Belgrad'daydım.",
+        "kural": "Lokativ eril -u."
+      },
+      "yer|tr": {
+        "sr": "Živeo sam u Turskoj.",
+        "cins": "disil",
+        "vurgu": "u Turskoj",
+        "tr": "Türkiye'de yaşadım.",
+        "kural": "Sıfat-ülke Lokativ -oj."
+      },
+      "yer|more": {
+        "sr": "Bili smo na moru.",
+        "cins": "notr",
+        "vurgu": "na moru",
+        "tr": "Denizdeydik.",
+        "kural": "na + nötr Lokativ -u."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Uçakla Belgrad'a gidiyorum.",
+        "kelimeler": [
+          "Putujem",
+          "avionom",
+          "u",
+          "Beograd."
+        ],
+        "kural": "Edatsız avionom + yön u Beograd."
+      },
+      {
+        "tr": "Yazın denizdeydik.",
+        "kelimeler": [
+          "Leti",
+          "smo",
+          "bili",
+          "na",
+          "moru."
+        ],
+        "kural": "Yer hâli na moru (Lokativ)."
+      }
+    ]
+  }
+}

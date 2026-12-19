@@ -1,0 +1,355 @@
+{
+  "surum": 3,
+  "id": "u19-alt-01-duygu-sifatlari",
+  "unite": "unite-19",
+  "sahneler": [
+    {
+      "id": "u19a1_kopru",
+      "baslik": "1. -a- Düşmesi & deca",
+      "altyaziBaslik": "srećan → srećna · karma srećni · Deca su tužna",
+      "ornekSr": "Marko i Ana su srećni, a deca su umorna.",
+      "startMs": 220,
+      "endMs": 18616,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Duygu Sıfatlarında Cinsiyet & Çoğul",
+        "etiket": "-an → -na/-no/-ni · deca su + -a",
+        "trParca": "Çocuklar üzgün →",
+        "trFiil": "Deca su tužna.",
+        "slotlar": [
+          {
+            "metin": "srećan → srećna",
+            "alt": "-a- düşer",
+            "rol": "acc",
+            "gosterMs": 444
+          },
+          {
+            "metin": "Marko i Ana: srećni",
+            "alt": "karma çoğul",
+            "rol": "ok",
+            "gosterMs": 5043
+          },
+          {
+            "metin": "Deca su tužna.",
+            "alt": "su + -a!",
+            "rol": "warn",
+            "gosterMs": 9642
+          }
+        ],
+        "parantezBaslik": "Ana i Mira su srećne. (yalnız kadınlar)",
+        "parantezBasMs": 13465,
+        "parantezBitMs": 15857
+      }
+    },
+    {
+      "id": "u19a1_tahmin",
+      "baslik": "2. deca Tuzağı",
+      "altyaziBaslik": "Deca su srećna (srećni değil) · Aktif Tahmin",
+      "ornekSr": "Deca su srećna.",
+      "startMs": 18616,
+      "endMs": 44869,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ deca Sıfatı -i Almaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Deca su ",
+                "rol": "notr"
+              },
+              {
+                "metin": "srećni",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18907
+          },
+          {
+            "baslik": "✓ Çoğul Fiil + -a Sıfat",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Deca su ",
+                "rol": "notr"
+              },
+              {
+                "metin": "srećna",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 24157
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Çocuklar mutlu'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Deca su srećni."
+            },
+            {
+              "id": "dogru",
+              "metin": "Deca su srećna."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! deca çoğul fiil + -a sıfat alır: Deca su srećna.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Deca su srećni değil → Deca su srećna.",
+          "kilitDurum": "Cevap: Deca su srećna.",
+          "kilitMesaj": "Cevap: Deca su srećna.",
+          "soruBasMs": 24329,
+          "geriSayimBasMs": 35333,
+          "geriSayimBitMs": 36883,
+          "cevapBasMs": 36883
+        }
+      }
+    },
+    {
+      "id": "u19a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "srećan · srećna · srećni · srećne",
+      "ornekSr": "Ana i Mira su srećne.",
+      "startMs": 44869,
+      "endMs": 54296,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Tekil",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "srećan · srećna · srećno",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 45100
+          },
+          {
+            "baslik": "Çoğul & deca",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "srećni (karma) · srećne (kadın) · Deca su tužna.",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 47456
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 51656,
+        "ozetParcalar": [
+          {
+            "metin": "-a- düşer",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Deca su + -a",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u19a1_kopru",
+      "lang": "tr",
+      "text": "Eril -an ile biten duygu sıfatlarında ek gelince ortadaki a düşer: srećan → srećna, tužan → tužna, umoran → umorna.",
+      "startMs": 220,
+      "endMs": 8684
+    },
+    {
+      "index": 2,
+      "sahneId": "u19a1_kopru",
+      "lang": "tr",
+      "text": "Karma grupta eril çoğul (srećni), yalnız kadınlarda dişil çoğul (srećne), deca ile çoğul fiil ve -a sıfat (Deca su tužna.) gelir.",
+      "startMs": 8924,
+      "endMs": 18296
+    },
+    {
+      "index": 3,
+      "sahneId": "u19a1_tahmin",
+      "lang": "tr",
+      "text": "Deca çoğul fiil su aldığı için öğrenciler sıfatı da srećni yapabiliyor.",
+      "startMs": 18616,
+      "endMs": 24109
+    },
+    {
+      "index": 4,
+      "sahneId": "u19a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Çocuklar mutlu cümlesi hangisidir? Birinci seçenek: Deca su srećni. İkinci seçenek: Deca su srećna. Hangisi doğru, düşün!",
+      "startMs": 24329,
+      "endMs": 35333
+    },
+    {
+      "index": 5,
+      "sahneId": "u19a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Deca su srećna. Deca toplu dişil görünümlü sözcüktür, fiil çoğul ama sıfat -a kalır.",
+      "startMs": 36883,
+      "endMs": 44549
+    },
+    {
+      "index": 6,
+      "sahneId": "u19a1_ozet",
+      "lang": "tr",
+      "text": "Bir kişi kadın ise umorna sam, karma grupsa umorni smo.",
+      "startMs": 44869,
+      "endMs": 48889
+    },
+    {
+      "index": 7,
+      "sahneId": "u19a1_ozet",
+      "lang": "tr",
+      "text": "Özetle -a- düşmesini ve Deca su tužna istisnasını hep hatırla.",
+      "startMs": 49129,
+      "endMs": 53976
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Duygu Sıfatı Seçici",
+    "aciklama": "Özneyi ve duyguyu seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "on",
+            "etiket": "Erkek"
+          },
+          {
+            "id": "ona",
+            "etiket": "Kadın"
+          },
+          {
+            "id": "deca",
+            "etiket": "Çocuklar (deca)"
+          },
+          {
+            "id": "kadinlar",
+            "etiket": "Yalnız kadınlar"
+          }
+        ]
+      },
+      {
+        "etiket": "Duygu",
+        "secenekler": [
+          {
+            "id": "mutlu",
+            "etiket": "srećan"
+          },
+          {
+            "id": "uzgun",
+            "etiket": "tužan"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "on|mutlu": {
+        "sr": "Srećan sam.",
+        "cins": "eril",
+        "vurgu": "Srećan",
+        "tr": "Mutluyum (erkek).",
+        "kural": "Eril tekil."
+      },
+      "on|uzgun": {
+        "sr": "Tužan sam.",
+        "cins": "eril",
+        "vurgu": "Tužan",
+        "tr": "Üzgünüm (erkek).",
+        "kural": "Eril tekil."
+      },
+      "ona|mutlu": {
+        "sr": "Srećna sam.",
+        "cins": "disil",
+        "vurgu": "Srećna",
+        "tr": "Mutluyum (kadın).",
+        "kural": "-a- düşer: srećna."
+      },
+      "ona|uzgun": {
+        "sr": "Tužna sam.",
+        "cins": "disil",
+        "vurgu": "Tužna",
+        "tr": "Üzgünüm (kadın).",
+        "kural": "-a- düşer: tužna."
+      },
+      "deca|mutlu": {
+        "sr": "Deca su srećna.",
+        "cins": "disil",
+        "vurgu": "su srećna",
+        "tr": "Çocuklar mutlu.",
+        "kural": "su + -a sıfat."
+      },
+      "deca|uzgun": {
+        "sr": "Deca su tužna.",
+        "cins": "disil",
+        "vurgu": "su tužna",
+        "tr": "Çocuklar üzgün.",
+        "kural": "su + -a sıfat."
+      },
+      "kadinlar|mutlu": {
+        "sr": "Ana i Mira su srećne.",
+        "cins": "disil",
+        "vurgu": "srećne",
+        "tr": "Ana ve Mira mutlu.",
+        "kural": "Yalnız kadınlar → -e."
+      },
+      "kadinlar|uzgun": {
+        "sr": "Ana i Mira su tužne.",
+        "cins": "disil",
+        "vurgu": "tužne",
+        "tr": "Ana ve Mira üzgün.",
+        "kural": "Yalnız kadınlar → -e."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Çocuklar bugün çok mutlu.",
+        "kelimeler": [
+          "Deca",
+          "su",
+          "danas",
+          "veoma",
+          "srećna."
+        ],
+        "kural": "deca + su + -a sıfat."
+      },
+      {
+        "tr": "Marko ve Ana yorgun.",
+        "kelimeler": [
+          "Marko",
+          "i",
+          "Ana",
+          "su",
+          "umorni."
+        ],
+        "kural": "Karma çoğul eril -i."
+      }
+    ]
+  }
+}

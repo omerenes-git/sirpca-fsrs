@@ -1,0 +1,351 @@
+{
+  "surum": 3,
+  "id": "u16-alt-04-yorum-hesap",
+  "unite": "unite-16",
+  "sahneler": [
+    {
+      "id": "u16a4_donusum",
+      "baslik": "1. Cinsiyet & Hesap",
+      "altyaziBaslik": "čorba je hladna · meso je slano · Ima nas troje",
+      "ornekSr": "Izvinite, ovo meso je malo slano.",
+      "startMs": 220,
+      "endMs": 15168,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Yemek Yorumu & Hesap Bölüşme",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Sıfat = Yemeğin Cinsiyeti",
+            "aciklama": "eril -Ø · dişil -a · nötr -o.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "čorba je hladna",
+                "alt": "dişil",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "meso je slano",
+                "alt": "nötr",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "ms": 7694,
+            "etiket": "Hesap Bölüşme Kalıbı",
+            "aciklama": "✓ Ima nas troje · ✗ Smo troje.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Ima nas troje.",
+                "alt": "Genitiv nas",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "Plaćamo odvojeno.",
+                "alt": "ayrı ödüyoruz",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u16a4_tahmin",
+      "baslik": "2. Smo troje Tuzağı",
+      "altyaziBaslik": "Ima nas troje (Smo troje değil) · Aktif Tahmin",
+      "ornekSr": "Ima nas troje.",
+      "startMs": 15168,
+      "endMs": 37930,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ smo Cümle Başında Olamaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Smo troje",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15449
+          },
+          {
+            "baslik": "✓ Doğal Kalıp: Ima nas troje.",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ima nas troje",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 20002
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Üç kişiyiz'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Smo troje."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ima nas troje."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Doğal ifade: Ima nas troje.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Smo troje yanlıştır → Ima nas troje.",
+          "kilitDurum": "Cevap: Ima nas troje.",
+          "kilitMesaj": "Cevap: Ima nas troje.",
+          "soruBasMs": 19981,
+          "geriSayimBasMs": 30358,
+          "geriSayimBitMs": 31908,
+          "cevapBasMs": 31908
+        }
+      }
+    },
+    {
+      "id": "u16a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Račun, molim. · karticom / gotovinom",
+      "ornekSr": "Možemo li da platimo karticom?",
+      "startMs": 37930,
+      "endMs": 51786,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Ödeme",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Račun, molim. · karticom · gotovinom",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38161
+          },
+          {
+            "baslik": "Kişi Sayısı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Ima nas dvoje / troje. · odvojeno",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41625
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 47906,
+        "ozetParcalar": [
+          {
+            "metin": "sıfat uyumu",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Ima nas troje",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u16a4_donusum",
+      "lang": "tr",
+      "text": "Yemeği överken ya da nazikçe uyarırken sıfat yemeğe uyar: čaj je odličan, čorba je hladna, meso je slano.",
+      "startMs": 220,
+      "endMs": 6964
+    },
+    {
+      "index": 2,
+      "sahneId": "u16a4_donusum",
+      "lang": "tr",
+      "text": "Kişi sayısını söylerken smo ile cümleye başlanmaz: doğrusu Ima nas dvoje veya Nas troje plaćamo odvojeno.",
+      "startMs": 7204,
+      "endMs": 14848
+    },
+    {
+      "index": 3,
+      "sahneId": "u16a4_tahmin",
+      "lang": "tr",
+      "text": "Üç kişiyiz derken en yaygın hata smo klitik fiilini başa koymaktır.",
+      "startMs": 15168,
+      "endMs": 19761
+    },
+    {
+      "index": 4,
+      "sahneId": "u16a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Üç kişiyiz cümlesi hangisidir? Birinci seçenek: Smo troje. İkinci seçenek: Ima nas troje. Hangisi doğru, düşün!",
+      "startMs": 19981,
+      "endMs": 30358
+    },
+    {
+      "index": 5,
+      "sahneId": "u16a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ima nas troje. Bu hem klitik kuralına hem doğal Sırpçaya uyar.",
+      "startMs": 31908,
+      "endMs": 37610
+    },
+    {
+      "index": 6,
+      "sahneId": "u16a4_ozet",
+      "lang": "tr",
+      "text": "Nazik ödeme: Račun, molim. ve Plaćamo zajedno. ya da Plaćamo odvojeno.",
+      "startMs": 37930,
+      "endMs": 43616
+    },
+    {
+      "index": 7,
+      "sahneId": "u16a4_ozet",
+      "lang": "tr",
+      "text": "Özetle yemek sıfatını cinsiyete uydur ve kişi sayısında Ima nas kalıbını kullan; hesapta Račun, molim. de.",
+      "startMs": 43856,
+      "endMs": 51466
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Yorum & Ödeme Laboratuvarı",
+    "aciklama": "Konuyu ve durumu seç.",
+    "gruplar": [
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "corba",
+            "etiket": "čorba (dişil)"
+          },
+          {
+            "id": "meso",
+            "etiket": "meso (nötr)"
+          },
+          {
+            "id": "hesap",
+            "etiket": "Hesap"
+          }
+        ]
+      },
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          {
+            "id": "iyi",
+            "etiket": "Beğeni / birlikte"
+          },
+          {
+            "id": "dikkat",
+            "etiket": "Şikâyet / ayrı"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "corba|iyi": {
+        "sr": "Čorba je odlična i topla.",
+        "cins": "disil",
+        "vurgu": "odlična",
+        "tr": "Çorba harika ve sıcak.",
+        "kural": "Dişil -a."
+      },
+      "corba|dikkat": {
+        "sr": "Izvinite, čorba je hladna.",
+        "cins": "disil",
+        "vurgu": "hladna",
+        "tr": "Affedersiniz, çorba soğuk.",
+        "kural": "Nazik şikâyet + dişil."
+      },
+      "meso|iyi": {
+        "sr": "Meso je veoma ukusno.",
+        "cins": "notr",
+        "vurgu": "ukusno",
+        "tr": "Et çok lezzetli.",
+        "kural": "Nötr -o."
+      },
+      "meso|dikkat": {
+        "sr": "Izvinite, meso je malo slano.",
+        "cins": "notr",
+        "vurgu": "slano",
+        "tr": "Affedersiniz, et biraz tuzlu.",
+        "kural": "Nötr -o."
+      },
+      "hesap|iyi": {
+        "sr": "Ima nas dvoje, plaćamo zajedno.",
+        "cins": "notr",
+        "vurgu": "zajedno",
+        "tr": "İki kişiyiz, birlikte ödüyoruz.",
+        "kural": "Ima nas dvoje."
+      },
+      "hesap|dikkat": {
+        "sr": "Nas troje plaćamo odvojeno.",
+        "cins": "notr",
+        "vurgu": "odvojeno",
+        "tr": "Üçümüz ayrı ödüyoruz.",
+        "kural": "Nas troje başta + fiil."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Affedersiniz, çorba biraz soğuk.",
+        "kelimeler": [
+          "Izvinite,",
+          "čorba",
+          "je",
+          "malo",
+          "hladna."
+        ],
+        "kural": "čorba dişil → hladna."
+      },
+      {
+        "tr": "Üçümüz hesabı ayrı ödüyoruz.",
+        "kelimeler": [
+          "Nas",
+          "troje",
+          "plaćamo",
+          "račun",
+          "odvojeno."
+        ],
+        "kural": "odvojeno = ayrı."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u18-alt-02-karma-futur",
+  "unite": "unite-18",
+  "baslik": "Karma Futur I — Sipariş, Telefon ve Planlar",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51732,
+  "durationInFrames": 1552,
+  "sahneler": [
+    {
+      "id": "u18a2_donusum",
+      "baslik": "1. -ti vs -ći & neću",
+      "altyaziBaslik": "Uzeću / Poslaću · Doći ću / Ići ću · Neću doći",
+      "ornekSr": "Poslaću ti poruku i doći ću sutra.",
+      "startMs": 220,
+      "endMs": 13826,
+      "startFrame": 7,
+      "endFrame": 415,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u18a2_donusum",
+          "lang": "tr",
+          "text": "Gelecek zamanda tüm -ti fiilleri bitişik yazılır: uzeću, radiću, poslaću.",
+          "startMs": 220,
+          "endMs": 5542,
+          "startFrame": 7,
+          "endFrame": 166
+        },
+        {
+          "index": 2,
+          "sahneId": "u18a2_donusum",
+          "lang": "tr",
+          "text": "-ći ile bitenlerde yardımcı fiil ayrı yazılır: doći ću, ići ću, naći ću. Olumsuzda neću + mastar kurulur.",
+          "startMs": 5782,
+          "endMs": 13506,
+          "startFrame": 173,
+          "endFrame": 405
+        }
+      ]
+    },
+    {
+      "id": "u18a2_tahmin",
+      "baslik": "2. Doćiću Tuzağı",
+      "altyaziBaslik": "Doći ću u pet (Doćiću değil) · Aktif Tahmin",
+      "ornekSr": "Doći ću u pet sati.",
+      "startMs": 13826,
+      "endMs": 37435,
+      "startFrame": 415,
+      "endFrame": 1123,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u18a2_tahmin",
+          "lang": "tr",
+          "text": "-ti kuralına alışan öğrenciler doći fiilini de bitişik yazabiliyor.",
+          "startMs": 13826,
+          "endMs": 18397,
+          "startFrame": 415,
+          "endFrame": 552
+        },
+        {
+          "index": 4,
+          "sahneId": "u18a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Saat beşte geleceğim cümlesi hangisidir? Birinci seçenek: Doćiću u pet sati. İkinci seçenek: Doći ću u pet sati. Hangisi doğru, düşün!",
+          "startMs": 18617,
+          "endMs": 30490,
+          "startFrame": 559,
+          "endFrame": 915
+        },
+        {
+          "index": 5,
+          "sahneId": "u18a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Doći ću u pet sati. -ći fiilleri ayrı yazılır.",
+          "startMs": 32040,
+          "endMs": 37115,
+          "startFrame": 961,
+          "endFrame": 1113
+        }
+      ]
+    },
+    {
+      "id": "u18a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "radiću · ići ću · neću",
+      "ornekSr": "Neću kasniti, doći ću na vreme.",
+      "startMs": 37435,
+      "endMs": 51732,
+      "startFrame": 1123,
+      "endFrame": 1552,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u18a2_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: son harfler ti ise birleştir, ći ise boşluk bırak.",
+          "startMs": 37435,
+          "endMs": 42594,
+          "startFrame": 1123,
+          "endFrame": 1278
+        },
+        {
+          "index": 7,
+          "sahneId": "u18a2_ozet",
+          "lang": "tr",
+          "text": "Özetle Uzeću, Poslaću, Doći ću ve Neću doći. Bütün sipariş, toplantı ve telefon sözlerinde bu ayrım en temel kuraldır.",
+          "startMs": 42834,
+          "endMs": 51412,
+          "startFrame": 1285,
+          "endFrame": 1542
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u18a2_donusum",
+      "lang": "tr",
+      "text": "Gelecek zamanda tüm -ti fiilleri bitişik yazılır: uzeću, radiću, poslaću.",
+      "startMs": 220,
+      "endMs": 5542,
+      "startFrame": 7,
+      "endFrame": 166
+    },
+    {
+      "index": 2,
+      "sahneId": "u18a2_donusum",
+      "lang": "tr",
+      "text": "-ći ile bitenlerde yardımcı fiil ayrı yazılır: doći ću, ići ću, naći ću. Olumsuzda neću + mastar kurulur.",
+      "startMs": 5782,
+      "endMs": 13506,
+      "startFrame": 173,
+      "endFrame": 405
+    },
+    {
+      "index": 3,
+      "sahneId": "u18a2_tahmin",
+      "lang": "tr",
+      "text": "-ti kuralına alışan öğrenciler doći fiilini de bitişik yazabiliyor.",
+      "startMs": 13826,
+      "endMs": 18397,
+      "startFrame": 415,
+      "endFrame": 552
+    },
+    {
+      "index": 4,
+      "sahneId": "u18a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Saat beşte geleceğim cümlesi hangisidir? Birinci seçenek: Doćiću u pet sati. İkinci seçenek: Doći ću u pet sati. Hangisi doğru, düşün!",
+      "startMs": 18617,
+      "endMs": 30490,
+      "startFrame": 559,
+      "endFrame": 915
+    },
+    {
+      "index": 5,
+      "sahneId": "u18a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Doći ću u pet sati. -ći fiilleri ayrı yazılır.",
+      "startMs": 32040,
+      "endMs": 37115,
+      "startFrame": 961,
+      "endFrame": 1113
+    },
+    {
+      "index": 6,
+      "sahneId": "u18a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: son harfler ti ise birleştir, ći ise boşluk bırak.",
+      "startMs": 37435,
+      "endMs": 42594,
+      "startFrame": 1123,
+      "endFrame": 1278
+    },
+    {
+      "index": 7,
+      "sahneId": "u18a2_ozet",
+      "lang": "tr",
+      "text": "Özetle Uzeću, Poslaću, Doći ću ve Neću doći. Bütün sipariş, toplantı ve telefon sözlerinde bu ayrım en temel kuraldır.",
+      "startMs": 42834,
+      "endMs": 51412,
+      "startFrame": 1285,
+      "endFrame": 1542
+    }
+  ]
+}
