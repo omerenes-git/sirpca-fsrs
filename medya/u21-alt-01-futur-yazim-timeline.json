@@ -1,0 +1,189 @@
+{
+  "id": "u21-alt-01-futur-yazim",
+  "unite": "unite-21",
+  "baslik": "Futur I Yazımı — -ti Bitişik vs -ći Ayrı",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52504,
+  "durationInFrames": 1576,
+  "sahneler": [
+    {
+      "id": "u21a1_kopru",
+      "baslik": "1. Bitişik vs Ayrı",
+      "altyaziBaslik": "radiću (-ti) vs ići ću (-ći)",
+      "ornekSr": "Učiću srpski i ići ću u biblioteku.",
+      "startMs": 220,
+      "endMs": 10422,
+      "startFrame": 7,
+      "endFrame": 313,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u21a1_kopru",
+          "lang": "tr",
+          "text": "Öznesiz cümlede -ti bitişik yazılır: radiću, učiću, biću.",
+          "startMs": 220,
+          "endMs": 4768,
+          "startFrame": 7,
+          "endFrame": 143
+        },
+        {
+          "index": 2,
+          "sahneId": "u21a1_kopru",
+          "lang": "tr",
+          "text": "-ći ile biten fiillerde yardımcı hep ayrı durur: ići ću, doći ću, ući ću.",
+          "startMs": 5008,
+          "endMs": 10102,
+          "startFrame": 150,
+          "endFrame": 303
+        }
+      ]
+    },
+    {
+      "id": "u21a1_tahmin",
+      "baslik": "2. Bitişik -ći Tuzağı",
+      "altyaziBaslik": "ići ću (ićiću değil) · Aktif Tahmin",
+      "ornekSr": "Ići ću u centar.",
+      "startMs": 10422,
+      "endMs": 32844,
+      "startFrame": 313,
+      "endFrame": 985,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u21a1_tahmin",
+          "lang": "tr",
+          "text": "Tüm fiilleri bitişik yazma refleksi -ći fiillerinde hata üretir.",
+          "startMs": 10422,
+          "endMs": 14505,
+          "startFrame": 313,
+          "endFrame": 435
+        },
+        {
+          "index": 4,
+          "sahneId": "u21a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Merkeze gideceğim cümlesi hangisidir? Birinci seçenek: Ićiću u centar. İkinci seçenek: Ići ću u centar. Hangisi doğru, düşün!",
+          "startMs": 14725,
+          "endMs": 25943,
+          "startFrame": 442,
+          "endFrame": 778
+        },
+        {
+          "index": 5,
+          "sahneId": "u21a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ići ću u centar. -ći fiilinde boşluk zorunludur.",
+          "startMs": 27493,
+          "endMs": 32524,
+          "startFrame": 825,
+          "endFrame": 976
+        }
+      ]
+    },
+    {
+      "id": "u21a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "radiću · ići ću · Ja ću raditi",
+      "ornekSr": "Biću tamo u šest sati.",
+      "startMs": 32844,
+      "endMs": 52504,
+      "startFrame": 985,
+      "endFrame": 1576,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u21a1_ozet",
+          "lang": "tr",
+          "text": "biti fiilinin geleceği biću, bićeš, biće şeklinde birleşir.",
+          "startMs": 32844,
+          "endMs": 37671,
+          "startFrame": 985,
+          "endFrame": 1130
+        },
+        {
+          "index": 7,
+          "sahneId": "u21a1_ozet",
+          "lang": "tr",
+          "text": "Özetle -ti bitişik, -ći ayrı yazılır: radiću, učiću, čitaću ama ići ću, doći ću, reći ću. Özne koyduğunda yardımcı ikinci konuma geçer: Ja ću raditi danas i sutra ću ići rano u kancelariju.",
+          "startMs": 37911,
+          "endMs": 52184,
+          "startFrame": 1137,
+          "endFrame": 1566
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21a1_kopru",
+      "lang": "tr",
+      "text": "Öznesiz cümlede -ti bitişik yazılır: radiću, učiću, biću.",
+      "startMs": 220,
+      "endMs": 4768,
+      "startFrame": 7,
+      "endFrame": 143
+    },
+    {
+      "index": 2,
+      "sahneId": "u21a1_kopru",
+      "lang": "tr",
+      "text": "-ći ile biten fiillerde yardımcı hep ayrı durur: ići ću, doći ću, ući ću.",
+      "startMs": 5008,
+      "endMs": 10102,
+      "startFrame": 150,
+      "endFrame": 303
+    },
+    {
+      "index": 3,
+      "sahneId": "u21a1_tahmin",
+      "lang": "tr",
+      "text": "Tüm fiilleri bitişik yazma refleksi -ći fiillerinde hata üretir.",
+      "startMs": 10422,
+      "endMs": 14505,
+      "startFrame": 313,
+      "endFrame": 435
+    },
+    {
+      "index": 4,
+      "sahneId": "u21a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Merkeze gideceğim cümlesi hangisidir? Birinci seçenek: Ićiću u centar. İkinci seçenek: Ići ću u centar. Hangisi doğru, düşün!",
+      "startMs": 14725,
+      "endMs": 25943,
+      "startFrame": 442,
+      "endFrame": 778
+    },
+    {
+      "index": 5,
+      "sahneId": "u21a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ići ću u centar. -ći fiilinde boşluk zorunludur.",
+      "startMs": 27493,
+      "endMs": 32524,
+      "startFrame": 825,
+      "endFrame": 976
+    },
+    {
+      "index": 6,
+      "sahneId": "u21a1_ozet",
+      "lang": "tr",
+      "text": "biti fiilinin geleceği biću, bićeš, biće şeklinde birleşir.",
+      "startMs": 32844,
+      "endMs": 37671,
+      "startFrame": 985,
+      "endFrame": 1130
+    },
+    {
+      "index": 7,
+      "sahneId": "u21a1_ozet",
+      "lang": "tr",
+      "text": "Özetle -ti bitişik, -ći ayrı yazılır: radiću, učiću, čitaću ama ići ću, doći ću, reći ću. Özne koyduğunda yardımcı ikinci konuma geçer: Ja ću raditi danas i sutra ću ići rano u kancelariju.",
+      "startMs": 37911,
+      "endMs": 52184,
+      "startFrame": 1137,
+      "endFrame": 1566
+    }
+  ]
+}

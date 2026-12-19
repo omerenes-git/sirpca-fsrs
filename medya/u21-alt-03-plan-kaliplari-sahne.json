@@ -1,0 +1,308 @@
+{
+  "surum": 3,
+  "id": "u21-alt-03-plan-kaliplari",
+  "unite": "unite-21",
+  "sahneler": [
+    {
+      "id": "u21a3_kopru",
+      "baslik": "1. da + prezent vs o + Lok",
+      "altyaziBaslik": "planiram da učim · sanjam o putovanju",
+      "ornekSr": "Planiram da učim i sanjam o putovanju.",
+      "startMs": 220,
+      "endMs": 15330,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Niyet (da + Prezent) & Konu (o + Lokativ)",
+        "etiket": "planiram da + çekim · sanjam o + Lokativ",
+        "trParca": "Seyahat hayali →",
+        "trFiil": "sanjam o putovanju",
+        "slotlar": [
+          {
+            "metin": "Planiram da učim.",
+            "alt": "da + prezent",
+            "rol": "acc",
+            "gosterMs": 425
+          },
+          {
+            "metin": "sanjam o moru",
+            "alt": "o + Lokativ",
+            "rol": "warn",
+            "gosterMs": 4202
+          },
+          {
+            "metin": "razmišljam o poslu",
+            "alt": "oynak a!",
+            "rol": "ok",
+            "gosterMs": 7979
+          }
+        ],
+        "parantezBaslik": "✗ Planiram da učiti. → ✓ Planiram da učim.",
+        "parantezBasMs": 11099,
+        "parantezBitMs": 13063
+      }
+    },
+    {
+      "id": "u21a3_tahmin",
+      "baslik": "2. sanjam o + Lokativ Tuzağı",
+      "altyaziBaslik": "sanjam o poslu (posao değil) · Aktif Tahmin",
+      "ornekSr": "Razmišljam o novom poslu.",
+      "startMs": 15330,
+      "endMs": 39655,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ o + Yalın İsim Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Razmišljam ",
+                "rol": "notr"
+              },
+              {
+                "metin": "o posao",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 15612
+          },
+          {
+            "baslik": "✓ o + Lokativ",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Razmišljam ",
+                "rol": "notr"
+              },
+              {
+                "metin": "o poslu",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 20477
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İş hakkında düşünüyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Razmišljam o posao."
+            },
+            {
+              "id": "dogru",
+              "metin": "Razmišljam o poslu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! o edatı Lokativ ister: o poslu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! o posao değil → o poslu.",
+          "kilitDurum": "Cevap: Razmišljam o poslu.",
+          "kilitMesaj": "Cevap: Razmišljam o poslu.",
+          "soruBasMs": 19559,
+          "geriSayimBasMs": 31377,
+          "geriSayimBitMs": 32927,
+          "cevapBasMs": 32927
+        }
+      }
+    },
+    {
+      "id": "u21a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "planiram da · o + Lokativ",
+      "ornekSr": "Nameravam da se preselim.",
+      "startMs": 39655,
+      "endMs": 53738,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Eylem Planı",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "planiram da · nameravam da + prezent",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39898
+          },
+          {
+            "baslik": "Düşünme / Hayal",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "sanjam o moru · razmišljam o poslu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 43418
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 49795,
+        "ozetParcalar": [
+          {
+            "metin": "da + çekim",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "o + Lokativ",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21a3_kopru",
+      "lang": "tr",
+      "text": "Eylem planı bildirirken planiram da, nameravam da sonrasında mutlaka çekimli fiil kullanılır: Planiram da radim.",
+      "startMs": 220,
+      "endMs": 7329
+    },
+    {
+      "index": 2,
+      "sahneId": "u21a3_kopru",
+      "lang": "tr",
+      "text": "Bir şeyin hayalini kurmak veya düşünmek ise o edatı + Lokativ ister: Sanjam o moru. ve Razmišljam o poslu.",
+      "startMs": 7569,
+      "endMs": 15010
+    },
+    {
+      "index": 3,
+      "sahneId": "u21a3_tahmin",
+      "lang": "tr",
+      "text": "o edatı Türkçedeki hakkında gibi çalışır ve daima Lokativ ister.",
+      "startMs": 15330,
+      "endMs": 19339
+    },
+    {
+      "index": 4,
+      "sahneId": "u21a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İş hakkında düşünüyorum cümlesi hangisidir? Birinci seçenek: Razmišljam o posao. İkinci seçenek: Razmišljam o poslu. Hangisi doğru, düşün!",
+      "startMs": 19559,
+      "endMs": 31377
+    },
+    {
+      "index": 5,
+      "sahneId": "u21a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Razmišljam o poslu. Hem oynak a düşer hem Lokativ -u gelir.",
+      "startMs": 32927,
+      "endMs": 39335
+    },
+    {
+      "index": 6,
+      "sahneId": "u21a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: fiil gelirse da + prezent, isim gelirse o + Lokativ.",
+      "startMs": 39655,
+      "endMs": 45176
+    },
+    {
+      "index": 7,
+      "sahneId": "u21a3_ozet",
+      "lang": "tr",
+      "text": "Özetle Planiram da putujem ve Sanjam o putovanju. Ayrıca Nameravam da učim srpski ve Razmišljam o poslu.",
+      "startMs": 45416,
+      "endMs": 53418
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Plan & Hayal Laboratuvarı",
+    "aciklama": "Fiili ve konuyu seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "plan",
+            "etiket": "planiram da (+fiil)"
+          },
+          {
+            "id": "hayal",
+            "etiket": "sanjam o (+Lok)"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "seyahat",
+            "etiket": "seyahat"
+          },
+          {
+            "id": "is",
+            "etiket": "iş"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "plan|seyahat": {
+        "sr": "Planiram da putujem.",
+        "cins": "notr",
+        "vurgu": "da putujem",
+        "tr": "Seyahat etmeyi planlıyorum.",
+        "kural": "da + çekimli şimdiki zaman."
+      },
+      "plan|is": {
+        "sr": "Planiram da radim od kuće.",
+        "cins": "eril",
+        "vurgu": "da radim",
+        "tr": "Evden çalışmayı planlıyorum.",
+        "kural": "da + radim."
+      },
+      "hayal|seyahat": {
+        "sr": "Sanjam o putovanju.",
+        "cins": "notr",
+        "vurgu": "o putovanju",
+        "tr": "Seyahat hayali kuruyorum.",
+        "kural": "o + nötr Lokativ -u."
+      },
+      "hayal|is": {
+        "sr": "Sanjam o dobrom poslu.",
+        "cins": "eril",
+        "vurgu": "o dobrom poslu",
+        "tr": "İyi bir iş hayali kuruyorum.",
+        "kural": "o + eril Lokativ poslu."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sırpça öğrenmeyi planlıyorum.",
+        "kelimeler": [
+          "Planiram",
+          "da",
+          "učim",
+          "srpski."
+        ],
+        "kural": "da sonrası çekimli učim."
+      },
+      {
+        "tr": "Deniz hayali kuruyorum.",
+        "kelimeler": [
+          "Sanjam",
+          "o",
+          "moru."
+        ],
+        "kural": "o + Lokativ moru."
+      }
+    ]
+  }
+}

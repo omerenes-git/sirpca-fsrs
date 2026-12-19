@@ -1,0 +1,339 @@
+{
+  "surum": 3,
+  "id": "u20-alt-02-olumsuz-soru-se",
+  "unite": "unite-20",
+  "sahneler": [
+    {
+      "id": "u20a2_donusum",
+      "baslik": "1. Olumlu ↔ Olumsuz ↔ Soru",
+      "altyaziBaslik": "Jesi li bio? · Nisam se javio · Rodio se",
+      "ornekSr": "Jesi li se odmorio? Nisam se još odmorio.",
+      "startMs": 220,
+      "endMs": 13408,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Dönüşlü Geçmiş: Olumlu ↔ Olumsuz ↔ Soru",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Soru (Jesi li / Da li si)",
+            "aciklama": "Kısa si asla başta durmaz.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Jesi li se javio?",
+                "alt": "vurgulu",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Da li si bio?",
+                "alt": "standart",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6813,
+            "etiket": "3. Tekil se (je vs nije)",
+            "aciklama": "Olumlu Ø, olumsuz nije.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Oženio se.",
+                "alt": "je yok",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "Nije se oženio.",
+                "alt": "nije kalır",
+                "rol": "warn"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u20a2_tahmin",
+      "baslik": "2. Soru Klitik Tuzağı",
+      "altyaziBaslik": "Jesi li bio? (Si bio? değil) · Aktif Tahmin",
+      "ornekSr": "Jesi li bio u Beogradu?",
+      "startMs": 13408,
+      "endMs": 38888,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Kısa si Başta Kalamaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Si",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " bio u Beogradu?",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13694
+          },
+          {
+            "baslik": "✓ Doğru: Jesi li / Da li si",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Jesi li",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " bio u Beogradu?",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18790
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Belgrad'da bulundun mu?'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Si bio u Beogradu?"
+            },
+            {
+              "id": "dogru",
+              "metin": "Jesi li bio u Beogradu?"
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Soru için uzun Jesi li veya Da li si kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Si başta olamaz → Jesi li bio u Beogradu?",
+          "kilitDurum": "Cevap: Jesi li bio u Beogradu?",
+          "kilitMesaj": "Cevap: Jesi li bio u Beogradu?",
+          "soruBasMs": 18077,
+          "geriSayimBasMs": 29770,
+          "geriSayimBitMs": 31320,
+          "cevapBasMs": 31320
+        }
+      }
+    },
+    {
+      "id": "u20a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Jesi li · Nisam se · Nije se",
+      "ornekSr": "Da li si se preselio?",
+      "startMs": 38888,
+      "endMs": 53878,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Sorular",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Jesi li…? · Jeste li…? · Da li si…?",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39127
+          },
+          {
+            "baslik": "Dönüşlü Sıra",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Nisam se… · Nije se… · Rodio se.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42875
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 49680,
+        "ozetParcalar": [
+          {
+            "metin": "Jesi li",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Nije se",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Rodio se",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20a2_donusum",
+      "lang": "tr",
+      "text": "Soru kurarken Da li si…? ya da canlı konuşmada Jesi li…? kullanırız.",
+      "startMs": 220,
+      "endMs": 5050
+    },
+    {
+      "index": 2,
+      "sahneId": "u20a2_donusum",
+      "lang": "tr",
+      "text": "Dönüşlü fiilde üçüncü tekilde olumluda je düşer (Rodio se), olumsuzda ise nije mutlaka kalır (Nije se rodio.)",
+      "startMs": 5290,
+      "endMs": 13088
+    },
+    {
+      "index": 3,
+      "sahneId": "u20a2_tahmin",
+      "lang": "tr",
+      "text": "Konuşurken si ile soru sormaya çalışmak Wackernagel kuralını bozar.",
+      "startMs": 13408,
+      "endMs": 17857
+    },
+    {
+      "index": 4,
+      "sahneId": "u20a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Belgrad'da bulundun mu sorusu hangisidir? Birinci seçenek: Si bio u Beogradu? İkinci seçenek: Jesi li bio u Beogradu? Hangisi doğru, düşün!",
+      "startMs": 18077,
+      "endMs": 29770
+    },
+    {
+      "index": 5,
+      "sahneId": "u20a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Jesi li bio u Beogradu? Soruda uzun jesi li veya da li si gerekir.",
+      "startMs": 31320,
+      "endMs": 38568
+    },
+    {
+      "index": 6,
+      "sahneId": "u20a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: soru için Jesi li / Da li si, olumsuzda Nisam / Nije.",
+      "startMs": 38888,
+      "endMs": 44520
+    },
+    {
+      "index": 7,
+      "sahneId": "u20a2_ozet",
+      "lang": "tr",
+      "text": "Özetle se her zaman yardımcıdan sonra durur; örneğin Nisam se javio, Jesi li se vratio? ve üçüncü tekilde Odmorio se.",
+      "startMs": 44760,
+      "endMs": 53558
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Soru & Olumsuz Geçmiş",
+    "aciklama": "Kipi ve özneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Kip",
+        "secenekler": [
+          {
+            "id": "soru",
+            "etiket": "Soru"
+          },
+          {
+            "id": "neg",
+            "etiket": "Olumsuz"
+          }
+        ]
+      },
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "sen (ti)"
+          },
+          {
+            "id": "on",
+            "etiket": "o (on)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "soru|ti": {
+        "sr": "Jesi li se odmorio?",
+        "cins": "eril",
+        "vurgu": "Jesi li se",
+        "tr": "Dinlendin mi?",
+        "kural": "Uzun Jesi li + se."
+      },
+      "soru|on": {
+        "sr": "Da li se odmorio?",
+        "cins": "eril",
+        "vurgu": "Da li se",
+        "tr": "Dinlendi mi?",
+        "kural": "3. tekil olumluda je düşer."
+      },
+      "neg|ti": {
+        "sr": "Nisi se odmorio.",
+        "cins": "eril",
+        "vurgu": "Nisi se",
+        "tr": "Dinlenmedin.",
+        "kural": "nisi + se başta."
+      },
+      "neg|on": {
+        "sr": "Nije se odmorio.",
+        "cins": "eril",
+        "vurgu": "Nije se",
+        "tr": "Dinlenmedi.",
+        "kural": "Olumsuzda nije korunur."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İyi uyudun mu? (erkek)",
+        "kelimeler": [
+          "Jesi",
+          "li",
+          "dobro",
+          "spavao?"
+        ],
+        "kural": "Jesi li vurgulu soru başı."
+      },
+      {
+        "tr": "Dün dinlenmedi. (kadın)",
+        "kelimeler": [
+          "Juče",
+          "se",
+          "nije",
+          "odmorila."
+        ],
+        "kural": "Juče + se + nije (3. tekil olumsuz)."
+      }
+    ]
+  }
+}

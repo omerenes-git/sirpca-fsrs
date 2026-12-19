@@ -1,0 +1,334 @@
+{
+  "surum": 3,
+  "id": "u21-alt-02-olumsuz-soru-futur",
+  "unite": "unite-21",
+  "sahneler": [
+    {
+      "id": "u21a2_donusum",
+      "baslik": "1. Olumsuz & Soru",
+      "altyaziBaslik": "neću + mastar · Da li ćeš / Hoćeš li",
+      "ornekSr": "Hoćeš li doći? Neću moći.",
+      "startMs": 220,
+      "endMs": 13640,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Futur I Olumsuz & Soru Dönüşümü",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Olumsuz: neću + mastar",
+            "aciklama": "✗ ne ću ayrı yazılmaz!",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Neću doći.",
+                "alt": "kaynaşık",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Nećemo raditi.",
+                "alt": "1. çoğul",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6929,
+            "etiket": "Soru: Da li ćeš / Hoćeš li",
+            "aciklama": "Kısa ćeš cümle başında olamaz.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Da li ćeš učiti?",
+                "alt": "standart",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Hoćeš li učiti?",
+                "alt": "doğal vurgu",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u21a2_tahmin",
+      "baslik": "2. ne ću & Ćeš Tuzağı",
+      "altyaziBaslik": "Neću (ne ću değil) · Hoćeš li · Aktif Tahmin",
+      "ornekSr": "Neću ići večeras.",
+      "startMs": 13640,
+      "endMs": 37412,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ ne + ću Ayrı Yazılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ne ću",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ići večeras.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13929
+          },
+          {
+            "baslik": "✓ Kaynaşık: Neću",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Neću",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ići večeras.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18684
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bu akşam gitmeyeceğim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ne ću ići večeras."
+            },
+            {
+              "id": "dogru",
+              "metin": "Neću ići večeras."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! ne + ću kaynaşır: Neću ići večeras.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Ne ću yanlıştır → Neću ići večeras.",
+          "kilitDurum": "Cevap: Neću ići večeras.",
+          "kilitMesaj": "Cevap: Neću ići večeras.",
+          "soruBasMs": 18436,
+          "geriSayimBasMs": 30208,
+          "geriSayimBitMs": 31758,
+          "cevapBasMs": 31758
+        }
+      }
+    },
+    {
+      "id": "u21a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "neću · Da li ćeš · Hoćeš li",
+      "ornekSr": "Hoćete li ostati duže?",
+      "startMs": 37412,
+      "endMs": 55316,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Olumsuz",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "neću · nećeš · neće · nećemo · nećete",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 37664
+          },
+          {
+            "baslik": "Soru",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Da li ćeš…? · Hoćeš li…? · Hoćete li…?",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42140
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 50303,
+        "ozetParcalar": [
+          {
+            "metin": "neću bitişik",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Hoćeš li",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21a2_donusum",
+      "lang": "tr",
+      "text": "Olumsuz gelecek zaman ne + ću kaynaşmasıyla oluşur: neću, nećeš, neće, nećemo, nećete, neće.",
+      "startMs": 220,
+      "endMs": 7792
+    },
+    {
+      "index": 2,
+      "sahneId": "u21a2_donusum",
+      "lang": "tr",
+      "text": "Soru için Da li ćeš…?, daha doğal ve samimi soruda ise Hoćeš li…? kullanılır.",
+      "startMs": 8032,
+      "endMs": 13320
+    },
+    {
+      "index": 3,
+      "sahneId": "u21a2_tahmin",
+      "lang": "tr",
+      "text": "neću tek kelimedir; ayrıca soru başında kısa ćeš kullanılmaz.",
+      "startMs": 13640,
+      "endMs": 18216
+    },
+    {
+      "index": 4,
+      "sahneId": "u21a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu akşam gitmeyeceğim cümlesi hangisidir? Birinci seçenek: Ne ću ići večeras. İkinci seçenek: Neću ići večeras. Hangisi doğru, düşün!",
+      "startMs": 18436,
+      "endMs": 30208
+    },
+    {
+      "index": 5,
+      "sahneId": "u21a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Neću ići večeras. Olumsuz ek daima bitişik yazılır.",
+      "startMs": 31758,
+      "endMs": 37092
+    },
+    {
+      "index": 6,
+      "sahneId": "u21a2_ozet",
+      "lang": "tr",
+      "text": "Kibar soru için Hoćete li veya Da li ćete kullan.",
+      "startMs": 37412,
+      "endMs": 41487
+    },
+    {
+      "index": 7,
+      "sahneId": "u21a2_ozet",
+      "lang": "tr",
+      "text": "Özetle neću bitişiktir, soruda Hoćeš li başa gelir; örneğin Neću kasniti sutra. Da li ćeš doći? Hoćeš li ostati sa nama? biçimlerini yüksek sesle tekrar et.",
+      "startMs": 41727,
+      "endMs": 54996
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Olumsuz & Soru Gelecek",
+    "aciklama": "Kipi ve hitabı seç.",
+    "gruplar": [
+      {
+        "etiket": "Kip",
+        "secenekler": [
+          {
+            "id": "neg",
+            "etiket": "Olumsuz"
+          },
+          {
+            "id": "soru",
+            "etiket": "Soru (Hoćeš li)"
+          }
+        ]
+      },
+      {
+        "etiket": "Hitap",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "sen (ti)"
+          },
+          {
+            "id": "vi",
+            "etiket": "siz (Vi)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "neg|ti": {
+        "sr": "Nećeš kasniti.",
+        "cins": "eril",
+        "vurgu": "Nećeš",
+        "tr": "Geç kalmayacaksın.",
+        "kural": "Kaynaşık nećeš."
+      },
+      "neg|vi": {
+        "sr": "Nećete kasniti.",
+        "cins": "eril",
+        "vurgu": "Nećete",
+        "tr": "Geç kalmayacaksınız.",
+        "kural": "Kaynaşık nećete."
+      },
+      "soru|ti": {
+        "sr": "Hoćeš li doći sutra?",
+        "cins": "eril",
+        "vurgu": "Hoćeš li",
+        "tr": "Yarın gelecek misin?",
+        "kural": "Vurgulu soru başı."
+      },
+      "soru|vi": {
+        "sr": "Hoćete li doći sutra?",
+        "cins": "eril",
+        "vurgu": "Hoćete li",
+        "tr": "Yarın gelecek misiniz?",
+        "kural": "Kibar soru başı."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yarın ofise gelmeyeceğim.",
+        "kelimeler": [
+          "Sutra",
+          "neću",
+          "doći",
+          "u",
+          "kancelariju."
+        ],
+        "kural": "neću + mastar."
+      },
+      {
+        "tr": "Akşam bizimle gelecek misin?",
+        "kelimeler": [
+          "Hoćeš",
+          "li",
+          "ići",
+          "sa",
+          "nama",
+          "uveče?"
+        ],
+        "kural": "Hoćeš li + mastar."
+      }
+    ]
+  }
+}

@@ -4026,6 +4026,917 @@
           }
         ]
       }
+    ],
+    "unite-20": [
+      {
+        "id": "u20-alt-01-duzensiz-perfekat",
+        "unite": "unite-20",
+        "sira": 1,
+        "kisaBaslik": "1. Düzensiz Ortaç",
+        "baslik": "Perfekat — Düzenli ve Düzensiz Biçimler",
+        "altBaslik": "išao/išla · došao/došla · rekao/rekla · mogao/mogla",
+        "sureMs": 52548,
+        "mp3": "./medya/u20-alt-01-duzensiz-perfekat.mp3",
+        "timelineUrl": "./medya/u20-alt-01-duzensiz-perfekat-timeline.json",
+        "veriUrl": "./medya/u20-alt-01-duzensiz-perfekat-sahne.json",
+        "mp3Bayt": 420909,
+        "konuBaslikEs": [
+          "1) perfekat tablosu"
+        ],
+        "kuralEs": [
+          "perfekat — düzenli ve düzensiz biçimler"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(išao|došao|rekao|mogao|uzeo|jeo|pio|video|rodio)\\b",
+        "bolumler": [
+          {
+            "id": "u20a1_kopru",
+            "baslik": "1. -ao / -la Ortaçlar",
+            "startMs": 220,
+            "endMs": 14027,
+            "ornekSr": "Rekao sam mu da nisam mogao."
+          },
+          {
+            "id": "u20a1_tahmin",
+            "baslik": "2. Düzensiz Ortaç Tuzağı",
+            "startMs": 14027,
+            "endMs": 37022,
+            "ornekSr": "Rekao sam istinu."
+          },
+          {
+            "id": "u20a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 37022,
+            "endMs": 52548,
+            "ornekSr": "Nisam mogao da dođem."
+          }
+        ]
+      },
+      {
+        "id": "u20-alt-02-olumsuz-soru-se",
+        "unite": "unite-20",
+        "sira": 2,
+        "kisaBaslik": "2. Olumsuz & Soru & se",
+        "baslik": "Olumsuz, Soru ve Dönüşlü Geçmiş (se)",
+        "altBaslik": "Jesi li…? · Da li si…? · Nisam se… · Rodio se (je yok)",
+        "sureMs": 53878,
+        "mp3": "./medya/u20-alt-02-olumsuz-soru-se.mp3",
+        "timelineUrl": "./medya/u20-alt-02-olumsuz-soru-se-timeline.json",
+        "veriUrl": "./medya/u20-alt-02-olumsuz-soru-se-sahne.json",
+        "mp3Bayt": 431661,
+        "konuBaslikEs": [
+          "2) wackernagel klitik sırası"
+        ],
+        "kuralEs": [
+          "olumsuz, soru ve dönüşlü geçmiş"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(jesi li|da li si|nisam se|nije se|rodio se|rodila se|preselio)\\b",
+        "bolumler": [
+          {
+            "id": "u20a2_donusum",
+            "baslik": "1. Olumlu ↔ Olumsuz ↔ Soru",
+            "startMs": 220,
+            "endMs": 13408,
+            "ornekSr": "Jesi li se odmorio? Nisam se još odmorio."
+          },
+          {
+            "id": "u20a2_tahmin",
+            "baslik": "2. Soru Klitik Tuzağı",
+            "startMs": 13408,
+            "endMs": 38888,
+            "ornekSr": "Jesi li bio u Beogradu?"
+          },
+          {
+            "id": "u20a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 38888,
+            "endMs": 53878,
+            "ornekSr": "Da li si se preselio?"
+          }
+        ]
+      },
+      {
+        "id": "u20-alt-03-pre-posle-genitiv",
+        "unite": "unite-20",
+        "sira": 3,
+        "kisaBaslik": "3. pre / posle + Gen",
+        "baslik": "Pre / Posle + Genitiv ve Sayı Uyumu",
+        "altBaslik": "pre dve godine · pre pet godina · posle posla · pre ručka",
+        "sureMs": 54302,
+        "mp3": "./medya/u20-alt-03-pre-posle-genitiv.mp3",
+        "timelineUrl": "./medya/u20-alt-03-pre-posle-genitiv-timeline.json",
+        "veriUrl": "./medya/u20-alt-03-pre-posle-genitiv-sahne.json",
+        "mp3Bayt": 434925,
+        "konuBaslikEs": [
+          "4) `pre / posle`"
+        ],
+        "kuralEs": [
+          "pre / posle + genitiv ve sayı uyumu"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(pre |posle |godine|godina|posla|ručka|nedelje|nedelja)\\b",
+        "bolumler": [
+          {
+            "id": "u20a3_kopru",
+            "baslik": "1. pre / posle + Gen",
+            "startMs": 220,
+            "endMs": 14356,
+            "ornekSr": "Počeo sam pre tri godine, a odmorio se posle posla."
+          },
+          {
+            "id": "u20a3_tahmin",
+            "baslik": "2. pre + Yalın Tuzağı",
+            "startMs": 14356,
+            "endMs": 40807,
+            "ornekSr": "Vidimo se posle posla."
+          },
+          {
+            "id": "u20a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 40807,
+            "endMs": 54302,
+            "ornekSr": "Diplomirao je pre pet godina."
+          }
+        ]
+      },
+      {
+        "id": "u20-alt-04-dok-siralama",
+        "unite": "unite-20",
+        "sira": 4,
+        "kisaBaslik": "4. Dok & Sıralama",
+        "baslik": "Dok + Perfekat ve Sıralama (već, tek, upravo, prvo, na kraju)",
+        "altBaslik": "Dok sam učio · već · tek · upravo · nedavno",
+        "sureMs": 50962,
+        "mp3": "./medya/u20-alt-04-dok-siralama.mp3",
+        "timelineUrl": "./medya/u20-alt-04-dok-siralama-timeline.json",
+        "veriUrl": "./medya/u20-alt-04-dok-siralama-sahne.json",
+        "mp3Bayt": 408237,
+        "konuBaslikEs": [
+          "3) geçmişte sıralama",
+          "hayat hikâyesi kalıbı"
+        ],
+        "kuralEs": [
+          "dok + perfekat ve sıralama"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(dok sam|dok smo|već|tek|upravo|nedavno|prvo|na kraju)\\b",
+        "bolumler": [
+          {
+            "id": "u20a4_zaman",
+            "baslik": "1. Anlatı Akışı",
+            "startMs": 220,
+            "endMs": 11422,
+            "ornekSr": "Prvo sam učio, zatim sam radio, a na kraju sam se odmorio."
+          },
+          {
+            "id": "u20a4_tahmin",
+            "baslik": "2. već vs tek Tuzağı",
+            "startMs": 11422,
+            "endMs": 36865,
+            "ornekSr": "Tek sam stigao kući."
+          },
+          {
+            "id": "u20a4_ozet",
+            "baslik": "3. Özet",
+            "startMs": 36865,
+            "endMs": 50962,
+            "ornekSr": "Nedavno sam počeo novi posao."
+          }
+        ]
+      }
+    ],
+    "unite-21": [
+      {
+        "id": "u21-alt-01-futur-yazim",
+        "unite": "unite-21",
+        "sira": 1,
+        "kisaBaslik": "1. -ti vs -ći Yazımı",
+        "baslik": "Futur I Yazımı — -ti Bitişik vs -ći Ayrı",
+        "altBaslik": "radiću · učiću · biću · ići ću · doći ću · naći ću",
+        "sureMs": 52504,
+        "mp3": "./medya/u21-alt-01-futur-yazim.mp3",
+        "timelineUrl": "./medya/u21-alt-01-futur-yazim-timeline.json",
+        "veriUrl": "./medya/u21-alt-01-futur-yazim-sahne.json",
+        "mp3Bayt": 420525,
+        "konuBaslikEs": [
+          "1) Futur I — Kişi çekimi"
+        ],
+        "kuralEs": [
+          "Futur I yazımı — -ti bitişik"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(radiću|učiću|biću|ići ću|doći ću|naći ću|će biti|ćemo ići)\\b",
+        "bolumler": [
+          {
+            "id": "u21a1_kopru",
+            "baslik": "1. Bitişik vs Ayrı",
+            "startMs": 220,
+            "endMs": 10422,
+            "ornekSr": "Učiću srpski i ići ću u biblioteku."
+          },
+          {
+            "id": "u21a1_tahmin",
+            "baslik": "2. Bitişik -ći Tuzağı",
+            "startMs": 10422,
+            "endMs": 32844,
+            "ornekSr": "Ići ću u centar."
+          },
+          {
+            "id": "u21a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 32844,
+            "endMs": 52504,
+            "ornekSr": "Biću tamo u šest sati."
+          }
+        ]
+      },
+      {
+        "id": "u21-alt-02-olumsuz-soru-futur",
+        "unite": "unite-21",
+        "sira": 2,
+        "kisaBaslik": "2. Olumsuz & Soru",
+        "baslik": "Olumsuz (neću) ve Soru (Da li ćeš / Hoćeš li)",
+        "altBaslik": "neću raditi · neće doći · Da li ćeš…? · Hoćeš li…?",
+        "sureMs": 55316,
+        "mp3": "./medya/u21-alt-02-olumsuz-soru-futur.mp3",
+        "timelineUrl": "./medya/u21-alt-02-olumsuz-soru-futur-timeline.json",
+        "veriUrl": "./medya/u21-alt-02-olumsuz-soru-futur-sahne.json",
+        "mp3Bayt": 442989,
+        "konuBaslikEs": [
+          "2) olumsuz (`neću`)"
+        ],
+        "kuralEs": [
+          "olumsuz (neću) ve soru"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(neću|nećeš|neće|nećemo|hoćeš li|hoćete li|da li ćeš|da li će)\\b",
+        "bolumler": [
+          {
+            "id": "u21a2_donusum",
+            "baslik": "1. Olumsuz & Soru",
+            "startMs": 220,
+            "endMs": 13640,
+            "ornekSr": "Hoćeš li doći? Neću moći."
+          },
+          {
+            "id": "u21a2_tahmin",
+            "baslik": "2. ne ću & Ćeš Tuzağı",
+            "startMs": 13640,
+            "endMs": 37412,
+            "ornekSr": "Neću ići večeras."
+          },
+          {
+            "id": "u21a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 37412,
+            "endMs": 55316,
+            "ornekSr": "Hoćete li ostati duže?"
+          }
+        ]
+      },
+      {
+        "id": "u21-alt-03-plan-kaliplari",
+        "unite": "unite-21",
+        "sira": 3,
+        "kisaBaslik": "3. Plan Kalıpları",
+        "baslik": "Plan Kalıpları — da + Prezent ve o + Lokativ",
+        "altBaslik": "planiram da učim · nameravam da · sanjam o putovanju",
+        "sureMs": 53738,
+        "mp3": "./medya/u21-alt-03-plan-kaliplari.mp3",
+        "timelineUrl": "./medya/u21-alt-03-plan-kaliplari-timeline.json",
+        "veriUrl": "./medya/u21-alt-03-plan-kaliplari-sahne.json",
+        "mp3Bayt": 430509,
+        "konuBaslikEs": [
+          "3) plan ve niyet ifadeleri"
+        ],
+        "kuralEs": [
+          "plan kalıpları — da + prezent ve o + lokativ"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(planiram da|nameravam da|želim da|sanjam o|maštam o|razmišljam o)\\b",
+        "bolumler": [
+          {
+            "id": "u21a3_kopru",
+            "baslik": "1. da + prezent vs o + Lok",
+            "startMs": 220,
+            "endMs": 15330,
+            "ornekSr": "Planiram da učim i sanjam o putovanju."
+          },
+          {
+            "id": "u21a3_tahmin",
+            "baslik": "2. sanjam o + Lokativ Tuzağı",
+            "startMs": 15330,
+            "endMs": 39655,
+            "ornekSr": "Razmišljam o novom poslu."
+          },
+          {
+            "id": "u21a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 39655,
+            "endMs": 53738,
+            "ornekSr": "Nameravam da se preselim."
+          }
+        ]
+      },
+      {
+        "id": "u21-alt-04-futur2-olasilik",
+        "unite": "unite-21",
+        "sira": 4,
+        "kisaBaslik": "4. Ako budem & Olasılık",
+        "baslik": "Ako budem … (Futur II) ve Olasılık Zarfları",
+        "altBaslik": "Ako budem imao · možda · verovatno · sigurno · valjda",
+        "sureMs": 54744,
+        "mp3": "./medya/u21-alt-04-futur2-olasilik.mp3",
+        "timelineUrl": "./medya/u21-alt-04-futur2-olasilik-timeline.json",
+        "veriUrl": "./medya/u21-alt-04-futur2-olasilik-sahne.json",
+        "mp3Bayt": 438381,
+        "konuBaslikEs": [
+          "4) olasılık zarfları",
+          "5) şartlı giriş: ako budem"
+        ],
+        "kuralEs": [
+          "Ako budem ... (Futur II) ve olasılık zarfları"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(ako budem|ako budeš|ako bude|verovatno|sigurno|valjda|možda)\\b",
+        "bolumler": [
+          {
+            "id": "u21a4_donusum",
+            "baslik": "1. Futur II Koşulu",
+            "startMs": 220,
+            "endMs": 14337,
+            "ornekSr": "Ako budem imao vremena, verovatno ću doći."
+          },
+          {
+            "id": "u21a4_tahmin",
+            "baslik": "2. Ako bude / će Tuzağı",
+            "startMs": 14337,
+            "endMs": 39437,
+            "ornekSr": "Ako bude lepo vreme, ići ćemo."
+          },
+          {
+            "id": "u21a4_ozet",
+            "baslik": "3. Özet",
+            "startMs": 39437,
+            "endMs": 54744,
+            "ornekSr": "Možda će sutra biti toplo."
+          }
+        ]
+      }
+    ],
+    "unite-22": [
+      {
+        "id": "u22-alt-01-problem-sa",
+        "unite": "unite-22",
+        "sira": 1,
+        "kisaBaslik": "1. problem sa + Inst",
+        "baslik": "Imam problem sa + Instrumental",
+        "altBaslik": "sa internetom · sa grejanjem · sa vodom · sa ključem",
+        "sureMs": 52410,
+        "mp3": "./medya/u22-alt-01-problem-sa.mp3",
+        "timelineUrl": "./medya/u22-alt-01-problem-sa-timeline.json",
+        "veriUrl": "./medya/u22-alt-01-problem-sa-sahne.json",
+        "mp3Bayt": 419757,
+        "konuBaslikEs": [
+          "`Imam problem sa + Instrumental`"
+        ],
+        "kuralEs": [
+          "Imam problem sa + Instrumental"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(problem sa|sa internetom|sa grejanjem|sa vodom|sa karticom|sa ključem)\\b",
+        "bolumler": [
+          {
+            "id": "u22a1_kopru",
+            "baslik": "1. sa + Instrumental",
+            "startMs": 220,
+            "endMs": 10899,
+            "ornekSr": "Imam problem sa ključem i sa karticom."
+          },
+          {
+            "id": "u22a1_tahmin",
+            "baslik": "2. sa Yalın Tuzağı",
+            "startMs": 10899,
+            "endMs": 33785,
+            "ornekSr": "Imam problem sa internetom."
+          },
+          {
+            "id": "u22a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 33785,
+            "endMs": 52410,
+            "ornekSr": "Imamo problem sa grejanjem."
+          }
+        ]
+      },
+      {
+        "id": "u22-alt-02-zalim-se-na",
+        "unite": "unite-22",
+        "sira": 2,
+        "kisaBaslik": "2. žalim se na + Akz",
+        "baslik": "Žalim se na + Akuzativ",
+        "altBaslik": "na uslugu · na buku · na lošu hranu · na račun",
+        "sureMs": 50589,
+        "mp3": "./medya/u22-alt-02-zalim-se-na.mp3",
+        "timelineUrl": "./medya/u22-alt-02-zalim-se-na-timeline.json",
+        "veriUrl": "./medya/u22-alt-02-zalim-se-na-sahne.json",
+        "mp3Bayt": 405165,
+        "konuBaslikEs": [
+          "žalim se na + akuzativ"
+        ],
+        "kuralEs": [
+          "žalim se na + akuzativ"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(žalim se|žalimo se|na uslugu|na buku|na hranu|na račun)\\b",
+        "bolumler": [
+          {
+            "id": "u22a2_donusum",
+            "baslik": "1. na + Akuzativ",
+            "startMs": 220,
+            "endMs": 11849,
+            "ornekSr": "Žalimo se na buku i na lošu uslugu."
+          },
+          {
+            "id": "u22a2_tahmin",
+            "baslik": "2. na + Lokativ Tuzağı",
+            "startMs": 11849,
+            "endMs": 33132,
+            "ornekSr": "Žalim se na buku."
+          },
+          {
+            "id": "u22a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 33132,
+            "endMs": 50589,
+            "ornekSr": "Želim da se žalim na račun."
+          }
+        ]
+      },
+      {
+        "id": "u22-alt-03-bozuk-esya",
+        "unite": "unite-22",
+        "sira": 3,
+        "kisaBaslik": "3. Bozuk Eşya & Sıfat",
+        "baslik": "Bozuk Eşya ve Sıfat Cinsiyet Uyumu",
+        "altBaslik": "ne radi / ne rade · pokvaren / pokvarena / pokvareno · vrata su",
+        "sureMs": 51153,
+        "mp3": "./medya/u22-alt-03-bozuk-esya.mp3",
+        "timelineUrl": "./medya/u22-alt-03-bozuk-esya-timeline.json",
+        "veriUrl": "./medya/u22-alt-03-bozuk-esya-sahne.json",
+        "mp3Bayt": 409773,
+        "konuBaslikEs": [
+          "3) bozuk eşya"
+        ],
+        "kuralEs": [
+          "bozuk eşya ve sıfat cinsiyet uyumu"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(ne radi|ne rade|pokvaren|pokvarena|slomljen|slomljena|vrata su)\\b",
+        "bolumler": [
+          {
+            "id": "u22a3_kopru",
+            "baslik": "1. Cinsiyet & Çoğul Fiil",
+            "startMs": 220,
+            "endMs": 12878,
+            "ornekSr": "Lift je pokvaren i vrata su slomljena."
+          },
+          {
+            "id": "u22a3_tahmin",
+            "baslik": "2. ne radim Tuzağı",
+            "startMs": 12878,
+            "endMs": 35204,
+            "ornekSr": "Klima ne radi."
+          },
+          {
+            "id": "u22a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 35204,
+            "endMs": 51153,
+            "ornekSr": "Svetla ne rade u hodniku."
+          }
+        ]
+      },
+      {
+        "id": "u22-alt-04-kibar-cozum",
+        "unite": "unite-22",
+        "sira": 4,
+        "kisaBaslik": "4. Kibar Çözüm İsteme",
+        "baslik": "Kibarca Şikâyet ve Çözüm İsteme (İade, Garanti, Yönetici)",
+        "altBaslik": "Žao mi je, ali… · Tražim povrat novca. · u garanciji · sa menadžerom",
+        "sureMs": 51992,
+        "mp3": "./medya/u22-alt-04-kibar-cozum.mp3",
+        "timelineUrl": "./medya/u22-alt-04-kibar-cozum-timeline.json",
+        "veriUrl": "./medya/u22-alt-04-kibar-cozum-sahne.json",
+        "mp3Bayt": 416493,
+        "konuBaslikEs": [
+          "4) kibarca şikâyet etme"
+        ],
+        "kuralEs": [
+          "kibarca şikâyet ve çözüm isteme"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(povrat novca|garancij|menadžer|neprihvatljivo|poštovanjem|zamenu)\\b",
+        "bolumler": [
+          {
+            "id": "u22a4_kopru",
+            "baslik": "1. Kibar Giriş & Çözüm",
+            "startMs": 220,
+            "endMs": 13423,
+            "ornekSr": "Žao mi je, ali tražim povrat novca."
+          },
+          {
+            "id": "u22a4_tahmin",
+            "baslik": "2. povrat novca Tuzağı",
+            "startMs": 13423,
+            "endMs": 35549,
+            "ornekSr": "Tražim povrat novca."
+          },
+          {
+            "id": "u22a4_ozet",
+            "baslik": "3. Özet",
+            "startMs": 35549,
+            "endMs": 51992,
+            "ornekSr": "Mogu li da govorim sa menadžerom?"
+          }
+        ]
+      }
+    ],
+    "unite-23": [
+      {
+        "id": "u23-alt-01-treba-bolje",
+        "unite": "unite-23",
+        "sira": 1,
+        "kisaBaslik": "1. Treba / Bolje je da",
+        "baslik": "Treba da / Trebalo bi da / Bolje je da / Najbolje je da",
+        "altBaslik": "da + prezent · Trebalo bi da odeš · sačekati do sutra",
+        "sureMs": 53923,
+        "mp3": "./medya/u23-alt-01-treba-bolje.mp3",
+        "timelineUrl": "./medya/u23-alt-01-treba-bolje-timeline.json",
+        "veriUrl": "./medya/u23-alt-01-treba-bolje-sahne.json",
+        "mp3Bayt": 431853,
+        "konuBaslikEs": [
+          "1) `treba da",
+          "2) `bolje je da"
+        ],
+        "kuralEs": [
+          "treba da / trebalo bi da / bolje je da / najbolje je da"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(treba da|trebalo bi da|bolje je da|najbolje je da|do sutra)\\b",
+        "bolumler": [
+          {
+            "id": "u23a1_kopru",
+            "baslik": "1. Yumuşaklık Ölçeği",
+            "startMs": 220,
+            "endMs": 15027,
+            "ornekSr": "Najbolje je da sačekaš do sutra."
+          },
+          {
+            "id": "u23a1_tahmin",
+            "baslik": "2. do sutra vs za sutra Tuzağı",
+            "startMs": 15027,
+            "endMs": 44734,
+            "ornekSr": "Najbolje je sačekati do sutra."
+          },
+          {
+            "id": "u23a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 44734,
+            "endMs": 53923,
+            "ornekSr": "Bolje je da ne kažeš ništa."
+          }
+        ]
+      },
+      {
+        "id": "u23-alt-02-imperativ-nemoj",
+        "unite": "unite-23",
+        "sira": 2,
+        "kisaBaslik": "2. Imperativ & Nemoj",
+        "baslik": "Emir Kipi (Imperativ) — Olumlu ve Nemoj da",
+        "altBaslik": "Probaj! / Probajte! · Razmisli! · Nemoj da brineš! / Nemojte da žurite!",
+        "sureMs": 57870,
+        "mp3": "./medya/u23-alt-02-imperativ-nemoj.mp3",
+        "timelineUrl": "./medya/u23-alt-02-imperativ-nemoj-timeline.json",
+        "veriUrl": "./medya/u23-alt-02-imperativ-nemoj-sahne.json",
+        "mp3Bayt": 463533,
+        "konuBaslikEs": [
+          "3) Emir kipi (`Imperativ`)"
+        ],
+        "kuralEs": [
+          "Emir kipi (Imperativ) — olumlu ve Nemoj da"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(probaj|probajte|razmisli|razmislite|nemoj da|nemojte da|odmori se|brineš)\\b",
+        "bolumler": [
+          {
+            "id": "u23a2_donusum",
+            "baslik": "1. Olumlu ↔ Nemoj da",
+            "startMs": 220,
+            "endMs": 16000,
+            "ornekSr": "Probaj ovo, ali nemoj da žuriš."
+          },
+          {
+            "id": "u23a2_tahmin",
+            "baslik": "2. Nemoj + da Tuzağı",
+            "startMs": 16000,
+            "endMs": 40428,
+            "ornekSr": "Nemoj da brineš."
+          },
+          {
+            "id": "u23a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 40428,
+            "endMs": 57870,
+            "ornekSr": "Odmorite se i nemojte da radite kasno."
+          }
+        ]
+      },
+      {
+        "id": "u23-alt-03-na-tvom-mestu",
+        "unite": "unite-23",
+        "sira": 3,
+        "kisaBaslik": "3. na tvom mestu",
+        "baslik": "Da sam ja na tvom mestu + Potencijal (bih / bi / bismo / biste)",
+        "altBaslik": "ja bih · mi bismo · vi biste · ne bih başta olabilir",
+        "sureMs": 50683,
+        "mp3": "./medya/u23-alt-03-na-tvom-mestu.mp3",
+        "timelineUrl": "./medya/u23-alt-03-na-tvom-mestu-timeline.json",
+        "veriUrl": "./medya/u23-alt-03-na-tvom-mestu-sahne.json",
+        "mp3Bayt": 405933,
+        "konuBaslikEs": [
+          "4) `da sam ja na tvom mestu"
+        ],
+        "kuralEs": [
+          "da sam ja na tvom mestu + potencijal (bih / bi / bismo / biste)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(na tvom mestu|na vašem mestu|bih|bismo|biste|ne bih)\\b",
+        "bolumler": [
+          {
+            "id": "u23a3_kopru",
+            "baslik": "1. Potencijal Kişi Ekleri",
+            "startMs": 220,
+            "endMs": 13471,
+            "ornekSr": "Mi bismo prihvatili, a ja bih razmislio."
+          },
+          {
+            "id": "u23a3_tahmin",
+            "baslik": "2. bismo & Klitik Yeri Tuzağı",
+            "startMs": 13471,
+            "endMs": 38828,
+            "ornekSr": "Prihvatio bih ovu ponudu."
+          },
+          {
+            "id": "u23a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 38828,
+            "endMs": 50683,
+            "ornekSr": "Ne bih otišao bez plana."
+          }
+        ]
+      },
+      {
+        "id": "u23-alt-04-preporucujem-deneyim",
+        "unite": "unite-23",
+        "sira": 4,
+        "kisaBaslik": "4. Preporučujem & Deneyim",
+        "baslik": "Po mom iskustvu / Preporučujem (Dativ) — Karma Tavsiye",
+        "altBaslik": "po mom iskustvu · po mom mišljenju · preporučujem ti / vam · hvala na savetu",
+        "sureMs": 52433,
+        "mp3": "./medya/u23-alt-04-preporucujem-deneyim.mp3",
+        "timelineUrl": "./medya/u23-alt-04-preporucujem-deneyim-timeline.json",
+        "veriUrl": "./medya/u23-alt-04-preporucujem-deneyim-sahne.json",
+        "mp3Bayt": 419949,
+        "konuBaslikEs": [
+          "5) `preporučujem ti / vam da"
+        ],
+        "kuralEs": [
+          "po mom iskustvu / preporučujem (dativ) — karma tavsiye"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(po mom iskustvu|po mom mišljenju|preporučujem|hvala na savetu)\\b",
+        "bolumler": [
+          {
+            "id": "u23a4_kopru",
+            "baslik": "1. Deneyim & Dativ Öneri",
+            "startMs": 220,
+            "endMs": 13565,
+            "ornekSr": "Po mom mišljenju, preporučujem vam da probate ovaj kurs."
+          },
+          {
+            "id": "u23a4_tahmin",
+            "baslik": "2. preporučujem + Dativ Tuzağı",
+            "startMs": 13565,
+            "endMs": 39415,
+            "ornekSr": "Preporučujem ti ovaj film."
+          },
+          {
+            "id": "u23a4_ozet",
+            "baslik": "3. Özet",
+            "startMs": 39415,
+            "endMs": 52433,
+            "ornekSr": "Hvala na savetu, razmisliću."
+          }
+        ]
+      }
+    ],
+    "unite-24": [
+      {
+        "id": "u24-alt-01-zamanlar-sentezi",
+        "unite": "unite-24",
+        "sira": 1,
+        "kisaBaslik": "1. Zamanlar Sentezi",
+        "baslik": "A2 Zamanlar Sentezi — Perfekat, Futur I ve Potencijal",
+        "altBaslik": "bio/išao sam · radiću / ići ću / neću · bih / bismo / biste",
+        "sureMs": 52827,
+        "mp3": "./medya/u24-alt-01-zamanlar-sentezi.mp3",
+        "timelineUrl": "./medya/u24-alt-01-zamanlar-sentezi-timeline.json",
+        "veriUrl": "./medya/u24-alt-01-zamanlar-sentezi-sahne.json",
+        "mp3Bayt": 423213,
+        "konuBaslikEs": [
+          "bölüm 1 — a2 konu haritası"
+        ],
+        "kuralEs": [
+          "A2 Zamanlar Sentezi — Perfekat, Futur I ve Potencijal"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(išao|radiću|ići ću|neću|bih|bismo|biste)\\b",
+        "bolumler": [
+          {
+            "id": "u24a1_kopru",
+            "baslik": "1. Üç Zaman Bir Arada",
+            "startMs": 220,
+            "endMs": 14541,
+            "ornekSr": "Radio sam juče, sutra ću ići i rado bih se odmorio."
+          },
+          {
+            "id": "u24a1_tahmin",
+            "baslik": "2. -ći Futur Tuzağı",
+            "startMs": 14541,
+            "endMs": 37674,
+            "ornekSr": "Sutra ću ići kod lekara."
+          },
+          {
+            "id": "u24a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 37674,
+            "endMs": 52827,
+            "ornekSr": "Sutra neću raditi."
+          }
+        ]
+      },
+      {
+        "id": "u24-alt-02-padez-sentezi",
+        "unite": "unite-24",
+        "sira": 2,
+        "kisaBaslik": "2. Padež Sentezi",
+        "baslik": "Padež ve Edat Sentezi — Genitiv, Dativ, Akuzativ, Instrumental, Lokativ",
+        "altBaslik": "bojim se/pre/bez · žaliti se na/u · sa/baviti se · po/na mestu",
+        "sureMs": 52511,
+        "mp3": "./medya/u24-alt-02-padez-sentezi.mp3",
+        "timelineUrl": "./medya/u24-alt-02-padez-sentezi-timeline.json",
+        "veriUrl": "./medya/u24-alt-02-padez-sentezi-sahne.json",
+        "mp3Bayt": 420525,
+        "konuBaslikEs": [
+          "bölüm 2 — a2'nin 5 çekirdek"
+        ],
+        "kuralEs": [
+          "Padež ve Edat Sentezi — Genitiv, Dativ, Akuzativ, Instrumental, Lokativ"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(aviona|posla|šećera|uslugu|fudbalom|internetom|mlekom|beogradu|mestu)\\b",
+        "bolumler": [
+          {
+            "id": "u24a2_donusum",
+            "baslik": "1. Hâl Tetikleyicileri",
+            "startMs": 220,
+            "endMs": 14450,
+            "ornekSr": "Kafa sa mlekom bez šećera, u Beogradu."
+          },
+          {
+            "id": "u24a2_tahmin",
+            "baslik": "2. sa + Instrumental Tuzağı",
+            "startMs": 14450,
+            "endMs": 39404,
+            "ornekSr": "Imam problem sa internetom."
+          },
+          {
+            "id": "u24a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 39404,
+            "endMs": 52511,
+            "ornekSr": "Bavim se fudbalom i živim u Beogradu."
+          }
+        ]
+      },
+      {
+        "id": "u24-alt-03-tuzak-filtre",
+        "unite": "unite-24",
+        "sira": 3,
+        "kisaBaslik": "3. 12 Tuzak Filtresi",
+        "baslik": "A2'nin Sık Tuzaklarını Çöz (Düzeltme + Üretim)",
+        "altBaslik": "Radio sam · Volim da čitam · Stid me je · Deca su tužna · Ana se odmorila",
+        "sureMs": 51374,
+        "mp3": "./medya/u24-alt-03-tuzak-filtre.mp3",
+        "timelineUrl": "./medya/u24-alt-03-tuzak-filtre-timeline.json",
+        "veriUrl": "./medya/u24-alt-03-tuzak-filtre-sahne.json",
+        "mp3Bayt": 411501,
+        "konuBaslikEs": [],
+        "kuralEs": [
+          "a2'nin sık tuzaklarını çöz (düzeltme + üretim)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(stid me je|drago mi je|deca su|volim da čitam|pozvaću te)\\b",
+        "bolumler": [
+          {
+            "id": "u24a3_kopru",
+            "baslik": "1. Stid me je vs Drago mi je",
+            "startMs": 220,
+            "endMs": 14770,
+            "ornekSr": "Stid me je, ali drago mi je što si došao."
+          },
+          {
+            "id": "u24a3_tahmin",
+            "baslik": "2. Stid me je vs Stid mi je Tuzağı",
+            "startMs": 14770,
+            "endMs": 38211,
+            "ornekSr": "Stid me je zbog greške."
+          },
+          {
+            "id": "u24a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 38211,
+            "endMs": 51374,
+            "ornekSr": "Deca su srećna i pozvaću te sutra."
+          }
+        ]
+      },
+      {
+        "id": "u24-alt-04-final-uretim",
+        "unite": "unite-24",
+        "sira": 4,
+        "kisaBaslik": "4. A2 Final Üretim",
+        "baslik": "Türkçeden Sırpçaya — A2 Final Bütünleme",
+        "altBaslik": "4 adımlı kontrol: klitik → zaman → padež → cinsiyet",
+        "sureMs": 48633,
+        "mp3": "./medya/u24-alt-04-final-uretim.mp3",
+        "timelineUrl": "./medya/u24-alt-04-final-uretim-timeline.json",
+        "veriUrl": "./medya/u24-alt-04-final-uretim-sahne.json",
+        "mp3Bayt": 389613,
+        "konuBaslikEs": [
+          "bölüm 3 — b1'e önizleme"
+        ],
+        "kuralEs": [
+          "türkçeden sırpçaya — a2 final bütünleme"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(slomljen|slomljena|trebalo bi|srećan|srećna)\\b",
+        "bolumler": [
+          {
+            "id": "u24a4_zaman",
+            "baslik": "1. Cümle Üretim Hattı",
+            "startMs": 220,
+            "endMs": 11820,
+            "ornekSr": "Moja mašina je slomljena, pa sam morala da pozovem servis."
+          },
+          {
+            "id": "u24a4_tahmin",
+            "baslik": "2. Cinsiyet Uyumu Tuzağı",
+            "startMs": 11820,
+            "endMs": 36324,
+            "ornekSr": "Mašina je slomljena."
+          },
+          {
+            "id": "u24a4_ozet",
+            "baslik": "3. Özet",
+            "startMs": 36324,
+            "endMs": 48633,
+            "ornekSr": "Srećna sam što idem dalje na B1 nivo."
+          }
+        ]
+      }
     ]
   }
 }

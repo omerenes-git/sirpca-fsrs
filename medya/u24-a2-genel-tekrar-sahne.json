@@ -1,0 +1,511 @@
+{
+  "surum": 3,
+  "id": "u24-a2-genel-tekrar",
+  "unite": "unite-24",
+  "sahneler": [
+    {
+      "id": "u24_zaman_kopru",
+      "baslik": "1. A2 Zamanlar Sentezi",
+      "altyaziBaslik": "Perfekat (bio sam) · Futur I (radiću / ići ću) · Potencijal (bih/bismo)",
+      "ornekSr": "Juče sam učio, sutra ću ići na kurs i rado bih pričao srpski.",
+      "startMs": 220,
+      "endMs": 18538,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "A2 Zamanlar Üçlüsü",
+        "etiket": "Wackernagel: sam · ću · bih · se (2. konum)",
+        "trParca": "Üç zaman tek bakışta →",
+        "trFiil": "bio sam / ići ću / bih",
+        "slotlar": [
+          {
+            "metin": "Perfekat",
+            "alt": "radio sam · Odmorio se",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "Futur I",
+            "alt": "radiću · ići ću · neću",
+            "rol": "ok",
+            "gosterMs": 5019
+          },
+          {
+            "metin": "Potencijal",
+            "alt": "ja bih · mi bismo · vi biste",
+            "rol": "warn",
+            "gosterMs": 9599
+          }
+        ],
+        "parantezBaslik": "✗ Sam radio · Ićiću · Mi bi → ✓ Radio sam · Ići ću · Mi bismo",
+        "parantezBasMs": 13408,
+        "parantezBitMs": 15790
+      }
+    },
+    {
+      "id": "u24_padez_donusum",
+      "baslik": "2. 5 Hâl (Padež) Haritası",
+      "altyaziBaslik": "Gen (pre/bez/bojim se) · Aku (u yön/žalim se na) · Ins (sa/bavim se) · Lok (u/na mestu)",
+      "ornekSr": "Bojim se aviona, idem u Beograd i bavim se sportom.",
+      "startMs": 18538,
+      "endMs": 38036,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Edat & Fiil → Doğru Padež",
+        "durumlar": [
+          {
+            "ms": 18538,
+            "etiket": "Genitiv vs Akuzativ",
+            "aciklama": "bojim se / bez / pre → Gen · žalim se na / yön → Aku.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "bojim se aviona · bez šećera",
+                "alt": "Genitiv",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "žalim se na uslugu · u Beograd",
+                "alt": "Akuzativ",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 28287,
+            "etiket": "Instrumental vs Lokativ",
+            "aciklama": "sa / bavim se → Ins · yer u/na / po → Lok.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "bavim se fudbalom · sa mlekom",
+                "alt": "Instrumental",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "u Beogradu · na tvom mestu",
+                "alt": "Lokativ",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u24_klitik_tahmin",
+      "baslik": "3. 12 Tuzaktan Kritik Kontrol",
+      "altyaziBaslik": "Odmorio se (je düşer) · Stid me je · Aktif Tahmin",
+      "ornekSr": "Ana se odmorila i sad joj je dobro.",
+      "startMs": 38036,
+      "endMs": 66415,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ se + je Birlikte Durmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ana ",
+                "rol": "notr"
+              },
+              {
+                "metin": "se je",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " odmorila.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 38325
+          },
+          {
+            "baslik": "✓ Doğru: je Düşer",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ana ",
+                "rol": "notr"
+              },
+              {
+                "metin": "se",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " odmorila.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 44000
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Ana dinlendi.'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ana se je odmorila."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ana se odmorila."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 3. tekil dönüşlü olumluda je düşer: Ana se odmorila.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Ana se je yanlıştır → Ana se odmorila.",
+          "kilitDurum": "Cevap: Ana se odmorila.",
+          "kilitMesaj": "Cevap: Ana se odmorila.",
+          "soruBasMs": 46107,
+          "geriSayimBasMs": 57096,
+          "geriSayimBitMs": 58646,
+          "cevapBasMs": 58646
+        }
+      }
+    },
+    {
+      "id": "u24_b1_zaman",
+      "baslik": "4. B1'e Geçiş Kontrolü",
+      "altyaziBaslik": "klitik → zaman → padež → cinsiyet uyumu (4 Adımlı Kontrol)",
+      "ornekSr": "Po mom iskustvu, ako budem učio redovno, govoriću tečno.",
+      "startMs": 66415,
+      "endMs": 80248,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "4 Adımlı B1 Hazırlık Kontrolü",
+        "etiket": "Klitik → Zaman → Padež → Cinsiyet",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "1. Klitik",
+            "ornekSr": "Radio sam / ići ću",
+            "gosterMs": 66596
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "2. Zaman",
+            "ornekSr": "da + prezent / bih",
+            "gosterMs": 69362
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "ok",
+            "etiket": "3. Padež",
+            "ornekSr": "Gen · Aku · Ins · Lok",
+            "gosterMs": 72129
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "acc",
+            "etiket": "4. Cinsiyet",
+            "ornekSr": "srećan/a · deca su -a",
+            "gosterMs": 74895
+          }
+        ]
+      }
+    },
+    {
+      "id": "u24_ozet",
+      "baslik": "5. A2 Final Özeti",
+      "altyaziBaslik": "12 tuzak temizlendi · B1 yolculuğuna hazırsın!",
+      "ornekSr": "Sada govorim mnogo bolje i jedva čekam B1 nivo!",
+      "startMs": 80248,
+      "endMs": 91666,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Zaman & Klitik",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Radio sam · Ići ću · Prihvatio bih · Ana se odmorila",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 80441
+          },
+          {
+            "baslik": "Padež & Yapılar",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "bojim se -a · sa -om · da + prez. · na tvom mestu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 83295
+          }
+        ],
+        "ozetBaslik": "A2 TAMAMLANDI → B1",
+        "ozetGosterMs": 88469,
+        "ozetParcalar": [
+          {
+            "metin": "Klitik",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Zaman",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Padež",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Cinsiyet",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24_zaman_kopru",
+      "lang": "tr",
+      "text": "A2 bitirirken üç çekirdek zamanı tek tabloda sabitle: geçmiş Perfekat, gelecek Futur I ve koşul/kibar istek Potencijal.",
+      "startMs": 220,
+      "endMs": 9094
+    },
+    {
+      "index": 2,
+      "sahneId": "u24_zaman_kopru",
+      "lang": "tr",
+      "text": "Hepsinde klitik yardımcılar (sam, ću, bih, se) Wackernagel kuralıyla ikinci sıradadır; yalnız {-ći} fiilinde ići ću ayrı yazılır.",
+      "startMs": 9334,
+      "endMs": 18218
+    },
+    {
+      "index": 3,
+      "sahneId": "u24_padez_donusum",
+      "lang": "tr",
+      "text": "A2 metinlerinde en sık karıştırılan dört hâli tetikleyicisiyle eşleştir: bojim se, pre, bez → Genitiv; žaliti se na ve yön u → Akuzativ.",
+      "startMs": 18538,
+      "endMs": 28457
+    },
+    {
+      "index": 4,
+      "sahneId": "u24_padez_donusum",
+      "lang": "tr",
+      "text": "baviti se, problem sa, kafa sa her zaman Instrumental alır; durulan yer u/na ve na tvom mestu ise Lokativ ister.",
+      "startMs": 28697,
+      "endMs": 37716
+    },
+    {
+      "index": 5,
+      "sahneId": "u24_klitik_tahmin",
+      "lang": "tr",
+      "text": "A2'nin en ince iki kuralı: üçüncü tekil dönüşlü olumluda je düşer ve utanmak stid Akuzativ me ile kurulur.",
+      "startMs": 38036,
+      "endMs": 45887
+    },
+    {
+      "index": 6,
+      "sahneId": "u24_klitik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Ana dinlendi cümlesi hangisidir? Birinci seçenek: Ana se je odmorila. İkinci seçenek: Ana se odmorila. Hangisi doğru, düşün!",
+      "startMs": 46107,
+      "endMs": 57096
+    },
+    {
+      "index": 7,
+      "sahneId": "u24_klitik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ana se odmorila. Olumlu üçüncü tekil dönüşlüde se yanındaki je mutlaka düşer.",
+      "startMs": 58646,
+      "endMs": 66095
+    },
+    {
+      "index": 8,
+      "sahneId": "u24_b1_zaman",
+      "lang": "tr",
+      "text": "B1'e geçerken her uzun Sırpça cümleyi kurduktan sonra dört kontrol yap: klitik yeri, doğru zaman, isim hâli ve cinsiyet uyumu.",
+      "startMs": 66415,
+      "endMs": 74022
+    },
+    {
+      "index": 9,
+      "sahneId": "u24_b1_zaman",
+      "lang": "tr",
+      "text": "Bu dörtlü refleks oturduğunda yan cümleler, edilgen yapılar ve resmî e-postalar çok daha kolay gelir.",
+      "startMs": 74262,
+      "endMs": 79928
+    },
+    {
+      "index": 10,
+      "sahneId": "u24_ozet",
+      "lang": "tr",
+      "text": "A2 sonunda artık geçmişini anlatabiliyor, gelecek planı kurabiliyor, şikâyet ve tavsiye verebiliyorsun.",
+      "startMs": 80248,
+      "endMs": 86531
+    },
+    {
+      "index": 11,
+      "sahneId": "u24_ozet",
+      "lang": "tr",
+      "text": "Özetle dört altın kontrolü elden bırakma; tebrikler, B1 seni bekliyor!",
+      "startMs": 86771,
+      "endMs": 91306
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "A2 Final Sentez Laboratuvarı",
+    "aciklama": "Konuyu ve cümle tipini seç.",
+    "gruplar": [
+      {
+        "etiket": "Alan",
+        "secenekler": [
+          {
+            "id": "zaman",
+            "etiket": "Zamanlar"
+          },
+          {
+            "id": "padez",
+            "etiket": "Padež"
+          },
+          {
+            "id": "tuzak",
+            "etiket": "Kritik tuzak"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Örnek A"
+          },
+          {
+            "id": "2",
+            "etiket": "Örnek B"
+          },
+          {
+            "id": "3",
+            "etiket": "Örnek C"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "zaman|1": {
+        "sr": "Juče sam išao na posao.",
+        "cins": "eril",
+        "vurgu": "sam išao",
+        "tr": "Dün işe gittim.",
+        "kural": "Perfekat düzensiz ortaç."
+      },
+      "zaman|2": {
+        "sr": "Sutra ću ići u Beograd.",
+        "cins": "eril",
+        "vurgu": "ću ići",
+        "tr": "Yarın Belgrad'a gideceğim.",
+        "kural": "-ći fiilinde Futur I ayrı."
+      },
+      "zaman|3": {
+        "sr": "Mi bismo prihvatili predlog.",
+        "cins": "eril",
+        "vurgu": "bismo",
+        "tr": "Biz öneriyi kabul ederdik.",
+        "kural": "1. çoğul Potencijal."
+      },
+      "padez|1": {
+        "sr": "Bojim se aviona.",
+        "cins": "eril",
+        "vurgu": "aviona",
+        "tr": "Uçaktan korkuyorum.",
+        "kural": "bojati se + Genitiv."
+      },
+      "padez|2": {
+        "sr": "Imam problem sa internetom.",
+        "cins": "eril",
+        "vurgu": "internetom",
+        "tr": "İnternetle sorunum var.",
+        "kural": "sa + Instrumental."
+      },
+      "padez|3": {
+        "sr": "Da sam ja na tvom mestu.",
+        "cins": "eril",
+        "vurgu": "na tvom mestu",
+        "tr": "Ben senin yerinde olsam.",
+        "kural": "na + nötr Lokativ."
+      },
+      "tuzak|1": {
+        "sr": "Ana se odmorila.",
+        "cins": "disil",
+        "vurgu": "se",
+        "tr": "Ana dinlendi.",
+        "kural": "3. tekil dönüşlüde je düşer."
+      },
+      "tuzak|2": {
+        "sr": "Stid me je.",
+        "cins": "eril",
+        "vurgu": "me",
+        "tr": "Utanıyorum.",
+        "kural": "stid + Akuzativ me."
+      },
+      "tuzak|3": {
+        "sr": "Volim da čitam.",
+        "cins": "eril",
+        "vurgu": "da čitam",
+        "tr": "Okumayı seviyorum.",
+        "kural": "da + çekimli şimdiki zaman."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yarın Belgrad'a gideceğim ve kitap okuyacağım.",
+        "kelimeler": [
+          "Sutra",
+          "ću",
+          "ići",
+          "u",
+          "Beograd",
+          "i",
+          "čitaću",
+          "knjigu."
+        ],
+        "kural": "ići ću ayrı, čitaću bitişik."
+      },
+      {
+        "tr": "İnternetle sorunum var ve uçaktan korkuyorum.",
+        "kelimeler": [
+          "Imam",
+          "problem",
+          "sa",
+          "internetom",
+          "i",
+          "bojim",
+          "se",
+          "aviona."
+        ],
+        "kural": "sa + Ins · bojim se + Gen."
+      }
+    ]
+  }
+}

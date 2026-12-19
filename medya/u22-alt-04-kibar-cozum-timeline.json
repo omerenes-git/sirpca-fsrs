@@ -1,0 +1,189 @@
+{
+  "id": "u22-alt-04-kibar-cozum",
+  "unite": "unite-22",
+  "baslik": "Kibarca Şikâyet ve Çözüm İsteme (İade, Garanti, Yönetici)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51992,
+  "durationInFrames": 1560,
+  "sahneler": [
+    {
+      "id": "u22a4_kopru",
+      "baslik": "1. Kibar Giriş & Çözüm",
+      "altyaziBaslik": "Žao mi je, ali… · povrat novca · u garanciji",
+      "ornekSr": "Žao mi je, ali tražim povrat novca.",
+      "startMs": 220,
+      "endMs": 13423,
+      "startFrame": 7,
+      "endFrame": 403,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u22a4_kopru",
+          "lang": "tr",
+          "text": "Resmî ama nazik şikâyete Žao mi je, ali… veya Sa svim poštovanjem… ile başla.",
+          "startMs": 220,
+          "endMs": 6384,
+          "startFrame": 7,
+          "endFrame": 192
+        },
+        {
+          "index": 2,
+          "sahneId": "u22a4_kopru",
+          "lang": "tr",
+          "text": "Çözüm olarak Tražim povrat novca., Ovo je u garanciji. ve Mogu li da govorim sa menadžerom? de.",
+          "startMs": 6624,
+          "endMs": 13103,
+          "startFrame": 199,
+          "endFrame": 393
+        }
+      ]
+    },
+    {
+      "id": "u22a4_tahmin",
+      "baslik": "2. povrat novca Tuzağı",
+      "altyaziBaslik": "povrat novca (povrat novac değil) · Aktif Tahmin",
+      "ornekSr": "Tražim povrat novca.",
+      "startMs": 13423,
+      "endMs": 35549,
+      "startFrame": 403,
+      "endFrame": 1066,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u22a4_tahmin",
+          "lang": "tr",
+          "text": "İade isterken novac kelimesi Genitiv biçimine girip novca olur.",
+          "startMs": 13423,
+          "endMs": 18273,
+          "startFrame": 403,
+          "endFrame": 548
+        },
+        {
+          "index": 4,
+          "sahneId": "u22a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Para iadesi istiyorum cümlesi hangisidir? Birinci seçenek: Tražim povrat novac. İkinci seçenek: Tražim povrat novca. Hangisi doğru, düşün!",
+          "startMs": 18493,
+          "endMs": 30497,
+          "startFrame": 555,
+          "endFrame": 915
+        },
+        {
+          "index": 5,
+          "sahneId": "u22a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Tražim povrat novca.",
+          "startMs": 32047,
+          "endMs": 35229,
+          "startFrame": 961,
+          "endFrame": 1057
+        }
+      ]
+    },
+    {
+      "id": "u22a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "povrat novca · u garanciji · menadžer",
+      "ornekSr": "Mogu li da govorim sa menadžerom?",
+      "startMs": 35549,
+      "endMs": 51992,
+      "startFrame": 1066,
+      "endFrame": 1560,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u22a4_ozet",
+          "lang": "tr",
+          "text": "Yönetici isterken sa Instrumental getirir: sa menadžerom.",
+          "startMs": 35549,
+          "endMs": 39702,
+          "startFrame": 1066,
+          "endFrame": 1191
+        },
+        {
+          "index": 7,
+          "sahneId": "u22a4_ozet",
+          "lang": "tr",
+          "text": "Özetle nazik giriş + povrat novca / u garanciji en etkili çözümdür; örneğin Izvinite, telefon je još u garanciji, želim zamenu ili povrat novca odmah, molim.",
+          "startMs": 39942,
+          "endMs": 51672,
+          "startFrame": 1198,
+          "endFrame": 1550
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u22a4_kopru",
+      "lang": "tr",
+      "text": "Resmî ama nazik şikâyete Žao mi je, ali… veya Sa svim poštovanjem… ile başla.",
+      "startMs": 220,
+      "endMs": 6384,
+      "startFrame": 7,
+      "endFrame": 192
+    },
+    {
+      "index": 2,
+      "sahneId": "u22a4_kopru",
+      "lang": "tr",
+      "text": "Çözüm olarak Tražim povrat novca., Ovo je u garanciji. ve Mogu li da govorim sa menadžerom? de.",
+      "startMs": 6624,
+      "endMs": 13103,
+      "startFrame": 199,
+      "endFrame": 393
+    },
+    {
+      "index": 3,
+      "sahneId": "u22a4_tahmin",
+      "lang": "tr",
+      "text": "İade isterken novac kelimesi Genitiv biçimine girip novca olur.",
+      "startMs": 13423,
+      "endMs": 18273,
+      "startFrame": 403,
+      "endFrame": 548
+    },
+    {
+      "index": 4,
+      "sahneId": "u22a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Para iadesi istiyorum cümlesi hangisidir? Birinci seçenek: Tražim povrat novac. İkinci seçenek: Tražim povrat novca. Hangisi doğru, düşün!",
+      "startMs": 18493,
+      "endMs": 30497,
+      "startFrame": 555,
+      "endFrame": 915
+    },
+    {
+      "index": 5,
+      "sahneId": "u22a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Tražim povrat novca.",
+      "startMs": 32047,
+      "endMs": 35229,
+      "startFrame": 961,
+      "endFrame": 1057
+    },
+    {
+      "index": 6,
+      "sahneId": "u22a4_ozet",
+      "lang": "tr",
+      "text": "Yönetici isterken sa Instrumental getirir: sa menadžerom.",
+      "startMs": 35549,
+      "endMs": 39702,
+      "startFrame": 1066,
+      "endFrame": 1191
+    },
+    {
+      "index": 7,
+      "sahneId": "u22a4_ozet",
+      "lang": "tr",
+      "text": "Özetle nazik giriş + povrat novca / u garanciji en etkili çözümdür; örneğin Izvinite, telefon je još u garanciji, želim zamenu ili povrat novca odmah, molim.",
+      "startMs": 39942,
+      "endMs": 51672,
+      "startFrame": 1198,
+      "endFrame": 1550
+    }
+  ]
+}

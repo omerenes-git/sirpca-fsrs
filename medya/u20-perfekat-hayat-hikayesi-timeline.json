@@ -1,0 +1,293 @@
+{
+  "id": "u20-perfekat-hayat-hikayesi",
+  "unite": "unite-20",
+  "baslik": "Geçmiş Zaman (Perfekat) ve Hayat Hikâyesi: Düzensiz Ortaç, se, Pre/Posle ve Dok",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 94961,
+  "durationInFrames": 2849,
+  "sahneler": [
+    {
+      "id": "u20_ortac_kopru",
+      "baslik": "1. Düzenli & Düzensiz Perfekat",
+      "altyaziBaslik": "radio / radila · išao / došao / rekao / jeo / pio",
+      "ornekSr": "Juče sam došao rano i rekao sam sve.",
+      "startMs": 220,
+      "endMs": 18673,
+      "startFrame": 7,
+      "endFrame": 560,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u20_ortac_kopru",
+          "lang": "tr",
+          "text": "Hayat hikâyesi anlatırken en sık kullanılan düzensiz ortaçları sabitle: išao/išla, došao/došla, rekao/rekla, video/videla.",
+          "startMs": 220,
+          "endMs": 10709,
+          "startFrame": 7,
+          "endFrame": 321
+        },
+        {
+          "index": 2,
+          "sahneId": "u20_ortac_kopru",
+          "lang": "tr",
+          "text": "Yardımcı fiil sam, si, je, smo, ste, su daima ikinci konumdadır; je yalnız üçüncü tekil dönüşlüde düşer.",
+          "startMs": 10949,
+          "endMs": 18353,
+          "startFrame": 328,
+          "endFrame": 551
+        }
+      ]
+    },
+    {
+      "id": "u20_olumsuz_donusum",
+      "baslik": "2. Soru, Olumsuz & se",
+      "altyaziBaslik": "Da li si radio? · Jesi li bio? · Nisam se odmarao · Odmarao se",
+      "ornekSr": "Nisam se javio juče, ali Marko se javio.",
+      "startMs": 18673,
+      "endMs": 35918,
+      "startFrame": 560,
+      "endFrame": 1078,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u20_olumsuz_donusum",
+          "lang": "tr",
+          "text": "Geçmiş zamanda soru kurmanın iki doğal yolu vardır: Da li si bio u Nišu? ve kısa vurgulu Jesi li bio u Nišu?",
+          "startMs": 18673,
+          "endMs": 25570,
+          "startFrame": 560,
+          "endFrame": 767
+        },
+        {
+          "index": 4,
+          "sahneId": "u20_olumsuz_donusum",
+          "lang": "tr",
+          "text": "Olumsuzda nisam, nisi, nije başta durabilir; üçüncü tekil dönüşlü olumluda je düşer (Rodio se), olumsuzda ise korunur (Nije se rodio.)",
+          "startMs": 25810,
+          "endMs": 35598,
+          "startFrame": 774,
+          "endFrame": 1068
+        }
+      ]
+    },
+    {
+      "id": "u20_pre_tahmin",
+      "baslik": "3. Pre / Posle Tuzağı",
+      "altyaziBaslik": "pre dve godine (Genitiv!) · Aktif Tahmin",
+      "ornekSr": "Preselio sam se pre dve godine.",
+      "startMs": 35918,
+      "endMs": 63583,
+      "startFrame": 1078,
+      "endFrame": 1907,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u20_pre_tahmin",
+          "lang": "tr",
+          "text": "Zaman edatları pre ve posle her zaman Genitiv ister; sayı uyumu da değişir.",
+          "startMs": 35918,
+          "endMs": 41229,
+          "startFrame": 1078,
+          "endFrame": 1237
+        },
+        {
+          "index": 6,
+          "sahneId": "u20_pre_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İki yıl önce taşındım cümlesi hangisidir? Birinci seçenek: Preselio sam se pre dva godine. İkinci seçenek: Preselio sam se pre dve godine. Hangisi doğru, düşün!",
+          "startMs": 41449,
+          "endMs": 54175,
+          "startFrame": 1243,
+          "endFrame": 1625
+        },
+        {
+          "index": 7,
+          "sahneId": "u20_pre_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Preselio sam se pre dve godine. Çünkü godina dişildir ve iki sayısı dve olur.",
+          "startMs": 55725,
+          "endMs": 63263,
+          "startFrame": 1672,
+          "endFrame": 1898
+        }
+      ]
+    },
+    {
+      "id": "u20_dok_zaman",
+      "baslik": "4. Dok & Sıralama",
+      "altyaziBaslik": "dok sam radio · već · tek · upravo · nedavno",
+      "ornekSr": "Dok sam studirao, živeo sam u domu; upravo sam diplomirao.",
+      "startMs": 63583,
+      "endMs": 79434,
+      "startFrame": 1907,
+      "endFrame": 2383,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u20_dok_zaman",
+          "lang": "tr",
+          "text": "İki eş zamanlı geçmiş eylemi dok ile bağlarız: Dok sam studirao, radio sam u kafiću.",
+          "startMs": 63583,
+          "endMs": 69582,
+          "startFrame": 1907,
+          "endFrame": 2087
+        },
+        {
+          "index": 9,
+          "sahneId": "u20_dok_zaman",
+          "lang": "tr",
+          "text": "Hayat hikâyesinde akışı nedavno (yakın zamanda), upravo (az önce), već (zaten/bile) ve tek (ancak/yeni) ile canlı tutarız.",
+          "startMs": 69822,
+          "endMs": 79114,
+          "startFrame": 2095,
+          "endFrame": 2373
+        }
+      ]
+    },
+    {
+      "id": "u20_ozet",
+      "baslik": "5. Ünite 20 Özeti",
+      "altyaziBaslik": "došao/rekla · Nije se · pre dve godine · dok sam",
+      "ornekSr": "Pre tri godine sam došao u Beograd i već govorim srpski.",
+      "startMs": 79434,
+      "endMs": 94961,
+      "startFrame": 2383,
+      "endFrame": 2849,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u20_ozet",
+          "lang": "tr",
+          "text": "Düzensiz ortaçlarda išao/došao/rekao üçlüsü ve pre/posle + Genitiv her zaman elinin altında olsun.",
+          "startMs": 79434,
+          "endMs": 88278,
+          "startFrame": 2383,
+          "endFrame": 2648
+        },
+        {
+          "index": 11,
+          "sahneId": "u20_ozet",
+          "lang": "tr",
+          "text": "Özetle geçmiş hikâyelerini dok, prvo, posle toga ve na kraju ile akıcı kuruyoruz.",
+          "startMs": 88518,
+          "endMs": 94601,
+          "startFrame": 2656,
+          "endFrame": 2838
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20_ortac_kopru",
+      "lang": "tr",
+      "text": "Hayat hikâyesi anlatırken en sık kullanılan düzensiz ortaçları sabitle: išao/išla, došao/došla, rekao/rekla, video/videla.",
+      "startMs": 220,
+      "endMs": 10709,
+      "startFrame": 7,
+      "endFrame": 321
+    },
+    {
+      "index": 2,
+      "sahneId": "u20_ortac_kopru",
+      "lang": "tr",
+      "text": "Yardımcı fiil sam, si, je, smo, ste, su daima ikinci konumdadır; je yalnız üçüncü tekil dönüşlüde düşer.",
+      "startMs": 10949,
+      "endMs": 18353,
+      "startFrame": 328,
+      "endFrame": 551
+    },
+    {
+      "index": 3,
+      "sahneId": "u20_olumsuz_donusum",
+      "lang": "tr",
+      "text": "Geçmiş zamanda soru kurmanın iki doğal yolu vardır: Da li si bio u Nišu? ve kısa vurgulu Jesi li bio u Nišu?",
+      "startMs": 18673,
+      "endMs": 25570,
+      "startFrame": 560,
+      "endFrame": 767
+    },
+    {
+      "index": 4,
+      "sahneId": "u20_olumsuz_donusum",
+      "lang": "tr",
+      "text": "Olumsuzda nisam, nisi, nije başta durabilir; üçüncü tekil dönüşlü olumluda je düşer (Rodio se), olumsuzda ise korunur (Nije se rodio.)",
+      "startMs": 25810,
+      "endMs": 35598,
+      "startFrame": 774,
+      "endFrame": 1068
+    },
+    {
+      "index": 5,
+      "sahneId": "u20_pre_tahmin",
+      "lang": "tr",
+      "text": "Zaman edatları pre ve posle her zaman Genitiv ister; sayı uyumu da değişir.",
+      "startMs": 35918,
+      "endMs": 41229,
+      "startFrame": 1078,
+      "endFrame": 1237
+    },
+    {
+      "index": 6,
+      "sahneId": "u20_pre_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İki yıl önce taşındım cümlesi hangisidir? Birinci seçenek: Preselio sam se pre dva godine. İkinci seçenek: Preselio sam se pre dve godine. Hangisi doğru, düşün!",
+      "startMs": 41449,
+      "endMs": 54175,
+      "startFrame": 1243,
+      "endFrame": 1625
+    },
+    {
+      "index": 7,
+      "sahneId": "u20_pre_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Preselio sam se pre dve godine. Çünkü godina dişildir ve iki sayısı dve olur.",
+      "startMs": 55725,
+      "endMs": 63263,
+      "startFrame": 1672,
+      "endFrame": 1898
+    },
+    {
+      "index": 8,
+      "sahneId": "u20_dok_zaman",
+      "lang": "tr",
+      "text": "İki eş zamanlı geçmiş eylemi dok ile bağlarız: Dok sam studirao, radio sam u kafiću.",
+      "startMs": 63583,
+      "endMs": 69582,
+      "startFrame": 1907,
+      "endFrame": 2087
+    },
+    {
+      "index": 9,
+      "sahneId": "u20_dok_zaman",
+      "lang": "tr",
+      "text": "Hayat hikâyesinde akışı nedavno (yakın zamanda), upravo (az önce), već (zaten/bile) ve tek (ancak/yeni) ile canlı tutarız.",
+      "startMs": 69822,
+      "endMs": 79114,
+      "startFrame": 2095,
+      "endFrame": 2373
+    },
+    {
+      "index": 10,
+      "sahneId": "u20_ozet",
+      "lang": "tr",
+      "text": "Düzensiz ortaçlarda išao/došao/rekao üçlüsü ve pre/posle + Genitiv her zaman elinin altında olsun.",
+      "startMs": 79434,
+      "endMs": 88278,
+      "startFrame": 2383,
+      "endFrame": 2648
+    },
+    {
+      "index": 11,
+      "sahneId": "u20_ozet",
+      "lang": "tr",
+      "text": "Özetle geçmiş hikâyelerini dok, prvo, posle toga ve na kraju ile akıcı kuruyoruz.",
+      "startMs": 88518,
+      "endMs": 94601,
+      "startFrame": 2656,
+      "endFrame": 2838
+    }
+  ]
+}

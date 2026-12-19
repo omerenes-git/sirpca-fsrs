@@ -1,0 +1,189 @@
+{
+  "id": "u20-alt-03-pre-posle-genitiv",
+  "unite": "unite-20",
+  "baslik": "Pre / Posle + Genitiv ve Sayı Uyumu",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 54302,
+  "durationInFrames": 1630,
+  "sahneler": [
+    {
+      "id": "u20a3_kopru",
+      "baslik": "1. pre / posle + Gen",
+      "altyaziBaslik": "pre dve godine · pre pet godina · posle posla",
+      "ornekSr": "Počeo sam pre tri godine, a odmorio se posle posla.",
+      "startMs": 220,
+      "endMs": 14356,
+      "startFrame": 7,
+      "endFrame": 431,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u20a3_kopru",
+          "lang": "tr",
+          "text": "Pre (önce) ve posle (sonra) edatları daima Genitiv ister: işten sonra posle posla, yemekten önce pre ručka.",
+          "startMs": 220,
+          "endMs": 8172,
+          "startFrame": 7,
+          "endFrame": 245
+        },
+        {
+          "index": 2,
+          "sahneId": "u20a3_kopru",
+          "lang": "tr",
+          "text": "Sayılarla da yıl sözcüğü değişir: pre dve godine ama beşten itibaren pre pet godina.",
+          "startMs": 8412,
+          "endMs": 14036,
+          "startFrame": 252,
+          "endFrame": 421
+        }
+      ]
+    },
+    {
+      "id": "u20a3_tahmin",
+      "baslik": "2. pre + Yalın Tuzağı",
+      "altyaziBaslik": "posle posla (posle posao değil) · Aktif Tahmin",
+      "ornekSr": "Vidimo se posle posla.",
+      "startMs": 14356,
+      "endMs": 40807,
+      "startFrame": 431,
+      "endFrame": 1224,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u20a3_tahmin",
+          "lang": "tr",
+          "text": "Öğrenciler posle sonrası posao kelimesini yalın bırakabiliyor; ayrıca -a- sesi düşer.",
+          "startMs": 14356,
+          "endMs": 20882,
+          "startFrame": 431,
+          "endFrame": 626
+        },
+        {
+          "index": 4,
+          "sahneId": "u20a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İşten sonra görüşürüz cümlesi hangisidir? Birinci seçenek: Vidimo se posle posao. İkinci seçenek: Vidimo se posle posla. Hangisi doğru, düşün!",
+          "startMs": 21102,
+          "endMs": 33232,
+          "startFrame": 633,
+          "endFrame": 997
+        },
+        {
+          "index": 5,
+          "sahneId": "u20a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Vidimo se posle posla. posao Genitivde posla olur.",
+          "startMs": 34782,
+          "endMs": 40487,
+          "startFrame": 1043,
+          "endFrame": 1215
+        }
+      ]
+    },
+    {
+      "id": "u20a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pre/posle + Genitiv",
+      "ornekSr": "Diplomirao je pre pet godina.",
+      "startMs": 40807,
+      "endMs": 54302,
+      "startFrame": 1224,
+      "endFrame": 1630,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u20a3_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: pre dve nedelje, pre tri meseca, pre pet godina.",
+          "startMs": 40807,
+          "endMs": 45169,
+          "startFrame": 1224,
+          "endFrame": 1355
+        },
+        {
+          "index": 7,
+          "sahneId": "u20a3_ozet",
+          "lang": "tr",
+          "text": "Özetle pre ve posle her zaman Genitiv tetikler; örneğin pre sastanka, posle večere, pre dve nedelje, pre pet godina.",
+          "startMs": 45409,
+          "endMs": 53982,
+          "startFrame": 1362,
+          "endFrame": 1619
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20a3_kopru",
+      "lang": "tr",
+      "text": "Pre (önce) ve posle (sonra) edatları daima Genitiv ister: işten sonra posle posla, yemekten önce pre ručka.",
+      "startMs": 220,
+      "endMs": 8172,
+      "startFrame": 7,
+      "endFrame": 245
+    },
+    {
+      "index": 2,
+      "sahneId": "u20a3_kopru",
+      "lang": "tr",
+      "text": "Sayılarla da yıl sözcüğü değişir: pre dve godine ama beşten itibaren pre pet godina.",
+      "startMs": 8412,
+      "endMs": 14036,
+      "startFrame": 252,
+      "endFrame": 421
+    },
+    {
+      "index": 3,
+      "sahneId": "u20a3_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler posle sonrası posao kelimesini yalın bırakabiliyor; ayrıca -a- sesi düşer.",
+      "startMs": 14356,
+      "endMs": 20882,
+      "startFrame": 431,
+      "endFrame": 626
+    },
+    {
+      "index": 4,
+      "sahneId": "u20a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İşten sonra görüşürüz cümlesi hangisidir? Birinci seçenek: Vidimo se posle posao. İkinci seçenek: Vidimo se posle posla. Hangisi doğru, düşün!",
+      "startMs": 21102,
+      "endMs": 33232,
+      "startFrame": 633,
+      "endFrame": 997
+    },
+    {
+      "index": 5,
+      "sahneId": "u20a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Vidimo se posle posla. posao Genitivde posla olur.",
+      "startMs": 34782,
+      "endMs": 40487,
+      "startFrame": 1043,
+      "endFrame": 1215
+    },
+    {
+      "index": 6,
+      "sahneId": "u20a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: pre dve nedelje, pre tri meseca, pre pet godina.",
+      "startMs": 40807,
+      "endMs": 45169,
+      "startFrame": 1224,
+      "endFrame": 1355
+    },
+    {
+      "index": 7,
+      "sahneId": "u20a3_ozet",
+      "lang": "tr",
+      "text": "Özetle pre ve posle her zaman Genitiv tetikler; örneğin pre sastanka, posle večere, pre dve nedelje, pre pet godina.",
+      "startMs": 45409,
+      "endMs": 53982,
+      "startFrame": 1362,
+      "endFrame": 1619
+    }
+  ]
+}

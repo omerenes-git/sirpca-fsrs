@@ -1,0 +1,335 @@
+{
+  "surum": 3,
+  "id": "u20-alt-01-duzensiz-perfekat",
+  "unite": "unite-20",
+  "sahneler": [
+    {
+      "id": "u20a1_kopru",
+      "baslik": "1. -ao / -la Ortaçlar",
+      "altyaziBaslik": "ići→išao · doći→došao · reći→rekao · moći→mogao",
+      "ornekSr": "Rekao sam mu da nisam mogao.",
+      "startMs": 220,
+      "endMs": 14027,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "En Sık Düzensiz Perfekat Ortaçları",
+        "etiket": "eril -ao ↔ dişil -la",
+        "trParca": "Söyledim →",
+        "trFiil": "rekao/rekla sam",
+        "slotlar": [
+          {
+            "metin": "rekao / rekla",
+            "alt": "reći",
+            "rol": "acc",
+            "gosterMs": 478
+          },
+          {
+            "metin": "došao / došla",
+            "alt": "doći",
+            "rol": "ok",
+            "gosterMs": 3930
+          },
+          {
+            "metin": "mogao / mogla",
+            "alt": "moći",
+            "rol": "warn",
+            "gosterMs": 7382
+          }
+        ],
+        "parantezBaslik": "Çoğul: rekli, došli, mogli (karma) / rekle (kadın)",
+        "parantezBasMs": 10161,
+        "parantezBitMs": 11956
+      }
+    },
+    {
+      "id": "u20a1_tahmin",
+      "baslik": "2. Düzensiz Ortaç Tuzağı",
+      "altyaziBaslik": "rekao / došao (rečao değil) · Aktif Tahmin",
+      "ornekSr": "Rekao sam istinu.",
+      "startMs": 14027,
+      "endMs": 37022,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Kökten Çürük Biçim",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Rečao",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam istinu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14314
+          },
+          {
+            "baslik": "✓ Doğru: rekao / rekla",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Rekao",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam istinu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18913
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Gerçeği söyledim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Rečao sam istinu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Rekao sam istinu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! reći → rekao / rekla.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Doğrusu Rekao sam istinu.",
+          "kilitDurum": "Cevap: Rekao sam istinu.",
+          "kilitMesaj": "Cevap: Rekao sam istinu.",
+          "soruBasMs": 17522,
+          "geriSayimBasMs": 28813,
+          "geriSayimBitMs": 30363,
+          "cevapBasMs": 30363
+        }
+      }
+    },
+    {
+      "id": "u20a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "išao · došao · rekao · mogao",
+      "ornekSr": "Nisam mogao da dođem.",
+      "startMs": 37022,
+      "endMs": 52548,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Eril -ao",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "išao · došao · rekao · mogao · našao",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37236
+          },
+          {
+            "baslik": "Dişil -la",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "išla · došla · rekla · mogla · našla",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41116
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 48201,
+        "ozetParcalar": [
+          {
+            "metin": "eril -ao",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dişil -la",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20a1_kopru",
+      "lang": "tr",
+      "text": "Sırpçada en sık düzensiz fiiller eril tekilde -ao alır: išao, došao, rekao, mogao.",
+      "startMs": 220,
+      "endMs": 6481
+    },
+    {
+      "index": 2,
+      "sahneId": "u20a1_kopru",
+      "lang": "tr",
+      "text": "Dişil tekilde ise bu -ao yerine sade -la gelir: išla, došla, rekla, mogla.",
+      "startMs": 6721,
+      "endMs": 13707
+    },
+    {
+      "index": 3,
+      "sahneId": "u20a1_tahmin",
+      "lang": "tr",
+      "text": "Düzensiz mastarı düzenli gibi çekmek sık yapılan bir hatadır.",
+      "startMs": 14027,
+      "endMs": 17302
+    },
+    {
+      "index": 4,
+      "sahneId": "u20a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Gerçeği söyledim cümlesi hangisidir? Birinci seçenek: Rečao sam istinu. İkinci seçenek: Rekao sam istinu. Hangisi doğru, düşün!",
+      "startMs": 17522,
+      "endMs": 28813
+    },
+    {
+      "index": 5,
+      "sahneId": "u20a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Rekao sam istinu. reći ortacı rekao / rekla olur.",
+      "startMs": 30363,
+      "endMs": 36702
+    },
+    {
+      "index": 6,
+      "sahneId": "u20a1_ozet",
+      "lang": "tr",
+      "text": "Dört düzensiz ortacı birlikte ezberle: išao, došao, rekao, mogao.",
+      "startMs": 37022,
+      "endMs": 41897
+    },
+    {
+      "index": 7,
+      "sahneId": "u20a1_ozet",
+      "lang": "tr",
+      "text": "Özetle kadın konuşurken sonuna -la koyuyoruz: rekla sam, mogla sam. Çoğul karma grupta ise išli smo, došli smo, rekli su biçimleri rahatça kullanılır.",
+      "startMs": 42137,
+      "endMs": 52228
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Düzensiz Ortaç Seçici",
+    "aciklama": "Fiili ve cinsiyeti seç.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "doci",
+            "etiket": "doći"
+          },
+          {
+            "id": "reci",
+            "etiket": "reći"
+          },
+          {
+            "id": "moci",
+            "etiket": "moći"
+          }
+        ]
+      },
+      {
+        "etiket": "Cinsiyet",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "Erkek"
+          },
+          {
+            "id": "f",
+            "etiket": "Kadın"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "doci|m": {
+        "sr": "Došao sam rano.",
+        "cins": "eril",
+        "vurgu": "Došao",
+        "tr": "Erken geldim.",
+        "kural": "Eril -ao."
+      },
+      "doci|f": {
+        "sr": "Došla sam rano.",
+        "cins": "disil",
+        "vurgu": "Došla",
+        "tr": "Erken geldim.",
+        "kural": "Dişil -la."
+      },
+      "reci|m": {
+        "sr": "Rekao sam sve.",
+        "cins": "eril",
+        "vurgu": "Rekao",
+        "tr": "Her şeyi söyledim.",
+        "kural": "Eril -ao."
+      },
+      "reci|f": {
+        "sr": "Rekla sam sve.",
+        "cins": "disil",
+        "vurgu": "Rekla",
+        "tr": "Her şeyi söyledim.",
+        "kural": "Dişil -la."
+      },
+      "moci|m": {
+        "sr": "Nisam mogao juče.",
+        "cins": "eril",
+        "vurgu": "mogao",
+        "tr": "Dün yapamadım.",
+        "kural": "Eril -ao."
+      },
+      "moci|f": {
+        "sr": "Nisam mogla juče.",
+        "cins": "disil",
+        "vurgu": "mogla",
+        "tr": "Dün yapamadım.",
+        "kural": "Dişil -la."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Gerçeği söyledim. (kadın)",
+        "kelimeler": [
+          "Rekla",
+          "sam",
+          "istinu."
+        ],
+        "kural": "reći → rekla."
+      },
+      {
+        "tr": "Dün gelemedim. (erkek)",
+        "kelimeler": [
+          "Juče",
+          "nisam",
+          "mogao",
+          "da",
+          "dođem."
+        ],
+        "kural": "nisam + mogao + da + prezent."
+      }
+    ]
+  }
+}

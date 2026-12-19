@@ -1,0 +1,484 @@
+{
+  "surum": 3,
+  "id": "u21-futur-planlar-sart",
+  "unite": "unite-21",
+  "sahneler": [
+    {
+      "id": "u21_yazim_kopru",
+      "baslik": "1. -ti Bitişik vs -ći Ayrı",
+      "altyaziBaslik": "radiću / učiću (-ti) vs ići ću / doći ću (-ći)",
+      "ornekSr": "Sutra ću raditi, ali u petak radiću od kuće i ići ću u park.",
+      "startMs": 220,
+      "endMs": 17155,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Futur I Temel Formülü: ću / ćeš / će / ćemo / ćete / će",
+        "etiket": "-ti bitişik · -ći ayrı · özneyle 2. konum",
+        "trParca": "Çalışacağım / Gideceğim →",
+        "trFiil": "Radiću / Ići ću",
+        "slotlar": [
+          {
+            "metin": "Radiću.",
+            "alt": "-ti bitişik",
+            "rol": "acc",
+            "gosterMs": 435
+          },
+          {
+            "metin": "Ići ću.",
+            "alt": "-ći ayrı!",
+            "rol": "warn",
+            "gosterMs": 4668
+          },
+          {
+            "metin": "Sutra ću raditi.",
+            "alt": "2. konum",
+            "rol": "ok",
+            "gosterMs": 8901
+          }
+        ],
+        "parantezBaslik": "✗ Ićiću sutra. → ✓ Ići ću sutra.",
+        "parantezBasMs": 12413,
+        "parantezBitMs": 14614
+      }
+    },
+    {
+      "id": "u21_olumsuz_donusum",
+      "baslik": "2. Olumsuz & Soru",
+      "altyaziBaslik": "neću raditi · Da li ćeš doći? · Hoćeš li doći?",
+      "ornekSr": "Hoćeš li doći sutra? Ne, neću moći.",
+      "startMs": 17155,
+      "endMs": 32401,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Olumsuz (neću) ↔ Soru (Da li ćeš / Hoćeš li)",
+        "durumlar": [
+          {
+            "ms": 17155,
+            "etiket": "Olumsuz: neću + mastar",
+            "aciklama": "Cümle başında güvenle durur.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Neću ići sutra.",
+                "alt": "başta olabilir",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Nećemo kasniti.",
+                "alt": "1. çoğul",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 24778,
+            "etiket": "Soru: Da li ćeš / Hoćeš li",
+            "aciklama": "✗ Ćeš doći? yanlıştır.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Da li ćeš doći?",
+                "alt": "standart",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Hoćeš li doći?",
+                "alt": "vurgulu",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u21_ako_tahmin",
+      "baslik": "3. Ako budem Tuzağı",
+      "altyaziBaslik": "Ako budem imao vremena… (Ako ću değil) · Aktif Tahmin",
+      "ornekSr": "Ako budem imao vremena, doći ću.",
+      "startMs": 32401,
+      "endMs": 64306,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ ako Sonrası ću Kullanılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ako ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ću imati",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " vremena…",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 32693
+          },
+          {
+            "baslik": "✓ Koşul = Futur II (budem)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ako ",
+                "rol": "notr"
+              },
+              {
+                "metin": "budem imao",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " vremena…",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 39074
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Vaktim olursa geleceğim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ako ću imati vremena, doći ću."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ako budem imao vremena, doći ću."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Koşulda Futur II: Ako budem imao vremena, doći ću.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Ako ću yanlıştır → Ako budem imao…",
+          "kilitDurum": "Cevap: Ako budem imao vremena, doći ću.",
+          "kilitMesaj": "Cevap: Ako budem imao vremena, doći ću.",
+          "soruBasMs": 40334,
+          "geriSayimBasMs": 54090,
+          "geriSayimBitMs": 55640,
+          "cevapBasMs": 55640
+        }
+      }
+    },
+    {
+      "id": "u21_plan_zaman",
+      "baslik": "4. Plan & Olasılık",
+      "altyaziBaslik": "planiram da učim · sanjam o putovanju · možda / verovatno",
+      "ornekSr": "Planiram da učim i možda ću putovati.",
+      "startMs": 64306,
+      "endMs": 79558,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Plan, Niyet & Olasılık Çizgisi",
+        "etiket": "da + prezent · o + Lokativ · možda / sigurno",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Niyet",
+            "ornekSr": "Planiram da učim.",
+            "gosterMs": 64515
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Hayal (o + Lok)",
+            "ornekSr": "sanjam o moru",
+            "gosterMs": 68328
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Olasılık",
+            "ornekSr": "verovatno · sigurno",
+            "gosterMs": 72141
+          }
+        ]
+      }
+    },
+    {
+      "id": "u21_ozet",
+      "baslik": "5. Ünite 21 Özeti",
+      "altyaziBaslik": "radiću · ići ću · neću · Ako budem imao",
+      "ornekSr": "Sigurno ću učiti, a ako budem imao vremena, doći ću.",
+      "startMs": 79558,
+      "endMs": 89784,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Futur I",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "radiću · učiću · ići ću · doći ću · neću",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 79789
+          },
+          {
+            "baslik": "Plan & Futur II",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Planiram da učim. · Ako budem imao…",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 82345
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 21 ALTIN ÖZET",
+        "ozetGosterMs": 86920,
+        "ozetParcalar": [
+          {
+            "metin": "-ti / -ći",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "neću / Hoćeš li",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Ako budem",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21_yazim_kopru",
+      "lang": "tr",
+      "text": "Gelecek zaman kurarken mastarın son iki harfine bak: -ti bitişik yazılır (radiću, učiću), -ći ise ayrı yazılır (ići ću, doći ću.)",
+      "startMs": 220,
+      "endMs": 9366
+    },
+    {
+      "index": 2,
+      "sahneId": "u21_yazim_kopru",
+      "lang": "tr",
+      "text": "Cümle başında zaman veya özne varsa yardımcı ayrı ve ikinci konumdadır: Sutra ću raditi. ve Mi ćemo doći.",
+      "startMs": 9606,
+      "endMs": 16835
+    },
+    {
+      "index": 3,
+      "sahneId": "u21_olumsuz_donusum",
+      "lang": "tr",
+      "text": "Olumsuz gelecek zaman tek kalıptır: neću, nećeš, neće, nećemo, nećete, neće artı mastar: Neću raditi sutra.",
+      "startMs": 17155,
+      "endMs": 25694
+    },
+    {
+      "index": 4,
+      "sahneId": "u21_olumsuz_donusum",
+      "lang": "tr",
+      "text": "Soru kurarken Da li ćeš doći? veya kısa ve samimi Hoćeš li doći? biçimini kullanırız.",
+      "startMs": 25934,
+      "endMs": 32081
+    },
+    {
+      "index": 5,
+      "sahneId": "u21_ako_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki olursam anlamındaki koşul cümlesinde Sırpçada ako ću denmez, Futur II yani ako budem + ortaç kurulur.",
+      "startMs": 32401,
+      "endMs": 40114
+    },
+    {
+      "index": 6,
+      "sahneId": "u21_ako_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Vaktim olursa geleceğim cümlesi hangisidir? Birinci seçenek: Ako ću imati vremena, doći ću. İkinci seçenek: Ako budem imao vremena, doći ću. Hangisi doğru, düşün!",
+      "startMs": 40334,
+      "endMs": 54090
+    },
+    {
+      "index": 7,
+      "sahneId": "u21_ako_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ako budem imao vremena, doći ću. Koşul yanında budem/budeš/bude kullanılır.",
+      "startMs": 55640,
+      "endMs": 63986
+    },
+    {
+      "index": 8,
+      "sahneId": "u21_plan_zaman",
+      "lang": "tr",
+      "text": "Niyet bildirirken planiram da, nameravam da sonrasında çekimli şimdiki zaman gelir: Planiram da učim.",
+      "startMs": 64306,
+      "endMs": 70803
+    },
+    {
+      "index": 9,
+      "sahneId": "u21_plan_zaman",
+      "lang": "tr",
+      "text": "Hayal etmek o + Lokativ alır (sanjam o putovanju); olasılık zarfları možda, verovatno, sigurno geleceğe renk katar.",
+      "startMs": 71043,
+      "endMs": 79238
+    },
+    {
+      "index": 10,
+      "sahneId": "u21_ozet",
+      "lang": "tr",
+      "text": "Futur I'de tek yazım farkını unutma: -ti bitişik, -ći ayrı.",
+      "startMs": 79558,
+      "endMs": 83839
+    },
+    {
+      "index": 11,
+      "sahneId": "u21_ozet",
+      "lang": "tr",
+      "text": "Özetle Neću, Hoćeš li…?, Planiram da ve koşulda Ako budem… tamamdır.",
+      "startMs": 84079,
+      "endMs": 89424
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Futur I, Soru & Futur II Laboratuvarı",
+    "aciklama": "Fiili ve kipi seç.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "raditi",
+            "etiket": "raditi (-ti)"
+          },
+          {
+            "id": "ici",
+            "etiket": "ići (-ći)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kip",
+        "secenekler": [
+          {
+            "id": "pos",
+            "etiket": "Olumlu"
+          },
+          {
+            "id": "neg",
+            "etiket": "Olumsuz"
+          },
+          {
+            "id": "soru",
+            "etiket": "Soru"
+          },
+          {
+            "id": "sart",
+            "etiket": "Koşul (ako)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "raditi|pos": {
+        "sr": "Radiću sutra od kuće.",
+        "cins": "eril",
+        "vurgu": "Radiću",
+        "tr": "Yarın evden çalışacağım.",
+        "kural": "-ti düşer, bitişik."
+      },
+      "raditi|neg": {
+        "sr": "Neću raditi sutra.",
+        "cins": "eril",
+        "vurgu": "Neću raditi",
+        "tr": "Yarın çalışmayacağım.",
+        "kural": "neću + mastar."
+      },
+      "raditi|soru": {
+        "sr": "Hoćeš li raditi sutra?",
+        "cins": "eril",
+        "vurgu": "Hoćeš li",
+        "tr": "Yarın çalışacak mısın?",
+        "kural": "Uzun Hoćeš li sorusu."
+      },
+      "raditi|sart": {
+        "sr": "Ako budem radio, javiću ti se.",
+        "cins": "eril",
+        "vurgu": "budem radio",
+        "tr": "Çalışırsam sana haber veririm.",
+        "kural": "Futur II: budem + ortaç."
+      },
+      "ici|pos": {
+        "sr": "Ići ću u Novi Sad.",
+        "cins": "eril",
+        "vurgu": "Ići ću",
+        "tr": "Novi Sad'a gideceğim.",
+        "kural": "-ći ayrı yazılır."
+      },
+      "ici|neg": {
+        "sr": "Neću ići u Novi Sad.",
+        "cins": "eril",
+        "vurgu": "Neću ići",
+        "tr": "Novi Sad'a gitmeyeceğim.",
+        "kural": "neću + mastar."
+      },
+      "ici|soru": {
+        "sr": "Da li ćeš ići u park?",
+        "cins": "eril",
+        "vurgu": "Da li ćeš",
+        "tr": "Parka gidecek misin?",
+        "kural": "Da li + kısa ćeš."
+      },
+      "ici|sart": {
+        "sr": "Ako budem išla, pozvaću te.",
+        "cins": "disil",
+        "vurgu": "budem išla",
+        "tr": "Gidersem seni ararım (kadın).",
+        "kural": "Futur II dişil ortaç išla."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yarın ofisten çalışacağım.",
+        "kelimeler": [
+          "Sutra",
+          "ću",
+          "raditi",
+          "iz",
+          "kancelarije."
+        ],
+        "kural": "Sutra + ću 2. sırada + iz Genitiv."
+      },
+      {
+        "tr": "Vaktim olursa geleceğim. (kadın)",
+        "kelimeler": [
+          "Ako",
+          "budem",
+          "imala",
+          "vremena,",
+          "doći",
+          "ću."
+        ],
+        "kural": "Futur II budem imala; -ći ayrı."
+      }
+    ]
+  }
+}

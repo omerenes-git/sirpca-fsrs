@@ -1,0 +1,337 @@
+{
+  "surum": 3,
+  "id": "u20-alt-04-dok-siralama",
+  "unite": "unite-20",
+  "sahneler": [
+    {
+      "id": "u20a4_zaman",
+      "baslik": "1. Anlatı Akışı",
+      "altyaziBaslik": "Prvo… → Zatim… → Na kraju… · Dok sam…",
+      "ornekSr": "Prvo sam učio, zatim sam radio, a na kraju sam se odmorio.",
+      "startMs": 220,
+      "endMs": 11422,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Anlatı Sıralama & Eş Zamanlılık",
+        "etiket": "Prvo → Dok → Na kraju",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Başlangıç",
+            "ornekSr": "Prvo sam došao…",
+            "gosterMs": 443
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Eş Zamanlı (dok)",
+            "ornekSr": "Dok sam čekao…",
+            "gosterMs": 3243
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Zaman Vurgusu",
+            "ornekSr": "već · tek · upravo",
+            "gosterMs": 6043
+          }
+        ]
+      }
+    },
+    {
+      "id": "u20a4_tahmin",
+      "baslik": "2. već vs tek Tuzağı",
+      "altyaziBaslik": "tek sam stigao (ancak/yeni) · Aktif Tahmin",
+      "ornekSr": "Tek sam stigao kući.",
+      "startMs": 11422,
+      "endMs": 36865,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ već = zaten/bile",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Već",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam stigao. (çoktan)",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11709
+          },
+          {
+            "baslik": "✓ tek = ancak/yeni",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Tek",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam stigao. (ancak)",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16797
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Eve ancak şimdi vardım'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Već sam stigao kući."
+            },
+            {
+              "id": "dogru",
+              "metin": "Tek sam stigao kući."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! ancak/henüz yeni → Tek sam stigao kući.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Već zaten demektir → Tek sam stigao kući.",
+          "kilitDurum": "Cevap: Tek sam stigao kući.",
+          "kilitMesaj": "Cevap: Tek sam stigao kući.",
+          "soruBasMs": 17515,
+          "geriSayimBasMs": 29540,
+          "geriSayimBitMs": 31090,
+          "cevapBasMs": 31090
+        }
+      }
+    },
+    {
+      "id": "u20a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "već · tek · upravo · nedavno",
+      "ornekSr": "Nedavno sam počeo novi posao.",
+      "startMs": 36865,
+      "endMs": 50962,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Süreç & Sıra",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "dok sam… · prvo · zatim · na kraju",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37077
+          },
+          {
+            "baslik": "Zaman Zarfları",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "već (zaten) · tek (ancak) · upravo (az önce)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40601
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 47014,
+        "ozetParcalar": [
+          {
+            "metin": "dok + Perfekat",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "već ≠ tek",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20a4_zaman",
+      "lang": "tr",
+      "text": "Olayları birbirine bağlarken prvo, posle toga ve na kraju akışı netleştirir.",
+      "startMs": 220,
+      "endMs": 5606
+    },
+    {
+      "index": 2,
+      "sahneId": "u20a4_zaman",
+      "lang": "tr",
+      "text": "Aynı anda süren eylemi dok ile kur: Dok sam studirao, učio sam srpski.",
+      "startMs": 5846,
+      "endMs": 11102
+    },
+    {
+      "index": 3,
+      "sahneId": "u20a4_tahmin",
+      "lang": "tr",
+      "text": "Već beklenenden erken veya çoktan, tek ise ancak şimdi veya yeni anlamına gelir.",
+      "startMs": 11422,
+      "endMs": 17295
+    },
+    {
+      "index": 4,
+      "sahneId": "u20a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Eve ancak şimdi vardım cümlesi hangisidir? Birinci seçenek: Već sam stigao kući. İkinci seçenek: Tek sam stigao kući. Hangisi doğru, düşün!",
+      "startMs": 17515,
+      "endMs": 29540
+    },
+    {
+      "index": 5,
+      "sahneId": "u20a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Tek sam stigao kući. Tek henüz/ancak vurgusu verir.",
+      "startMs": 31090,
+      "endMs": 36545
+    },
+    {
+      "index": 6,
+      "sahneId": "u20a4_ozet",
+      "lang": "tr",
+      "text": "Upravo az önce, nedavno yakın zamanda demektir.",
+      "startMs": 36865,
+      "endMs": 40522
+    },
+    {
+      "index": 7,
+      "sahneId": "u20a4_ozet",
+      "lang": "tr",
+      "text": "Özetle dok + Perfekat ve zaman zarfları hikâyeni doğallaştırır; örneğin Dok sam živeo tamo, tek sam počeo da učim srpski i već sam voleo grad.",
+      "startMs": 40762,
+      "endMs": 50642
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Zaman Zarfı Anlam Seçici",
+    "aciklama": "Anlamı ve fiili seç.",
+    "gruplar": [
+      {
+        "etiket": "Zarf",
+        "secenekler": [
+          {
+            "id": "vec",
+            "etiket": "već (zaten)"
+          },
+          {
+            "id": "tek",
+            "etiket": "tek (ancak)"
+          },
+          {
+            "id": "upravo",
+            "etiket": "upravo (az önce)"
+          }
+        ]
+      },
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "stici",
+            "etiket": "varmak (erkek)"
+          },
+          {
+            "id": "zavrsiti",
+            "etiket": "bitirmek (kadın)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "vec|stici": {
+        "sr": "Već sam stigao.",
+        "cins": "eril",
+        "vurgu": "Već",
+        "tr": "Çoktan vardım.",
+        "kural": "Beklenenden önce."
+      },
+      "vec|zavrsiti": {
+        "sr": "Već sam završila.",
+        "cins": "disil",
+        "vurgu": "Već",
+        "tr": "Çoktan bitirdim.",
+        "kural": "Dişil ortaç -la."
+      },
+      "tek|stici": {
+        "sr": "Tek sam stigao.",
+        "cins": "eril",
+        "vurgu": "Tek",
+        "tr": "Ancak şimdi vardım.",
+        "kural": "Henüz yeni vurgusu."
+      },
+      "tek|zavrsiti": {
+        "sr": "Tek sam završila.",
+        "cins": "disil",
+        "vurgu": "Tek",
+        "tr": "Ancak şimdi bitirdim.",
+        "kural": "Henüz yeni vurgusu."
+      },
+      "upravo|stici": {
+        "sr": "Upravo sam stigao.",
+        "cins": "eril",
+        "vurgu": "Upravo",
+        "tr": "Az önce vardım.",
+        "kural": "Hemen demin."
+      },
+      "upravo|zavrsiti": {
+        "sr": "Upravo sam završila.",
+        "cins": "disil",
+        "vurgu": "Upravo",
+        "tr": "Az önce bitirdim.",
+        "kural": "Hemen demin."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Az önce eve geldim. (erkek)",
+        "kelimeler": [
+          "Upravo",
+          "sam",
+          "stigao",
+          "kući."
+        ],
+        "kural": "upravo = az önce; sam 2. sırada."
+      },
+      {
+        "tr": "Önce çalıştım, sonunda dinlendim. (kadın)",
+        "kelimeler": [
+          "Prvo",
+          "sam",
+          "radila,",
+          "na",
+          "kraju",
+          "sam",
+          "se",
+          "odmorila."
+        ],
+        "kural": "prvo ... na kraju."
+      }
+    ]
+  }
+}

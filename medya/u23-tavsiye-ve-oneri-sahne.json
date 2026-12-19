@@ -1,0 +1,529 @@
+{
+  "surum": 3,
+  "id": "u23-tavsiye-ve-oneri",
+  "unite": "unite-23",
+  "sahneler": [
+    {
+      "id": "u23_treba_kopru",
+      "baslik": "1. Tavsiye Dereceleri",
+      "altyaziBaslik": "Treba da · Trebalo bi da · Bolje je da · Najbolje je da",
+      "ornekSr": "Trebalo bi da odmoriš i bolje je da sačekaš do sutra.",
+      "startMs": 220,
+      "endMs": 18212,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Tavsiye Dereceleri (da + Prezent)",
+        "etiket": "Treba da < Trebalo bi da < Bolje je da",
+        "trParca": "Dinlenmelisin →",
+        "trFiil": "Trebalo bi da",
+        "slotlar": [
+          {
+            "metin": "Treba da + prez.",
+            "alt": "doğrudan öneri",
+            "rol": "acc",
+            "gosterMs": 415
+          },
+          {
+            "metin": "Trebalo bi da…",
+            "alt": "kibar tavsiye",
+            "rol": "ok",
+            "gosterMs": 4913
+          },
+          {
+            "metin": "Bolje / Najbolje je da…",
+            "alt": "karşılaştırma",
+            "rol": "warn",
+            "gosterMs": 9411
+          }
+        ],
+        "parantezBaslik": "✗ Trebaš odmarati → ✓ Trebaš da odmaraš | Treba da odmaraš.",
+        "parantezBasMs": 13174,
+        "parantezBitMs": 15513
+      }
+    },
+    {
+      "id": "u23_imperativ_donusum",
+      "baslik": "2. Emir Kipi & Nemoj da",
+      "altyaziBaslik": "Probaj! / Probajte! · Nemoj da brineš! / Nemojte da žurite!",
+      "ornekSr": "Odmori se malo i nemoj da brineš za sutra.",
+      "startMs": 18212,
+      "endMs": 39537,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Emir Kipi: Olumlu ↔ Olumsuz (ti / Vi)",
+        "durumlar": [
+          {
+            "ms": 18212,
+            "etiket": "Samimi (ti): Probaj! ↔ Nemoj da",
+            "aciklama": "Nemoj + da + çekimli fiil.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Probaj! / Odmori se!",
+                "alt": "olumlu ti",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "Nemoj da brineš!",
+                "alt": "da unutulmaz!",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 28874,
+            "etiket": "Resmî (Vi): Probajte! ↔ Nemojte da",
+            "aciklama": "Nemojte + da + prezent (-te).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Razmislite! / Dođite!",
+                "alt": "olumlu Vi",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Nemojte da žurite!",
+                "alt": "da + 2. çoğul",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u23_potencijal_tahmin",
+      "baslik": "3. na tvom mestu & bih Tuzağı",
+      "altyaziBaslik": "na tvom mestu (Lokativ) · ja bih / mi bismo · Aktif Tahmin",
+      "ornekSr": "Da sam ja na tvom mestu, prihvatio bih.",
+      "startMs": 39537,
+      "endMs": 73395,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ tvoj mesto & ja bi",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ na ",
+                "rol": "notr"
+              },
+              {
+                "metin": "tvoj mesto",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " … prihvatio ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bi",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 39816
+          },
+          {
+            "baslik": "✓ Lokativ + bih",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ na ",
+                "rol": "notr"
+              },
+              {
+                "metin": "tvom mestu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " … prihvatio ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bih",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 46588
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Senin yerinde olsam kabul ederdim (erkek)'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Da sam ja na tvoj mesto, prihvatio bi."
+            },
+            {
+              "id": "dogru",
+              "metin": "Da sam ja na tvom mestu, prihvatio bih."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! na tvom mestu (Lokativ) + prihvatio bih (1. tekil).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! na tvoj mesto ve bi yanlıştır → na tvom mestu, prihvatio bih.",
+          "kilitDurum": "Cevap: Da sam ja na tvom mestu, prihvatio bih.",
+          "kilitMesaj": "Cevap: Da sam ja na tvom mestu, prihvatio bih.",
+          "soruBasMs": 48471,
+          "geriSayimBasMs": 63191,
+          "geriSayimBitMs": 64741,
+          "cevapBasMs": 64741
+        }
+      }
+    },
+    {
+      "id": "u23_dativ_zaman",
+      "baslik": "4. Preporučujem & do sutra",
+      "altyaziBaslik": "Preporučujem ti / vam da… · po mom iskustvu · do sutra",
+      "ornekSr": "Po mom iskustvu, preporučujem ti da sačekaš do sutra.",
+      "startMs": 73395,
+      "endMs": 88629,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Tavsiye Kurma Akışı",
+        "etiket": "Giriş → Preporučujem ti/vam → do sutra",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Giriş (Lokativ)",
+            "ornekSr": "Po mom iskustvu…",
+            "gosterMs": 73613
+          },
+          {
+            "konumYuzde": 52,
+            "rol": "warn",
+            "etiket": "Öneri (Dativ)",
+            "ornekSr": "Preporučujem ti da…",
+            "gosterMs": 77421
+          },
+          {
+            "konumYuzde": 84,
+            "rol": "ok",
+            "etiket": "Süre (Genitiv)",
+            "ornekSr": "sačekaj do sutra",
+            "gosterMs": 81229
+          }
+        ]
+      }
+    },
+    {
+      "id": "u23_ozet",
+      "baslik": "5. Ünite 23 Özeti",
+      "altyaziBaslik": "Trebalo bi da · Nemoj da · na tvom mestu + bih · do sutra",
+      "ornekSr": "Nemoj da žuriš; najbolje je da razmisliš do sutra.",
+      "startMs": 88629,
+      "endMs": 103508,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Yumuşak & Koşullu",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Trebalo bi da… · na tvom mestu, … bih",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 88866
+          },
+          {
+            "baslik": "Emir & Tavsiye",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Probaj! · Nemoj da brineš! · do sutra",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 92586
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 23 ALTIN ÖZET",
+        "ozetGosterMs": 99342,
+        "ozetParcalar": [
+          {
+            "metin": "Trebalo bi da",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Nemoj da",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "bih / bismo / biste",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23_treba_kopru",
+      "lang": "tr",
+      "text": "Sırpçada tavsiye verirken ton seçimi çok önemlidir: doğrudan öneri için Treba da odmoriš, daha yumuşak ve kibar öneri için Trebalo bi da odmoriš.",
+      "startMs": 220,
+      "endMs": 9057
+    },
+    {
+      "index": 2,
+      "sahneId": "u23_treba_kopru",
+      "lang": "tr",
+      "text": "Her ikisinden sonra da mastar değil da + çekimli şimdiki zaman gelir; daha iyi demek için Bolje je da ve Najbolje je da kullanılır.",
+      "startMs": 9297,
+      "endMs": 17892
+    },
+    {
+      "index": 3,
+      "sahneId": "u23_imperativ_donusum",
+      "lang": "tr",
+      "text": "Olumlu emir kipinde samimi ti için -j veya -i, resmî Vi için -te ekleriz: Probaj! Probajte! Razmisli! Razmislite!",
+      "startMs": 18212,
+      "endMs": 31045
+    },
+    {
+      "index": 4,
+      "sahneId": "u23_imperativ_donusum",
+      "lang": "tr",
+      "text": "Olumsuz emirde ise fiilin başına Nemoj da veya Nemojte da koyarız ve ardından çekimli fiil getiririz: Nemoj da brineš.",
+      "startMs": 31285,
+      "endMs": 39217
+    },
+    {
+      "index": 5,
+      "sahneId": "u23_potencijal_tahmin",
+      "lang": "tr",
+      "text": "Kendini başkasının yerine koyarken mesto nötr isimdir ve na edatı Lokativ ister; ja için Potencijal klitik bih olur.",
+      "startMs": 39537,
+      "endMs": 48251
+    },
+    {
+      "index": 6,
+      "sahneId": "u23_potencijal_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Senin yerinde olsam kabul ederdim cümlesi hangisidir? Birinci seçenek: Da sam ja na tvoj mesto, prihvatio bi. İkinci seçenek: Da sam ja na tvom mestu, prihvatio bih. Hangisi doğru, düşün!",
+      "startMs": 48471,
+      "endMs": 63191
+    },
+    {
+      "index": 7,
+      "sahneId": "u23_potencijal_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Da sam ja na tvom mestu, prihvatio bih. Hem Lokativ na tvom mestu hem 1. tekil bih doğrudur.",
+      "startMs": 64741,
+      "endMs": 73075
+    },
+    {
+      "index": 8,
+      "sahneId": "u23_dativ_zaman",
+      "lang": "tr",
+      "text": "Öneri sunarken deneyimini po mom iskustvu ya da fikrini po mom mišljenju kalıbıyla başlatabilirsin.",
+      "startMs": 73395,
+      "endMs": 79712
+    },
+    {
+      "index": 9,
+      "sahneId": "u23_dativ_zaman",
+      "lang": "tr",
+      "text": "Preporučujem Dativ klitik ti veya vam alır; yarına kadar beklemek ise za sutra değil do sutra diye kurulur.",
+      "startMs": 79952,
+      "endMs": 88309
+    },
+    {
+      "index": 10,
+      "sahneId": "u23_ozet",
+      "lang": "tr",
+      "text": "Tavsiyede en kibar omurga Trebalo bi da ve Da sam ja na tvom mestu, prihvatio bih kalıplarıdır.",
+      "startMs": 88629,
+      "endMs": 95035
+    },
+    {
+      "index": 11,
+      "sahneId": "u23_ozet",
+      "lang": "tr",
+      "text": "Özetle da sonrası çekimli fiil, Nemoj da, bih/bismo/biste ve do sutra ayrıntılarını koru.",
+      "startMs": 95275,
+      "endMs": 103148
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Tavsiye Tonu Laboratuvarı",
+    "aciklama": "Kişiyi ve tavsiye tonunu seç.",
+    "gruplar": [
+      {
+        "etiket": "Hitap",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "Samimi (ti)"
+          },
+          {
+            "id": "vi",
+            "etiket": "Resmî (Vi)"
+          },
+          {
+            "id": "ben",
+            "etiket": "Ben (ja)"
+          }
+        ]
+      },
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          {
+            "id": "kibar",
+            "etiket": "Trebalo bi da"
+          },
+          {
+            "id": "emir",
+            "etiket": "Emir / Nemoj"
+          },
+          {
+            "id": "kosul",
+            "etiket": "Potencijal"
+          },
+          {
+            "id": "oner",
+            "etiket": "Preporučujem"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ti|kibar": {
+        "sr": "Trebalo bi da se odmoriš.",
+        "cins": "eril",
+        "vurgu": "Trebalo bi da",
+        "tr": "Dinlenmen iyi olur.",
+        "kural": "da + 2. tekil prezent."
+      },
+      "ti|emir": {
+        "sr": "Nemoj da brineš, odmori se!",
+        "cins": "eril",
+        "vurgu": "Nemoj da",
+        "tr": "Endişelenme, dinlen!",
+        "kural": "Nemoj + da + prezent."
+      },
+      "ti|kosul": {
+        "sr": "Da sam ja na tvom mestu, prihvatio bih.",
+        "cins": "eril",
+        "vurgu": "na tvom mestu",
+        "tr": "Senin yerinde olsam kabul ederdim.",
+        "kural": "Lokativ + 1. tekil bih."
+      },
+      "ti|oner": {
+        "sr": "Preporučujem ti da sačekaš do sutra.",
+        "cins": "eril",
+        "vurgu": "ti / do sutra",
+        "tr": "Yarına kadar beklemeni öneririm.",
+        "kural": "Dativ ti + do sutra."
+      },
+      "vi|kibar": {
+        "sr": "Trebalo bi da razmislite dobro.",
+        "cins": "eril",
+        "vurgu": "razmislite",
+        "tr": "İyi düşünmeniz iyi olur.",
+        "kural": "da + 2. çoğul prezent."
+      },
+      "vi|emir": {
+        "sr": "Nemojte da žurite, probajte polako.",
+        "cins": "eril",
+        "vurgu": "Nemojte da",
+        "tr": "Acele etmeyin, yavaş deneyin.",
+        "kural": "Resmî olumsuz emir."
+      },
+      "vi|kosul": {
+        "sr": "Da sam ja na vašem mestu, pitao bih.",
+        "cins": "eril",
+        "vurgu": "na vašem mestu",
+        "tr": "Sizin yerinizde olsam sorardım.",
+        "kural": "Resmî Lokativ + bih."
+      },
+      "vi|oner": {
+        "sr": "Preporučujem vam ovaj restoran.",
+        "cins": "eril",
+        "vurgu": "vam",
+        "tr": "Size bu restoranı öneririm.",
+        "kural": "Dativ vam + Akuzativ."
+      },
+      "ben|kibar": {
+        "sr": "Trebalo bi da učim više.",
+        "cins": "eril",
+        "vurgu": "učim",
+        "tr": "Daha çok çalışmam gerek.",
+        "kural": "da + 1. tekil prezent."
+      },
+      "ben|emir": {
+        "sr": "Bolje je da ne kasnim.",
+        "cins": "eril",
+        "vurgu": "Bolje je da",
+        "tr": "Geç kalmasam daha iyi.",
+        "kural": "Olumsuz öneride ne kalır."
+      },
+      "ben|kosul": {
+        "sr": "Prihvatio bih ovu ponudu.",
+        "cins": "eril",
+        "vurgu": "Prihvatio bih",
+        "tr": "Bu teklifi kabul ederdim.",
+        "kural": "bih klitik 2. konumda."
+      },
+      "ben|oner": {
+        "sr": "Po mom iskustvu, to je najbolje.",
+        "cins": "eril",
+        "vurgu": "Po mom iskustvu",
+        "tr": "Tecrübeme göre en iyisi bu.",
+        "kural": "po + Lokativ."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yarına kadar beklemelisin. (kibar, sen)",
+        "kelimeler": [
+          "Trebalo",
+          "bi",
+          "da",
+          "sačekaš",
+          "do",
+          "sutra."
+        ],
+        "kural": "do sutra (za sutra değil)."
+      },
+      {
+        "tr": "Senin yerinde olsam kabul ederdim. (erkek)",
+        "kelimeler": [
+          "Da",
+          "sam",
+          "ja",
+          "na",
+          "tvom",
+          "mestu,",
+          "prihvatio",
+          "bih."
+        ],
+        "kural": "na tvom mestu + bih 2. konum."
+      }
+    ]
+  }
+}

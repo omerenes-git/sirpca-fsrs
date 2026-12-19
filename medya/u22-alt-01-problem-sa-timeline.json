@@ -1,0 +1,189 @@
+{
+  "id": "u22-alt-01-problem-sa",
+  "unite": "unite-22",
+  "baslik": "Imam problem sa + Instrumental",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52410,
+  "durationInFrames": 1573,
+  "sahneler": [
+    {
+      "id": "u22a1_kopru",
+      "baslik": "1. sa + Instrumental",
+      "altyaziBaslik": "-om (sert) · -em (yumuşak)",
+      "ornekSr": "Imam problem sa ključem i sa karticom.",
+      "startMs": 220,
+      "endMs": 10899,
+      "startFrame": 7,
+      "endFrame": 327,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u22a1_kopru",
+          "lang": "tr",
+          "text": "Imam problem sa yapısından sonra her isim Instrumental alır: sa internetom, sa karticom.",
+          "startMs": 220,
+          "endMs": 6114,
+          "startFrame": 7,
+          "endFrame": 183
+        },
+        {
+          "index": 2,
+          "sahneId": "u22a1_kopru",
+          "lang": "tr",
+          "text": "Son ünsüz yumuşaksa -em gelir: sa ključem, sa grejanjem.",
+          "startMs": 6354,
+          "endMs": 10579,
+          "startFrame": 191,
+          "endFrame": 317
+        }
+      ]
+    },
+    {
+      "id": "u22a1_tahmin",
+      "baslik": "2. sa Yalın Tuzağı",
+      "altyaziBaslik": "sa internetom (sa internet değil) · Aktif Tahmin",
+      "ornekSr": "Imam problem sa internetom.",
+      "startMs": 10899,
+      "endMs": 33785,
+      "startFrame": 327,
+      "endFrame": 1014,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u22a1_tahmin",
+          "lang": "tr",
+          "text": "Teknik arızada sa sonrası ismi yalın bırakmak en sık A2 hatasıdır.",
+          "startMs": 10899,
+          "endMs": 15732,
+          "startFrame": 327,
+          "endFrame": 472
+        },
+        {
+          "index": 4,
+          "sahneId": "u22a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İnternet sorunum var cümlesi hangisidir? Birinci seçenek: Imam problem sa internet. İkinci seçenek: Imam problem sa internetom. Hangisi doğru, düşün!",
+          "startMs": 15952,
+          "endMs": 28385,
+          "startFrame": 479,
+          "endFrame": 852
+        },
+        {
+          "index": 5,
+          "sahneId": "u22a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Imam problem sa internetom.",
+          "startMs": 29935,
+          "endMs": 33465,
+          "startFrame": 898,
+          "endFrame": 1004
+        }
+      ]
+    },
+    {
+      "id": "u22a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sa internetom · sa grejanjem",
+      "ornekSr": "Imamo problem sa grejanjem.",
+      "startMs": 33785,
+      "endMs": 52410,
+      "startFrame": 1014,
+      "endFrame": 1573,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u22a1_ozet",
+          "lang": "tr",
+          "text": "Cihaz bozuksa daima sa + -om/-em kur.",
+          "startMs": 33785,
+          "endMs": 37742,
+          "startFrame": 1014,
+          "endFrame": 1132
+        },
+        {
+          "index": 7,
+          "sahneId": "u22a1_ozet",
+          "lang": "tr",
+          "text": "Özetle sa internetom, sa vodom, sa grejanjem. Ayrıca dişil isimlerde {-om} ve çoğulda {-ima} gelir: Imam problem sa karticom, sa aplikacijom, sa komšijama. Tam cümleyle dene: U stanu imamo problem sa toplom vodom.",
+          "startMs": 37982,
+          "endMs": 52090,
+          "startFrame": 1139,
+          "endFrame": 1563
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u22a1_kopru",
+      "lang": "tr",
+      "text": "Imam problem sa yapısından sonra her isim Instrumental alır: sa internetom, sa karticom.",
+      "startMs": 220,
+      "endMs": 6114,
+      "startFrame": 7,
+      "endFrame": 183
+    },
+    {
+      "index": 2,
+      "sahneId": "u22a1_kopru",
+      "lang": "tr",
+      "text": "Son ünsüz yumuşaksa -em gelir: sa ključem, sa grejanjem.",
+      "startMs": 6354,
+      "endMs": 10579,
+      "startFrame": 191,
+      "endFrame": 317
+    },
+    {
+      "index": 3,
+      "sahneId": "u22a1_tahmin",
+      "lang": "tr",
+      "text": "Teknik arızada sa sonrası ismi yalın bırakmak en sık A2 hatasıdır.",
+      "startMs": 10899,
+      "endMs": 15732,
+      "startFrame": 327,
+      "endFrame": 472
+    },
+    {
+      "index": 4,
+      "sahneId": "u22a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İnternet sorunum var cümlesi hangisidir? Birinci seçenek: Imam problem sa internet. İkinci seçenek: Imam problem sa internetom. Hangisi doğru, düşün!",
+      "startMs": 15952,
+      "endMs": 28385,
+      "startFrame": 479,
+      "endFrame": 852
+    },
+    {
+      "index": 5,
+      "sahneId": "u22a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Imam problem sa internetom.",
+      "startMs": 29935,
+      "endMs": 33465,
+      "startFrame": 898,
+      "endFrame": 1004
+    },
+    {
+      "index": 6,
+      "sahneId": "u22a1_ozet",
+      "lang": "tr",
+      "text": "Cihaz bozuksa daima sa + -om/-em kur.",
+      "startMs": 33785,
+      "endMs": 37742,
+      "startFrame": 1014,
+      "endFrame": 1132
+    },
+    {
+      "index": 7,
+      "sahneId": "u22a1_ozet",
+      "lang": "tr",
+      "text": "Özetle sa internetom, sa vodom, sa grejanjem. Ayrıca dişil isimlerde {-om} ve çoğulda {-ima} gelir: Imam problem sa karticom, sa aplikacijom, sa komšijama. Tam cümleyle dene: U stanu imamo problem sa toplom vodom.",
+      "startMs": 37982,
+      "endMs": 52090,
+      "startFrame": 1139,
+      "endFrame": 1563
+    }
+  ]
+}

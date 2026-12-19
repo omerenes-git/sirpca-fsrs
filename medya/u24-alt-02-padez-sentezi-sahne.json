@@ -1,0 +1,357 @@
+{
+  "surum": 3,
+  "id": "u24-alt-02-padez-sentezi",
+  "unite": "unite-24",
+  "sahneler": [
+    {
+      "id": "u24a2_donusum",
+      "baslik": "1. Hâl Tetikleyicileri",
+      "altyaziBaslik": "Gen · Aku · Ins · Lok",
+      "ornekSr": "Kafa sa mlekom bez šećera, u Beogradu.",
+      "startMs": 220,
+      "endMs": 14450,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "A2 Hâl Eşleştirmesi",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Genitiv & Akuzativ",
+            "aciklama": "Gen: aviona/šećera · Aku: uslugu/Beograd.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "bez šećera · pre posla",
+                "alt": "Genitiv (-a)",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "žalim se na uslugu",
+                "alt": "Akuzativ (-u)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 7335,
+            "etiket": "Instrumental & Lokativ",
+            "aciklama": "Ins: fudbalom/internetom · Lok: Beogradu/mestu.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "problem sa internetom",
+                "alt": "Instrumental (-om)",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "u Beogradu · na tvom mestu",
+                "alt": "Lokativ (-u)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u24a2_tahmin",
+      "baslik": "2. sa + Instrumental Tuzağı",
+      "altyaziBaslik": "sa internetom (sa internet değil) · Aktif Tahmin",
+      "ornekSr": "Imam problem sa internetom.",
+      "startMs": 14450,
+      "endMs": 39404,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ sa Yalın İsim Almaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ sa ",
+                "rol": "notr"
+              },
+              {
+                "metin": "internet.",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 14726
+          },
+          {
+            "baslik": "✓ sa + Instrumental -om",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ sa ",
+                "rol": "notr"
+              },
+              {
+                "metin": "internetom.",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 19716
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İnternetle sorunum var'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Imam problem sa internet."
+            },
+            {
+              "id": "dogru",
+              "metin": "Imam problem sa internetom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sa + Instrumental: sa internetom.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sa internet yanlıştır → sa internetom.",
+          "kilitDurum": "Cevap: Imam problem sa internetom.",
+          "kilitMesaj": "Cevap: Imam problem sa internetom.",
+          "soruBasMs": 19567,
+          "geriSayimBasMs": 32046,
+          "geriSayimBitMs": 33596,
+          "cevapBasMs": 33596
+        }
+      }
+    },
+    {
+      "id": "u24a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Gen -a · Aku -u · Ins -om · Lok -u",
+      "ornekSr": "Bavim se fudbalom i živim u Beogradu.",
+      "startMs": 39404,
+      "endMs": 52511,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Gen / Aku",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "aviona · šećera · uslugu · u Beograd",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39611
+          },
+          {
+            "baslik": "Ins / Lok",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "fudbalom · internetom · u Beogradu · na mestu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42887
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 48841,
+        "ozetParcalar": [
+          {
+            "metin": "bez/pre → Gen",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sa → Ins",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u(yer) → Lok",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24a2_donusum",
+      "lang": "tr",
+      "text": "Edatlar ve fiiller ismi yönetir: bez, pre, posle, bojim se → Genitiv; žaliti se na ve yön → Akuzativ.",
+      "startMs": 220,
+      "endMs": 7688
+    },
+    {
+      "index": 2,
+      "sahneId": "u24a2_donusum",
+      "lang": "tr",
+      "text": "sa, baviti se → Instrumental; durulan yer u/na, po ve na mestu → Lokativ.",
+      "startMs": 7928,
+      "endMs": 14130
+    },
+    {
+      "index": 3,
+      "sahneId": "u24a2_tahmin",
+      "lang": "tr",
+      "text": "Birliktelik edatı sa her zaman Instrumental ek ister; isim yalın kalamaz.",
+      "startMs": 14450,
+      "endMs": 19347
+    },
+    {
+      "index": 4,
+      "sahneId": "u24a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İnternetle sorunum var cümlesi hangisidir? Birinci seçenek: Imam problem sa internet. İkinci seçenek: Imam problem sa internetom. Hangisi doğru, düşün!",
+      "startMs": 19567,
+      "endMs": 32046
+    },
+    {
+      "index": 5,
+      "sahneId": "u24a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Imam problem sa internetom. Eril isim {-om} eki alır.",
+      "startMs": 33596,
+      "endMs": 39084
+    },
+    {
+      "index": 6,
+      "sahneId": "u24a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: bojim se aviona, bavim se fudbalom, u Beogradu.",
+      "startMs": 39404,
+      "endMs": 43838
+    },
+    {
+      "index": 7,
+      "sahneId": "u24a2_ozet",
+      "lang": "tr",
+      "text": "Özetle her edatı ve fiili kendi hâl ekiyle birlikte hatırla; örneğin pre posla, bez šećera, sa mlekom, na uslugu, u Beogradu.",
+      "startMs": 44078,
+      "endMs": 52191
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hâl Eşleştirici",
+    "aciklama": "Hâli ve örneği seç.",
+    "gruplar": [
+      {
+        "etiket": "Hâl",
+        "secenekler": [
+          {
+            "id": "gen",
+            "etiket": "Genitiv"
+          },
+          {
+            "id": "ins",
+            "etiket": "Instrumental"
+          },
+          {
+            "id": "lok",
+            "etiket": "Lokativ"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Kısa 1"
+          },
+          {
+            "id": "2",
+            "etiket": "Kısa 2"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "gen|1": {
+        "sr": "Bojim se aviona.",
+        "cins": "eril",
+        "vurgu": "aviona",
+        "tr": "Uçaktan korkuyorum.",
+        "kural": "bojati se + Gen."
+      },
+      "gen|2": {
+        "sr": "Kafa bez šećera.",
+        "cins": "eril",
+        "vurgu": "šećera",
+        "tr": "Şekersiz kahve.",
+        "kural": "bez + Gen."
+      },
+      "ins|1": {
+        "sr": "Bavim se fudbalom.",
+        "cins": "eril",
+        "vurgu": "fudbalom",
+        "tr": "Futbolla ilgileniyorum.",
+        "kural": "baviti se + Ins."
+      },
+      "ins|2": {
+        "sr": "Kafa sa mlekom.",
+        "cins": "notr",
+        "vurgu": "mlekom",
+        "tr": "Sütlü kahve.",
+        "kural": "sa + Ins."
+      },
+      "lok|1": {
+        "sr": "Bila sam u Beogradu.",
+        "cins": "eril",
+        "vurgu": "Beogradu",
+        "tr": "Belgrad'daydım.",
+        "kural": "Konum = Lokativ."
+      },
+      "lok|2": {
+        "sr": "Po mom iskustvu.",
+        "cins": "notr",
+        "vurgu": "iskustvu",
+        "tr": "Tecrübeme göre.",
+        "kural": "po + Lokativ."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Şekersiz ama sütlü kahve.",
+        "kelimeler": [
+          "Kafa",
+          "bez",
+          "šećera,",
+          "ali",
+          "sa",
+          "mlekom."
+        ],
+        "kural": "bez + Gen · sa + Ins."
+      },
+      {
+        "tr": "Belgrad'daydım ve hizmetten şikâyetçiydim. (kadın)",
+        "kelimeler": [
+          "Bila",
+          "sam",
+          "u",
+          "Beogradu",
+          "i",
+          "žalila",
+          "sam",
+          "se",
+          "na",
+          "uslugu."
+        ],
+        "kural": "Lokativ + Akuzativ na uslugu."
+      }
+    ]
+  }
+}

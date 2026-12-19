@@ -1,0 +1,317 @@
+{
+  "surum": 3,
+  "id": "u22-alt-02-zalim-se-na",
+  "unite": "unite-22",
+  "sahneler": [
+    {
+      "id": "u22a2_donusum",
+      "baslik": "1. na + Akuzativ",
+      "altyaziBaslik": "dişil -u · cansız eril yalın",
+      "ornekSr": "Žalimo se na buku i na lošu uslugu.",
+      "startMs": 220,
+      "endMs": 11849,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "žalim se na + Akuzativ",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Dişil İsim → -u",
+            "aciklama": "Sıfat da -u alır.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "na buku / na uslugu",
+                "alt": "-a → -u",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "na lošu hranu",
+                "alt": "sıfat + isim",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6034,
+            "etiket": "Cansız Eril → Yalın",
+            "aciklama": "Ek yok.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "na račun",
+                "alt": "yalın",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "na loš signal",
+                "alt": "yalın",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u22a2_tahmin",
+      "baslik": "2. na + Lokativ Tuzağı",
+      "altyaziBaslik": "na buku (na buci değil) · Aktif Tahmin",
+      "ornekSr": "Žalim se na buku.",
+      "startMs": 11849,
+      "endMs": 33132,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Lokativ Kullanılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Žalim se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na buci",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 12118
+          },
+          {
+            "baslik": "✓ Akuzativ -u",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Žalim se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na buku",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 16375
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Gürültüden şikâyetçiyim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Žalim se na buci."
+            },
+            {
+              "id": "dogru",
+              "metin": "Žalim se na buku."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! žalim se na Akuzativ alır: na buku.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! buci Lokativdir → Žalim se na buku.",
+          "kilitDurum": "Cevap: Žalim se na buku.",
+          "kilitMesaj": "Cevap: Žalim se na buku.",
+          "soruBasMs": 16536,
+          "geriSayimBasMs": 28294,
+          "geriSayimBitMs": 29844,
+          "cevapBasMs": 29844
+        }
+      }
+    },
+    {
+      "id": "u22a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "na uslugu · na buku · na račun",
+      "ornekSr": "Želim da se žalim na račun.",
+      "startMs": 33132,
+      "endMs": 50589,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Dişil -u",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "na uslugu · na buku · na cenu · na hranu",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 33361
+          },
+          {
+            "baslik": "Eril Cansız",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "na račun · na kvalitet · na servis",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 37725
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 45701,
+        "ozetParcalar": [
+          {
+            "metin": "žalim se na → Akz",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u22a2_donusum",
+      "lang": "tr",
+      "text": "Žalim se na bir şikâyet konusuna yönelir ve Akuzativ ister: na uslugu, na buku, na hranu.",
+      "startMs": 220,
+      "endMs": 6342
+    },
+    {
+      "index": 2,
+      "sahneId": "u22a2_donusum",
+      "lang": "tr",
+      "text": "Cansız eril isimler ise değişmeden kalır: na račun, na miris, na kvalitet.",
+      "startMs": 6582,
+      "endMs": 11529
+    },
+    {
+      "index": 3,
+      "sahneId": "u22a2_tahmin",
+      "lang": "tr",
+      "text": "na edatı burada bulunma değil hedef gösterir; bu yüzden Akuzativ gerekir.",
+      "startMs": 11849,
+      "endMs": 16316
+    },
+    {
+      "index": 4,
+      "sahneId": "u22a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Gürültüden şikâyetçiyim cümlesi hangisidir? Birinci seçenek: Žalim se na buci. İkinci seçenek: Žalim se na buku. Hangisi doğru, düşün!",
+      "startMs": 16536,
+      "endMs": 28294
+    },
+    {
+      "index": 5,
+      "sahneId": "u22a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Žalim se na buku.",
+      "startMs": 29844,
+      "endMs": 32812
+    },
+    {
+      "index": 6,
+      "sahneId": "u22a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: şikâyet ederken se ikinci konumdadır: Žalim se na…",
+      "startMs": 33132,
+      "endMs": 37836
+    },
+    {
+      "index": 7,
+      "sahneId": "u22a2_ozet",
+      "lang": "tr",
+      "text": "Özetle na sonrası dişil isim uslugu, cansız eril ise yalın kalır. Günlük şikâyet örneklerini tekrar et: Žalim se na lošu hranu, na veliku buku i na spor internet.",
+      "startMs": 38076,
+      "endMs": 50269
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "žalim se na Seçici",
+    "aciklama": "Şikâyet konusunu ve özneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "Žalim se"
+          },
+          {
+            "id": "mi",
+            "etiket": "Žalimo se"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "buka",
+            "etiket": "buka (dişil)"
+          },
+          {
+            "id": "racun",
+            "etiket": "račun (eril)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|buka": {
+        "sr": "Žalim se na buku.",
+        "cins": "disil",
+        "vurgu": "na buku",
+        "tr": "Gürültüden şikâyetçiyim.",
+        "kural": "Dişil Akuzativ -u."
+      },
+      "ja|racun": {
+        "sr": "Žalim se na račun.",
+        "cins": "eril",
+        "vurgu": "na račun",
+        "tr": "Hesaptan şikâyetçiyim.",
+        "kural": "Cansız eril yalın."
+      },
+      "mi|buka": {
+        "sr": "Žalimo se na buku.",
+        "cins": "disil",
+        "vurgu": "na buku",
+        "tr": "Gürültüden şikâyetçiyiz.",
+        "kural": "Dişil Akuzativ -u."
+      },
+      "mi|racun": {
+        "sr": "Žalimo se na račun.",
+        "cins": "eril",
+        "vurgu": "na račun",
+        "tr": "Hesaptan şikâyetçiyiz.",
+        "kural": "Cansız eril yalın."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Hizmetten şikâyet etmek istiyorum.",
+        "kelimeler": [
+          "Želim",
+          "da",
+          "se",
+          "žalim",
+          "na",
+          "uslugu."
+        ],
+        "kural": "da + se + žalim; na uslugu."
+      },
+      {
+        "tr": "Hesaptan şikâyetçiyiz.",
+        "kelimeler": [
+          "Žalimo",
+          "se",
+          "na",
+          "račun."
+        ],
+        "kural": "se 2. konum; cansız eril račun."
+      }
+    ]
+  }
+}

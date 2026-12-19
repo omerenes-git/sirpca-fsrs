@@ -1,0 +1,337 @@
+{
+  "surum": 3,
+  "id": "u24-alt-01-zamanlar-sentezi",
+  "unite": "unite-24",
+  "sahneler": [
+    {
+      "id": "u24a1_kopru",
+      "baslik": "1. Üç Zaman Bir Arada",
+      "altyaziBaslik": "Perfekat · Futur I (-ti vs -ći) · Potencijal",
+      "ornekSr": "Radio sam juče, sutra ću ići i rado bih se odmorio.",
+      "startMs": 220,
+      "endMs": 14541,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Perfekat · Futur I · Potencijal",
+        "etiket": "klitikler hep 2. konumda",
+        "trParca": "Zamanlar →",
+        "trFiil": "bio sam / ići ću / bih",
+        "slotlar": [
+          {
+            "metin": "Radio sam.",
+            "alt": "Perfekat",
+            "rol": "acc",
+            "gosterMs": 459
+          },
+          {
+            "metin": "Radiću / Ići ću.",
+            "alt": "Futur I",
+            "rol": "ok",
+            "gosterMs": 4039
+          },
+          {
+            "metin": "Prihvatio bih.",
+            "alt": "Potencijal",
+            "rol": "warn",
+            "gosterMs": 7619
+          }
+        ],
+        "parantezBaslik": "Olumsuz: nisam · neću · ne bih (başta durabilir)",
+        "parantezBasMs": 10531,
+        "parantezBitMs": 12393
+      }
+    },
+    {
+      "id": "u24a1_tahmin",
+      "baslik": "2. -ći Futur Tuzağı",
+      "altyaziBaslik": "Ići ću (Ićiću değil) · Aktif Tahmin",
+      "ornekSr": "Sutra ću ići kod lekara.",
+      "startMs": 14541,
+      "endMs": 37674,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Bitişik Yazılmaz (-ći)",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ićiću",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " sutra.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14823
+          },
+          {
+            "baslik": "✓ Ayrı: ići ću",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ići ću",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " sutra.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 19450
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Yarın gideceğim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ićiću sutra."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ići ću sutra."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! -ći fiillerinde yardımcı ayrı: Ići ću sutra.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Ićiću yanlıştır → Ići ću sutra.",
+          "kilitDurum": "Cevap: Ići ću sutra.",
+          "kilitMesaj": "Cevap: Ići ću sutra.",
+          "soruBasMs": 19303,
+          "geriSayimBasMs": 29994,
+          "geriSayimBitMs": 31544,
+          "cevapBasMs": 31544
+        }
+      }
+    },
+    {
+      "id": "u24a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Radio sam · Ići ću · Prihvatio bih",
+      "ornekSr": "Sutra neću raditi.",
+      "startMs": 37674,
+      "endMs": 52827,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Olumlu (2. Konum)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Radio sam · Ići ću · Prihvatio bih",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37909
+          },
+          {
+            "baslik": "Olumsuz (Başta Olur)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Nisam radio · Neću ići · Ne bih",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41696
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 48584,
+        "ozetParcalar": [
+          {
+            "metin": "-ti bitişik",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-ći ayrı",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24a1_kopru",
+      "lang": "tr",
+      "text": "Geçmişte sam + ortaç, gelecekte {-ti} fiilde bitişik radiću ama {-ći} fiilde ayrı ići ću kullanılır.",
+      "startMs": 220,
+      "endMs": 7635
+    },
+    {
+      "index": 2,
+      "sahneId": "u24a1_kopru",
+      "lang": "tr",
+      "text": "Potencijalde ise bih, bi, bismo, biste klitikleri cümle başında asla kalmaz.",
+      "startMs": 7875,
+      "endMs": 14221
+    },
+    {
+      "index": 3,
+      "sahneId": "u24a1_tahmin",
+      "lang": "tr",
+      "text": "A2 finalinde en sık gözden kaçan yazım farkı {-ći} ile biten fiillerdir.",
+      "startMs": 14541,
+      "endMs": 19083
+    },
+    {
+      "index": 4,
+      "sahneId": "u24a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın gideceğim cümlesi hangisidir? Birinci seçenek: Ićiću sutra. İkinci seçenek: Ići ću sutra. Hangisi doğru, düşün!",
+      "startMs": 19303,
+      "endMs": 29994
+    },
+    {
+      "index": 5,
+      "sahneId": "u24a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ići ću sutra. {-ći} fiilinde ću her zaman ayrı yazılır.",
+      "startMs": 31544,
+      "endMs": 37354
+    },
+    {
+      "index": 6,
+      "sahneId": "u24a1_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: Radio sam, Radiću / Ići ću, Neću, Mi bismo.",
+      "startMs": 37674,
+      "endMs": 42705
+    },
+    {
+      "index": 7,
+      "sahneId": "u24a1_ozet",
+      "lang": "tr",
+      "text": "Özetle olumsuz yardımcılar nisam, neću, ne bih cümle başında güvenle durur; örneğin Nisam bio, neću ići i ne bih prihvatio tu ponudu.",
+      "startMs": 42945,
+      "endMs": 52507
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Zaman Dönüştürücü",
+    "aciklama": "Fiili ve zamanı seç.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "raditi",
+            "etiket": "raditi (-ti)"
+          },
+          {
+            "id": "ici",
+            "etiket": "ići (-ći)"
+          }
+        ]
+      },
+      {
+        "etiket": "Zaman",
+        "secenekler": [
+          {
+            "id": "perf",
+            "etiket": "Perfekat (erkek)"
+          },
+          {
+            "id": "fut",
+            "etiket": "Futur I"
+          },
+          {
+            "id": "pot",
+            "etiket": "Potencijal (erkek)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "raditi|perf": {
+        "sr": "Radio sam juče.",
+        "cins": "eril",
+        "vurgu": "Radio sam",
+        "tr": "Dün çalıştım.",
+        "kural": "2. konum sam."
+      },
+      "raditi|fut": {
+        "sr": "Radiću sutra.",
+        "cins": "eril",
+        "vurgu": "Radiću",
+        "tr": "Yarın çalışacağım.",
+        "kural": "-ti bitişik yazılır."
+      },
+      "raditi|pot": {
+        "sr": "Radio bih ovde.",
+        "cins": "eril",
+        "vurgu": "bih",
+        "tr": "Burada çalışırdım.",
+        "kural": "bih 2. konumda."
+      },
+      "ici|perf": {
+        "sr": "Išao sam juče.",
+        "cins": "eril",
+        "vurgu": "Išao sam",
+        "tr": "Dün gittim.",
+        "kural": "Düzensiz ortaç išao."
+      },
+      "ici|fut": {
+        "sr": "Ići ću sutra.",
+        "cins": "eril",
+        "vurgu": "Ići ću",
+        "tr": "Yarın gideceğim.",
+        "kural": "-ći ayrı yazılır!"
+      },
+      "ici|pot": {
+        "sr": "Išao bih sutra.",
+        "cins": "eril",
+        "vurgu": "bih",
+        "tr": "Yarın giderdim.",
+        "kural": "bih 2. konumda."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yarın çalışmayacağım ve gitmeyeceğim.",
+        "kelimeler": [
+          "Sutra",
+          "neću",
+          "raditi",
+          "i",
+          "neću",
+          "ići."
+        ],
+        "kural": "neću + mastar."
+      },
+      {
+        "tr": "Ben olsam yarın giderdim. (erkek)",
+        "kelimeler": [
+          "Ja",
+          "bih",
+          "otišao",
+          "sutra."
+        ],
+        "kural": "ja bih + ortaç."
+      }
+    ]
+  }
+}

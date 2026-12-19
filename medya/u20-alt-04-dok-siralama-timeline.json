@@ -1,0 +1,189 @@
+{
+  "id": "u20-alt-04-dok-siralama",
+  "unite": "unite-20",
+  "baslik": "Dok + Perfekat ve Sıralama (već, tek, upravo, prvo, na kraju)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50962,
+  "durationInFrames": 1529,
+  "sahneler": [
+    {
+      "id": "u20a4_zaman",
+      "baslik": "1. Anlatı Akışı",
+      "altyaziBaslik": "Prvo… → Zatim… → Na kraju… · Dok sam…",
+      "ornekSr": "Prvo sam učio, zatim sam radio, a na kraju sam se odmorio.",
+      "startMs": 220,
+      "endMs": 11422,
+      "startFrame": 7,
+      "endFrame": 343,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u20a4_zaman",
+          "lang": "tr",
+          "text": "Olayları birbirine bağlarken prvo, posle toga ve na kraju akışı netleştirir.",
+          "startMs": 220,
+          "endMs": 5606,
+          "startFrame": 7,
+          "endFrame": 168
+        },
+        {
+          "index": 2,
+          "sahneId": "u20a4_zaman",
+          "lang": "tr",
+          "text": "Aynı anda süren eylemi dok ile kur: Dok sam studirao, učio sam srpski.",
+          "startMs": 5846,
+          "endMs": 11102,
+          "startFrame": 175,
+          "endFrame": 333
+        }
+      ]
+    },
+    {
+      "id": "u20a4_tahmin",
+      "baslik": "2. već vs tek Tuzağı",
+      "altyaziBaslik": "tek sam stigao (ancak/yeni) · Aktif Tahmin",
+      "ornekSr": "Tek sam stigao kući.",
+      "startMs": 11422,
+      "endMs": 36865,
+      "startFrame": 343,
+      "endFrame": 1106,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u20a4_tahmin",
+          "lang": "tr",
+          "text": "Već beklenenden erken veya çoktan, tek ise ancak şimdi veya yeni anlamına gelir.",
+          "startMs": 11422,
+          "endMs": 17295,
+          "startFrame": 343,
+          "endFrame": 519
+        },
+        {
+          "index": 4,
+          "sahneId": "u20a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Eve ancak şimdi vardım cümlesi hangisidir? Birinci seçenek: Već sam stigao kući. İkinci seçenek: Tek sam stigao kući. Hangisi doğru, düşün!",
+          "startMs": 17515,
+          "endMs": 29540,
+          "startFrame": 525,
+          "endFrame": 886
+        },
+        {
+          "index": 5,
+          "sahneId": "u20a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Tek sam stigao kući. Tek henüz/ancak vurgusu verir.",
+          "startMs": 31090,
+          "endMs": 36545,
+          "startFrame": 933,
+          "endFrame": 1096
+        }
+      ]
+    },
+    {
+      "id": "u20a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "već · tek · upravo · nedavno",
+      "ornekSr": "Nedavno sam počeo novi posao.",
+      "startMs": 36865,
+      "endMs": 50962,
+      "startFrame": 1106,
+      "endFrame": 1529,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u20a4_ozet",
+          "lang": "tr",
+          "text": "Upravo az önce, nedavno yakın zamanda demektir.",
+          "startMs": 36865,
+          "endMs": 40522,
+          "startFrame": 1106,
+          "endFrame": 1216
+        },
+        {
+          "index": 7,
+          "sahneId": "u20a4_ozet",
+          "lang": "tr",
+          "text": "Özetle dok + Perfekat ve zaman zarfları hikâyeni doğallaştırır; örneğin Dok sam živeo tamo, tek sam počeo da učim srpski i već sam voleo grad.",
+          "startMs": 40762,
+          "endMs": 50642,
+          "startFrame": 1223,
+          "endFrame": 1519
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20a4_zaman",
+      "lang": "tr",
+      "text": "Olayları birbirine bağlarken prvo, posle toga ve na kraju akışı netleştirir.",
+      "startMs": 220,
+      "endMs": 5606,
+      "startFrame": 7,
+      "endFrame": 168
+    },
+    {
+      "index": 2,
+      "sahneId": "u20a4_zaman",
+      "lang": "tr",
+      "text": "Aynı anda süren eylemi dok ile kur: Dok sam studirao, učio sam srpski.",
+      "startMs": 5846,
+      "endMs": 11102,
+      "startFrame": 175,
+      "endFrame": 333
+    },
+    {
+      "index": 3,
+      "sahneId": "u20a4_tahmin",
+      "lang": "tr",
+      "text": "Već beklenenden erken veya çoktan, tek ise ancak şimdi veya yeni anlamına gelir.",
+      "startMs": 11422,
+      "endMs": 17295,
+      "startFrame": 343,
+      "endFrame": 519
+    },
+    {
+      "index": 4,
+      "sahneId": "u20a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Eve ancak şimdi vardım cümlesi hangisidir? Birinci seçenek: Već sam stigao kući. İkinci seçenek: Tek sam stigao kući. Hangisi doğru, düşün!",
+      "startMs": 17515,
+      "endMs": 29540,
+      "startFrame": 525,
+      "endFrame": 886
+    },
+    {
+      "index": 5,
+      "sahneId": "u20a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Tek sam stigao kući. Tek henüz/ancak vurgusu verir.",
+      "startMs": 31090,
+      "endMs": 36545,
+      "startFrame": 933,
+      "endFrame": 1096
+    },
+    {
+      "index": 6,
+      "sahneId": "u20a4_ozet",
+      "lang": "tr",
+      "text": "Upravo az önce, nedavno yakın zamanda demektir.",
+      "startMs": 36865,
+      "endMs": 40522,
+      "startFrame": 1106,
+      "endFrame": 1216
+    },
+    {
+      "index": 7,
+      "sahneId": "u20a4_ozet",
+      "lang": "tr",
+      "text": "Özetle dok + Perfekat ve zaman zarfları hikâyeni doğallaştırır; örneğin Dok sam živeo tamo, tek sam počeo da učim srpski i već sam voleo grad.",
+      "startMs": 40762,
+      "endMs": 50642,
+      "startFrame": 1223,
+      "endFrame": 1519
+    }
+  ]
+}

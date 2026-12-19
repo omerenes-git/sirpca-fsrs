@@ -1,0 +1,328 @@
+{
+  "surum": 3,
+  "id": "u20-alt-03-pre-posle-genitiv",
+  "unite": "unite-20",
+  "sahneler": [
+    {
+      "id": "u20a3_kopru",
+      "baslik": "1. pre / posle + Gen",
+      "altyaziBaslik": "pre dve godine · pre pet godina · posle posla",
+      "ornekSr": "Počeo sam pre tri godine, a odmorio se posle posla.",
+      "startMs": 220,
+      "endMs": 14356,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "pre / posle + Genitiv & Yıl Uyumu",
+        "etiket": "2–4: dve godine · 5+: pet godina",
+        "trParca": "İşten sonra →",
+        "trFiil": "posle posla",
+        "slotlar": [
+          {
+            "metin": "posle posla",
+            "alt": "eril Gen -a",
+            "rol": "acc",
+            "gosterMs": 438
+          },
+          {
+            "metin": "pre dve godine",
+            "alt": "2–4 dişil",
+            "rol": "warn",
+            "gosterMs": 3971
+          },
+          {
+            "metin": "pre pet godina",
+            "alt": "5+ Gen ç.",
+            "rol": "ok",
+            "gosterMs": 7504
+          }
+        ],
+        "parantezBaslik": "nedelja → dve nedelje / pet nedelja",
+        "parantezBasMs": 10398,
+        "parantezBitMs": 12235
+      }
+    },
+    {
+      "id": "u20a3_tahmin",
+      "baslik": "2. pre + Yalın Tuzağı",
+      "altyaziBaslik": "posle posla (posle posao değil) · Aktif Tahmin",
+      "ornekSr": "Vidimo se posle posla.",
+      "startMs": 14356,
+      "endMs": 40807,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ posle Yalın İsim Almaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ posle ",
+                "rol": "notr"
+              },
+              {
+                "metin": "posao",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 14648
+          },
+          {
+            "baslik": "✓ Oynak a + Genitiv -a",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ posle ",
+                "rol": "notr"
+              },
+              {
+                "metin": "posla",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 19938
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İşten sonra görüşürüz'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Vidimo se posle posao."
+            },
+            {
+              "id": "dogru",
+              "metin": "Vidimo se posle posla."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! posao Genitivde posla olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! posle posao yanlıştır → posle posla.",
+          "kilitDurum": "Cevap: Vidimo se posle posla.",
+          "kilitMesaj": "Cevap: Vidimo se posle posla.",
+          "soruBasMs": 21102,
+          "geriSayimBasMs": 33232,
+          "geriSayimBitMs": 34782,
+          "cevapBasMs": 34782
+        }
+      }
+    },
+    {
+      "id": "u20a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pre/posle + Genitiv",
+      "ornekSr": "Diplomirao je pre pet godina.",
+      "startMs": 40807,
+      "endMs": 54302,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "İsim + Genitiv",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "posle posla · pre ručka · posle sastanka",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 41030
+          },
+          {
+            "baslik": "Süreler",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "pre dve godine · pre pet godina · pre tri dana",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 44403
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 50523,
+        "ozetParcalar": [
+          {
+            "metin": "pre/posle → Gen",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dve godine / pet godina",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20a3_kopru",
+      "lang": "tr",
+      "text": "Pre (önce) ve posle (sonra) edatları daima Genitiv ister: işten sonra posle posla, yemekten önce pre ručka.",
+      "startMs": 220,
+      "endMs": 8172
+    },
+    {
+      "index": 2,
+      "sahneId": "u20a3_kopru",
+      "lang": "tr",
+      "text": "Sayılarla da yıl sözcüğü değişir: pre dve godine ama beşten itibaren pre pet godina.",
+      "startMs": 8412,
+      "endMs": 14036
+    },
+    {
+      "index": 3,
+      "sahneId": "u20a3_tahmin",
+      "lang": "tr",
+      "text": "Öğrenciler posle sonrası posao kelimesini yalın bırakabiliyor; ayrıca -a- sesi düşer.",
+      "startMs": 14356,
+      "endMs": 20882
+    },
+    {
+      "index": 4,
+      "sahneId": "u20a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İşten sonra görüşürüz cümlesi hangisidir? Birinci seçenek: Vidimo se posle posao. İkinci seçenek: Vidimo se posle posla. Hangisi doğru, düşün!",
+      "startMs": 21102,
+      "endMs": 33232
+    },
+    {
+      "index": 5,
+      "sahneId": "u20a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Vidimo se posle posla. posao Genitivde posla olur.",
+      "startMs": 34782,
+      "endMs": 40487
+    },
+    {
+      "index": 6,
+      "sahneId": "u20a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: pre dve nedelje, pre tri meseca, pre pet godina.",
+      "startMs": 40807,
+      "endMs": 45169
+    },
+    {
+      "index": 7,
+      "sahneId": "u20a3_ozet",
+      "lang": "tr",
+      "text": "Özetle pre ve posle her zaman Genitiv tetikler; örneğin pre sastanka, posle večere, pre dve nedelje, pre pet godina.",
+      "startMs": 45409,
+      "endMs": 53982
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "pre / posle Süre Seçici",
+    "aciklama": "Edatı ve süreyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Edat",
+        "secenekler": [
+          {
+            "id": "pre",
+            "etiket": "pre (önce)"
+          },
+          {
+            "id": "posle",
+            "etiket": "posle (sonra)"
+          }
+        ]
+      },
+      {
+        "etiket": "Süre",
+        "secenekler": [
+          {
+            "id": "2g",
+            "etiket": "2 yıl"
+          },
+          {
+            "id": "5g",
+            "etiket": "5 yıl"
+          },
+          {
+            "id": "is",
+            "etiket": "iş (posao)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pre|2g": {
+        "sr": "pre dve godine",
+        "cins": "disil",
+        "vurgu": "dve godine",
+        "tr": "iki yıl önce",
+        "kural": "2–4 dişil."
+      },
+      "pre|5g": {
+        "sr": "pre pet godina",
+        "cins": "disil",
+        "vurgu": "pet godina",
+        "tr": "beş yıl önce",
+        "kural": "5+ Genitiv çoğul."
+      },
+      "pre|is": {
+        "sr": "pre posla",
+        "cins": "eril",
+        "vurgu": "posla",
+        "tr": "işten önce",
+        "kural": "posao → posla."
+      },
+      "posle|2g": {
+        "sr": "posle dve godine",
+        "cins": "disil",
+        "vurgu": "dve godine",
+        "tr": "iki yıl sonra",
+        "kural": "2–4 dişil."
+      },
+      "posle|5g": {
+        "sr": "posle pet godina",
+        "cins": "disil",
+        "vurgu": "pet godina",
+        "tr": "beş yıl sonra",
+        "kural": "5+ Genitiv çoğul."
+      },
+      "posle|is": {
+        "sr": "posle posla",
+        "cins": "eril",
+        "vurgu": "posla",
+        "tr": "işten sonra",
+        "kural": "posao → posla."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Beş yıl önce mezun oldum. (erkek)",
+        "kelimeler": [
+          "Diplomirao",
+          "sam",
+          "pre",
+          "pet",
+          "godina."
+        ],
+        "kural": "5+ Genitiv çoğul: pet godina."
+      },
+      {
+        "tr": "İşten sonra eve gidiyorum.",
+        "kelimeler": [
+          "Posle",
+          "posla",
+          "idem",
+          "kući."
+        ],
+        "kural": "posle posla (oynak a)."
+      }
+    ]
+  }
+}

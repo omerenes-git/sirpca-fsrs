@@ -1,0 +1,336 @@
+{
+  "surum": 3,
+  "id": "u24-alt-04-final-uretim",
+  "unite": "unite-24",
+  "sahneler": [
+    {
+      "id": "u24a4_zaman",
+      "baslik": "1. Cümle Üretim Hattı",
+      "altyaziBaslik": "klitik → zaman → padež → cinsiyet uyumu",
+      "ornekSr": "Moja mašina je slomljena, pa sam morala da pozovem servis.",
+      "startMs": 220,
+      "endMs": 11820,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "A2 Final Üretim Hattı",
+        "etiket": "Klitik → Zaman → Padež → Cinsiyet",
+        "noktalar": [
+          {
+            "konumYuzde": 16,
+            "rol": "acc",
+            "etiket": "Klitik",
+            "ornekSr": "sam / ću / bih / se",
+            "gosterMs": 404
+          },
+          {
+            "konumYuzde": 42,
+            "rol": "warn",
+            "etiket": "Zaman",
+            "ornekSr": "Perfekat / Futur / Pot.",
+            "gosterMs": 2724
+          },
+          {
+            "konumYuzde": 68,
+            "rol": "ok",
+            "etiket": "Padež",
+            "ornekSr": "Gen / Aku / Ins / Lok",
+            "gosterMs": 5044
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "acc",
+            "etiket": "Cinsiyet",
+            "ornekSr": "slomljen / slomljena",
+            "gosterMs": 7364
+          }
+        ]
+      }
+    },
+    {
+      "id": "u24a4_tahmin",
+      "baslik": "2. Cinsiyet Uyumu Tuzağı",
+      "altyaziBaslik": "slomljena mašina (slomljen değil) · Aktif Tahmin",
+      "ornekSr": "Mašina je slomljena.",
+      "startMs": 11820,
+      "endMs": 36324,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Eril Sıfat Uyumsuz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Mašina je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "slomljen.",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 12095
+          },
+          {
+            "baslik": "✓ Dişil Uyum: -a",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Mašina je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "slomljena.",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 16996
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Makine bozuk'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Mašina je slomljen."
+            },
+            {
+              "id": "dogru",
+              "metin": "Mašina je slomljena."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! mašina dişil → slomljena.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! slomljen erildir → slomljena.",
+          "kilitDurum": "Cevap: Mašina je slomljena.",
+          "kilitMesaj": "Cevap: Mašina je slomljena.",
+          "soruBasMs": 17483,
+          "geriSayimBasMs": 28823,
+          "geriSayimBitMs": 30373,
+          "cevapBasMs": 30373
+        }
+      }
+    },
+    {
+      "id": "u24a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "A2 → B1 Geçiş Tamamlandı!",
+      "ornekSr": "Srećna sam što idem dalje na B1 nivo.",
+      "startMs": 36324,
+      "endMs": 48633,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Cinsiyet Örneği",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "eril: slomljen · dişil: slomljena · nötr: slomljeno",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 36523
+          },
+          {
+            "baslik": "B1'e Hazır",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "klitik · zaman · padež · cinsiyet ✓",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 39600
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 45186,
+        "ozetParcalar": [
+          {
+            "metin": "slomljen/a/o",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "4 adımlı kontrol",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24a4_zaman",
+      "lang": "tr",
+      "text": "Türkçeden Sırpçaya uzun bir cümle üretirken kafanda dört aşamalı kontrol sırası çalıştır.",
+      "startMs": 220,
+      "endMs": 5387
+    },
+    {
+      "index": 2,
+      "sahneId": "u24a4_zaman",
+      "lang": "tr",
+      "text": "Önce klitik yerini sabitle, sonra zamanı seç, ardından edat hâlini ve sıfat cinsiyetini doğrula.",
+      "startMs": 5627,
+      "endMs": 11500
+    },
+    {
+      "index": 3,
+      "sahneId": "u24a4_tahmin",
+      "lang": "tr",
+      "text": "Arıza ve duygu sıfatları niteledikleri ismin cinsiyetine mutlaka uyar; mašina dişildir.",
+      "startMs": 11820,
+      "endMs": 17263
+    },
+    {
+      "index": 4,
+      "sahneId": "u24a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Makine bozuk cümlesi hangisidir? Birinci seçenek: Mašina je slomljen. İkinci seçenek: Mašina je slomljena. Hangisi doğru, düşün!",
+      "startMs": 17483,
+      "endMs": 28823
+    },
+    {
+      "index": 5,
+      "sahneId": "u24a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Mašina je slomljena. Dişil isim için {-a} uyumu gerekir.",
+      "startMs": 30373,
+      "endMs": 36004
+    },
+    {
+      "index": 6,
+      "sahneId": "u24a4_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: klitik → zaman → padež → cinsiyet sırasını tüm A2 ve B1 cümlelerinde kullan.",
+      "startMs": 36324,
+      "endMs": 42335
+    },
+    {
+      "index": 7,
+      "sahneId": "u24a4_ozet",
+      "lang": "tr",
+      "text": "Özetle A2 final üretimini tamamladın; şimdi B1 ünitelerine sağlam bir temelle geçebilirsin.",
+      "startMs": 42575,
+      "endMs": 48273
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Cinsiyet & Final Üretim",
+    "aciklama": "İsmi ve durumu seç.",
+    "gruplar": [
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "tel",
+            "etiket": "telefon (eril)"
+          },
+          {
+            "id": "mas",
+            "etiket": "mašina (dişil)"
+          },
+          {
+            "id": "vr",
+            "etiket": "vrata (çoğul)"
+          }
+        ]
+      },
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "boz",
+            "etiket": "bozuk"
+          },
+          {
+            "id": "iyi",
+            "etiket": "hazır/mutlu"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "tel|boz": {
+        "sr": "Telefon je slomljen.",
+        "cins": "eril",
+        "vurgu": "slomljen",
+        "tr": "Telefon bozuk.",
+        "kural": "Eril sıfat uyumu."
+      },
+      "tel|iyi": {
+        "sr": "Spreman sam za B1.",
+        "cins": "eril",
+        "vurgu": "Spreman",
+        "tr": "B1 için hazırım. (erkek)",
+        "kural": "Eril özne."
+      },
+      "mas|boz": {
+        "sr": "Mašina je slomljena.",
+        "cins": "disil",
+        "vurgu": "slomljena",
+        "tr": "Makine bozuk.",
+        "kural": "Dişil sıfat -a."
+      },
+      "mas|iyi": {
+        "sr": "Spremna sam za B1.",
+        "cins": "disil",
+        "vurgu": "Spremna",
+        "tr": "B1 için hazırım. (kadın)",
+        "kural": "Dişil özne -a."
+      },
+      "vr|boz": {
+        "sr": "Vrata su slomljena.",
+        "cins": "notr",
+        "vurgu": "su slomljena",
+        "tr": "Kapı bozuk.",
+        "kural": "vrata çoğul fiil + -a."
+      },
+      "vr|iyi": {
+        "sr": "Spremni smo za B1.",
+        "cins": "eril",
+        "vurgu": "Spremni smo",
+        "tr": "B1 için hazırız.",
+        "kural": "Çoğul uyum + smo."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kapı bozuk ve makine de bozuk.",
+        "kelimeler": [
+          "Vrata",
+          "su",
+          "slomljena",
+          "i",
+          "mašina",
+          "je",
+          "slomljena."
+        ],
+        "kural": "vrata çoğul su; mašina dişil je."
+      },
+      {
+        "tr": "B1 seviyesi için hazırım. (kadın)",
+        "kelimeler": [
+          "Spremna",
+          "sam",
+          "za",
+          "B1",
+          "nivo."
+        ],
+        "kural": "dişil spremna + sam 2. konum."
+      }
+    ]
+  }
+}

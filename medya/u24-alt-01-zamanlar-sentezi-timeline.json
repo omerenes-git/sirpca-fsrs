@@ -1,0 +1,189 @@
+{
+  "id": "u24-alt-01-zamanlar-sentezi",
+  "unite": "unite-24",
+  "baslik": "A2 Zamanlar Sentezi — Perfekat, Futur I ve Potencijal",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52827,
+  "durationInFrames": 1585,
+  "sahneler": [
+    {
+      "id": "u24a1_kopru",
+      "baslik": "1. Üç Zaman Bir Arada",
+      "altyaziBaslik": "Perfekat · Futur I (-ti vs -ći) · Potencijal",
+      "ornekSr": "Radio sam juče, sutra ću ići i rado bih se odmorio.",
+      "startMs": 220,
+      "endMs": 14541,
+      "startFrame": 7,
+      "endFrame": 436,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u24a1_kopru",
+          "lang": "tr",
+          "text": "Geçmişte sam + ortaç, gelecekte {-ti} fiilde bitişik radiću ama {-ći} fiilde ayrı ići ću kullanılır.",
+          "startMs": 220,
+          "endMs": 7635,
+          "startFrame": 7,
+          "endFrame": 229
+        },
+        {
+          "index": 2,
+          "sahneId": "u24a1_kopru",
+          "lang": "tr",
+          "text": "Potencijalde ise bih, bi, bismo, biste klitikleri cümle başında asla kalmaz.",
+          "startMs": 7875,
+          "endMs": 14221,
+          "startFrame": 236,
+          "endFrame": 427
+        }
+      ]
+    },
+    {
+      "id": "u24a1_tahmin",
+      "baslik": "2. -ći Futur Tuzağı",
+      "altyaziBaslik": "Ići ću (Ićiću değil) · Aktif Tahmin",
+      "ornekSr": "Sutra ću ići kod lekara.",
+      "startMs": 14541,
+      "endMs": 37674,
+      "startFrame": 436,
+      "endFrame": 1130,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u24a1_tahmin",
+          "lang": "tr",
+          "text": "A2 finalinde en sık gözden kaçan yazım farkı {-ći} ile biten fiillerdir.",
+          "startMs": 14541,
+          "endMs": 19083,
+          "startFrame": 436,
+          "endFrame": 572
+        },
+        {
+          "index": 4,
+          "sahneId": "u24a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yarın gideceğim cümlesi hangisidir? Birinci seçenek: Ićiću sutra. İkinci seçenek: Ići ću sutra. Hangisi doğru, düşün!",
+          "startMs": 19303,
+          "endMs": 29994,
+          "startFrame": 579,
+          "endFrame": 900
+        },
+        {
+          "index": 5,
+          "sahneId": "u24a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ići ću sutra. {-ći} fiilinde ću her zaman ayrı yazılır.",
+          "startMs": 31544,
+          "endMs": 37354,
+          "startFrame": 946,
+          "endFrame": 1121
+        }
+      ]
+    },
+    {
+      "id": "u24a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Radio sam · Ići ću · Prihvatio bih",
+      "ornekSr": "Sutra neću raditi.",
+      "startMs": 37674,
+      "endMs": 52827,
+      "startFrame": 1130,
+      "endFrame": 1585,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u24a1_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: Radio sam, Radiću / Ići ću, Neću, Mi bismo.",
+          "startMs": 37674,
+          "endMs": 42705,
+          "startFrame": 1130,
+          "endFrame": 1281
+        },
+        {
+          "index": 7,
+          "sahneId": "u24a1_ozet",
+          "lang": "tr",
+          "text": "Özetle olumsuz yardımcılar nisam, neću, ne bih cümle başında güvenle durur; örneğin Nisam bio, neću ići i ne bih prihvatio tu ponudu.",
+          "startMs": 42945,
+          "endMs": 52507,
+          "startFrame": 1288,
+          "endFrame": 1575
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24a1_kopru",
+      "lang": "tr",
+      "text": "Geçmişte sam + ortaç, gelecekte {-ti} fiilde bitişik radiću ama {-ći} fiilde ayrı ići ću kullanılır.",
+      "startMs": 220,
+      "endMs": 7635,
+      "startFrame": 7,
+      "endFrame": 229
+    },
+    {
+      "index": 2,
+      "sahneId": "u24a1_kopru",
+      "lang": "tr",
+      "text": "Potencijalde ise bih, bi, bismo, biste klitikleri cümle başında asla kalmaz.",
+      "startMs": 7875,
+      "endMs": 14221,
+      "startFrame": 236,
+      "endFrame": 427
+    },
+    {
+      "index": 3,
+      "sahneId": "u24a1_tahmin",
+      "lang": "tr",
+      "text": "A2 finalinde en sık gözden kaçan yazım farkı {-ći} ile biten fiillerdir.",
+      "startMs": 14541,
+      "endMs": 19083,
+      "startFrame": 436,
+      "endFrame": 572
+    },
+    {
+      "index": 4,
+      "sahneId": "u24a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın gideceğim cümlesi hangisidir? Birinci seçenek: Ićiću sutra. İkinci seçenek: Ići ću sutra. Hangisi doğru, düşün!",
+      "startMs": 19303,
+      "endMs": 29994,
+      "startFrame": 579,
+      "endFrame": 900
+    },
+    {
+      "index": 5,
+      "sahneId": "u24a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ići ću sutra. {-ći} fiilinde ću her zaman ayrı yazılır.",
+      "startMs": 31544,
+      "endMs": 37354,
+      "startFrame": 946,
+      "endFrame": 1121
+    },
+    {
+      "index": 6,
+      "sahneId": "u24a1_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: Radio sam, Radiću / Ići ću, Neću, Mi bismo.",
+      "startMs": 37674,
+      "endMs": 42705,
+      "startFrame": 1130,
+      "endFrame": 1281
+    },
+    {
+      "index": 7,
+      "sahneId": "u24a1_ozet",
+      "lang": "tr",
+      "text": "Özetle olumsuz yardımcılar nisam, neću, ne bih cümle başında güvenle durur; örneğin Nisam bio, neću ići i ne bih prihvatio tu ponudu.",
+      "startMs": 42945,
+      "endMs": 52507,
+      "startFrame": 1288,
+      "endFrame": 1575
+    }
+  ]
+}

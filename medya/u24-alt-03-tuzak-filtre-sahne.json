@@ -1,0 +1,329 @@
+{
+  "surum": 3,
+  "id": "u24-alt-03-tuzak-filtre",
+  "unite": "unite-24",
+  "sahneler": [
+    {
+      "id": "u24a3_kopru",
+      "baslik": "1. Stid me je vs Drago mi je",
+      "altyaziBaslik": "stid + Akuzativ me · drago + Dativ mi · deca su -a",
+      "ornekSr": "Stid me je, ali drago mi je što si došao.",
+      "startMs": 220,
+      "endMs": 14770,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "A2'nin En İnce 3 Tuzağı",
+        "etiket": "me (Aku) ≠ mi (Dat) · deca su -a",
+        "trParca": "Utanıyorum / Mutluyum →",
+        "trFiil": "Stid me je / Drago mi je",
+        "slotlar": [
+          {
+            "metin": "Stid me je.",
+            "alt": "Akuzativ me",
+            "rol": "warn",
+            "gosterMs": 423
+          },
+          {
+            "metin": "Drago mi je.",
+            "alt": "Dativ mi",
+            "rol": "ok",
+            "gosterMs": 4060
+          },
+          {
+            "metin": "Deca su tužna.",
+            "alt": "çoğul fiil + -a",
+            "rol": "acc",
+            "gosterMs": 7698
+          }
+        ],
+        "parantezBaslik": "Pozvaću te (✗ ti) · Volim da čitam (✗ čitati)",
+        "parantezBasMs": 10695,
+        "parantezBitMs": 12588
+      }
+    },
+    {
+      "id": "u24a3_tahmin",
+      "baslik": "2. Stid me je vs Stid mi je Tuzağı",
+      "altyaziBaslik": "Stid me je (Akuzativ) · Aktif Tahmin",
+      "ornekSr": "Stid me je zbog greške.",
+      "startMs": 14770,
+      "endMs": 38211,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Dativ mi Kullanılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Stid ",
+                "rol": "notr"
+              },
+              {
+                "metin": "mi",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15061
+          },
+          {
+            "baslik": "✓ Akuzativ me",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Stid ",
+                "rol": "notr"
+              },
+              {
+                "metin": "me",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 19749
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Utanıyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Stid mi je."
+            },
+            {
+              "id": "dogru",
+              "metin": "Stid me je."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Stid me je (Akuzativ).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Stid mi je yanlıştır → Stid me je.",
+          "kilitDurum": "Cevap: Stid me je.",
+          "kilitMesaj": "Cevap: Stid me je.",
+          "soruBasMs": 20744,
+          "geriSayimBasMs": 30844,
+          "geriSayimBitMs": 32394,
+          "cevapBasMs": 32394
+        }
+      }
+    },
+    {
+      "id": "u24a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Pozvaću te · Stid me je · Deca su tužna · Ana se odmorila",
+      "ornekSr": "Deca su srećna i pozvaću te sutra.",
+      "startMs": 38211,
+      "endMs": 51374,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Zamir Tuzakları",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Stid me je · Drago mi je · Pozvaću te",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38409
+          },
+          {
+            "baslik": "Fiil & Cinsiyet",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Volim da čitam · Ana se odmorila · Deca su tužna",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41700
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 47688,
+        "ozetParcalar": [
+          {
+            "metin": "me ≠ mi",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "da + prez.",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "deca su -a",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24a3_kopru",
+      "lang": "tr",
+      "text": "Kişisiz duygular kilitik seçimiyle ayrılır: utanmak Stid me je (Akuzativ), sevinmek ise Drago mi je (Dativ).",
+      "startMs": 220,
+      "endMs": 7318
+    },
+    {
+      "index": 2,
+      "sahneId": "u24a3_kopru",
+      "lang": "tr",
+      "text": "Ayrıca deca (çocuklar) biçim olarak tekil görünse de çoğul fiil ve nötr/çoğul sıfat alır: Deca su tužna.",
+      "startMs": 7558,
+      "endMs": 14450
+    },
+    {
+      "index": 3,
+      "sahneId": "u24a3_tahmin",
+      "lang": "tr",
+      "text": "Duygu ifadelerinin yarısı Dativ (Drago mi je) olduğu için stid de Dativ sanılabiliyor.",
+      "startMs": 14770,
+      "endMs": 20524
+    },
+    {
+      "index": 4,
+      "sahneId": "u24a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Utanıyorum cümlesi hangisidir? Birinci seçenek: Stid mi je. İkinci seçenek: Stid me je. Hangisi doğru, düşün!",
+      "startMs": 20744,
+      "endMs": 30844
+    },
+    {
+      "index": 5,
+      "sahneId": "u24a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Stid me je. Stid her zaman Akuzativ me alır.",
+      "startMs": 32394,
+      "endMs": 37891
+    },
+    {
+      "index": 6,
+      "sahneId": "u24a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: Pozvaću te, Stid me je, Drago mi je, Deca su tužna.",
+      "startMs": 38211,
+      "endMs": 42974
+    },
+    {
+      "index": 7,
+      "sahneId": "u24a3_ozet",
+      "lang": "tr",
+      "text": "Özetle bu dört kalıbı refleks haline getirdiğinde B1'e geçişin pürüzsüz olur; Stid me je, Drago mi je, Pozvaću te, Ana se odmorila.",
+      "startMs": 43214,
+      "endMs": 51054
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Tuzak Avcısı",
+    "aciklama": "Tuzak grubunu ve örneği seç.",
+    "gruplar": [
+      {
+        "etiket": "Grup",
+        "secenekler": [
+          {
+            "id": "zamir",
+            "etiket": "me vs mi / te"
+          },
+          {
+            "id": "fiil",
+            "etiket": "da + prez. / se"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Kalıp 1"
+          },
+          {
+            "id": "2",
+            "etiket": "Kalıp 2"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "zamir|1": {
+        "sr": "Stid me je.",
+        "cins": "eril",
+        "vurgu": "me",
+        "tr": "Utanıyorum.",
+        "kural": "Akuzativ me."
+      },
+      "zamir|2": {
+        "sr": "Pozvaću te sutra.",
+        "cins": "eril",
+        "vurgu": "te",
+        "tr": "Seni yarın arayacağım.",
+        "kural": "zvati + Akuzativ te."
+      },
+      "fiil|1": {
+        "sr": "Volim da čitam.",
+        "cins": "eril",
+        "vurgu": "da čitam",
+        "tr": "Okumayı seviyorum.",
+        "kural": "da + çekimli fiil."
+      },
+      "fiil|2": {
+        "sr": "Odmorio se.",
+        "cins": "eril",
+        "vurgu": "se",
+        "tr": "Dinlendi.",
+        "kural": "3. tekil dönüşlüde je düşer."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Çocuklar üzgün, seni yarın arayacağım.",
+        "kelimeler": [
+          "Deca",
+          "su",
+          "tužna,",
+          "pozvaću",
+          "te",
+          "sutra."
+        ],
+        "kural": "deca su -a · pozvaću te."
+      },
+      {
+        "tr": "Çok memnun oldum, okumayı seviyorum.",
+        "kelimeler": [
+          "Drago",
+          "mi",
+          "je,",
+          "volim",
+          "da",
+          "čitam."
+        ],
+        "kural": "Drago mi je (Dat) · da + prez."
+      }
+    ]
+  }
+}

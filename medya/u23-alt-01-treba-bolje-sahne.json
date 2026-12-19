@@ -1,0 +1,330 @@
+{
+  "surum": 3,
+  "id": "u23-alt-01-treba-bolje",
+  "unite": "unite-23",
+  "sahneler": [
+    {
+      "id": "u23a1_kopru",
+      "baslik": "1. Yumuşaklık Ölçeği",
+      "altyaziBaslik": "Treba da · Trebalo bi da · Bolje je da · Najbolje je da",
+      "ornekSr": "Najbolje je da sačekaš do sutra.",
+      "startMs": 220,
+      "endMs": 15027,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Tavsiye Dereceleri (da + Prezent)",
+        "etiket": "da sonrası çekimli fiil",
+        "trParca": "Bence gitsen iyi olur →",
+        "trFiil": "Trebalo bi da odeš",
+        "slotlar": [
+          {
+            "metin": "Treba da odeš.",
+            "alt": "doğrudan",
+            "rol": "acc",
+            "gosterMs": 425
+          },
+          {
+            "metin": "Trebalo bi da odeš.",
+            "alt": "kibar",
+            "rol": "ok",
+            "gosterMs": 4126
+          },
+          {
+            "metin": "Najbolje je da odeš.",
+            "alt": "en iyi seçenek",
+            "rol": "warn",
+            "gosterMs": 7827
+          }
+        ],
+        "parantezBaslik": "sačekati do sutra (✗ za sutra)",
+        "parantezBasMs": 10881,
+        "parantezBitMs": 12805
+      }
+    },
+    {
+      "id": "u23a1_tahmin",
+      "baslik": "2. do sutra vs za sutra Tuzağı",
+      "altyaziBaslik": "do sutra (Genitiv) · Aktif Tahmin",
+      "ornekSr": "Najbolje je sačekati do sutra.",
+      "startMs": 15027,
+      "endMs": 44734,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ za sutra Yanlış Edat",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ sačekati ",
+                "rol": "notr"
+              },
+              {
+                "metin": "za sutra",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 15300
+          },
+          {
+            "baslik": "✓ Sınır: do sutra",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ sačekati ",
+                "rol": "notr"
+              },
+              {
+                "metin": "do sutra",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 21242
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'En iyisi yarına kadar beklemek'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Najbolje je sačekati za sutra."
+            },
+            {
+              "id": "dogru",
+              "metin": "Najbolje je sačekati do sutra."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Yarına kadar → do sutra.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! za sutra yerine do sutra kullanılır.",
+          "kilitDurum": "Cevap: Najbolje je sačekati do sutra.",
+          "kilitMesaj": "Cevap: Najbolje je sačekati do sutra.",
+          "soruBasMs": 22533,
+          "geriSayimBasMs": 35803,
+          "geriSayimBitMs": 37353,
+          "cevapBasMs": 37353
+        }
+      }
+    },
+    {
+      "id": "u23a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Trebalo bi da · Bolje je da · do sutra",
+      "ornekSr": "Bolje je da ne kažeš ništa.",
+      "startMs": 44734,
+      "endMs": 53923,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Kalıplar",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Treba da · Trebalo bi da · Bolje je da",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 44950
+          },
+          {
+            "baslik": "Altın Kurallar",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "da + prezent · sačekati do sutra",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 47247
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 51349,
+        "ozetParcalar": [
+          {
+            "metin": "da + prezent",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "do sutra",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23a1_kopru",
+      "lang": "tr",
+      "text": "Treba da doğrudan, Trebalo bi da daha kibar tavsiyedir; standart dilde özne da sonrasındaki fiilden anlaşılır.",
+      "startMs": 220,
+      "endMs": 7894
+    },
+    {
+      "index": 2,
+      "sahneId": "u23a1_kopru",
+      "lang": "tr",
+      "text": "Bolje je da ve Najbolje je da ile seçenekleri kıyaslarken de her zaman çekimli şimdiki zaman kullanırız.",
+      "startMs": 8134,
+      "endMs": 14707
+    },
+    {
+      "index": 3,
+      "sahneId": "u23a1_tahmin",
+      "lang": "tr",
+      "text": "Türkçeden çevirirken yarına kadar ifadesi za sutra ile karıştırılabiliyor; oysa sınır zamanı do ile verilir.",
+      "startMs": 15027,
+      "endMs": 22313
+    },
+    {
+      "index": 4,
+      "sahneId": "u23a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. En iyisi yarına kadar beklemek cümlesi hangisidir? Birinci seçenek: Najbolje je sačekati za sutra. İkinci seçenek: Najbolje je sačekati do sutra. Hangisi doğru, düşün!",
+      "startMs": 22533,
+      "endMs": 35803
+    },
+    {
+      "index": 5,
+      "sahneId": "u23a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Najbolje je sačekati do sutra. Zaman sınırı her zaman do + Genitiv olur.",
+      "startMs": 37353,
+      "endMs": 44414
+    },
+    {
+      "index": 6,
+      "sahneId": "u23a1_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: Trebalo bi da odmoriš, Bolje je da ne kažeš ništa.",
+      "startMs": 44734,
+      "endMs": 48871
+    },
+    {
+      "index": 7,
+      "sahneId": "u23a1_ozet",
+      "lang": "tr",
+      "text": "Özetle da bağlacını düşürme ve sınır için do sutra kullan.",
+      "startMs": 49111,
+      "endMs": 53603
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Tavsiye Derecesi Seçici",
+    "aciklama": "Tonu ve özneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          {
+            "id": "treba",
+            "etiket": "Treba da"
+          },
+          {
+            "id": "trebalo",
+            "etiket": "Trebalo bi da"
+          },
+          {
+            "id": "bolje",
+            "etiket": "Bolje je da"
+          }
+        ]
+      },
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "sen (ti)"
+          },
+          {
+            "id": "vi",
+            "etiket": "siz (Vi)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "treba|ti": {
+        "sr": "Treba da odmaraš.",
+        "cins": "eril",
+        "vurgu": "Treba da",
+        "tr": "Dinlenmen gerek.",
+        "kural": "Doğrudan tavsiye."
+      },
+      "treba|vi": {
+        "sr": "Treba da odmarate.",
+        "cins": "eril",
+        "vurgu": "odmarate",
+        "tr": "Dinlenmeniz gerek.",
+        "kural": "da + 2. çoğul."
+      },
+      "trebalo|ti": {
+        "sr": "Trebalo bi da razmisliš.",
+        "cins": "eril",
+        "vurgu": "Trebalo bi da",
+        "tr": "Düşünmen iyi olur.",
+        "kural": "Kibar tavsiye."
+      },
+      "trebalo|vi": {
+        "sr": "Trebalo bi da razmislite.",
+        "cins": "eril",
+        "vurgu": "razmislite",
+        "tr": "Düşünmeniz iyi olur.",
+        "kural": "Kibar + Vi."
+      },
+      "bolje|ti": {
+        "sr": "Bolje je da sačekaš do sutra.",
+        "cins": "eril",
+        "vurgu": "do sutra",
+        "tr": "Yarına kadar beklesen daha iyi.",
+        "kural": "do sutra = yarına kadar."
+      },
+      "bolje|vi": {
+        "sr": "Bolje je da sačekate do sutra.",
+        "cins": "eril",
+        "vurgu": "sačekate",
+        "tr": "Yarına kadar bekleseniz daha iyi.",
+        "kural": "Resmî karşılaştırma."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İyi düşünmen iyi olur. (sen)",
+        "kelimeler": [
+          "Trebalo",
+          "bi",
+          "da",
+          "dobro",
+          "razmisliš."
+        ],
+        "kural": "Trebalo bi da + prezent."
+      },
+      {
+        "tr": "Hiçbir şey söylememen daha iyi. (sen)",
+        "kelimeler": [
+          "Bolje",
+          "je",
+          "da",
+          "ništa",
+          "ne",
+          "kažeš."
+        ],
+        "kural": "Bolje je da + olumsuz prezent."
+      }
+    ]
+  }
+}

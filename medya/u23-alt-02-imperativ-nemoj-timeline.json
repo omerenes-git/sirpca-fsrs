@@ -1,0 +1,189 @@
+{
+  "id": "u23-alt-02-imperativ-nemoj",
+  "unite": "unite-23",
+  "baslik": "Emir Kipi (Imperativ) — Olumlu ve Nemoj da",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 57870,
+  "durationInFrames": 1737,
+  "sahneler": [
+    {
+      "id": "u23a2_donusum",
+      "baslik": "1. Olumlu ↔ Nemoj da",
+      "altyaziBaslik": "ti: -j/-i, Nemoj da · Vi: -te, Nemojte da",
+      "ornekSr": "Probaj ovo, ali nemoj da žuriš.",
+      "startMs": 220,
+      "endMs": 16000,
+      "startFrame": 7,
+      "endFrame": 480,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u23a2_donusum",
+          "lang": "tr",
+          "text": "Olumlu emirde -j veya -i kullanırız: Probaj!, Razmisli!, Odmori se!; resmîde ise sonuna -te gelir.",
+          "startMs": 220,
+          "endMs": 8149,
+          "startFrame": 7,
+          "endFrame": 244
+        },
+        {
+          "index": 2,
+          "sahneId": "u23a2_donusum",
+          "lang": "tr",
+          "text": "Olumsuz emirde ise fiilin önüne Nemoj da ya da Nemojte da ekleriz ve da bağlacını asla atlamayız.",
+          "startMs": 8389,
+          "endMs": 15680,
+          "startFrame": 252,
+          "endFrame": 470
+        }
+      ]
+    },
+    {
+      "id": "u23a2_tahmin",
+      "baslik": "2. Nemoj + da Tuzağı",
+      "altyaziBaslik": "Nemoj da brineš (Nemoj brineš değil) · Aktif Tahmin",
+      "ornekSr": "Nemoj da brineš.",
+      "startMs": 16000,
+      "endMs": 40428,
+      "startFrame": 480,
+      "endFrame": 1213,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u23a2_tahmin",
+          "lang": "tr",
+          "text": "Olumsuz emirde Nemoj sonrası da bağlacını unutmak en yaygın hatadır.",
+          "startMs": 16000,
+          "endMs": 21321,
+          "startFrame": 480,
+          "endFrame": 640
+        },
+        {
+          "index": 4,
+          "sahneId": "u23a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Endişelenme cümlesi hangisidir? Birinci seçenek: Nemoj brineš. İkinci seçenek: Nemoj da brineš. Hangisi doğru, düşün!",
+          "startMs": 21541,
+          "endMs": 32247,
+          "startFrame": 646,
+          "endFrame": 967
+        },
+        {
+          "index": 5,
+          "sahneId": "u23a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Nemoj da brineš. Nemoj her zaman da + prezent ile devam eder.",
+          "startMs": 33797,
+          "endMs": 40108,
+          "startFrame": 1014,
+          "endFrame": 1203
+        }
+      ]
+    },
+    {
+      "id": "u23a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Probaj! / Probajte! · Nemoj da / Nemojte da",
+      "ornekSr": "Odmorite se i nemojte da radite kasno.",
+      "startMs": 40428,
+      "endMs": 57870,
+      "startFrame": 1213,
+      "endFrame": 1737,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u23a2_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: samimi Odmori se! Nemoj da žuriš!, resmî Odmorite se! Nemojte da žurite!",
+          "startMs": 40428,
+          "endMs": 49134,
+          "startFrame": 1213,
+          "endFrame": 1474
+        },
+        {
+          "index": 7,
+          "sahneId": "u23a2_ozet",
+          "lang": "tr",
+          "text": "Özetle Nemoj da kalıbı günlük tavsiyenin en doğal olumsuz biçimidir; örneğin Nemoj da brineš ve resmî Nemojte da žurite.",
+          "startMs": 49374,
+          "endMs": 57550,
+          "startFrame": 1481,
+          "endFrame": 1726
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23a2_donusum",
+      "lang": "tr",
+      "text": "Olumlu emirde -j veya -i kullanırız: Probaj!, Razmisli!, Odmori se!; resmîde ise sonuna -te gelir.",
+      "startMs": 220,
+      "endMs": 8149,
+      "startFrame": 7,
+      "endFrame": 244
+    },
+    {
+      "index": 2,
+      "sahneId": "u23a2_donusum",
+      "lang": "tr",
+      "text": "Olumsuz emirde ise fiilin önüne Nemoj da ya da Nemojte da ekleriz ve da bağlacını asla atlamayız.",
+      "startMs": 8389,
+      "endMs": 15680,
+      "startFrame": 252,
+      "endFrame": 470
+    },
+    {
+      "index": 3,
+      "sahneId": "u23a2_tahmin",
+      "lang": "tr",
+      "text": "Olumsuz emirde Nemoj sonrası da bağlacını unutmak en yaygın hatadır.",
+      "startMs": 16000,
+      "endMs": 21321,
+      "startFrame": 480,
+      "endFrame": 640
+    },
+    {
+      "index": 4,
+      "sahneId": "u23a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Endişelenme cümlesi hangisidir? Birinci seçenek: Nemoj brineš. İkinci seçenek: Nemoj da brineš. Hangisi doğru, düşün!",
+      "startMs": 21541,
+      "endMs": 32247,
+      "startFrame": 646,
+      "endFrame": 967
+    },
+    {
+      "index": 5,
+      "sahneId": "u23a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Nemoj da brineš. Nemoj her zaman da + prezent ile devam eder.",
+      "startMs": 33797,
+      "endMs": 40108,
+      "startFrame": 1014,
+      "endFrame": 1203
+    },
+    {
+      "index": 6,
+      "sahneId": "u23a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: samimi Odmori se! Nemoj da žuriš!, resmî Odmorite se! Nemojte da žurite!",
+      "startMs": 40428,
+      "endMs": 49134,
+      "startFrame": 1213,
+      "endFrame": 1474
+    },
+    {
+      "index": 7,
+      "sahneId": "u23a2_ozet",
+      "lang": "tr",
+      "text": "Özetle Nemoj da kalıbı günlük tavsiyenin en doğal olumsuz biçimidir; örneğin Nemoj da brineš ve resmî Nemojte da žurite.",
+      "startMs": 49374,
+      "endMs": 57550,
+      "startFrame": 1481,
+      "endFrame": 1726
+    }
+  ]
+}

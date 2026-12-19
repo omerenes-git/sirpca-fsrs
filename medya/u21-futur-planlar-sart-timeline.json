@@ -1,0 +1,293 @@
+{
+  "id": "u21-futur-planlar-sart",
+  "unite": "unite-21",
+  "baslik": "Gelecek Zaman (Futur I) ve Planlar: -ti/-ći, neću, Plan ve Ako budem",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 89784,
+  "durationInFrames": 2694,
+  "sahneler": [
+    {
+      "id": "u21_yazim_kopru",
+      "baslik": "1. -ti Bitişik vs -ći Ayrı",
+      "altyaziBaslik": "radiću / učiću (-ti) vs ići ću / doći ću (-ći)",
+      "ornekSr": "Sutra ću raditi, ali u petak radiću od kuće i ići ću u park.",
+      "startMs": 220,
+      "endMs": 17155,
+      "startFrame": 7,
+      "endFrame": 515,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u21_yazim_kopru",
+          "lang": "tr",
+          "text": "Gelecek zaman kurarken mastarın son iki harfine bak: -ti bitişik yazılır (radiću, učiću), -ći ise ayrı yazılır (ići ću, doći ću.)",
+          "startMs": 220,
+          "endMs": 9366,
+          "startFrame": 7,
+          "endFrame": 281
+        },
+        {
+          "index": 2,
+          "sahneId": "u21_yazim_kopru",
+          "lang": "tr",
+          "text": "Cümle başında zaman veya özne varsa yardımcı ayrı ve ikinci konumdadır: Sutra ću raditi. ve Mi ćemo doći.",
+          "startMs": 9606,
+          "endMs": 16835,
+          "startFrame": 288,
+          "endFrame": 505
+        }
+      ]
+    },
+    {
+      "id": "u21_olumsuz_donusum",
+      "baslik": "2. Olumsuz & Soru",
+      "altyaziBaslik": "neću raditi · Da li ćeš doći? · Hoćeš li doći?",
+      "ornekSr": "Hoćeš li doći sutra? Ne, neću moći.",
+      "startMs": 17155,
+      "endMs": 32401,
+      "startFrame": 515,
+      "endFrame": 972,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u21_olumsuz_donusum",
+          "lang": "tr",
+          "text": "Olumsuz gelecek zaman tek kalıptır: neću, nećeš, neće, nećemo, nećete, neće artı mastar: Neću raditi sutra.",
+          "startMs": 17155,
+          "endMs": 25694,
+          "startFrame": 515,
+          "endFrame": 771
+        },
+        {
+          "index": 4,
+          "sahneId": "u21_olumsuz_donusum",
+          "lang": "tr",
+          "text": "Soru kurarken Da li ćeš doći? veya kısa ve samimi Hoćeš li doći? biçimini kullanırız.",
+          "startMs": 25934,
+          "endMs": 32081,
+          "startFrame": 778,
+          "endFrame": 962
+        }
+      ]
+    },
+    {
+      "id": "u21_ako_tahmin",
+      "baslik": "3. Ako budem Tuzağı",
+      "altyaziBaslik": "Ako budem imao vremena… (Ako ću değil) · Aktif Tahmin",
+      "ornekSr": "Ako budem imao vremena, doći ću.",
+      "startMs": 32401,
+      "endMs": 64306,
+      "startFrame": 972,
+      "endFrame": 1929,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u21_ako_tahmin",
+          "lang": "tr",
+          "text": "Türkçedeki olursam anlamındaki koşul cümlesinde Sırpçada ako ću denmez, Futur II yani ako budem + ortaç kurulur.",
+          "startMs": 32401,
+          "endMs": 40114,
+          "startFrame": 972,
+          "endFrame": 1203
+        },
+        {
+          "index": 6,
+          "sahneId": "u21_ako_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Vaktim olursa geleceğim cümlesi hangisidir? Birinci seçenek: Ako ću imati vremena, doći ću. İkinci seçenek: Ako budem imao vremena, doći ću. Hangisi doğru, düşün!",
+          "startMs": 40334,
+          "endMs": 54090,
+          "startFrame": 1210,
+          "endFrame": 1623
+        },
+        {
+          "index": 7,
+          "sahneId": "u21_ako_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ako budem imao vremena, doći ću. Koşul yanında budem/budeš/bude kullanılır.",
+          "startMs": 55640,
+          "endMs": 63986,
+          "startFrame": 1669,
+          "endFrame": 1920
+        }
+      ]
+    },
+    {
+      "id": "u21_plan_zaman",
+      "baslik": "4. Plan & Olasılık",
+      "altyaziBaslik": "planiram da učim · sanjam o putovanju · možda / verovatno",
+      "ornekSr": "Planiram da učim i možda ću putovati.",
+      "startMs": 64306,
+      "endMs": 79558,
+      "startFrame": 1929,
+      "endFrame": 2387,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u21_plan_zaman",
+          "lang": "tr",
+          "text": "Niyet bildirirken planiram da, nameravam da sonrasında çekimli şimdiki zaman gelir: Planiram da učim.",
+          "startMs": 64306,
+          "endMs": 70803,
+          "startFrame": 1929,
+          "endFrame": 2124
+        },
+        {
+          "index": 9,
+          "sahneId": "u21_plan_zaman",
+          "lang": "tr",
+          "text": "Hayal etmek o + Lokativ alır (sanjam o putovanju); olasılık zarfları možda, verovatno, sigurno geleceğe renk katar.",
+          "startMs": 71043,
+          "endMs": 79238,
+          "startFrame": 2131,
+          "endFrame": 2377
+        }
+      ]
+    },
+    {
+      "id": "u21_ozet",
+      "baslik": "5. Ünite 21 Özeti",
+      "altyaziBaslik": "radiću · ići ću · neću · Ako budem imao",
+      "ornekSr": "Sigurno ću učiti, a ako budem imao vremena, doći ću.",
+      "startMs": 79558,
+      "endMs": 89784,
+      "startFrame": 2387,
+      "endFrame": 2694,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u21_ozet",
+          "lang": "tr",
+          "text": "Futur I'de tek yazım farkını unutma: -ti bitişik, -ći ayrı.",
+          "startMs": 79558,
+          "endMs": 83839,
+          "startFrame": 2387,
+          "endFrame": 2515
+        },
+        {
+          "index": 11,
+          "sahneId": "u21_ozet",
+          "lang": "tr",
+          "text": "Özetle Neću, Hoćeš li…?, Planiram da ve koşulda Ako budem… tamamdır.",
+          "startMs": 84079,
+          "endMs": 89424,
+          "startFrame": 2522,
+          "endFrame": 2683
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21_yazim_kopru",
+      "lang": "tr",
+      "text": "Gelecek zaman kurarken mastarın son iki harfine bak: -ti bitişik yazılır (radiću, učiću), -ći ise ayrı yazılır (ići ću, doći ću.)",
+      "startMs": 220,
+      "endMs": 9366,
+      "startFrame": 7,
+      "endFrame": 281
+    },
+    {
+      "index": 2,
+      "sahneId": "u21_yazim_kopru",
+      "lang": "tr",
+      "text": "Cümle başında zaman veya özne varsa yardımcı ayrı ve ikinci konumdadır: Sutra ću raditi. ve Mi ćemo doći.",
+      "startMs": 9606,
+      "endMs": 16835,
+      "startFrame": 288,
+      "endFrame": 505
+    },
+    {
+      "index": 3,
+      "sahneId": "u21_olumsuz_donusum",
+      "lang": "tr",
+      "text": "Olumsuz gelecek zaman tek kalıptır: neću, nećeš, neće, nećemo, nećete, neće artı mastar: Neću raditi sutra.",
+      "startMs": 17155,
+      "endMs": 25694,
+      "startFrame": 515,
+      "endFrame": 771
+    },
+    {
+      "index": 4,
+      "sahneId": "u21_olumsuz_donusum",
+      "lang": "tr",
+      "text": "Soru kurarken Da li ćeš doći? veya kısa ve samimi Hoćeš li doći? biçimini kullanırız.",
+      "startMs": 25934,
+      "endMs": 32081,
+      "startFrame": 778,
+      "endFrame": 962
+    },
+    {
+      "index": 5,
+      "sahneId": "u21_ako_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki olursam anlamındaki koşul cümlesinde Sırpçada ako ću denmez, Futur II yani ako budem + ortaç kurulur.",
+      "startMs": 32401,
+      "endMs": 40114,
+      "startFrame": 972,
+      "endFrame": 1203
+    },
+    {
+      "index": 6,
+      "sahneId": "u21_ako_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Vaktim olursa geleceğim cümlesi hangisidir? Birinci seçenek: Ako ću imati vremena, doći ću. İkinci seçenek: Ako budem imao vremena, doći ću. Hangisi doğru, düşün!",
+      "startMs": 40334,
+      "endMs": 54090,
+      "startFrame": 1210,
+      "endFrame": 1623
+    },
+    {
+      "index": 7,
+      "sahneId": "u21_ako_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ako budem imao vremena, doći ću. Koşul yanında budem/budeš/bude kullanılır.",
+      "startMs": 55640,
+      "endMs": 63986,
+      "startFrame": 1669,
+      "endFrame": 1920
+    },
+    {
+      "index": 8,
+      "sahneId": "u21_plan_zaman",
+      "lang": "tr",
+      "text": "Niyet bildirirken planiram da, nameravam da sonrasında çekimli şimdiki zaman gelir: Planiram da učim.",
+      "startMs": 64306,
+      "endMs": 70803,
+      "startFrame": 1929,
+      "endFrame": 2124
+    },
+    {
+      "index": 9,
+      "sahneId": "u21_plan_zaman",
+      "lang": "tr",
+      "text": "Hayal etmek o + Lokativ alır (sanjam o putovanju); olasılık zarfları možda, verovatno, sigurno geleceğe renk katar.",
+      "startMs": 71043,
+      "endMs": 79238,
+      "startFrame": 2131,
+      "endFrame": 2377
+    },
+    {
+      "index": 10,
+      "sahneId": "u21_ozet",
+      "lang": "tr",
+      "text": "Futur I'de tek yazım farkını unutma: -ti bitişik, -ći ayrı.",
+      "startMs": 79558,
+      "endMs": 83839,
+      "startFrame": 2387,
+      "endFrame": 2515
+    },
+    {
+      "index": 11,
+      "sahneId": "u21_ozet",
+      "lang": "tr",
+      "text": "Özetle Neću, Hoćeš li…?, Planiram da ve koşulda Ako budem… tamamdır.",
+      "startMs": 84079,
+      "endMs": 89424,
+      "startFrame": 2522,
+      "endFrame": 2683
+    }
+  ]
+}

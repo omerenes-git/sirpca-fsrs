@@ -1,0 +1,189 @@
+{
+  "id": "u20-alt-01-duzensiz-perfekat",
+  "unite": "unite-20",
+  "baslik": "Perfekat — Düzenli ve Düzensiz Biçimler",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52548,
+  "durationInFrames": 1577,
+  "sahneler": [
+    {
+      "id": "u20a1_kopru",
+      "baslik": "1. -ao / -la Ortaçlar",
+      "altyaziBaslik": "ići→išao · doći→došao · reći→rekao · moći→mogao",
+      "ornekSr": "Rekao sam mu da nisam mogao.",
+      "startMs": 220,
+      "endMs": 14027,
+      "startFrame": 7,
+      "endFrame": 421,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u20a1_kopru",
+          "lang": "tr",
+          "text": "Sırpçada en sık düzensiz fiiller eril tekilde -ao alır: išao, došao, rekao, mogao.",
+          "startMs": 220,
+          "endMs": 6481,
+          "startFrame": 7,
+          "endFrame": 194
+        },
+        {
+          "index": 2,
+          "sahneId": "u20a1_kopru",
+          "lang": "tr",
+          "text": "Dişil tekilde ise bu -ao yerine sade -la gelir: išla, došla, rekla, mogla.",
+          "startMs": 6721,
+          "endMs": 13707,
+          "startFrame": 202,
+          "endFrame": 411
+        }
+      ]
+    },
+    {
+      "id": "u20a1_tahmin",
+      "baslik": "2. Düzensiz Ortaç Tuzağı",
+      "altyaziBaslik": "rekao / došao (rečao değil) · Aktif Tahmin",
+      "ornekSr": "Rekao sam istinu.",
+      "startMs": 14027,
+      "endMs": 37022,
+      "startFrame": 421,
+      "endFrame": 1111,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u20a1_tahmin",
+          "lang": "tr",
+          "text": "Düzensiz mastarı düzenli gibi çekmek sık yapılan bir hatadır.",
+          "startMs": 14027,
+          "endMs": 17302,
+          "startFrame": 421,
+          "endFrame": 519
+        },
+        {
+          "index": 4,
+          "sahneId": "u20a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Gerçeği söyledim cümlesi hangisidir? Birinci seçenek: Rečao sam istinu. İkinci seçenek: Rekao sam istinu. Hangisi doğru, düşün!",
+          "startMs": 17522,
+          "endMs": 28813,
+          "startFrame": 526,
+          "endFrame": 864
+        },
+        {
+          "index": 5,
+          "sahneId": "u20a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Rekao sam istinu. reći ortacı rekao / rekla olur.",
+          "startMs": 30363,
+          "endMs": 36702,
+          "startFrame": 911,
+          "endFrame": 1101
+        }
+      ]
+    },
+    {
+      "id": "u20a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "išao · došao · rekao · mogao",
+      "ornekSr": "Nisam mogao da dođem.",
+      "startMs": 37022,
+      "endMs": 52548,
+      "startFrame": 1111,
+      "endFrame": 1577,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u20a1_ozet",
+          "lang": "tr",
+          "text": "Dört düzensiz ortacı birlikte ezberle: išao, došao, rekao, mogao.",
+          "startMs": 37022,
+          "endMs": 41897,
+          "startFrame": 1111,
+          "endFrame": 1257
+        },
+        {
+          "index": 7,
+          "sahneId": "u20a1_ozet",
+          "lang": "tr",
+          "text": "Özetle kadın konuşurken sonuna -la koyuyoruz: rekla sam, mogla sam. Çoğul karma grupta ise išli smo, došli smo, rekli su biçimleri rahatça kullanılır.",
+          "startMs": 42137,
+          "endMs": 52228,
+          "startFrame": 1264,
+          "endFrame": 1567
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20a1_kopru",
+      "lang": "tr",
+      "text": "Sırpçada en sık düzensiz fiiller eril tekilde -ao alır: išao, došao, rekao, mogao.",
+      "startMs": 220,
+      "endMs": 6481,
+      "startFrame": 7,
+      "endFrame": 194
+    },
+    {
+      "index": 2,
+      "sahneId": "u20a1_kopru",
+      "lang": "tr",
+      "text": "Dişil tekilde ise bu -ao yerine sade -la gelir: išla, došla, rekla, mogla.",
+      "startMs": 6721,
+      "endMs": 13707,
+      "startFrame": 202,
+      "endFrame": 411
+    },
+    {
+      "index": 3,
+      "sahneId": "u20a1_tahmin",
+      "lang": "tr",
+      "text": "Düzensiz mastarı düzenli gibi çekmek sık yapılan bir hatadır.",
+      "startMs": 14027,
+      "endMs": 17302,
+      "startFrame": 421,
+      "endFrame": 519
+    },
+    {
+      "index": 4,
+      "sahneId": "u20a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Gerçeği söyledim cümlesi hangisidir? Birinci seçenek: Rečao sam istinu. İkinci seçenek: Rekao sam istinu. Hangisi doğru, düşün!",
+      "startMs": 17522,
+      "endMs": 28813,
+      "startFrame": 526,
+      "endFrame": 864
+    },
+    {
+      "index": 5,
+      "sahneId": "u20a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Rekao sam istinu. reći ortacı rekao / rekla olur.",
+      "startMs": 30363,
+      "endMs": 36702,
+      "startFrame": 911,
+      "endFrame": 1101
+    },
+    {
+      "index": 6,
+      "sahneId": "u20a1_ozet",
+      "lang": "tr",
+      "text": "Dört düzensiz ortacı birlikte ezberle: išao, došao, rekao, mogao.",
+      "startMs": 37022,
+      "endMs": 41897,
+      "startFrame": 1111,
+      "endFrame": 1257
+    },
+    {
+      "index": 7,
+      "sahneId": "u20a1_ozet",
+      "lang": "tr",
+      "text": "Özetle kadın konuşurken sonuna -la koyuyoruz: rekla sam, mogla sam. Çoğul karma grupta ise išli smo, došli smo, rekli su biçimleri rahatça kullanılır.",
+      "startMs": 42137,
+      "endMs": 52228,
+      "startFrame": 1264,
+      "endFrame": 1567
+    }
+  ]
+}

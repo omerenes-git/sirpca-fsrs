@@ -1,0 +1,189 @@
+{
+  "id": "u23-alt-01-treba-bolje",
+  "unite": "unite-23",
+  "baslik": "Treba da / Trebalo bi da / Bolje je da / Najbolje je da",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 53923,
+  "durationInFrames": 1618,
+  "sahneler": [
+    {
+      "id": "u23a1_kopru",
+      "baslik": "1. Yumuşaklık Ölçeği",
+      "altyaziBaslik": "Treba da · Trebalo bi da · Bolje je da · Najbolje je da",
+      "ornekSr": "Najbolje je da sačekaš do sutra.",
+      "startMs": 220,
+      "endMs": 15027,
+      "startFrame": 7,
+      "endFrame": 451,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u23a1_kopru",
+          "lang": "tr",
+          "text": "Treba da doğrudan, Trebalo bi da daha kibar tavsiyedir; standart dilde özne da sonrasındaki fiilden anlaşılır.",
+          "startMs": 220,
+          "endMs": 7894,
+          "startFrame": 7,
+          "endFrame": 237
+        },
+        {
+          "index": 2,
+          "sahneId": "u23a1_kopru",
+          "lang": "tr",
+          "text": "Bolje je da ve Najbolje je da ile seçenekleri kıyaslarken de her zaman çekimli şimdiki zaman kullanırız.",
+          "startMs": 8134,
+          "endMs": 14707,
+          "startFrame": 244,
+          "endFrame": 441
+        }
+      ]
+    },
+    {
+      "id": "u23a1_tahmin",
+      "baslik": "2. do sutra vs za sutra Tuzağı",
+      "altyaziBaslik": "do sutra (Genitiv) · Aktif Tahmin",
+      "ornekSr": "Najbolje je sačekati do sutra.",
+      "startMs": 15027,
+      "endMs": 44734,
+      "startFrame": 451,
+      "endFrame": 1342,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u23a1_tahmin",
+          "lang": "tr",
+          "text": "Türkçeden çevirirken yarına kadar ifadesi za sutra ile karıştırılabiliyor; oysa sınır zamanı do ile verilir.",
+          "startMs": 15027,
+          "endMs": 22313,
+          "startFrame": 451,
+          "endFrame": 669
+        },
+        {
+          "index": 4,
+          "sahneId": "u23a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. En iyisi yarına kadar beklemek cümlesi hangisidir? Birinci seçenek: Najbolje je sačekati za sutra. İkinci seçenek: Najbolje je sačekati do sutra. Hangisi doğru, düşün!",
+          "startMs": 22533,
+          "endMs": 35803,
+          "startFrame": 676,
+          "endFrame": 1074
+        },
+        {
+          "index": 5,
+          "sahneId": "u23a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Najbolje je sačekati do sutra. Zaman sınırı her zaman do + Genitiv olur.",
+          "startMs": 37353,
+          "endMs": 44414,
+          "startFrame": 1121,
+          "endFrame": 1332
+        }
+      ]
+    },
+    {
+      "id": "u23a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Trebalo bi da · Bolje je da · do sutra",
+      "ornekSr": "Bolje je da ne kažeš ništa.",
+      "startMs": 44734,
+      "endMs": 53923,
+      "startFrame": 1342,
+      "endFrame": 1618,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u23a1_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: Trebalo bi da odmoriš, Bolje je da ne kažeš ništa.",
+          "startMs": 44734,
+          "endMs": 48871,
+          "startFrame": 1342,
+          "endFrame": 1466
+        },
+        {
+          "index": 7,
+          "sahneId": "u23a1_ozet",
+          "lang": "tr",
+          "text": "Özetle da bağlacını düşürme ve sınır için do sutra kullan.",
+          "startMs": 49111,
+          "endMs": 53603,
+          "startFrame": 1473,
+          "endFrame": 1608
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23a1_kopru",
+      "lang": "tr",
+      "text": "Treba da doğrudan, Trebalo bi da daha kibar tavsiyedir; standart dilde özne da sonrasındaki fiilden anlaşılır.",
+      "startMs": 220,
+      "endMs": 7894,
+      "startFrame": 7,
+      "endFrame": 237
+    },
+    {
+      "index": 2,
+      "sahneId": "u23a1_kopru",
+      "lang": "tr",
+      "text": "Bolje je da ve Najbolje je da ile seçenekleri kıyaslarken de her zaman çekimli şimdiki zaman kullanırız.",
+      "startMs": 8134,
+      "endMs": 14707,
+      "startFrame": 244,
+      "endFrame": 441
+    },
+    {
+      "index": 3,
+      "sahneId": "u23a1_tahmin",
+      "lang": "tr",
+      "text": "Türkçeden çevirirken yarına kadar ifadesi za sutra ile karıştırılabiliyor; oysa sınır zamanı do ile verilir.",
+      "startMs": 15027,
+      "endMs": 22313,
+      "startFrame": 451,
+      "endFrame": 669
+    },
+    {
+      "index": 4,
+      "sahneId": "u23a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. En iyisi yarına kadar beklemek cümlesi hangisidir? Birinci seçenek: Najbolje je sačekati za sutra. İkinci seçenek: Najbolje je sačekati do sutra. Hangisi doğru, düşün!",
+      "startMs": 22533,
+      "endMs": 35803,
+      "startFrame": 676,
+      "endFrame": 1074
+    },
+    {
+      "index": 5,
+      "sahneId": "u23a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Najbolje je sačekati do sutra. Zaman sınırı her zaman do + Genitiv olur.",
+      "startMs": 37353,
+      "endMs": 44414,
+      "startFrame": 1121,
+      "endFrame": 1332
+    },
+    {
+      "index": 6,
+      "sahneId": "u23a1_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: Trebalo bi da odmoriš, Bolje je da ne kažeš ništa.",
+      "startMs": 44734,
+      "endMs": 48871,
+      "startFrame": 1342,
+      "endFrame": 1466
+    },
+    {
+      "index": 7,
+      "sahneId": "u23a1_ozet",
+      "lang": "tr",
+      "text": "Özetle da bağlacını düşürme ve sınır için do sutra kullan.",
+      "startMs": 49111,
+      "endMs": 53603,
+      "startFrame": 1473,
+      "endFrame": 1608
+    }
+  ]
+}

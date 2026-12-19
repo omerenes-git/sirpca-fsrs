@@ -1,0 +1,189 @@
+{
+  "id": "u21-alt-04-futur2-olasilik",
+  "unite": "unite-21",
+  "baslik": "Ako budem … (Futur II) ve Olasılık Zarfları",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 54744,
+  "durationInFrames": 1643,
+  "sahneler": [
+    {
+      "id": "u21a4_donusum",
+      "baslik": "1. Futur II Koşulu",
+      "altyaziBaslik": "budem/budeš/bude + ortaç → Futur I sonuç",
+      "ornekSr": "Ako budem imao vremena, verovatno ću doći.",
+      "startMs": 220,
+      "endMs": 14337,
+      "startFrame": 7,
+      "endFrame": 430,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u21a4_donusum",
+          "lang": "tr",
+          "text": "Gelecek zamanlı koşulda ako yanında Futur I değil Futur II kullanılır: budem, budeš, bude artı geçmiş zaman ortacı.",
+          "startMs": 220,
+          "endMs": 8229,
+          "startFrame": 7,
+          "endFrame": 247
+        },
+        {
+          "index": 2,
+          "sahneId": "u21a4_donusum",
+          "lang": "tr",
+          "text": "Sonuç cümlesi ise normal gelecek zamandır: Ako bude padala kiša, ostaćemo kući.",
+          "startMs": 8469,
+          "endMs": 14017,
+          "startFrame": 254,
+          "endFrame": 421
+        }
+      ]
+    },
+    {
+      "id": "u21a4_tahmin",
+      "baslik": "2. Ako bude / će Tuzağı",
+      "altyaziBaslik": "Ako bude kiša padala (će değil) · Aktif Tahmin",
+      "ornekSr": "Ako bude lepo vreme, ići ćemo.",
+      "startMs": 14337,
+      "endMs": 39437,
+      "startFrame": 430,
+      "endFrame": 1183,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u21a4_tahmin",
+          "lang": "tr",
+          "text": "Koşul bağlacı ako sonrasına će getirmek çok sık yapılan bir hatadır.",
+          "startMs": 14337,
+          "endMs": 19215,
+          "startFrame": 430,
+          "endFrame": 576
+        },
+        {
+          "index": 4,
+          "sahneId": "u21a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Hava güzel olursa gideceğiz cümlesi hangisidir? Birinci seçenek: Ako će biti lepo vreme, ići ćemo. İkinci seçenek: Ako bude lepo vreme, ići ćemo. Hangisi doğru, düşün!",
+          "startMs": 19435,
+          "endMs": 33485,
+          "startFrame": 583,
+          "endFrame": 1005
+        },
+        {
+          "index": 5,
+          "sahneId": "u21a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ako bude lepo vreme, ići ćemo.",
+          "startMs": 35035,
+          "endMs": 39117,
+          "startFrame": 1051,
+          "endFrame": 1174
+        }
+      ]
+    },
+    {
+      "id": "u21a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "budem/budeš/bude · možda/sigurno",
+      "ornekSr": "Možda će sutra biti toplo.",
+      "startMs": 39437,
+      "endMs": 54744,
+      "startFrame": 1183,
+      "endFrame": 1643,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u21a4_ozet",
+          "lang": "tr",
+          "text": "Olasılık basamağı: možda belki, valjda herhalde, verovatno muhtemelen, sigurno kesinlikle.",
+          "startMs": 39437,
+          "endMs": 46860,
+          "startFrame": 1183,
+          "endFrame": 1406
+        },
+        {
+          "index": 7,
+          "sahneId": "u21a4_ozet",
+          "lang": "tr",
+          "text": "Özetle koşulda ako budem, sonuçta normal ću kur; örneğin Ako budeš imao vremena, javiću ti se.",
+          "startMs": 47100,
+          "endMs": 54424,
+          "startFrame": 1413,
+          "endFrame": 1633
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21a4_donusum",
+      "lang": "tr",
+      "text": "Gelecek zamanlı koşulda ako yanında Futur I değil Futur II kullanılır: budem, budeš, bude artı geçmiş zaman ortacı.",
+      "startMs": 220,
+      "endMs": 8229,
+      "startFrame": 7,
+      "endFrame": 247
+    },
+    {
+      "index": 2,
+      "sahneId": "u21a4_donusum",
+      "lang": "tr",
+      "text": "Sonuç cümlesi ise normal gelecek zamandır: Ako bude padala kiša, ostaćemo kući.",
+      "startMs": 8469,
+      "endMs": 14017,
+      "startFrame": 254,
+      "endFrame": 421
+    },
+    {
+      "index": 3,
+      "sahneId": "u21a4_tahmin",
+      "lang": "tr",
+      "text": "Koşul bağlacı ako sonrasına će getirmek çok sık yapılan bir hatadır.",
+      "startMs": 14337,
+      "endMs": 19215,
+      "startFrame": 430,
+      "endFrame": 576
+    },
+    {
+      "index": 4,
+      "sahneId": "u21a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hava güzel olursa gideceğiz cümlesi hangisidir? Birinci seçenek: Ako će biti lepo vreme, ići ćemo. İkinci seçenek: Ako bude lepo vreme, ići ćemo. Hangisi doğru, düşün!",
+      "startMs": 19435,
+      "endMs": 33485,
+      "startFrame": 583,
+      "endFrame": 1005
+    },
+    {
+      "index": 5,
+      "sahneId": "u21a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ako bude lepo vreme, ići ćemo.",
+      "startMs": 35035,
+      "endMs": 39117,
+      "startFrame": 1051,
+      "endFrame": 1174
+    },
+    {
+      "index": 6,
+      "sahneId": "u21a4_ozet",
+      "lang": "tr",
+      "text": "Olasılık basamağı: možda belki, valjda herhalde, verovatno muhtemelen, sigurno kesinlikle.",
+      "startMs": 39437,
+      "endMs": 46860,
+      "startFrame": 1183,
+      "endFrame": 1406
+    },
+    {
+      "index": 7,
+      "sahneId": "u21a4_ozet",
+      "lang": "tr",
+      "text": "Özetle koşulda ako budem, sonuçta normal ću kur; örneğin Ako budeš imao vremena, javiću ti se.",
+      "startMs": 47100,
+      "endMs": 54424,
+      "startFrame": 1413,
+      "endFrame": 1633
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u23-alt-04-preporucujem-deneyim",
+  "unite": "unite-23",
+  "baslik": "Po mom iskustvu / Preporučujem (Dativ) — Karma Tavsiye",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52433,
+  "durationInFrames": 1573,
+  "sahneler": [
+    {
+      "id": "u23a4_kopru",
+      "baslik": "1. Deneyim & Dativ Öneri",
+      "altyaziBaslik": "po mom iskustvu · po mom mišljenju · preporučujem ti/vam",
+      "ornekSr": "Po mom mišljenju, preporučujem vam da probate ovaj kurs.",
+      "startMs": 220,
+      "endMs": 13565,
+      "startFrame": 7,
+      "endFrame": 407,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u23a4_kopru",
+          "lang": "tr",
+          "text": "Kişisel tecrübe veya görüş belirtirken po + Lokativ sabit kalıplarını kullanırız: po mom iskustvu ve po mom mišljenju.",
+          "startMs": 220,
+          "endMs": 8201,
+          "startFrame": 7,
+          "endFrame": 246
+        },
+        {
+          "index": 2,
+          "sahneId": "u23a4_kopru",
+          "lang": "tr",
+          "text": "Preporučujem fiili ise önerdiğimiz kişiyi Dativ alır: ti ya da vam.",
+          "startMs": 8441,
+          "endMs": 13245,
+          "startFrame": 253,
+          "endFrame": 397
+        }
+      ]
+    },
+    {
+      "id": "u23a4_tahmin",
+      "baslik": "2. preporučujem + Dativ Tuzağı",
+      "altyaziBaslik": "preporučujem ti (te değil) · Aktif Tahmin",
+      "ornekSr": "Preporučujem ti ovaj film.",
+      "startMs": 13565,
+      "endMs": 39415,
+      "startFrame": 407,
+      "endFrame": 1182,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u23a4_tahmin",
+          "lang": "tr",
+          "text": "Preporučiti (önermek) bir kişiye yönelir, bu yüzden te değil Dativ ti ister.",
+          "startMs": 13565,
+          "endMs": 19179,
+          "startFrame": 407,
+          "endFrame": 575
+        },
+        {
+          "index": 4,
+          "sahneId": "u23a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Sana bu filmi öneriyorum cümlesi hangisidir? Birinci seçenek: Preporučujem te ovaj film. İkinci seçenek: Preporučujem ti ovaj film. Hangisi doğru, düşün!",
+          "startMs": 19399,
+          "endMs": 31847,
+          "startFrame": 582,
+          "endFrame": 955
+        },
+        {
+          "index": 5,
+          "sahneId": "u23a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Preporučujem ti ovaj film. Dolaylı tümleç Dativ ti olur.",
+          "startMs": 33397,
+          "endMs": 39095,
+          "startFrame": 1002,
+          "endFrame": 1173
+        }
+      ]
+    },
+    {
+      "id": "u23a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "po mom iskustvu · preporučujem ti/vam · hvala na savetu",
+      "ornekSr": "Hvala na savetu, razmisliću.",
+      "startMs": 39415,
+      "endMs": 52433,
+      "startFrame": 1182,
+      "endFrame": 1573,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u23a4_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: po mom iskustvu, preporučujem vam, hvala na savetu.",
+          "startMs": 39415,
+          "endMs": 44017,
+          "startFrame": 1182,
+          "endFrame": 1321
+        },
+        {
+          "index": 7,
+          "sahneId": "u23a4_ozet",
+          "lang": "tr",
+          "text": "Özetle tavsiye teşekkürünü hvala na savetu diye veriyoruz; ayrıca Hvala vam na pomoći ve Razmisliću o tome.",
+          "startMs": 44257,
+          "endMs": 52113,
+          "startFrame": 1328,
+          "endFrame": 1563
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23a4_kopru",
+      "lang": "tr",
+      "text": "Kişisel tecrübe veya görüş belirtirken po + Lokativ sabit kalıplarını kullanırız: po mom iskustvu ve po mom mišljenju.",
+      "startMs": 220,
+      "endMs": 8201,
+      "startFrame": 7,
+      "endFrame": 246
+    },
+    {
+      "index": 2,
+      "sahneId": "u23a4_kopru",
+      "lang": "tr",
+      "text": "Preporučujem fiili ise önerdiğimiz kişiyi Dativ alır: ti ya da vam.",
+      "startMs": 8441,
+      "endMs": 13245,
+      "startFrame": 253,
+      "endFrame": 397
+    },
+    {
+      "index": 3,
+      "sahneId": "u23a4_tahmin",
+      "lang": "tr",
+      "text": "Preporučiti (önermek) bir kişiye yönelir, bu yüzden te değil Dativ ti ister.",
+      "startMs": 13565,
+      "endMs": 19179,
+      "startFrame": 407,
+      "endFrame": 575
+    },
+    {
+      "index": 4,
+      "sahneId": "u23a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sana bu filmi öneriyorum cümlesi hangisidir? Birinci seçenek: Preporučujem te ovaj film. İkinci seçenek: Preporučujem ti ovaj film. Hangisi doğru, düşün!",
+      "startMs": 19399,
+      "endMs": 31847,
+      "startFrame": 582,
+      "endFrame": 955
+    },
+    {
+      "index": 5,
+      "sahneId": "u23a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Preporučujem ti ovaj film. Dolaylı tümleç Dativ ti olur.",
+      "startMs": 33397,
+      "endMs": 39095,
+      "startFrame": 1002,
+      "endFrame": 1173
+    },
+    {
+      "index": 6,
+      "sahneId": "u23a4_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: po mom iskustvu, preporučujem vam, hvala na savetu.",
+      "startMs": 39415,
+      "endMs": 44017,
+      "startFrame": 1182,
+      "endFrame": 1321
+    },
+    {
+      "index": 7,
+      "sahneId": "u23a4_ozet",
+      "lang": "tr",
+      "text": "Özetle tavsiye teşekkürünü hvala na savetu diye veriyoruz; ayrıca Hvala vam na pomoći ve Razmisliću o tome.",
+      "startMs": 44257,
+      "endMs": 52113,
+      "startFrame": 1328,
+      "endFrame": 1563
+    }
+  ]
+}

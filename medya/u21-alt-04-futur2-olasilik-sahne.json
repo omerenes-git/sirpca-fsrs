@@ -1,0 +1,333 @@
+{
+  "surum": 3,
+  "id": "u21-alt-04-futur2-olasilik",
+  "unite": "unite-21",
+  "sahneler": [
+    {
+      "id": "u21a4_donusum",
+      "baslik": "1. Futur II Koşulu",
+      "altyaziBaslik": "budem/budeš/bude + ortaç → Futur I sonuç",
+      "ornekSr": "Ako budem imao vremena, verovatno ću doći.",
+      "startMs": 220,
+      "endMs": 14337,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Gelecek Koşul: Ako + Futur II → Futur I",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Koşul Yan Cümlesi (Futur II)",
+            "aciklama": "budem/budeš/bude + -o/-la/-li.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Ako budem imao vremena",
+                "alt": "erkek",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Ako budem imala vremena",
+                "alt": "kadın",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "ms": 7278,
+            "etiket": "Sonuç + Olasılık Zarfı",
+            "aciklama": "verovatno, možda, sigurno.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "verovatno ću doći.",
+                "alt": "muhtemelen",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "sigurno ću uspeti.",
+                "alt": "kesinlikle",
+                "rol": "acc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u21a4_tahmin",
+      "baslik": "2. Ako bude / će Tuzağı",
+      "altyaziBaslik": "Ako bude kiša padala (će değil) · Aktif Tahmin",
+      "ornekSr": "Ako bude lepo vreme, ići ćemo.",
+      "startMs": 14337,
+      "endMs": 39437,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ ako + će Yanlış",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ako ",
+                "rol": "notr"
+              },
+              {
+                "metin": "će biti",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " lepo vreme…",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14624
+          },
+          {
+            "baslik": "✓ ako + budem/bude",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ako ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bude",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " lepo vreme…",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 19644
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Hava güzel olursa gideceğiz'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ako će biti lepo vreme, ići ćemo."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ako bude lepo vreme, ići ćemo."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! ako + Futur II (bude): Ako bude lepo vreme…",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! ako će biti yanlıştır → Ako bude lepo vreme…",
+          "kilitDurum": "Cevap: Ako bude lepo vreme, ići ćemo.",
+          "kilitMesaj": "Cevap: Ako bude lepo vreme, ići ćemo.",
+          "soruBasMs": 19435,
+          "geriSayimBasMs": 33485,
+          "geriSayimBitMs": 35035,
+          "cevapBasMs": 35035
+        }
+      }
+    },
+    {
+      "id": "u21a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "budem/budeš/bude · možda/sigurno",
+      "ornekSr": "Možda će sutra biti toplo.",
+      "startMs": 39437,
+      "endMs": 54744,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Futur II",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "ako budem / budeš / bude + ortaç",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 39682
+          },
+          {
+            "baslik": "Olasılık Ölçeği",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "možda → valjda → verovatno → sigurno",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 43508
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 50458,
+        "ozetParcalar": [
+          {
+            "metin": "ako + budem",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "verovatno / sigurno",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21a4_donusum",
+      "lang": "tr",
+      "text": "Gelecek zamanlı koşulda ako yanında Futur I değil Futur II kullanılır: budem, budeš, bude artı geçmiş zaman ortacı.",
+      "startMs": 220,
+      "endMs": 8229
+    },
+    {
+      "index": 2,
+      "sahneId": "u21a4_donusum",
+      "lang": "tr",
+      "text": "Sonuç cümlesi ise normal gelecek zamandır: Ako bude padala kiša, ostaćemo kući.",
+      "startMs": 8469,
+      "endMs": 14017
+    },
+    {
+      "index": 3,
+      "sahneId": "u21a4_tahmin",
+      "lang": "tr",
+      "text": "Koşul bağlacı ako sonrasına će getirmek çok sık yapılan bir hatadır.",
+      "startMs": 14337,
+      "endMs": 19215
+    },
+    {
+      "index": 4,
+      "sahneId": "u21a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hava güzel olursa gideceğiz cümlesi hangisidir? Birinci seçenek: Ako će biti lepo vreme, ići ćemo. İkinci seçenek: Ako bude lepo vreme, ići ćemo. Hangisi doğru, düşün!",
+      "startMs": 19435,
+      "endMs": 33485
+    },
+    {
+      "index": 5,
+      "sahneId": "u21a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ako bude lepo vreme, ići ćemo.",
+      "startMs": 35035,
+      "endMs": 39117
+    },
+    {
+      "index": 6,
+      "sahneId": "u21a4_ozet",
+      "lang": "tr",
+      "text": "Olasılık basamağı: možda belki, valjda herhalde, verovatno muhtemelen, sigurno kesinlikle.",
+      "startMs": 39437,
+      "endMs": 46860
+    },
+    {
+      "index": 7,
+      "sahneId": "u21a4_ozet",
+      "lang": "tr",
+      "text": "Özetle koşulda ako budem, sonuçta normal ću kur; örneğin Ako budeš imao vremena, javiću ti se.",
+      "startMs": 47100,
+      "endMs": 54424
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Futur II & Olasılık Seçici",
+    "aciklama": "Cinsiyeti ve kesinliği seç.",
+    "gruplar": [
+      {
+        "etiket": "Cinsiyet",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "Erkek (ja)"
+          },
+          {
+            "id": "f",
+            "etiket": "Kadın (ja)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kesinlik",
+        "secenekler": [
+          {
+            "id": "mozda",
+            "etiket": "možda (belki)"
+          },
+          {
+            "id": "sigurno",
+            "etiket": "sigurno (kesin)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "m|mozda": {
+        "sr": "Ako budem imao vremena, možda ću doći.",
+        "cins": "eril",
+        "vurgu": "budem imao",
+        "tr": "Vaktim olursa belki gelirim.",
+        "kural": "Futur II + možda."
+      },
+      "m|sigurno": {
+        "sr": "Ako budem imao vremena, sigurno ću doći.",
+        "cins": "eril",
+        "vurgu": "sigurno ću",
+        "tr": "Vaktim olursa kesin gelirim.",
+        "kural": "Futur II + sigurno."
+      },
+      "f|mozda": {
+        "sr": "Ako budem imala vremena, možda ću doći.",
+        "cins": "disil",
+        "vurgu": "budem imala",
+        "tr": "Vaktim olursa belki gelirim.",
+        "kural": "Dişil ortaç imala."
+      },
+      "f|sigurno": {
+        "sr": "Ako budem imala vremena, sigurno ću doći.",
+        "cins": "disil",
+        "vurgu": "sigurno ću",
+        "tr": "Vaktim olursa kesin gelirim.",
+        "kural": "Dişil ortaç imala."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Hava güzel olursa yürüyeceğiz.",
+        "kelimeler": [
+          "Ako",
+          "bude",
+          "lepo",
+          "vreme,",
+          "šetaćemo."
+        ],
+        "kural": "ako + bude; -ti bitişik šetaćemo."
+      },
+      {
+        "tr": "Muhtemelen yarın yağmur yağacak.",
+        "kelimeler": [
+          "Verovatno",
+          "će",
+          "sutra",
+          "padati",
+          "kiša."
+        ],
+        "kural": "Verovatno + će 2. sırada."
+      }
+    ]
+  }
+}

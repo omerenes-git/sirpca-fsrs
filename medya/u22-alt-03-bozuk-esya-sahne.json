@@ -1,0 +1,336 @@
+{
+  "surum": 3,
+  "id": "u22-alt-03-bozuk-esya",
+  "unite": "unite-22",
+  "sahneler": [
+    {
+      "id": "u22a3_kopru",
+      "baslik": "1. Cinsiyet & Çoğul Fiil",
+      "altyaziBaslik": "Lift ne radi · Vrata ne rade · slomljena",
+      "ornekSr": "Lift je pokvaren i vrata su slomljena.",
+      "startMs": 220,
+      "endMs": 12878,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Bozuk Eşyada Cinsiyet ve Sayı Uyumu",
+        "etiket": "tekil ne radi · çoğul ne rade",
+        "trParca": "Kapı bozuk →",
+        "trFiil": "Vrata ne rade.",
+        "slotlar": [
+          {
+            "metin": "Lift je pokvaren.",
+            "alt": "eril tekil",
+            "rol": "acc",
+            "gosterMs": 441
+          },
+          {
+            "metin": "Lampa je slomljena.",
+            "alt": "dişil tekil",
+            "rol": "warn",
+            "gosterMs": 3605
+          },
+          {
+            "metin": "Vrata ne rade.",
+            "alt": "çoğul isim!",
+            "rol": "ok",
+            "gosterMs": 6770
+          }
+        ],
+        "parantezBaslik": "✗ Lift ne radim. → ✓ Lift ne radi.",
+        "parantezBasMs": 9333,
+        "parantezBitMs": 10979
+      }
+    },
+    {
+      "id": "u22a3_tahmin",
+      "baslik": "2. ne radim Tuzağı",
+      "altyaziBaslik": "Klima ne radi (ne radim değil) · Aktif Tahmin",
+      "ornekSr": "Klima ne radi.",
+      "startMs": 12878,
+      "endMs": 35204,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ 1. Tekil Kullanılmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Klima ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ne radim",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13151
+          },
+          {
+            "baslik": "✓ 3. Tekil: ne radi",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Klima ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ne radi",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17617
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Klima çalışmıyor'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Klima ne radim."
+            },
+            {
+              "id": "dogru",
+              "metin": "Klima ne radi."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 3. tekil: Klima ne radi.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! ne radim 'ben çalışmıyorum' demektir.",
+          "kilitDurum": "Cevap: Klima ne radi.",
+          "kilitMesaj": "Cevap: Klima ne radi.",
+          "soruBasMs": 18119,
+          "geriSayimBasMs": 29016,
+          "geriSayimBitMs": 30566,
+          "cevapBasMs": 30566
+        }
+      }
+    },
+    {
+      "id": "u22a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "ne radi / ne rade · pokvaren/-a/-o",
+      "ornekSr": "Svetla ne rade u hodniku.",
+      "startMs": 35204,
+      "endMs": 51153,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Fiil",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "tekil: ne radi · çoğul: ne rade",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35435
+          },
+          {
+            "baslik": "Sıfat",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "pokvaren / pokvarena / pokvareno / slomljena",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 39422
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 46687,
+        "ozetParcalar": [
+          {
+            "metin": "ne radi / ne rade",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sıfat uyumu",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u22a3_kopru",
+      "lang": "tr",
+      "text": "Cihaz çalışmıyor derken ne radi üçüncü tekildir; çoğul isim vrata ise ne rade alır.",
+      "startMs": 220,
+      "endMs": 6801
+    },
+    {
+      "index": 2,
+      "sahneId": "u22a3_kopru",
+      "lang": "tr",
+      "text": "Sıfat da özneye uyar: telefon je pokvaren, lampa je slomljena, ogledalo je slomljeno.",
+      "startMs": 7041,
+      "endMs": 12558
+    },
+    {
+      "index": 3,
+      "sahneId": "u22a3_tahmin",
+      "lang": "tr",
+      "text": "Cihaz bozuk derken birinci tekil ne radim kullanmak komik bir anlam kayması yaratır.",
+      "startMs": 12878,
+      "endMs": 17899
+    },
+    {
+      "index": 4,
+      "sahneId": "u22a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Klima çalışmıyor cümlesi hangisidir? Birinci seçenek: Klima ne radim. İkinci seçenek: Klima ne radi. Hangisi doğru, düşün!",
+      "startMs": 18119,
+      "endMs": 29016
+    },
+    {
+      "index": 5,
+      "sahneId": "u22a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Klima ne radi. Cihaz üçüncü tekildir.",
+      "startMs": 30566,
+      "endMs": 34884
+    },
+    {
+      "index": 6,
+      "sahneId": "u22a3_ozet",
+      "lang": "tr",
+      "text": "Vrata ve pantalone gibi çoğul kelimeler su ve ne rade ister.",
+      "startMs": 35204,
+      "endMs": 40602
+    },
+    {
+      "index": 7,
+      "sahneId": "u22a3_ozet",
+      "lang": "tr",
+      "text": "Özetle tekilde ne radi, çoğulda ne rade. Eşya cinsiyetini de unutma: Klima je pokvarena, telefon je slomljen, svetla ne rade, vrata su otvorena.",
+      "startMs": 40842,
+      "endMs": 50833
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Bozuk Eşya Uyumu",
+    "aciklama": "Eşyayı ve durumu seç.",
+    "gruplar": [
+      {
+        "etiket": "Eşya",
+        "secenekler": [
+          {
+            "id": "lift",
+            "etiket": "lift (eril)"
+          },
+          {
+            "id": "lampa",
+            "etiket": "lampa (dişil)"
+          },
+          {
+            "id": "vrata",
+            "etiket": "vrata (çoğul)"
+          }
+        ]
+      },
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "calismaz",
+            "etiket": "Çalışmıyor"
+          },
+          {
+            "id": "kirik",
+            "etiket": "Kırık / Bozuk"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "lift|calismaz": {
+        "sr": "Lift ne radi.",
+        "cins": "eril",
+        "vurgu": "ne radi",
+        "tr": "Asansör çalışmıyor.",
+        "kural": "3. tekil."
+      },
+      "lift|kirik": {
+        "sr": "Lift je pokvaren.",
+        "cins": "eril",
+        "vurgu": "pokvaren",
+        "tr": "Asansör bozuk.",
+        "kural": "Eril sıfat."
+      },
+      "lampa|calismaz": {
+        "sr": "Lampa ne radi.",
+        "cins": "disil",
+        "vurgu": "ne radi",
+        "tr": "Lamba çalışmıyor.",
+        "kural": "3. tekil."
+      },
+      "lampa|kirik": {
+        "sr": "Lampa je slomljena.",
+        "cins": "disil",
+        "vurgu": "slomljena",
+        "tr": "Lamba kırık.",
+        "kural": "Dişil sıfat -a."
+      },
+      "vrata|calismaz": {
+        "sr": "Vrata ne rade.",
+        "cins": "notr",
+        "vurgu": "ne rade",
+        "tr": "Kapı çalışmıyor.",
+        "kural": "vrata çoğuldur!"
+      },
+      "vrata|kirik": {
+        "sr": "Vrata su slomljena.",
+        "cins": "notr",
+        "vurgu": "su slomljena",
+        "tr": "Kapı kırık.",
+        "kural": "Çoğul su + -a."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Asansör bozuk ve çalışmıyor.",
+        "kelimeler": [
+          "Lift",
+          "je",
+          "pokvaren",
+          "i",
+          "ne",
+          "radi."
+        ],
+        "kural": "eril pokvaren; 3. tekil ne radi."
+      },
+      {
+        "tr": "Kapı kırık.",
+        "kelimeler": [
+          "Vrata",
+          "su",
+          "slomljena."
+        ],
+        "kural": "vrata çoğul fiil su alır."
+      }
+    ]
+  }
+}

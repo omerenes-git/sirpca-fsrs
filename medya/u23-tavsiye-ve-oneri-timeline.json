@@ -1,0 +1,293 @@
+{
+  "id": "u23-tavsiye-ve-oneri",
+  "unite": "unite-23",
+  "baslik": "Tavsiye ve Öneri: Treba da, Bolje je da, Imperativ, Nemoj da ve Potencijal",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 103508,
+  "durationInFrames": 3106,
+  "sahneler": [
+    {
+      "id": "u23_treba_kopru",
+      "baslik": "1. Tavsiye Dereceleri",
+      "altyaziBaslik": "Treba da · Trebalo bi da · Bolje je da · Najbolje je da",
+      "ornekSr": "Trebalo bi da odmoriš i bolje je da sačekaš do sutra.",
+      "startMs": 220,
+      "endMs": 18212,
+      "startFrame": 7,
+      "endFrame": 546,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u23_treba_kopru",
+          "lang": "tr",
+          "text": "Sırpçada tavsiye verirken ton seçimi çok önemlidir: doğrudan öneri için Treba da odmoriš, daha yumuşak ve kibar öneri için Trebalo bi da odmoriš.",
+          "startMs": 220,
+          "endMs": 9057,
+          "startFrame": 7,
+          "endFrame": 272
+        },
+        {
+          "index": 2,
+          "sahneId": "u23_treba_kopru",
+          "lang": "tr",
+          "text": "Her ikisinden sonra da mastar değil da + çekimli şimdiki zaman gelir; daha iyi demek için Bolje je da ve Najbolje je da kullanılır.",
+          "startMs": 9297,
+          "endMs": 17892,
+          "startFrame": 279,
+          "endFrame": 537
+        }
+      ]
+    },
+    {
+      "id": "u23_imperativ_donusum",
+      "baslik": "2. Emir Kipi & Nemoj da",
+      "altyaziBaslik": "Probaj! / Probajte! · Nemoj da brineš! / Nemojte da žurite!",
+      "ornekSr": "Odmori se malo i nemoj da brineš za sutra.",
+      "startMs": 18212,
+      "endMs": 39537,
+      "startFrame": 546,
+      "endFrame": 1186,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u23_imperativ_donusum",
+          "lang": "tr",
+          "text": "Olumlu emir kipinde samimi ti için -j veya -i, resmî Vi için -te ekleriz: Probaj! Probajte! Razmisli! Razmislite!",
+          "startMs": 18212,
+          "endMs": 31045,
+          "startFrame": 546,
+          "endFrame": 931
+        },
+        {
+          "index": 4,
+          "sahneId": "u23_imperativ_donusum",
+          "lang": "tr",
+          "text": "Olumsuz emirde ise fiilin başına Nemoj da veya Nemojte da koyarız ve ardından çekimli fiil getiririz: Nemoj da brineš.",
+          "startMs": 31285,
+          "endMs": 39217,
+          "startFrame": 939,
+          "endFrame": 1177
+        }
+      ]
+    },
+    {
+      "id": "u23_potencijal_tahmin",
+      "baslik": "3. na tvom mestu & bih Tuzağı",
+      "altyaziBaslik": "na tvom mestu (Lokativ) · ja bih / mi bismo · Aktif Tahmin",
+      "ornekSr": "Da sam ja na tvom mestu, prihvatio bih.",
+      "startMs": 39537,
+      "endMs": 73395,
+      "startFrame": 1186,
+      "endFrame": 2202,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u23_potencijal_tahmin",
+          "lang": "tr",
+          "text": "Kendini başkasının yerine koyarken mesto nötr isimdir ve na edatı Lokativ ister; ja için Potencijal klitik bih olur.",
+          "startMs": 39537,
+          "endMs": 48251,
+          "startFrame": 1186,
+          "endFrame": 1448
+        },
+        {
+          "index": 6,
+          "sahneId": "u23_potencijal_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Senin yerinde olsam kabul ederdim cümlesi hangisidir? Birinci seçenek: Da sam ja na tvoj mesto, prihvatio bi. İkinci seçenek: Da sam ja na tvom mestu, prihvatio bih. Hangisi doğru, düşün!",
+          "startMs": 48471,
+          "endMs": 63191,
+          "startFrame": 1454,
+          "endFrame": 1896
+        },
+        {
+          "index": 7,
+          "sahneId": "u23_potencijal_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Da sam ja na tvom mestu, prihvatio bih. Hem Lokativ na tvom mestu hem 1. tekil bih doğrudur.",
+          "startMs": 64741,
+          "endMs": 73075,
+          "startFrame": 1942,
+          "endFrame": 2192
+        }
+      ]
+    },
+    {
+      "id": "u23_dativ_zaman",
+      "baslik": "4. Preporučujem & do sutra",
+      "altyaziBaslik": "Preporučujem ti / vam da… · po mom iskustvu · do sutra",
+      "ornekSr": "Po mom iskustvu, preporučujem ti da sačekaš do sutra.",
+      "startMs": 73395,
+      "endMs": 88629,
+      "startFrame": 2202,
+      "endFrame": 2659,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u23_dativ_zaman",
+          "lang": "tr",
+          "text": "Öneri sunarken deneyimini po mom iskustvu ya da fikrini po mom mišljenju kalıbıyla başlatabilirsin.",
+          "startMs": 73395,
+          "endMs": 79712,
+          "startFrame": 2202,
+          "endFrame": 2391
+        },
+        {
+          "index": 9,
+          "sahneId": "u23_dativ_zaman",
+          "lang": "tr",
+          "text": "Preporučujem Dativ klitik ti veya vam alır; yarına kadar beklemek ise za sutra değil do sutra diye kurulur.",
+          "startMs": 79952,
+          "endMs": 88309,
+          "startFrame": 2399,
+          "endFrame": 2649
+        }
+      ]
+    },
+    {
+      "id": "u23_ozet",
+      "baslik": "5. Ünite 23 Özeti",
+      "altyaziBaslik": "Trebalo bi da · Nemoj da · na tvom mestu + bih · do sutra",
+      "ornekSr": "Nemoj da žuriš; najbolje je da razmisliš do sutra.",
+      "startMs": 88629,
+      "endMs": 103508,
+      "startFrame": 2659,
+      "endFrame": 3106,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u23_ozet",
+          "lang": "tr",
+          "text": "Tavsiyede en kibar omurga Trebalo bi da ve Da sam ja na tvom mestu, prihvatio bih kalıplarıdır.",
+          "startMs": 88629,
+          "endMs": 95035,
+          "startFrame": 2659,
+          "endFrame": 2851
+        },
+        {
+          "index": 11,
+          "sahneId": "u23_ozet",
+          "lang": "tr",
+          "text": "Özetle da sonrası çekimli fiil, Nemoj da, bih/bismo/biste ve do sutra ayrıntılarını koru.",
+          "startMs": 95275,
+          "endMs": 103148,
+          "startFrame": 2858,
+          "endFrame": 3094
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23_treba_kopru",
+      "lang": "tr",
+      "text": "Sırpçada tavsiye verirken ton seçimi çok önemlidir: doğrudan öneri için Treba da odmoriš, daha yumuşak ve kibar öneri için Trebalo bi da odmoriš.",
+      "startMs": 220,
+      "endMs": 9057,
+      "startFrame": 7,
+      "endFrame": 272
+    },
+    {
+      "index": 2,
+      "sahneId": "u23_treba_kopru",
+      "lang": "tr",
+      "text": "Her ikisinden sonra da mastar değil da + çekimli şimdiki zaman gelir; daha iyi demek için Bolje je da ve Najbolje je da kullanılır.",
+      "startMs": 9297,
+      "endMs": 17892,
+      "startFrame": 279,
+      "endFrame": 537
+    },
+    {
+      "index": 3,
+      "sahneId": "u23_imperativ_donusum",
+      "lang": "tr",
+      "text": "Olumlu emir kipinde samimi ti için -j veya -i, resmî Vi için -te ekleriz: Probaj! Probajte! Razmisli! Razmislite!",
+      "startMs": 18212,
+      "endMs": 31045,
+      "startFrame": 546,
+      "endFrame": 931
+    },
+    {
+      "index": 4,
+      "sahneId": "u23_imperativ_donusum",
+      "lang": "tr",
+      "text": "Olumsuz emirde ise fiilin başına Nemoj da veya Nemojte da koyarız ve ardından çekimli fiil getiririz: Nemoj da brineš.",
+      "startMs": 31285,
+      "endMs": 39217,
+      "startFrame": 939,
+      "endFrame": 1177
+    },
+    {
+      "index": 5,
+      "sahneId": "u23_potencijal_tahmin",
+      "lang": "tr",
+      "text": "Kendini başkasının yerine koyarken mesto nötr isimdir ve na edatı Lokativ ister; ja için Potencijal klitik bih olur.",
+      "startMs": 39537,
+      "endMs": 48251,
+      "startFrame": 1186,
+      "endFrame": 1448
+    },
+    {
+      "index": 6,
+      "sahneId": "u23_potencijal_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Senin yerinde olsam kabul ederdim cümlesi hangisidir? Birinci seçenek: Da sam ja na tvoj mesto, prihvatio bi. İkinci seçenek: Da sam ja na tvom mestu, prihvatio bih. Hangisi doğru, düşün!",
+      "startMs": 48471,
+      "endMs": 63191,
+      "startFrame": 1454,
+      "endFrame": 1896
+    },
+    {
+      "index": 7,
+      "sahneId": "u23_potencijal_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Da sam ja na tvom mestu, prihvatio bih. Hem Lokativ na tvom mestu hem 1. tekil bih doğrudur.",
+      "startMs": 64741,
+      "endMs": 73075,
+      "startFrame": 1942,
+      "endFrame": 2192
+    },
+    {
+      "index": 8,
+      "sahneId": "u23_dativ_zaman",
+      "lang": "tr",
+      "text": "Öneri sunarken deneyimini po mom iskustvu ya da fikrini po mom mišljenju kalıbıyla başlatabilirsin.",
+      "startMs": 73395,
+      "endMs": 79712,
+      "startFrame": 2202,
+      "endFrame": 2391
+    },
+    {
+      "index": 9,
+      "sahneId": "u23_dativ_zaman",
+      "lang": "tr",
+      "text": "Preporučujem Dativ klitik ti veya vam alır; yarına kadar beklemek ise za sutra değil do sutra diye kurulur.",
+      "startMs": 79952,
+      "endMs": 88309,
+      "startFrame": 2399,
+      "endFrame": 2649
+    },
+    {
+      "index": 10,
+      "sahneId": "u23_ozet",
+      "lang": "tr",
+      "text": "Tavsiyede en kibar omurga Trebalo bi da ve Da sam ja na tvom mestu, prihvatio bih kalıplarıdır.",
+      "startMs": 88629,
+      "endMs": 95035,
+      "startFrame": 2659,
+      "endFrame": 2851
+    },
+    {
+      "index": 11,
+      "sahneId": "u23_ozet",
+      "lang": "tr",
+      "text": "Özetle da sonrası çekimli fiil, Nemoj da, bih/bismo/biste ve do sutra ayrıntılarını koru.",
+      "startMs": 95275,
+      "endMs": 103148,
+      "startFrame": 2858,
+      "endFrame": 3094
+    }
+  ]
+}

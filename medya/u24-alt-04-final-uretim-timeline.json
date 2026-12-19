@@ -1,0 +1,189 @@
+{
+  "id": "u24-alt-04-final-uretim",
+  "unite": "unite-24",
+  "baslik": "Türkçeden Sırpçaya — A2 Final Bütünleme",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 48633,
+  "durationInFrames": 1459,
+  "sahneler": [
+    {
+      "id": "u24a4_zaman",
+      "baslik": "1. Cümle Üretim Hattı",
+      "altyaziBaslik": "klitik → zaman → padež → cinsiyet uyumu",
+      "ornekSr": "Moja mašina je slomljena, pa sam morala da pozovem servis.",
+      "startMs": 220,
+      "endMs": 11820,
+      "startFrame": 7,
+      "endFrame": 355,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u24a4_zaman",
+          "lang": "tr",
+          "text": "Türkçeden Sırpçaya uzun bir cümle üretirken kafanda dört aşamalı kontrol sırası çalıştır.",
+          "startMs": 220,
+          "endMs": 5387,
+          "startFrame": 7,
+          "endFrame": 162
+        },
+        {
+          "index": 2,
+          "sahneId": "u24a4_zaman",
+          "lang": "tr",
+          "text": "Önce klitik yerini sabitle, sonra zamanı seç, ardından edat hâlini ve sıfat cinsiyetini doğrula.",
+          "startMs": 5627,
+          "endMs": 11500,
+          "startFrame": 169,
+          "endFrame": 345
+        }
+      ]
+    },
+    {
+      "id": "u24a4_tahmin",
+      "baslik": "2. Cinsiyet Uyumu Tuzağı",
+      "altyaziBaslik": "slomljena mašina (slomljen değil) · Aktif Tahmin",
+      "ornekSr": "Mašina je slomljena.",
+      "startMs": 11820,
+      "endMs": 36324,
+      "startFrame": 355,
+      "endFrame": 1090,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u24a4_tahmin",
+          "lang": "tr",
+          "text": "Arıza ve duygu sıfatları niteledikleri ismin cinsiyetine mutlaka uyar; mašina dişildir.",
+          "startMs": 11820,
+          "endMs": 17263,
+          "startFrame": 355,
+          "endFrame": 518
+        },
+        {
+          "index": 4,
+          "sahneId": "u24a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Makine bozuk cümlesi hangisidir? Birinci seçenek: Mašina je slomljen. İkinci seçenek: Mašina je slomljena. Hangisi doğru, düşün!",
+          "startMs": 17483,
+          "endMs": 28823,
+          "startFrame": 524,
+          "endFrame": 865
+        },
+        {
+          "index": 5,
+          "sahneId": "u24a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Mašina je slomljena. Dişil isim için {-a} uyumu gerekir.",
+          "startMs": 30373,
+          "endMs": 36004,
+          "startFrame": 911,
+          "endFrame": 1080
+        }
+      ]
+    },
+    {
+      "id": "u24a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "A2 → B1 Geçiş Tamamlandı!",
+      "ornekSr": "Srećna sam što idem dalje na B1 nivo.",
+      "startMs": 36324,
+      "endMs": 48633,
+      "startFrame": 1090,
+      "endFrame": 1459,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u24a4_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: klitik → zaman → padež → cinsiyet sırasını tüm A2 ve B1 cümlelerinde kullan.",
+          "startMs": 36324,
+          "endMs": 42335,
+          "startFrame": 1090,
+          "endFrame": 1270
+        },
+        {
+          "index": 7,
+          "sahneId": "u24a4_ozet",
+          "lang": "tr",
+          "text": "Özetle A2 final üretimini tamamladın; şimdi B1 ünitelerine sağlam bir temelle geçebilirsin.",
+          "startMs": 42575,
+          "endMs": 48273,
+          "startFrame": 1277,
+          "endFrame": 1448
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24a4_zaman",
+      "lang": "tr",
+      "text": "Türkçeden Sırpçaya uzun bir cümle üretirken kafanda dört aşamalı kontrol sırası çalıştır.",
+      "startMs": 220,
+      "endMs": 5387,
+      "startFrame": 7,
+      "endFrame": 162
+    },
+    {
+      "index": 2,
+      "sahneId": "u24a4_zaman",
+      "lang": "tr",
+      "text": "Önce klitik yerini sabitle, sonra zamanı seç, ardından edat hâlini ve sıfat cinsiyetini doğrula.",
+      "startMs": 5627,
+      "endMs": 11500,
+      "startFrame": 169,
+      "endFrame": 345
+    },
+    {
+      "index": 3,
+      "sahneId": "u24a4_tahmin",
+      "lang": "tr",
+      "text": "Arıza ve duygu sıfatları niteledikleri ismin cinsiyetine mutlaka uyar; mašina dişildir.",
+      "startMs": 11820,
+      "endMs": 17263,
+      "startFrame": 355,
+      "endFrame": 518
+    },
+    {
+      "index": 4,
+      "sahneId": "u24a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Makine bozuk cümlesi hangisidir? Birinci seçenek: Mašina je slomljen. İkinci seçenek: Mašina je slomljena. Hangisi doğru, düşün!",
+      "startMs": 17483,
+      "endMs": 28823,
+      "startFrame": 524,
+      "endFrame": 865
+    },
+    {
+      "index": 5,
+      "sahneId": "u24a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Mašina je slomljena. Dişil isim için {-a} uyumu gerekir.",
+      "startMs": 30373,
+      "endMs": 36004,
+      "startFrame": 911,
+      "endFrame": 1080
+    },
+    {
+      "index": 6,
+      "sahneId": "u24a4_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: klitik → zaman → padež → cinsiyet sırasını tüm A2 ve B1 cümlelerinde kullan.",
+      "startMs": 36324,
+      "endMs": 42335,
+      "startFrame": 1090,
+      "endFrame": 1270
+    },
+    {
+      "index": 7,
+      "sahneId": "u24a4_ozet",
+      "lang": "tr",
+      "text": "Özetle A2 final üretimini tamamladın; şimdi B1 ünitelerine sağlam bir temelle geçebilirsin.",
+      "startMs": 42575,
+      "endMs": 48273,
+      "startFrame": 1277,
+      "endFrame": 1448
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u24-alt-03-tuzak-filtre",
+  "unite": "unite-24",
+  "baslik": "A2'nin Sık Tuzaklarını Çöz (Düzeltme + Üretim)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51374,
+  "durationInFrames": 1542,
+  "sahneler": [
+    {
+      "id": "u24a3_kopru",
+      "baslik": "1. Stid me je vs Drago mi je",
+      "altyaziBaslik": "stid + Akuzativ me · drago + Dativ mi · deca su -a",
+      "ornekSr": "Stid me je, ali drago mi je što si došao.",
+      "startMs": 220,
+      "endMs": 14770,
+      "startFrame": 7,
+      "endFrame": 443,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u24a3_kopru",
+          "lang": "tr",
+          "text": "Kişisiz duygular kilitik seçimiyle ayrılır: utanmak Stid me je (Akuzativ), sevinmek ise Drago mi je (Dativ).",
+          "startMs": 220,
+          "endMs": 7318,
+          "startFrame": 7,
+          "endFrame": 220
+        },
+        {
+          "index": 2,
+          "sahneId": "u24a3_kopru",
+          "lang": "tr",
+          "text": "Ayrıca deca (çocuklar) biçim olarak tekil görünse de çoğul fiil ve nötr/çoğul sıfat alır: Deca su tužna.",
+          "startMs": 7558,
+          "endMs": 14450,
+          "startFrame": 227,
+          "endFrame": 434
+        }
+      ]
+    },
+    {
+      "id": "u24a3_tahmin",
+      "baslik": "2. Stid me je vs Stid mi je Tuzağı",
+      "altyaziBaslik": "Stid me je (Akuzativ) · Aktif Tahmin",
+      "ornekSr": "Stid me je zbog greške.",
+      "startMs": 14770,
+      "endMs": 38211,
+      "startFrame": 443,
+      "endFrame": 1146,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u24a3_tahmin",
+          "lang": "tr",
+          "text": "Duygu ifadelerinin yarısı Dativ (Drago mi je) olduğu için stid de Dativ sanılabiliyor.",
+          "startMs": 14770,
+          "endMs": 20524,
+          "startFrame": 443,
+          "endFrame": 616
+        },
+        {
+          "index": 4,
+          "sahneId": "u24a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Utanıyorum cümlesi hangisidir? Birinci seçenek: Stid mi je. İkinci seçenek: Stid me je. Hangisi doğru, düşün!",
+          "startMs": 20744,
+          "endMs": 30844,
+          "startFrame": 622,
+          "endFrame": 925
+        },
+        {
+          "index": 5,
+          "sahneId": "u24a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Stid me je. Stid her zaman Akuzativ me alır.",
+          "startMs": 32394,
+          "endMs": 37891,
+          "startFrame": 972,
+          "endFrame": 1137
+        }
+      ]
+    },
+    {
+      "id": "u24a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Pozvaću te · Stid me je · Deca su tužna · Ana se odmorila",
+      "ornekSr": "Deca su srećna i pozvaću te sutra.",
+      "startMs": 38211,
+      "endMs": 51374,
+      "startFrame": 1146,
+      "endFrame": 1542,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u24a3_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: Pozvaću te, Stid me je, Drago mi je, Deca su tužna.",
+          "startMs": 38211,
+          "endMs": 42974,
+          "startFrame": 1146,
+          "endFrame": 1289
+        },
+        {
+          "index": 7,
+          "sahneId": "u24a3_ozet",
+          "lang": "tr",
+          "text": "Özetle bu dört kalıbı refleks haline getirdiğinde B1'e geçişin pürüzsüz olur; Stid me je, Drago mi je, Pozvaću te, Ana se odmorila.",
+          "startMs": 43214,
+          "endMs": 51054,
+          "startFrame": 1296,
+          "endFrame": 1532
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24a3_kopru",
+      "lang": "tr",
+      "text": "Kişisiz duygular kilitik seçimiyle ayrılır: utanmak Stid me je (Akuzativ), sevinmek ise Drago mi je (Dativ).",
+      "startMs": 220,
+      "endMs": 7318,
+      "startFrame": 7,
+      "endFrame": 220
+    },
+    {
+      "index": 2,
+      "sahneId": "u24a3_kopru",
+      "lang": "tr",
+      "text": "Ayrıca deca (çocuklar) biçim olarak tekil görünse de çoğul fiil ve nötr/çoğul sıfat alır: Deca su tužna.",
+      "startMs": 7558,
+      "endMs": 14450,
+      "startFrame": 227,
+      "endFrame": 434
+    },
+    {
+      "index": 3,
+      "sahneId": "u24a3_tahmin",
+      "lang": "tr",
+      "text": "Duygu ifadelerinin yarısı Dativ (Drago mi je) olduğu için stid de Dativ sanılabiliyor.",
+      "startMs": 14770,
+      "endMs": 20524,
+      "startFrame": 443,
+      "endFrame": 616
+    },
+    {
+      "index": 4,
+      "sahneId": "u24a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Utanıyorum cümlesi hangisidir? Birinci seçenek: Stid mi je. İkinci seçenek: Stid me je. Hangisi doğru, düşün!",
+      "startMs": 20744,
+      "endMs": 30844,
+      "startFrame": 622,
+      "endFrame": 925
+    },
+    {
+      "index": 5,
+      "sahneId": "u24a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Stid me je. Stid her zaman Akuzativ me alır.",
+      "startMs": 32394,
+      "endMs": 37891,
+      "startFrame": 972,
+      "endFrame": 1137
+    },
+    {
+      "index": 6,
+      "sahneId": "u24a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: Pozvaću te, Stid me je, Drago mi je, Deca su tužna.",
+      "startMs": 38211,
+      "endMs": 42974,
+      "startFrame": 1146,
+      "endFrame": 1289
+    },
+    {
+      "index": 7,
+      "sahneId": "u24a3_ozet",
+      "lang": "tr",
+      "text": "Özetle bu dört kalıbı refleks haline getirdiğinde B1'e geçişin pürüzsüz olur; Stid me je, Drago mi je, Pozvaću te, Ana se odmorila.",
+      "startMs": 43214,
+      "endMs": 51054,
+      "startFrame": 1296,
+      "endFrame": 1532
+    }
+  ]
+}

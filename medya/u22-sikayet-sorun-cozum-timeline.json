@@ -1,0 +1,293 @@
+{
+  "id": "u22-sikayet-sorun-cozum",
+  "unite": "unite-22",
+  "baslik": "Şikâyet ve Sorun Bildirme: problem sa, žalim se na, Bozuk Eşya ve Çözüm",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 80504,
+  "durationInFrames": 2416,
+  "sahneler": [
+    {
+      "id": "u22_problem_kopru",
+      "baslik": "1. Imam problem sa",
+      "altyaziBaslik": "problem sa internetom / sa vodom / sa telefonom",
+      "ornekSr": "Imam problem sa internetom i sa grejanjem.",
+      "startMs": 220,
+      "endMs": 14757,
+      "startFrame": 7,
+      "endFrame": 443,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u22_problem_kopru",
+          "lang": "tr",
+          "text": "Bir konuda sorun bildirirken Imam problem sa kalıbı daima Instrumental ister: sa internetom, sa grejanjem, sa vodom.",
+          "startMs": 220,
+          "endMs": 8044,
+          "startFrame": 7,
+          "endFrame": 241
+        },
+        {
+          "index": 2,
+          "sahneId": "u22_problem_kopru",
+          "lang": "tr",
+          "text": "Yumuşak ünsüzlerden sonra ise -em gelir: sa ključem, sa računarom ise -om olur.",
+          "startMs": 8284,
+          "endMs": 14437,
+          "startFrame": 249,
+          "endFrame": 433
+        }
+      ]
+    },
+    {
+      "id": "u22_zalim_donusum",
+      "baslik": "2. žalim se na + Akz",
+      "altyaziBaslik": "Žalim se na uslugu / na buku / na račun",
+      "ornekSr": "Žalim se na lošu uslugu i na visoku cenu.",
+      "startMs": 14757,
+      "endMs": 28772,
+      "startFrame": 443,
+      "endFrame": 863,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u22_zalim_donusum",
+          "lang": "tr",
+          "text": "Bir şeyden şikâyet ederken Žalim se na kalıbı kullanılır ve ardından Akuzativ gelir: na uslugu, na buku, na račun.",
+          "startMs": 14757,
+          "endMs": 22303,
+          "startFrame": 443,
+          "endFrame": 669
+        },
+        {
+          "index": 4,
+          "sahneId": "u22_zalim_donusum",
+          "lang": "tr",
+          "text": "İki kalıbı birbirine karıştırma: problem sa Instrumental, žalim se na ise Akuzativ alır.",
+          "startMs": 22543,
+          "endMs": 28452,
+          "startFrame": 676,
+          "endFrame": 854
+        }
+      ]
+    },
+    {
+      "id": "u22_tahmin",
+      "baslik": "3. Edat & Hâl Tuzağı",
+      "altyaziBaslik": "Žalim se na uslugu · problem sa internetom (Aktif Tahmin)",
+      "ornekSr": "Žalim se na uslugu.",
+      "startMs": 28772,
+      "endMs": 53654,
+      "startFrame": 863,
+      "endFrame": 1610,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u22_tahmin",
+          "lang": "tr",
+          "text": "En sık yapılan hata na veya sa sonrası ismi yalın bırakmaktır.",
+          "startMs": 28772,
+          "endMs": 33710,
+          "startFrame": 863,
+          "endFrame": 1011
+        },
+        {
+          "index": 6,
+          "sahneId": "u22_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Hizmetten şikâyetçiyim cümlesi hangisidir? Birinci seçenek: Žalim se na usluga. İkinci seçenek: Žalim se na uslugu. Hangisi doğru, düşün!",
+          "startMs": 33930,
+          "endMs": 45874,
+          "startFrame": 1018,
+          "endFrame": 1376
+        },
+        {
+          "index": 7,
+          "sahneId": "u22_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Žalim se na uslugu. Žaliti se na dişil isimde -u alır.",
+          "startMs": 47424,
+          "endMs": 53334,
+          "startFrame": 1423,
+          "endFrame": 1600
+        }
+      ]
+    },
+    {
+      "id": "u22_bozuk_zaman",
+      "baslik": "4. Bozuk Eşya & Fiil",
+      "altyaziBaslik": "Lift ne radi · Vrata ne rade · slomljen / slomljena / slomljeno",
+      "ornekSr": "Klima ne radi, a vrata su slomljena.",
+      "startMs": 53654,
+      "endMs": 66644,
+      "startFrame": 1610,
+      "endFrame": 1999,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u22_bozuk_zaman",
+          "lang": "tr",
+          "text": "Eşya bozuk derken özne üçüncü şahıstır: tekil ne radi, çoğul vrata veya lambalar ne rade.",
+          "startMs": 53654,
+          "endMs": 60668,
+          "startFrame": 1610,
+          "endFrame": 1820
+        },
+        {
+          "index": 9,
+          "sahneId": "u22_bozuk_zaman",
+          "lang": "tr",
+          "text": "Sıfat da eşyaya uyar: eril pokvaren, dişil slomljena, nötr slomljeno.",
+          "startMs": 60908,
+          "endMs": 66324,
+          "startFrame": 1827,
+          "endFrame": 1990
+        }
+      ]
+    },
+    {
+      "id": "u22_ozet",
+      "baslik": "5. Ünite 22 Özeti",
+      "altyaziBaslik": "Žao mi je, ali… · povrat novca · u garanciji",
+      "ornekSr": "Ovo je u garanciji, tražim povrat novca.",
+      "startMs": 66644,
+      "endMs": 80504,
+      "startFrame": 1999,
+      "endFrame": 2416,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u22_ozet",
+          "lang": "tr",
+          "text": "Kibarca çözüm istemek için Žao mi je, ali…, Tražim povrat novca. ve Ovo je u garanciji. kalıplarını kullan.",
+          "startMs": 66644,
+          "endMs": 74018,
+          "startFrame": 1999,
+          "endFrame": 2221
+        },
+        {
+          "index": 11,
+          "sahneId": "u22_ozet",
+          "lang": "tr",
+          "text": "Özetle problem sa + Inst, žalim se na + Akz ve ne radi / ne rade.",
+          "startMs": 74258,
+          "endMs": 80144,
+          "startFrame": 2228,
+          "endFrame": 2404
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u22_problem_kopru",
+      "lang": "tr",
+      "text": "Bir konuda sorun bildirirken Imam problem sa kalıbı daima Instrumental ister: sa internetom, sa grejanjem, sa vodom.",
+      "startMs": 220,
+      "endMs": 8044,
+      "startFrame": 7,
+      "endFrame": 241
+    },
+    {
+      "index": 2,
+      "sahneId": "u22_problem_kopru",
+      "lang": "tr",
+      "text": "Yumuşak ünsüzlerden sonra ise -em gelir: sa ključem, sa računarom ise -om olur.",
+      "startMs": 8284,
+      "endMs": 14437,
+      "startFrame": 249,
+      "endFrame": 433
+    },
+    {
+      "index": 3,
+      "sahneId": "u22_zalim_donusum",
+      "lang": "tr",
+      "text": "Bir şeyden şikâyet ederken Žalim se na kalıbı kullanılır ve ardından Akuzativ gelir: na uslugu, na buku, na račun.",
+      "startMs": 14757,
+      "endMs": 22303,
+      "startFrame": 443,
+      "endFrame": 669
+    },
+    {
+      "index": 4,
+      "sahneId": "u22_zalim_donusum",
+      "lang": "tr",
+      "text": "İki kalıbı birbirine karıştırma: problem sa Instrumental, žalim se na ise Akuzativ alır.",
+      "startMs": 22543,
+      "endMs": 28452,
+      "startFrame": 676,
+      "endFrame": 854
+    },
+    {
+      "index": 5,
+      "sahneId": "u22_tahmin",
+      "lang": "tr",
+      "text": "En sık yapılan hata na veya sa sonrası ismi yalın bırakmaktır.",
+      "startMs": 28772,
+      "endMs": 33710,
+      "startFrame": 863,
+      "endFrame": 1011
+    },
+    {
+      "index": 6,
+      "sahneId": "u22_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hizmetten şikâyetçiyim cümlesi hangisidir? Birinci seçenek: Žalim se na usluga. İkinci seçenek: Žalim se na uslugu. Hangisi doğru, düşün!",
+      "startMs": 33930,
+      "endMs": 45874,
+      "startFrame": 1018,
+      "endFrame": 1376
+    },
+    {
+      "index": 7,
+      "sahneId": "u22_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Žalim se na uslugu. Žaliti se na dişil isimde -u alır.",
+      "startMs": 47424,
+      "endMs": 53334,
+      "startFrame": 1423,
+      "endFrame": 1600
+    },
+    {
+      "index": 8,
+      "sahneId": "u22_bozuk_zaman",
+      "lang": "tr",
+      "text": "Eşya bozuk derken özne üçüncü şahıstır: tekil ne radi, çoğul vrata veya lambalar ne rade.",
+      "startMs": 53654,
+      "endMs": 60668,
+      "startFrame": 1610,
+      "endFrame": 1820
+    },
+    {
+      "index": 9,
+      "sahneId": "u22_bozuk_zaman",
+      "lang": "tr",
+      "text": "Sıfat da eşyaya uyar: eril pokvaren, dişil slomljena, nötr slomljeno.",
+      "startMs": 60908,
+      "endMs": 66324,
+      "startFrame": 1827,
+      "endFrame": 1990
+    },
+    {
+      "index": 10,
+      "sahneId": "u22_ozet",
+      "lang": "tr",
+      "text": "Kibarca çözüm istemek için Žao mi je, ali…, Tražim povrat novca. ve Ovo je u garanciji. kalıplarını kullan.",
+      "startMs": 66644,
+      "endMs": 74018,
+      "startFrame": 1999,
+      "endFrame": 2221
+    },
+    {
+      "index": 11,
+      "sahneId": "u22_ozet",
+      "lang": "tr",
+      "text": "Özetle problem sa + Inst, žalim se na + Akz ve ne radi / ne rade.",
+      "startMs": 74258,
+      "endMs": 80144,
+      "startFrame": 2228,
+      "endFrame": 2404
+    }
+  ]
+}

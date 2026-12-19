@@ -1,0 +1,189 @@
+{
+  "id": "u21-alt-03-plan-kaliplari",
+  "unite": "unite-21",
+  "baslik": "Plan Kalıpları — da + Prezent ve o + Lokativ",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 53738,
+  "durationInFrames": 1613,
+  "sahneler": [
+    {
+      "id": "u21a3_kopru",
+      "baslik": "1. da + prezent vs o + Lok",
+      "altyaziBaslik": "planiram da učim · sanjam o putovanju",
+      "ornekSr": "Planiram da učim i sanjam o putovanju.",
+      "startMs": 220,
+      "endMs": 15330,
+      "startFrame": 7,
+      "endFrame": 460,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u21a3_kopru",
+          "lang": "tr",
+          "text": "Eylem planı bildirirken planiram da, nameravam da sonrasında mutlaka çekimli fiil kullanılır: Planiram da radim.",
+          "startMs": 220,
+          "endMs": 7329,
+          "startFrame": 7,
+          "endFrame": 220
+        },
+        {
+          "index": 2,
+          "sahneId": "u21a3_kopru",
+          "lang": "tr",
+          "text": "Bir şeyin hayalini kurmak veya düşünmek ise o edatı + Lokativ ister: Sanjam o moru. ve Razmišljam o poslu.",
+          "startMs": 7569,
+          "endMs": 15010,
+          "startFrame": 227,
+          "endFrame": 450
+        }
+      ]
+    },
+    {
+      "id": "u21a3_tahmin",
+      "baslik": "2. sanjam o + Lokativ Tuzağı",
+      "altyaziBaslik": "sanjam o poslu (posao değil) · Aktif Tahmin",
+      "ornekSr": "Razmišljam o novom poslu.",
+      "startMs": 15330,
+      "endMs": 39655,
+      "startFrame": 460,
+      "endFrame": 1190,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u21a3_tahmin",
+          "lang": "tr",
+          "text": "o edatı Türkçedeki hakkında gibi çalışır ve daima Lokativ ister.",
+          "startMs": 15330,
+          "endMs": 19339,
+          "startFrame": 460,
+          "endFrame": 580
+        },
+        {
+          "index": 4,
+          "sahneId": "u21a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İş hakkında düşünüyorum cümlesi hangisidir? Birinci seçenek: Razmišljam o posao. İkinci seçenek: Razmišljam o poslu. Hangisi doğru, düşün!",
+          "startMs": 19559,
+          "endMs": 31377,
+          "startFrame": 587,
+          "endFrame": 941
+        },
+        {
+          "index": 5,
+          "sahneId": "u21a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Razmišljam o poslu. Hem oynak a düşer hem Lokativ -u gelir.",
+          "startMs": 32927,
+          "endMs": 39335,
+          "startFrame": 988,
+          "endFrame": 1180
+        }
+      ]
+    },
+    {
+      "id": "u21a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "planiram da · o + Lokativ",
+      "ornekSr": "Nameravam da se preselim.",
+      "startMs": 39655,
+      "endMs": 53738,
+      "startFrame": 1190,
+      "endFrame": 1613,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u21a3_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: fiil gelirse da + prezent, isim gelirse o + Lokativ.",
+          "startMs": 39655,
+          "endMs": 45176,
+          "startFrame": 1190,
+          "endFrame": 1355
+        },
+        {
+          "index": 7,
+          "sahneId": "u21a3_ozet",
+          "lang": "tr",
+          "text": "Özetle Planiram da putujem ve Sanjam o putovanju. Ayrıca Nameravam da učim srpski ve Razmišljam o poslu.",
+          "startMs": 45416,
+          "endMs": 53418,
+          "startFrame": 1362,
+          "endFrame": 1603
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21a3_kopru",
+      "lang": "tr",
+      "text": "Eylem planı bildirirken planiram da, nameravam da sonrasında mutlaka çekimli fiil kullanılır: Planiram da radim.",
+      "startMs": 220,
+      "endMs": 7329,
+      "startFrame": 7,
+      "endFrame": 220
+    },
+    {
+      "index": 2,
+      "sahneId": "u21a3_kopru",
+      "lang": "tr",
+      "text": "Bir şeyin hayalini kurmak veya düşünmek ise o edatı + Lokativ ister: Sanjam o moru. ve Razmišljam o poslu.",
+      "startMs": 7569,
+      "endMs": 15010,
+      "startFrame": 227,
+      "endFrame": 450
+    },
+    {
+      "index": 3,
+      "sahneId": "u21a3_tahmin",
+      "lang": "tr",
+      "text": "o edatı Türkçedeki hakkında gibi çalışır ve daima Lokativ ister.",
+      "startMs": 15330,
+      "endMs": 19339,
+      "startFrame": 460,
+      "endFrame": 580
+    },
+    {
+      "index": 4,
+      "sahneId": "u21a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İş hakkında düşünüyorum cümlesi hangisidir? Birinci seçenek: Razmišljam o posao. İkinci seçenek: Razmišljam o poslu. Hangisi doğru, düşün!",
+      "startMs": 19559,
+      "endMs": 31377,
+      "startFrame": 587,
+      "endFrame": 941
+    },
+    {
+      "index": 5,
+      "sahneId": "u21a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Razmišljam o poslu. Hem oynak a düşer hem Lokativ -u gelir.",
+      "startMs": 32927,
+      "endMs": 39335,
+      "startFrame": 988,
+      "endFrame": 1180
+    },
+    {
+      "index": 6,
+      "sahneId": "u21a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: fiil gelirse da + prezent, isim gelirse o + Lokativ.",
+      "startMs": 39655,
+      "endMs": 45176,
+      "startFrame": 1190,
+      "endFrame": 1355
+    },
+    {
+      "index": 7,
+      "sahneId": "u21a3_ozet",
+      "lang": "tr",
+      "text": "Özetle Planiram da putujem ve Sanjam o putovanju. Ayrıca Nameravam da učim srpski ve Razmišljam o poslu.",
+      "startMs": 45416,
+      "endMs": 53418,
+      "startFrame": 1362,
+      "endFrame": 1603
+    }
+  ]
+}

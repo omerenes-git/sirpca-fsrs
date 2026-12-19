@@ -1,0 +1,189 @@
+{
+  "id": "u24-alt-02-padez-sentezi",
+  "unite": "unite-24",
+  "baslik": "Padež ve Edat Sentezi — Genitiv, Dativ, Akuzativ, Instrumental, Lokativ",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52511,
+  "durationInFrames": 1576,
+  "sahneler": [
+    {
+      "id": "u24a2_donusum",
+      "baslik": "1. Hâl Tetikleyicileri",
+      "altyaziBaslik": "Gen · Aku · Ins · Lok",
+      "ornekSr": "Kafa sa mlekom bez šećera, u Beogradu.",
+      "startMs": 220,
+      "endMs": 14450,
+      "startFrame": 7,
+      "endFrame": 434,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u24a2_donusum",
+          "lang": "tr",
+          "text": "Edatlar ve fiiller ismi yönetir: bez, pre, posle, bojim se → Genitiv; žaliti se na ve yön → Akuzativ.",
+          "startMs": 220,
+          "endMs": 7688,
+          "startFrame": 7,
+          "endFrame": 231
+        },
+        {
+          "index": 2,
+          "sahneId": "u24a2_donusum",
+          "lang": "tr",
+          "text": "sa, baviti se → Instrumental; durulan yer u/na, po ve na mestu → Lokativ.",
+          "startMs": 7928,
+          "endMs": 14130,
+          "startFrame": 238,
+          "endFrame": 424
+        }
+      ]
+    },
+    {
+      "id": "u24a2_tahmin",
+      "baslik": "2. sa + Instrumental Tuzağı",
+      "altyaziBaslik": "sa internetom (sa internet değil) · Aktif Tahmin",
+      "ornekSr": "Imam problem sa internetom.",
+      "startMs": 14450,
+      "endMs": 39404,
+      "startFrame": 434,
+      "endFrame": 1182,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u24a2_tahmin",
+          "lang": "tr",
+          "text": "Birliktelik edatı sa her zaman Instrumental ek ister; isim yalın kalamaz.",
+          "startMs": 14450,
+          "endMs": 19347,
+          "startFrame": 434,
+          "endFrame": 580
+        },
+        {
+          "index": 4,
+          "sahneId": "u24a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İnternetle sorunum var cümlesi hangisidir? Birinci seçenek: Imam problem sa internet. İkinci seçenek: Imam problem sa internetom. Hangisi doğru, düşün!",
+          "startMs": 19567,
+          "endMs": 32046,
+          "startFrame": 587,
+          "endFrame": 961
+        },
+        {
+          "index": 5,
+          "sahneId": "u24a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Imam problem sa internetom. Eril isim {-om} eki alır.",
+          "startMs": 33596,
+          "endMs": 39084,
+          "startFrame": 1008,
+          "endFrame": 1173
+        }
+      ]
+    },
+    {
+      "id": "u24a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Gen -a · Aku -u · Ins -om · Lok -u",
+      "ornekSr": "Bavim se fudbalom i živim u Beogradu.",
+      "startMs": 39404,
+      "endMs": 52511,
+      "startFrame": 1182,
+      "endFrame": 1576,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u24a2_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: bojim se aviona, bavim se fudbalom, u Beogradu.",
+          "startMs": 39404,
+          "endMs": 43838,
+          "startFrame": 1182,
+          "endFrame": 1315
+        },
+        {
+          "index": 7,
+          "sahneId": "u24a2_ozet",
+          "lang": "tr",
+          "text": "Özetle her edatı ve fiili kendi hâl ekiyle birlikte hatırla; örneğin pre posla, bez šećera, sa mlekom, na uslugu, u Beogradu.",
+          "startMs": 44078,
+          "endMs": 52191,
+          "startFrame": 1322,
+          "endFrame": 1566
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u24a2_donusum",
+      "lang": "tr",
+      "text": "Edatlar ve fiiller ismi yönetir: bez, pre, posle, bojim se → Genitiv; žaliti se na ve yön → Akuzativ.",
+      "startMs": 220,
+      "endMs": 7688,
+      "startFrame": 7,
+      "endFrame": 231
+    },
+    {
+      "index": 2,
+      "sahneId": "u24a2_donusum",
+      "lang": "tr",
+      "text": "sa, baviti se → Instrumental; durulan yer u/na, po ve na mestu → Lokativ.",
+      "startMs": 7928,
+      "endMs": 14130,
+      "startFrame": 238,
+      "endFrame": 424
+    },
+    {
+      "index": 3,
+      "sahneId": "u24a2_tahmin",
+      "lang": "tr",
+      "text": "Birliktelik edatı sa her zaman Instrumental ek ister; isim yalın kalamaz.",
+      "startMs": 14450,
+      "endMs": 19347,
+      "startFrame": 434,
+      "endFrame": 580
+    },
+    {
+      "index": 4,
+      "sahneId": "u24a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İnternetle sorunum var cümlesi hangisidir? Birinci seçenek: Imam problem sa internet. İkinci seçenek: Imam problem sa internetom. Hangisi doğru, düşün!",
+      "startMs": 19567,
+      "endMs": 32046,
+      "startFrame": 587,
+      "endFrame": 961
+    },
+    {
+      "index": 5,
+      "sahneId": "u24a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Imam problem sa internetom. Eril isim {-om} eki alır.",
+      "startMs": 33596,
+      "endMs": 39084,
+      "startFrame": 1008,
+      "endFrame": 1173
+    },
+    {
+      "index": 6,
+      "sahneId": "u24a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: bojim se aviona, bavim se fudbalom, u Beogradu.",
+      "startMs": 39404,
+      "endMs": 43838,
+      "startFrame": 1182,
+      "endFrame": 1315
+    },
+    {
+      "index": 7,
+      "sahneId": "u24a2_ozet",
+      "lang": "tr",
+      "text": "Özetle her edatı ve fiili kendi hâl ekiyle birlikte hatırla; örneğin pre posla, bez šećera, sa mlekom, na uslugu, u Beogradu.",
+      "startMs": 44078,
+      "endMs": 52191,
+      "startFrame": 1322,
+      "endFrame": 1566
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "surum": 3,
+  "id": "u21-alt-01-futur-yazim",
+  "unite": "unite-21",
+  "sahneler": [
+    {
+      "id": "u21a1_kopru",
+      "baslik": "1. Bitişik vs Ayrı",
+      "altyaziBaslik": "radiću (-ti) vs ići ću (-ći)",
+      "ornekSr": "Učiću srpski i ići ću u biblioteku.",
+      "startMs": 220,
+      "endMs": 10422,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Futur I Yazım Kuralı",
+        "etiket": "son harflere bak: -ti / -ći",
+        "trParca": "Okuyacağım / Geleceğim →",
+        "trFiil": "Učiću / Doći ću",
+        "slotlar": [
+          {
+            "metin": "radiću",
+            "alt": "-ti bitişik",
+            "rol": "acc",
+            "gosterMs": 446
+          },
+          {
+            "metin": "biću",
+            "alt": "biti → biću",
+            "rol": "ok",
+            "gosterMs": 2996
+          },
+          {
+            "metin": "ići ću",
+            "alt": "-ći ayrı",
+            "rol": "warn",
+            "gosterMs": 5546
+          }
+        ],
+        "parantezBaslik": "Özne başta: Ja ću učiti. / Ja ću ići.",
+        "parantezBasMs": 7565,
+        "parantezBitMs": 8891
+      }
+    },
+    {
+      "id": "u21a1_tahmin",
+      "baslik": "2. Bitişik -ći Tuzağı",
+      "altyaziBaslik": "ići ću (ićiću değil) · Aktif Tahmin",
+      "ornekSr": "Ići ću u centar.",
+      "startMs": 10422,
+      "endMs": 32844,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ -ći Bitiştirilmez",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ićiću",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " u centar.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 10702
+          },
+          {
+            "baslik": "✓ Ayrı: Ići ću",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Ići ću",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " u centar.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15186
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Merkeze gideceğim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ićiću u centar."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ići ću u centar."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! -ći fiilinde yardımcı ayrı: Ići ću u centar.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Ićiću yanlıştır → Ići ću u centar.",
+          "kilitDurum": "Cevap: Ići ću u centar.",
+          "kilitMesaj": "Cevap: Ići ću u centar.",
+          "soruBasMs": 14725,
+          "geriSayimBasMs": 25943,
+          "geriSayimBitMs": 27493,
+          "cevapBasMs": 27493
+        }
+      }
+    },
+    {
+      "id": "u21a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "radiću · ići ću · Ja ću raditi",
+      "ornekSr": "Biću tamo u šest sati.",
+      "startMs": 32844,
+      "endMs": 52504,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "-ti Bitişik",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "radiću · učiću · biću · živeću",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 33080
+          },
+          {
+            "baslik": "-ći Ayrı",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "ići ću · doći ću · naći ću · ući ću",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 37995
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 46998,
+        "ozetParcalar": [
+          {
+            "metin": "-ti bitişik",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-ći ayrı",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21a1_kopru",
+      "lang": "tr",
+      "text": "Öznesiz cümlede -ti bitişik yazılır: radiću, učiću, biću.",
+      "startMs": 220,
+      "endMs": 4768
+    },
+    {
+      "index": 2,
+      "sahneId": "u21a1_kopru",
+      "lang": "tr",
+      "text": "-ći ile biten fiillerde yardımcı hep ayrı durur: ići ću, doći ću, ući ću.",
+      "startMs": 5008,
+      "endMs": 10102
+    },
+    {
+      "index": 3,
+      "sahneId": "u21a1_tahmin",
+      "lang": "tr",
+      "text": "Tüm fiilleri bitişik yazma refleksi -ći fiillerinde hata üretir.",
+      "startMs": 10422,
+      "endMs": 14505
+    },
+    {
+      "index": 4,
+      "sahneId": "u21a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Merkeze gideceğim cümlesi hangisidir? Birinci seçenek: Ićiću u centar. İkinci seçenek: Ići ću u centar. Hangisi doğru, düşün!",
+      "startMs": 14725,
+      "endMs": 25943
+    },
+    {
+      "index": 5,
+      "sahneId": "u21a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ići ću u centar. -ći fiilinde boşluk zorunludur.",
+      "startMs": 27493,
+      "endMs": 32524
+    },
+    {
+      "index": 6,
+      "sahneId": "u21a1_ozet",
+      "lang": "tr",
+      "text": "biti fiilinin geleceği biću, bićeš, biće şeklinde birleşir.",
+      "startMs": 32844,
+      "endMs": 37671
+    },
+    {
+      "index": 7,
+      "sahneId": "u21a1_ozet",
+      "lang": "tr",
+      "text": "Özetle -ti bitişik, -ći ayrı yazılır: radiću, učiću, čitaću ama ići ću, doći ću, reći ću. Özne koyduğunda yardımcı ikinci konuma geçer: Ja ću raditi danas i sutra ću ići rano u kancelariju.",
+      "startMs": 37911,
+      "endMs": 52184
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "-ti / -ći Yazım Seçici",
+    "aciklama": "Şahsı ve fiili seç.",
+    "gruplar": [
+      {
+        "etiket": "Şahıs",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "ja"
+          },
+          {
+            "id": "mi",
+            "etiket": "mi"
+          }
+        ]
+      },
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "uciti",
+            "etiket": "učiti (-ti)"
+          },
+          {
+            "id": "doci",
+            "etiket": "doći (-ći)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|uciti": {
+        "sr": "Učiću svaki dan.",
+        "cins": "eril",
+        "vurgu": "Učiću",
+        "tr": "Her gün çalışacağım.",
+        "kural": "-ti bitişik."
+      },
+      "ja|doci": {
+        "sr": "Doći ću sutra.",
+        "cins": "eril",
+        "vurgu": "Doći ću",
+        "tr": "Yarın geleceğim.",
+        "kural": "-ći ayrı."
+      },
+      "mi|uciti": {
+        "sr": "Učićemo zajedno.",
+        "cins": "eril",
+        "vurgu": "Učićemo",
+        "tr": "Birlikte çalışacağız.",
+        "kural": "1. çoğul bitişik."
+      },
+      "mi|doci": {
+        "sr": "Doći ćemo zajedno.",
+        "cins": "eril",
+        "vurgu": "Doći ćemo",
+        "tr": "Birlikte geleceğiz.",
+        "kural": "1. çoğul ayrı."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Her gün Sırpça çalışacağım.",
+        "kelimeler": [
+          "Učiću",
+          "srpski",
+          "svaki",
+          "dan."
+        ],
+        "kural": "-ti düşer, bitişik učiću."
+      },
+      {
+        "tr": "Yarın beraber geleceğiz.",
+        "kelimeler": [
+          "Sutra",
+          "ćemo",
+          "doći",
+          "zajedno."
+        ],
+        "kural": "Sutra + ćemo 2. sırada."
+      }
+    ]
+  }
+}

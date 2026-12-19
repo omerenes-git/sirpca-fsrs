@@ -1,0 +1,320 @@
+{
+  "surum": 3,
+  "id": "u22-alt-04-kibar-cozum",
+  "unite": "unite-22",
+  "sahneler": [
+    {
+      "id": "u22a4_kopru",
+      "baslik": "1. Kibar Giriş & Çözüm",
+      "altyaziBaslik": "Žao mi je, ali… · povrat novca · u garanciji",
+      "ornekSr": "Žao mi je, ali tražim povrat novca.",
+      "startMs": 220,
+      "endMs": 13423,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Nazik Şikâyet & Çözüm Kalıpları",
+        "etiket": "Kibar ton + net talep",
+        "trParca": "Para iadesi →",
+        "trFiil": "povrat novca",
+        "slotlar": [
+          {
+            "metin": "Žao mi je, ali…",
+            "alt": "kibar giriş",
+            "rol": "acc",
+            "gosterMs": 445
+          },
+          {
+            "metin": "u garanciji",
+            "alt": "u + Lokativ",
+            "rol": "warn",
+            "gosterMs": 3746
+          },
+          {
+            "metin": "povrat novca",
+            "alt": "Genitiv novca",
+            "rol": "ok",
+            "gosterMs": 7046
+          }
+        ],
+        "parantezBaslik": "novac → Genitiv: novca (oynak a düşer!)",
+        "parantezBasMs": 9725,
+        "parantezBitMs": 11443
+      }
+    },
+    {
+      "id": "u22a4_tahmin",
+      "baslik": "2. povrat novca Tuzağı",
+      "altyaziBaslik": "povrat novca (povrat novac değil) · Aktif Tahmin",
+      "ornekSr": "Tražim povrat novca.",
+      "startMs": 13423,
+      "endMs": 35549,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ novac Yalın Kalamaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Tražim povrat ",
+                "rol": "notr"
+              },
+              {
+                "metin": "novac",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 13709
+          },
+          {
+            "baslik": "✓ Genitiv: novca",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Tražim povrat ",
+                "rol": "notr"
+              },
+              {
+                "metin": "novca",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 18134
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Para iadesi istiyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Tražim povrat novac."
+            },
+            {
+              "id": "dogru",
+              "metin": "Tražim povrat novca."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! novac Genitivde novca olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! povrat novac değil → povrat novca.",
+          "kilitDurum": "Cevap: Tražim povrat novca.",
+          "kilitMesaj": "Cevap: Tražim povrat novca.",
+          "soruBasMs": 18493,
+          "geriSayimBasMs": 30497,
+          "geriSayimBitMs": 32047,
+          "cevapBasMs": 32047
+        }
+      }
+    },
+    {
+      "id": "u22a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "povrat novca · u garanciji · menadžer",
+      "ornekSr": "Mogu li da govorim sa menadžerom?",
+      "startMs": 35549,
+      "endMs": 51992,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "İade & Garanti",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Tražim povrat novca. · Ovo je u garanciji.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35776
+          },
+          {
+            "baslik": "Yönetici & Ton",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "sa menadžerom · Sa svim poštovanjem",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 39886
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 47388,
+        "ozetParcalar": [
+          {
+            "metin": "povrat novca",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u garanciji",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sa menadžerom",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u22a4_kopru",
+      "lang": "tr",
+      "text": "Resmî ama nazik şikâyete Žao mi je, ali… veya Sa svim poštovanjem… ile başla.",
+      "startMs": 220,
+      "endMs": 6384
+    },
+    {
+      "index": 2,
+      "sahneId": "u22a4_kopru",
+      "lang": "tr",
+      "text": "Çözüm olarak Tražim povrat novca., Ovo je u garanciji. ve Mogu li da govorim sa menadžerom? de.",
+      "startMs": 6624,
+      "endMs": 13103
+    },
+    {
+      "index": 3,
+      "sahneId": "u22a4_tahmin",
+      "lang": "tr",
+      "text": "İade isterken novac kelimesi Genitiv biçimine girip novca olur.",
+      "startMs": 13423,
+      "endMs": 18273
+    },
+    {
+      "index": 4,
+      "sahneId": "u22a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Para iadesi istiyorum cümlesi hangisidir? Birinci seçenek: Tražim povrat novac. İkinci seçenek: Tražim povrat novca. Hangisi doğru, düşün!",
+      "startMs": 18493,
+      "endMs": 30497
+    },
+    {
+      "index": 5,
+      "sahneId": "u22a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Tražim povrat novca.",
+      "startMs": 32047,
+      "endMs": 35229
+    },
+    {
+      "index": 6,
+      "sahneId": "u22a4_ozet",
+      "lang": "tr",
+      "text": "Yönetici isterken sa Instrumental getirir: sa menadžerom.",
+      "startMs": 35549,
+      "endMs": 39702
+    },
+    {
+      "index": 7,
+      "sahneId": "u22a4_ozet",
+      "lang": "tr",
+      "text": "Özetle nazik giriş + povrat novca / u garanciji en etkili çözümdür; örneğin Izvinite, telefon je još u garanciji, želim zamenu ili povrat novca odmah, molim.",
+      "startMs": 39942,
+      "endMs": 51672
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Çözüm Talebi Seçici",
+    "aciklama": "Durumu ve talebi seç.",
+    "gruplar": [
+      {
+        "etiket": "Giriş",
+        "secenekler": [
+          {
+            "id": "kibar",
+            "etiket": "Žao mi je, ali"
+          },
+          {
+            "id": "resmi",
+            "etiket": "Sa svim poštovanjem"
+          }
+        ]
+      },
+      {
+        "etiket": "Talep",
+        "secenekler": [
+          {
+            "id": "iade",
+            "etiket": "Para iadesi"
+          },
+          {
+            "id": "mudur",
+            "etiket": "Yönetici"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "kibar|iade": {
+        "sr": "Žao mi je, ali tražim povrat novca.",
+        "cins": "eril",
+        "vurgu": "povrat novca",
+        "tr": "Üzgünüm ama para iadesi istiyorum.",
+        "kural": "Genitiv novca."
+      },
+      "kibar|mudur": {
+        "sr": "Žao mi je, mogu li da govorim sa menadžerom?",
+        "cins": "eril",
+        "vurgu": "sa menadžerom",
+        "tr": "Üzgünüm, yöneticiyle görüşebilir miyim?",
+        "kural": "sa + Instrumental."
+      },
+      "resmi|iade": {
+        "sr": "Sa svim poštovanjem, tražim povrat novca.",
+        "cins": "eril",
+        "vurgu": "povrat novca",
+        "tr": "Tüm saygımla para iadesi talep ediyorum.",
+        "kural": "Resmî kalıp."
+      },
+      "resmi|mudur": {
+        "sr": "Sa svim poštovanjem, želim da pričam sa menadžerom.",
+        "cins": "eril",
+        "vurgu": "sa menadžerom",
+        "tr": "Tüm saygımla yöneticiyle konuşmak istiyorum.",
+        "kural": "sa + Instrumental."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu ürün garanti kapsamında.",
+        "kelimeler": [
+          "Ovaj",
+          "proizvod",
+          "je",
+          "u",
+          "garanciji."
+        ],
+        "kural": "u + Lokativ garanciji."
+      },
+      {
+        "tr": "Yöneticiyle konuşabilir miyim?",
+        "kelimeler": [
+          "Mogu",
+          "li",
+          "da",
+          "govorim",
+          "sa",
+          "menadžerom?"
+        ],
+        "kural": "sa + Instrumental menadžerom."
+      }
+    ]
+  }
+}

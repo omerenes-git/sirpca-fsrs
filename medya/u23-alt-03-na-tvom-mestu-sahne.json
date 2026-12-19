@@ -1,0 +1,335 @@
+{
+  "surum": 3,
+  "id": "u23-alt-03-na-tvom-mestu",
+  "unite": "unite-23",
+  "sahneler": [
+    {
+      "id": "u23a3_kopru",
+      "baslik": "1. Potencijal Kişi Ekleri",
+      "altyaziBaslik": "ja bih · ti bi · on bi · mi bismo · vi biste · oni bi",
+      "ornekSr": "Mi bismo prihvatili, a ja bih razmislio.",
+      "startMs": 220,
+      "endMs": 13471,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Potencijal Yardımcı Fiil Tablosu",
+        "etiket": "klitik 2. konum · olumsuz ne bih başta olabilir",
+        "trParca": "Biz kabul ederdik →",
+        "trFiil": "Prihvatili bismo",
+        "slotlar": [
+          {
+            "metin": "ja bih",
+            "alt": "1. tekil",
+            "rol": "acc",
+            "gosterMs": 423
+          },
+          {
+            "metin": "mi bismo",
+            "alt": "1. çoğul",
+            "rol": "ok",
+            "gosterMs": 3736
+          },
+          {
+            "metin": "vi biste",
+            "alt": "2. çoğul",
+            "rol": "warn",
+            "gosterMs": 7049
+          }
+        ],
+        "parantezBaslik": "✗ *mi bi / *vi bi / *Bih prihvatio → ✓ mi bismo / vi biste / Prihvatio bih.",
+        "parantezBasMs": 9760,
+        "parantezBitMs": 11483
+      }
+    },
+    {
+      "id": "u23a3_tahmin",
+      "baslik": "2. bismo & Klitik Yeri Tuzağı",
+      "altyaziBaslik": "Prihvatio bih (Bih prihvatio değil) · Aktif Tahmin",
+      "ornekSr": "Prihvatio bih ovu ponudu.",
+      "startMs": 13471,
+      "endMs": 38828,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ bih Cümle Başında Olamaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Bih",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " prihvatio ovu ponudu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13750
+          },
+          {
+            "baslik": "✓ Wackernagel 2. Konum",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Prihvatio ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bih",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ovu ponudu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18822
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Bu teklifi kabul ederdim (erkek)'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Bih prihvatio ovu ponudu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Prihvatio bih ovu ponudu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Prihvatio bih ovu ponudu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! bih başta duramaz → Prihvatio bih ovu ponudu.",
+          "kilitDurum": "Cevap: Prihvatio bih ovu ponudu.",
+          "kilitMesaj": "Cevap: Prihvatio bih ovu ponudu.",
+          "soruBasMs": 18764,
+          "geriSayimBasMs": 31302,
+          "geriSayimBitMs": 32852,
+          "cevapBasMs": 32852
+        }
+      }
+    },
+    {
+      "id": "u23a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "na tvom mestu · ja bih · mi bismo · ne bih",
+      "ornekSr": "Ne bih otišao bez plana.",
+      "startMs": 38828,
+      "endMs": 50683,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Koşul Başlangıcı",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "na tvom mestu · na vašem mestu (Lokativ)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39061
+          },
+          {
+            "baslik": "Potencijal Sırası",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Ja bih… · Prihvatio bih · Ne bih…",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42025
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 47363,
+        "ozetParcalar": [
+          {
+            "metin": "na tvom mestu",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "bih / bismo / biste",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23a3_kopru",
+      "lang": "tr",
+      "text": "Standart Sırpçada Potencijal yardımcı fiili kişiye göre değişir: ja bih, mi bismo, vi biste.",
+      "startMs": 220,
+      "endMs": 6189
+    },
+    {
+      "index": 2,
+      "sahneId": "u23a3_kopru",
+      "lang": "tr",
+      "text": "Bunlar klitiktir, cümle başında kalamaz: Prihvatio bih. ama olumsuz Ne bih prihvatio başta olabilir.",
+      "startMs": 6429,
+      "endMs": 13151
+    },
+    {
+      "index": 3,
+      "sahneId": "u23a3_tahmin",
+      "lang": "tr",
+      "text": "bih, bismo ve biste kısa yardımcıdır; cümlenin ilk kelimesi olamaz.",
+      "startMs": 13471,
+      "endMs": 18544
+    },
+    {
+      "index": 4,
+      "sahneId": "u23a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu teklifi kabul ederdim cümlesi hangisidir? Birinci seçenek: Bih prihvatio ovu ponudu. İkinci seçenek: Prihvatio bih ovu ponudu. Hangisi doğru, düşün!",
+      "startMs": 18764,
+      "endMs": 31302
+    },
+    {
+      "index": 5,
+      "sahneId": "u23a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Prihvatio bih ovu ponudu. Yardımcı fiil ikinci konuma geçer.",
+      "startMs": 32852,
+      "endMs": 38508
+    },
+    {
+      "index": 6,
+      "sahneId": "u23a3_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: Da sam ja na tvom mestu, Prihvatila bih, Mi bismo ostali.",
+      "startMs": 38828,
+      "endMs": 43613
+    },
+    {
+      "index": 7,
+      "sahneId": "u23a3_ozet",
+      "lang": "tr",
+      "text": "Özetle na tvom mestu Lokativini ve bih / bismo / biste eklerini eksiksiz yaz.",
+      "startMs": 43853,
+      "endMs": 50363
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Potencijal Kişi Seçici",
+    "aciklama": "Özneyi ve olumlu/olumsuzu seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "ja (erkek)"
+          },
+          {
+            "id": "mi",
+            "etiket": "mi (çoğul)"
+          },
+          {
+            "id": "vi",
+            "etiket": "vi (çoğul)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kip",
+        "secenekler": [
+          {
+            "id": "poz",
+            "etiket": "Olumlu"
+          },
+          {
+            "id": "neg",
+            "etiket": "Olumsuz"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|poz": {
+        "sr": "Prihvatio bih.",
+        "cins": "eril",
+        "vurgu": "bih",
+        "tr": "Kabul ederdim.",
+        "kural": "bih 2. konumda."
+      },
+      "ja|neg": {
+        "sr": "Ne bih prihvatio.",
+        "cins": "eril",
+        "vurgu": "Ne bih",
+        "tr": "Kabul etmezdim.",
+        "kural": "ne bih başta durabilir."
+      },
+      "mi|poz": {
+        "sr": "Prihvatili bismo.",
+        "cins": "eril",
+        "vurgu": "bismo",
+        "tr": "Kabul ederdik.",
+        "kural": "1. çoğul = bismo."
+      },
+      "mi|neg": {
+        "sr": "Ne bismo prihvatili.",
+        "cins": "eril",
+        "vurgu": "Ne bismo",
+        "tr": "Kabul etmezdik.",
+        "kural": "Olumsuz ne bismo."
+      },
+      "vi|poz": {
+        "sr": "Prihvatili biste.",
+        "cins": "eril",
+        "vurgu": "biste",
+        "tr": "Kabul ederdiniz.",
+        "kural": "2. çoğul = biste."
+      },
+      "vi|neg": {
+        "sr": "Ne biste prihvatili.",
+        "cins": "eril",
+        "vurgu": "Ne biste",
+        "tr": "Kabul etmezdiniz.",
+        "kural": "Olumsuz ne biste."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Biz bunu kabul ederdik.",
+        "kelimeler": [
+          "Mi",
+          "bismo",
+          "to",
+          "prihvatili."
+        ],
+        "kural": "1. çoğul bismo (bi değil)."
+      },
+      {
+        "tr": "Ben bunu yapmazdım. (kadın)",
+        "kelimeler": [
+          "Ne",
+          "bih",
+          "to",
+          "uradila."
+        ],
+        "kural": "ne bih başta + dişil -la."
+      }
+    ]
+  }
+}

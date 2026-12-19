@@ -1,0 +1,317 @@
+{
+  "surum": 3,
+  "id": "u23-alt-04-preporucujem-deneyim",
+  "unite": "unite-23",
+  "sahneler": [
+    {
+      "id": "u23a4_kopru",
+      "baslik": "1. Deneyim & Dativ Öneri",
+      "altyaziBaslik": "po mom iskustvu · po mom mišljenju · preporučujem ti/vam",
+      "ornekSr": "Po mom mišljenju, preporučujem vam da probate ovaj kurs.",
+      "startMs": 220,
+      "endMs": 13565,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Tavsiye Çerçeveleri & Dativ",
+        "etiket": "po + Lokativ · preporučujem + Dativ",
+        "trParca": "Tavsiye için sağ ol →",
+        "trFiil": "Hvala na savetu",
+        "slotlar": [
+          {
+            "metin": "po mom iskustvu",
+            "alt": "tecrübeme göre",
+            "rol": "acc",
+            "gosterMs": 432
+          },
+          {
+            "metin": "preporučujem ti/vam",
+            "alt": "sana / size",
+            "rol": "ok",
+            "gosterMs": 3768
+          },
+          {
+            "metin": "hvala na savetu",
+            "alt": "na + Lokativ",
+            "rol": "warn",
+            "gosterMs": 7104
+          }
+        ],
+        "parantezBaslik": "preporučujem ti knjigu (Akuzativ) / da čitaš (da + prez.)",
+        "parantezBasMs": 9828,
+        "parantezBitMs": 11563
+      }
+    },
+    {
+      "id": "u23a4_tahmin",
+      "baslik": "2. preporučujem + Dativ Tuzağı",
+      "altyaziBaslik": "preporučujem ti (te değil) · Aktif Tahmin",
+      "ornekSr": "Preporučujem ti ovaj film.",
+      "startMs": 13565,
+      "endMs": 39415,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ te Akuzativdir",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Preporučujem ",
+                "rol": "notr"
+              },
+              {
+                "metin": "te",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ovaj film.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13844
+          },
+          {
+            "baslik": "✓ Doğru: Dativ ti / vam",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Preporučujem ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ti",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ovaj film.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 19014
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Sana bu filmi öneriyorum'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Preporučujem te ovaj film."
+            },
+            {
+              "id": "dogru",
+              "metin": "Preporučujem ti ovaj film."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! preporučujem ti / vam (Dativ).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! preporučujem te yanlıştır → ti.",
+          "kilitDurum": "Cevap: Preporučujem ti ovaj film.",
+          "kilitMesaj": "Cevap: Preporučujem ti ovaj film.",
+          "soruBasMs": 19399,
+          "geriSayimBasMs": 31847,
+          "geriSayimBitMs": 33397,
+          "cevapBasMs": 33397
+        }
+      }
+    },
+    {
+      "id": "u23a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "po mom iskustvu · preporučujem ti/vam · hvala na savetu",
+      "ornekSr": "Hvala na savetu, razmisliću.",
+      "startMs": 39415,
+      "endMs": 52433,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Görüş Girişi",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "po mom iskustvu · po mom mišljenju",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39637
+          },
+          {
+            "baslik": "Öneri & Teşekkür",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "preporučujem ti/vam · hvala na savetu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42891
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 48787,
+        "ozetParcalar": [
+          {
+            "metin": "po + Lok",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "preporučujem + Dat",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23a4_kopru",
+      "lang": "tr",
+      "text": "Kişisel tecrübe veya görüş belirtirken po + Lokativ sabit kalıplarını kullanırız: po mom iskustvu ve po mom mišljenju.",
+      "startMs": 220,
+      "endMs": 8201
+    },
+    {
+      "index": 2,
+      "sahneId": "u23a4_kopru",
+      "lang": "tr",
+      "text": "Preporučujem fiili ise önerdiğimiz kişiyi Dativ alır: ti ya da vam.",
+      "startMs": 8441,
+      "endMs": 13245
+    },
+    {
+      "index": 3,
+      "sahneId": "u23a4_tahmin",
+      "lang": "tr",
+      "text": "Preporučiti (önermek) bir kişiye yönelir, bu yüzden te değil Dativ ti ister.",
+      "startMs": 13565,
+      "endMs": 19179
+    },
+    {
+      "index": 4,
+      "sahneId": "u23a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sana bu filmi öneriyorum cümlesi hangisidir? Birinci seçenek: Preporučujem te ovaj film. İkinci seçenek: Preporučujem ti ovaj film. Hangisi doğru, düşün!",
+      "startMs": 19399,
+      "endMs": 31847
+    },
+    {
+      "index": 5,
+      "sahneId": "u23a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Preporučujem ti ovaj film. Dolaylı tümleç Dativ ti olur.",
+      "startMs": 33397,
+      "endMs": 39095
+    },
+    {
+      "index": 6,
+      "sahneId": "u23a4_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: po mom iskustvu, preporučujem vam, hvala na savetu.",
+      "startMs": 39415,
+      "endMs": 44017
+    },
+    {
+      "index": 7,
+      "sahneId": "u23a4_ozet",
+      "lang": "tr",
+      "text": "Özetle tavsiye teşekkürünü hvala na savetu diye veriyoruz; ayrıca Hvala vam na pomoći ve Razmisliću o tome.",
+      "startMs": 44257,
+      "endMs": 52113
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Öneri Kalıbı Seçici",
+    "aciklama": "Girişi ve kişiyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Giriş",
+        "secenekler": [
+          {
+            "id": "isk",
+            "etiket": "Tecrübeme göre"
+          },
+          {
+            "id": "mis",
+            "etiket": "Bence"
+          }
+        ]
+      },
+      {
+        "etiket": "Kişi",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "sana (ti)"
+          },
+          {
+            "id": "vam",
+            "etiket": "size (vam)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "isk|ti": {
+        "sr": "Po mom iskustvu, preporučujem ti ovu knjigu.",
+        "cins": "eril",
+        "vurgu": "ti",
+        "tr": "Tecrübeme göre sana bu kitabı öneririm.",
+        "kural": "po + Lokativ + Dativ ti."
+      },
+      "isk|vam": {
+        "sr": "Po mom iskustvu, preporučujem vam ovu knjigu.",
+        "cins": "eril",
+        "vurgu": "vam",
+        "tr": "Tecrübeme göre size bu kitabı öneririm.",
+        "kural": "Resmî Dativ vam."
+      },
+      "mis|ti": {
+        "sr": "Po mom mišljenju, preporučujem ti da ideš.",
+        "cins": "eril",
+        "vurgu": "ti da ideš",
+        "tr": "Bence gitmeni öneririm.",
+        "kural": "Dativ + da + prezent."
+      },
+      "mis|vam": {
+        "sr": "Po mom mišljenju, preporučujem vam da idete.",
+        "cins": "eril",
+        "vurgu": "vam da idete",
+        "tr": "Bence gitmenizi öneririm.",
+        "kural": "Resmî Dativ + da + prezent."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Tavsiye için teşekkürler, düşüneceğim.",
+        "kelimeler": [
+          "Hvala",
+          "na",
+          "savetu,",
+          "razmisliću."
+        ],
+        "kural": "hvala na savetu + Futur I."
+      },
+      {
+        "tr": "Sana bu restoranı öneriyorum.",
+        "kelimeler": [
+          "Preporučujem",
+          "ti",
+          "ovaj",
+          "restoran."
+        ],
+        "kural": "preporučujem + Dativ ti + Akuzativ."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u21-alt-02-olumsuz-soru-futur",
+  "unite": "unite-21",
+  "baslik": "Olumsuz (neću) ve Soru (Da li ćeš / Hoćeš li)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 55316,
+  "durationInFrames": 1660,
+  "sahneler": [
+    {
+      "id": "u21a2_donusum",
+      "baslik": "1. Olumsuz & Soru",
+      "altyaziBaslik": "neću + mastar · Da li ćeš / Hoćeš li",
+      "ornekSr": "Hoćeš li doći? Neću moći.",
+      "startMs": 220,
+      "endMs": 13640,
+      "startFrame": 7,
+      "endFrame": 409,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u21a2_donusum",
+          "lang": "tr",
+          "text": "Olumsuz gelecek zaman ne + ću kaynaşmasıyla oluşur: neću, nećeš, neće, nećemo, nećete, neće.",
+          "startMs": 220,
+          "endMs": 7792,
+          "startFrame": 7,
+          "endFrame": 234
+        },
+        {
+          "index": 2,
+          "sahneId": "u21a2_donusum",
+          "lang": "tr",
+          "text": "Soru için Da li ćeš…?, daha doğal ve samimi soruda ise Hoćeš li…? kullanılır.",
+          "startMs": 8032,
+          "endMs": 13320,
+          "startFrame": 241,
+          "endFrame": 400
+        }
+      ]
+    },
+    {
+      "id": "u21a2_tahmin",
+      "baslik": "2. ne ću & Ćeš Tuzağı",
+      "altyaziBaslik": "Neću (ne ću değil) · Hoćeš li · Aktif Tahmin",
+      "ornekSr": "Neću ići večeras.",
+      "startMs": 13640,
+      "endMs": 37412,
+      "startFrame": 409,
+      "endFrame": 1122,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u21a2_tahmin",
+          "lang": "tr",
+          "text": "neću tek kelimedir; ayrıca soru başında kısa ćeš kullanılmaz.",
+          "startMs": 13640,
+          "endMs": 18216,
+          "startFrame": 409,
+          "endFrame": 546
+        },
+        {
+          "index": 4,
+          "sahneId": "u21a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bu akşam gitmeyeceğim cümlesi hangisidir? Birinci seçenek: Ne ću ići večeras. İkinci seçenek: Neću ići večeras. Hangisi doğru, düşün!",
+          "startMs": 18436,
+          "endMs": 30208,
+          "startFrame": 553,
+          "endFrame": 906
+        },
+        {
+          "index": 5,
+          "sahneId": "u21a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Neću ići večeras. Olumsuz ek daima bitişik yazılır.",
+          "startMs": 31758,
+          "endMs": 37092,
+          "startFrame": 953,
+          "endFrame": 1113
+        }
+      ]
+    },
+    {
+      "id": "u21a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "neću · Da li ćeš · Hoćeš li",
+      "ornekSr": "Hoćete li ostati duže?",
+      "startMs": 37412,
+      "endMs": 55316,
+      "startFrame": 1122,
+      "endFrame": 1660,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u21a2_ozet",
+          "lang": "tr",
+          "text": "Kibar soru için Hoćete li veya Da li ćete kullan.",
+          "startMs": 37412,
+          "endMs": 41487,
+          "startFrame": 1122,
+          "endFrame": 1245
+        },
+        {
+          "index": 7,
+          "sahneId": "u21a2_ozet",
+          "lang": "tr",
+          "text": "Özetle neću bitişiktir, soruda Hoćeš li başa gelir; örneğin Neću kasniti sutra. Da li ćeš doći? Hoćeš li ostati sa nama? biçimlerini yüksek sesle tekrar et.",
+          "startMs": 41727,
+          "endMs": 54996,
+          "startFrame": 1252,
+          "endFrame": 1650
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u21a2_donusum",
+      "lang": "tr",
+      "text": "Olumsuz gelecek zaman ne + ću kaynaşmasıyla oluşur: neću, nećeš, neće, nećemo, nećete, neće.",
+      "startMs": 220,
+      "endMs": 7792,
+      "startFrame": 7,
+      "endFrame": 234
+    },
+    {
+      "index": 2,
+      "sahneId": "u21a2_donusum",
+      "lang": "tr",
+      "text": "Soru için Da li ćeš…?, daha doğal ve samimi soruda ise Hoćeš li…? kullanılır.",
+      "startMs": 8032,
+      "endMs": 13320,
+      "startFrame": 241,
+      "endFrame": 400
+    },
+    {
+      "index": 3,
+      "sahneId": "u21a2_tahmin",
+      "lang": "tr",
+      "text": "neću tek kelimedir; ayrıca soru başında kısa ćeš kullanılmaz.",
+      "startMs": 13640,
+      "endMs": 18216,
+      "startFrame": 409,
+      "endFrame": 546
+    },
+    {
+      "index": 4,
+      "sahneId": "u21a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu akşam gitmeyeceğim cümlesi hangisidir? Birinci seçenek: Ne ću ići večeras. İkinci seçenek: Neću ići večeras. Hangisi doğru, düşün!",
+      "startMs": 18436,
+      "endMs": 30208,
+      "startFrame": 553,
+      "endFrame": 906
+    },
+    {
+      "index": 5,
+      "sahneId": "u21a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Neću ići večeras. Olumsuz ek daima bitişik yazılır.",
+      "startMs": 31758,
+      "endMs": 37092,
+      "startFrame": 953,
+      "endFrame": 1113
+    },
+    {
+      "index": 6,
+      "sahneId": "u21a2_ozet",
+      "lang": "tr",
+      "text": "Kibar soru için Hoćete li veya Da li ćete kullan.",
+      "startMs": 37412,
+      "endMs": 41487,
+      "startFrame": 1122,
+      "endFrame": 1245
+    },
+    {
+      "index": 7,
+      "sahneId": "u21a2_ozet",
+      "lang": "tr",
+      "text": "Özetle neću bitişiktir, soruda Hoćeš li başa gelir; örneğin Neću kasniti sutra. Da li ćeš doći? Hoćeš li ostati sa nama? biçimlerini yüksek sesle tekrar et.",
+      "startMs": 41727,
+      "endMs": 54996,
+      "startFrame": 1252,
+      "endFrame": 1650
+    }
+  ]
+}

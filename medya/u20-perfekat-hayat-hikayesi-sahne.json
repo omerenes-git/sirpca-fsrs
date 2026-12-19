@@ -1,0 +1,513 @@
+{
+  "surum": 3,
+  "id": "u20-perfekat-hayat-hikayesi",
+  "unite": "unite-20",
+  "sahneler": [
+    {
+      "id": "u20_ortac_kopru",
+      "baslik": "1. Düzenli & Düzensiz Perfekat",
+      "altyaziBaslik": "radio / radila · išao / došao / rekao / jeo / pio",
+      "ornekSr": "Juče sam došao rano i rekao sam sve.",
+      "startMs": 220,
+      "endMs": 18673,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Perfekat: Düzenli & Düzensiz Ortaçlar",
+        "etiket": "ići→išao · doći→došao · reći→rekao",
+        "trParca": "Geldim / Söyledim →",
+        "trFiil": "došao/rekla sam",
+        "slotlar": [
+          {
+            "metin": "išao / išla",
+            "alt": "ići (gitmek)",
+            "rol": "acc",
+            "gosterMs": 462
+          },
+          {
+            "metin": "došao / došla",
+            "alt": "doći (gelmek)",
+            "rol": "ok",
+            "gosterMs": 5075
+          },
+          {
+            "metin": "rekao / rekla",
+            "alt": "reći (söylemek)",
+            "rol": "warn",
+            "gosterMs": 9687
+          }
+        ],
+        "parantezBaslik": "✗ Išaoću → ✓ Išao sam. · ✗ Rekao je? Da, rekao je.",
+        "parantezBasMs": 13506,
+        "parantezBitMs": 15904
+      }
+    },
+    {
+      "id": "u20_olumsuz_donusum",
+      "baslik": "2. Soru, Olumsuz & se",
+      "altyaziBaslik": "Da li si radio? · Jesi li bio? · Nisam se odmarao · Odmarao se",
+      "ornekSr": "Nisam se javio juče, ali Marko se javio.",
+      "startMs": 18673,
+      "endMs": 35918,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Olumlu ↔ Olumsuz ↔ Soru (Dönüşlü se ile)",
+        "durumlar": [
+          {
+            "ms": 18673,
+            "etiket": "3. Tekil Dönüşlü: Olumlu vs Olumsuz",
+            "aciklama": "Olumluda je düşer, olumsuzda nije kalır.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Odmorio se. / Udala se.",
+                "alt": "je yok!",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "Nije se odmorio.",
+                "alt": "nije kalır",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 27296,
+            "etiket": "Soru Biçimleri",
+            "aciklama": "Da li + kısa yardımcı / Vurgulu Jesi li.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Da li si video?",
+                "alt": "genel soru",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Jesi li video?",
+                "alt": "canlı konuşma",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u20_pre_tahmin",
+      "baslik": "3. Pre / Posle Tuzağı",
+      "altyaziBaslik": "pre dve godine (Genitiv!) · Aktif Tahmin",
+      "ornekSr": "Preselio sam se pre dve godine.",
+      "startMs": 35918,
+      "endMs": 63583,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ godina Eril Değil",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ pre ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dva godine",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 36196
+          },
+          {
+            "baslik": "✓ pre + Dişil Genitiv",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ pre ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dve godine",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 41729
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'İki yıl önce taşındım'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Preselio sam se pre dva godine."
+            },
+            {
+              "id": "dogru",
+              "metin": "Preselio sam se pre dve godine."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! godina dişil olduğu için pre dve godine denir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! dva godine yanlıştır → pre dve godine.",
+          "kilitDurum": "Cevap: Preselio sam se pre dve godine.",
+          "kilitMesaj": "Cevap: Preselio sam se pre dve godine.",
+          "soruBasMs": 41449,
+          "geriSayimBasMs": 54175,
+          "geriSayimBitMs": 55725,
+          "cevapBasMs": 55725
+        }
+      }
+    },
+    {
+      "id": "u20_dok_zaman",
+      "baslik": "4. Dok & Sıralama",
+      "altyaziBaslik": "dok sam radio · već · tek · upravo · nedavno",
+      "ornekSr": "Dok sam studirao, živeo sam u domu; upravo sam diplomirao.",
+      "startMs": 63583,
+      "endMs": 79434,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Hayat Hikâyesi Zaman Çizgisi",
+        "etiket": "pre + Gen → dok + Perfekat → upravo / tek / već",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Öncesi (pre + Gen)",
+            "ornekSr": "pre pet godina",
+            "gosterMs": 63810
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Süreç (dok)",
+            "ornekSr": "Dok sam učio…",
+            "gosterMs": 67772
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Yakın An",
+            "ornekSr": "upravo · nedavno · već",
+            "gosterMs": 71735
+          }
+        ]
+      }
+    },
+    {
+      "id": "u20_ozet",
+      "baslik": "5. Ünite 20 Özeti",
+      "altyaziBaslik": "došao/rekla · Nije se · pre dve godine · dok sam",
+      "ornekSr": "Pre tri godine sam došao u Beograd i već govorim srpski.",
+      "startMs": 79434,
+      "endMs": 94961,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Düzensiz Ortaçlar",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "išao/išla · došao/došla · rekao/rekla",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 79688
+          },
+          {
+            "baslik": "Zaman & Bağlaç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "pre dve godine · dok sam… · upravo · nedavno",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 83569
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 20 ALTIN ÖZET",
+        "ozetGosterMs": 90613,
+        "ozetParcalar": [
+          {
+            "metin": "düzensiz -ao",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "pre/posle + Gen",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dok + Perfekat",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u20_ortac_kopru",
+      "lang": "tr",
+      "text": "Hayat hikâyesi anlatırken en sık kullanılan düzensiz ortaçları sabitle: išao/išla, došao/došla, rekao/rekla, video/videla.",
+      "startMs": 220,
+      "endMs": 10709
+    },
+    {
+      "index": 2,
+      "sahneId": "u20_ortac_kopru",
+      "lang": "tr",
+      "text": "Yardımcı fiil sam, si, je, smo, ste, su daima ikinci konumdadır; je yalnız üçüncü tekil dönüşlüde düşer.",
+      "startMs": 10949,
+      "endMs": 18353
+    },
+    {
+      "index": 3,
+      "sahneId": "u20_olumsuz_donusum",
+      "lang": "tr",
+      "text": "Geçmiş zamanda soru kurmanın iki doğal yolu vardır: Da li si bio u Nišu? ve kısa vurgulu Jesi li bio u Nišu?",
+      "startMs": 18673,
+      "endMs": 25570
+    },
+    {
+      "index": 4,
+      "sahneId": "u20_olumsuz_donusum",
+      "lang": "tr",
+      "text": "Olumsuzda nisam, nisi, nije başta durabilir; üçüncü tekil dönüşlü olumluda je düşer (Rodio se), olumsuzda ise korunur (Nije se rodio.)",
+      "startMs": 25810,
+      "endMs": 35598
+    },
+    {
+      "index": 5,
+      "sahneId": "u20_pre_tahmin",
+      "lang": "tr",
+      "text": "Zaman edatları pre ve posle her zaman Genitiv ister; sayı uyumu da değişir.",
+      "startMs": 35918,
+      "endMs": 41229
+    },
+    {
+      "index": 6,
+      "sahneId": "u20_pre_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İki yıl önce taşındım cümlesi hangisidir? Birinci seçenek: Preselio sam se pre dva godine. İkinci seçenek: Preselio sam se pre dve godine. Hangisi doğru, düşün!",
+      "startMs": 41449,
+      "endMs": 54175
+    },
+    {
+      "index": 7,
+      "sahneId": "u20_pre_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Preselio sam se pre dve godine. Çünkü godina dişildir ve iki sayısı dve olur.",
+      "startMs": 55725,
+      "endMs": 63263
+    },
+    {
+      "index": 8,
+      "sahneId": "u20_dok_zaman",
+      "lang": "tr",
+      "text": "İki eş zamanlı geçmiş eylemi dok ile bağlarız: Dok sam studirao, radio sam u kafiću.",
+      "startMs": 63583,
+      "endMs": 69582
+    },
+    {
+      "index": 9,
+      "sahneId": "u20_dok_zaman",
+      "lang": "tr",
+      "text": "Hayat hikâyesinde akışı nedavno (yakın zamanda), upravo (az önce), već (zaten/bile) ve tek (ancak/yeni) ile canlı tutarız.",
+      "startMs": 69822,
+      "endMs": 79114
+    },
+    {
+      "index": 10,
+      "sahneId": "u20_ozet",
+      "lang": "tr",
+      "text": "Düzensiz ortaçlarda išao/došao/rekao üçlüsü ve pre/posle + Genitiv her zaman elinin altında olsun.",
+      "startMs": 79434,
+      "endMs": 88278
+    },
+    {
+      "index": 11,
+      "sahneId": "u20_ozet",
+      "lang": "tr",
+      "text": "Özetle geçmiş hikâyelerini dok, prvo, posle toga ve na kraju ile akıcı kuruyoruz.",
+      "startMs": 88518,
+      "endMs": 94601
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hayat Hikâyesi & Perfekat Laboratuvarı",
+    "aciklama": "Özneyi ve zaman yapısını seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "erkek",
+            "etiket": "Erkek (ja)"
+          },
+          {
+            "id": "kadin",
+            "etiket": "Kadın (ja)"
+          },
+          {
+            "id": "on",
+            "etiket": "O (3. tekil)"
+          }
+        ]
+      },
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "duzensiz",
+            "etiket": "Düzensiz ortaç"
+          },
+          {
+            "id": "donuslu",
+            "etiket": "Dönüşlü (se)"
+          },
+          {
+            "id": "zaman",
+            "etiket": "pre / posle"
+          },
+          {
+            "id": "dok",
+            "etiket": "dok / upravo"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "erkek|duzensiz": {
+        "sr": "Došao sam rano i rekao istinu.",
+        "cins": "eril",
+        "vurgu": "Došao / rekao",
+        "tr": "Erken geldim ve gerçeği söyledim.",
+        "kural": "Düzensiz -ao ortaçlar."
+      },
+      "erkek|donuslu": {
+        "sr": "Preselio sam se pre dve godine.",
+        "cins": "eril",
+        "vurgu": "sam se",
+        "tr": "İki yıl önce taşındım.",
+        "kural": "sam + se 2. sırada."
+      },
+      "erkek|zaman": {
+        "sr": "Posle posla sam otišao kući.",
+        "cins": "eril",
+        "vurgu": "Posle posla",
+        "tr": "İşten sonra eve gittim.",
+        "kural": "posle + Genitiv posla."
+      },
+      "erkek|dok": {
+        "sr": "Dok sam studirao, živeo sam ovde.",
+        "cins": "eril",
+        "vurgu": "Dok sam",
+        "tr": "Okurken burada yaşadım.",
+        "kural": "Eş zamanlı geçmiş."
+      },
+      "kadin|duzensiz": {
+        "sr": "Došla sam kasno i otišla kući.",
+        "cins": "disil",
+        "vurgu": "Došla / otišla",
+        "tr": "Geç geldim ve eve gittim.",
+        "kural": "Dişil ortaç -la."
+      },
+      "kadin|donuslu": {
+        "sr": "Odmorila sam se posle puta.",
+        "cins": "disil",
+        "vurgu": "sam se",
+        "tr": "Yoldan sonra dinlendim.",
+        "kural": "sam + se + dişil -la."
+      },
+      "kadin|zaman": {
+        "sr": "Diplomirala sam pre tri godine.",
+        "cins": "disil",
+        "vurgu": "pre tri godine",
+        "tr": "Üç yıl önce mezun oldum.",
+        "kural": "pre + Genitiv tri godine."
+      },
+      "kadin|dok": {
+        "sr": "Upravo sam stigla iz Turske.",
+        "cins": "disil",
+        "vurgu": "Upravo sam",
+        "tr": "Az önce Türkiye'den geldim.",
+        "kural": "upravo = az önce."
+      },
+      "on|duzensiz": {
+        "sr": "Rekao je da je video film.",
+        "cins": "eril",
+        "vurgu": "Rekao je",
+        "tr": "Filmi gördüğünü söyledi.",
+        "kural": "Normal fiilde je kalır."
+      },
+      "on|donuslu": {
+        "sr": "Oženio se prošle godine.",
+        "cins": "eril",
+        "vurgu": "Oženio se",
+        "tr": "Geçen yıl evlendi.",
+        "kural": "3. tekil dönüşlüde je düşer."
+      },
+      "on|zaman": {
+        "sr": "Posle dve nedelje našao je stan.",
+        "cins": "eril",
+        "vurgu": "dve nedelje",
+        "tr": "İki hafta sonra daire buldu.",
+        "kural": "posle + dişil Genitiv."
+      },
+      "on|dok": {
+        "sr": "Nije se javio dok sam čekao.",
+        "cins": "eril",
+        "vurgu": "Nije se",
+        "tr": "Beklerken haber vermedi.",
+        "kural": "Olumsuz dönüşlüde nije kalır."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İki yıl önce Belgrad'a taşındım. (erkek)",
+        "kelimeler": [
+          "Preselio",
+          "sam",
+          "se",
+          "u",
+          "Beograd",
+          "pre",
+          "dve",
+          "godine."
+        ],
+        "kural": "sam se 2. konum; pre dve godine."
+      },
+      {
+        "tr": "Üniversitede okurken küçük bir dairede yaşadım. (erkek)",
+        "kelimeler": [
+          "Dok",
+          "sam",
+          "studirao,",
+          "živeo",
+          "sam",
+          "u",
+          "malom",
+          "stanu."
+        ],
+        "kural": "dok + Perfekat + Lokativ."
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "surum": 3,
+  "id": "u23-alt-02-imperativ-nemoj",
+  "unite": "unite-23",
+  "sahneler": [
+    {
+      "id": "u23a2_donusum",
+      "baslik": "1. Olumlu ↔ Nemoj da",
+      "altyaziBaslik": "ti: -j/-i, Nemoj da · Vi: -te, Nemojte da",
+      "ornekSr": "Probaj ovo, ali nemoj da žuriš.",
+      "startMs": 220,
+      "endMs": 16000,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Emir Kipi Dönüşümü",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Olumlu Emir (ti / Vi)",
+            "aciklama": "ti: -j/-i · Vi: -te.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Probaj! / Razmisli!",
+                "alt": "samimi (ti)",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Probajte! / Razmislite!",
+                "alt": "resmî (Vi)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 8109,
+            "etiket": "Olumsuz Emir (Nemoj / Nemojte)",
+            "aciklama": "da + çekimli prezent.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Nemoj da brineš!",
+                "alt": "samimi (ti)",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Nemojte da brinete!",
+                "alt": "resmî (Vi)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u23a2_tahmin",
+      "baslik": "2. Nemoj + da Tuzağı",
+      "altyaziBaslik": "Nemoj da brineš (Nemoj brineš değil) · Aktif Tahmin",
+      "ornekSr": "Nemoj da brineš.",
+      "startMs": 16000,
+      "endMs": 40428,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ da Bağlacı Eksik",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Nemoj ",
+                "rol": "notr"
+              },
+              {
+                "metin": "brineš.",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 16296
+          },
+          {
+            "baslik": "✓ Nemoj da + prezent",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Nemoj ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da brineš.",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 21182
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Endişelenme!'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Nemoj brineš."
+            },
+            {
+              "id": "dogru",
+              "metin": "Nemoj da brineš."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Nemoj da brineš.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! da atlanmaz → Nemoj da brineš.",
+          "kilitDurum": "Cevap: Nemoj da brineš.",
+          "kilitMesaj": "Cevap: Nemoj da brineš.",
+          "soruBasMs": 21541,
+          "geriSayimBasMs": 32247,
+          "geriSayimBitMs": 33797,
+          "cevapBasMs": 33797
+        }
+      }
+    },
+    {
+      "id": "u23a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Probaj! / Probajte! · Nemoj da / Nemojte da",
+      "ornekSr": "Odmorite se i nemojte da radite kasno.",
+      "startMs": 40428,
+      "endMs": 57870,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Samimi (ti)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Probaj! · Idi! · Nemoj da brineš!",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 40678
+          },
+          {
+            "baslik": "Resmî (Vi)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Probajte! · Idite! · Nemojte da brinete!",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 45038
+          }
+        ],
+        "ozetBaslik": "KISA ÖZET",
+        "ozetGosterMs": 52986,
+        "ozetParcalar": [
+          {
+            "metin": "-j / -i / -te",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Nemoj da + prez.",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u23a2_donusum",
+      "lang": "tr",
+      "text": "Olumlu emirde -j veya -i kullanırız: Probaj!, Razmisli!, Odmori se!; resmîde ise sonuna -te gelir.",
+      "startMs": 220,
+      "endMs": 8149
+    },
+    {
+      "index": 2,
+      "sahneId": "u23a2_donusum",
+      "lang": "tr",
+      "text": "Olumsuz emirde ise fiilin önüne Nemoj da ya da Nemojte da ekleriz ve da bağlacını asla atlamayız.",
+      "startMs": 8389,
+      "endMs": 15680
+    },
+    {
+      "index": 3,
+      "sahneId": "u23a2_tahmin",
+      "lang": "tr",
+      "text": "Olumsuz emirde Nemoj sonrası da bağlacını unutmak en yaygın hatadır.",
+      "startMs": 16000,
+      "endMs": 21321
+    },
+    {
+      "index": 4,
+      "sahneId": "u23a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Endişelenme cümlesi hangisidir? Birinci seçenek: Nemoj brineš. İkinci seçenek: Nemoj da brineš. Hangisi doğru, düşün!",
+      "startMs": 21541,
+      "endMs": 32247
+    },
+    {
+      "index": 5,
+      "sahneId": "u23a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Nemoj da brineš. Nemoj her zaman da + prezent ile devam eder.",
+      "startMs": 33797,
+      "endMs": 40108
+    },
+    {
+      "index": 6,
+      "sahneId": "u23a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: samimi Odmori se! Nemoj da žuriš!, resmî Odmorite se! Nemojte da žurite!",
+      "startMs": 40428,
+      "endMs": 49134
+    },
+    {
+      "index": 7,
+      "sahneId": "u23a2_ozet",
+      "lang": "tr",
+      "text": "Özetle Nemoj da kalıbı günlük tavsiyenin en doğal olumsuz biçimidir; örneğin Nemoj da brineš ve resmî Nemojte da žurite.",
+      "startMs": 49374,
+      "endMs": 57550
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Emir Kipi Dönüştürücü",
+    "aciklama": "Kipi ve hitabı seç.",
+    "gruplar": [
+      {
+        "etiket": "Kip",
+        "secenekler": [
+          {
+            "id": "poz",
+            "etiket": "Olumlu"
+          },
+          {
+            "id": "neg",
+            "etiket": "Olumsuz"
+          }
+        ]
+      },
+      {
+        "etiket": "Hitap",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "Samimi (ti)"
+          },
+          {
+            "id": "vi",
+            "etiket": "Resmî (Vi)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "poz|ti": {
+        "sr": "Odmori se malo!",
+        "cins": "eril",
+        "vurgu": "Odmori se",
+        "tr": "Biraz dinlen!",
+        "kural": "-i + dönüşlü se."
+      },
+      "poz|vi": {
+        "sr": "Odmorite se malo!",
+        "cins": "eril",
+        "vurgu": "Odmorite se",
+        "tr": "Biraz dinlenin!",
+        "kural": "-ite + se."
+      },
+      "neg|ti": {
+        "sr": "Nemoj da žuriš!",
+        "cins": "eril",
+        "vurgu": "Nemoj da",
+        "tr": "Acele etme!",
+        "kural": "Nemoj + da + 2. tekil."
+      },
+      "neg|vi": {
+        "sr": "Nemojte da žurite!",
+        "cins": "eril",
+        "vurgu": "Nemojte da",
+        "tr": "Acele etmeyin!",
+        "kural": "Nemojte + da + 2. çoğul."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Acele etme, biraz dinlen! (sen)",
+        "kelimeler": [
+          "Nemoj",
+          "da",
+          "žuriš,",
+          "odmori",
+          "se",
+          "malo!"
+        ],
+        "kural": "Nemoj da + prezent; Odmori se."
+      },
+      {
+        "tr": "Lütfen geç kalmayın! (siz)",
+        "kelimeler": [
+          "Molim",
+          "vas,",
+          "nemojte",
+          "da",
+          "kasnite!"
+        ],
+        "kural": "Nemojte da + 2. çoğul."
+      }
+    ]
+  }
+}

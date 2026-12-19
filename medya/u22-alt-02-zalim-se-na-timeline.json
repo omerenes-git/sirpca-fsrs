@@ -1,0 +1,189 @@
+{
+  "id": "u22-alt-02-zalim-se-na",
+  "unite": "unite-22",
+  "baslik": "Žalim se na + Akuzativ",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50589,
+  "durationInFrames": 1518,
+  "sahneler": [
+    {
+      "id": "u22a2_donusum",
+      "baslik": "1. na + Akuzativ",
+      "altyaziBaslik": "dişil -u · cansız eril yalın",
+      "ornekSr": "Žalimo se na buku i na lošu uslugu.",
+      "startMs": 220,
+      "endMs": 11849,
+      "startFrame": 7,
+      "endFrame": 355,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u22a2_donusum",
+          "lang": "tr",
+          "text": "Žalim se na bir şikâyet konusuna yönelir ve Akuzativ ister: na uslugu, na buku, na hranu.",
+          "startMs": 220,
+          "endMs": 6342,
+          "startFrame": 7,
+          "endFrame": 190
+        },
+        {
+          "index": 2,
+          "sahneId": "u22a2_donusum",
+          "lang": "tr",
+          "text": "Cansız eril isimler ise değişmeden kalır: na račun, na miris, na kvalitet.",
+          "startMs": 6582,
+          "endMs": 11529,
+          "startFrame": 197,
+          "endFrame": 346
+        }
+      ]
+    },
+    {
+      "id": "u22a2_tahmin",
+      "baslik": "2. na + Lokativ Tuzağı",
+      "altyaziBaslik": "na buku (na buci değil) · Aktif Tahmin",
+      "ornekSr": "Žalim se na buku.",
+      "startMs": 11849,
+      "endMs": 33132,
+      "startFrame": 355,
+      "endFrame": 994,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u22a2_tahmin",
+          "lang": "tr",
+          "text": "na edatı burada bulunma değil hedef gösterir; bu yüzden Akuzativ gerekir.",
+          "startMs": 11849,
+          "endMs": 16316,
+          "startFrame": 355,
+          "endFrame": 489
+        },
+        {
+          "index": 4,
+          "sahneId": "u22a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Gürültüden şikâyetçiyim cümlesi hangisidir? Birinci seçenek: Žalim se na buci. İkinci seçenek: Žalim se na buku. Hangisi doğru, düşün!",
+          "startMs": 16536,
+          "endMs": 28294,
+          "startFrame": 496,
+          "endFrame": 849
+        },
+        {
+          "index": 5,
+          "sahneId": "u22a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Žalim se na buku.",
+          "startMs": 29844,
+          "endMs": 32812,
+          "startFrame": 895,
+          "endFrame": 984
+        }
+      ]
+    },
+    {
+      "id": "u22a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "na uslugu · na buku · na račun",
+      "ornekSr": "Želim da se žalim na račun.",
+      "startMs": 33132,
+      "endMs": 50589,
+      "startFrame": 994,
+      "endFrame": 1518,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u22a2_ozet",
+          "lang": "tr",
+          "text": "Kısa kontrol: şikâyet ederken se ikinci konumdadır: Žalim se na…",
+          "startMs": 33132,
+          "endMs": 37836,
+          "startFrame": 994,
+          "endFrame": 1135
+        },
+        {
+          "index": 7,
+          "sahneId": "u22a2_ozet",
+          "lang": "tr",
+          "text": "Özetle na sonrası dişil isim uslugu, cansız eril ise yalın kalır. Günlük şikâyet örneklerini tekrar et: Žalim se na lošu hranu, na veliku buku i na spor internet.",
+          "startMs": 38076,
+          "endMs": 50269,
+          "startFrame": 1142,
+          "endFrame": 1508
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u22a2_donusum",
+      "lang": "tr",
+      "text": "Žalim se na bir şikâyet konusuna yönelir ve Akuzativ ister: na uslugu, na buku, na hranu.",
+      "startMs": 220,
+      "endMs": 6342,
+      "startFrame": 7,
+      "endFrame": 190
+    },
+    {
+      "index": 2,
+      "sahneId": "u22a2_donusum",
+      "lang": "tr",
+      "text": "Cansız eril isimler ise değişmeden kalır: na račun, na miris, na kvalitet.",
+      "startMs": 6582,
+      "endMs": 11529,
+      "startFrame": 197,
+      "endFrame": 346
+    },
+    {
+      "index": 3,
+      "sahneId": "u22a2_tahmin",
+      "lang": "tr",
+      "text": "na edatı burada bulunma değil hedef gösterir; bu yüzden Akuzativ gerekir.",
+      "startMs": 11849,
+      "endMs": 16316,
+      "startFrame": 355,
+      "endFrame": 489
+    },
+    {
+      "index": 4,
+      "sahneId": "u22a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Gürültüden şikâyetçiyim cümlesi hangisidir? Birinci seçenek: Žalim se na buci. İkinci seçenek: Žalim se na buku. Hangisi doğru, düşün!",
+      "startMs": 16536,
+      "endMs": 28294,
+      "startFrame": 496,
+      "endFrame": 849
+    },
+    {
+      "index": 5,
+      "sahneId": "u22a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Žalim se na buku.",
+      "startMs": 29844,
+      "endMs": 32812,
+      "startFrame": 895,
+      "endFrame": 984
+    },
+    {
+      "index": 6,
+      "sahneId": "u22a2_ozet",
+      "lang": "tr",
+      "text": "Kısa kontrol: şikâyet ederken se ikinci konumdadır: Žalim se na…",
+      "startMs": 33132,
+      "endMs": 37836,
+      "startFrame": 994,
+      "endFrame": 1135
+    },
+    {
+      "index": 7,
+      "sahneId": "u22a2_ozet",
+      "lang": "tr",
+      "text": "Özetle na sonrası dişil isim uslugu, cansız eril ise yalın kalır. Günlük şikâyet örneklerini tekrar et: Žalim se na lošu hranu, na veliku buku i na spor internet.",
+      "startMs": 38076,
+      "endMs": 50269,
+      "startFrame": 1142,
+      "endFrame": 1508
+    }
+  ]
+}

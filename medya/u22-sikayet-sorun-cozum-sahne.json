@@ -1,0 +1,476 @@
+{
+  "surum": 3,
+  "id": "u22-sikayet-sorun-cozum",
+  "unite": "unite-22",
+  "sahneler": [
+    {
+      "id": "u22_problem_kopru",
+      "baslik": "1. Imam problem sa",
+      "altyaziBaslik": "problem sa internetom / sa vodom / sa telefonom",
+      "ornekSr": "Imam problem sa internetom i sa grejanjem.",
+      "startMs": 220,
+      "endMs": 14757,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Sorun Bildirme: Imam problem sa + Instrumental",
+        "etiket": "sa + Instrumental (-om / -em)",
+        "trParca": "İnternet sorunum var →",
+        "trFiil": "sa internetom",
+        "slotlar": [
+          {
+            "metin": "sa internetom",
+            "alt": "eril -om",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "sa grejanjem",
+            "alt": "nötr -em",
+            "rol": "ok",
+            "gosterMs": 4073
+          },
+          {
+            "metin": "sa vodom",
+            "alt": "dişil -om",
+            "rol": "warn",
+            "gosterMs": 7707
+          }
+        ],
+        "parantezBaslik": "✗ Imam problem sa internet. → ✓ Imam problem sa internetom.",
+        "parantezBasMs": 10686,
+        "parantezBitMs": 12576
+      }
+    },
+    {
+      "id": "u22_zalim_donusum",
+      "baslik": "2. žalim se na + Akz",
+      "altyaziBaslik": "Žalim se na uslugu / na buku / na račun",
+      "ornekSr": "Žalim se na lošu uslugu i na visoku cenu.",
+      "startMs": 14757,
+      "endMs": 28772,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "problem sa (+Inst) ↔ žalim se na (+Akz)",
+        "durumlar": [
+          {
+            "ms": 14757,
+            "etiket": "Imam problem sa + Instrumental",
+            "aciklama": "Arıza ve teknik aksaklık bildirimi.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "sa internetom / telefonom",
+                "alt": "Instrumental",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "sa grejanjem",
+                "alt": "nötr -em",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 21764,
+            "etiket": "Žalim se na + Akuzativ",
+            "aciklama": "Dişil -u, cansız eril yalın.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "na lošu uslugu / buku",
+                "alt": "dişil -u",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "na račun",
+                "alt": "eril yalın",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u22_tahmin",
+      "baslik": "3. Edat & Hâl Tuzağı",
+      "altyaziBaslik": "Žalim se na uslugu · problem sa internetom (Aktif Tahmin)",
+      "ornekSr": "Žalim se na uslugu.",
+      "startMs": 28772,
+      "endMs": 53654,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ na + Yalın İsim Olmaz",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Žalim se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na usluga",
+                "rol": "bad",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 29067
+          },
+          {
+            "baslik": "✓ na + Dişil Akuzativ -u",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Žalim se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na uslugu",
+                "rol": "ok",
+                "altCizgi": true
+              }
+            ],
+            "gosterMs": 34044
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: 'Hizmetten şikâyetçiyim'",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Žalim se na usluga."
+            },
+            {
+              "id": "dogru",
+              "metin": "Žalim se na uslugu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! žalim se na Akuzativ ister: na uslugu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! na usluga değil → Žalim se na uslugu.",
+          "kilitDurum": "Cevap: Žalim se na uslugu.",
+          "kilitMesaj": "Cevap: Žalim se na uslugu.",
+          "soruBasMs": 33930,
+          "geriSayimBasMs": 45874,
+          "geriSayimBitMs": 47424,
+          "cevapBasMs": 47424
+        }
+      }
+    },
+    {
+      "id": "u22_bozuk_zaman",
+      "baslik": "4. Bozuk Eşya & Fiil",
+      "altyaziBaslik": "Lift ne radi · Vrata ne rade · slomljen / slomljena / slomljeno",
+      "ornekSr": "Klima ne radi, a vrata su slomljena.",
+      "startMs": 53654,
+      "endMs": 66644,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Arıza Bildirme & Cinsiyet/Sayı Uyumu",
+        "etiket": "tekil ne radi · çoğul ne rade · sıfat uyumu",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "Tekil Cihaz",
+            "ornekSr": "Lift ne radi.",
+            "gosterMs": 53894
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "Çoğul İsim (vrata)",
+            "ornekSr": "Vrata ne rade.",
+            "gosterMs": 57141
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "Çözüm İsteme",
+            "ornekSr": "povrat novca · garancija",
+            "gosterMs": 60388
+          }
+        ]
+      }
+    },
+    {
+      "id": "u22_ozet",
+      "baslik": "5. Ünite 22 Özeti",
+      "altyaziBaslik": "Žao mi je, ali… · povrat novca · u garanciji",
+      "ornekSr": "Ovo je u garanciji, tražim povrat novca.",
+      "startMs": 66644,
+      "endMs": 80504,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "İki Altın Kalıp",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "problem sa + Inst · žalim se na + Akz",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 66879
+          },
+          {
+            "baslik": "Kibar Çözüm",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Tražim povrat novca. · u garanciji",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 70344
+          }
+        ],
+        "ozetBaslik": "ÜNİTE 22 ALTIN ÖZET",
+        "ozetGosterMs": 76622,
+        "ozetParcalar": [
+          {
+            "metin": "sa + Inst",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "na + Akz",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ne radi / povrat novca",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u22_problem_kopru",
+      "lang": "tr",
+      "text": "Bir konuda sorun bildirirken Imam problem sa kalıbı daima Instrumental ister: sa internetom, sa grejanjem, sa vodom.",
+      "startMs": 220,
+      "endMs": 8044
+    },
+    {
+      "index": 2,
+      "sahneId": "u22_problem_kopru",
+      "lang": "tr",
+      "text": "Yumuşak ünsüzlerden sonra ise -em gelir: sa ključem, sa računarom ise -om olur.",
+      "startMs": 8284,
+      "endMs": 14437
+    },
+    {
+      "index": 3,
+      "sahneId": "u22_zalim_donusum",
+      "lang": "tr",
+      "text": "Bir şeyden şikâyet ederken Žalim se na kalıbı kullanılır ve ardından Akuzativ gelir: na uslugu, na buku, na račun.",
+      "startMs": 14757,
+      "endMs": 22303
+    },
+    {
+      "index": 4,
+      "sahneId": "u22_zalim_donusum",
+      "lang": "tr",
+      "text": "İki kalıbı birbirine karıştırma: problem sa Instrumental, žalim se na ise Akuzativ alır.",
+      "startMs": 22543,
+      "endMs": 28452
+    },
+    {
+      "index": 5,
+      "sahneId": "u22_tahmin",
+      "lang": "tr",
+      "text": "En sık yapılan hata na veya sa sonrası ismi yalın bırakmaktır.",
+      "startMs": 28772,
+      "endMs": 33710
+    },
+    {
+      "index": 6,
+      "sahneId": "u22_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hizmetten şikâyetçiyim cümlesi hangisidir? Birinci seçenek: Žalim se na usluga. İkinci seçenek: Žalim se na uslugu. Hangisi doğru, düşün!",
+      "startMs": 33930,
+      "endMs": 45874
+    },
+    {
+      "index": 7,
+      "sahneId": "u22_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Žalim se na uslugu. Žaliti se na dişil isimde -u alır.",
+      "startMs": 47424,
+      "endMs": 53334
+    },
+    {
+      "index": 8,
+      "sahneId": "u22_bozuk_zaman",
+      "lang": "tr",
+      "text": "Eşya bozuk derken özne üçüncü şahıstır: tekil ne radi, çoğul vrata veya lambalar ne rade.",
+      "startMs": 53654,
+      "endMs": 60668
+    },
+    {
+      "index": 9,
+      "sahneId": "u22_bozuk_zaman",
+      "lang": "tr",
+      "text": "Sıfat da eşyaya uyar: eril pokvaren, dişil slomljena, nötr slomljeno.",
+      "startMs": 60908,
+      "endMs": 66324
+    },
+    {
+      "index": 10,
+      "sahneId": "u22_ozet",
+      "lang": "tr",
+      "text": "Kibarca çözüm istemek için Žao mi je, ali…, Tražim povrat novca. ve Ovo je u garanciji. kalıplarını kullan.",
+      "startMs": 66644,
+      "endMs": 74018
+    },
+    {
+      "index": 11,
+      "sahneId": "u22_ozet",
+      "lang": "tr",
+      "text": "Özetle problem sa + Inst, žalim se na + Akz ve ne radi / ne rade.",
+      "startMs": 74258,
+      "endMs": 80144
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Şikâyet & Arıza Laboratuvarı",
+    "aciklama": "İfade türünü ve nesneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "prob",
+            "etiket": "problem sa (Inst)"
+          },
+          {
+            "id": "zalim",
+            "etiket": "žalim se na (Akz)"
+          },
+          {
+            "id": "bozuk",
+            "etiket": "ne radi / sıfat"
+          },
+          {
+            "id": "cozum",
+            "etiket": "Çözüm"
+          }
+        ]
+      },
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "internet",
+            "etiket": "İnternet / Telefon"
+          },
+          {
+            "id": "usluga",
+            "etiket": "Hizmet / Kapı"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "prob|internet": {
+        "sr": "Imam problem sa internetom.",
+        "cins": "eril",
+        "vurgu": "sa internetom",
+        "tr": "İnternetle sorunum var.",
+        "kural": "sa + Instrumental -om."
+      },
+      "prob|usluga": {
+        "sr": "Imam problem sa vodom.",
+        "cins": "disil",
+        "vurgu": "sa vodom",
+        "tr": "Suyla sorunum var.",
+        "kural": "Dişil Instrumental -om."
+      },
+      "zalim|internet": {
+        "sr": "Žalim se na loš signal.",
+        "cins": "eril",
+        "vurgu": "na loš signal",
+        "tr": "Kötü sinyalden şikâyetçiyim.",
+        "kural": "Cansız eril Akuzativ yalın."
+      },
+      "zalim|usluga": {
+        "sr": "Žalim se na lošu uslugu.",
+        "cins": "disil",
+        "vurgu": "na lošu uslugu",
+        "tr": "Kötü hizmetten şikâyetçiyim.",
+        "kural": "Dişil Akuzativ -u."
+      },
+      "bozuk|internet": {
+        "sr": "Telefon je pokvaren i ne radi.",
+        "cins": "eril",
+        "vurgu": "pokvaren / ne radi",
+        "tr": "Telefon bozuk ve çalışmıyor.",
+        "kural": "Tekil eril + ne radi."
+      },
+      "bozuk|usluga": {
+        "sr": "Vrata su slomljena i ne rade.",
+        "cins": "disil",
+        "vurgu": "ne rade",
+        "tr": "Kapı kırık ve çalışmıyor.",
+        "kural": "vrata çoğuldur!"
+      },
+      "cozum|internet": {
+        "sr": "Ovo je u garanciji, tražim zamenu.",
+        "cins": "disil",
+        "vurgu": "u garanciji",
+        "tr": "Bu garantide, değişim istiyorum.",
+        "kural": "u + Lokativ garanciji."
+      },
+      "cozum|usluga": {
+        "sr": "Tražim povrat novca.",
+        "cins": "eril",
+        "vurgu": "povrat novca",
+        "tr": "Para iadesi istiyorum.",
+        "kural": "novac → Genitiv novca."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İnternetle sorunum var, çalışmıyor.",
+        "kelimeler": [
+          "Imam",
+          "problem",
+          "sa",
+          "internetom,",
+          "ne",
+          "radi."
+        ],
+        "kural": "sa + Inst; cihaz 3. tekil ne radi."
+      },
+      {
+        "tr": "Kötü hizmetten şikâyetçiyim.",
+        "kelimeler": [
+          "Žalim",
+          "se",
+          "na",
+          "lošu",
+          "uslugu."
+        ],
+        "kural": "žalim se na + dişil Akuzativ."
+      }
+    ]
+  }
+}
