@@ -3868,12 +3868,16 @@ function oturumdanCik() {
   ekranGoster(donus, donus === 'studyo' ? { sekme: 'dna' } : {});
 }
 
+const CEVIR_ONEK_RX = /^Türkçedeki\s+(?:"[^"]+"\s+)?(?:cümleyi|cümlesini)\s+(?:hatasız\s+)?Sırpçaya\s+çevir:\s*/i;
+function soruMetniTemizle(metin) {
+  return String(metin ?? '').replace(CEVIR_ONEK_RX, '').trim();
+}
 function soruHtml(oge) {
   if (oge.tip === 'bosluk') {
     const metin = oge.parcalar.map((p, i) => i % 2 ? `<span class="bos">___</span>` : esc(p)).join('');
     return metin + (oge.ipucu ? ` <span class="ipucu">(${esc(oge.ipucu)})</span>` : '');
   }
-  const { govde, ipucu } = ipucuAyir(oge.soru);
+  const { govde, ipucu } = ipucuAyir(soruMetniTemizle(oge.soru));
   return esc(govde) + (ipucu ? ` <span class="ipucu">(${esc(ipucu)})</span>` : '');
 }
 const TUR_AD = { kelime: 'Kelime', kalip: 'Kalıp', kural: 'Kural', tanima: 'Tanıma', dikte: 'Dikte' };
@@ -5641,6 +5645,7 @@ async function basla() {
       api('/api/tekrarlar'),
       api('/api/ayarlar'),
       globalThis.beceriMotoru?.haritaHazirla?.()?.catch?.(() => null),
+      globalThis.calismaYardim?.baglamHazirla?.()?.catch?.(() => null),
     ]);
     Object.assign(D.ayar, ayar || {});
     D.ayar.yildizKelime = Array.isArray(D.ayar.yildizKelime) ? [...D.ayar.yildizKelime] : [];
@@ -5650,7 +5655,6 @@ async function basla() {
     for (const u of D.uniteler) for (const k of u.kartlar) { D.kartlar.set(k.id, k); D.sira.push(k); }
     globalThis.kelimeIpucu?.kur?.(D.uniteler);
     globalThis.calismaYardim?.ornekCumleIndeksiKur?.(D.uniteler, globalThis.okumaKutuphanesi?.PARCALAR);
-    void globalThis.calismaYardim?.baglamHazirla?.()?.catch?.(() => null);
     void globalThis.animasyonOynatici?.altKatalogHazirla?.()?.catch?.(() => null);
     kayitlariYukle(kayitlar);
     kayitHazir = true;

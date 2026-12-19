@@ -708,9 +708,12 @@ globalThis.kelimeIpucu = (() => {
     return m ? { govde: m[1], ipucu: m[2] } : { govde: String(s || ''), ipucu: '' };
   }
 
+  const CEVIR_ONEK_RX = /^Türkçedeki\s+(?:"[^"]+"\s+)?(?:cümleyi|cümlesini)\s+(?:hatasız\s+)?Sırpçaya\s+çevir:\s*/i;
+
   function parcalaraAyir(kart, oge) {
     if (!oge || oge.tip !== 'cift' || (kart?.tur !== 'kalip' && kart?.tur !== 'kural')) return null;
-    const { govde, ipucu } = ipucuAyir(oge.soru);
+    const { govde: hamGovde, ipucu } = ipucuAyir(oge.soru);
+    const govde = hamGovde.replace(CEVIR_ONEK_RX, '').trim();
     if (govde.includes('→')) return null;
     const toplamKelime = (govde.match(TR_KELIME_RX) || []).length;
     if (toplamKelime < 2) return null;
