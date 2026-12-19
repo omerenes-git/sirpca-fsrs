@@ -1,0 +1,324 @@
+{
+  "surum": 3,
+  "id": "u33-alt-01-pripadati-soyut",
+  "unite": "unite-33",
+  "sahneler": [
+    {
+      "id": "u33a1_kopru",
+      "baslik": "1. Dativ & Soyut Ekler",
+      "altyaziBaslik": "pripadati + Dativ · -ost (d) · -stvo (n)",
+      "ornekSr": "Ova sloboda pripada svakom građaninu.",
+      "startMs": 220,
+      "endMs": 11465,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "İki Temel Refleks",
+        "etiket": "Ekten cinsiyeti tanı",
+        "trParca": "Ait olmak →",
+        "trFiil": "pripadati + Dativ",
+        "slotlar": [
+          {
+            "metin": "građaninu",
+            "alt": "eril Dat (-u)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "srednjoj klasi",
+            "alt": "dişil Dat",
+            "rol": "warn",
+            "gosterMs": 3208
+          },
+          {
+            "metin": "-ost = dişil",
+            "alt": "važna / velika",
+            "rol": "ok",
+            "gosterMs": 6019
+          }
+        ],
+        "parantezBaslik": "siromaštvo (nötr) · bogatstvo (nötr) · jednakost (dişil)",
+        "parantezBasMs": 8573,
+        "parantezBitMs": 10501
+      }
+    },
+    {
+      "id": "u33a1_tahmin",
+      "baslik": "2. -ost Sıfat Tuzağı",
+      "altyaziBaslik": "visoka nezaposlenost (visok değil)",
+      "ornekSr": "Visoka nezaposlenost je ozbiljan problem.",
+      "startMs": 11465,
+      "endMs": 35979,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ eril sıfat visok",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Visok",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " nezaposlenost.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11635
+          },
+          {
+            "baslik": "✓ dişil sıfat visoka",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Visoka",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " nezaposlenost.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14215
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Yüksek işsizlik\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Visok nezaposlenost."
+            },
+            {
+              "id": "dogru",
+              "metin": "Visoka nezaposlenost."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! nezaposlenost -ost ile bittiği için dişildir: visoka.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Ünsüzle bitse de -ost isimler dişil sıfat alır: visoka.",
+          "kilitDurum": "Cevap: Visoka nezaposlenost.",
+          "kilitMesaj": "Cevap: Visoka nezaposlenost.",
+          "soruBasMs": 16645,
+          "geriSayimBasMs": 26405,
+          "geriSayimBitMs": 27955,
+          "cevapBasMs": 27955
+        }
+      }
+    },
+    {
+      "id": "u33a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pripadati + Dat · -ost = dişil · -stvo = nötr",
+      "ornekSr": "Ekonomsko siromaštvo smanjuje jednakost.",
+      "startMs": 35979,
+      "endMs": 46507,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "-ost (dişil)",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "jednakost · sigurnost · bezbednost",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 36172
+          },
+          {
+            "baslik": "-stvo (nötr)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "siromaštvo · bogatstvo · društvo",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38629
+          }
+        ],
+        "ozetBaslik": "CİNSİYET & AİDİYET",
+        "ozetGosterMs": 43436,
+        "ozetParcalar": [
+          {
+            "metin": "pripadati Dat",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-ost (d)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-stvo (n)",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u33a1_kopru",
+      "lang": "tr",
+      "text": "Aidiyet için pripadati her zaman Dativ ister: pripadam ovoj grupi, pripada građaninu.",
+      "startMs": 220,
+      "endMs": 6395
+    },
+    {
+      "index": 2,
+      "sahneId": "u33a1_kopru",
+      "lang": "tr",
+      "text": "Soyut isimlerde {-ost} dişil, {-stvo} ise nötr sıfat uyumu gerektirir.",
+      "startMs": 6635,
+      "endMs": 11165
+    },
+    {
+      "index": 3,
+      "sahneId": "u33a1_tahmin",
+      "lang": "tr",
+      "text": "Haberlerde en sık duyulan soyut isimler {-ost} eki taşır ve istisnasız dişil çekilir.",
+      "startMs": 11465,
+      "endMs": 16425
+    },
+    {
+      "index": 4,
+      "sahneId": "u33a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yüksek işsizlik hangisi? Birinci: Visok nezaposlenost. İkinci: Visoka nezaposlenost. Düşün!",
+      "startMs": 16645,
+      "endMs": 26405
+    },
+    {
+      "index": 5,
+      "sahneId": "u33a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Visoka nezaposlenost. Aynı şekilde velika sigurnost ve javna bezbednost denir.",
+      "startMs": 27955,
+      "endMs": 35679
+    },
+    {
+      "index": 6,
+      "sahneId": "u33a1_ozet",
+      "lang": "tr",
+      "text": "İsmin son ekine bakmak doğru sıfat ve fiil uyumunu konuşma anında çözer.",
+      "startMs": 35979,
+      "endMs": 40174
+    },
+    {
+      "index": 7,
+      "sahneId": "u33a1_ozet",
+      "lang": "tr",
+      "text": "Ayrıca aidiyet bildirirken pripadati ardından her zaman doğru Dativ ekini koymayı unutma.",
+      "startMs": 40414,
+      "endMs": 46147
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Soyut İsim Uyumu",
+    "aciklama": "Ek grubunu ve sıfatı seç.",
+    "gruplar": [
+      {
+        "etiket": "Ek",
+        "secenekler": [
+          {
+            "id": "ost",
+            "etiket": "-ost (dişil)"
+          },
+          {
+            "id": "stv",
+            "etiket": "-stvo (nötr)"
+          }
+        ]
+      },
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Birinci"
+          },
+          {
+            "id": "2",
+            "etiket": "İkinci"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ost|1": {
+        "sr": "Puna ravnopravnost je cilj.",
+        "cins": "disil",
+        "vurgu": "Puna",
+        "tr": "Tam hak eşitliği hedeftir.",
+        "kural": "-ost dişil."
+      },
+      "ost|2": {
+        "sr": "Lična sigurnost je važna.",
+        "cins": "disil",
+        "vurgu": "Lična",
+        "tr": "Kişisel güvenlik önemlidir.",
+        "kural": "-ost dişil."
+      },
+      "stv|1": {
+        "sr": "Javno zdravstvo je važno.",
+        "cins": "notr",
+        "vurgu": "Javno",
+        "tr": "Kamu sağlığı önemlidir.",
+        "kural": "-stvo nötr."
+      },
+      "stv|2": {
+        "sr": "Veliko bogatstvo nije sve.",
+        "cins": "notr",
+        "vurgu": "Veliko",
+        "tr": "Büyük zenginlik her şey değildir.",
+        "kural": "-stvo nötr."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kişisel güvenlik önemlidir.",
+        "kelimeler": [
+          "Lična",
+          "sigurnost",
+          "je",
+          "važna."
+        ],
+        "kural": "-ost = dişil uyum."
+      },
+      {
+        "tr": "Orta sınıfa aitim.",
+        "kelimeler": [
+          "Pripadam",
+          "srednjoj",
+          "klasi."
+        ],
+        "kural": "pripadati + Dativ."
+      }
+    ]
+  }
+}

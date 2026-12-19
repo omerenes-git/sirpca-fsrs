@@ -1,0 +1,189 @@
+{
+  "id": "u33-alt-02-toplumsal-degisim",
+  "unite": "unite-33",
+  "baslik": "Toplumsal değişim ifadeleri (sve veći / sve manji broj + Genitiv)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 49686,
+  "durationInFrames": 1491,
+  "sahneler": [
+    {
+      "id": "u33a2_donusum",
+      "baslik": "1. broj + Genitiv Çoğul",
+      "altyaziBaslik": "Tekil fiil uyumu · isim Genitiv çoğul",
+      "ornekSr": "Sve veći broj studenata uči strane jezike.",
+      "startMs": 220,
+      "endMs": 14510,
+      "startFrame": 7,
+      "endFrame": 435,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u33a2_donusum",
+          "lang": "tr",
+          "text": "Toplumsal eğilim anlatan sve veći broj ifadesinde asıl özne broj olduğu için fiil çoğunlukla tekil çekilir.",
+          "startMs": 220,
+          "endMs": 7430,
+          "startFrame": 7,
+          "endFrame": 223
+        },
+        {
+          "index": 2,
+          "sahneId": "u33a2_donusum",
+          "lang": "tr",
+          "text": "Arkasındaki çoğul isim ise mutlaka Genitiv hâline girer: broj mladih, broj studenata, broj ljudi.",
+          "startMs": 7670,
+          "endMs": 14210,
+          "startFrame": 230,
+          "endFrame": 426
+        }
+      ]
+    },
+    {
+      "id": "u33a2_tahmin",
+      "baslik": "2. broj + Yalın Çoğul Tuzağı",
+      "altyaziBaslik": "broj studenata (broj studenti değil)",
+      "ornekSr": "Sve veći broj studenata radi od kuće.",
+      "startMs": 14510,
+      "endMs": 39382,
+      "startFrame": 435,
+      "endFrame": 1181,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u33a2_tahmin",
+          "lang": "tr",
+          "text": "Ölçü ve sayı bildiren broj sözcüğü arkasındaki ismin hâlini belirler; hemen test edelim.",
+          "startMs": 14510,
+          "endMs": 20225,
+          "startFrame": 435,
+          "endFrame": 607
+        },
+        {
+          "index": 4,
+          "sahneId": "u33a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Giderek daha çok öğrenci seyahat ediyor hangisi? Birinci: Sve veći broj studenti putuje. İkinci: Sve veći broj studenata putuje. Düşün!",
+          "startMs": 20445,
+          "endMs": 32189,
+          "startFrame": 613,
+          "endFrame": 966
+        },
+        {
+          "index": 5,
+          "sahneId": "u33a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Sve veći broj studenata putuje. İsim daima Genitiv çoğuldur.",
+          "startMs": 33739,
+          "endMs": 39082,
+          "startFrame": 1012,
+          "endFrame": 1172
+        }
+      ]
+    },
+    {
+      "id": "u33a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sve veći / manji broj + Genitiv çoğul",
+      "ornekSr": "Sve manji broj porodica živi u selima.",
+      "startMs": 39382,
+      "endMs": 49686,
+      "startFrame": 1181,
+      "endFrame": 1491,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u33a2_ozet",
+          "lang": "tr",
+          "text": "Bu yapı gazete ve denemelerde demografik ve sosyal değişimleri özetlemenin standart yoludur.",
+          "startMs": 39382,
+          "endMs": 44485,
+          "startFrame": 1181,
+          "endFrame": 1335
+        },
+        {
+          "index": 7,
+          "sahneId": "u33a2_ozet",
+          "lang": "tr",
+          "text": "Fiili tekil tutup arkasındaki ismi Genitiv çoğula çektiğinde cümlen hemen doğal duyulur.",
+          "startMs": 44725,
+          "endMs": 49326,
+          "startFrame": 1342,
+          "endFrame": 1480
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u33a2_donusum",
+      "lang": "tr",
+      "text": "Toplumsal eğilim anlatan sve veći broj ifadesinde asıl özne broj olduğu için fiil çoğunlukla tekil çekilir.",
+      "startMs": 220,
+      "endMs": 7430,
+      "startFrame": 7,
+      "endFrame": 223
+    },
+    {
+      "index": 2,
+      "sahneId": "u33a2_donusum",
+      "lang": "tr",
+      "text": "Arkasındaki çoğul isim ise mutlaka Genitiv hâline girer: broj mladih, broj studenata, broj ljudi.",
+      "startMs": 7670,
+      "endMs": 14210,
+      "startFrame": 230,
+      "endFrame": 426
+    },
+    {
+      "index": 3,
+      "sahneId": "u33a2_tahmin",
+      "lang": "tr",
+      "text": "Ölçü ve sayı bildiren broj sözcüğü arkasındaki ismin hâlini belirler; hemen test edelim.",
+      "startMs": 14510,
+      "endMs": 20225,
+      "startFrame": 435,
+      "endFrame": 607
+    },
+    {
+      "index": 4,
+      "sahneId": "u33a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Giderek daha çok öğrenci seyahat ediyor hangisi? Birinci: Sve veći broj studenti putuje. İkinci: Sve veći broj studenata putuje. Düşün!",
+      "startMs": 20445,
+      "endMs": 32189,
+      "startFrame": 613,
+      "endFrame": 966
+    },
+    {
+      "index": 5,
+      "sahneId": "u33a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Sve veći broj studenata putuje. İsim daima Genitiv çoğuldur.",
+      "startMs": 33739,
+      "endMs": 39082,
+      "startFrame": 1012,
+      "endFrame": 1172
+    },
+    {
+      "index": 6,
+      "sahneId": "u33a2_ozet",
+      "lang": "tr",
+      "text": "Bu yapı gazete ve denemelerde demografik ve sosyal değişimleri özetlemenin standart yoludur.",
+      "startMs": 39382,
+      "endMs": 44485,
+      "startFrame": 1181,
+      "endFrame": 1335
+    },
+    {
+      "index": 7,
+      "sahneId": "u33a2_ozet",
+      "lang": "tr",
+      "text": "Fiili tekil tutup arkasındaki ismi Genitiv çoğula çektiğinde cümlen hemen doğal duyulur.",
+      "startMs": 44725,
+      "endMs": 49326,
+      "startFrame": 1342,
+      "endFrame": 1480
+    }
+  ]
+}

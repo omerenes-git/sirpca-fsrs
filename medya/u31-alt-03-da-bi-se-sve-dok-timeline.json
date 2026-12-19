@@ -1,0 +1,189 @@
+{
+  "id": "u31-alt-03-da-bi-se-sve-dok",
+  "unite": "unite-31",
+  "baslik": "Kişisiz amaç, şart ve karşıtlık (da bi se / sve dok / bez obzira na to što)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 49730,
+  "durationInFrames": 1492,
+  "sahneler": [
+    {
+      "id": "u31a3_zaman",
+      "baslik": "1. Üç İleri B1 Bağlacı",
+      "altyaziBaslik": "da bi se · sve dok · bez obzira na to što",
+      "ornekSr": "Vežbam sve dok ne zapamtim reč, bez obzira na to što je duga.",
+      "startMs": 220,
+      "endMs": 12656,
+      "startFrame": 7,
+      "endFrame": 380,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u31a3_zaman",
+          "lang": "tr",
+          "text": "Kişisiz amaç kurarken da bi se ve nötr ortaç kullanılır: Da bi se naučilo, treba vežbati.",
+          "startMs": 220,
+          "endMs": 6446,
+          "startFrame": 7,
+          "endFrame": 193
+        },
+        {
+          "index": 2,
+          "sahneId": "u31a3_zaman",
+          "lang": "tr",
+          "text": "Bir koşul sürene dek sve dok, tüm engellere rağmen ise bez obzira na to što gelir.",
+          "startMs": 6686,
+          "endMs": 12356,
+          "startFrame": 201,
+          "endFrame": 371
+        }
+      ]
+    },
+    {
+      "id": "u31a3_tahmin",
+      "baslik": "2. da bi se Ortaç Uyumu",
+      "altyaziBaslik": "da bi se + nötr -lo (naučilo)",
+      "ornekSr": "Da bi se razumelo pravilo, treba primer.",
+      "startMs": 12656,
+      "endMs": 38084,
+      "startFrame": 380,
+      "endFrame": 1143,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u31a3_tahmin",
+          "lang": "tr",
+          "text": "Kişisiz amaç kalıbında fiil ortacı cinsiyetsiz yani nötr tekil olmalıdır; hemen bir örnekle test edelim.",
+          "startMs": 12656,
+          "endMs": 18561,
+          "startFrame": 380,
+          "endFrame": 557
+        },
+        {
+          "index": 4,
+          "sahneId": "u31a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Öğrenilmesi için çaba gerekir hangisi? Birinci: Da bi se naučio, treba trud. İkinci: Da bi se naučilo, treba trud. Düşün!",
+          "startMs": 18781,
+          "endMs": 30191,
+          "startFrame": 563,
+          "endFrame": 906
+        },
+        {
+          "index": 5,
+          "sahneId": "u31a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Da bi se naučilo, treba trud. Nötr {-lo} eki genel kural tonu verir.",
+          "startMs": 31741,
+          "endMs": 37784,
+          "startFrame": 952,
+          "endFrame": 1134
+        }
+      ]
+    },
+    {
+      "id": "u31a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "da bi se + -lo · sve dok · bez obzira na to što",
+      "ornekSr": "Bez obzira na to što je teško, ne odustajem.",
+      "startMs": 38084,
+      "endMs": 49730,
+      "startFrame": 1143,
+      "endFrame": 1492,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u31a3_ozet",
+          "lang": "tr",
+          "text": "Bu üçlü kalıp öğrenme hedeflerini ve zorluklara karşı kararlılığını olgun Sırpçayla ifade eder.",
+          "startMs": 38084,
+          "endMs": 43614,
+          "startFrame": 1143,
+          "endFrame": 1308
+        },
+        {
+          "index": 7,
+          "sahneId": "u31a3_ozet",
+          "lang": "tr",
+          "text": "Kalıbı parçalama: bez obzira na to što bütün olarak kullanılır ve ardından tam cümle gelir.",
+          "startMs": 43854,
+          "endMs": 49370,
+          "startFrame": 1316,
+          "endFrame": 1481
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u31a3_zaman",
+      "lang": "tr",
+      "text": "Kişisiz amaç kurarken da bi se ve nötr ortaç kullanılır: Da bi se naučilo, treba vežbati.",
+      "startMs": 220,
+      "endMs": 6446,
+      "startFrame": 7,
+      "endFrame": 193
+    },
+    {
+      "index": 2,
+      "sahneId": "u31a3_zaman",
+      "lang": "tr",
+      "text": "Bir koşul sürene dek sve dok, tüm engellere rağmen ise bez obzira na to što gelir.",
+      "startMs": 6686,
+      "endMs": 12356,
+      "startFrame": 201,
+      "endFrame": 371
+    },
+    {
+      "index": 3,
+      "sahneId": "u31a3_tahmin",
+      "lang": "tr",
+      "text": "Kişisiz amaç kalıbında fiil ortacı cinsiyetsiz yani nötr tekil olmalıdır; hemen bir örnekle test edelim.",
+      "startMs": 12656,
+      "endMs": 18561,
+      "startFrame": 380,
+      "endFrame": 557
+    },
+    {
+      "index": 4,
+      "sahneId": "u31a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Öğrenilmesi için çaba gerekir hangisi? Birinci: Da bi se naučio, treba trud. İkinci: Da bi se naučilo, treba trud. Düşün!",
+      "startMs": 18781,
+      "endMs": 30191,
+      "startFrame": 563,
+      "endFrame": 906
+    },
+    {
+      "index": 5,
+      "sahneId": "u31a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Da bi se naučilo, treba trud. Nötr {-lo} eki genel kural tonu verir.",
+      "startMs": 31741,
+      "endMs": 37784,
+      "startFrame": 952,
+      "endFrame": 1134
+    },
+    {
+      "index": 6,
+      "sahneId": "u31a3_ozet",
+      "lang": "tr",
+      "text": "Bu üçlü kalıp öğrenme hedeflerini ve zorluklara karşı kararlılığını olgun Sırpçayla ifade eder.",
+      "startMs": 38084,
+      "endMs": 43614,
+      "startFrame": 1143,
+      "endFrame": 1308
+    },
+    {
+      "index": 7,
+      "sahneId": "u31a3_ozet",
+      "lang": "tr",
+      "text": "Kalıbı parçalama: bez obzira na to što bütün olarak kullanılır ve ardından tam cümle gelir.",
+      "startMs": 43854,
+      "endMs": 49370,
+      "startFrame": 1316,
+      "endFrame": 1481
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "surum": 3,
+  "id": "u31-alt-04-egitim-relativ",
+  "unite": "unite-31",
+  "sahneler": [
+    {
+      "id": "u31a4_kopru",
+      "baslik": "1. Üç Cinsiyet Eğitim Örneği",
+      "altyaziBaslik": "predmet (e) · lekcija (d) · predavanje (n)",
+      "ornekSr": "Lekcija koju danas učimo je jasna.",
+      "startMs": 220,
+      "endMs": 12722,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Eğitim İsimleriyle Relativ",
+        "etiket": "Nesne olunca dişil: koju",
+        "trParca": "Öğrendiğimiz ders →",
+        "trFiil": "koji / koju / koje",
+        "slotlar": [
+          {
+            "metin": "predmet koji",
+            "alt": "eril Aku",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "lekcija koju",
+            "alt": "dişil Aku",
+            "rol": "ok",
+            "gosterMs": 3542
+          },
+          {
+            "metin": "pitanje koje",
+            "alt": "nötr Aku",
+            "rol": "warn",
+            "gosterMs": 6667
+          }
+        ],
+        "parantezBaslik": "Öğretmen canlı eril → profesor kojeg poštujem",
+        "parantezBasMs": 9507,
+        "parantezBitMs": 11650
+      }
+    },
+    {
+      "id": "u31a4_tahmin",
+      "baslik": "2. Canlı Eril Relativ Tuzağı",
+      "altyaziBaslik": "profesor kojeg (koji değil)",
+      "ornekSr": "Profesor kojeg slušam predaje jasno.",
+      "startMs": 12722,
+      "endMs": 35596,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Canlı erilde koji",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Profesor ",
+                "rol": "notr"
+              },
+              {
+                "metin": "koji",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " poštujem.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12895
+          },
+          {
+            "baslik": "✓ Canlı erilde kojeg",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Profesor ",
+                "rol": "notr"
+              },
+              {
+                "metin": "kojeg",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " poštujem.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15532
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Saygı duyduğum profesör\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Profesor koji poštujem."
+            },
+            {
+              "id": "dogru",
+              "metin": "Profesor kojeg poštujem."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! profesor canlı eril nesne olduğu için kojeg olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Cansız predmet koji, ama canlı profesor kojeg ister.",
+          "kilitDurum": "Cevap: Profesor kojeg poštujem.",
+          "kilitMesaj": "Cevap: Profesor kojeg poštujem.",
+          "soruBasMs": 18186,
+          "geriSayimBasMs": 27986,
+          "geriSayimBitMs": 29536,
+          "cevapBasMs": 29536
+        }
+      }
+    },
+    {
+      "id": "u31a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "koji · kojeg · koju · koje",
+      "ornekSr": "Predmet koji najviše volim je istorija.",
+      "startMs": 35596,
+      "endMs": 46101,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Cansız",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "predmet koji · lekcija koju · pitanje koje",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35789
+          },
+          {
+            "baslik": "Canlı Eril",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "profesor / učenik kojeg poštujem",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 38240
+          }
+        ],
+        "ozetBaslik": "RELATİV EĞİTİM ÖZETİ",
+        "ozetGosterMs": 43037,
+        "ozetParcalar": [
+          {
+            "metin": "koji",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "kojeg (canlı)",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "koju (d)",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u31a4_kopru",
+      "lang": "tr",
+      "text": "Eğitim isimlerini bağlarken cinsiyet hemen öne çıkar: predmet koji, lekcija koju, pitanje koje.",
+      "startMs": 220,
+      "endMs": 6246
+    },
+    {
+      "index": 2,
+      "sahneId": "u31a4_kopru",
+      "lang": "tr",
+      "text": "Canlı eril öğretmen veya öğrenci nesne olduğunda kojeg kullanılır: profesor kojeg poštujem.",
+      "startMs": 6486,
+      "endMs": 12422
+    },
+    {
+      "index": 3,
+      "sahneId": "u31a4_tahmin",
+      "lang": "tr",
+      "text": "Cansız ve canlı eril ayrımı ilgi zamirinde de birebir geçerlidir; hemen hızlıca deneyelim.",
+      "startMs": 12722,
+      "endMs": 17966
+    },
+    {
+      "index": 4,
+      "sahneId": "u31a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Saygı duyduğum profesör hangisi? Birinci: Profesor koji poštujem. İkinci: Profesor kojeg poštujem. Düşün!",
+      "startMs": 18186,
+      "endMs": 27986
+    },
+    {
+      "index": 5,
+      "sahneId": "u31a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Profesor kojeg poštujem. Canlı eril Akuzativde sonuna {-eg} gelir.",
+      "startMs": 29536,
+      "endMs": 35296
+    },
+    {
+      "index": 6,
+      "sahneId": "u31a4_ozet",
+      "lang": "tr",
+      "text": "Özetle: canlı mı cansız mı, özne mi nesne mi sorularını sorarak doğru ilgi zamirini seç.",
+      "startMs": 35596,
+      "endMs": 41057
+    },
+    {
+      "index": 7,
+      "sahneId": "u31a4_ozet",
+      "lang": "tr",
+      "text": "Böylece okul, öğretmen ve ders hakkında akıcı bileşik cümleler kurabilirsin.",
+      "startMs": 41297,
+      "endMs": 45741
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Eğitim Relativ Laboratuvarı",
+    "aciklama": "İsmi ve hâli seç.",
+    "gruplar": [
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "can",
+            "etiket": "profesor (canlı e)"
+          },
+          {
+            "id": "dis",
+            "etiket": "lekcija (d)"
+          }
+        ]
+      },
+      {
+        "etiket": "Görev",
+        "secenekler": [
+          {
+            "id": "nom",
+            "etiket": "Özne"
+          },
+          {
+            "id": "aku",
+            "etiket": "Nesne"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "can|nom": {
+        "sr": "Profesor koji predaje je dobar.",
+        "cins": "eril",
+        "vurgu": "koji",
+        "tr": "Ders anlatan profesör iyi.",
+        "kural": "Özne: Nominativ."
+      },
+      "can|aku": {
+        "sr": "Profesor kojeg poštujem predaje.",
+        "cins": "eril",
+        "vurgu": "kojeg",
+        "tr": "Saygı duyduğum profesör ders anlatıyor.",
+        "kural": "Canlı eril Akuzativ."
+      },
+      "dis|nom": {
+        "sr": "Lekcija koja počinje je važna.",
+        "cins": "disil",
+        "vurgu": "koja",
+        "tr": "Başlayan ders önemli.",
+        "kural": "Dişil Nominativ."
+      },
+      "dis|aku": {
+        "sr": "Lekcija koju učim je laka.",
+        "cins": "disil",
+        "vurgu": "koju",
+        "tr": "Çalıştığım ders kolay.",
+        "kural": "Dişil Akuzativ."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Saygı duyduğum profesör iyi.",
+        "kelimeler": [
+          "Profesor",
+          "kojeg",
+          "poštujem",
+          "je",
+          "dobar."
+        ],
+        "kural": "Canlı eril kojeg."
+      },
+      {
+        "tr": "Çalıştığım ders kolay.",
+        "kelimeler": [
+          "Lekcija",
+          "koju",
+          "učim",
+          "je",
+          "laka."
+        ],
+        "kural": "Dişil Akuzativ koju."
+      }
+    ]
+  }
+}

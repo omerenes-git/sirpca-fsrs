@@ -1,0 +1,189 @@
+{
+  "id": "u34-alt-02-slazem-se-itiraz",
+  "unite": "unite-34",
+  "baslik": "Slažem se sa + Instrumental ve nezaketli itiraz",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 46060,
+  "durationInFrames": 1382,
+  "sahneler": [
+    {
+      "id": "u34a2_kopru",
+      "baslik": "1. Katılma Yelpazesi",
+      "altyaziBaslik": "Tam katılım → Kısmi → Kibar itiraz",
+      "ornekSr": "Delimično se slažem sa tobom, ali gledam i drugu stranu.",
+      "startMs": 220,
+      "endMs": 13065,
+      "startFrame": 7,
+      "endFrame": 392,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u34a2_kopru",
+          "lang": "tr",
+          "text": "Fikir paylaşırken slažem se sa ve ne slažem se sa kalıpları daima Instrumental alır.",
+          "startMs": 220,
+          "endMs": 6063,
+          "startFrame": 7,
+          "endFrame": 182
+        },
+        {
+          "index": 2,
+          "sahneId": "u34a2_kopru",
+          "lang": "tr",
+          "text": "Sert çıkmak yerine Delimično se slažem ya da Poštujem tvoje mišljenje, ali kalıplarını seç.",
+          "startMs": 6303,
+          "endMs": 12765,
+          "startFrame": 189,
+          "endFrame": 383
+        }
+      ]
+    },
+    {
+      "id": "u34a2_tahmin",
+      "baslik": "2. sa tobom vs sa tebe",
+      "altyaziBaslik": "ti → Instrumental tobom",
+      "ornekSr": "Potpuno se slažem sa tobom.",
+      "startMs": 13065,
+      "endMs": 35522,
+      "startFrame": 392,
+      "endFrame": 1066,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u34a2_tahmin",
+          "lang": "tr",
+          "text": "Günlük konuşmada zamirlerin Instrumental hâli çok sık geçer; şimdi doğru çifti seçelim.",
+          "startMs": 13065,
+          "endMs": 18244,
+          "startFrame": 392,
+          "endFrame": 547
+        },
+        {
+          "index": 4,
+          "sahneId": "u34a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Seninle aynı fikirdeyim hangisi? Birinci: Slažem se sa tebe. İkinci: Slažem se sa tobom. Düşün!",
+          "startMs": 18464,
+          "endMs": 27977,
+          "startFrame": 554,
+          "endFrame": 839
+        },
+        {
+          "index": 5,
+          "sahneId": "u34a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Slažem se sa tobom. Ben için sa mnom, sen için sa tobom.",
+          "startMs": 29527,
+          "endMs": 35222,
+          "startFrame": 886,
+          "endFrame": 1057
+        }
+      ]
+    },
+    {
+      "id": "u34a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sa mnom · sa tobom · sa tvojim stavom",
+      "ornekSr": "Poštujem tvoj stav, ali imam drugačije iskustvo.",
+      "startMs": 35522,
+      "endMs": 46060,
+      "startFrame": 1066,
+      "endFrame": 1382,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u34a2_ozet",
+          "lang": "tr",
+          "text": "Özetle: hem zamiri hem sıfatı sa edatından sonra Instrumental hâlde birleştir.",
+          "startMs": 35522,
+          "endMs": 41050,
+          "startFrame": 1066,
+          "endFrame": 1232
+        },
+        {
+          "index": 7,
+          "sahneId": "u34a2_ozet",
+          "lang": "tr",
+          "text": "Nazik bir açılışla itiraz ettiğinde karşındaki her zaman seni dikkatle dinler.",
+          "startMs": 41290,
+          "endMs": 45700,
+          "startFrame": 1239,
+          "endFrame": 1371
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u34a2_kopru",
+      "lang": "tr",
+      "text": "Fikir paylaşırken slažem se sa ve ne slažem se sa kalıpları daima Instrumental alır.",
+      "startMs": 220,
+      "endMs": 6063,
+      "startFrame": 7,
+      "endFrame": 182
+    },
+    {
+      "index": 2,
+      "sahneId": "u34a2_kopru",
+      "lang": "tr",
+      "text": "Sert çıkmak yerine Delimično se slažem ya da Poštujem tvoje mišljenje, ali kalıplarını seç.",
+      "startMs": 6303,
+      "endMs": 12765,
+      "startFrame": 189,
+      "endFrame": 383
+    },
+    {
+      "index": 3,
+      "sahneId": "u34a2_tahmin",
+      "lang": "tr",
+      "text": "Günlük konuşmada zamirlerin Instrumental hâli çok sık geçer; şimdi doğru çifti seçelim.",
+      "startMs": 13065,
+      "endMs": 18244,
+      "startFrame": 392,
+      "endFrame": 547
+    },
+    {
+      "index": 4,
+      "sahneId": "u34a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Seninle aynı fikirdeyim hangisi? Birinci: Slažem se sa tebe. İkinci: Slažem se sa tobom. Düşün!",
+      "startMs": 18464,
+      "endMs": 27977,
+      "startFrame": 554,
+      "endFrame": 839
+    },
+    {
+      "index": 5,
+      "sahneId": "u34a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Slažem se sa tobom. Ben için sa mnom, sen için sa tobom.",
+      "startMs": 29527,
+      "endMs": 35222,
+      "startFrame": 886,
+      "endFrame": 1057
+    },
+    {
+      "index": 6,
+      "sahneId": "u34a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: hem zamiri hem sıfatı sa edatından sonra Instrumental hâlde birleştir.",
+      "startMs": 35522,
+      "endMs": 41050,
+      "startFrame": 1066,
+      "endFrame": 1232
+    },
+    {
+      "index": 7,
+      "sahneId": "u34a2_ozet",
+      "lang": "tr",
+      "text": "Nazik bir açılışla itiraz ettiğinde karşındaki her zaman seni dikkatle dinler.",
+      "startMs": 41290,
+      "endMs": 45700,
+      "startFrame": 1239,
+      "endFrame": 1371
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "surum": 3,
+  "id": "u32-alt-01-para-vid-pasif",
+  "unite": "unite-32",
+  "sahneler": [
+    {
+      "id": "u32a1_donusum",
+      "baslik": "1. Etken Çift → Pasif Mesaj",
+      "altyaziBaslik": "İşlemi yapma ve banka onayı",
+      "ornekSr": "Uplatio sam kiriju i uplata je primljena.",
+      "startMs": 220,
+      "endMs": 11552,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Finansal İşlem Zinciri",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Süreç / Sonuç",
+            "aciklama": "Tekrar vs tek sefer.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "uplaćujem",
+                "alt": "her ay",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "uplatio sam",
+                "alt": "ödedim bitti",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 5886,
+            "etiket": "Banka Pasifi",
+            "aciklama": "Bildirim dili.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "račun je plaćen",
+                "alt": "eril -n",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "uplata je primljena",
+                "alt": "dişil -na",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u32a1_tahmin",
+      "baslik": "2. Dişil İşlem Pasifi Tuzağı",
+      "altyaziBaslik": "transakcija je izvršena",
+      "ornekSr": "Transakcija je uspešno izvršena.",
+      "startMs": 11552,
+      "endMs": 32993,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ dişil isimde eril ortaç",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Transakcija je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "izvršen",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11718
+          },
+          {
+            "baslik": "✓ dişil ortaç -na",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Transakcija je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "izvršena",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14247
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"İşlem tamamlandı\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Transakcija je izvršen."
+            },
+            {
+              "id": "dogru",
+              "metin": "Transakcija je izvršena."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! transakcija dişil olduğundan -na eki gelir: izvršena.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Dişil özne izvršen değil izvršena ister.",
+          "kilitDurum": "Cevap: Transakcija je izvršena.",
+          "kilitMesaj": "Cevap: Transakcija je izvršena.",
+          "soruBasMs": 16591,
+          "geriSayimBasMs": 26192,
+          "geriSayimBitMs": 27742,
+          "cevapBasMs": 27742
+        }
+      }
+    },
+    {
+      "id": "u32a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "uplaćivati/uplatiti · plaćen / primljena",
+      "ornekSr": "Prenos novca je završen.",
+      "startMs": 32993,
+      "endMs": 44043,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Vid",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "štedeti/uštedeti · podizati/podići",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 33196
+          },
+          {
+            "baslik": "Pasif",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "kredit je odobren · rata je uplaćena",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 35774
+          }
+        ],
+        "ozetBaslik": "BANKA PASİF & VİD",
+        "ozetGosterMs": 40820,
+        "ozetParcalar": [
+          {
+            "metin": "Vid çifti",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Uyumlu pasif",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u32a1_donusum",
+      "lang": "tr",
+      "text": "Önce kendi eylemini görünüşle ayır: štedim süreç, uštedeo sam sonuçtur.",
+      "startMs": 220,
+      "endMs": 5456
+    },
+    {
+      "index": 2,
+      "sahneId": "u32a1_donusum",
+      "lang": "tr",
+      "text": "Banka onayında ise cinsiyet uyumlu pasif kullanılır: račun je plaćen, uplata je primljena.",
+      "startMs": 5696,
+      "endMs": 11252
+    },
+    {
+      "index": 3,
+      "sahneId": "u32a1_tahmin",
+      "lang": "tr",
+      "text": "Mobil bankacılık bildirimlerinde cinsiyet uyumu kusursuz olmalıdır; hemen test edelim.",
+      "startMs": 11552,
+      "endMs": 16371
+    },
+    {
+      "index": 4,
+      "sahneId": "u32a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İşlem tamamlandı hangisi? Birinci: Transakcija je izvršen. İkinci: Transakcija je izvršena. Düşün!",
+      "startMs": 16591,
+      "endMs": 26192
+    },
+    {
+      "index": 5,
+      "sahneId": "u32a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Transakcija je izvršena. Dişil isim pasifte {-na} alır.",
+      "startMs": 27742,
+      "endMs": 32693
+    },
+    {
+      "index": 6,
+      "sahneId": "u32a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: işlem sürüyorsa süreç fiili, banka onayı geliyorsa cinsiyet uyumlu pasif kullan.",
+      "startMs": 32993,
+      "endMs": 38544
+    },
+    {
+      "index": 7,
+      "sahneId": "u32a1_ozet",
+      "lang": "tr",
+      "text": "Uygulama bildirimlerini Sırpça okuduğunda bu kalıpların her yerde karşına çıktığını göreceksin.",
+      "startMs": 38784,
+      "endMs": 43683
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Para Vid & Pasif Laboratuvarı",
+    "aciklama": "Özne ve türü seç.",
+    "gruplar": [
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "račun (e)"
+          },
+          {
+            "id": "f",
+            "etiket": "rata (d)"
+          }
+        ]
+      },
+      {
+        "etiket": "Tür",
+        "secenekler": [
+          {
+            "id": "vid",
+            "etiket": "Tamamlanan"
+          },
+          {
+            "id": "pas",
+            "etiket": "Pasif"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "m|vid": {
+        "sr": "Platio sam račun na vreme.",
+        "cins": "eril",
+        "vurgu": "Platio",
+        "tr": "Faturayı zamanında ödedim.",
+        "kural": "svršeni."
+      },
+      "f|vid": {
+        "sr": "Uplatila sam ratu danas.",
+        "cins": "disil",
+        "vurgu": "Uplatila",
+        "tr": "Taksiti bugün yatırdım.",
+        "kural": "svršeni dişil."
+      },
+      "m|pas": {
+        "sr": "Račun je plaćen juče.",
+        "cins": "eril",
+        "vurgu": "plaćen",
+        "tr": "Fatura dün ödendi.",
+        "kural": "Eril pasif."
+      },
+      "f|pas": {
+        "sr": "Rata je uplaćena danas.",
+        "cins": "disil",
+        "vurgu": "uplaćena",
+        "tr": "Taksit bugün yatırıldı.",
+        "kural": "Dişil pasif."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Fatura dün ödendi.",
+        "kelimeler": [
+          "Račun",
+          "je",
+          "plaćen",
+          "juče."
+        ],
+        "kural": "Eril pasif."
+      },
+      {
+        "tr": "Taksit bugün yatırıldı.",
+        "kelimeler": [
+          "Rata",
+          "je",
+          "uplaćena",
+          "danas."
+        ],
+        "kural": "Dişil pasif."
+      }
+    ]
+  }
+}

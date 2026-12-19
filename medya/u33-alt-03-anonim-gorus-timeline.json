@@ -1,0 +1,189 @@
+{
+  "id": "u33-alt-03-anonim-gorus",
+  "unite": "unite-33",
+  "baslik": "Anonim toplum görüşü (smatra se / govori se / veruje se da) ve karşı argüman",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 48854,
+  "durationInFrames": 1466,
+  "sahneler": [
+    {
+      "id": "u33a3_zaman",
+      "baslik": "1. Görüş → Karşı Görüş",
+      "altyaziBaslik": "smatra se da…, međutim…",
+      "ornekSr": "Veruje se da tehnologija pomaže; međutim, postoje i izazovi.",
+      "startMs": 220,
+      "endMs": 13473,
+      "startFrame": 7,
+      "endFrame": 404,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u33a3_zaman",
+          "lang": "tr",
+          "text": "Toplumsal bir konuyu tarafsız açarken smatra se da, govori se da veya veruje se da kullanılır.",
+          "startMs": 220,
+          "endMs": 6789,
+          "startFrame": 7,
+          "endFrame": 204
+        },
+        {
+          "index": 2,
+          "sahneId": "u33a3_zaman",
+          "lang": "tr",
+          "text": "Karşı bakış açısını eklemek için noktalı virgül ya da virgülden sonra međutim en şık B1 geçişidir.",
+          "startMs": 7029,
+          "endMs": 13173,
+          "startFrame": 211,
+          "endFrame": 395
+        }
+      ]
+    },
+    {
+      "id": "u33a3_tahmin",
+      "baslik": "2. Veruje se da + Virgül & se",
+      "altyaziBaslik": "Veruje se da (Se veruje değil)",
+      "ornekSr": "Veruje se da su reforme potrebne.",
+      "startMs": 13473,
+      "endMs": 37494,
+      "startFrame": 404,
+      "endFrame": 1125,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u33a3_tahmin",
+          "lang": "tr",
+          "text": "Anonim görüş kalıplarında en kritik refleks se zamirinin fiilden sonra gelmesidir; kontrol edelim.",
+          "startMs": 13473,
+          "endMs": 19661,
+          "startFrame": 404,
+          "endFrame": 590
+        },
+        {
+          "index": 4,
+          "sahneId": "u33a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Önemli olduğuna inanılıyor hangisi? Birinci: Se veruje da je važno. İkinci: Veruje se da je važno. Düşün!",
+          "startMs": 19881,
+          "endMs": 29640,
+          "startFrame": 596,
+          "endFrame": 889
+        },
+        {
+          "index": 5,
+          "sahneId": "u33a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Veruje se da je važno. Her zaman smatra se, govori se, veruje se.",
+          "startMs": 31190,
+          "endMs": 37194,
+          "startFrame": 936,
+          "endFrame": 1116
+        }
+      ]
+    },
+    {
+      "id": "u33a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "smatra se / govori se / veruje se da + međutim",
+      "ornekSr": "Smatra se da je dijalog ključan; međutim, traži strpljenje.",
+      "startMs": 37494,
+      "endMs": 48854,
+      "startFrame": 1125,
+      "endFrame": 1466,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u33a3_ozet",
+          "lang": "tr",
+          "text": "Görüş yazılarında bu iki adımı birleştir: önce genel kanıyı ver, sonra međutim ile diğer yüzü göster.",
+          "startMs": 37494,
+          "endMs": 44361,
+          "startFrame": 1125,
+          "endFrame": 1331
+        },
+        {
+          "index": 7,
+          "sahneId": "u33a3_ozet",
+          "lang": "tr",
+          "text": "Bu ritim yazına hem nesnellik hem olgun bir tartışma gücü kazandırır.",
+          "startMs": 44601,
+          "endMs": 48494,
+          "startFrame": 1338,
+          "endFrame": 1455
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u33a3_zaman",
+      "lang": "tr",
+      "text": "Toplumsal bir konuyu tarafsız açarken smatra se da, govori se da veya veruje se da kullanılır.",
+      "startMs": 220,
+      "endMs": 6789,
+      "startFrame": 7,
+      "endFrame": 204
+    },
+    {
+      "index": 2,
+      "sahneId": "u33a3_zaman",
+      "lang": "tr",
+      "text": "Karşı bakış açısını eklemek için noktalı virgül ya da virgülden sonra međutim en şık B1 geçişidir.",
+      "startMs": 7029,
+      "endMs": 13173,
+      "startFrame": 211,
+      "endFrame": 395
+    },
+    {
+      "index": 3,
+      "sahneId": "u33a3_tahmin",
+      "lang": "tr",
+      "text": "Anonim görüş kalıplarında en kritik refleks se zamirinin fiilden sonra gelmesidir; kontrol edelim.",
+      "startMs": 13473,
+      "endMs": 19661,
+      "startFrame": 404,
+      "endFrame": 590
+    },
+    {
+      "index": 4,
+      "sahneId": "u33a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Önemli olduğuna inanılıyor hangisi? Birinci: Se veruje da je važno. İkinci: Veruje se da je važno. Düşün!",
+      "startMs": 19881,
+      "endMs": 29640,
+      "startFrame": 596,
+      "endFrame": 889
+    },
+    {
+      "index": 5,
+      "sahneId": "u33a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Veruje se da je važno. Her zaman smatra se, govori se, veruje se.",
+      "startMs": 31190,
+      "endMs": 37194,
+      "startFrame": 936,
+      "endFrame": 1116
+    },
+    {
+      "index": 6,
+      "sahneId": "u33a3_ozet",
+      "lang": "tr",
+      "text": "Görüş yazılarında bu iki adımı birleştir: önce genel kanıyı ver, sonra međutim ile diğer yüzü göster.",
+      "startMs": 37494,
+      "endMs": 44361,
+      "startFrame": 1125,
+      "endFrame": 1331
+    },
+    {
+      "index": 7,
+      "sahneId": "u33a3_ozet",
+      "lang": "tr",
+      "text": "Bu ritim yazına hem nesnellik hem olgun bir tartışma gücü kazandırır.",
+      "startMs": 44601,
+      "endMs": 48494,
+      "startFrame": 1338,
+      "endFrame": 1455
+    }
+  ]
+}

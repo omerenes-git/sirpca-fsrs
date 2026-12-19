@@ -1,0 +1,319 @@
+{
+  "surum": 3,
+  "id": "u35-alt-01-pluskvamperfekat",
+  "unite": "unite-35",
+  "sahneler": [
+    {
+      "id": "u35a1_kopru",
+      "baslik": "1. İki Geçmişten Daha Eskisi",
+      "altyaziBaslik": "biti (Perfekat) + asıl fiil (-l ortacı)",
+      "ornekSr": "Kad sam stigao, prijatelj je već bio završio večeru.",
+      "startMs": 220,
+      "endMs": 12279,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Pluskvamperfekat Yapısı",
+        "etiket": "İki ortaç birlikte çekilir",
+        "trParca": "Bitirmişti →",
+        "trFiil": "bio je završio",
+        "slotlar": [
+          {
+            "metin": "bio sam",
+            "alt": "e: bio",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "bila sam",
+            "alt": "d: bila",
+            "rol": "warn",
+            "gosterMs": 3424
+          },
+          {
+            "metin": "završio/la",
+            "alt": "asıl ortaç",
+            "rol": "ok",
+            "gosterMs": 6439
+          }
+        ],
+        "parantezBaslik": "Günlükte Perfekat + već yeterli; yazılıda Pluskvamperfekat netlik verir",
+        "parantezBasMs": 9178,
+        "parantezBitMs": 11245
+      }
+    },
+    {
+      "id": "u35a1_tahmin",
+      "baslik": "2. Çoğul Çift Ortaç Tuzağı",
+      "altyaziBaslik": "bili smo stigli (bio smo değil)",
+      "ornekSr": "Već bili smo završili pre kiše.",
+      "startMs": 12279,
+      "endMs": 34793,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Tekil bio ile çoğul",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Bio smo",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " već završili.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12454
+          },
+          {
+            "baslik": "✓ İkisi de çoğul -li",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Bili smo",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " već završili.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15111
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Biz çoktan bitirmiştik\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Bio smo već završili."
+            },
+            {
+              "id": "dogru",
+              "metin": "Bili smo već završili."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Çoğul öznede biti ortacı da çoğul olur: Bili smo završili.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! biz için bio değil bili gerekir.",
+          "kilitDurum": "Cevap: Bili smo već završili.",
+          "kilitMesaj": "Cevap: Bili smo već završili.",
+          "soruBasMs": 17784,
+          "geriSayimBasMs": 27665,
+          "geriSayimBitMs": 29215,
+          "cevapBasMs": 29215
+        }
+      }
+    },
+    {
+      "id": "u35a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "bio/bila/bili + biti + -l ortacı",
+      "ornekSr": "Kad smo ušli, film je već bio počeo.",
+      "startMs": 34793,
+      "endMs": 44819,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Tekil",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "bio je otišao · bila je otišla",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 34977
+          },
+          {
+            "baslik": "Çoğul",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "bili smo završili · bile su stigle",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 37316
+          }
+        ],
+        "ozetBaslik": "UZAK GEÇMİŞ",
+        "ozetGosterMs": 41895,
+        "ozetParcalar": [
+          {
+            "metin": "Çift uyum",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "već",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u35a1_kopru",
+      "lang": "tr",
+      "text": "Geçmişteki iki olayı sıraya koymak için daha eski olana Pluskvamperfekat uygulanır.",
+      "startMs": 220,
+      "endMs": 5487
+    },
+    {
+      "index": 2,
+      "sahneId": "u35a1_kopru",
+      "lang": "tr",
+      "text": "Formül sadedir: biti fiilinin geçmişi artı asıl fiilin {-l} ortacı; ikisi de cinsiyete uyar.",
+      "startMs": 5727,
+      "endMs": 11979
+    },
+    {
+      "index": 3,
+      "sahneId": "u35a1_tahmin",
+      "lang": "tr",
+      "text": "Çoğul öznede birinci ortacın da çoğul ek alması en sık atlanan noktadır; hemen test edelim.",
+      "startMs": 12279,
+      "endMs": 17564
+    },
+    {
+      "index": 4,
+      "sahneId": "u35a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Biz çoktan bitirmiştik hangisi? Birinci: Bio smo već završili. İkinci: Bili smo već završili. Düşün!",
+      "startMs": 17784,
+      "endMs": 27665
+    },
+    {
+      "index": 5,
+      "sahneId": "u35a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Bili smo već završili. Klitik smo ikinci sıradadır.",
+      "startMs": 29215,
+      "endMs": 34493
+    },
+    {
+      "index": 6,
+      "sahneId": "u35a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: iki ortaç da aynı cinsiyet ve sayıda olmalı; klitik daima ikinci sıradadır.",
+      "startMs": 34793,
+      "endMs": 39950
+    },
+    {
+      "index": 7,
+      "sahneId": "u35a1_ozet",
+      "lang": "tr",
+      "text": "Hikâyede već zarfı Pluskvamperfekatla birlikte çok doğal duyulur.",
+      "startMs": 40190,
+      "endMs": 44459
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Pluskvamperfekat Kurucu",
+    "aciklama": "Özne ve fiili seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "On (e)"
+          },
+          {
+            "id": "f",
+            "etiket": "Ona (d)"
+          }
+        ]
+      },
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "ot",
+            "etiket": "Gitmişti"
+          },
+          {
+            "id": "zv",
+            "etiket": "Bitirmişti"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "m|ot": {
+        "sr": "On je već bio otišao.",
+        "cins": "eril",
+        "vurgu": "bio otišao",
+        "tr": "O çoktan gitmişti.",
+        "kural": "İki eril ortaç."
+      },
+      "f|ot": {
+        "sr": "Ona je već bila otišla.",
+        "cins": "disil",
+        "vurgu": "bila otišla",
+        "tr": "O çoktan gitmişti (d).",
+        "kural": "İki dişil ortaç."
+      },
+      "m|zv": {
+        "sr": "On je već bio završio.",
+        "cins": "eril",
+        "vurgu": "bio završio",
+        "tr": "O çoktan bitirmişti.",
+        "kural": "İki eril ortaç."
+      },
+      "f|zv": {
+        "sr": "Ona je već bila završila.",
+        "cins": "disil",
+        "vurgu": "bila završila",
+        "tr": "O çoktan bitirmişti (d).",
+        "kural": "İki dişil ortaç."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Film çoktan başlamıştı.",
+        "kelimeler": [
+          "Film",
+          "je",
+          "već",
+          "bio",
+          "počeo."
+        ],
+        "kural": "Eril çift ortaç."
+      },
+      {
+        "tr": "O çoktan gitmişti (kadın).",
+        "kelimeler": [
+          "Ona",
+          "je",
+          "već",
+          "bila",
+          "otišla."
+        ],
+        "kural": "Dişil çift ortaç."
+      }
+    ]
+  }
+}

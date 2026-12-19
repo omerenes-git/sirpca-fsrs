@@ -1,0 +1,319 @@
+{
+  "surum": 3,
+  "id": "u34-alt-02-slazem-se-itiraz",
+  "unite": "unite-34",
+  "sahneler": [
+    {
+      "id": "u34a2_kopru",
+      "baslik": "1. Katılma Yelpazesi",
+      "altyaziBaslik": "Tam katılım → Kısmi → Kibar itiraz",
+      "ornekSr": "Delimično se slažem sa tobom, ali gledam i drugu stranu.",
+      "startMs": 220,
+      "endMs": 13065,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Nezaketli Tartışma Dili",
+        "etiket": "Her zaman sa + Instrumental",
+        "trParca": "Katılıyorum →",
+        "trFiil": "slažem se sa + Ins",
+        "slotlar": [
+          {
+            "metin": "sa tobom",
+            "alt": "seninle (Ins)",
+            "rol": "ok",
+            "gosterMs": 440
+          },
+          {
+            "metin": "delimično",
+            "alt": "kısmen",
+            "rol": "warn",
+            "gosterMs": 3633
+          },
+          {
+            "metin": "ne slažem se",
+            "alt": "katılmıyorum",
+            "rol": "bad",
+            "gosterMs": 6844
+          }
+        ],
+        "parantezBaslik": "Kibar açılış: Poštujem tvoje mišljenje, ali...",
+        "parantezBasMs": 9762,
+        "parantezBitMs": 11964
+      }
+    },
+    {
+      "id": "u34a2_tahmin",
+      "baslik": "2. sa tobom vs sa tebe",
+      "altyaziBaslik": "ti → Instrumental tobom",
+      "ornekSr": "Potpuno se slažem sa tobom.",
+      "startMs": 13065,
+      "endMs": 35522,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Genitiv zamiri tebe",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Slažem se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa tebe",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13234
+          },
+          {
+            "baslik": "✓ Instrumental tobom",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Slažem se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa tobom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15810
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Seninle aynı fikirdeyim\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Slažem se sa tebe."
+            },
+            {
+              "id": "dogru",
+              "metin": "Slažem se sa tobom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! ti zamirinin Instrumental biçimi tobom olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! tebe Genitiv/Akuzativdir; sa sonrası tobom gerekir.",
+          "kilitDurum": "Cevap: Slažem se sa tobom.",
+          "kilitMesaj": "Cevap: Slažem se sa tobom.",
+          "soruBasMs": 18464,
+          "geriSayimBasMs": 27977,
+          "geriSayimBitMs": 29527,
+          "cevapBasMs": 29527
+        }
+      }
+    },
+    {
+      "id": "u34a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sa mnom · sa tobom · sa tvojim stavom",
+      "ornekSr": "Poštujem tvoj stav, ali imam drugačije iskustvo.",
+      "startMs": 35522,
+      "endMs": 46060,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Zamirler",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "sa mnom · sa tobom · sa njim · sa njom",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35715
+          },
+          {
+            "baslik": "Kibar itiraz",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Delimično se slažem / Poštujem..., ali...",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 38174
+          }
+        ],
+        "ozetBaslik": "KATILMA & İTİRAZ",
+        "ozetGosterMs": 42986,
+        "ozetParcalar": [
+          {
+            "metin": "sa + Ins",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "kibar ton",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u34a2_kopru",
+      "lang": "tr",
+      "text": "Fikir paylaşırken slažem se sa ve ne slažem se sa kalıpları daima Instrumental alır.",
+      "startMs": 220,
+      "endMs": 6063
+    },
+    {
+      "index": 2,
+      "sahneId": "u34a2_kopru",
+      "lang": "tr",
+      "text": "Sert çıkmak yerine Delimično se slažem ya da Poštujem tvoje mišljenje, ali kalıplarını seç.",
+      "startMs": 6303,
+      "endMs": 12765
+    },
+    {
+      "index": 3,
+      "sahneId": "u34a2_tahmin",
+      "lang": "tr",
+      "text": "Günlük konuşmada zamirlerin Instrumental hâli çok sık geçer; şimdi doğru çifti seçelim.",
+      "startMs": 13065,
+      "endMs": 18244
+    },
+    {
+      "index": 4,
+      "sahneId": "u34a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Seninle aynı fikirdeyim hangisi? Birinci: Slažem se sa tebe. İkinci: Slažem se sa tobom. Düşün!",
+      "startMs": 18464,
+      "endMs": 27977
+    },
+    {
+      "index": 5,
+      "sahneId": "u34a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Slažem se sa tobom. Ben için sa mnom, sen için sa tobom.",
+      "startMs": 29527,
+      "endMs": 35222
+    },
+    {
+      "index": 6,
+      "sahneId": "u34a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: hem zamiri hem sıfatı sa edatından sonra Instrumental hâlde birleştir.",
+      "startMs": 35522,
+      "endMs": 41050
+    },
+    {
+      "index": 7,
+      "sahneId": "u34a2_ozet",
+      "lang": "tr",
+      "text": "Nazik bir açılışla itiraz ettiğinde karşındaki her zaman seni dikkatle dinler.",
+      "startMs": 41290,
+      "endMs": 45700
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Katılma Ton Anahtarı",
+    "aciklama": "Tonu ve muhatabı seç.",
+    "gruplar": [
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          {
+            "id": "tam",
+            "etiket": "Katıl"
+          },
+          {
+            "id": "iti",
+            "etiket": "Kibar itiraz"
+          }
+        ]
+      },
+      {
+        "etiket": "Muhatap",
+        "secenekler": [
+          {
+            "id": "ti",
+            "etiket": "Sen"
+          },
+          {
+            "id": "st",
+            "etiket": "Tutum"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "tam|ti": {
+        "sr": "Slažem se sa tobom.",
+        "cins": "eril",
+        "vurgu": "sa tobom",
+        "tr": "Seninle aynı fikirdeyim.",
+        "kural": "ti → tobom."
+      },
+      "tam|st": {
+        "sr": "Slažem se sa tvojim stavom.",
+        "cins": "eril",
+        "vurgu": "tvojim stavom",
+        "tr": "Tutumuna katılıyorum.",
+        "kural": "Eril Ins."
+      },
+      "iti|ti": {
+        "sr": "Razumem te, ali ne slažem se sa tobom.",
+        "cins": "eril",
+        "vurgu": "ne slažem se",
+        "tr": "Seni anlıyorum ama katılmıyorum.",
+        "kural": "Nezaketli itiraz."
+      },
+      "iti|st": {
+        "sr": "Delimično se slažem sa tvojim stavom.",
+        "cins": "eril",
+        "vurgu": "Delimično",
+        "tr": "Tutumuna kısmen katılıyorum.",
+        "kural": "Kısmi katılım."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Seninle aynı fikirdeyim.",
+        "kelimeler": [
+          "Slažem",
+          "se",
+          "sa",
+          "tobom."
+        ],
+        "kural": "sa + tobom (Ins)."
+      },
+      {
+        "tr": "Tutumuna kısmen katılıyorum.",
+        "kelimeler": [
+          "Delimično",
+          "se",
+          "slažem",
+          "sa",
+          "tvojim",
+          "stavom."
+        ],
+        "kural": "Kısmi katılım."
+      }
+    ]
+  }
+}

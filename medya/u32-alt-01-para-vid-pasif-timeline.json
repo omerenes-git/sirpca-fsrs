@@ -1,0 +1,189 @@
+{
+  "id": "u32-alt-01-para-vid-pasif",
+  "unite": "unite-32",
+  "baslik": "Para fiillerinde görünüş (vid) ve bankacılık pasifi",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 44043,
+  "durationInFrames": 1322,
+  "sahneler": [
+    {
+      "id": "u32a1_donusum",
+      "baslik": "1. Etken Çift → Pasif Mesaj",
+      "altyaziBaslik": "İşlemi yapma ve banka onayı",
+      "ornekSr": "Uplatio sam kiriju i uplata je primljena.",
+      "startMs": 220,
+      "endMs": 11552,
+      "startFrame": 7,
+      "endFrame": 347,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u32a1_donusum",
+          "lang": "tr",
+          "text": "Önce kendi eylemini görünüşle ayır: štedim süreç, uštedeo sam sonuçtur.",
+          "startMs": 220,
+          "endMs": 5456,
+          "startFrame": 7,
+          "endFrame": 164
+        },
+        {
+          "index": 2,
+          "sahneId": "u32a1_donusum",
+          "lang": "tr",
+          "text": "Banka onayında ise cinsiyet uyumlu pasif kullanılır: račun je plaćen, uplata je primljena.",
+          "startMs": 5696,
+          "endMs": 11252,
+          "startFrame": 171,
+          "endFrame": 338
+        }
+      ]
+    },
+    {
+      "id": "u32a1_tahmin",
+      "baslik": "2. Dişil İşlem Pasifi Tuzağı",
+      "altyaziBaslik": "transakcija je izvršena",
+      "ornekSr": "Transakcija je uspešno izvršena.",
+      "startMs": 11552,
+      "endMs": 32993,
+      "startFrame": 347,
+      "endFrame": 990,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u32a1_tahmin",
+          "lang": "tr",
+          "text": "Mobil bankacılık bildirimlerinde cinsiyet uyumu kusursuz olmalıdır; hemen test edelim.",
+          "startMs": 11552,
+          "endMs": 16371,
+          "startFrame": 347,
+          "endFrame": 491
+        },
+        {
+          "index": 4,
+          "sahneId": "u32a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İşlem tamamlandı hangisi? Birinci: Transakcija je izvršen. İkinci: Transakcija je izvršena. Düşün!",
+          "startMs": 16591,
+          "endMs": 26192,
+          "startFrame": 498,
+          "endFrame": 786
+        },
+        {
+          "index": 5,
+          "sahneId": "u32a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Transakcija je izvršena. Dişil isim pasifte {-na} alır.",
+          "startMs": 27742,
+          "endMs": 32693,
+          "startFrame": 832,
+          "endFrame": 981
+        }
+      ]
+    },
+    {
+      "id": "u32a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "uplaćivati/uplatiti · plaćen / primljena",
+      "ornekSr": "Prenos novca je završen.",
+      "startMs": 32993,
+      "endMs": 44043,
+      "startFrame": 990,
+      "endFrame": 1322,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u32a1_ozet",
+          "lang": "tr",
+          "text": "Özetle: işlem sürüyorsa süreç fiili, banka onayı geliyorsa cinsiyet uyumlu pasif kullan.",
+          "startMs": 32993,
+          "endMs": 38544,
+          "startFrame": 990,
+          "endFrame": 1156
+        },
+        {
+          "index": 7,
+          "sahneId": "u32a1_ozet",
+          "lang": "tr",
+          "text": "Uygulama bildirimlerini Sırpça okuduğunda bu kalıpların her yerde karşına çıktığını göreceksin.",
+          "startMs": 38784,
+          "endMs": 43683,
+          "startFrame": 1164,
+          "endFrame": 1310
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u32a1_donusum",
+      "lang": "tr",
+      "text": "Önce kendi eylemini görünüşle ayır: štedim süreç, uštedeo sam sonuçtur.",
+      "startMs": 220,
+      "endMs": 5456,
+      "startFrame": 7,
+      "endFrame": 164
+    },
+    {
+      "index": 2,
+      "sahneId": "u32a1_donusum",
+      "lang": "tr",
+      "text": "Banka onayında ise cinsiyet uyumlu pasif kullanılır: račun je plaćen, uplata je primljena.",
+      "startMs": 5696,
+      "endMs": 11252,
+      "startFrame": 171,
+      "endFrame": 338
+    },
+    {
+      "index": 3,
+      "sahneId": "u32a1_tahmin",
+      "lang": "tr",
+      "text": "Mobil bankacılık bildirimlerinde cinsiyet uyumu kusursuz olmalıdır; hemen test edelim.",
+      "startMs": 11552,
+      "endMs": 16371,
+      "startFrame": 347,
+      "endFrame": 491
+    },
+    {
+      "index": 4,
+      "sahneId": "u32a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İşlem tamamlandı hangisi? Birinci: Transakcija je izvršen. İkinci: Transakcija je izvršena. Düşün!",
+      "startMs": 16591,
+      "endMs": 26192,
+      "startFrame": 498,
+      "endFrame": 786
+    },
+    {
+      "index": 5,
+      "sahneId": "u32a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Transakcija je izvršena. Dişil isim pasifte {-na} alır.",
+      "startMs": 27742,
+      "endMs": 32693,
+      "startFrame": 832,
+      "endFrame": 981
+    },
+    {
+      "index": 6,
+      "sahneId": "u32a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: işlem sürüyorsa süreç fiili, banka onayı geliyorsa cinsiyet uyumlu pasif kullan.",
+      "startMs": 32993,
+      "endMs": 38544,
+      "startFrame": 990,
+      "endFrame": 1156
+    },
+    {
+      "index": 7,
+      "sahneId": "u32a1_ozet",
+      "lang": "tr",
+      "text": "Uygulama bildirimlerini Sırpça okuduğunda bu kalıpların her yerde karşına çıktığını göreceksin.",
+      "startMs": 38784,
+      "endMs": 43683,
+      "startFrame": 1164,
+      "endFrame": 1310
+    }
+  ]
+}

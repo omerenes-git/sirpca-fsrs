@@ -1,0 +1,451 @@
+{
+  "surum": 3,
+  "id": "u31-egitim-gorunus-amac",
+  "unite": "unite-31",
+  "sahneler": [
+    {
+      "id": "u31_vid_kopru",
+      "baslik": "1. Eğitimde Görünüş (Vid)",
+      "altyaziBaslik": "nesvršeni (süreç) ↔ svršeni (tamamlanmış)",
+      "ornekSr": "Učim srpski svaki dan da bih položio ispit.",
+      "startMs": 220,
+      "endMs": 14921,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Eğitim Fiil Çiftleri",
+        "etiket": "Süreç mi, sonuç mu?",
+        "trParca": "Sınava girmek / geçmek →",
+        "trFiil": "polagati / položiti",
+        "slotlar": [
+          {
+            "metin": "učiti / naučiti",
+            "alt": "öğrenmek",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "polagati",
+            "alt": "sınava girmek",
+            "rol": "warn",
+            "gosterMs": 4250
+          },
+          {
+            "metin": "položiti",
+            "alt": "sınavı geçmek",
+            "rol": "ok",
+            "gosterMs": 8078
+          }
+        ],
+        "parantezBaslik": "čitat/pročitati · pisati/napisati · upisivati/upisati",
+        "parantezBasMs": 11613,
+        "parantezBitMs": 13818
+      }
+    },
+    {
+      "id": "u31_lok_donusum",
+      "baslik": "2. Eğitimde Lokativ (u / na)",
+      "altyaziBaslik": "u školi/vrtiću vs na fakultetu/kursu",
+      "ornekSr": "Studiram na fakultetu, a brat ide u osnovnu školu.",
+      "startMs": 14921,
+      "endMs": 28464,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Kurumlara Göre Edat Seçimi",
+        "durumlar": [
+          {
+            "ms": 14921,
+            "etiket": "u + Lokativ",
+            "aciklama": "Kapalı okul düzeyleri ve sınıflar.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "u osnovnoj školi",
+                "alt": "ilkokulda",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "u gimnaziji",
+                "alt": "lisede",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 21692,
+            "etiket": "na + Lokativ",
+            "aciklama": "Yükseköğretim, kurs ve sınavlar.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "na fakultetu",
+                "alt": "fakültede",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "na kursu / ispitu",
+                "alt": "kursta / sınavda",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u31_amac_tahmin",
+      "baslik": "3. u vs na Tuzağı",
+      "altyaziBaslik": "na fakultetu (u fakultetu değil) · Aktif Tahmin",
+      "ornekSr": "Učim na fakultetu i idem na kurs.",
+      "startMs": 28464,
+      "endMs": 53597,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Üniversitede u edatı",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Studiram ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u fakultetu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28634
+          },
+          {
+            "baslik": "✓ Üniversitede na edatı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Studiram ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na fakultetu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 31224
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Fakültede okuyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Studiram u fakultetu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Studiram na fakultetu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! fakultet, master ve kurs her zaman na + Lokativ alır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! u fakultetu değil na fakultetu kullanılır.",
+          "kilitDurum": "Cevap: Studiram na fakultetu.",
+          "kilitMesaj": "Cevap: Studiram na fakultetu.",
+          "soruBasMs": 35017,
+          "geriSayimBasMs": 44821,
+          "geriSayimBitMs": 46371,
+          "cevapBasMs": 46371
+        }
+      }
+    },
+    {
+      "id": "u31_baglac_zaman",
+      "baslik": "4. Amaç, Şart ve İlgi",
+      "altyaziBaslik": "da bi se · sve dok · bez obzira na to što · koji/a/e",
+      "ornekSr": "Da bi se dobro naučilo, treba vežbati bez obzira na to što je teško.",
+      "startMs": 53597,
+      "endMs": 69010,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Eğitim Söylem Araçları",
+        "etiket": "Amaç → Süreklilik → Karşıtlık → Niteleme",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "da bi se",
+            "ornekSr": "kişisiz amaç",
+            "gosterMs": 53817
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "sve dok",
+            "ornekSr": "olana dek",
+            "gosterMs": 57120
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "bad",
+            "etiket": "bez obzira na",
+            "ornekSr": "-e bakmaksızın",
+            "gosterMs": 60423
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "koji/a/e",
+            "ornekSr": "ilgi zamiri",
+            "gosterMs": 63726
+          }
+        ]
+      }
+    },
+    {
+      "id": "u31_ozet",
+      "baslik": "5. Ünite 31 Özeti",
+      "altyaziBaslik": "vid · u/na + Lok · da bi se · koji/a/e",
+      "ornekSr": "Položio sam ispit koji je bio veoma težak.",
+      "startMs": 69010,
+      "endMs": 82284,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Görünüş & Yer",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "polagati/položiti · u školi · na fakultetu",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 69253
+          },
+          {
+            "baslik": "Amaç & Bağlaç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "da bi se · sve dok · bez obzira na to što",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 72351
+          }
+        ],
+        "ozetBaslik": "EĞİTİM B1 SETİ",
+        "ozetGosterMs": 78412,
+        "ozetParcalar": [
+          {
+            "metin": "Vid",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u/na Lok",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "da bi se",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u31_vid_kopru",
+      "lang": "tr",
+      "text": "Eğitim konularında fiil görünüşü sonucu net ayırır: učiti çalışmak sürecidir, naučiti ise öğrenip bitirmektir.",
+      "startMs": 220,
+      "endMs": 7294
+    },
+    {
+      "index": 2,
+      "sahneId": "u31_vid_kopru",
+      "lang": "tr",
+      "text": "Aynı ayrım sınavlarda da vardır: polagati ispit sınava girmek, položiti ispit ise sınavı başarmaktır.",
+      "startMs": 7534,
+      "endMs": 14601
+    },
+    {
+      "index": 3,
+      "sahneId": "u31_lok_donusum",
+      "lang": "tr",
+      "text": "Eğitim kurumlarında doğru edatı kalıpla ezberle: ilkokul, lise ve anaokulu u ile kullanılır.",
+      "startMs": 14921,
+      "endMs": 20800
+    },
+    {
+      "index": 4,
+      "sahneId": "u31_lok_donusum",
+      "lang": "tr",
+      "text": "Üniversite, yüksek lisans, kurs ve sınavlarda ise daima na ve Lokativ gelir: na fakultetu, na kursu.",
+      "startMs": 21040,
+      "endMs": 28144
+    },
+    {
+      "index": 5,
+      "sahneId": "u31_amac_tahmin",
+      "lang": "tr",
+      "text": "Eğitim aşamalarında u ile na değişimi Türkçeden tahmin edilemez; hemen aktif kontrol yapalım.",
+      "startMs": 28464,
+      "endMs": 34797
+    },
+    {
+      "index": 6,
+      "sahneId": "u31_amac_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fakültede okuyorum hangisi? Birinci: Studiram u fakultetu. İkinci: Studiram na fakultetu. Düşün!",
+      "startMs": 35017,
+      "endMs": 44821
+    },
+    {
+      "index": 7,
+      "sahneId": "u31_amac_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Studiram na fakultetu. Aynı şekilde na masteru ve na kursu denir.",
+      "startMs": 46371,
+      "endMs": 53277
+    },
+    {
+      "index": 8,
+      "sahneId": "u31_baglac_zaman",
+      "lang": "tr",
+      "text": "Kişisiz amaç cümlesi Da bi se naučilo diye kurulur; süreklilik için sve dok, güçlü karşıtlık için bez obzira na to što gelir.",
+      "startMs": 53597,
+      "endMs": 62275
+    },
+    {
+      "index": 9,
+      "sahneId": "u31_baglac_zaman",
+      "lang": "tr",
+      "text": "Ardından koji, koja ve koje ile ders, sınav veya kitap nitelemelerini rahatça eklersin.",
+      "startMs": 62515,
+      "endMs": 68690
+    },
+    {
+      "index": 10,
+      "sahneId": "u31_ozet",
+      "lang": "tr",
+      "text": "Ünite 31 ile eğitim geçmişini, hedeflerini ve öğrenme yöntemlerini olgun B1 Sırpçasıyla anlatabilirsin.",
+      "startMs": 69010,
+      "endMs": 75404
+    },
+    {
+      "index": 11,
+      "sahneId": "u31_ozet",
+      "lang": "tr",
+      "text": "Özetle: süreç-sonuç çiftini seç, üniversiteye na koy ve kişisiz amaçta da bi se kullan!",
+      "startMs": 75644,
+      "endMs": 81924
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Eğitim B1 Laboratuvarı",
+    "aciklama": "Eğitim düzeyini ve yapıyı seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "lok",
+            "etiket": "Lokativ"
+          },
+          {
+            "id": "vid",
+            "etiket": "Görünüş"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Okul / Süreç"
+          },
+          {
+            "id": "2",
+            "etiket": "Üniv. / Sonuç"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "lok|1": {
+        "sr": "Učim u osnovnoj školi.",
+        "cins": "disil",
+        "vurgu": "u osnovnoj školi",
+        "tr": "İlkokulda okuyorum.",
+        "kural": "u + Lokativ."
+      },
+      "lok|2": {
+        "sr": "Studiram na fakultetu.",
+        "cins": "eril",
+        "vurgu": "na fakultetu",
+        "tr": "Fakültede okuyorum.",
+        "kural": "na + Lokativ."
+      },
+      "vid|1": {
+        "sr": "U junu polažem ispite.",
+        "cins": "eril",
+        "vurgu": "polažem",
+        "tr": "Haziranda sınavlara giriyorum.",
+        "kural": "Süreç: nesvršeni."
+      },
+      "vid|2": {
+        "sr": "Juče sam položio ispit.",
+        "cins": "eril",
+        "vurgu": "položio",
+        "tr": "Dün sınavı geçtim.",
+        "kural": "Sonuç: svršeni."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Fakültede okuyorum.",
+        "kelimeler": [
+          "Studiram",
+          "na",
+          "fakultetu."
+        ],
+        "kural": "na + Lokativ."
+      },
+      {
+        "tr": "Zor sınavı geçtim.",
+        "kelimeler": [
+          "Položio",
+          "sam",
+          "težak",
+          "ispit."
+        ],
+        "kural": "Tamamlanmış svršeni."
+      }
+    ]
+  }
+}

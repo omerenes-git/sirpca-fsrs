@@ -1,0 +1,189 @@
+{
+  "id": "u31-alt-04-egitim-relativ",
+  "unite": "unite-31",
+  "baslik": "İlgi zamirleri (koji / koja / koje) — eğitim bağlamı",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 46101,
+  "durationInFrames": 1384,
+  "sahneler": [
+    {
+      "id": "u31a4_kopru",
+      "baslik": "1. Üç Cinsiyet Eğitim Örneği",
+      "altyaziBaslik": "predmet (e) · lekcija (d) · predavanje (n)",
+      "ornekSr": "Lekcija koju danas učimo je jasna.",
+      "startMs": 220,
+      "endMs": 12722,
+      "startFrame": 7,
+      "endFrame": 382,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u31a4_kopru",
+          "lang": "tr",
+          "text": "Eğitim isimlerini bağlarken cinsiyet hemen öne çıkar: predmet koji, lekcija koju, pitanje koje.",
+          "startMs": 220,
+          "endMs": 6246,
+          "startFrame": 7,
+          "endFrame": 187
+        },
+        {
+          "index": 2,
+          "sahneId": "u31a4_kopru",
+          "lang": "tr",
+          "text": "Canlı eril öğretmen veya öğrenci nesne olduğunda kojeg kullanılır: profesor kojeg poštujem.",
+          "startMs": 6486,
+          "endMs": 12422,
+          "startFrame": 195,
+          "endFrame": 373
+        }
+      ]
+    },
+    {
+      "id": "u31a4_tahmin",
+      "baslik": "2. Canlı Eril Relativ Tuzağı",
+      "altyaziBaslik": "profesor kojeg (koji değil)",
+      "ornekSr": "Profesor kojeg slušam predaje jasno.",
+      "startMs": 12722,
+      "endMs": 35596,
+      "startFrame": 382,
+      "endFrame": 1068,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u31a4_tahmin",
+          "lang": "tr",
+          "text": "Cansız ve canlı eril ayrımı ilgi zamirinde de birebir geçerlidir; hemen hızlıca deneyelim.",
+          "startMs": 12722,
+          "endMs": 17966,
+          "startFrame": 382,
+          "endFrame": 539
+        },
+        {
+          "index": 4,
+          "sahneId": "u31a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Saygı duyduğum profesör hangisi? Birinci: Profesor koji poštujem. İkinci: Profesor kojeg poštujem. Düşün!",
+          "startMs": 18186,
+          "endMs": 27986,
+          "startFrame": 546,
+          "endFrame": 840
+        },
+        {
+          "index": 5,
+          "sahneId": "u31a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Profesor kojeg poštujem. Canlı eril Akuzativde sonuna {-eg} gelir.",
+          "startMs": 29536,
+          "endMs": 35296,
+          "startFrame": 886,
+          "endFrame": 1059
+        }
+      ]
+    },
+    {
+      "id": "u31a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "koji · kojeg · koju · koje",
+      "ornekSr": "Predmet koji najviše volim je istorija.",
+      "startMs": 35596,
+      "endMs": 46101,
+      "startFrame": 1068,
+      "endFrame": 1384,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u31a4_ozet",
+          "lang": "tr",
+          "text": "Özetle: canlı mı cansız mı, özne mi nesne mi sorularını sorarak doğru ilgi zamirini seç.",
+          "startMs": 35596,
+          "endMs": 41057,
+          "startFrame": 1068,
+          "endFrame": 1232
+        },
+        {
+          "index": 7,
+          "sahneId": "u31a4_ozet",
+          "lang": "tr",
+          "text": "Böylece okul, öğretmen ve ders hakkında akıcı bileşik cümleler kurabilirsin.",
+          "startMs": 41297,
+          "endMs": 45741,
+          "startFrame": 1239,
+          "endFrame": 1372
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u31a4_kopru",
+      "lang": "tr",
+      "text": "Eğitim isimlerini bağlarken cinsiyet hemen öne çıkar: predmet koji, lekcija koju, pitanje koje.",
+      "startMs": 220,
+      "endMs": 6246,
+      "startFrame": 7,
+      "endFrame": 187
+    },
+    {
+      "index": 2,
+      "sahneId": "u31a4_kopru",
+      "lang": "tr",
+      "text": "Canlı eril öğretmen veya öğrenci nesne olduğunda kojeg kullanılır: profesor kojeg poštujem.",
+      "startMs": 6486,
+      "endMs": 12422,
+      "startFrame": 195,
+      "endFrame": 373
+    },
+    {
+      "index": 3,
+      "sahneId": "u31a4_tahmin",
+      "lang": "tr",
+      "text": "Cansız ve canlı eril ayrımı ilgi zamirinde de birebir geçerlidir; hemen hızlıca deneyelim.",
+      "startMs": 12722,
+      "endMs": 17966,
+      "startFrame": 382,
+      "endFrame": 539
+    },
+    {
+      "index": 4,
+      "sahneId": "u31a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Saygı duyduğum profesör hangisi? Birinci: Profesor koji poštujem. İkinci: Profesor kojeg poštujem. Düşün!",
+      "startMs": 18186,
+      "endMs": 27986,
+      "startFrame": 546,
+      "endFrame": 840
+    },
+    {
+      "index": 5,
+      "sahneId": "u31a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Profesor kojeg poštujem. Canlı eril Akuzativde sonuna {-eg} gelir.",
+      "startMs": 29536,
+      "endMs": 35296,
+      "startFrame": 886,
+      "endFrame": 1059
+    },
+    {
+      "index": 6,
+      "sahneId": "u31a4_ozet",
+      "lang": "tr",
+      "text": "Özetle: canlı mı cansız mı, özne mi nesne mi sorularını sorarak doğru ilgi zamirini seç.",
+      "startMs": 35596,
+      "endMs": 41057,
+      "startFrame": 1068,
+      "endFrame": 1232
+    },
+    {
+      "index": 7,
+      "sahneId": "u31a4_ozet",
+      "lang": "tr",
+      "text": "Böylece okul, öğretmen ve ders hakkında akıcı bileşik cümleler kurabilirsin.",
+      "startMs": 41297,
+      "endMs": 45741,
+      "startFrame": 1239,
+      "endFrame": 1372
+    }
+  ]
+}

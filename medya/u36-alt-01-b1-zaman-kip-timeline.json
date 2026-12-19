@@ -1,0 +1,189 @@
+{
+  "id": "u36-alt-01-b1-zaman-kip",
+  "unite": "unite-36",
+  "baslik": "B1 zaman ve kip bütünlemesi (Pluskvamperfekat · II. tip şart · Da bi se)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 48393,
+  "durationInFrames": 1452,
+  "sahneler": [
+    {
+      "id": "u36a1_kopru",
+      "baslik": "1. Üç İleri Kip",
+      "altyaziBaslik": "Pluskvamperfekat · II. şart · da bi se",
+      "ornekSr": "Da bi se uspelo, trebalo bi vežbati svaki dan.",
+      "startMs": 220,
+      "endMs": 13422,
+      "startFrame": 7,
+      "endFrame": 403,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u36a1_kopru",
+          "lang": "tr",
+          "text": "B1'in üç büyük kipini görevine göre ayır: uzak geçmiş bio je otišao, şart Da imam, bih, kişisiz amaç da bi se.",
+          "startMs": 220,
+          "endMs": 8289,
+          "startFrame": 7,
+          "endFrame": 249
+        },
+        {
+          "index": 2,
+          "sahneId": "u36a1_kopru",
+          "lang": "tr",
+          "text": "Hepsinde yardımcı fiilin biçimi ve {-l} ortacının uyumu anlamı doğrudan taşır.",
+          "startMs": 8529,
+          "endMs": 13122,
+          "startFrame": 256,
+          "endFrame": 394
+        }
+      ]
+    },
+    {
+      "id": "u36a1_tahmin",
+      "baslik": "2. da bi se vs Da şartı",
+      "altyaziBaslik": "Amaç vs varsayım kontrolü",
+      "ornekSr": "Da imam više vremena, učio bih više.",
+      "startMs": 13422,
+      "endMs": 38315,
+      "startFrame": 403,
+      "endFrame": 1149,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u36a1_tahmin",
+          "lang": "tr",
+          "text": "Final tekrarında en kritik kip ayrımı amaç ile şart arasındadır; şimdi son kez test edelim.",
+          "startMs": 13422,
+          "endMs": 18715,
+          "startFrame": 403,
+          "endFrame": 561
+        },
+        {
+          "index": 4,
+          "sahneId": "u36a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Daha çok vaktim olsa çalışırdım hangisi? Birinci: Da bih imao vremena, učio bih. İkinci: Da imam vremena, učio bih. Düşün!",
+          "startMs": 18935,
+          "endMs": 30513,
+          "startFrame": 568,
+          "endFrame": 915
+        },
+        {
+          "index": 5,
+          "sahneId": "u36a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Da imam vremena, učio bih. İlk yarı prezent, ikinci yarı bih.",
+          "startMs": 32063,
+          "endMs": 38015,
+          "startFrame": 962,
+          "endFrame": 1140
+        }
+      ]
+    },
+    {
+      "id": "u36a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "bio je + ortaç · Da + prez…, bih · da bi se + -lo",
+      "ornekSr": "Da bi se naučilo, treba strpljenja.",
+      "startMs": 38315,
+      "endMs": 48393,
+      "startFrame": 1149,
+      "endFrame": 1452,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u36a1_ozet",
+          "lang": "tr",
+          "text": "Bu üçlü tabloyu aklında tuttuğunda en karmaşık B1 metinleri bile şeffaf hâle gelir.",
+          "startMs": 38315,
+          "endMs": 43078,
+          "startFrame": 1149,
+          "endFrame": 1292
+        },
+        {
+          "index": 7,
+          "sahneId": "u36a1_ozet",
+          "lang": "tr",
+          "text": "Her zaman önce cümlenin işlevini sor: zaman mı, şart mı, yoksa amaç mı?",
+          "startMs": 43318,
+          "endMs": 48033,
+          "startFrame": 1300,
+          "endFrame": 1441
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36a1_kopru",
+      "lang": "tr",
+      "text": "B1'in üç büyük kipini görevine göre ayır: uzak geçmiş bio je otišao, şart Da imam, bih, kişisiz amaç da bi se.",
+      "startMs": 220,
+      "endMs": 8289,
+      "startFrame": 7,
+      "endFrame": 249
+    },
+    {
+      "index": 2,
+      "sahneId": "u36a1_kopru",
+      "lang": "tr",
+      "text": "Hepsinde yardımcı fiilin biçimi ve {-l} ortacının uyumu anlamı doğrudan taşır.",
+      "startMs": 8529,
+      "endMs": 13122,
+      "startFrame": 256,
+      "endFrame": 394
+    },
+    {
+      "index": 3,
+      "sahneId": "u36a1_tahmin",
+      "lang": "tr",
+      "text": "Final tekrarında en kritik kip ayrımı amaç ile şart arasındadır; şimdi son kez test edelim.",
+      "startMs": 13422,
+      "endMs": 18715,
+      "startFrame": 403,
+      "endFrame": 561
+    },
+    {
+      "index": 4,
+      "sahneId": "u36a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Daha çok vaktim olsa çalışırdım hangisi? Birinci: Da bih imao vremena, učio bih. İkinci: Da imam vremena, učio bih. Düşün!",
+      "startMs": 18935,
+      "endMs": 30513,
+      "startFrame": 568,
+      "endFrame": 915
+    },
+    {
+      "index": 5,
+      "sahneId": "u36a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Da imam vremena, učio bih. İlk yarı prezent, ikinci yarı bih.",
+      "startMs": 32063,
+      "endMs": 38015,
+      "startFrame": 962,
+      "endFrame": 1140
+    },
+    {
+      "index": 6,
+      "sahneId": "u36a1_ozet",
+      "lang": "tr",
+      "text": "Bu üçlü tabloyu aklında tuttuğunda en karmaşık B1 metinleri bile şeffaf hâle gelir.",
+      "startMs": 38315,
+      "endMs": 43078,
+      "startFrame": 1149,
+      "endFrame": 1292
+    },
+    {
+      "index": 7,
+      "sahneId": "u36a1_ozet",
+      "lang": "tr",
+      "text": "Her zaman önce cümlenin işlevini sor: zaman mı, şart mı, yoksa amaç mı?",
+      "startMs": 43318,
+      "endMs": 48033,
+      "startFrame": 1300,
+      "endFrame": 1441
+    }
+  ]
+}

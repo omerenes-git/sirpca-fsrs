@@ -1,0 +1,332 @@
+{
+  "surum": 3,
+  "id": "u31-alt-02-egitim-lokativ",
+  "unite": "unite-31",
+  "sahneler": [
+    {
+      "id": "u31a2_donusum",
+      "baslik": "1. u ve na Grupları",
+      "altyaziBaslik": "Alt eğitim: u · Yüksek/kurs: na",
+      "ornekSr": "Ona je u gimnaziji, a on je na masteru.",
+      "startMs": 220,
+      "endMs": 13807,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Eğitim Kurumu → Edat",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "u + Lokativ",
+            "aciklama": "Anaokulu, ilkokul, lise ve sınıf.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "u vrtiću",
+                "alt": "anaokulunda",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "u školi / gimnaziji",
+                "alt": "okulda / lisede",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 7014,
+            "etiket": "na + Lokativ",
+            "aciklama": "Fakülte, yüksek lisans, kurs, sınav.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "na fakultetu",
+                "alt": "fakültede",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "na kursu / ispitu",
+                "alt": "kursta / sınavda",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u31a2_tahmin",
+      "baslik": "2. na kursu Tuzağı",
+      "altyaziBaslik": "kurs → na kursu (u kursu değil)",
+      "ornekSr": "Upoznao sam ga na kursu srpskog.",
+      "startMs": 13807,
+      "endMs": 37912,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ u kursu",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Učim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "u kursu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " srpskog.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13995
+          },
+          {
+            "baslik": "✓ na kursu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Učim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "na kursu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " srpskog.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16860
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Sırpça kursunda öğreniyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Učim u kursu srpskog."
+            },
+            {
+              "id": "dogru",
+              "metin": "Učim na kursu srpskog."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! kurs, predavanje ve ispit her zaman na + Lokativ.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! kurs etkinlik/programdır, u değil na ister.",
+          "kilitDurum": "Cevap: Učim na kursu srpskog.",
+          "kilitMesaj": "Cevap: Učim na kursu srpskog.",
+          "soruBasMs": 20220,
+          "geriSayimBasMs": 30389,
+          "geriSayimBitMs": 31939,
+          "cevapBasMs": 31939
+        }
+      }
+    },
+    {
+      "id": "u31a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "u školi · na fakultetu · na kursu",
+      "ornekSr": "Sutra sam na predavanju u učionici.",
+      "startMs": 37912,
+      "endMs": 47910,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "u",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "u vrtiću · u školi · u gimnaziji · u učionici",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38095
+          },
+          {
+            "baslik": "na",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "na fakultetu · na masteru · na kursu · na ispitu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40428
+          }
+        ],
+        "ozetBaslik": "EĞİTİM LOKATİVİ",
+        "ozetGosterMs": 44994,
+        "ozetParcalar": [
+          {
+            "metin": "u okul",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "na üniv./kurs",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u31a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada eğitim basamağı edatı belirler: vrtić, škola, gimnazija kapalı yapı olarak u alır.",
+      "startMs": 220,
+      "endMs": 6708
+    },
+    {
+      "index": 2,
+      "sahneId": "u31a2_donusum",
+      "lang": "tr",
+      "text": "Yükseköğretim ve programlar na alır: na fakultetu, na masteru, na doktoratu, na kursu.",
+      "startMs": 6948,
+      "endMs": 13507
+    },
+    {
+      "index": 3,
+      "sahneId": "u31a2_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki tek -de eki Sırpçada kurumun türüne göre u veya na olarak ayrılır; hemen deneyelim.",
+      "startMs": 13807,
+      "endMs": 20000
+    },
+    {
+      "index": 4,
+      "sahneId": "u31a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sırpça kursunda öğreniyorum hangisi? Birinci: Učim u kursu srpskog. İkinci: Učim na kursu srpskog. Düşün!",
+      "startMs": 20220,
+      "endMs": 30389
+    },
+    {
+      "index": 5,
+      "sahneId": "u31a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Učim na kursu srpskog. Etkinlik ve program adları na alır.",
+      "startMs": 31939,
+      "endMs": 37612
+    },
+    {
+      "index": 6,
+      "sahneId": "u31a2_ozet",
+      "lang": "tr",
+      "text": "Sınıf ve bina için u, bölüm ve akademik etkinlik için na kullan.",
+      "startMs": 37912,
+      "endMs": 42486
+    },
+    {
+      "index": 7,
+      "sahneId": "u31a2_ozet",
+      "lang": "tr",
+      "text": "Bu iki listeyi bir kez zihninde ayırınca eğitim geçmişini akıcı ve hatasız anlatırsın.",
+      "startMs": 42726,
+      "endMs": 47550
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Eğitim Lokativ Seçici",
+    "aciklama": "Düzeyi ve zamanı seç.",
+    "gruplar": [
+      {
+        "etiket": "Düzey",
+        "secenekler": [
+          {
+            "id": "ok",
+            "etiket": "Lise"
+          },
+          {
+            "id": "un",
+            "etiket": "Üniv. / Kurs"
+          }
+        ]
+      },
+      {
+        "etiket": "Konum",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Birinci"
+          },
+          {
+            "id": "2",
+            "etiket": "İkinci"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ok|1": {
+        "sr": "Moja sestra je u osnovnoj školi.",
+        "cins": "disil",
+        "vurgu": "u osnovnoj školi",
+        "tr": "Kız kardeşim ilkokulda.",
+        "kural": "u + dişil Lok."
+      },
+      "ok|2": {
+        "sr": "Bio sam u gimnaziji u Beogradu.",
+        "cins": "disil",
+        "vurgu": "u gimnaziji",
+        "tr": "Belgrad’da lisedeydim.",
+        "kural": "u + dişil Lok."
+      },
+      "un|1": {
+        "sr": "Studiram na fakultetu.",
+        "cins": "eril",
+        "vurgu": "na fakultetu",
+        "tr": "Fakültede okuyorum.",
+        "kural": "na + eril Lok."
+      },
+      "un|2": {
+        "sr": "Učim na kursu srpskog.",
+        "cins": "eril",
+        "vurgu": "na kursu",
+        "tr": "Sırpça kursunda öğreniyorum.",
+        "kural": "na + eril Lok."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sırpça kursunda öğreniyorum.",
+        "kelimeler": [
+          "Učim",
+          "na",
+          "kursu",
+          "srpskog."
+        ],
+        "kural": "na + Lokativ."
+      },
+      {
+        "tr": "Kız kardeşim lisede.",
+        "kelimeler": [
+          "Moja",
+          "sestra",
+          "je",
+          "u",
+          "gimnaziji."
+        ],
+        "kural": "u + Lokativ."
+      }
+    ]
+  }
+}

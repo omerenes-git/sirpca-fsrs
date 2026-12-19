@@ -1,0 +1,333 @@
+{
+  "surum": 3,
+  "id": "u34-alt-03-uzeti-u-obzir",
+  "unite": "unite-34",
+  "sahneler": [
+    {
+      "id": "u34a3_donusum",
+      "baslik": "1. İki Güçlü Kalıp + Aku",
+      "altyaziBaslik": "Doğrudan nesne daima Akuzativ",
+      "ornekSr": "Treba uzeti u obzir i cenu i kvalitet.",
+      "startMs": 220,
+      "endMs": 12724,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Değerlendirme Kalıpları",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "uzeti u obzir",
+            "aciklama": "Dikkate almak (+ Akuzativ).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "uzeti u obzir",
+                "alt": "dikkate al",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "ovu činjenicu",
+                "alt": "dişil Aku",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6472,
+            "etiket": "nemoguće je ignorisati",
+            "aciklama": "Görmezden gelinemez (+ Akuzativ).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "ignorisati",
+                "alt": "görmezden gel",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "taj problem",
+                "alt": "eril cansız Aku",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u34a3_tahmin",
+      "baslik": "2. Dişil Akuzativ -u Tuzağı",
+      "altyaziBaslik": "činjenica → činjenicu",
+      "ornekSr": "Nemoguće je ignorisati tu činjenicu.",
+      "startMs": 12724,
+      "endMs": 37547,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yalın dişil činjenica",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Treba uzeti u obzir ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ta činjenica",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12919
+          },
+          {
+            "baslik": "✓ Dişil Akuzativ -u",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Treba uzeti u obzir ",
+                "rol": "notr"
+              },
+              {
+                "metin": "tu činjenicu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15886
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Bu gerçeği göz önüne almak gerekir\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Treba uzeti u obzir ta činjenica."
+            },
+            {
+              "id": "dogru",
+              "metin": "Treba uzeti u obzir tu činjenicu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! İşaret sıfatı da isim de Akuzativ alır: tu činjenicu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! ta činjenica yalın hâldir; tu činjenicu gerekir.",
+          "kilitDurum": "Cevap: Treba uzeti u obzir tu činjenicu.",
+          "kilitMesaj": "Cevap: Treba uzeti u obzir tu činjenicu.",
+          "soruBasMs": 18122,
+          "geriSayimBasMs": 29898,
+          "geriSayimBitMs": 31448,
+          "cevapBasMs": 31448
+        }
+      }
+    },
+    {
+      "id": "u34a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "uzeti u obzir / ignorisati + Akuzativ",
+      "ornekSr": "Treba uzeti u obzir prednost i manu.",
+      "startMs": 37547,
+      "endMs": 47370,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Kalıp 1",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Treba uzeti u obzir + Akuzativ",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37727
+          },
+          {
+            "baslik": "Kalıp 2",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Nemoguće je ignorisati + Akuzativ",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40019
+          }
+        ],
+        "ozetBaslik": "AKUZATİV DEĞERLENDİRME",
+        "ozetGosterMs": 44505,
+        "ozetParcalar": [
+          {
+            "metin": "u obzir + Aku",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ignorisati + Aku",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u34a3_donusum",
+      "lang": "tr",
+      "text": "Tartışma yazılarında bu iki kalıp güçlü ve resmî durur: treba uzeti u obzir ve nemoguće je ignorisati.",
+      "startMs": 220,
+      "endMs": 6842
+    },
+    {
+      "index": 2,
+      "sahneId": "u34a3_donusum",
+      "lang": "tr",
+      "text": "İkisinin ardından da doğrudan Akuzativ nesne gelir: cenu, činjenicu, rizik.",
+      "startMs": 7082,
+      "endMs": 12424
+    },
+    {
+      "index": 3,
+      "sahneId": "u34a3_tahmin",
+      "lang": "tr",
+      "text": "İki kelimeden oluşan nesnelerde hem sıfat hem isim Akuzativ ekini taşımalıdır; test edelim.",
+      "startMs": 12724,
+      "endMs": 17902
+    },
+    {
+      "index": 4,
+      "sahneId": "u34a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu gerçeği göz önüne almak gerekir hangisi? Birinci: Treba uzeti u obzir ta činjenica. İkinci: Treba uzeti u obzir tu činjenicu. Düşün!",
+      "startMs": 18122,
+      "endMs": 29898
+    },
+    {
+      "index": 5,
+      "sahneId": "u34a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Treba uzeti u obzir tu činjenicu. Uyum hem sıfatta hem isimde tam.",
+      "startMs": 31448,
+      "endMs": 37247
+    },
+    {
+      "index": 6,
+      "sahneId": "u34a3_ozet",
+      "lang": "tr",
+      "text": "Özetle: iki kalıbın da arkasındaki dişil {-a} isimleri {-u} ekine çekmeyi unutma.",
+      "startMs": 37547,
+      "endMs": 42402
+    },
+    {
+      "index": 7,
+      "sahneId": "u34a3_ozet",
+      "lang": "tr",
+      "text": "Bu yapılar B1 görüş kompozisyonlarında argümanlarını akademik düzeye taşır.",
+      "startMs": 42642,
+      "endMs": 47010
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Değerlendirme Kalıbı Seçici",
+    "aciklama": "Kalıbı ve nesneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "obz",
+            "etiket": "uzeti u obzir"
+          },
+          {
+            "id": "ign",
+            "etiket": "ignorisati"
+          }
+        ]
+      },
+      {
+        "etiket": "Nesne",
+        "secenekler": [
+          {
+            "id": "cen",
+            "etiket": "cena (d)"
+          },
+          {
+            "id": "riz",
+            "etiket": "rizik (e)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "obz|cen": {
+        "sr": "Treba uzeti u obzir cenu.",
+        "cins": "disil",
+        "vurgu": "cenu",
+        "tr": "Fiyatı dikkate almak gerekir.",
+        "kural": "Dişil Aku -u."
+      },
+      "obz|riz": {
+        "sr": "Treba uzeti u obzir rizik.",
+        "cins": "eril",
+        "vurgu": "rizik",
+        "tr": "Riski dikkate almak gerekir.",
+        "kural": "Cansız eril Aku."
+      },
+      "ign|cen": {
+        "sr": "Nemoguće je ignorisati cenu.",
+        "cins": "disil",
+        "vurgu": "cenu",
+        "tr": "Fiyatı görmezden gelmek imkânsız.",
+        "kural": "Dişil Aku -u."
+      },
+      "ign|riz": {
+        "sr": "Nemoguće je ignorisati rizik.",
+        "cins": "eril",
+        "vurgu": "rizik",
+        "tr": "Riski görmezden gelmek imkânsız.",
+        "kural": "Cansız eril Aku."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bu gerçeği dikkate almak gerekir.",
+        "kelimeler": [
+          "Treba",
+          "uzeti",
+          "u",
+          "obzir",
+          "tu",
+          "činjenicu."
+        ],
+        "kural": "Dişil Aku tu činjenicu."
+      },
+      {
+        "tr": "Riski görmezden gelmek imkânsız.",
+        "kelimeler": [
+          "Nemoguće",
+          "je",
+          "ignorisati",
+          "rizik."
+        ],
+        "kural": "ignorisati + Aku."
+      }
+    ]
+  }
+}

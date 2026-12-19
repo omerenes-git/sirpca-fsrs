@@ -1,0 +1,328 @@
+{
+  "surum": 3,
+  "id": "u31-alt-03-da-bi-se-sve-dok",
+  "unite": "unite-31",
+  "sahneler": [
+    {
+      "id": "u31a3_zaman",
+      "baslik": "1. Üç İleri B1 Bağlacı",
+      "altyaziBaslik": "da bi se · sve dok · bez obzira na to što",
+      "ornekSr": "Vežbam sve dok ne zapamtim reč, bez obzira na to što je duga.",
+      "startMs": 220,
+      "endMs": 12656,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Üç Güçlü Kalıp",
+        "etiket": "Amaç · Sınır · Kesin karşıtlık",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "da bi se",
+            "ornekSr": "öğrenilmesi için",
+            "gosterMs": 411
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "sve dok ne",
+            "ornekSr": "olana kadar",
+            "gosterMs": 3918
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "bad",
+            "etiket": "bez obzira na",
+            "ornekSr": "-e rağmen",
+            "gosterMs": 7425
+          }
+        ]
+      }
+    },
+    {
+      "id": "u31a3_tahmin",
+      "baslik": "2. da bi se Ortaç Uyumu",
+      "altyaziBaslik": "da bi se + nötr -lo (naučilo)",
+      "ornekSr": "Da bi se razumelo pravilo, treba primer.",
+      "startMs": 12656,
+      "endMs": 38084,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Kişisizde eril ortaç",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Da bi se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "naučio",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ", treba trud.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12855
+          },
+          {
+            "baslik": "✓ Kişisizde nötr -lo",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Da bi se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "naučilo",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ", treba trud.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15884
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Öğrenilmesi için çaba gerekir\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Da bi se naučio, treba trud."
+            },
+            {
+              "id": "dogru",
+              "metin": "Da bi se naučilo, treba trud."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Kişisiz da bi se her zaman nötr tekil -lo alır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Belirli özne olmadığında naučio değil naučilo gerekir.",
+          "kilitDurum": "Cevap: Da bi se naučilo, treba trud.",
+          "kilitMesaj": "Cevap: Da bi se naučilo, treba trud.",
+          "soruBasMs": 18781,
+          "geriSayimBasMs": 30191,
+          "geriSayimBitMs": 31741,
+          "cevapBasMs": 31741
+        }
+      }
+    },
+    {
+      "id": "u31a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "da bi se + -lo · sve dok · bez obzira na to što",
+      "ornekSr": "Bez obzira na to što je teško, ne odustajem.",
+      "startMs": 38084,
+      "endMs": 49730,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Kişisiz Amaç",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Da bi se naučilo / razumelo...",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38298
+          },
+          {
+            "baslik": "Sınır & Karşıtlık",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "sve dok (ne) · bez obzira na to što",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41015
+          }
+        ],
+        "ozetBaslik": "EĞİTİM BAĞLAÇLARI",
+        "ozetGosterMs": 46333,
+        "ozetParcalar": [
+          {
+            "metin": "da bi se",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sve dok",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "bez obzira",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u31a3_zaman",
+      "lang": "tr",
+      "text": "Kişisiz amaç kurarken da bi se ve nötr ortaç kullanılır: Da bi se naučilo, treba vežbati.",
+      "startMs": 220,
+      "endMs": 6446
+    },
+    {
+      "index": 2,
+      "sahneId": "u31a3_zaman",
+      "lang": "tr",
+      "text": "Bir koşul sürene dek sve dok, tüm engellere rağmen ise bez obzira na to što gelir.",
+      "startMs": 6686,
+      "endMs": 12356
+    },
+    {
+      "index": 3,
+      "sahneId": "u31a3_tahmin",
+      "lang": "tr",
+      "text": "Kişisiz amaç kalıbında fiil ortacı cinsiyetsiz yani nötr tekil olmalıdır; hemen bir örnekle test edelim.",
+      "startMs": 12656,
+      "endMs": 18561
+    },
+    {
+      "index": 4,
+      "sahneId": "u31a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Öğrenilmesi için çaba gerekir hangisi? Birinci: Da bi se naučio, treba trud. İkinci: Da bi se naučilo, treba trud. Düşün!",
+      "startMs": 18781,
+      "endMs": 30191
+    },
+    {
+      "index": 5,
+      "sahneId": "u31a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Da bi se naučilo, treba trud. Nötr {-lo} eki genel kural tonu verir.",
+      "startMs": 31741,
+      "endMs": 37784
+    },
+    {
+      "index": 6,
+      "sahneId": "u31a3_ozet",
+      "lang": "tr",
+      "text": "Bu üçlü kalıp öğrenme hedeflerini ve zorluklara karşı kararlılığını olgun Sırpçayla ifade eder.",
+      "startMs": 38084,
+      "endMs": 43614
+    },
+    {
+      "index": 7,
+      "sahneId": "u31a3_ozet",
+      "lang": "tr",
+      "text": "Kalıbı parçalama: bez obzira na to što bütün olarak kullanılır ve ardından tam cümle gelir.",
+      "startMs": 43854,
+      "endMs": 49370
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Bağlaç & Amaç Laboratuvarı",
+    "aciklama": "Kalıbı ve konuyu seç.",
+    "gruplar": [
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "am",
+            "etiket": "da bi se"
+          },
+          {
+            "id": "sv",
+            "etiket": "sve dok"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Dil"
+          },
+          {
+            "id": "2",
+            "etiket": "Sınav"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "am|1": {
+        "sr": "Da bi se naučio jezik, treba praksa.",
+        "cins": "eril",
+        "vurgu": "Da bi se naučio",
+        "tr": "Dili öğrenmek için pratik gerekir.",
+        "kural": "Özne: jezik (eril)."
+      },
+      "am|2": {
+        "sr": "Da bi se položilo, treba učiti.",
+        "cins": "notr",
+        "vurgu": "položilo",
+        "tr": "Geçmek için çalışmak gerekir.",
+        "kural": "Kişisiz nötr -lo."
+      },
+      "sv|1": {
+        "sr": "Vežbam sve dok ne razumem.",
+        "cins": "eril",
+        "vurgu": "sve dok ne",
+        "tr": "Anlayana dek çalışıyorum.",
+        "kural": "Sınır anlamlı sve dok ne."
+      },
+      "sv|2": {
+        "sr": "Neću stati sve dok ne položim.",
+        "cins": "eril",
+        "vurgu": "sve dok ne",
+        "tr": "Geçene dek durmayacağım.",
+        "kural": "Olumsuz sınır."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Anlayana dek çalışıyorum.",
+        "kelimeler": [
+          "Vežbam",
+          "sve",
+          "dok",
+          "ne",
+          "razumem."
+        ],
+        "kural": "sve dok ne + prezent."
+      },
+      {
+        "tr": "Zor olsa da vazgeçmiyorum.",
+        "kelimeler": [
+          "Bez",
+          "obzira",
+          "na",
+          "to",
+          "što",
+          "je",
+          "teško,",
+          "učim."
+        ],
+        "kural": "bez obzira na to što."
+      }
+    ]
+  }
+}

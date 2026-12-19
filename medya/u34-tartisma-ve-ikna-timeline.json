@@ -1,0 +1,293 @@
+{
+  "id": "u34-tartisma-ve-ikna",
+  "unite": "unite-34",
+  "baslik": "Tartışma ve İkna (B1): Argüman Sıralama, Kibar İtiraz ve Akuzativ Kalıplar",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 75989,
+  "durationInFrames": 2280,
+  "sahneler": [
+    {
+      "id": "u34_arg_kopru",
+      "baslik": "1. Argüman Sıralama",
+      "altyaziBaslik": "kao prvo · štaviše · iako… ipak · sve u svemu",
+      "ornekSr": "Kao prvo, štedimo vreme; štaviše, rad je fleksibilniji.",
+      "startMs": 220,
+      "endMs": 12863,
+      "startFrame": 7,
+      "endFrame": 386,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u34_arg_kopru",
+          "lang": "tr",
+          "text": "İyi bir B1 tartışma yazısı düşünceleri sıraya koyar: kao prvo başlangıcı açar, štaviše fikri güçlendirir.",
+          "startMs": 220,
+          "endMs": 7414,
+          "startFrame": 7,
+          "endFrame": 222
+        },
+        {
+          "index": 2,
+          "sahneId": "u34_arg_kopru",
+          "lang": "tr",
+          "text": "Kapanışta ise sve u svemu kullanarak tüm argümanları net bir sonuca bağlarsın.",
+          "startMs": 7654,
+          "endMs": 12543,
+          "startFrame": 230,
+          "endFrame": 376
+        }
+      ]
+    },
+    {
+      "id": "u34_itiraz_donusum",
+      "baslik": "2. Katılma ve Kibar İtiraz",
+      "altyaziBaslik": "slažem se sa + Instrumental · delimično se slažem",
+      "ornekSr": "Slažem se sa tvojim predlogom, ali imam jedan kontraargument.",
+      "startMs": 12863,
+      "endMs": 27390,
+      "startFrame": 386,
+      "endFrame": 822,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u34_itiraz_donusum",
+          "lang": "tr",
+          "text": "Birine katılmak için slažem se sa kalıbı ve Instrumental kullanılır: sa tobom, sa tvojim stavom.",
+          "startMs": 12863,
+          "endMs": 19064,
+          "startFrame": 386,
+          "endFrame": 572
+        },
+        {
+          "index": 4,
+          "sahneId": "u34_itiraz_donusum",
+          "lang": "tr",
+          "text": "Nazikçe itiraz ederken önce hak verip ardından ali mislim drugačije veya nisam siguran da demek çok daha etkilidir.",
+          "startMs": 19304,
+          "endMs": 27070,
+          "startFrame": 579,
+          "endFrame": 812
+        }
+      ]
+    },
+    {
+      "id": "u34_sa_tahmin",
+      "baslik": "3. slažem se sa + Ins Tuzağı",
+      "altyaziBaslik": "sa tvojim stavom (sa tvoj stav değil) · Aktif Tahmin",
+      "ornekSr": "Slažem se sa tvojim mišljenjem.",
+      "startMs": 27390,
+      "endMs": 50907,
+      "startFrame": 822,
+      "endFrame": 1527,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u34_sa_tahmin",
+          "lang": "tr",
+          "text": "Tartışmada en sık kullanılan katılma fiili slažem se sa arkasından daima Instrumental çeker.",
+          "startMs": 27390,
+          "endMs": 33437,
+          "startFrame": 822,
+          "endFrame": 1003
+        },
+        {
+          "index": 6,
+          "sahneId": "u34_sa_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Tutumuna katılıyorum hangisi? Birinci: Slažem se sa tvoj stav. İkinci: Slažem se sa tvojim stavom. Düşün!",
+          "startMs": 33657,
+          "endMs": 43425,
+          "startFrame": 1010,
+          "endFrame": 1303
+        },
+        {
+          "index": 7,
+          "sahneId": "u34_sa_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Slažem se sa tvojim stavom. Sıfat da isim de Instrumental alır.",
+          "startMs": 44975,
+          "endMs": 50587,
+          "startFrame": 1349,
+          "endFrame": 1518
+        }
+      ]
+    },
+    {
+      "id": "u34_obzir_zaman",
+      "baslik": "4. Akuzativ Tartışma Kalıpları",
+      "altyaziBaslik": "treba uzeti u obzir · nemoguće je ignorisati (+ Aku)",
+      "ornekSr": "Treba uzeti u obzir cenu i nemoguće je ignorisati kvalitet.",
+      "startMs": 50907,
+      "endMs": 63065,
+      "startFrame": 1527,
+      "endFrame": 1892,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u34_obzir_zaman",
+          "lang": "tr",
+          "text": "Tartışma yazısına ağırlık veren iki kalıp vardır: treba uzeti u obzir ve nemoguće je ignorisati.",
+          "startMs": 50907,
+          "endMs": 57115,
+          "startFrame": 1527,
+          "endFrame": 1713
+        },
+        {
+          "index": 9,
+          "sahneId": "u34_obzir_zaman",
+          "lang": "tr",
+          "text": "İkisi de doğrudan nesne yani Akuzativ alır: cenu, činjenicu, ovu prednost.",
+          "startMs": 57355,
+          "endMs": 62745,
+          "startFrame": 1721,
+          "endFrame": 1882
+        }
+      ]
+    },
+    {
+      "id": "u34_ozet",
+      "baslik": "5. Ünite 34 Özeti",
+      "altyaziBaslik": "kao prvo/štaviše · slažem se sa + Ins · uzeti u obzir + Aku",
+      "ornekSr": "Sve u svemu, treba uzeti u obzir oba argumenta.",
+      "startMs": 63065,
+      "endMs": 75989,
+      "startFrame": 1892,
+      "endFrame": 2280,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u34_ozet",
+          "lang": "tr",
+          "text": "Ünite 34 ile fikirlerini sıralamayı, nazikçe itiraz etmeyi ve güçlü kanıt sunmayı tamamladın.",
+          "startMs": 63065,
+          "endMs": 68620,
+          "startFrame": 1892,
+          "endFrame": 2059
+        },
+        {
+          "index": 11,
+          "sahneId": "u34_ozet",
+          "lang": "tr",
+          "text": "Kısaca: slažem se sa Instrumental, uzeti u obzir ve ignorisati ise Akuzativ ister!",
+          "startMs": 68860,
+          "endMs": 75629,
+          "startFrame": 2066,
+          "endFrame": 2269
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u34_arg_kopru",
+      "lang": "tr",
+      "text": "İyi bir B1 tartışma yazısı düşünceleri sıraya koyar: kao prvo başlangıcı açar, štaviše fikri güçlendirir.",
+      "startMs": 220,
+      "endMs": 7414,
+      "startFrame": 7,
+      "endFrame": 222
+    },
+    {
+      "index": 2,
+      "sahneId": "u34_arg_kopru",
+      "lang": "tr",
+      "text": "Kapanışta ise sve u svemu kullanarak tüm argümanları net bir sonuca bağlarsın.",
+      "startMs": 7654,
+      "endMs": 12543,
+      "startFrame": 230,
+      "endFrame": 376
+    },
+    {
+      "index": 3,
+      "sahneId": "u34_itiraz_donusum",
+      "lang": "tr",
+      "text": "Birine katılmak için slažem se sa kalıbı ve Instrumental kullanılır: sa tobom, sa tvojim stavom.",
+      "startMs": 12863,
+      "endMs": 19064,
+      "startFrame": 386,
+      "endFrame": 572
+    },
+    {
+      "index": 4,
+      "sahneId": "u34_itiraz_donusum",
+      "lang": "tr",
+      "text": "Nazikçe itiraz ederken önce hak verip ardından ali mislim drugačije veya nisam siguran da demek çok daha etkilidir.",
+      "startMs": 19304,
+      "endMs": 27070,
+      "startFrame": 579,
+      "endFrame": 812
+    },
+    {
+      "index": 5,
+      "sahneId": "u34_sa_tahmin",
+      "lang": "tr",
+      "text": "Tartışmada en sık kullanılan katılma fiili slažem se sa arkasından daima Instrumental çeker.",
+      "startMs": 27390,
+      "endMs": 33437,
+      "startFrame": 822,
+      "endFrame": 1003
+    },
+    {
+      "index": 6,
+      "sahneId": "u34_sa_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Tutumuna katılıyorum hangisi? Birinci: Slažem se sa tvoj stav. İkinci: Slažem se sa tvojim stavom. Düşün!",
+      "startMs": 33657,
+      "endMs": 43425,
+      "startFrame": 1010,
+      "endFrame": 1303
+    },
+    {
+      "index": 7,
+      "sahneId": "u34_sa_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Slažem se sa tvojim stavom. Sıfat da isim de Instrumental alır.",
+      "startMs": 44975,
+      "endMs": 50587,
+      "startFrame": 1349,
+      "endFrame": 1518
+    },
+    {
+      "index": 8,
+      "sahneId": "u34_obzir_zaman",
+      "lang": "tr",
+      "text": "Tartışma yazısına ağırlık veren iki kalıp vardır: treba uzeti u obzir ve nemoguće je ignorisati.",
+      "startMs": 50907,
+      "endMs": 57115,
+      "startFrame": 1527,
+      "endFrame": 1713
+    },
+    {
+      "index": 9,
+      "sahneId": "u34_obzir_zaman",
+      "lang": "tr",
+      "text": "İkisi de doğrudan nesne yani Akuzativ alır: cenu, činjenicu, ovu prednost.",
+      "startMs": 57355,
+      "endMs": 62745,
+      "startFrame": 1721,
+      "endFrame": 1882
+    },
+    {
+      "index": 10,
+      "sahneId": "u34_ozet",
+      "lang": "tr",
+      "text": "Ünite 34 ile fikirlerini sıralamayı, nazikçe itiraz etmeyi ve güçlü kanıt sunmayı tamamladın.",
+      "startMs": 63065,
+      "endMs": 68620,
+      "startFrame": 1892,
+      "endFrame": 2059
+    },
+    {
+      "index": 11,
+      "sahneId": "u34_ozet",
+      "lang": "tr",
+      "text": "Kısaca: slažem se sa Instrumental, uzeti u obzir ve ignorisati ise Akuzativ ister!",
+      "startMs": 68860,
+      "endMs": 75629,
+      "startFrame": 2066,
+      "endFrame": 2269
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "surum": 3,
+  "id": "u36-alt-02-relativ-pasif",
+  "unite": "unite-36",
+  "sahneler": [
+    {
+      "id": "u36a2_donusum",
+      "baslik": "1. Cümlede Relativ + Pasif",
+      "altyaziBaslik": "Niteleme ve edilgen uyumu",
+      "ornekSr": "Smatra se da je ugovor koji je potpisan povoljan.",
+      "startMs": 220,
+      "endMs": 12759,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Resmî & Haber Sentezi",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Relativ",
+            "aciklama": "koji (e), koja/koju (d), u kojoj (Lok).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "knjiga koju čitam",
+                "alt": "dişil Aku",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "grad u kojem živim",
+                "alt": "eril Lok",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6490,
+            "etiket": "Pasif",
+            "aciklama": "ortak uyum + anonim görüş.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "rata je uplaćena",
+                "alt": "dişil -na",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "smatra se da...",
+                "alt": "anonim",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u36a2_tahmin",
+      "baslik": "2. Final Pasif & Relativ",
+      "altyaziBaslik": "izvršena (dişil) ve koju (dişil Aku)",
+      "ornekSr": "Odluka koju smo doneli je potvrđena.",
+      "startMs": 12759,
+      "endMs": 34930,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Eksik dişil uyum",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Odluka ",
+                "rol": "notr"
+              },
+              {
+                "metin": "koja je potvrđen",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12932
+          },
+          {
+            "baslik": "✓ Tam dişil uyum",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Odluka ",
+                "rol": "notr"
+              },
+              {
+                "metin": "koja je potvrđena",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15556
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Onaylanan karar\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Odluka koja je potvrđen."
+            },
+            {
+              "id": "dogru",
+              "metin": "Odluka koja je potvrđena."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! odluka dişil olduğundan ortaç -na alır: potvrđena.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! karar (odluka) dişildir; potvrđen değil potvrđena.",
+          "kilitDurum": "Cevap: Odluka koja je potvrđena.",
+          "kilitMesaj": "Cevap: Odluka koja je potvrđena.",
+          "soruBasMs": 18264,
+          "geriSayimBasMs": 27952,
+          "geriSayimBitMs": 29502,
+          "cevapBasMs": 29502
+        }
+      }
+    },
+    {
+      "id": "u36a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "koji/koju/u kojoj · pasif -na/-ta · smatra se da",
+      "ornekSr": "Govori se da je reforma uspešna.",
+      "startMs": 34930,
+      "endMs": 44368,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Relativ",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "koji/kojeg · koju · u kojoj · sa kojom",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35103
+          },
+          {
+            "baslik": "Pasif",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "potpisan / potvrđena · smatra se da",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 37305
+          }
+        ],
+        "ozetBaslik": "RELATİV & PASİF",
+        "ozetGosterMs": 41615,
+        "ozetParcalar": [
+          {
+            "metin": "Cinsiyet",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Hâl",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Anonim se",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36a2_donusum",
+      "lang": "tr",
+      "text": "Resmî haberlerin iskeleti ilgi zamiri ve edilgen yapıdır: knjiga koju čitam, grad u kojem živim.",
+      "startMs": 220,
+      "endMs": 6176
+    },
+    {
+      "index": 2,
+      "sahneId": "u36a2_donusum",
+      "lang": "tr",
+      "text": "Edilgen ortaç özneye uyar, genel kanıda ise smatra se da ve veruje se da kullanılır.",
+      "startMs": 6416,
+      "endMs": 12459
+    },
+    {
+      "index": 3,
+      "sahneId": "u36a2_tahmin",
+      "lang": "tr",
+      "text": "Aynı cümlede hem ilgi zamiri hem pasif ortaç varken cinsiyet uyumunu iki kez kontrol et.",
+      "startMs": 12759,
+      "endMs": 18044
+    },
+    {
+      "index": 4,
+      "sahneId": "u36a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Onaylanan karar hangisi? Birinci: Odluka koja je potvrđen. İkinci: Odluka koja je potvrđena. Düşün!",
+      "startMs": 18264,
+      "endMs": 27952
+    },
+    {
+      "index": 5,
+      "sahneId": "u36a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Odluka koja je potvrđena. Dişil uyum baştan sona kusursuz.",
+      "startMs": 29502,
+      "endMs": 34630
+    },
+    {
+      "index": 6,
+      "sahneId": "u36a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: ismin cinsiyeti önde taşınır, hâl ve edilgen eki cümledeki görevi gösterir.",
+      "startMs": 34930,
+      "endMs": 40062
+    },
+    {
+      "index": 7,
+      "sahneId": "u36a2_ozet",
+      "lang": "tr",
+      "text": "Bu ikiliyle haberleri rahat okuyup resmi metinler yazabilirsin.",
+      "startMs": 40302,
+      "endMs": 44008
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Relativ & Pasif Sentez",
+    "aciklama": "Yapıyı ve cinsiyeti seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "rel",
+            "etiket": "Relativ"
+          },
+          {
+            "id": "pas",
+            "etiket": "Pasif"
+          }
+        ]
+      },
+      {
+        "etiket": "Cinsiyet",
+        "secenekler": [
+          {
+            "id": "e",
+            "etiket": "Eril"
+          },
+          {
+            "id": "d",
+            "etiket": "Dişil"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "rel|e": {
+        "sr": "Članak koji je objavljen.",
+        "cins": "eril",
+        "vurgu": "koji",
+        "tr": "Yayımlanan makale.",
+        "kural": "Eril + -n."
+      },
+      "rel|d": {
+        "sr": "Odluka koja je potvrđena.",
+        "cins": "disil",
+        "vurgu": "potvrđena",
+        "tr": "Onaylanan karar.",
+        "kural": "Dişil + -na."
+      },
+      "pas|e": {
+        "sr": "Kredit je odobren.",
+        "cins": "eril",
+        "vurgu": "odobren",
+        "tr": "Kredi onaylandı.",
+        "kural": "Eril pasif."
+      },
+      "pas|d": {
+        "sr": "Uplata je primljena.",
+        "cins": "disil",
+        "vurgu": "primljena",
+        "tr": "Ödeme alındı.",
+        "kural": "Dişil pasif."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Onaylanan karar önemli.",
+        "kelimeler": [
+          "Odluka",
+          "koja",
+          "je",
+          "potvrđena",
+          "je",
+          "važna."
+        ],
+        "kural": "Dişil relativ + pasif."
+      },
+      {
+        "tr": "Kredi onaylandı.",
+        "kelimeler": [
+          "Kredit",
+          "je",
+          "odobren."
+        ],
+        "kural": "Eril pasif."
+      }
+    ]
+  }
+}

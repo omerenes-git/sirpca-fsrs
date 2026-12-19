@@ -1,0 +1,325 @@
+{
+  "surum": 3,
+  "id": "u36-alt-01-b1-zaman-kip",
+  "unite": "unite-36",
+  "sahneler": [
+    {
+      "id": "u36a1_kopru",
+      "baslik": "1. Üç İleri Kip",
+      "altyaziBaslik": "Pluskvamperfekat · II. şart · da bi se",
+      "ornekSr": "Da bi se uspelo, trebalo bi vežbati svaki dan.",
+      "startMs": 220,
+      "endMs": 13422,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Üç Zaman/Kip Sentezi",
+        "etiket": "Karıştırmadan seç",
+        "trParca": "Yapı seçimi →",
+        "trFiil": "uzak · şart · amaç",
+        "slotlar": [
+          {
+            "metin": "bio je otišao",
+            "alt": "uzak geçmiş",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "Da imam, bih",
+            "alt": "II. şart",
+            "rol": "warn",
+            "gosterMs": 3728
+          },
+          {
+            "metin": "da bi se -lo",
+            "alt": "amaç (nötr)",
+            "rol": "ok",
+            "gosterMs": 7028
+          }
+        ],
+        "parantezBaslik": "Ortaç cinsiyeti: Pluskvam. ikisi de uyar · da bi se daima nötr -lo",
+        "parantezBasMs": 10027,
+        "parantezBitMs": 12290
+      }
+    },
+    {
+      "id": "u36a1_tahmin",
+      "baslik": "2. da bi se vs Da şartı",
+      "altyaziBaslik": "Amaç vs varsayım kontrolü",
+      "ornekSr": "Da imam više vremena, učio bih više.",
+      "startMs": 13422,
+      "endMs": 38315,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Şartta da bih",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Da bih imao",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " vremena, učio bih.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13616
+          },
+          {
+            "baslik": "✓ Şartta Da + prezent",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Da imam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " vremena, učio bih.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16568
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Daha çok vaktim olsa daha çok çalışırdım\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Da bih imao vremena, učio bih."
+            },
+            {
+              "id": "dogru",
+              "metin": "Da imam vremena, učio bih."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Şart cümlesinde Da + prezent kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! da bih amaçtır; şartta Da imam gerekir.",
+          "kilitDurum": "Cevap: Da imam vremena, učio bih.",
+          "kilitMesaj": "Cevap: Da imam vremena, učio bih.",
+          "soruBasMs": 18935,
+          "geriSayimBasMs": 30513,
+          "geriSayimBitMs": 32063,
+          "cevapBasMs": 32063
+        }
+      }
+    },
+    {
+      "id": "u36a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "bio je + ortaç · Da + prez…, bih · da bi se + -lo",
+      "ornekSr": "Da bi se naučilo, treba strpljenja.",
+      "startMs": 38315,
+      "endMs": 48393,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Uzak Geçmiş",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "bio/bila je + -l ortacı",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38500
+          },
+          {
+            "baslik": "Şart & Amaç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Da + prez…, bih · da bi se + nötr -lo",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40851
+          }
+        ],
+        "ozetBaslik": "B1 KİP BÜTÜNLEMESİ",
+        "ozetGosterMs": 45454,
+        "ozetParcalar": [
+          {
+            "metin": "Pluskvam.",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "II. şart",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "da bi se",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36a1_kopru",
+      "lang": "tr",
+      "text": "B1'in üç büyük kipini görevine göre ayır: uzak geçmiş bio je otišao, şart Da imam, bih, kişisiz amaç da bi se.",
+      "startMs": 220,
+      "endMs": 8289
+    },
+    {
+      "index": 2,
+      "sahneId": "u36a1_kopru",
+      "lang": "tr",
+      "text": "Hepsinde yardımcı fiilin biçimi ve {-l} ortacının uyumu anlamı doğrudan taşır.",
+      "startMs": 8529,
+      "endMs": 13122
+    },
+    {
+      "index": 3,
+      "sahneId": "u36a1_tahmin",
+      "lang": "tr",
+      "text": "Final tekrarında en kritik kip ayrımı amaç ile şart arasındadır; şimdi son kez test edelim.",
+      "startMs": 13422,
+      "endMs": 18715
+    },
+    {
+      "index": 4,
+      "sahneId": "u36a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Daha çok vaktim olsa çalışırdım hangisi? Birinci: Da bih imao vremena, učio bih. İkinci: Da imam vremena, učio bih. Düşün!",
+      "startMs": 18935,
+      "endMs": 30513
+    },
+    {
+      "index": 5,
+      "sahneId": "u36a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Da imam vremena, učio bih. İlk yarı prezent, ikinci yarı bih.",
+      "startMs": 32063,
+      "endMs": 38015
+    },
+    {
+      "index": 6,
+      "sahneId": "u36a1_ozet",
+      "lang": "tr",
+      "text": "Bu üçlü tabloyu aklında tuttuğunda en karmaşık B1 metinleri bile şeffaf hâle gelir.",
+      "startMs": 38315,
+      "endMs": 43078
+    },
+    {
+      "index": 7,
+      "sahneId": "u36a1_ozet",
+      "lang": "tr",
+      "text": "Her zaman önce cümlenin işlevini sor: zaman mı, şart mı, yoksa amaç mı?",
+      "startMs": 43318,
+      "endMs": 48033
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "B1 Kip Seçici",
+    "aciklama": "İşlevi ve özneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "İşlev",
+        "secenekler": [
+          {
+            "id": "pl",
+            "etiket": "Pluskvam."
+          },
+          {
+            "id": "sa",
+            "etiket": "II. Şart"
+          }
+        ]
+      },
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "Eril"
+          },
+          {
+            "id": "f",
+            "etiket": "Dişil"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pl|m": {
+        "sr": "Već je bio stigao.",
+        "cins": "eril",
+        "vurgu": "bio stigao",
+        "tr": "Çoktan varmıştı.",
+        "kural": "İki eril ortaç."
+      },
+      "pl|f": {
+        "sr": "Već je bila stigla.",
+        "cins": "disil",
+        "vurgu": "bila stigla",
+        "tr": "Çoktan varmıştı (d).",
+        "kural": "İki dişil ortaç."
+      },
+      "sa|m": {
+        "sr": "Da znam, rekao bih.",
+        "cins": "eril",
+        "vurgu": "rekao bih",
+        "tr": "Bilsem söylerdim.",
+        "kural": "Da + prez, bih."
+      },
+      "sa|f": {
+        "sr": "Da znam, rekla bih.",
+        "cins": "disil",
+        "vurgu": "rekla bih",
+        "tr": "Bilsem söylerdim (d).",
+        "kural": "Dişil rekla bih."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Çoktan varmıştı (kadın).",
+        "kelimeler": [
+          "Već",
+          "je",
+          "bila",
+          "stigla."
+        ],
+        "kural": "İki dişil ortaç."
+      },
+      {
+        "tr": "Bilsem söylerdim.",
+        "kelimeler": [
+          "Da",
+          "znam,",
+          "rekao",
+          "bih."
+        ],
+        "kural": "II. tip şart."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u32-alt-03-para-sayilar-gen",
+  "unite": "unite-32",
+  "baslik": "Para birimleri ve büyük sayılar (Genitiv çekimi)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 49321,
+  "durationInFrames": 1480,
+  "sahneler": [
+    {
+      "id": "u32a3_zaman",
+      "baslik": "1. Sayı Aralıkları",
+      "altyaziBaslik": "1 · 2–4 · 5+ ve milion/hiljada",
+      "ornekSr": "Uštedeo sam dve hiljade evra i petsto dinara.",
+      "startMs": 220,
+      "endMs": 15291,
+      "startFrame": 7,
+      "endFrame": 459,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u32a3_zaman",
+          "lang": "tr",
+          "text": "Sırpçada para birimi sayının son rakamına uyar: bir tekil dinar, iki-dört dinara, beş ve üstü ise çoğul dinara.",
+          "startMs": 220,
+          "endMs": 8057,
+          "startFrame": 7,
+          "endFrame": 242
+        },
+        {
+          "index": 2,
+          "sahneId": "u32a3_zaman",
+          "lang": "tr",
+          "text": "Aynı şekilde milion ve hiljada kelimeleri de ardından hep Genitiv çoğul getirir: milion dinara.",
+          "startMs": 8297,
+          "endMs": 14991,
+          "startFrame": 249,
+          "endFrame": 450
+        }
+      ]
+    },
+    {
+      "id": "u32a3_tahmin",
+      "baslik": "2. milion + Genitiv Tuzağı",
+      "altyaziBaslik": "milion dinara (milion dinari değil)",
+      "ornekSr": "Projekat košta milion dinara.",
+      "startMs": 15291,
+      "endMs": 39605,
+      "startFrame": 459,
+      "endFrame": 1188,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u32a3_tahmin",
+          "lang": "tr",
+          "text": "Büyük sayılarda Türkçedeki yalın kalıp Sırpçaya aktarılmaz; para birimi mutlaka çekime girer.",
+          "startMs": 15291,
+          "endMs": 20297,
+          "startFrame": 459,
+          "endFrame": 609
+        },
+        {
+          "index": 4,
+          "sahneId": "u32a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Fiyat bir milyon dinar hangisi? Birinci: Cena je milion dinari. İkinci: Cena je milion dinara. Düşün!",
+          "startMs": 20517,
+          "endMs": 30368,
+          "startFrame": 616,
+          "endFrame": 911
+        },
+        {
+          "index": 5,
+          "sahneId": "u32a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Cena je milion dinara. Aynı kural hiljadu evra ve pet dolara için de geçerlidir.",
+          "startMs": 31918,
+          "endMs": 39305,
+          "startFrame": 958,
+          "endFrame": 1179
+        }
+      ]
+    },
+    {
+      "id": "u32a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pet dinara · sto dolara · milion evra",
+      "ornekSr": "Iznos je trista evra.",
+      "startMs": 39605,
+      "endMs": 49321,
+      "startFrame": 1188,
+      "endFrame": 1480,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u32a3_ozet",
+          "lang": "tr",
+          "text": "Kısaca: para birimleri neredeyse her büyük sayıda {-a} ile Genitiv çoğula döner.",
+          "startMs": 39605,
+          "endMs": 44205,
+          "startFrame": 1188,
+          "endFrame": 1326
+        },
+        {
+          "index": 7,
+          "sahneId": "u32a3_ozet",
+          "lang": "tr",
+          "text": "Bütçe, kira ve fiyat konuşurken bu tek kural seni çoğu yaygın hatadan korur.",
+          "startMs": 44445,
+          "endMs": 48961,
+          "startFrame": 1333,
+          "endFrame": 1469
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u32a3_zaman",
+      "lang": "tr",
+      "text": "Sırpçada para birimi sayının son rakamına uyar: bir tekil dinar, iki-dört dinara, beş ve üstü ise çoğul dinara.",
+      "startMs": 220,
+      "endMs": 8057,
+      "startFrame": 7,
+      "endFrame": 242
+    },
+    {
+      "index": 2,
+      "sahneId": "u32a3_zaman",
+      "lang": "tr",
+      "text": "Aynı şekilde milion ve hiljada kelimeleri de ardından hep Genitiv çoğul getirir: milion dinara.",
+      "startMs": 8297,
+      "endMs": 14991,
+      "startFrame": 249,
+      "endFrame": 450
+    },
+    {
+      "index": 3,
+      "sahneId": "u32a3_tahmin",
+      "lang": "tr",
+      "text": "Büyük sayılarda Türkçedeki yalın kalıp Sırpçaya aktarılmaz; para birimi mutlaka çekime girer.",
+      "startMs": 15291,
+      "endMs": 20297,
+      "startFrame": 459,
+      "endFrame": 609
+    },
+    {
+      "index": 4,
+      "sahneId": "u32a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fiyat bir milyon dinar hangisi? Birinci: Cena je milion dinari. İkinci: Cena je milion dinara. Düşün!",
+      "startMs": 20517,
+      "endMs": 30368,
+      "startFrame": 616,
+      "endFrame": 911
+    },
+    {
+      "index": 5,
+      "sahneId": "u32a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Cena je milion dinara. Aynı kural hiljadu evra ve pet dolara için de geçerlidir.",
+      "startMs": 31918,
+      "endMs": 39305,
+      "startFrame": 958,
+      "endFrame": 1179
+    },
+    {
+      "index": 6,
+      "sahneId": "u32a3_ozet",
+      "lang": "tr",
+      "text": "Kısaca: para birimleri neredeyse her büyük sayıda {-a} ile Genitiv çoğula döner.",
+      "startMs": 39605,
+      "endMs": 44205,
+      "startFrame": 1188,
+      "endFrame": 1326
+    },
+    {
+      "index": 7,
+      "sahneId": "u32a3_ozet",
+      "lang": "tr",
+      "text": "Bütçe, kira ve fiyat konuşurken bu tek kural seni çoğu yaygın hatadan korur.",
+      "startMs": 44445,
+      "endMs": 48961,
+      "startFrame": 1333,
+      "endFrame": 1469
+    }
+  ]
+}

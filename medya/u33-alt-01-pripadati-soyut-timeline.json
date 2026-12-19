@@ -1,0 +1,189 @@
+{
+  "id": "u33-alt-01-pripadati-soyut",
+  "unite": "unite-33",
+  "baslik": "Pripadati + Dativ ve soyut isimlerde cinsiyet uyumu",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 46507,
+  "durationInFrames": 1396,
+  "sahneler": [
+    {
+      "id": "u33a1_kopru",
+      "baslik": "1. Dativ & Soyut Ekler",
+      "altyaziBaslik": "pripadati + Dativ · -ost (d) · -stvo (n)",
+      "ornekSr": "Ova sloboda pripada svakom građaninu.",
+      "startMs": 220,
+      "endMs": 11465,
+      "startFrame": 7,
+      "endFrame": 344,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u33a1_kopru",
+          "lang": "tr",
+          "text": "Aidiyet için pripadati her zaman Dativ ister: pripadam ovoj grupi, pripada građaninu.",
+          "startMs": 220,
+          "endMs": 6395,
+          "startFrame": 7,
+          "endFrame": 192
+        },
+        {
+          "index": 2,
+          "sahneId": "u33a1_kopru",
+          "lang": "tr",
+          "text": "Soyut isimlerde {-ost} dişil, {-stvo} ise nötr sıfat uyumu gerektirir.",
+          "startMs": 6635,
+          "endMs": 11165,
+          "startFrame": 199,
+          "endFrame": 335
+        }
+      ]
+    },
+    {
+      "id": "u33a1_tahmin",
+      "baslik": "2. -ost Sıfat Tuzağı",
+      "altyaziBaslik": "visoka nezaposlenost (visok değil)",
+      "ornekSr": "Visoka nezaposlenost je ozbiljan problem.",
+      "startMs": 11465,
+      "endMs": 35979,
+      "startFrame": 344,
+      "endFrame": 1079,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u33a1_tahmin",
+          "lang": "tr",
+          "text": "Haberlerde en sık duyulan soyut isimler {-ost} eki taşır ve istisnasız dişil çekilir.",
+          "startMs": 11465,
+          "endMs": 16425,
+          "startFrame": 344,
+          "endFrame": 493
+        },
+        {
+          "index": 4,
+          "sahneId": "u33a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yüksek işsizlik hangisi? Birinci: Visok nezaposlenost. İkinci: Visoka nezaposlenost. Düşün!",
+          "startMs": 16645,
+          "endMs": 26405,
+          "startFrame": 499,
+          "endFrame": 792
+        },
+        {
+          "index": 5,
+          "sahneId": "u33a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Visoka nezaposlenost. Aynı şekilde velika sigurnost ve javna bezbednost denir.",
+          "startMs": 27955,
+          "endMs": 35679,
+          "startFrame": 839,
+          "endFrame": 1070
+        }
+      ]
+    },
+    {
+      "id": "u33a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pripadati + Dat · -ost = dişil · -stvo = nötr",
+      "ornekSr": "Ekonomsko siromaštvo smanjuje jednakost.",
+      "startMs": 35979,
+      "endMs": 46507,
+      "startFrame": 1079,
+      "endFrame": 1396,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u33a1_ozet",
+          "lang": "tr",
+          "text": "İsmin son ekine bakmak doğru sıfat ve fiil uyumunu konuşma anında çözer.",
+          "startMs": 35979,
+          "endMs": 40174,
+          "startFrame": 1079,
+          "endFrame": 1205
+        },
+        {
+          "index": 7,
+          "sahneId": "u33a1_ozet",
+          "lang": "tr",
+          "text": "Ayrıca aidiyet bildirirken pripadati ardından her zaman doğru Dativ ekini koymayı unutma.",
+          "startMs": 40414,
+          "endMs": 46147,
+          "startFrame": 1212,
+          "endFrame": 1384
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u33a1_kopru",
+      "lang": "tr",
+      "text": "Aidiyet için pripadati her zaman Dativ ister: pripadam ovoj grupi, pripada građaninu.",
+      "startMs": 220,
+      "endMs": 6395,
+      "startFrame": 7,
+      "endFrame": 192
+    },
+    {
+      "index": 2,
+      "sahneId": "u33a1_kopru",
+      "lang": "tr",
+      "text": "Soyut isimlerde {-ost} dişil, {-stvo} ise nötr sıfat uyumu gerektirir.",
+      "startMs": 6635,
+      "endMs": 11165,
+      "startFrame": 199,
+      "endFrame": 335
+    },
+    {
+      "index": 3,
+      "sahneId": "u33a1_tahmin",
+      "lang": "tr",
+      "text": "Haberlerde en sık duyulan soyut isimler {-ost} eki taşır ve istisnasız dişil çekilir.",
+      "startMs": 11465,
+      "endMs": 16425,
+      "startFrame": 344,
+      "endFrame": 493
+    },
+    {
+      "index": 4,
+      "sahneId": "u33a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yüksek işsizlik hangisi? Birinci: Visok nezaposlenost. İkinci: Visoka nezaposlenost. Düşün!",
+      "startMs": 16645,
+      "endMs": 26405,
+      "startFrame": 499,
+      "endFrame": 792
+    },
+    {
+      "index": 5,
+      "sahneId": "u33a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Visoka nezaposlenost. Aynı şekilde velika sigurnost ve javna bezbednost denir.",
+      "startMs": 27955,
+      "endMs": 35679,
+      "startFrame": 839,
+      "endFrame": 1070
+    },
+    {
+      "index": 6,
+      "sahneId": "u33a1_ozet",
+      "lang": "tr",
+      "text": "İsmin son ekine bakmak doğru sıfat ve fiil uyumunu konuşma anında çözer.",
+      "startMs": 35979,
+      "endMs": 40174,
+      "startFrame": 1079,
+      "endFrame": 1205
+    },
+    {
+      "index": 7,
+      "sahneId": "u33a1_ozet",
+      "lang": "tr",
+      "text": "Ayrıca aidiyet bildirirken pripadati ardından her zaman doğru Dativ ekini koymayı unutma.",
+      "startMs": 40414,
+      "endMs": 46147,
+      "startFrame": 1212,
+      "endFrame": 1384
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "u36-b1-genel-tekrar",
+  "unite": "unite-36",
+  "baslik": "B1 Genel Tekrar ve Bütünleme (31–35): Zaman, Pasif, Padež ve Final Filtresi",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 80892,
+  "durationInFrames": 2427,
+  "sahneler": [
+    {
+      "id": "u36_zaman_kopru",
+      "baslik": "1. A1→A2→B1 Büyük Harita",
+      "altyaziBaslik": "Pluskvamperfekat · II. tip şart · da bi se",
+      "ornekSr": "Da sam ranije počeo, već bih bio položio B1 ispit.",
+      "startMs": 220,
+      "endMs": 16583,
+      "startFrame": 7,
+      "endFrame": 497,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u36_zaman_kopru",
+          "lang": "tr",
+          "text": "Tebrikler, otuz altıncı ve son ünitedesin! A1 ve A2 temelinin üzerine B1'in en güçlü üç kipini kurduk: Pluskvamperfekat, II. tip şart ve da bi se.",
+          "startMs": 220,
+          "endMs": 11248,
+          "startFrame": 7,
+          "endFrame": 337
+        },
+        {
+          "index": 2,
+          "sahneId": "u36_zaman_kopru",
+          "lang": "tr",
+          "text": "Artık geçmişi, varsayımı ve amacı tek bir akıcı Sırpça cümlede birleştirebiliyorsun.",
+          "startMs": 11488,
+          "endMs": 16263,
+          "startFrame": 345,
+          "endFrame": 488
+        }
+      ]
+    },
+    {
+      "id": "u36_pasif_donusum",
+      "baslik": "2. İlgi Zamiri ve Pasif Sentezi",
+      "altyaziBaslik": "koji/koja/koje · Pasif -n/-t · Smatra se da",
+      "ornekSr": "Smatra se da je ispit koji smo položili otvorio nova vrata.",
+      "startMs": 16583,
+      "endMs": 28463,
+      "startFrame": 497,
+      "endFrame": 854,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u36_pasif_donusum",
+          "lang": "tr",
+          "text": "B1 metinlerinde koji, pasif ortaç ve anonim smatra se da aynı anda çalışır.",
+          "startMs": 16583,
+          "endMs": 22137,
+          "startFrame": 497,
+          "endFrame": 664
+        },
+        {
+          "index": 4,
+          "sahneId": "u36_pasif_donusum",
+          "lang": "tr",
+          "text": "Her cümlede iki hızlı kontrol yeter: ismin cinsiyeti nedir ve yan cümlede hangi hâl gerekiyor?",
+          "startMs": 22377,
+          "endMs": 28143,
+          "startFrame": 671,
+          "endFrame": 844
+        }
+      ]
+    },
+    {
+      "id": "u36_hata_tahmin",
+      "baslik": "3. 15 Kritik B1 Hatasından Final",
+      "altyaziBaslik": "Çift kontrol: klitik + padež · Aktif Tahmin",
+      "ornekSr": "Odjednom se pojavio problem sa kojim smo se suočili.",
+      "startMs": 28463,
+      "endMs": 55266,
+      "startFrame": 854,
+      "endFrame": 1658,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u36_hata_tahmin",
+          "lang": "tr",
+          "text": "B1 bitirme filtresi tüm edat ve hâl tuzaklarını tek seferde sınar; son büyük tahmini yapalım.",
+          "startMs": 28463,
+          "endMs": 34037,
+          "startFrame": 854,
+          "endFrame": 1021
+        },
+        {
+          "index": 6,
+          "sahneId": "u36_hata_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Fakültede okuyorum ve tutumuna katılıyorum hangisi? Birinci: U fakultetu sam i slažem se sa tvoj stav. İkinci: Na fakultetu sam i slažem se sa tvojim stavom. Düşün!",
+          "startMs": 34257,
+          "endMs": 47276,
+          "startFrame": 1028,
+          "endFrame": 1418
+        },
+        {
+          "index": 7,
+          "sahneId": "u36_hata_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Na fakultetu sam i slažem se sa tvojim stavom. B1 ustalığına ulaştın!",
+          "startMs": 48826,
+          "endMs": 54946,
+          "startFrame": 1465,
+          "endFrame": 1648
+        }
+      ]
+    },
+    {
+      "id": "u36_final_zaman",
+      "baslik": "4. B2 Önizlemesi & 4 Kontrol",
+      "altyaziBaslik": "Klitik → Zaman/Vid → Padež → Cinsiyet",
+      "ornekSr": "Sve u svemu, ponosan sam na svoj napredak u srpskom jeziku!",
+      "startMs": 55266,
+      "endMs": 69406,
+      "startFrame": 1658,
+      "endFrame": 2082,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u36_final_zaman",
+          "lang": "tr",
+          "text": "B2'ye geçerken dört altın refleks hep yanında: Wackernagel klitik sırası, fiil görünüşü, yedi hâl ve cinsiyet uyumu.",
+          "startMs": 55266,
+          "endMs": 62604,
+          "startFrame": 1658,
+          "endFrame": 1878
+        },
+        {
+          "index": 9,
+          "sahneId": "u36_final_zaman",
+          "lang": "tr",
+          "text": "Bu sağlam temel sayesinde ileri romanları, haber yayınlarını ve iş toplantılarını rahatça takip edebilirsin.",
+          "startMs": 62844,
+          "endMs": 69086,
+          "startFrame": 1885,
+          "endFrame": 2073
+        }
+      ]
+    },
+    {
+      "id": "u36_ozet",
+      "baslik": "5. A1→B1 Büyük Final Özeti",
+      "altyaziBaslik": "37 Ünite · 151 Alt Konu · 188 Ders Tamamlandı!",
+      "ornekSr": "Završio sam ceo B1 kurs i nastavljam dalje!",
+      "startMs": 69406,
+      "endMs": 80892,
+      "startFrame": 2082,
+      "endFrame": 2427,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u36_ozet",
+          "lang": "tr",
+          "text": "Tebrikler! Sıfırdan başlayıp tüm B1 Sırpça programını baştan sona tamamladın.",
+          "startMs": 69406,
+          "endMs": 75047,
+          "startFrame": 2082,
+          "endFrame": 2251
+        },
+        {
+          "index": 11,
+          "sahneId": "u36_ozet",
+          "lang": "tr",
+          "text": "Artık konuşma, okuma ve yazmada kendi sesinle güçlü Sırpça kuruyorsun; yolun açık olsun!",
+          "startMs": 75287,
+          "endMs": 80532,
+          "startFrame": 2259,
+          "endFrame": 2416
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36_zaman_kopru",
+      "lang": "tr",
+      "text": "Tebrikler, otuz altıncı ve son ünitedesin! A1 ve A2 temelinin üzerine B1'in en güçlü üç kipini kurduk: Pluskvamperfekat, II. tip şart ve da bi se.",
+      "startMs": 220,
+      "endMs": 11248,
+      "startFrame": 7,
+      "endFrame": 337
+    },
+    {
+      "index": 2,
+      "sahneId": "u36_zaman_kopru",
+      "lang": "tr",
+      "text": "Artık geçmişi, varsayımı ve amacı tek bir akıcı Sırpça cümlede birleştirebiliyorsun.",
+      "startMs": 11488,
+      "endMs": 16263,
+      "startFrame": 345,
+      "endFrame": 488
+    },
+    {
+      "index": 3,
+      "sahneId": "u36_pasif_donusum",
+      "lang": "tr",
+      "text": "B1 metinlerinde koji, pasif ortaç ve anonim smatra se da aynı anda çalışır.",
+      "startMs": 16583,
+      "endMs": 22137,
+      "startFrame": 497,
+      "endFrame": 664
+    },
+    {
+      "index": 4,
+      "sahneId": "u36_pasif_donusum",
+      "lang": "tr",
+      "text": "Her cümlede iki hızlı kontrol yeter: ismin cinsiyeti nedir ve yan cümlede hangi hâl gerekiyor?",
+      "startMs": 22377,
+      "endMs": 28143,
+      "startFrame": 671,
+      "endFrame": 844
+    },
+    {
+      "index": 5,
+      "sahneId": "u36_hata_tahmin",
+      "lang": "tr",
+      "text": "B1 bitirme filtresi tüm edat ve hâl tuzaklarını tek seferde sınar; son büyük tahmini yapalım.",
+      "startMs": 28463,
+      "endMs": 34037,
+      "startFrame": 854,
+      "endFrame": 1021
+    },
+    {
+      "index": 6,
+      "sahneId": "u36_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fakültede okuyorum ve tutumuna katılıyorum hangisi? Birinci: U fakultetu sam i slažem se sa tvoj stav. İkinci: Na fakultetu sam i slažem se sa tvojim stavom. Düşün!",
+      "startMs": 34257,
+      "endMs": 47276,
+      "startFrame": 1028,
+      "endFrame": 1418
+    },
+    {
+      "index": 7,
+      "sahneId": "u36_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Na fakultetu sam i slažem se sa tvojim stavom. B1 ustalığına ulaştın!",
+      "startMs": 48826,
+      "endMs": 54946,
+      "startFrame": 1465,
+      "endFrame": 1648
+    },
+    {
+      "index": 8,
+      "sahneId": "u36_final_zaman",
+      "lang": "tr",
+      "text": "B2'ye geçerken dört altın refleks hep yanında: Wackernagel klitik sırası, fiil görünüşü, yedi hâl ve cinsiyet uyumu.",
+      "startMs": 55266,
+      "endMs": 62604,
+      "startFrame": 1658,
+      "endFrame": 1878
+    },
+    {
+      "index": 9,
+      "sahneId": "u36_final_zaman",
+      "lang": "tr",
+      "text": "Bu sağlam temel sayesinde ileri romanları, haber yayınlarını ve iş toplantılarını rahatça takip edebilirsin.",
+      "startMs": 62844,
+      "endMs": 69086,
+      "startFrame": 1885,
+      "endFrame": 2073
+    },
+    {
+      "index": 10,
+      "sahneId": "u36_ozet",
+      "lang": "tr",
+      "text": "Tebrikler! Sıfırdan başlayıp tüm B1 Sırpça programını baştan sona tamamladın.",
+      "startMs": 69406,
+      "endMs": 75047,
+      "startFrame": 2082,
+      "endFrame": 2251
+    },
+    {
+      "index": 11,
+      "sahneId": "u36_ozet",
+      "lang": "tr",
+      "text": "Artık konuşma, okuma ve yazmada kendi sesinle güçlü Sırpça kuruyorsun; yolun açık olsun!",
+      "startMs": 75287,
+      "endMs": 80532,
+      "startFrame": 2259,
+      "endFrame": 2416
+    }
+  ]
+}

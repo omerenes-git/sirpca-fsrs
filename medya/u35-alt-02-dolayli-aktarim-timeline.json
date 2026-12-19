@@ -1,0 +1,189 @@
+{
+  "id": "u35-alt-02-dolayli-aktarim",
+  "unite": "unite-35",
+  "baslik": "Doğrudan ↔ dolaylı anlatım (rekao je da / pitao je / vikao je da)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 45981,
+  "durationInFrames": 1380,
+  "sahneler": [
+    {
+      "id": "u35a2_donusum",
+      "baslik": "1. Üç Aktarım Tipi",
+      "altyaziBaslik": "Düz söz · Soru · Ünlem",
+      "ornekSr": "Pitao me je da li sam video trag.",
+      "startMs": 220,
+      "endMs": 11764,
+      "startFrame": 7,
+      "endFrame": 353,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u35a2_donusum",
+          "lang": "tr",
+          "text": "Düz sözleri ve ünlemleri rekao je da veya vikao je da ile aktarırız; zaman yine değişmez.",
+          "startMs": 220,
+          "endMs": 6874,
+          "startFrame": 7,
+          "endFrame": 206
+        },
+        {
+          "index": 2,
+          "sahneId": "u35a2_donusum",
+          "lang": "tr",
+          "text": "Sorularda ise da li ya da soru sözcüğünü koru: Pitao je gde sam.",
+          "startMs": 7114,
+          "endMs": 11464,
+          "startFrame": 213,
+          "endFrame": 344
+        }
+      ]
+    },
+    {
+      "id": "u35a2_tahmin",
+      "baslik": "2. Dolaylı Soruda da Tuzağı",
+      "altyaziBaslik": "Pitao je da li (Pitao je da... değil)",
+      "ornekSr": "Pitao me je da li dolazim.",
+      "startMs": 11764,
+      "endMs": 34930,
+      "startFrame": 353,
+      "endFrame": 1048,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u35a2_tahmin",
+          "lang": "tr",
+          "text": "Bildirme cümlesiyle soruyu birbirine karıştırmamak için li parçacığını kontrol edelim.",
+          "startMs": 11764,
+          "endMs": 16829,
+          "startFrame": 353,
+          "endFrame": 505
+        },
+        {
+          "index": 4,
+          "sahneId": "u35a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Gelip gelmediğimi sordu hangisi? Birinci: Pitao me je da dolazim. İkinci: Pitao me je da li dolazim. Düşün!",
+          "startMs": 17049,
+          "endMs": 26761,
+          "startFrame": 511,
+          "endFrame": 803
+        },
+        {
+          "index": 5,
+          "sahneId": "u35a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Pitao me je da li dolazim. Soru kelimesi varsa gde/kada yeter.",
+          "startMs": 28311,
+          "endMs": 34630,
+          "startFrame": 849,
+          "endFrame": 1039
+        }
+      ]
+    },
+    {
+      "id": "u35a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "rekao/vikao je da · pitao je da li / gde",
+      "ornekSr": "Rekla je da će mi poslati priču.",
+      "startMs": 34930,
+      "endMs": 45981,
+      "startFrame": 1048,
+      "endFrame": 1380,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u35a2_ozet",
+          "lang": "tr",
+          "text": "Özetle: düz sözde da, evet-hayır sorusunda da li ve soru sözcüklü soruda sözcüğün kendisi.",
+          "startMs": 34930,
+          "endMs": 41310,
+          "startFrame": 1048,
+          "endFrame": 1239
+        },
+        {
+          "index": 7,
+          "sahneId": "u35a2_ozet",
+          "lang": "tr",
+          "text": "Bu üçlüyle her diyalogu hikâye anlatımına zahmetsizce çevirebilirsin.",
+          "startMs": 41550,
+          "endMs": 45621,
+          "startFrame": 1246,
+          "endFrame": 1369
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u35a2_donusum",
+      "lang": "tr",
+      "text": "Düz sözleri ve ünlemleri rekao je da veya vikao je da ile aktarırız; zaman yine değişmez.",
+      "startMs": 220,
+      "endMs": 6874,
+      "startFrame": 7,
+      "endFrame": 206
+    },
+    {
+      "index": 2,
+      "sahneId": "u35a2_donusum",
+      "lang": "tr",
+      "text": "Sorularda ise da li ya da soru sözcüğünü koru: Pitao je gde sam.",
+      "startMs": 7114,
+      "endMs": 11464,
+      "startFrame": 213,
+      "endFrame": 344
+    },
+    {
+      "index": 3,
+      "sahneId": "u35a2_tahmin",
+      "lang": "tr",
+      "text": "Bildirme cümlesiyle soruyu birbirine karıştırmamak için li parçacığını kontrol edelim.",
+      "startMs": 11764,
+      "endMs": 16829,
+      "startFrame": 353,
+      "endFrame": 505
+    },
+    {
+      "index": 4,
+      "sahneId": "u35a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Gelip gelmediğimi sordu hangisi? Birinci: Pitao me je da dolazim. İkinci: Pitao me je da li dolazim. Düşün!",
+      "startMs": 17049,
+      "endMs": 26761,
+      "startFrame": 511,
+      "endFrame": 803
+    },
+    {
+      "index": 5,
+      "sahneId": "u35a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Pitao me je da li dolazim. Soru kelimesi varsa gde/kada yeter.",
+      "startMs": 28311,
+      "endMs": 34630,
+      "startFrame": 849,
+      "endFrame": 1039
+    },
+    {
+      "index": 6,
+      "sahneId": "u35a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: düz sözde da, evet-hayır sorusunda da li ve soru sözcüklü soruda sözcüğün kendisi.",
+      "startMs": 34930,
+      "endMs": 41310,
+      "startFrame": 1048,
+      "endFrame": 1239
+    },
+    {
+      "index": 7,
+      "sahneId": "u35a2_ozet",
+      "lang": "tr",
+      "text": "Bu üçlüyle her diyalogu hikâye anlatımına zahmetsizce çevirebilirsin.",
+      "startMs": 41550,
+      "endMs": 45621,
+      "startFrame": 1246,
+      "endFrame": 1369
+    }
+  ]
+}

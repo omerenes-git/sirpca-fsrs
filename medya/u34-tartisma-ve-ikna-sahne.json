@@ -1,0 +1,447 @@
+{
+  "surum": 3,
+  "id": "u34-tartisma-ve-ikna",
+  "unite": "unite-34",
+  "sahneler": [
+    {
+      "id": "u34_arg_kopru",
+      "baslik": "1. Argüman Sıralama",
+      "altyaziBaslik": "kao prvo · štaviše · iako… ipak · sve u svemu",
+      "ornekSr": "Kao prvo, štedimo vreme; štaviše, rad je fleksibilniji.",
+      "startMs": 220,
+      "endMs": 12863,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "İkna Edici Paragraf İskeleti",
+        "etiket": "Giriş → Pekiştirme → Sonuç",
+        "trParca": "Argümanı diz →",
+        "trFiil": "kao prvo / sve u svemu",
+        "slotlar": [
+          {
+            "metin": "kao prvo",
+            "alt": "ilk olarak",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "štaviše",
+            "alt": "dahası / üstelik",
+            "rol": "warn",
+            "gosterMs": 3686
+          },
+          {
+            "metin": "sve u svemu",
+            "alt": "sonuç olarak",
+            "rol": "ok",
+            "gosterMs": 6978
+          }
+        ],
+        "parantezBaslik": "Zıtlık dengesi: Iako ima mana, ipak je korisno.",
+        "parantezBasMs": 10018,
+        "parantezBitMs": 11915
+      }
+    },
+    {
+      "id": "u34_itiraz_donusum",
+      "baslik": "2. Katılma ve Kibar İtiraz",
+      "altyaziBaslik": "slažem se sa + Instrumental · delimično se slažem",
+      "ornekSr": "Slažem se sa tvojim predlogom, ali imam jedan kontraargument.",
+      "startMs": 12863,
+      "endMs": 27390,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Sert İtiraz → Nezaketli İtiraz",
+        "durumlar": [
+          {
+            "ms": 12863,
+            "etiket": "Tam Katılma",
+            "aciklama": "slažem se sa + Instrumental.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Slažem se sa tobom.",
+                "alt": "seninle aynı fikir",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "sa tvojim stavom.",
+                "alt": "tutumunla (Ins)",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "ms": 20126,
+            "etiket": "Kibar İtiraz",
+            "aciklama": "Önce hak ver, sonra ali ile aç.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Razumem tvoj stav,",
+                "alt": "anlayış göster",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "ali mislim drugačije.",
+                "alt": "nazik itiraz",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u34_sa_tahmin",
+      "baslik": "3. slažem se sa + Ins Tuzağı",
+      "altyaziBaslik": "sa tvojim stavom (sa tvoj stav değil) · Aktif Tahmin",
+      "ornekSr": "Slažem se sa tvojim mišljenjem.",
+      "startMs": 27390,
+      "endMs": 50907,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yalın hâl tvoj stav",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Slažem se sa ",
+                "rol": "notr"
+              },
+              {
+                "metin": "tvoj stav",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 27557
+          },
+          {
+            "baslik": "✓ Instrumental tvojim stavom",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Slažem se sa ",
+                "rol": "notr"
+              },
+              {
+                "metin": "tvojim stavom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 30096
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Tutumuna katılıyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Slažem se sa tvoj stav."
+            },
+            {
+              "id": "dogru",
+              "metin": "Slažem se sa tvojim stavom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sa edatı her zaman Instrumental ister: tvojim stavom.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! tvoj stav yalın hâldir; Instrumental tvojim stavom olur.",
+          "kilitDurum": "Cevap: Slažem se sa tvojim stavom.",
+          "kilitMesaj": "Cevap: Slažem se sa tvojim stavom.",
+          "soruBasMs": 33657,
+          "geriSayimBasMs": 43425,
+          "geriSayimBitMs": 44975,
+          "cevapBasMs": 44975
+        }
+      }
+    },
+    {
+      "id": "u34_obzir_zaman",
+      "baslik": "4. Akuzativ Tartışma Kalıpları",
+      "altyaziBaslik": "treba uzeti u obzir · nemoguće je ignorisati (+ Aku)",
+      "ornekSr": "Treba uzeti u obzir cenu i nemoguće je ignorisati kvalitet.",
+      "startMs": 50907,
+      "endMs": 63065,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Güçlü Değerlendirme Kalıpları",
+        "etiket": "Her ikisi de + Akuzativ alır",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "uzeti u obzir",
+            "ornekSr": "göz önüne al",
+            "gosterMs": 51081
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "bad",
+            "etiket": "ignorisati",
+            "ornekSr": "görmezden gelme",
+            "gosterMs": 54554
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "ok",
+            "etiket": "+ Akuzativ",
+            "ornekSr": "cenu / činjenicu",
+            "gosterMs": 58028
+          }
+        ]
+      }
+    },
+    {
+      "id": "u34_ozet",
+      "baslik": "5. Ünite 34 Özeti",
+      "altyaziBaslik": "kao prvo/štaviše · slažem se sa + Ins · uzeti u obzir + Aku",
+      "ornekSr": "Sve u svemu, treba uzeti u obzir oba argumenta.",
+      "startMs": 63065,
+      "endMs": 75989,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Yapı & Ton",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "kao prvo · štaviše · sve u svemu · slažem se sa",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 63302
+          },
+          {
+            "baslik": "Akuzativ Kalıplar",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "treba uzeti u obzir / nemoguće je ignorisati + Aku",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 66318
+          }
+        ],
+        "ozetBaslik": "TARTIŞMA & İKNA SETİ",
+        "ozetGosterMs": 72220,
+        "ozetParcalar": [
+          {
+            "metin": "kao prvo",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sa + Ins",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u obzir + Aku",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u34_arg_kopru",
+      "lang": "tr",
+      "text": "İyi bir B1 tartışma yazısı düşünceleri sıraya koyar: kao prvo başlangıcı açar, štaviše fikri güçlendirir.",
+      "startMs": 220,
+      "endMs": 7414
+    },
+    {
+      "index": 2,
+      "sahneId": "u34_arg_kopru",
+      "lang": "tr",
+      "text": "Kapanışta ise sve u svemu kullanarak tüm argümanları net bir sonuca bağlarsın.",
+      "startMs": 7654,
+      "endMs": 12543
+    },
+    {
+      "index": 3,
+      "sahneId": "u34_itiraz_donusum",
+      "lang": "tr",
+      "text": "Birine katılmak için slažem se sa kalıbı ve Instrumental kullanılır: sa tobom, sa tvojim stavom.",
+      "startMs": 12863,
+      "endMs": 19064
+    },
+    {
+      "index": 4,
+      "sahneId": "u34_itiraz_donusum",
+      "lang": "tr",
+      "text": "Nazikçe itiraz ederken önce hak verip ardından ali mislim drugačije veya nisam siguran da demek çok daha etkilidir.",
+      "startMs": 19304,
+      "endMs": 27070
+    },
+    {
+      "index": 5,
+      "sahneId": "u34_sa_tahmin",
+      "lang": "tr",
+      "text": "Tartışmada en sık kullanılan katılma fiili slažem se sa arkasından daima Instrumental çeker.",
+      "startMs": 27390,
+      "endMs": 33437
+    },
+    {
+      "index": 6,
+      "sahneId": "u34_sa_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Tutumuna katılıyorum hangisi? Birinci: Slažem se sa tvoj stav. İkinci: Slažem se sa tvojim stavom. Düşün!",
+      "startMs": 33657,
+      "endMs": 43425
+    },
+    {
+      "index": 7,
+      "sahneId": "u34_sa_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Slažem se sa tvojim stavom. Sıfat da isim de Instrumental alır.",
+      "startMs": 44975,
+      "endMs": 50587
+    },
+    {
+      "index": 8,
+      "sahneId": "u34_obzir_zaman",
+      "lang": "tr",
+      "text": "Tartışma yazısına ağırlık veren iki kalıp vardır: treba uzeti u obzir ve nemoguće je ignorisati.",
+      "startMs": 50907,
+      "endMs": 57115
+    },
+    {
+      "index": 9,
+      "sahneId": "u34_obzir_zaman",
+      "lang": "tr",
+      "text": "İkisi de doğrudan nesne yani Akuzativ alır: cenu, činjenicu, ovu prednost.",
+      "startMs": 57355,
+      "endMs": 62745
+    },
+    {
+      "index": 10,
+      "sahneId": "u34_ozet",
+      "lang": "tr",
+      "text": "Ünite 34 ile fikirlerini sıralamayı, nazikçe itiraz etmeyi ve güçlü kanıt sunmayı tamamladın.",
+      "startMs": 63065,
+      "endMs": 68620
+    },
+    {
+      "index": 11,
+      "sahneId": "u34_ozet",
+      "lang": "tr",
+      "text": "Kısaca: slažem se sa Instrumental, uzeti u obzir ve ignorisati ise Akuzativ ister!",
+      "startMs": 68860,
+      "endMs": 75629
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Tartışma & İkna Laboratuvarı",
+    "aciklama": "Hamleyi ve nesneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Hamle",
+        "secenekler": [
+          {
+            "id": "kat",
+            "etiket": "Katılma"
+          },
+          {
+            "id": "obz",
+            "etiket": "Göz önüne al"
+          }
+        ]
+      },
+      {
+        "etiket": "Nesne",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Tutum / Fiyat"
+          },
+          {
+            "id": "2",
+            "etiket": "Fikir / Gerçek"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "kat|1": {
+        "sr": "Slažem se sa tvojim stavom.",
+        "cins": "eril",
+        "vurgu": "tvojim stavom",
+        "tr": "Tutumuna katılıyorum.",
+        "kural": "sa + eril Ins."
+      },
+      "kat|2": {
+        "sr": "Slažem se sa tvojom idejom.",
+        "cins": "disil",
+        "vurgu": "tvojom idejom",
+        "tr": "Fikrine katılıyorum.",
+        "kural": "sa + dişil Ins."
+      },
+      "obz|1": {
+        "sr": "Treba uzeti u obzir cenu.",
+        "cins": "disil",
+        "vurgu": "cenu",
+        "tr": "Fiyatı göz önüne almak gerekir.",
+        "kural": "u obzir + dişil Aku."
+      },
+      "obz|2": {
+        "sr": "Nemoguće je ignorisati činjenicu.",
+        "cins": "disil",
+        "vurgu": "činjenicu",
+        "tr": "Gerçeği görmezden gelmek imkânsız.",
+        "kural": "ignorisati + dişil Aku."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Tutumuna katılıyorum.",
+        "kelimeler": [
+          "Slažem",
+          "se",
+          "sa",
+          "tvojim",
+          "stavom."
+        ],
+        "kural": "sa + Instrumental."
+      },
+      {
+        "tr": "Fiyatı göz önüne almak gerekir.",
+        "kelimeler": [
+          "Treba",
+          "uzeti",
+          "u",
+          "obzir",
+          "cenu."
+        ],
+        "kural": "uzeti u obzir + Aku."
+      }
+    ]
+  }
+}

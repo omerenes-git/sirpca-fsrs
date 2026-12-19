@@ -1,0 +1,324 @@
+{
+  "surum": 3,
+  "id": "u32-alt-02-orantili-sorun",
+  "unite": "unite-32",
+  "sahneler": [
+    {
+      "id": "u32a2_kopru",
+      "baslik": "1. Üç Finans Kalıbı",
+      "altyaziBaslik": "što…, to… · sa + Ins · u ratama",
+      "ornekSr": "Plaćam u ratama i nemam problema sa računom.",
+      "startMs": 220,
+      "endMs": 12886,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Günlük Banka İfadeleri",
+        "etiket": "Orantı · Sorun · Ödeme şekli",
+        "trParca": "Taksitle / Sorun →",
+        "trFiil": "u ratama / sa + Ins",
+        "slotlar": [
+          {
+            "metin": "što više",
+            "alt": "orantı başı",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "sa karticom",
+            "alt": "Instrumental",
+            "rol": "warn",
+            "gosterMs": 3586
+          },
+          {
+            "metin": "u ratama",
+            "alt": "taksitle",
+            "rol": "ok",
+            "gosterMs": 6752
+          }
+        ],
+        "parantezBaslik": "Imam problema sa prenosom / sa bankomatom",
+        "parantezBasMs": 9629,
+        "parantezBitMs": 11800
+      }
+    },
+    {
+      "id": "u32a2_tahmin",
+      "baslik": "2. sa + Instrumental Tuzağı",
+      "altyaziBaslik": "sa karticom (sa karticu değil)",
+      "ornekSr": "Imam problema sa karticom.",
+      "startMs": 12886,
+      "endMs": 35444,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ sa + Akuzativ",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Problem ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa karticu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13056
+          },
+          {
+            "baslik": "✓ sa + Instrumental -om",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Problem ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa karticom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15646
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Kartla sorunum var\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Imam problema sa karticu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Imam problema sa karticom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sa edatı her zaman Instrumental alır: sa karticom.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! karticu Akuzativdir; Instrumental biçim karticom olur.",
+          "kilitDurum": "Cevap: Imam problema sa karticom.",
+          "kilitMesaj": "Cevap: Imam problema sa karticom.",
+          "soruBasMs": 17832,
+          "geriSayimBasMs": 27878,
+          "geriSayimBitMs": 29428,
+          "cevapBasMs": 29428
+        }
+      }
+    },
+    {
+      "id": "u32a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "što…, to… · sa karticom · u ratama",
+      "ornekSr": "Što manje trošim, to više štedim.",
+      "startMs": 35444,
+      "endMs": 45071,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Orantı",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "što više / manje…, to više / bolje…",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35620
+          },
+          {
+            "baslik": "Sorun & Taksit",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "imati problema sa -om · u ratama",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 37867
+          }
+        ],
+        "ozetBaslik": "ORANTI & ÖDEME",
+        "ozetGosterMs": 42263,
+        "ozetParcalar": [
+          {
+            "metin": "što…, to…",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sa + Ins",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u ratama",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u32a2_kopru",
+      "lang": "tr",
+      "text": "İki ekonomik eğilimi što više …, to … kalıbı bağlar; virgül her zaman ortaya konur.",
+      "startMs": 220,
+      "endMs": 5523
+    },
+    {
+      "index": 2,
+      "sahneId": "u32a2_kopru",
+      "lang": "tr",
+      "text": "Kart veya transfer sorununda sa Instrumental ister; taksitli ödeme ise kalıp olarak u ratama denir.",
+      "startMs": 5763,
+      "endMs": 12586
+    },
+    {
+      "index": 3,
+      "sahneId": "u32a2_tahmin",
+      "lang": "tr",
+      "text": "Bankada arıza bildirirken edat hâli çok önemlidir; şimdi hızlı bir tahmin yapalım.",
+      "startMs": 12886,
+      "endMs": 17612
+    },
+    {
+      "index": 4,
+      "sahneId": "u32a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kartla sorunum var hangisi? Birinci: Imam problema sa karticu. İkinci: Imam problema sa karticom. Düşün!",
+      "startMs": 17832,
+      "endMs": 27878
+    },
+    {
+      "index": 5,
+      "sahneId": "u32a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Imam problema sa karticom. Dişil Instrumental eki {-om} ile biter.",
+      "startMs": 29428,
+      "endMs": 35144
+    },
+    {
+      "index": 6,
+      "sahneId": "u32a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: imati problema sa dediğinde arkadan hep Instrumental getir.",
+      "startMs": 35444,
+      "endMs": 40091
+    },
+    {
+      "index": 7,
+      "sahneId": "u32a2_ozet",
+      "lang": "tr",
+      "text": "Bu kalıpla müşteri hizmetlerinde kart, havale ve taksit sorununu net anlatırsın.",
+      "startMs": 40331,
+      "endMs": 44711
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sorun & Orantı Seçici",
+    "aciklama": "Yapıyı ve nesneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "sor",
+            "etiket": "Sorun (sa)"
+          },
+          {
+            "id": "or",
+            "etiket": "Orantı"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Kart / Birikim"
+          },
+          {
+            "id": "2",
+            "etiket": "Hesap / Harcama"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "sor|1": {
+        "sr": "Imam problema sa karticom.",
+        "cins": "disil",
+        "vurgu": "sa karticom",
+        "tr": "Kartla sorunum var.",
+        "kural": "Dişil Ins -om."
+      },
+      "sor|2": {
+        "sr": "Imam problema sa računom.",
+        "cins": "eril",
+        "vurgu": "sa računom",
+        "tr": "Hesapla sorunum var.",
+        "kural": "Eril Ins -om."
+      },
+      "or|1": {
+        "sr": "Što više štedim, to sam mirniji.",
+        "cins": "eril",
+        "vurgu": "to sam mirniji",
+        "tr": "Ne kadar çok biriktirirsem o kadar rahatım.",
+        "kural": "Orantı çifti."
+      },
+      "or|2": {
+        "sr": "Što manje trošim, to više ostaje.",
+        "cins": "eril",
+        "vurgu": "Što manje",
+        "tr": "Ne kadar az harcarsam o kadar çok kalır.",
+        "kural": "Orantı çifti."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kartla sorunum var.",
+        "kelimeler": [
+          "Imam",
+          "problema",
+          "sa",
+          "karticom."
+        ],
+        "kural": "sa + dişil Ins."
+      },
+      {
+        "tr": "Taksitle ödüyorum.",
+        "kelimeler": [
+          "Plaćam",
+          "u",
+          "ratama."
+        ],
+        "kural": "u ratama kalıbı."
+      }
+    ]
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "surum": 3,
+  "id": "u34-alt-01-arguman-sirala",
+  "unite": "unite-34",
+  "sahneler": [
+    {
+      "id": "u34a1_zaman",
+      "baslik": "1. Dört Paragraf Bağlacı",
+      "altyaziBaslik": "kao prvo → štaviše → iako… ipak → sve u svemu",
+      "ornekSr": "Kao prvo, štedi vreme; štaviše, sve u svemu je praktičnije.",
+      "startMs": 220,
+      "endMs": 12564,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Akıcı Argüman Hattı",
+        "etiket": "Başlangıç → Ek kanıt → Denge → Sonuç",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "kao prvo",
+            "ornekSr": "ilk olarak",
+            "gosterMs": 410
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "štaviše",
+            "ornekSr": "üstelik",
+            "gosterMs": 3021
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "bad",
+            "etiket": "iako… ipak",
+            "ornekSr": "yine de",
+            "gosterMs": 5632
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "sve u svemu",
+            "ornekSr": "sonuçta",
+            "gosterMs": 8244
+          }
+        ]
+      }
+    },
+    {
+      "id": "u34a1_tahmin",
+      "baslik": "2. štaviše vs međutim",
+      "altyaziBaslik": "Aynı yönde pekiştirme: štaviše",
+      "ornekSr": "Plan je jeftin; štaviše, brzo se primenjuje.",
+      "startMs": 12564,
+      "endMs": 37492,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Aynı yönde međutim",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Jeftin je; ",
+                "rol": "notr"
+              },
+              {
+                "metin": "međutim",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ", brz je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12755
+          },
+          {
+            "baslik": "✓ Aynı yönde štaviše",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Jeftin je; ",
+                "rol": "notr"
+              },
+              {
+                "metin": "štaviše",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ", brz je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15652
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Ucuz; üstelik hızlı uygulanıyor\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Jeftin je; međutim, brz je."
+            },
+            {
+              "id": "dogru",
+              "metin": "Jeftin je; štaviše, brz je."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Aynı yönde güçlü bir avantaj eklerken štaviše kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! međutim karşıtlık bildirir; aynı yönde štaviše gerekir.",
+          "kilitDurum": "Cevap: Jeftin je; štaviše, brz je.",
+          "kilitMesaj": "Cevap: Jeftin je; štaviše, brz je.",
+          "soruBasMs": 18023,
+          "geriSayimBasMs": 29341,
+          "geriSayimBitMs": 30891,
+          "cevapBasMs": 30891
+        }
+      }
+    },
+    {
+      "id": "u34a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "kao prvo · štaviše · iako… ipak · sve u svemu",
+      "ornekSr": "Sve u svemu, ideja je konstruktivna.",
+      "startMs": 37492,
+      "endMs": 49203,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Aynı yön",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "kao prvo · štaviše · sve u svemu",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37707
+          },
+          {
+            "baslik": "Karşıt denge",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "iako…, ipak… · međutim",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 40439
+          }
+        ],
+        "ozetBaslik": "ARGÜMAN SIRASI",
+        "ozetGosterMs": 45787,
+        "ozetParcalar": [
+          {
+            "metin": "kao prvo",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "štaviše",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sve u svemu",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u34a1_zaman",
+      "lang": "tr",
+      "text": "Görüş yazısında her paragraf adımını net işaretleyebilirsin: kao prvo açar, štaviše güçlendirir.",
+      "startMs": 220,
+      "endMs": 6794
+    },
+    {
+      "index": 2,
+      "sahneId": "u34a1_zaman",
+      "lang": "tr",
+      "text": "Karşıtlığı iako…, ipak… ile kurup yazıyı sve u svemu ile toparla.",
+      "startMs": 7034,
+      "endMs": 12264
+    },
+    {
+      "index": 3,
+      "sahneId": "u34a1_tahmin",
+      "lang": "tr",
+      "text": "Aynı yönde artı eklemek ile karşıt görüş açmak farklı bağlaç ister; şimdi kontrol edelim.",
+      "startMs": 12564,
+      "endMs": 17803
+    },
+    {
+      "index": 4,
+      "sahneId": "u34a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Ucuz, üstelik hızlı hangisi? Birinci: Jeftin je; međutim, brz je. İkinci: Jeftin je; štaviše, brz je. Düşün!",
+      "startMs": 18023,
+      "endMs": 29341
+    },
+    {
+      "index": 5,
+      "sahneId": "u34a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Jeftin je; štaviše, brz je. Olumlu ek kanıtta štaviše parlar.",
+      "startMs": 30891,
+      "endMs": 37192
+    },
+    {
+      "index": 6,
+      "sahneId": "u34a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: artı üstüne artı eklerken štaviše, denge kurarken iako…, ipak… kullan.",
+      "startMs": 37492,
+      "endMs": 43925
+    },
+    {
+      "index": 7,
+      "sahneId": "u34a1_ozet",
+      "lang": "tr",
+      "text": "Bu dört işareti yerleştirdiğinde her görüş yazısı okunaklı ve ikna edici olur.",
+      "startMs": 44165,
+      "endMs": 48843
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Argüman Bağlacı Seçici",
+    "aciklama": "Adımı ve tonu seç.",
+    "gruplar": [
+      {
+        "etiket": "Adım",
+        "secenekler": [
+          {
+            "id": "ilk",
+            "etiket": "Giriş / Ek"
+          },
+          {
+            "id": "son",
+            "etiket": "Karşıt / Sonuç"
+          }
+        ]
+      },
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Birinci"
+          },
+          {
+            "id": "2",
+            "etiket": "İkinci"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ilk|1": {
+        "sr": "Kao prvo, imamo jasnu tezu.",
+        "cins": "disil",
+        "vurgu": "Kao prvo",
+        "tr": "İlk olarak net bir tezimiz var.",
+        "kural": "Açılış bağlacı."
+      },
+      "ilk|2": {
+        "sr": "Štaviše, ušteda je velika.",
+        "cins": "disil",
+        "vurgu": "Štaviše",
+        "tr": "Üstelik tasarruf büyük.",
+        "kural": "Pekiştirme."
+      },
+      "son|1": {
+        "sr": "Iako je dugo, ipak je korisno.",
+        "cins": "notr",
+        "vurgu": "ipak",
+        "tr": "Uzun olsa da yine de faydalı.",
+        "kural": "Karşıt denge."
+      },
+      "son|2": {
+        "sr": "Sve u svemu, plan je dobar.",
+        "cins": "eril",
+        "vurgu": "Sve u svemu",
+        "tr": "Sonuç olarak plan iyi.",
+        "kural": "Kapanış özeti."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "İlk olarak net bir tezimiz var.",
+        "kelimeler": [
+          "Kao",
+          "prvo,",
+          "imamo",
+          "jasnu",
+          "tezu."
+        ],
+        "kural": "kao prvo açılışı."
+      },
+      {
+        "tr": "Sonuç olarak plan iyi.",
+        "kelimeler": [
+          "Sve",
+          "u",
+          "svemu,",
+          "plan",
+          "je",
+          "dobar."
+        ],
+        "kural": "sve u svemu kapanışı."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u34-alt-03-uzeti-u-obzir",
+  "unite": "unite-34",
+  "baslik": "Treba uzeti u obzir ve Nemoguće je ignorisati (+ Akuzativ)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 47370,
+  "durationInFrames": 1422,
+  "sahneler": [
+    {
+      "id": "u34a3_donusum",
+      "baslik": "1. İki Güçlü Kalıp + Aku",
+      "altyaziBaslik": "Doğrudan nesne daima Akuzativ",
+      "ornekSr": "Treba uzeti u obzir i cenu i kvalitet.",
+      "startMs": 220,
+      "endMs": 12724,
+      "startFrame": 7,
+      "endFrame": 382,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u34a3_donusum",
+          "lang": "tr",
+          "text": "Tartışma yazılarında bu iki kalıp güçlü ve resmî durur: treba uzeti u obzir ve nemoguće je ignorisati.",
+          "startMs": 220,
+          "endMs": 6842,
+          "startFrame": 7,
+          "endFrame": 205
+        },
+        {
+          "index": 2,
+          "sahneId": "u34a3_donusum",
+          "lang": "tr",
+          "text": "İkisinin ardından da doğrudan Akuzativ nesne gelir: cenu, činjenicu, rizik.",
+          "startMs": 7082,
+          "endMs": 12424,
+          "startFrame": 212,
+          "endFrame": 373
+        }
+      ]
+    },
+    {
+      "id": "u34a3_tahmin",
+      "baslik": "2. Dişil Akuzativ -u Tuzağı",
+      "altyaziBaslik": "činjenica → činjenicu",
+      "ornekSr": "Nemoguće je ignorisati tu činjenicu.",
+      "startMs": 12724,
+      "endMs": 37547,
+      "startFrame": 382,
+      "endFrame": 1126,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u34a3_tahmin",
+          "lang": "tr",
+          "text": "İki kelimeden oluşan nesnelerde hem sıfat hem isim Akuzativ ekini taşımalıdır; test edelim.",
+          "startMs": 12724,
+          "endMs": 17902,
+          "startFrame": 382,
+          "endFrame": 537
+        },
+        {
+          "index": 4,
+          "sahneId": "u34a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bu gerçeği göz önüne almak gerekir hangisi? Birinci: Treba uzeti u obzir ta činjenica. İkinci: Treba uzeti u obzir tu činjenicu. Düşün!",
+          "startMs": 18122,
+          "endMs": 29898,
+          "startFrame": 544,
+          "endFrame": 897
+        },
+        {
+          "index": 5,
+          "sahneId": "u34a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Treba uzeti u obzir tu činjenicu. Uyum hem sıfatta hem isimde tam.",
+          "startMs": 31448,
+          "endMs": 37247,
+          "startFrame": 943,
+          "endFrame": 1117
+        }
+      ]
+    },
+    {
+      "id": "u34a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "uzeti u obzir / ignorisati + Akuzativ",
+      "ornekSr": "Treba uzeti u obzir prednost i manu.",
+      "startMs": 37547,
+      "endMs": 47370,
+      "startFrame": 1126,
+      "endFrame": 1422,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u34a3_ozet",
+          "lang": "tr",
+          "text": "Özetle: iki kalıbın da arkasındaki dişil {-a} isimleri {-u} ekine çekmeyi unutma.",
+          "startMs": 37547,
+          "endMs": 42402,
+          "startFrame": 1126,
+          "endFrame": 1272
+        },
+        {
+          "index": 7,
+          "sahneId": "u34a3_ozet",
+          "lang": "tr",
+          "text": "Bu yapılar B1 görüş kompozisyonlarında argümanlarını akademik düzeye taşır.",
+          "startMs": 42642,
+          "endMs": 47010,
+          "startFrame": 1279,
+          "endFrame": 1410
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u34a3_donusum",
+      "lang": "tr",
+      "text": "Tartışma yazılarında bu iki kalıp güçlü ve resmî durur: treba uzeti u obzir ve nemoguće je ignorisati.",
+      "startMs": 220,
+      "endMs": 6842,
+      "startFrame": 7,
+      "endFrame": 205
+    },
+    {
+      "index": 2,
+      "sahneId": "u34a3_donusum",
+      "lang": "tr",
+      "text": "İkisinin ardından da doğrudan Akuzativ nesne gelir: cenu, činjenicu, rizik.",
+      "startMs": 7082,
+      "endMs": 12424,
+      "startFrame": 212,
+      "endFrame": 373
+    },
+    {
+      "index": 3,
+      "sahneId": "u34a3_tahmin",
+      "lang": "tr",
+      "text": "İki kelimeden oluşan nesnelerde hem sıfat hem isim Akuzativ ekini taşımalıdır; test edelim.",
+      "startMs": 12724,
+      "endMs": 17902,
+      "startFrame": 382,
+      "endFrame": 537
+    },
+    {
+      "index": 4,
+      "sahneId": "u34a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bu gerçeği göz önüne almak gerekir hangisi? Birinci: Treba uzeti u obzir ta činjenica. İkinci: Treba uzeti u obzir tu činjenicu. Düşün!",
+      "startMs": 18122,
+      "endMs": 29898,
+      "startFrame": 544,
+      "endFrame": 897
+    },
+    {
+      "index": 5,
+      "sahneId": "u34a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Treba uzeti u obzir tu činjenicu. Uyum hem sıfatta hem isimde tam.",
+      "startMs": 31448,
+      "endMs": 37247,
+      "startFrame": 943,
+      "endFrame": 1117
+    },
+    {
+      "index": 6,
+      "sahneId": "u34a3_ozet",
+      "lang": "tr",
+      "text": "Özetle: iki kalıbın da arkasındaki dişil {-a} isimleri {-u} ekine çekmeyi unutma.",
+      "startMs": 37547,
+      "endMs": 42402,
+      "startFrame": 1126,
+      "endFrame": 1272
+    },
+    {
+      "index": 7,
+      "sahneId": "u34a3_ozet",
+      "lang": "tr",
+      "text": "Bu yapılar B1 görüş kompozisyonlarında argümanlarını akademik düzeye taşır.",
+      "startMs": 42642,
+      "endMs": 47010,
+      "startFrame": 1279,
+      "endFrame": 1410
+    }
+  ]
+}

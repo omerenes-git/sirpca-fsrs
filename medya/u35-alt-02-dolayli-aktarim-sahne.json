@@ -1,0 +1,333 @@
+{
+  "surum": 3,
+  "id": "u35-alt-02-dolayli-aktarim",
+  "unite": "unite-35",
+  "sahneler": [
+    {
+      "id": "u35a2_donusum",
+      "baslik": "1. Üç Aktarım Tipi",
+      "altyaziBaslik": "Düz söz · Soru · Ünlem",
+      "ornekSr": "Pitao me je da li sam video trag.",
+      "startMs": 220,
+      "endMs": 11764,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Aktarım Fiilleri",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Söz / Ünlem",
+            "aciklama": "da + orijinal zaman.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "\"Čekajte!\"",
+                "alt": "ünlem",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Vikao je da čekamo.",
+                "alt": "dolaylı",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 5992,
+            "etiket": "Soru",
+            "aciklama": "da li veya gde/kada/ko korunur.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "\"Gde si?\"",
+                "alt": "soru kelimesi",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Pitao je gde sam.",
+                "alt": "dolaylı soru",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u35a2_tahmin",
+      "baslik": "2. Dolaylı Soruda da Tuzağı",
+      "altyaziBaslik": "Pitao je da li (Pitao je da... değil)",
+      "ornekSr": "Pitao me je da li dolazim.",
+      "startMs": 11764,
+      "endMs": 34930,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Evet/hayır sorusunda yalnız da",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Pitao je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " dolazim.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11934
+          },
+          {
+            "baslik": "✓ Evet/hayır sorusunda da li",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Pitao je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da li",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " dolazim.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14525
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Gelip gelmediğimi sordu\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Pitao me je da dolazim."
+            },
+            {
+              "id": "dogru",
+              "metin": "Pitao me je da li dolazim."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Evet/hayır soruları dolaylıda da li ile aktarılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Yalnız da bildirme cümlesidir; soru için da li gerekir.",
+          "kilitDurum": "Cevap: Pitao me je da li dolazim.",
+          "kilitMesaj": "Cevap: Pitao me je da li dolazim.",
+          "soruBasMs": 17049,
+          "geriSayimBasMs": 26761,
+          "geriSayimBitMs": 28311,
+          "cevapBasMs": 28311
+        }
+      }
+    },
+    {
+      "id": "u35a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "rekao/vikao je da · pitao je da li / gde",
+      "ornekSr": "Rekla je da će mi poslati priču.",
+      "startMs": 34930,
+      "endMs": 45981,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Bildirme",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "rekao / vikao je da + özgün zaman",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35133
+          },
+          {
+            "baslik": "Soru",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "pitao je da li / gde / kada",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 37711
+          }
+        ],
+        "ozetBaslik": "AKTARIM KARTI",
+        "ozetGosterMs": 42758,
+        "ozetParcalar": [
+          {
+            "metin": "da (söz)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "da li (soru)",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u35a2_donusum",
+      "lang": "tr",
+      "text": "Düz sözleri ve ünlemleri rekao je da veya vikao je da ile aktarırız; zaman yine değişmez.",
+      "startMs": 220,
+      "endMs": 6874
+    },
+    {
+      "index": 2,
+      "sahneId": "u35a2_donusum",
+      "lang": "tr",
+      "text": "Sorularda ise da li ya da soru sözcüğünü koru: Pitao je gde sam.",
+      "startMs": 7114,
+      "endMs": 11464
+    },
+    {
+      "index": 3,
+      "sahneId": "u35a2_tahmin",
+      "lang": "tr",
+      "text": "Bildirme cümlesiyle soruyu birbirine karıştırmamak için li parçacığını kontrol edelim.",
+      "startMs": 11764,
+      "endMs": 16829
+    },
+    {
+      "index": 4,
+      "sahneId": "u35a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Gelip gelmediğimi sordu hangisi? Birinci: Pitao me je da dolazim. İkinci: Pitao me je da li dolazim. Düşün!",
+      "startMs": 17049,
+      "endMs": 26761
+    },
+    {
+      "index": 5,
+      "sahneId": "u35a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Pitao me je da li dolazim. Soru kelimesi varsa gde/kada yeter.",
+      "startMs": 28311,
+      "endMs": 34630
+    },
+    {
+      "index": 6,
+      "sahneId": "u35a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: düz sözde da, evet-hayır sorusunda da li ve soru sözcüklü soruda sözcüğün kendisi.",
+      "startMs": 34930,
+      "endMs": 41310
+    },
+    {
+      "index": 7,
+      "sahneId": "u35a2_ozet",
+      "lang": "tr",
+      "text": "Bu üçlüyle her diyalogu hikâye anlatımına zahmetsizce çevirebilirsin.",
+      "startMs": 41550,
+      "endMs": 45621
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Aktarım Dönüştürücü",
+    "aciklama": "Söz tipini ve kişiyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Tip",
+        "secenekler": [
+          {
+            "id": "soz",
+            "etiket": "Söz"
+          },
+          {
+            "id": "sor",
+            "etiket": "Evet/Hayır"
+          }
+        ]
+      },
+      {
+        "etiket": "Kişi",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "On (e)"
+          },
+          {
+            "id": "f",
+            "etiket": "Ona (d)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "soz|m": {
+        "sr": "Vikao je da žuri.",
+        "cins": "eril",
+        "vurgu": "da žuri",
+        "tr": "Acele ettiğini bağırdı.",
+        "kural": "Özgün prezent."
+      },
+      "soz|f": {
+        "sr": "Rekla je da će doći.",
+        "cins": "disil",
+        "vurgu": "da će doći",
+        "tr": "Geleceğini söyledi (d).",
+        "kural": "Özgün futur."
+      },
+      "sor|m": {
+        "sr": "Pitao me je da li idem.",
+        "cins": "eril",
+        "vurgu": "da li idem",
+        "tr": "Gidip gitmediğimi sordu.",
+        "kural": "da li korunur."
+      },
+      "sor|f": {
+        "sr": "Pitala me je da li znam.",
+        "cins": "disil",
+        "vurgu": "da li znam",
+        "tr": "Bilip bilmediğimi sordu (d).",
+        "kural": "Dişil pitala."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Acele ettiğini bağırdı.",
+        "kelimeler": [
+          "Vikao",
+          "je",
+          "da",
+          "žuri."
+        ],
+        "kural": "vikao je da + prez."
+      },
+      {
+        "tr": "Bilip bilmediğimi sordu.",
+        "kelimeler": [
+          "Pitao",
+          "me",
+          "je",
+          "da",
+          "li",
+          "znam."
+        ],
+        "kural": "pitao je + da li."
+      }
+    ]
+  }
+}

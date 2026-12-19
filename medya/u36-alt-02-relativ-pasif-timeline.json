@@ -1,0 +1,189 @@
+{
+  "id": "u36-alt-02-relativ-pasif",
+  "unite": "unite-36",
+  "baslik": "İlgi zamirleri (koji/koja/koje) ve edilgen yapılar (Pasif · Smatra se da)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 44368,
+  "durationInFrames": 1332,
+  "sahneler": [
+    {
+      "id": "u36a2_donusum",
+      "baslik": "1. Cümlede Relativ + Pasif",
+      "altyaziBaslik": "Niteleme ve edilgen uyumu",
+      "ornekSr": "Smatra se da je ugovor koji je potpisan povoljan.",
+      "startMs": 220,
+      "endMs": 12759,
+      "startFrame": 7,
+      "endFrame": 383,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u36a2_donusum",
+          "lang": "tr",
+          "text": "Resmî haberlerin iskeleti ilgi zamiri ve edilgen yapıdır: knjiga koju čitam, grad u kojem živim.",
+          "startMs": 220,
+          "endMs": 6176,
+          "startFrame": 7,
+          "endFrame": 185
+        },
+        {
+          "index": 2,
+          "sahneId": "u36a2_donusum",
+          "lang": "tr",
+          "text": "Edilgen ortaç özneye uyar, genel kanıda ise smatra se da ve veruje se da kullanılır.",
+          "startMs": 6416,
+          "endMs": 12459,
+          "startFrame": 192,
+          "endFrame": 374
+        }
+      ]
+    },
+    {
+      "id": "u36a2_tahmin",
+      "baslik": "2. Final Pasif & Relativ",
+      "altyaziBaslik": "izvršena (dişil) ve koju (dişil Aku)",
+      "ornekSr": "Odluka koju smo doneli je potvrđena.",
+      "startMs": 12759,
+      "endMs": 34930,
+      "startFrame": 383,
+      "endFrame": 1048,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u36a2_tahmin",
+          "lang": "tr",
+          "text": "Aynı cümlede hem ilgi zamiri hem pasif ortaç varken cinsiyet uyumunu iki kez kontrol et.",
+          "startMs": 12759,
+          "endMs": 18044,
+          "startFrame": 383,
+          "endFrame": 541
+        },
+        {
+          "index": 4,
+          "sahneId": "u36a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Onaylanan karar hangisi? Birinci: Odluka koja je potvrđen. İkinci: Odluka koja je potvrđena. Düşün!",
+          "startMs": 18264,
+          "endMs": 27952,
+          "startFrame": 548,
+          "endFrame": 839
+        },
+        {
+          "index": 5,
+          "sahneId": "u36a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Odluka koja je potvrđena. Dişil uyum baştan sona kusursuz.",
+          "startMs": 29502,
+          "endMs": 34630,
+          "startFrame": 885,
+          "endFrame": 1039
+        }
+      ]
+    },
+    {
+      "id": "u36a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "koji/koju/u kojoj · pasif -na/-ta · smatra se da",
+      "ornekSr": "Govori se da je reforma uspešna.",
+      "startMs": 34930,
+      "endMs": 44368,
+      "startFrame": 1048,
+      "endFrame": 1332,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u36a2_ozet",
+          "lang": "tr",
+          "text": "Özetle: ismin cinsiyeti önde taşınır, hâl ve edilgen eki cümledeki görevi gösterir.",
+          "startMs": 34930,
+          "endMs": 40062,
+          "startFrame": 1048,
+          "endFrame": 1202
+        },
+        {
+          "index": 7,
+          "sahneId": "u36a2_ozet",
+          "lang": "tr",
+          "text": "Bu ikiliyle haberleri rahat okuyup resmi metinler yazabilirsin.",
+          "startMs": 40302,
+          "endMs": 44008,
+          "startFrame": 1209,
+          "endFrame": 1320
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36a2_donusum",
+      "lang": "tr",
+      "text": "Resmî haberlerin iskeleti ilgi zamiri ve edilgen yapıdır: knjiga koju čitam, grad u kojem živim.",
+      "startMs": 220,
+      "endMs": 6176,
+      "startFrame": 7,
+      "endFrame": 185
+    },
+    {
+      "index": 2,
+      "sahneId": "u36a2_donusum",
+      "lang": "tr",
+      "text": "Edilgen ortaç özneye uyar, genel kanıda ise smatra se da ve veruje se da kullanılır.",
+      "startMs": 6416,
+      "endMs": 12459,
+      "startFrame": 192,
+      "endFrame": 374
+    },
+    {
+      "index": 3,
+      "sahneId": "u36a2_tahmin",
+      "lang": "tr",
+      "text": "Aynı cümlede hem ilgi zamiri hem pasif ortaç varken cinsiyet uyumunu iki kez kontrol et.",
+      "startMs": 12759,
+      "endMs": 18044,
+      "startFrame": 383,
+      "endFrame": 541
+    },
+    {
+      "index": 4,
+      "sahneId": "u36a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Onaylanan karar hangisi? Birinci: Odluka koja je potvrđen. İkinci: Odluka koja je potvrđena. Düşün!",
+      "startMs": 18264,
+      "endMs": 27952,
+      "startFrame": 548,
+      "endFrame": 839
+    },
+    {
+      "index": 5,
+      "sahneId": "u36a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Odluka koja je potvrđena. Dişil uyum baştan sona kusursuz.",
+      "startMs": 29502,
+      "endMs": 34630,
+      "startFrame": 885,
+      "endFrame": 1039
+    },
+    {
+      "index": 6,
+      "sahneId": "u36a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: ismin cinsiyeti önde taşınır, hâl ve edilgen eki cümledeki görevi gösterir.",
+      "startMs": 34930,
+      "endMs": 40062,
+      "startFrame": 1048,
+      "endFrame": 1202
+    },
+    {
+      "index": 7,
+      "sahneId": "u36a2_ozet",
+      "lang": "tr",
+      "text": "Bu ikiliyle haberleri rahat okuyup resmi metinler yazabilirsin.",
+      "startMs": 40302,
+      "endMs": 44008,
+      "startFrame": 1209,
+      "endFrame": 1320
+    }
+  ]
+}

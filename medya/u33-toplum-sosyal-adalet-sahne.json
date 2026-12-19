@@ -1,0 +1,453 @@
+{
+  "surum": 3,
+  "id": "u33-toplum-sosyal-adalet",
+  "unite": "unite-33",
+  "sahneler": [
+    {
+      "id": "u33_prip_kopru",
+      "baslik": "1. pripadati + Dativ",
+      "altyaziBaslik": "Bir gruba, sınıfa veya topluma ait olmak",
+      "ornekSr": "Pripadam srednjoj klasi i lokalnoj zajednici.",
+      "startMs": 220,
+      "endMs": 12413,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Aidiyet Fiili Kalıbı",
+        "etiket": "Her zaman Dativ alır",
+        "trParca": "-e ait olmak →",
+        "trFiil": "pripadati + Dativ",
+        "slotlar": [
+          {
+            "metin": "srednjoj klasi",
+            "alt": "dişil Dat (-oj -i)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "društvu",
+            "alt": "nötr Dat (-u)",
+            "rol": "ok",
+            "gosterMs": 3562
+          },
+          {
+            "metin": "narodu",
+            "alt": "eril Dat (-u)",
+            "rol": "warn",
+            "gosterMs": 6737
+          }
+        ],
+        "parantezBaslik": "pravo na + Akuzativ (pravo na slobodu / rad)",
+        "parantezBasMs": 9670,
+        "parantezBitMs": 11499
+      }
+    },
+    {
+      "id": "u33_soyut_donusum",
+      "baslik": "2. Soyut İsim Cinsiyetleri",
+      "altyaziBaslik": "-ost (dişil) · -stvo (nötr) sıfat uyumu",
+      "ornekSr": "Velika jednakost i duboko poverenje grade mirno društvo.",
+      "startMs": 12413,
+      "endMs": 26829,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Ekten Cinsiyeti Anla",
+        "durumlar": [
+          {
+            "ms": 12413,
+            "etiket": "-ost (dişil!)",
+            "aciklama": "Ünsüzle bitse de dişil: sıfat -a alır.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "velika jednakost",
+                "alt": "eşitlik (d)",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "visoka nezaposlenost",
+                "alt": "işsizlik (d)",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 19621,
+            "etiket": "-stvo (nötr)",
+            "aciklama": "-stvo / -o ile bitenler nötr: sıfat -o.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "veliko bogatstvo",
+                "alt": "zenginlik (n)",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "javno zdravstvo",
+                "alt": "sağlık (n)",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u33_ost_tahmin",
+      "baslik": "3. -ost Dişil Uyumu Tuzağı",
+      "altyaziBaslik": "nezaposlenost / jednakost → dişil · Aktif Tahmin",
+      "ornekSr": "Ravnopravnost je veoma važna za društvo.",
+      "startMs": 26829,
+      "endMs": 51755,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Ünsüz diye eril sıfat",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ravnopravnost je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "važan",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 26991
+          },
+          {
+            "baslik": "✓ -ost daima dişil",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ravnopravnost je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "važna",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 29457
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Hak eşitliği önemlidir\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ravnopravnost je važan."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ravnopravnost je važna."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! -ost ile biten tüm soyut isimler dişildir: važna.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! -ost eril değildir; sıfat dişil -a alır: važna.",
+          "kilitDurum": "Cevap: Ravnopravnost je važna.",
+          "kilitMesaj": "Cevap: Ravnopravnost je važna.",
+          "soruBasMs": 32506,
+          "geriSayimBasMs": 42402,
+          "geriSayimBitMs": 43952,
+          "cevapBasMs": 43952
+        }
+      }
+    },
+    {
+      "id": "u33_degisim_zaman",
+      "baslik": "4. Toplumsal Değişim & Görüş",
+      "altyaziBaslik": "sve veći broj + Gen · smatra se / govori se / veruje se da",
+      "ornekSr": "Smatra se da sve veći broj mladih traži bolji posao.",
+      "startMs": 51755,
+      "endMs": 64258,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Toplum Raporlama Zinciri",
+        "etiket": "Genel kanı + sayısal eğilim",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "smatra se da",
+            "ornekSr": "düşünülüyor",
+            "gosterMs": 51934
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "sve veći broj",
+            "ornekSr": "büyüyen sayı",
+            "gosterMs": 54613
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "ok",
+            "etiket": "+ Genitiv çoğul",
+            "ornekSr": "mladih / ljudi",
+            "gosterMs": 57292
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "bad",
+            "etiket": "međutim",
+            "ornekSr": "ne var ki",
+            "gosterMs": 59971
+          }
+        ]
+      }
+    },
+    {
+      "id": "u33_ozet",
+      "baslik": "5. Ünite 33 Özeti",
+      "altyaziBaslik": "pripadati + Dat · -ost (d) · sve veći broj + Gen · smatra se da",
+      "ornekSr": "Veruje se da solidarnost jača zajednicu.",
+      "startMs": 64258,
+      "endMs": 75382,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Hâl & Cinsiyet",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "pripadati + Dativ · -ost (dişil) · -stvo (nötr)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 64462
+          },
+          {
+            "baslik": "Değişim & Görüş",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "sve veći broj + Gen · smatra se / veruje se da",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 67058
+          }
+        ],
+        "ozetBaslik": "TOPLUM & ADALET SETİ",
+        "ozetGosterMs": 72138,
+        "ozetParcalar": [
+          {
+            "metin": "pripadati Dat",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-ost = dişil",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sve veći broj",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u33_prip_kopru",
+      "lang": "tr",
+      "text": "Toplumsal aidiyet ifade eden pripadati fiili arkasından her zaman Dativ ister.",
+      "startMs": 220,
+      "endMs": 5536
+    },
+    {
+      "index": 2,
+      "sahneId": "u33_prip_kopru",
+      "lang": "tr",
+      "text": "Cinsiyet eklerini duy: pripadam srednjoj klasi, pripadam ovom društvu ve pripadam svom narodu.",
+      "startMs": 5776,
+      "endMs": 12093
+    },
+    {
+      "index": 3,
+      "sahneId": "u33_soyut_donusum",
+      "lang": "tr",
+      "text": "Toplumsal metinlerde soyut isimlerin eki cinsiyeti hemen ele verir: {-ost} ile bitenler ünsüzle bitse bile dişildir.",
+      "startMs": 12413,
+      "endMs": 18870
+    },
+    {
+      "index": 4,
+      "sahneId": "u33_soyut_donusum",
+      "lang": "tr",
+      "text": "Örneği gör: velika jednakost ve visoka nezaposlenost; {-stvo} ise nötrdür: javno zdravstvo.",
+      "startMs": 19110,
+      "endMs": 26509
+    },
+    {
+      "index": 5,
+      "sahneId": "u33_ost_tahmin",
+      "lang": "tr",
+      "text": "Sırpçada sonu {-ost} ile biten sözcükler Türk öğrencilerin en sık eril sandığı dişil isimlerdir.",
+      "startMs": 26829,
+      "endMs": 32286
+    },
+    {
+      "index": 6,
+      "sahneId": "u33_ost_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hak eşitliği önemlidir hangisi? Birinci: Ravnopravnost je važan. İkinci: Ravnopravnost je važna. Düşün!",
+      "startMs": 32506,
+      "endMs": 42402
+    },
+    {
+      "index": 7,
+      "sahneId": "u33_ost_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ravnopravnost je važna. Aynı kural jednakost, sloboda, svest için de geçerlidir.",
+      "startMs": 43952,
+      "endMs": 51435
+    },
+    {
+      "index": 8,
+      "sahneId": "u33_degisim_zaman",
+      "lang": "tr",
+      "text": "Sosyal eğilim anlatırken sve veći broj ya da sve manji broj arkasından çoğul Genitiv alır.",
+      "startMs": 51755,
+      "endMs": 57933
+    },
+    {
+      "index": 9,
+      "sahneId": "u33_degisim_zaman",
+      "lang": "tr",
+      "text": "Genel görüşü smatra se da ile açıp karşı argümanı međutim ile dengeleyebilirsin.",
+      "startMs": 58173,
+      "endMs": 63938
+    },
+    {
+      "index": 10,
+      "sahneId": "u33_ozet",
+      "lang": "tr",
+      "text": "Ünite 33 ile toplumsal meseleleri, demografik değişimleri ve görüşleri dengeli anlatabilirsin.",
+      "startMs": 64258,
+      "endMs": 69774
+    },
+    {
+      "index": 11,
+      "sahneId": "u33_ozet",
+      "lang": "tr",
+      "text": "Unutma: {-ost} daima dişildir ve sve veći broj sonrası Genitiv çoğul gelir!",
+      "startMs": 70014,
+      "endMs": 75022
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Toplum & Cinsiyet Laboratuvarı",
+    "aciklama": "Yapıyı ve isim grubunu seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "ost",
+            "etiket": "Soyut -ost/-stvo"
+          },
+          {
+            "id": "gor",
+            "etiket": "Değişim / Görüş"
+          }
+        ]
+      },
+      {
+        "etiket": "Seçim",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Eşitlik / Artış"
+          },
+          {
+            "id": "2",
+            "etiket": "Sağlık / Görüş"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ost|1": {
+        "sr": "Jednakost je veoma važna.",
+        "cins": "disil",
+        "vurgu": "važna",
+        "tr": "Eşitlik çok önemli.",
+        "kural": "-ost daima dişil."
+      },
+      "ost|2": {
+        "sr": "Javno zdravstvo je svima važno.",
+        "cins": "notr",
+        "vurgu": "važno",
+        "tr": "Kamu sağlığı herkes için önemli.",
+        "kural": "-stvo nötr."
+      },
+      "gor|1": {
+        "sr": "Sve veći broj ljudi uči jezike.",
+        "cins": "eril",
+        "vurgu": "ljudi",
+        "tr": "Giderek daha çok insan dil öğreniyor.",
+        "kural": "broj + Genitiv çoğul."
+      },
+      "gor|2": {
+        "sr": "Veruje se da mir donosi napredak.",
+        "cins": "eril",
+        "vurgu": "Veruje se da",
+        "tr": "Barışın ilerleme getirdiğine inanılıyor.",
+        "kural": "Anonim toplum görüşü."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Eşitlik çok önemli.",
+        "kelimeler": [
+          "Jednakost",
+          "je",
+          "veoma",
+          "važna."
+        ],
+        "kural": "-ost = dişil uyum."
+      },
+      {
+        "tr": "Giderek daha çok insan okuyor.",
+        "kelimeler": [
+          "Sve",
+          "veći",
+          "broj",
+          "ljudi",
+          "čita."
+        ],
+        "kural": "sve veći broj + Genitiv."
+      }
+    ]
+  }
+}

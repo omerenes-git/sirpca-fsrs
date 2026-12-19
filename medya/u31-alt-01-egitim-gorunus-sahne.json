@@ -1,0 +1,316 @@
+{
+  "surum": 3,
+  "id": "u31-alt-01-egitim-gorunus",
+  "unite": "unite-31",
+  "sahneler": [
+    {
+      "id": "u31a1_kopru",
+      "baslik": "1. Dört Çekirdek Eğitim Çifti",
+      "altyaziBaslik": "süreç (nesvršeni) ↔ sonuç (svršeni)",
+      "ornekSr": "Učio sam ceo dan i konačno sam naučio lekciju.",
+      "startMs": 220,
+      "endMs": 15005,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Eğitimde Vid Çiftleri",
+        "etiket": "Okumak, yazmak, sınava girmek",
+        "trParca": "Çalıştım / Öğrendim →",
+        "trFiil": "učio / naučio",
+        "slotlar": [
+          {
+            "metin": "učiti",
+            "alt": "çalışmak",
+            "rol": "acc",
+            "gosterMs": 452
+          },
+          {
+            "metin": "naučiti",
+            "alt": "tam öğrenmek",
+            "rol": "ok",
+            "gosterMs": 4149
+          },
+          {
+            "metin": "položiti",
+            "alt": "sınavı geçmek",
+            "rol": "warn",
+            "gosterMs": 7845
+          }
+        ],
+        "parantezBaslik": "čitati/pročitati · pisati/napisati · upisivati/upisati",
+        "parantezBasMs": 11203,
+        "parantezBitMs": 13738
+      }
+    },
+    {
+      "id": "u31a1_tahmin",
+      "baslik": "2. Sınava Girmek vs Geçmek",
+      "altyaziBaslik": "položiti (başarmak) vs polagati (girmek)",
+      "ornekSr": "Položio sam ispit iz srpskog.",
+      "startMs": 15005,
+      "endMs": 39238,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Başarı için polagati",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Konačno sam ",
+                "rol": "notr"
+              },
+              {
+                "metin": "polagao",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ispit! (geçtim)",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15186
+          },
+          {
+            "baslik": "✓ Başarı için položiti",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Konačno sam ",
+                "rol": "notr"
+              },
+              {
+                "metin": "položio",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ispit!",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17933
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Sonunda sınavı geçtim\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Konačno sam polagao ispit."
+            },
+            {
+              "id": "dogru",
+              "metin": "Konačno sam položio ispit."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Sınavı geçmek/tamamlamak svršeni fiil ister: položiti.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! polagati sınava girmektir; geçmek položiti olur.",
+          "kilitDurum": "Cevap: Konačno sam položio ispit.",
+          "kilitMesaj": "Cevap: Konačno sam položio ispit.",
+          "soruBasMs": 20623,
+          "geriSayimBasMs": 30912,
+          "geriSayimBitMs": 32462,
+          "cevapBasMs": 32462
+        }
+      }
+    },
+    {
+      "id": "u31a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "polagati (girmek) ↔ položiti (geçmek)",
+      "ornekSr": "Pročitao sam knjigu i napisao esej.",
+      "startMs": 39238,
+      "endMs": 48091,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Süreç",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "učiti · čitati · pisati · polagati",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39400
+          },
+          {
+            "baslik": "Sonuç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "naučiti · pročitati · napisati · položiti",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41466
+          }
+        ],
+        "ozetBaslik": "EĞİTİM VİD ÇİFTLERİ",
+        "ozetGosterMs": 45509,
+        "ozetParcalar": [
+          {
+            "metin": "Süreç",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Sonuç",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u31a1_kopru",
+      "lang": "tr",
+      "text": "Süreçte učiti, čitati, pisati, polagati, tamamlanmış sonuçta ise naučiti, pročitati, napisati, položiti seçilir.",
+      "startMs": 220,
+      "endMs": 9537
+    },
+    {
+      "index": 2,
+      "sahneId": "u31a1_kopru",
+      "lang": "tr",
+      "text": "Aynı cümlede iki yüzü birleştirebilirsin: Učio sam ceo dan i naučio lekciju.",
+      "startMs": 9777,
+      "endMs": 14705
+    },
+    {
+      "index": 3,
+      "sahneId": "u31a1_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki iki ayrı fiil Sırpçada tek kökün iki görünüşüyle ayrılır; şimdi doğru sonucu seçelim.",
+      "startMs": 15005,
+      "endMs": 20403
+    },
+    {
+      "index": 4,
+      "sahneId": "u31a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sonunda sınavı geçtim hangisi? Birinci: Konačno sam polagao ispit. İkinci: Konačno sam položio ispit. Düşün!",
+      "startMs": 20623,
+      "endMs": 30912
+    },
+    {
+      "index": 5,
+      "sahneId": "u31a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Konačno sam položio ispit. Tamamlanmış başarı için daima svršeni seç.",
+      "startMs": 32462,
+      "endMs": 38938
+    },
+    {
+      "index": 6,
+      "sahneId": "u31a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: eylemin kendisi değil bitip bitmediği belirleyicidir.",
+      "startMs": 39238,
+      "endMs": 42568
+    },
+    {
+      "index": 7,
+      "sahneId": "u31a1_ozet",
+      "lang": "tr",
+      "text": "Bu çiftleri ezberlemek konuşurken zamanı ve başarıyı çok daha kesin aktarmanı sağlar.",
+      "startMs": 42808,
+      "endMs": 47731
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Eğitim Görünüş Anahtarı",
+    "aciklama": "Fiili ve durumu seç.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "isp",
+            "etiket": "Sınav"
+          },
+          {
+            "id": "tek",
+            "etiket": "Kitap"
+          }
+        ]
+      },
+      {
+        "etiket": "Görünüş",
+        "secenekler": [
+          {
+            "id": "s",
+            "etiket": "Süreç"
+          },
+          {
+            "id": "b",
+            "etiket": "Bitti"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "isp|s": {
+        "sr": "Danas polažem ispit.",
+        "cins": "eril",
+        "vurgu": "polažem",
+        "tr": "Bugün sınava giriyorum.",
+        "kural": "nesvršeni."
+      },
+      "isp|b": {
+        "sr": "Položio sam ispit.",
+        "cins": "eril",
+        "vurgu": "Položio",
+        "tr": "Sınavı geçtim.",
+        "kural": "svršeni."
+      },
+      "tek|s": {
+        "sr": "Svake večeri čitam knjigu.",
+        "cins": "disil",
+        "vurgu": "čitam",
+        "tr": "Her akşam kitap okurum.",
+        "kural": "nesvršeni."
+      },
+      "tek|b": {
+        "sr": "Pročitao sam celu knjigu.",
+        "cins": "disil",
+        "vurgu": "Pročitao",
+        "tr": "Tüm kitabı okuyup bitirdim.",
+        "kural": "svršeni."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Tüm kitabı okuyup bitirdim.",
+        "kelimeler": [
+          "Pročitao",
+          "sam",
+          "celu",
+          "knjigu."
+        ],
+        "kural": "svršeni pročitati."
+      },
+      {
+        "tr": "Bugün sınava giriyorum.",
+        "kelimeler": [
+          "Danas",
+          "polažem",
+          "ispit."
+        ],
+        "kural": "nesvršeni polagati."
+      }
+    ]
+  }
+}

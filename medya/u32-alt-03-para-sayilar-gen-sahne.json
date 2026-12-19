@@ -1,0 +1,321 @@
+{
+  "surum": 3,
+  "id": "u32-alt-03-para-sayilar-gen",
+  "unite": "unite-32",
+  "sahneler": [
+    {
+      "id": "u32a3_zaman",
+      "baslik": "1. Sayı Aralıkları",
+      "altyaziBaslik": "1 · 2–4 · 5+ ve milion/hiljada",
+      "ornekSr": "Uštedeo sam dve hiljade evra i petsto dinara.",
+      "startMs": 220,
+      "endMs": 15291,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Para Birimi Hâl Kuralı",
+        "etiket": "Sayıya göre biçim seç",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "1 dinar",
+            "ornekSr": "yalın tekil",
+            "gosterMs": 452
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "2–4 dinara",
+            "ornekSr": "Gen tekil",
+            "gosterMs": 3640
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "ok",
+            "etiket": "5+ dinara",
+            "ornekSr": "Gen çoğul",
+            "gosterMs": 6828
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "milion dinara",
+            "ornekSr": "Gen çoğul",
+            "gosterMs": 10016
+          }
+        ]
+      }
+    },
+    {
+      "id": "u32a3_tahmin",
+      "baslik": "2. milion + Genitiv Tuzağı",
+      "altyaziBaslik": "milion dinara (milion dinari değil)",
+      "ornekSr": "Projekat košta milion dinara.",
+      "startMs": 15291,
+      "endMs": 39605,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ milion + yalın çoğul",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Cena je milion ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dinari",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15462
+          },
+          {
+            "baslik": "✓ milion + Genitiv çoğul",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Cena je milion ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dinara",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18067
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Fiyat bir milyon dinar\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Cena je milion dinari."
+            },
+            {
+              "id": "dogru",
+              "metin": "Cena je milion dinara."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! milion miktar isimleri gibi Genitiv çoğul alır: dinara.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! dinari değil dinara gerekir.",
+          "kilitDurum": "Cevap: Cena je milion dinara.",
+          "kilitMesaj": "Cevap: Cena je milion dinara.",
+          "soruBasMs": 20517,
+          "geriSayimBasMs": 30368,
+          "geriSayimBitMs": 31918,
+          "cevapBasMs": 31918
+        }
+      }
+    },
+    {
+      "id": "u32a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pet dinara · sto dolara · milion evra",
+      "ornekSr": "Iznos je trista evra.",
+      "startMs": 39605,
+      "endMs": 49321,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "2–4",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "dva dinara · tri dolara · četiri evra",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 39783
+          },
+          {
+            "baslik": "5+ & büyük",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "pet dinara · sto dolara · milion evra",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42050
+          }
+        ],
+        "ozetBaslik": "PARA & SAYI KURALI",
+        "ozetGosterMs": 46487,
+        "ozetParcalar": [
+          {
+            "metin": "5+ → Gen ç.",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "milion → Gen ç.",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u32a3_zaman",
+      "lang": "tr",
+      "text": "Sırpçada para birimi sayının son rakamına uyar: bir tekil dinar, iki-dört dinara, beş ve üstü ise çoğul dinara.",
+      "startMs": 220,
+      "endMs": 8057
+    },
+    {
+      "index": 2,
+      "sahneId": "u32a3_zaman",
+      "lang": "tr",
+      "text": "Aynı şekilde milion ve hiljada kelimeleri de ardından hep Genitiv çoğul getirir: milion dinara.",
+      "startMs": 8297,
+      "endMs": 14991
+    },
+    {
+      "index": 3,
+      "sahneId": "u32a3_tahmin",
+      "lang": "tr",
+      "text": "Büyük sayılarda Türkçedeki yalın kalıp Sırpçaya aktarılmaz; para birimi mutlaka çekime girer.",
+      "startMs": 15291,
+      "endMs": 20297
+    },
+    {
+      "index": 4,
+      "sahneId": "u32a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fiyat bir milyon dinar hangisi? Birinci: Cena je milion dinari. İkinci: Cena je milion dinara. Düşün!",
+      "startMs": 20517,
+      "endMs": 30368
+    },
+    {
+      "index": 5,
+      "sahneId": "u32a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Cena je milion dinara. Aynı kural hiljadu evra ve pet dolara için de geçerlidir.",
+      "startMs": 31918,
+      "endMs": 39305
+    },
+    {
+      "index": 6,
+      "sahneId": "u32a3_ozet",
+      "lang": "tr",
+      "text": "Kısaca: para birimleri neredeyse her büyük sayıda {-a} ile Genitiv çoğula döner.",
+      "startMs": 39605,
+      "endMs": 44205
+    },
+    {
+      "index": 7,
+      "sahneId": "u32a3_ozet",
+      "lang": "tr",
+      "text": "Bütçe, kira ve fiyat konuşurken bu tek kural seni çoğu yaygın hatadan korur.",
+      "startMs": 44445,
+      "endMs": 48961
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Büyük Sayı & Para Laboratuvarı",
+    "aciklama": "Sayıyı ve birimi seç.",
+    "gruplar": [
+      {
+        "etiket": "Sayı",
+        "secenekler": [
+          {
+            "id": "pet",
+            "etiket": "5"
+          },
+          {
+            "id": "mil",
+            "etiket": "1 milyon"
+          }
+        ]
+      },
+      {
+        "etiket": "Birim",
+        "secenekler": [
+          {
+            "id": "din",
+            "etiket": "dinar"
+          },
+          {
+            "id": "dol",
+            "etiket": "dolar"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pet|din": {
+        "sr": "Imam pet dinara.",
+        "cins": "eril",
+        "vurgu": "dinara",
+        "tr": "Beş dinarım var.",
+        "kural": "5+ Genitiv çoğul."
+      },
+      "pet|dol": {
+        "sr": "Košta pet dolara.",
+        "cins": "eril",
+        "vurgu": "dolara",
+        "tr": "Beş dolar tutuyor.",
+        "kural": "5+ Genitiv çoğul."
+      },
+      "mil|din": {
+        "sr": "Iznos je milion dinara.",
+        "cins": "eril",
+        "vurgu": "dinara",
+        "tr": "Tutar bir milyon dinar.",
+        "kural": "milion + Genitiv çoğul."
+      },
+      "mil|dol": {
+        "sr": "Fond ima milion dolara.",
+        "cins": "eril",
+        "vurgu": "dolara",
+        "tr": "Fonun bir milyon doları var.",
+        "kural": "milion + Genitiv çoğul."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Beş dolar tutuyor.",
+        "kelimeler": [
+          "Košta",
+          "pet",
+          "dolara."
+        ],
+        "kural": "5+ Genitiv çoğul."
+      },
+      {
+        "tr": "Tutar bir milyon dinar.",
+        "kelimeler": [
+          "Iznos",
+          "je",
+          "milion",
+          "dinara."
+        ],
+        "kural": "milion + Genitiv çoğul."
+      }
+    ]
+  }
+}

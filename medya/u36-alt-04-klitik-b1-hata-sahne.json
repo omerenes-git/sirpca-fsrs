@@ -1,0 +1,329 @@
+{
+  "surum": 3,
+  "id": "u36-alt-04-klitik-b1-hata",
+  "unite": "unite-36",
+  "sahneler": [
+    {
+      "id": "u36a4_kopru",
+      "baslik": "1. Wackernagel & Dolaylı",
+      "altyaziBaslik": "Klitik 2. sıra · zaman değişmez · da li",
+      "ornekSr": "Rekao je da će doći, ali odjednom je pala kiša.",
+      "startMs": 220,
+      "endMs": 13116,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "B1 Altın Refleksler",
+        "etiket": "B2’ye geçmeden önce son mühür",
+        "trParca": "Sıra →",
+        "trFiil": "klitik hep 2. konum",
+        "slotlar": [
+          {
+            "metin": "Odjednom je",
+            "alt": "zarf + klitik",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "da će doći",
+            "alt": "zaman aynı",
+            "rol": "ok",
+            "gosterMs": 3647
+          },
+          {
+            "metin": "da li znam",
+            "alt": "dolaylı soru",
+            "rol": "warn",
+            "gosterMs": 6871
+          }
+        ],
+        "parantezBaslik": "37 ünite tamam! Artık B2 okuma ve tartışmalara hazırsın.",
+        "parantezBasMs": 9800,
+        "parantezBitMs": 12011
+      }
+    },
+    {
+      "id": "u36a4_tahmin",
+      "baslik": "2. Son B1 Tuzağı",
+      "altyaziBaslik": "Pitao je da li (Pitao je da değil) + klitik",
+      "ornekSr": "Pitao me je da li ću doći sutra.",
+      "startMs": 13116,
+      "endMs": 35625,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Eksik li + klitik kayması",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Pitao ",
+                "rol": "notr"
+              },
+              {
+                "metin": "je me da",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ću doći.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13280
+          },
+          {
+            "baslik": "✓ me je + da li",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Pitao ",
+                "rol": "notr"
+              },
+              {
+                "metin": "me je da li",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ću doći.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15777
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Yarın gelip gelmeyeceğimi sordu\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Pitao je me da ću doći."
+            },
+            {
+              "id": "dogru",
+              "metin": "Pitao me je da li ću doći."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Mükemmel! Zamir me önce, je sonra ve soruda da li tam yerinde!",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Klitik sırası me je ve evet/hayır sorusu da li olur.",
+          "kilitDurum": "Cevap: Pitao me je da li ću doći.",
+          "kilitMesaj": "Cevap: Pitao me je da li ću doći.",
+          "soruBasMs": 17427,
+          "geriSayimBasMs": 27569,
+          "geriSayimBitMs": 29119,
+          "cevapBasMs": 29119
+        }
+      }
+    },
+    {
+      "id": "u36a4_ozet",
+      "baslik": "3. B1 Final Tebriği",
+      "altyaziBaslik": "A1 → A2 → B1 tamamlandı!",
+      "ornekSr": "Sada govorim i pišem srpski sa puno samopouzdanja!",
+      "startMs": 35625,
+      "endMs": 45677,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Klitik Sırası",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Pitao me je · Odjednom je · Ana se odmorila",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35809
+          },
+          {
+            "baslik": "Dolaylı & B2",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "da + zaman aynı · da li · B2’ye hazırsın!",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 38155
+          }
+        ],
+        "ozetBaslik": "B1 MEZUNİYETİ!",
+        "ozetGosterMs": 42745,
+        "ozetParcalar": [
+          {
+            "metin": "Klitik ✓",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Dolaylı ✓",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "B1 ✓",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36a4_kopru",
+      "lang": "tr",
+      "text": "B1'i kapatırken üç son mührü kontrol et: klitikler hep ikinci konumda, dolaylı anlatımda zaman aynı ve soruda da li.",
+      "startMs": 220,
+      "endMs": 7527
+    },
+    {
+      "index": 2,
+      "sahneId": "u36a4_kopru",
+      "lang": "tr",
+      "text": "Bunlar oturduğunda artık uzun ve doğal Sırpça cümleler senin için ikinci bir doğa hâline gelir.",
+      "startMs": 7767,
+      "endMs": 12816
+    },
+    {
+      "index": 3,
+      "sahneId": "u36a4_tahmin",
+      "lang": "tr",
+      "text": "Wackernagel klitik sırası ile dolaylı soruyu tek bir final cümlesinde sınayalım.",
+      "startMs": 13116,
+      "endMs": 17207
+    },
+    {
+      "index": 4,
+      "sahneId": "u36a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın gelip gelmeyeceğimi sordu hangisi? Birinci: Pitao je me da ću doći. İkinci: Pitao me je da li ću doći. Düşün!",
+      "startMs": 17427,
+      "endMs": 27569
+    },
+    {
+      "index": 5,
+      "sahneId": "u36a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Pitao me je da li ću doći. Klitik sırası me je ve da li kusursuz!",
+      "startMs": 29119,
+      "endMs": 35325
+    },
+    {
+      "index": 6,
+      "sahneId": "u36a4_ozet",
+      "lang": "tr",
+      "text": "Bütün kurallar, bütün örnekler ve bütün 37 ünite tamamlandı.",
+      "startMs": 35625,
+      "endMs": 39613
+    },
+    {
+      "index": 7,
+      "sahneId": "u36a4_ozet",
+      "lang": "tr",
+      "text": "Harika bir iş çıkardın; artık Sırpçayı özgüvenle okuyabilir, dinleyebilir ve yazabilirsin!",
+      "startMs": 39853,
+      "endMs": 45317
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Final Klitik & Dolaylı",
+    "aciklama": "Yapıyı ve zamanı seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "kl",
+            "etiket": "Klitik sırası"
+          },
+          {
+            "id": "dl",
+            "etiket": "Dolaylı soru"
+          }
+        ]
+      },
+      {
+        "etiket": "Zaman",
+        "secenekler": [
+          {
+            "id": "pr",
+            "etiket": "Şimdi"
+          },
+          {
+            "id": "ft",
+            "etiket": "Gelecek"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "kl|pr": {
+        "sr": "Pitao me je za put.",
+        "cins": "eril",
+        "vurgu": "me je",
+        "tr": "Bana yolu sordu.",
+        "kural": "Zamir me önce, je sonra."
+      },
+      "kl|ft": {
+        "sr": "Odjednom će početi kiša.",
+        "cins": "disil",
+        "vurgu": "će",
+        "tr": "Aniden yağmur başlayacak.",
+        "kural": "Zarf + će 2. sıra."
+      },
+      "dl|pr": {
+        "sr": "Pitao me je da li učim.",
+        "cins": "eril",
+        "vurgu": "da li učim",
+        "tr": "Çalışıp çalışmadığımı sordu.",
+        "kural": "da li + prezent."
+      },
+      "dl|ft": {
+        "sr": "Pitao me je da li ću doći.",
+        "cins": "eril",
+        "vurgu": "da li ću doći",
+        "tr": "Gelip gelmeyeceğimi sordu.",
+        "kural": "da li + futur."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yarın gelip gelmeyeceğimi sordu.",
+        "kelimeler": [
+          "Pitao",
+          "me",
+          "je",
+          "da",
+          "li",
+          "ću",
+          "doći",
+          "sutra."
+        ],
+        "kural": "me je + da li + futur."
+      },
+      {
+        "tr": "Aniden fırtına başladı.",
+        "kelimeler": [
+          "Odjednom",
+          "je",
+          "počela",
+          "oluja."
+        ],
+        "kural": "Zarf + je 2. sıra."
+      }
+    ]
+  }
+}

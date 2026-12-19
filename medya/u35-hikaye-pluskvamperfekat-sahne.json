@@ -1,0 +1,455 @@
+{
+  "surum": 3,
+  "id": "u35-hikaye-pluskvamperfekat",
+  "unite": "unite-35",
+  "sahneler": [
+    {
+      "id": "u35_plus_kopru",
+      "baslik": "1. Pluskvamperfekat (Uzak Geçmiş)",
+      "altyaziBaslik": "bio/bila sam + -l ortacı",
+      "ornekSr": "Kad smo stigli, voz je već bio otišao.",
+      "startMs": 220,
+      "endMs": 13310,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Geçmişin Geçmişi Formülü",
+        "etiket": "İki geçmiş olaydan daha eski olanı",
+        "trParca": "Gitmişti →",
+        "trFiil": "bio je otišao",
+        "slotlar": [
+          {
+            "metin": "bio sam",
+            "alt": "yardımcı (e)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "bila je",
+            "alt": "yardımcı (d)",
+            "rol": "warn",
+            "gosterMs": 3808
+          },
+          {
+            "metin": "već otišao",
+            "alt": "asıl ortaç",
+            "rol": "ok",
+            "gosterMs": 7217
+          }
+        ],
+        "parantezBaslik": "Sıra: önce olan Pluskvamperfekat (bio je otišao), sonra olan Perfekat (stigli smo)",
+        "parantezBasMs": 10365,
+        "parantezBitMs": 12328
+      }
+    },
+    {
+      "id": "u35_aktar_donusum",
+      "baslik": "2. Hikâyede Dolaylı Aktarım",
+      "altyaziBaslik": "rekao je da · pitao je da li · vikao je da",
+      "ornekSr": "Pitao me je gde sam bio i rekao je da žuri.",
+      "startMs": 13310,
+      "endMs": 25135,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Diyalog → Anlatı Dönüşümü",
+        "durumlar": [
+          {
+            "ms": 13310,
+            "etiket": "Söz Aktarımı",
+            "aciklama": "rekao je da / vikao je da + özgün zaman.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "\"Žurim!\"",
+                "alt": "doğrudan",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Vikao je da žuri.",
+                "alt": "dolaylı",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 19222,
+            "etiket": "Soru Aktarımı",
+            "aciklama": "da li veya soru kelimesi korunur.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "\"Da li ideš?\"",
+                "alt": "evet/hayır",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Pitao je da li idem.",
+                "alt": "dolaylı soru",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u35_plus_tahmin",
+      "baslik": "3. Pluskvamperfekat Çift Ortaç",
+      "altyaziBaslik": "bila je došla (dişil uyum iki ortaçta da) · Aktif Tahmin",
+      "ornekSr": "Ana je već bila otišla kad sam došao.",
+      "startMs": 25135,
+      "endMs": 48711,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ İki ortaçtan biri eril",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ana je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bio otišla",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 25306
+          },
+          {
+            "baslik": "✓ İkisi de özneye uyar",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ana je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "bila otišla",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 27911
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Ana ben geldiğimde gitmişti\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ana je bio otišla kad sam došao."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ana je bila otišla kad sam došao."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Hem biti ortacı hem asıl ortaç dişil olur: bila otišla.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Ana dişil olduğu için bio değil bila gerekir.",
+          "kilitDurum": "Cevap: Ana je bila otišla kad sam došao.",
+          "kilitMesaj": "Cevap: Ana je bila otišla kad sam došao.",
+          "soruBasMs": 31365,
+          "geriSayimBasMs": 41587,
+          "geriSayimBitMs": 43137,
+          "cevapBasMs": 43137
+        }
+      }
+    },
+    {
+      "id": "u35_akıs_zaman",
+      "baslik": "4. Atmosfer ve Dönemeç Zarfları",
+      "altyaziBaslik": "tada · odjednom / iznenada · mirno / tiho · konačno",
+      "ornekSr": "Odjednom je počela oluja, ali konačno smo stigli mirno.",
+      "startMs": 48711,
+      "endMs": 63973,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Hikâye Ritmi Çizgisi",
+        "etiket": "Giriş → Dönemeç → Atmosfer → Kapanış",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "tada",
+            "ornekSr": "o zaman",
+            "gosterMs": 48929
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "bad",
+            "etiket": "odjednom",
+            "ornekSr": "aniden",
+            "gosterMs": 52199
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "warn",
+            "etiket": "tiho / mirno",
+            "ornekSr": "atmosfer",
+            "gosterMs": 55470
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "konačno",
+            "ornekSr": "sonunda",
+            "gosterMs": 58740
+          }
+        ]
+      }
+    },
+    {
+      "id": "u35_ozet",
+      "baslik": "5. Ünite 35 Özeti",
+      "altyaziBaslik": "bio/bila je + ortaç · rekao/pitao je · odjednom/konačno",
+      "ornekSr": "Srećom, sve se konačno završilo dobro.",
+      "startMs": 63973,
+      "endMs": 75236,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Uzak Geçmiş & Aktarım",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "bio/bila je otišao/la · pitao je da li",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 64179
+          },
+          {
+            "baslik": "Anlatı Ritmi",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "tada · odjednom · iznenada · mirno · konačno",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 66808
+          }
+        ],
+        "ozetBaslik": "HİKÂYE ANLATMA SETİ",
+        "ozetGosterMs": 71951,
+        "ozetParcalar": [
+          {
+            "metin": "Pluskvam.",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Dolaylı",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Atmosfer",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u35_plus_kopru",
+      "lang": "tr",
+      "text": "Hikâyede bir geçmiş olaydan daha önce bitmiş işi vurgulamak için Pluskvamperfekat kullanılır: bio sam artı asıl fiilin {-l} ortacı.",
+      "startMs": 220,
+      "endMs": 8690
+    },
+    {
+      "index": 2,
+      "sahneId": "u35_plus_kopru",
+      "lang": "tr",
+      "text": "Örneği duy: Kad smo stigli na stanicu, voz je već bio otišao.",
+      "startMs": 8930,
+      "endMs": 12990
+    },
+    {
+      "index": 3,
+      "sahneId": "u35_aktar_donusum",
+      "lang": "tr",
+      "text": "Hikâyedeki konuşmaları aktarırken rekao je da ve vikao je da gibi fiillerle özgün zaman korunur.",
+      "startMs": 13310,
+      "endMs": 19952
+    },
+    {
+      "index": 4,
+      "sahneId": "u35_aktar_donusum",
+      "lang": "tr",
+      "text": "Evet-hayır sorusu ise da li ile aktarılır: Pitao me je da li idem sa njim.",
+      "startMs": 20192,
+      "endMs": 24815
+    },
+    {
+      "index": 5,
+      "sahneId": "u35_plus_tahmin",
+      "lang": "tr",
+      "text": "Pluskvamperfekatta iki tane {-l} ortacı yan yanadır ve ikisi de öznenin cinsiyetine uymak zorundadır.",
+      "startMs": 25135,
+      "endMs": 31145
+    },
+    {
+      "index": 6,
+      "sahneId": "u35_plus_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Ana gitmişti hangisi? Birinci: Ana je bio otišla kad sam došao. İkinci: Ana je bila otišla kad sam došao. Düşün!",
+      "startMs": 31365,
+      "endMs": 41587
+    },
+    {
+      "index": 7,
+      "sahneId": "u35_plus_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ana je bila otišla kad sam došao. İki ortaç da dişildir.",
+      "startMs": 43137,
+      "endMs": 48391
+    },
+    {
+      "index": 8,
+      "sahneId": "u35_akıs_zaman",
+      "lang": "tr",
+      "text": "Anlatıya canlılık katan zarfları zaman sırasına diz: tada sahneyi açar, odjednom ve iznenada sürpriz getirir.",
+      "startMs": 48711,
+      "endMs": 56409
+    },
+    {
+      "index": 9,
+      "sahneId": "u35_akıs_zaman",
+      "lang": "tr",
+      "text": "Duygu ve ton için tiho, lagano, mirno, kapanış için ise konačno veya najzad kullan.",
+      "startMs": 56649,
+      "endMs": 63653
+    },
+    {
+      "index": 10,
+      "sahneId": "u35_ozet",
+      "lang": "tr",
+      "text": "Ünite 35 ile unutulmaz anıları kronolojik, duygulu ve doğal Sırpçayla anlatabilirsin.",
+      "startMs": 63973,
+      "endMs": 69117
+    },
+    {
+      "index": 11,
+      "sahneId": "u35_ozet",
+      "lang": "tr",
+      "text": "Unutma: Pluskvamperfekatta iki ortaç da özneye uyar ve dolaylı soruda da li korunur!",
+      "startMs": 69357,
+      "endMs": 74876
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hikâye Zamanı Laboratuvarı",
+    "aciklama": "Özne ve anlatı yapısını seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "On (eril)"
+          },
+          {
+            "id": "f",
+            "etiket": "Ona (dişil)"
+          }
+        ]
+      },
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "pl",
+            "etiket": "Pluskvam."
+          },
+          {
+            "id": "ak",
+            "etiket": "Dolaylı soru"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "m|pl": {
+        "sr": "On je već bio otišao.",
+        "cins": "eril",
+        "vurgu": "bio otišao",
+        "tr": "O çoktan gitmişti.",
+        "kural": "İki eril ortaç."
+      },
+      "f|pl": {
+        "sr": "Ona je već bila otišla.",
+        "cins": "disil",
+        "vurgu": "bila otišla",
+        "tr": "O çoktan gitmişti (kadın).",
+        "kural": "İki dişil ortaç."
+      },
+      "m|ak": {
+        "sr": "Pitao me je da li dolazim.",
+        "cins": "eril",
+        "vurgu": "da li dolazim",
+        "tr": "Gelip gelmediğimi sordu.",
+        "kural": "Dolaylı evet/hayır."
+      },
+      "f|ak": {
+        "sr": "Pitala me je gde idem.",
+        "cins": "disil",
+        "vurgu": "gde idem",
+        "tr": "Nereye gittiğimi sordu (kadın).",
+        "kural": "Soru zamiri korunur."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Ana çoktan gitmişti.",
+        "kelimeler": [
+          "Ana",
+          "je",
+          "već",
+          "bila",
+          "otišla."
+        ],
+        "kural": "İki ortaç da dişil."
+      },
+      {
+        "tr": "Gelip gelmediğimi sordu.",
+        "kelimeler": [
+          "Pitao",
+          "me",
+          "je",
+          "da",
+          "li",
+          "dolazim."
+        ],
+        "kural": "da li korunur."
+      }
+    ]
+  }
+}

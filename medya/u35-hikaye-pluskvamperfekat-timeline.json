@@ -1,0 +1,293 @@
+{
+  "id": "u35-hikaye-pluskvamperfekat",
+  "unite": "unite-35",
+  "baslik": "Hikâye Anlatma (B1): Pluskvamperfekat, Dolaylı Aktarım ve Atmosfer Zarfları",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 75236,
+  "durationInFrames": 2258,
+  "sahneler": [
+    {
+      "id": "u35_plus_kopru",
+      "baslik": "1. Pluskvamperfekat (Uzak Geçmiş)",
+      "altyaziBaslik": "bio/bila sam + -l ortacı",
+      "ornekSr": "Kad smo stigli, voz je već bio otišao.",
+      "startMs": 220,
+      "endMs": 13310,
+      "startFrame": 7,
+      "endFrame": 399,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u35_plus_kopru",
+          "lang": "tr",
+          "text": "Hikâyede bir geçmiş olaydan daha önce bitmiş işi vurgulamak için Pluskvamperfekat kullanılır: bio sam artı asıl fiilin {-l} ortacı.",
+          "startMs": 220,
+          "endMs": 8690,
+          "startFrame": 7,
+          "endFrame": 261
+        },
+        {
+          "index": 2,
+          "sahneId": "u35_plus_kopru",
+          "lang": "tr",
+          "text": "Örneği duy: Kad smo stigli na stanicu, voz je već bio otišao.",
+          "startMs": 8930,
+          "endMs": 12990,
+          "startFrame": 268,
+          "endFrame": 390
+        }
+      ]
+    },
+    {
+      "id": "u35_aktar_donusum",
+      "baslik": "2. Hikâyede Dolaylı Aktarım",
+      "altyaziBaslik": "rekao je da · pitao je da li · vikao je da",
+      "ornekSr": "Pitao me je gde sam bio i rekao je da žuri.",
+      "startMs": 13310,
+      "endMs": 25135,
+      "startFrame": 399,
+      "endFrame": 754,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u35_aktar_donusum",
+          "lang": "tr",
+          "text": "Hikâyedeki konuşmaları aktarırken rekao je da ve vikao je da gibi fiillerle özgün zaman korunur.",
+          "startMs": 13310,
+          "endMs": 19952,
+          "startFrame": 399,
+          "endFrame": 599
+        },
+        {
+          "index": 4,
+          "sahneId": "u35_aktar_donusum",
+          "lang": "tr",
+          "text": "Evet-hayır sorusu ise da li ile aktarılır: Pitao me je da li idem sa njim.",
+          "startMs": 20192,
+          "endMs": 24815,
+          "startFrame": 606,
+          "endFrame": 744
+        }
+      ]
+    },
+    {
+      "id": "u35_plus_tahmin",
+      "baslik": "3. Pluskvamperfekat Çift Ortaç",
+      "altyaziBaslik": "bila je došla (dişil uyum iki ortaçta da) · Aktif Tahmin",
+      "ornekSr": "Ana je već bila otišla kad sam došao.",
+      "startMs": 25135,
+      "endMs": 48711,
+      "startFrame": 754,
+      "endFrame": 1461,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u35_plus_tahmin",
+          "lang": "tr",
+          "text": "Pluskvamperfekatta iki tane {-l} ortacı yan yanadır ve ikisi de öznenin cinsiyetine uymak zorundadır.",
+          "startMs": 25135,
+          "endMs": 31145,
+          "startFrame": 754,
+          "endFrame": 934
+        },
+        {
+          "index": 6,
+          "sahneId": "u35_plus_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Ana gitmişti hangisi? Birinci: Ana je bio otišla kad sam došao. İkinci: Ana je bila otišla kad sam došao. Düşün!",
+          "startMs": 31365,
+          "endMs": 41587,
+          "startFrame": 941,
+          "endFrame": 1248
+        },
+        {
+          "index": 7,
+          "sahneId": "u35_plus_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ana je bila otišla kad sam došao. İki ortaç da dişildir.",
+          "startMs": 43137,
+          "endMs": 48391,
+          "startFrame": 1294,
+          "endFrame": 1452
+        }
+      ]
+    },
+    {
+      "id": "u35_akıs_zaman",
+      "baslik": "4. Atmosfer ve Dönemeç Zarfları",
+      "altyaziBaslik": "tada · odjednom / iznenada · mirno / tiho · konačno",
+      "ornekSr": "Odjednom je počela oluja, ali konačno smo stigli mirno.",
+      "startMs": 48711,
+      "endMs": 63973,
+      "startFrame": 1461,
+      "endFrame": 1919,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u35_akıs_zaman",
+          "lang": "tr",
+          "text": "Anlatıya canlılık katan zarfları zaman sırasına diz: tada sahneyi açar, odjednom ve iznenada sürpriz getirir.",
+          "startMs": 48711,
+          "endMs": 56409,
+          "startFrame": 1461,
+          "endFrame": 1692
+        },
+        {
+          "index": 9,
+          "sahneId": "u35_akıs_zaman",
+          "lang": "tr",
+          "text": "Duygu ve ton için tiho, lagano, mirno, kapanış için ise konačno veya najzad kullan.",
+          "startMs": 56649,
+          "endMs": 63653,
+          "startFrame": 1699,
+          "endFrame": 1910
+        }
+      ]
+    },
+    {
+      "id": "u35_ozet",
+      "baslik": "5. Ünite 35 Özeti",
+      "altyaziBaslik": "bio/bila je + ortaç · rekao/pitao je · odjednom/konačno",
+      "ornekSr": "Srećom, sve se konačno završilo dobro.",
+      "startMs": 63973,
+      "endMs": 75236,
+      "startFrame": 1919,
+      "endFrame": 2258,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u35_ozet",
+          "lang": "tr",
+          "text": "Ünite 35 ile unutulmaz anıları kronolojik, duygulu ve doğal Sırpçayla anlatabilirsin.",
+          "startMs": 63973,
+          "endMs": 69117,
+          "startFrame": 1919,
+          "endFrame": 2074
+        },
+        {
+          "index": 11,
+          "sahneId": "u35_ozet",
+          "lang": "tr",
+          "text": "Unutma: Pluskvamperfekatta iki ortaç da özneye uyar ve dolaylı soruda da li korunur!",
+          "startMs": 69357,
+          "endMs": 74876,
+          "startFrame": 2081,
+          "endFrame": 2246
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u35_plus_kopru",
+      "lang": "tr",
+      "text": "Hikâyede bir geçmiş olaydan daha önce bitmiş işi vurgulamak için Pluskvamperfekat kullanılır: bio sam artı asıl fiilin {-l} ortacı.",
+      "startMs": 220,
+      "endMs": 8690,
+      "startFrame": 7,
+      "endFrame": 261
+    },
+    {
+      "index": 2,
+      "sahneId": "u35_plus_kopru",
+      "lang": "tr",
+      "text": "Örneği duy: Kad smo stigli na stanicu, voz je već bio otišao.",
+      "startMs": 8930,
+      "endMs": 12990,
+      "startFrame": 268,
+      "endFrame": 390
+    },
+    {
+      "index": 3,
+      "sahneId": "u35_aktar_donusum",
+      "lang": "tr",
+      "text": "Hikâyedeki konuşmaları aktarırken rekao je da ve vikao je da gibi fiillerle özgün zaman korunur.",
+      "startMs": 13310,
+      "endMs": 19952,
+      "startFrame": 399,
+      "endFrame": 599
+    },
+    {
+      "index": 4,
+      "sahneId": "u35_aktar_donusum",
+      "lang": "tr",
+      "text": "Evet-hayır sorusu ise da li ile aktarılır: Pitao me je da li idem sa njim.",
+      "startMs": 20192,
+      "endMs": 24815,
+      "startFrame": 606,
+      "endFrame": 744
+    },
+    {
+      "index": 5,
+      "sahneId": "u35_plus_tahmin",
+      "lang": "tr",
+      "text": "Pluskvamperfekatta iki tane {-l} ortacı yan yanadır ve ikisi de öznenin cinsiyetine uymak zorundadır.",
+      "startMs": 25135,
+      "endMs": 31145,
+      "startFrame": 754,
+      "endFrame": 934
+    },
+    {
+      "index": 6,
+      "sahneId": "u35_plus_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Ana gitmişti hangisi? Birinci: Ana je bio otišla kad sam došao. İkinci: Ana je bila otišla kad sam došao. Düşün!",
+      "startMs": 31365,
+      "endMs": 41587,
+      "startFrame": 941,
+      "endFrame": 1248
+    },
+    {
+      "index": 7,
+      "sahneId": "u35_plus_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ana je bila otišla kad sam došao. İki ortaç da dişildir.",
+      "startMs": 43137,
+      "endMs": 48391,
+      "startFrame": 1294,
+      "endFrame": 1452
+    },
+    {
+      "index": 8,
+      "sahneId": "u35_akıs_zaman",
+      "lang": "tr",
+      "text": "Anlatıya canlılık katan zarfları zaman sırasına diz: tada sahneyi açar, odjednom ve iznenada sürpriz getirir.",
+      "startMs": 48711,
+      "endMs": 56409,
+      "startFrame": 1461,
+      "endFrame": 1692
+    },
+    {
+      "index": 9,
+      "sahneId": "u35_akıs_zaman",
+      "lang": "tr",
+      "text": "Duygu ve ton için tiho, lagano, mirno, kapanış için ise konačno veya najzad kullan.",
+      "startMs": 56649,
+      "endMs": 63653,
+      "startFrame": 1699,
+      "endFrame": 1910
+    },
+    {
+      "index": 10,
+      "sahneId": "u35_ozet",
+      "lang": "tr",
+      "text": "Ünite 35 ile unutulmaz anıları kronolojik, duygulu ve doğal Sırpçayla anlatabilirsin.",
+      "startMs": 63973,
+      "endMs": 69117,
+      "startFrame": 1919,
+      "endFrame": 2074
+    },
+    {
+      "index": 11,
+      "sahneId": "u35_ozet",
+      "lang": "tr",
+      "text": "Unutma: Pluskvamperfekatta iki ortaç da özneye uyar ve dolaylı soruda da li korunur!",
+      "startMs": 69357,
+      "endMs": 74876,
+      "startFrame": 2081,
+      "endFrame": 2246
+    }
+  ]
+}

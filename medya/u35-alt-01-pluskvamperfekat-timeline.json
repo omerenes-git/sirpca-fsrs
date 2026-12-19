@@ -1,0 +1,189 @@
+{
+  "id": "u35-alt-01-pluskvamperfekat",
+  "unite": "unite-35",
+  "baslik": "Pluskvamperfekat (bio / bila sam + ortaç) ile uzak geçmiş",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 44819,
+  "durationInFrames": 1345,
+  "sahneler": [
+    {
+      "id": "u35a1_kopru",
+      "baslik": "1. İki Geçmişten Daha Eskisi",
+      "altyaziBaslik": "biti (Perfekat) + asıl fiil (-l ortacı)",
+      "ornekSr": "Kad sam stigao, prijatelj je već bio završio večeru.",
+      "startMs": 220,
+      "endMs": 12279,
+      "startFrame": 7,
+      "endFrame": 368,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u35a1_kopru",
+          "lang": "tr",
+          "text": "Geçmişteki iki olayı sıraya koymak için daha eski olana Pluskvamperfekat uygulanır.",
+          "startMs": 220,
+          "endMs": 5487,
+          "startFrame": 7,
+          "endFrame": 165
+        },
+        {
+          "index": 2,
+          "sahneId": "u35a1_kopru",
+          "lang": "tr",
+          "text": "Formül sadedir: biti fiilinin geçmişi artı asıl fiilin {-l} ortacı; ikisi de cinsiyete uyar.",
+          "startMs": 5727,
+          "endMs": 11979,
+          "startFrame": 172,
+          "endFrame": 359
+        }
+      ]
+    },
+    {
+      "id": "u35a1_tahmin",
+      "baslik": "2. Çoğul Çift Ortaç Tuzağı",
+      "altyaziBaslik": "bili smo stigli (bio smo değil)",
+      "ornekSr": "Već bili smo završili pre kiše.",
+      "startMs": 12279,
+      "endMs": 34793,
+      "startFrame": 368,
+      "endFrame": 1044,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u35a1_tahmin",
+          "lang": "tr",
+          "text": "Çoğul öznede birinci ortacın da çoğul ek alması en sık atlanan noktadır; hemen test edelim.",
+          "startMs": 12279,
+          "endMs": 17564,
+          "startFrame": 368,
+          "endFrame": 527
+        },
+        {
+          "index": 4,
+          "sahneId": "u35a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Biz çoktan bitirmiştik hangisi? Birinci: Bio smo već završili. İkinci: Bili smo već završili. Düşün!",
+          "startMs": 17784,
+          "endMs": 27665,
+          "startFrame": 534,
+          "endFrame": 830
+        },
+        {
+          "index": 5,
+          "sahneId": "u35a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Bili smo već završili. Klitik smo ikinci sıradadır.",
+          "startMs": 29215,
+          "endMs": 34493,
+          "startFrame": 876,
+          "endFrame": 1035
+        }
+      ]
+    },
+    {
+      "id": "u35a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "bio/bila/bili + biti + -l ortacı",
+      "ornekSr": "Kad smo ušli, film je već bio počeo.",
+      "startMs": 34793,
+      "endMs": 44819,
+      "startFrame": 1044,
+      "endFrame": 1345,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u35a1_ozet",
+          "lang": "tr",
+          "text": "Özetle: iki ortaç da aynı cinsiyet ve sayıda olmalı; klitik daima ikinci sıradadır.",
+          "startMs": 34793,
+          "endMs": 39950,
+          "startFrame": 1044,
+          "endFrame": 1198
+        },
+        {
+          "index": 7,
+          "sahneId": "u35a1_ozet",
+          "lang": "tr",
+          "text": "Hikâyede već zarfı Pluskvamperfekatla birlikte çok doğal duyulur.",
+          "startMs": 40190,
+          "endMs": 44459,
+          "startFrame": 1206,
+          "endFrame": 1334
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u35a1_kopru",
+      "lang": "tr",
+      "text": "Geçmişteki iki olayı sıraya koymak için daha eski olana Pluskvamperfekat uygulanır.",
+      "startMs": 220,
+      "endMs": 5487,
+      "startFrame": 7,
+      "endFrame": 165
+    },
+    {
+      "index": 2,
+      "sahneId": "u35a1_kopru",
+      "lang": "tr",
+      "text": "Formül sadedir: biti fiilinin geçmişi artı asıl fiilin {-l} ortacı; ikisi de cinsiyete uyar.",
+      "startMs": 5727,
+      "endMs": 11979,
+      "startFrame": 172,
+      "endFrame": 359
+    },
+    {
+      "index": 3,
+      "sahneId": "u35a1_tahmin",
+      "lang": "tr",
+      "text": "Çoğul öznede birinci ortacın da çoğul ek alması en sık atlanan noktadır; hemen test edelim.",
+      "startMs": 12279,
+      "endMs": 17564,
+      "startFrame": 368,
+      "endFrame": 527
+    },
+    {
+      "index": 4,
+      "sahneId": "u35a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Biz çoktan bitirmiştik hangisi? Birinci: Bio smo već završili. İkinci: Bili smo već završili. Düşün!",
+      "startMs": 17784,
+      "endMs": 27665,
+      "startFrame": 534,
+      "endFrame": 830
+    },
+    {
+      "index": 5,
+      "sahneId": "u35a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Bili smo već završili. Klitik smo ikinci sıradadır.",
+      "startMs": 29215,
+      "endMs": 34493,
+      "startFrame": 876,
+      "endFrame": 1035
+    },
+    {
+      "index": 6,
+      "sahneId": "u35a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: iki ortaç da aynı cinsiyet ve sayıda olmalı; klitik daima ikinci sıradadır.",
+      "startMs": 34793,
+      "endMs": 39950,
+      "startFrame": 1044,
+      "endFrame": 1198
+    },
+    {
+      "index": 7,
+      "sahneId": "u35a1_ozet",
+      "lang": "tr",
+      "text": "Hikâyede već zarfı Pluskvamperfekatla birlikte çok doğal duyulur.",
+      "startMs": 40190,
+      "endMs": 44459,
+      "startFrame": 1206,
+      "endFrame": 1334
+    }
+  ]
+}

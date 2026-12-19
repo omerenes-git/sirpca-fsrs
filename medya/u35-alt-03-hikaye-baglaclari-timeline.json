@@ -1,0 +1,189 @@
+{
+  "id": "u35-alt-03-hikaye-baglaclari",
+  "unite": "unite-35",
+  "baslik": "Hikâye bağlaçları, atmosfer zarfları ve beklenmedik dönemeç",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 49749,
+  "durationInFrames": 1493,
+  "sahneler": [
+    {
+      "id": "u35a3_zaman",
+      "baslik": "1. Anlatı Atmosferi",
+      "altyaziBaslik": "Zaman → Sürpriz → Duygu → Sonuç",
+      "ornekSr": "Mirno smo sedeli, a odjednom je udario grom; srećom, brzo je stalo.",
+      "startMs": 220,
+      "endMs": 14265,
+      "startFrame": 7,
+      "endFrame": 428,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u35a3_zaman",
+          "lang": "tr",
+          "text": "Sade bir anıyı canlı hikâyeye çeviren şey zarflardır: mirno, tiho, lagano atmosfer kurar.",
+          "startMs": 220,
+          "endMs": 6812,
+          "startFrame": 7,
+          "endFrame": 204
+        },
+        {
+          "index": 2,
+          "sahneId": "u35a3_zaman",
+          "lang": "tr",
+          "text": "Dönemeçte odjednom ya da iznenada, ferahlamada ise srećom ve konačno devreye girer.",
+          "startMs": 7052,
+          "endMs": 13965,
+          "startFrame": 212,
+          "endFrame": 419
+        }
+      ]
+    },
+    {
+      "id": "u35a3_tahmin",
+      "baslik": "2. odjednom Klitik Yeri",
+      "altyaziBaslik": "Odjednom je (Odjednom počela je değil)",
+      "ornekSr": "Odjednom je počela jaka oluja.",
+      "startMs": 14265,
+      "endMs": 39611,
+      "startFrame": 428,
+      "endFrame": 1188,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u35a3_tahmin",
+          "lang": "tr",
+          "text": "Hikâye zarfları cümle başına gelince klitik yardımcı fiili hemen kendi arkasına çeker; kontrol edelim.",
+          "startMs": 14265,
+          "endMs": 20012,
+          "startFrame": 428,
+          "endFrame": 600
+        },
+        {
+          "index": 4,
+          "sahneId": "u35a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Aniden fırtına başladı hangisi? Birinci: Odjednom počela je oluja. İkinci: Odjednom je počela oluja. Düşün!",
+          "startMs": 20232,
+          "endMs": 30585,
+          "startFrame": 607,
+          "endFrame": 918
+        },
+        {
+          "index": 5,
+          "sahneId": "u35a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Odjednom je počela oluja. Aynı düzen iznenada je, konačno smo için de geçerlidir.",
+          "startMs": 32135,
+          "endMs": 39311,
+          "startFrame": 964,
+          "endFrame": 1179
+        }
+      ]
+    },
+    {
+      "id": "u35a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Zarf + klitik (2. sıra) + fiil",
+      "ornekSr": "Konačno smo stigli kući i osetili olakšanje.",
+      "startMs": 39611,
+      "endMs": 49749,
+      "startFrame": 1188,
+      "endFrame": 1493,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u35a3_ozet",
+          "lang": "tr",
+          "text": "Bu zarflarla başlattığın her cümlede Wackernagel kuralını hatırla: zarf gelir, klitik hemen peşinden!",
+          "startMs": 39611,
+          "endMs": 45614,
+          "startFrame": 1188,
+          "endFrame": 1368
+        },
+        {
+          "index": 7,
+          "sahneId": "u35a3_ozet",
+          "lang": "tr",
+          "text": "Böylece hikâyen hem sürükleyici hem kusursuz ritimli okunur.",
+          "startMs": 45854,
+          "endMs": 49389,
+          "startFrame": 1376,
+          "endFrame": 1482
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u35a3_zaman",
+      "lang": "tr",
+      "text": "Sade bir anıyı canlı hikâyeye çeviren şey zarflardır: mirno, tiho, lagano atmosfer kurar.",
+      "startMs": 220,
+      "endMs": 6812,
+      "startFrame": 7,
+      "endFrame": 204
+    },
+    {
+      "index": 2,
+      "sahneId": "u35a3_zaman",
+      "lang": "tr",
+      "text": "Dönemeçte odjednom ya da iznenada, ferahlamada ise srećom ve konačno devreye girer.",
+      "startMs": 7052,
+      "endMs": 13965,
+      "startFrame": 212,
+      "endFrame": 419
+    },
+    {
+      "index": 3,
+      "sahneId": "u35a3_tahmin",
+      "lang": "tr",
+      "text": "Hikâye zarfları cümle başına gelince klitik yardımcı fiili hemen kendi arkasına çeker; kontrol edelim.",
+      "startMs": 14265,
+      "endMs": 20012,
+      "startFrame": 428,
+      "endFrame": 600
+    },
+    {
+      "index": 4,
+      "sahneId": "u35a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Aniden fırtına başladı hangisi? Birinci: Odjednom počela je oluja. İkinci: Odjednom je počela oluja. Düşün!",
+      "startMs": 20232,
+      "endMs": 30585,
+      "startFrame": 607,
+      "endFrame": 918
+    },
+    {
+      "index": 5,
+      "sahneId": "u35a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Odjednom je počela oluja. Aynı düzen iznenada je, konačno smo için de geçerlidir.",
+      "startMs": 32135,
+      "endMs": 39311,
+      "startFrame": 964,
+      "endFrame": 1179
+    },
+    {
+      "index": 6,
+      "sahneId": "u35a3_ozet",
+      "lang": "tr",
+      "text": "Bu zarflarla başlattığın her cümlede Wackernagel kuralını hatırla: zarf gelir, klitik hemen peşinden!",
+      "startMs": 39611,
+      "endMs": 45614,
+      "startFrame": 1188,
+      "endFrame": 1368
+    },
+    {
+      "index": 7,
+      "sahneId": "u35a3_ozet",
+      "lang": "tr",
+      "text": "Böylece hikâyen hem sürükleyici hem kusursuz ritimli okunur.",
+      "startMs": 45854,
+      "endMs": 49389,
+      "startFrame": 1376,
+      "endFrame": 1482
+    }
+  ]
+}

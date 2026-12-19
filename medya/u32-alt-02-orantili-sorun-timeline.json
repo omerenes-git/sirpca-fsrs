@@ -1,0 +1,189 @@
+{
+  "id": "u32-alt-02-orantili-sorun",
+  "unite": "unite-32",
+  "baslik": "Orantısal yapı (što više…, to više…) ve sorun/taksit hâlleri",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 45071,
+  "durationInFrames": 1353,
+  "sahneler": [
+    {
+      "id": "u32a2_kopru",
+      "baslik": "1. Üç Finans Kalıbı",
+      "altyaziBaslik": "što…, to… · sa + Ins · u ratama",
+      "ornekSr": "Plaćam u ratama i nemam problema sa računom.",
+      "startMs": 220,
+      "endMs": 12886,
+      "startFrame": 7,
+      "endFrame": 387,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u32a2_kopru",
+          "lang": "tr",
+          "text": "İki ekonomik eğilimi što više …, to … kalıbı bağlar; virgül her zaman ortaya konur.",
+          "startMs": 220,
+          "endMs": 5523,
+          "startFrame": 7,
+          "endFrame": 166
+        },
+        {
+          "index": 2,
+          "sahneId": "u32a2_kopru",
+          "lang": "tr",
+          "text": "Kart veya transfer sorununda sa Instrumental ister; taksitli ödeme ise kalıp olarak u ratama denir.",
+          "startMs": 5763,
+          "endMs": 12586,
+          "startFrame": 173,
+          "endFrame": 378
+        }
+      ]
+    },
+    {
+      "id": "u32a2_tahmin",
+      "baslik": "2. sa + Instrumental Tuzağı",
+      "altyaziBaslik": "sa karticom (sa karticu değil)",
+      "ornekSr": "Imam problema sa karticom.",
+      "startMs": 12886,
+      "endMs": 35444,
+      "startFrame": 387,
+      "endFrame": 1063,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u32a2_tahmin",
+          "lang": "tr",
+          "text": "Bankada arıza bildirirken edat hâli çok önemlidir; şimdi hızlı bir tahmin yapalım.",
+          "startMs": 12886,
+          "endMs": 17612,
+          "startFrame": 387,
+          "endFrame": 528
+        },
+        {
+          "index": 4,
+          "sahneId": "u32a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Kartla sorunum var hangisi? Birinci: Imam problema sa karticu. İkinci: Imam problema sa karticom. Düşün!",
+          "startMs": 17832,
+          "endMs": 27878,
+          "startFrame": 535,
+          "endFrame": 836
+        },
+        {
+          "index": 5,
+          "sahneId": "u32a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Imam problema sa karticom. Dişil Instrumental eki {-om} ile biter.",
+          "startMs": 29428,
+          "endMs": 35144,
+          "startFrame": 883,
+          "endFrame": 1054
+        }
+      ]
+    },
+    {
+      "id": "u32a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "što…, to… · sa karticom · u ratama",
+      "ornekSr": "Što manje trošim, to više štedim.",
+      "startMs": 35444,
+      "endMs": 45071,
+      "startFrame": 1063,
+      "endFrame": 1353,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u32a2_ozet",
+          "lang": "tr",
+          "text": "Özetle: imati problema sa dediğinde arkadan hep Instrumental getir.",
+          "startMs": 35444,
+          "endMs": 40091,
+          "startFrame": 1063,
+          "endFrame": 1203
+        },
+        {
+          "index": 7,
+          "sahneId": "u32a2_ozet",
+          "lang": "tr",
+          "text": "Bu kalıpla müşteri hizmetlerinde kart, havale ve taksit sorununu net anlatırsın.",
+          "startMs": 40331,
+          "endMs": 44711,
+          "startFrame": 1210,
+          "endFrame": 1341
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u32a2_kopru",
+      "lang": "tr",
+      "text": "İki ekonomik eğilimi što više …, to … kalıbı bağlar; virgül her zaman ortaya konur.",
+      "startMs": 220,
+      "endMs": 5523,
+      "startFrame": 7,
+      "endFrame": 166
+    },
+    {
+      "index": 2,
+      "sahneId": "u32a2_kopru",
+      "lang": "tr",
+      "text": "Kart veya transfer sorununda sa Instrumental ister; taksitli ödeme ise kalıp olarak u ratama denir.",
+      "startMs": 5763,
+      "endMs": 12586,
+      "startFrame": 173,
+      "endFrame": 378
+    },
+    {
+      "index": 3,
+      "sahneId": "u32a2_tahmin",
+      "lang": "tr",
+      "text": "Bankada arıza bildirirken edat hâli çok önemlidir; şimdi hızlı bir tahmin yapalım.",
+      "startMs": 12886,
+      "endMs": 17612,
+      "startFrame": 387,
+      "endFrame": 528
+    },
+    {
+      "index": 4,
+      "sahneId": "u32a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kartla sorunum var hangisi? Birinci: Imam problema sa karticu. İkinci: Imam problema sa karticom. Düşün!",
+      "startMs": 17832,
+      "endMs": 27878,
+      "startFrame": 535,
+      "endFrame": 836
+    },
+    {
+      "index": 5,
+      "sahneId": "u32a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Imam problema sa karticom. Dişil Instrumental eki {-om} ile biter.",
+      "startMs": 29428,
+      "endMs": 35144,
+      "startFrame": 883,
+      "endFrame": 1054
+    },
+    {
+      "index": 6,
+      "sahneId": "u32a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: imati problema sa dediğinde arkadan hep Instrumental getir.",
+      "startMs": 35444,
+      "endMs": 40091,
+      "startFrame": 1063,
+      "endFrame": 1203
+    },
+    {
+      "index": 7,
+      "sahneId": "u32a2_ozet",
+      "lang": "tr",
+      "text": "Bu kalıpla müşteri hizmetlerinde kart, havale ve taksit sorununu net anlatırsın.",
+      "startMs": 40331,
+      "endMs": 44711,
+      "startFrame": 1210,
+      "endFrame": 1341
+    }
+  ]
+}

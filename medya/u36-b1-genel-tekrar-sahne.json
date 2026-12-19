@@ -1,0 +1,450 @@
+{
+  "surum": 3,
+  "id": "u36-b1-genel-tekrar",
+  "unite": "unite-36",
+  "sahneler": [
+    {
+      "id": "u36_zaman_kopru",
+      "baslik": "1. A1→A2→B1 Büyük Harita",
+      "altyaziBaslik": "Pluskvamperfekat · II. tip şart · da bi se",
+      "ornekSr": "Da sam ranije počeo, već bih bio položio B1 ispit.",
+      "startMs": 220,
+      "endMs": 16583,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "B1 Final Zaman & Kip Üçlüsü",
+        "etiket": "Uzak geçmiş · Varsayım · Amaç",
+        "trParca": "Tüm yolculuk →",
+        "trFiil": "A1 → A2 → B1",
+        "slotlar": [
+          {
+            "metin": "bio otišao",
+            "alt": "Pluskvam.",
+            "rol": "acc",
+            "gosterMs": 445
+          },
+          {
+            "metin": "Da…, bismo",
+            "alt": "II. şart",
+            "rol": "warn",
+            "gosterMs": 4706
+          },
+          {
+            "metin": "da bi se",
+            "alt": "amaç (nötr)",
+            "rol": "ok",
+            "gosterMs": 8966
+          }
+        ],
+        "parantezBaslik": "B1 sonunda 37 ünite, 146 kural havuzu ve 7 hâlin tamamı senin!",
+        "parantezBasMs": 12901,
+        "parantezBitMs": 15356
+      }
+    },
+    {
+      "id": "u36_pasif_donusum",
+      "baslik": "2. İlgi Zamiri ve Pasif Sentezi",
+      "altyaziBaslik": "koji/koja/koje · Pasif -n/-t · Smatra se da",
+      "ornekSr": "Smatra se da je ispit koji smo položili otvorio nova vrata.",
+      "startMs": 16583,
+      "endMs": 28463,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "B1 Karma Cümle Laboratuvarı",
+        "durumlar": [
+          {
+            "ms": 16583,
+            "etiket": "Relativ + Pasif",
+            "aciklama": "Özne uyumlu ortaç ve doğru hâlde koji.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Ugovor koji je potpisan",
+                "alt": "eril -n",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Lekcija koju smo naučili",
+                "alt": "dişil Aku",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 22523,
+            "etiket": "Anonim Görüş",
+            "aciklama": "smatra se / govori se / veruje se da.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Smatra se da...",
+                "alt": "genel kanı",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Veruje se da...",
+                "alt": "toplum görüşü",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u36_hata_tahmin",
+      "baslik": "3. 15 Kritik B1 Hatasından Final",
+      "altyaziBaslik": "Çift kontrol: klitik + padež · Aktif Tahmin",
+      "ornekSr": "Odjednom se pojavio problem sa kojim smo se suočili.",
+      "startMs": 28463,
+      "endMs": 55266,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yanlış klitik ve edat",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Slažem se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa tvoj stav",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28659
+          },
+          {
+            "baslik": "✓ Instrumental tvojim stavom",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Slažem se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa tvojim stavom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 31638
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Fakültede okuyorum ve tutumuna katılıyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "U fakultetu sam i slažem se sa tvoj stav."
+            },
+            {
+              "id": "dogru",
+              "metin": "Na fakultetu sam i slažem se sa tvojim stavom."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Harika! Hem na fakultetu (Lok) hem sa tvojim stavom (Ins) kusursuz!",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! u fakultetu değil na fakultetu; sa sonrası Instrumental.",
+          "kilitDurum": "Cevap: Na fakultetu sam i slažem se sa tvojim stavom.",
+          "kilitMesaj": "Cevap: Na fakultetu sam i slažem se sa tvojim stavom.",
+          "soruBasMs": 34257,
+          "geriSayimBasMs": 47276,
+          "geriSayimBitMs": 48826,
+          "cevapBasMs": 48826
+        }
+      }
+    },
+    {
+      "id": "u36_final_zaman",
+      "baslik": "4. B2 Önizlemesi & 4 Kontrol",
+      "altyaziBaslik": "Klitik → Zaman/Vid → Padež → Cinsiyet",
+      "ornekSr": "Sve u svemu, ponosan sam na svoj napredak u srpskom jeziku!",
+      "startMs": 55266,
+      "endMs": 69406,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "B1 Finalinden B2 Köprüsüne",
+        "etiket": "Kazanılan 4 kalıcı refleks",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "Wackernagel",
+            "ornekSr": "klitik 2. sıra",
+            "gosterMs": 55468
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "Vid & Kip",
+            "ornekSr": "süreç/sonuç/şart",
+            "gosterMs": 58498
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "ok",
+            "etiket": "7 Padež",
+            "ornekSr": "edat + doğru hâl",
+            "gosterMs": 61528
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "acc",
+            "etiket": "Cinsiyet",
+            "ornekSr": "-ost · ortaç uyumu",
+            "gosterMs": 64558
+          }
+        ]
+      }
+    },
+    {
+      "id": "u36_ozet",
+      "baslik": "5. A1→B1 Büyük Final Özeti",
+      "altyaziBaslik": "37 Ünite · 151 Alt Konu · 188 Ders Tamamlandı!",
+      "ornekSr": "Završio sam ceo B1 kurs i nastavljam dalje!",
+      "startMs": 69406,
+      "endMs": 80892,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Zaman & Yapı",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Perfekat · Futur · Potencijal · Pluskvam. · Pasif",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 69617
+          },
+          {
+            "baslik": "Söylem & Hâl",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Relativ · Dolaylı · 7 Padež · Argüman bağlaçları",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 72297
+          }
+        ],
+        "ozetBaslik": "A1 → A2 → B1 TAMAMLANDI!",
+        "ozetGosterMs": 77542,
+        "ozetParcalar": [
+          {
+            "metin": "37/37 Ünite ✓",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "B2 Hazır →",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36_zaman_kopru",
+      "lang": "tr",
+      "text": "Tebrikler, otuz altıncı ve son ünitedesin! A1 ve A2 temelinin üzerine B1'in en güçlü üç kipini kurduk: Pluskvamperfekat, II. tip şart ve da bi se.",
+      "startMs": 220,
+      "endMs": 11248
+    },
+    {
+      "index": 2,
+      "sahneId": "u36_zaman_kopru",
+      "lang": "tr",
+      "text": "Artık geçmişi, varsayımı ve amacı tek bir akıcı Sırpça cümlede birleştirebiliyorsun.",
+      "startMs": 11488,
+      "endMs": 16263
+    },
+    {
+      "index": 3,
+      "sahneId": "u36_pasif_donusum",
+      "lang": "tr",
+      "text": "B1 metinlerinde koji, pasif ortaç ve anonim smatra se da aynı anda çalışır.",
+      "startMs": 16583,
+      "endMs": 22137
+    },
+    {
+      "index": 4,
+      "sahneId": "u36_pasif_donusum",
+      "lang": "tr",
+      "text": "Her cümlede iki hızlı kontrol yeter: ismin cinsiyeti nedir ve yan cümlede hangi hâl gerekiyor?",
+      "startMs": 22377,
+      "endMs": 28143
+    },
+    {
+      "index": 5,
+      "sahneId": "u36_hata_tahmin",
+      "lang": "tr",
+      "text": "B1 bitirme filtresi tüm edat ve hâl tuzaklarını tek seferde sınar; son büyük tahmini yapalım.",
+      "startMs": 28463,
+      "endMs": 34037
+    },
+    {
+      "index": 6,
+      "sahneId": "u36_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fakültede okuyorum ve tutumuna katılıyorum hangisi? Birinci: U fakultetu sam i slažem se sa tvoj stav. İkinci: Na fakultetu sam i slažem se sa tvojim stavom. Düşün!",
+      "startMs": 34257,
+      "endMs": 47276
+    },
+    {
+      "index": 7,
+      "sahneId": "u36_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Na fakultetu sam i slažem se sa tvojim stavom. B1 ustalığına ulaştın!",
+      "startMs": 48826,
+      "endMs": 54946
+    },
+    {
+      "index": 8,
+      "sahneId": "u36_final_zaman",
+      "lang": "tr",
+      "text": "B2'ye geçerken dört altın refleks hep yanında: Wackernagel klitik sırası, fiil görünüşü, yedi hâl ve cinsiyet uyumu.",
+      "startMs": 55266,
+      "endMs": 62604
+    },
+    {
+      "index": 9,
+      "sahneId": "u36_final_zaman",
+      "lang": "tr",
+      "text": "Bu sağlam temel sayesinde ileri romanları, haber yayınlarını ve iş toplantılarını rahatça takip edebilirsin.",
+      "startMs": 62844,
+      "endMs": 69086
+    },
+    {
+      "index": 10,
+      "sahneId": "u36_ozet",
+      "lang": "tr",
+      "text": "Tebrikler! Sıfırdan başlayıp tüm B1 Sırpça programını baştan sona tamamladın.",
+      "startMs": 69406,
+      "endMs": 75047
+    },
+    {
+      "index": 11,
+      "sahneId": "u36_ozet",
+      "lang": "tr",
+      "text": "Artık konuşma, okuma ve yazmada kendi sesinle güçlü Sırpça kuruyorsun; yolun açık olsun!",
+      "startMs": 75287,
+      "endMs": 80532
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "B1 Bitirme Laboratuvarı",
+    "aciklama": "B1 final alanını ve örneği seç.",
+    "gruplar": [
+      {
+        "etiket": "Alan",
+        "secenekler": [
+          {
+            "id": "kip",
+            "etiket": "Zaman & Kip"
+          },
+          {
+            "id": "hal",
+            "etiket": "Padež & Söylem"
+          }
+        ]
+      },
+      {
+        "etiket": "Seçim",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Birinci"
+          },
+          {
+            "id": "2",
+            "etiket": "İkinci"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "kip|1": {
+        "sr": "Voz je već bio otišao.",
+        "cins": "eril",
+        "vurgu": "bio otišao",
+        "tr": "Tren çoktan gitmişti.",
+        "kural": "Pluskvamperfekat."
+      },
+      "kip|2": {
+        "sr": "Da imamo vremena, učili bismo.",
+        "cins": "eril",
+        "vurgu": "učili bismo",
+        "tr": "Vaktimiz olsa çalışırdık.",
+        "kural": "II. tip şart."
+      },
+      "hal|1": {
+        "sr": "Na fakultetu sam i učim.",
+        "cins": "eril",
+        "vurgu": "Na fakultetu",
+        "tr": "Fakültedeyim ve çalışıyorum.",
+        "kural": "na + Lokativ."
+      },
+      "hal|2": {
+        "sr": "Slažem se sa tvojim stavom.",
+        "cins": "eril",
+        "vurgu": "tvojim stavom",
+        "tr": "Tutumuna katılıyorum.",
+        "kural": "sa + Instrumental."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Vaktimiz olsa çalışırdık.",
+        "kelimeler": [
+          "Da",
+          "imamo",
+          "vremena,",
+          "učili",
+          "bismo."
+        ],
+        "kural": "II. tip şart."
+      },
+      {
+        "tr": "Fakültedeyim ve tutumuna katılıyorum.",
+        "kelimeler": [
+          "Na",
+          "fakultetu",
+          "sam",
+          "i",
+          "slažem",
+          "se",
+          "sa",
+          "tvojim",
+          "stavom."
+        ],
+        "kural": "Lok + Ins sentezi."
+      }
+    ]
+  }
+}

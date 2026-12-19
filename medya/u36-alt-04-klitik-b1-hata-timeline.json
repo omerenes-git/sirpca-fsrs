@@ -1,0 +1,189 @@
+{
+  "id": "u36-alt-04-klitik-b1-hata",
+  "unite": "unite-36",
+  "baslik": "Wackernagel klitik sırası, dolaylı anlatım ve B1 sık hatalar",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 45677,
+  "durationInFrames": 1371,
+  "sahneler": [
+    {
+      "id": "u36a4_kopru",
+      "baslik": "1. Wackernagel & Dolaylı",
+      "altyaziBaslik": "Klitik 2. sıra · zaman değişmez · da li",
+      "ornekSr": "Rekao je da će doći, ali odjednom je pala kiša.",
+      "startMs": 220,
+      "endMs": 13116,
+      "startFrame": 7,
+      "endFrame": 393,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u36a4_kopru",
+          "lang": "tr",
+          "text": "B1'i kapatırken üç son mührü kontrol et: klitikler hep ikinci konumda, dolaylı anlatımda zaman aynı ve soruda da li.",
+          "startMs": 220,
+          "endMs": 7527,
+          "startFrame": 7,
+          "endFrame": 226
+        },
+        {
+          "index": 2,
+          "sahneId": "u36a4_kopru",
+          "lang": "tr",
+          "text": "Bunlar oturduğunda artık uzun ve doğal Sırpça cümleler senin için ikinci bir doğa hâline gelir.",
+          "startMs": 7767,
+          "endMs": 12816,
+          "startFrame": 233,
+          "endFrame": 384
+        }
+      ]
+    },
+    {
+      "id": "u36a4_tahmin",
+      "baslik": "2. Son B1 Tuzağı",
+      "altyaziBaslik": "Pitao je da li (Pitao je da değil) + klitik",
+      "ornekSr": "Pitao me je da li ću doći sutra.",
+      "startMs": 13116,
+      "endMs": 35625,
+      "startFrame": 393,
+      "endFrame": 1069,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u36a4_tahmin",
+          "lang": "tr",
+          "text": "Wackernagel klitik sırası ile dolaylı soruyu tek bir final cümlesinde sınayalım.",
+          "startMs": 13116,
+          "endMs": 17207,
+          "startFrame": 393,
+          "endFrame": 516
+        },
+        {
+          "index": 4,
+          "sahneId": "u36a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yarın gelip gelmeyeceğimi sordu hangisi? Birinci: Pitao je me da ću doći. İkinci: Pitao me je da li ću doći. Düşün!",
+          "startMs": 17427,
+          "endMs": 27569,
+          "startFrame": 523,
+          "endFrame": 827
+        },
+        {
+          "index": 5,
+          "sahneId": "u36a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Pitao me je da li ću doći. Klitik sırası me je ve da li kusursuz!",
+          "startMs": 29119,
+          "endMs": 35325,
+          "startFrame": 874,
+          "endFrame": 1060
+        }
+      ]
+    },
+    {
+      "id": "u36a4_ozet",
+      "baslik": "3. B1 Final Tebriği",
+      "altyaziBaslik": "A1 → A2 → B1 tamamlandı!",
+      "ornekSr": "Sada govorim i pišem srpski sa puno samopouzdanja!",
+      "startMs": 35625,
+      "endMs": 45677,
+      "startFrame": 1069,
+      "endFrame": 1371,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u36a4_ozet",
+          "lang": "tr",
+          "text": "Bütün kurallar, bütün örnekler ve bütün 37 ünite tamamlandı.",
+          "startMs": 35625,
+          "endMs": 39613,
+          "startFrame": 1069,
+          "endFrame": 1188
+        },
+        {
+          "index": 7,
+          "sahneId": "u36a4_ozet",
+          "lang": "tr",
+          "text": "Harika bir iş çıkardın; artık Sırpçayı özgüvenle okuyabilir, dinleyebilir ve yazabilirsin!",
+          "startMs": 39853,
+          "endMs": 45317,
+          "startFrame": 1196,
+          "endFrame": 1360
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36a4_kopru",
+      "lang": "tr",
+      "text": "B1'i kapatırken üç son mührü kontrol et: klitikler hep ikinci konumda, dolaylı anlatımda zaman aynı ve soruda da li.",
+      "startMs": 220,
+      "endMs": 7527,
+      "startFrame": 7,
+      "endFrame": 226
+    },
+    {
+      "index": 2,
+      "sahneId": "u36a4_kopru",
+      "lang": "tr",
+      "text": "Bunlar oturduğunda artık uzun ve doğal Sırpça cümleler senin için ikinci bir doğa hâline gelir.",
+      "startMs": 7767,
+      "endMs": 12816,
+      "startFrame": 233,
+      "endFrame": 384
+    },
+    {
+      "index": 3,
+      "sahneId": "u36a4_tahmin",
+      "lang": "tr",
+      "text": "Wackernagel klitik sırası ile dolaylı soruyu tek bir final cümlesinde sınayalım.",
+      "startMs": 13116,
+      "endMs": 17207,
+      "startFrame": 393,
+      "endFrame": 516
+    },
+    {
+      "index": 4,
+      "sahneId": "u36a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın gelip gelmeyeceğimi sordu hangisi? Birinci: Pitao je me da ću doći. İkinci: Pitao me je da li ću doći. Düşün!",
+      "startMs": 17427,
+      "endMs": 27569,
+      "startFrame": 523,
+      "endFrame": 827
+    },
+    {
+      "index": 5,
+      "sahneId": "u36a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Pitao me je da li ću doći. Klitik sırası me je ve da li kusursuz!",
+      "startMs": 29119,
+      "endMs": 35325,
+      "startFrame": 874,
+      "endFrame": 1060
+    },
+    {
+      "index": 6,
+      "sahneId": "u36a4_ozet",
+      "lang": "tr",
+      "text": "Bütün kurallar, bütün örnekler ve bütün 37 ünite tamamlandı.",
+      "startMs": 35625,
+      "endMs": 39613,
+      "startFrame": 1069,
+      "endFrame": 1188
+    },
+    {
+      "index": 7,
+      "sahneId": "u36a4_ozet",
+      "lang": "tr",
+      "text": "Harika bir iş çıkardın; artık Sırpçayı özgüvenle okuyabilir, dinleyebilir ve yazabilirsin!",
+      "startMs": 39853,
+      "endMs": 45317,
+      "startFrame": 1196,
+      "endFrame": 1360
+    }
+  ]
+}

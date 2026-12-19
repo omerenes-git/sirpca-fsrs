@@ -1,0 +1,189 @@
+{
+  "id": "u34-alt-01-arguman-sirala",
+  "unite": "unite-34",
+  "baslik": "Argüman sıralama ve karşıtlık (kao prvo / štaviše / iako… ipak / sve u svemu)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 49203,
+  "durationInFrames": 1477,
+  "sahneler": [
+    {
+      "id": "u34a1_zaman",
+      "baslik": "1. Dört Paragraf Bağlacı",
+      "altyaziBaslik": "kao prvo → štaviše → iako… ipak → sve u svemu",
+      "ornekSr": "Kao prvo, štedi vreme; štaviše, sve u svemu je praktičnije.",
+      "startMs": 220,
+      "endMs": 12564,
+      "startFrame": 7,
+      "endFrame": 377,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u34a1_zaman",
+          "lang": "tr",
+          "text": "Görüş yazısında her paragraf adımını net işaretleyebilirsin: kao prvo açar, štaviše güçlendirir.",
+          "startMs": 220,
+          "endMs": 6794,
+          "startFrame": 7,
+          "endFrame": 204
+        },
+        {
+          "index": 2,
+          "sahneId": "u34a1_zaman",
+          "lang": "tr",
+          "text": "Karşıtlığı iako…, ipak… ile kurup yazıyı sve u svemu ile toparla.",
+          "startMs": 7034,
+          "endMs": 12264,
+          "startFrame": 211,
+          "endFrame": 368
+        }
+      ]
+    },
+    {
+      "id": "u34a1_tahmin",
+      "baslik": "2. štaviše vs međutim",
+      "altyaziBaslik": "Aynı yönde pekiştirme: štaviše",
+      "ornekSr": "Plan je jeftin; štaviše, brzo se primenjuje.",
+      "startMs": 12564,
+      "endMs": 37492,
+      "startFrame": 377,
+      "endFrame": 1125,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u34a1_tahmin",
+          "lang": "tr",
+          "text": "Aynı yönde artı eklemek ile karşıt görüş açmak farklı bağlaç ister; şimdi kontrol edelim.",
+          "startMs": 12564,
+          "endMs": 17803,
+          "startFrame": 377,
+          "endFrame": 534
+        },
+        {
+          "index": 4,
+          "sahneId": "u34a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Ucuz, üstelik hızlı hangisi? Birinci: Jeftin je; međutim, brz je. İkinci: Jeftin je; štaviše, brz je. Düşün!",
+          "startMs": 18023,
+          "endMs": 29341,
+          "startFrame": 541,
+          "endFrame": 880
+        },
+        {
+          "index": 5,
+          "sahneId": "u34a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Jeftin je; štaviše, brz je. Olumlu ek kanıtta štaviše parlar.",
+          "startMs": 30891,
+          "endMs": 37192,
+          "startFrame": 927,
+          "endFrame": 1116
+        }
+      ]
+    },
+    {
+      "id": "u34a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "kao prvo · štaviše · iako… ipak · sve u svemu",
+      "ornekSr": "Sve u svemu, ideja je konstruktivna.",
+      "startMs": 37492,
+      "endMs": 49203,
+      "startFrame": 1125,
+      "endFrame": 1477,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u34a1_ozet",
+          "lang": "tr",
+          "text": "Özetle: artı üstüne artı eklerken štaviše, denge kurarken iako…, ipak… kullan.",
+          "startMs": 37492,
+          "endMs": 43925,
+          "startFrame": 1125,
+          "endFrame": 1318
+        },
+        {
+          "index": 7,
+          "sahneId": "u34a1_ozet",
+          "lang": "tr",
+          "text": "Bu dört işareti yerleştirdiğinde her görüş yazısı okunaklı ve ikna edici olur.",
+          "startMs": 44165,
+          "endMs": 48843,
+          "startFrame": 1325,
+          "endFrame": 1465
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u34a1_zaman",
+      "lang": "tr",
+      "text": "Görüş yazısında her paragraf adımını net işaretleyebilirsin: kao prvo açar, štaviše güçlendirir.",
+      "startMs": 220,
+      "endMs": 6794,
+      "startFrame": 7,
+      "endFrame": 204
+    },
+    {
+      "index": 2,
+      "sahneId": "u34a1_zaman",
+      "lang": "tr",
+      "text": "Karşıtlığı iako…, ipak… ile kurup yazıyı sve u svemu ile toparla.",
+      "startMs": 7034,
+      "endMs": 12264,
+      "startFrame": 211,
+      "endFrame": 368
+    },
+    {
+      "index": 3,
+      "sahneId": "u34a1_tahmin",
+      "lang": "tr",
+      "text": "Aynı yönde artı eklemek ile karşıt görüş açmak farklı bağlaç ister; şimdi kontrol edelim.",
+      "startMs": 12564,
+      "endMs": 17803,
+      "startFrame": 377,
+      "endFrame": 534
+    },
+    {
+      "index": 4,
+      "sahneId": "u34a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Ucuz, üstelik hızlı hangisi? Birinci: Jeftin je; međutim, brz je. İkinci: Jeftin je; štaviše, brz je. Düşün!",
+      "startMs": 18023,
+      "endMs": 29341,
+      "startFrame": 541,
+      "endFrame": 880
+    },
+    {
+      "index": 5,
+      "sahneId": "u34a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Jeftin je; štaviše, brz je. Olumlu ek kanıtta štaviše parlar.",
+      "startMs": 30891,
+      "endMs": 37192,
+      "startFrame": 927,
+      "endFrame": 1116
+    },
+    {
+      "index": 6,
+      "sahneId": "u34a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: artı üstüne artı eklerken štaviše, denge kurarken iako…, ipak… kullan.",
+      "startMs": 37492,
+      "endMs": 43925,
+      "startFrame": 1125,
+      "endFrame": 1318
+    },
+    {
+      "index": 7,
+      "sahneId": "u34a1_ozet",
+      "lang": "tr",
+      "text": "Bu dört işareti yerleştirdiğinde her görüş yazısı okunaklı ve ikna edici olur.",
+      "startMs": 44165,
+      "endMs": 48843,
+      "startFrame": 1325,
+      "endFrame": 1465
+    }
+  ]
+}

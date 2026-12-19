@@ -1,0 +1,330 @@
+{
+  "surum": 3,
+  "id": "u36-alt-03-padez-baglac",
+  "unite": "unite-36",
+  "sahneler": [
+    {
+      "id": "u36a3_zaman",
+      "baslik": "1. U31–35 Edat Özeti",
+      "altyaziBaslik": "Lok · Ins · Dat · Gen · Aku tek çizgide",
+      "ornekSr": "Na fakultetu pripadam grupi i nemam problema sa karticom.",
+      "startMs": 220,
+      "endMs": 14502,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Beş Kritik Hâl Eşiği",
+        "etiket": "Edatı gör, hâli söyle",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "na fakultetu",
+            "ornekSr": "Lokativ",
+            "gosterMs": 440
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "pripadati",
+            "ornekSr": "Dativ",
+            "gosterMs": 3461
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "ok",
+            "etiket": "sa karticom",
+            "ornekSr": "Instrumental",
+            "gosterMs": 6482
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "bad",
+            "etiket": "milion dinara",
+            "ornekSr": "Genitiv çoğul",
+            "gosterMs": 9503
+          }
+        ]
+      }
+    },
+    {
+      "id": "u36a3_tahmin",
+      "baslik": "2. Final Hâl Filtresi",
+      "altyaziBaslik": "milion dinara + na kursu",
+      "ornekSr": "Imam milion dinara i učim na kursu.",
+      "startMs": 14502,
+      "endMs": 37117,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ İki hâl hatası",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ milion ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dinari u kursu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14682
+          },
+          {
+            "baslik": "✓ Doğru Genitiv + Lokativ",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ milion ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dinara na kursu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17413
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Bir milyon dinar / kursta\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "milion dinari u kursu"
+            },
+            {
+              "id": "dogru",
+              "metin": "milion dinara na kursu"
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! milion dinara (Genitiv çoğul) ve na kursu (Lokativ).",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! milion sonrası dinara; kurs için u değil na gerekir.",
+          "kilitDurum": "Cevap: milion dinara na kursu",
+          "kilitMesaj": "Cevap: milion dinara na kursu",
+          "soruBasMs": 19777,
+          "geriSayimBasMs": 30315,
+          "geriSayimBitMs": 31865,
+          "cevapBasMs": 31865
+        }
+      }
+    },
+    {
+      "id": "u36a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Lok · Dat · Ins · Gen · Aku",
+      "ornekSr": "Treba uzeti u obzir sve uslove.",
+      "startMs": 37117,
+      "endMs": 46387,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Edatlı",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "na fakultetu · sa tobom · prema izveštaju",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37287
+          },
+          {
+            "baslik": "Miktar & Kalıp",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "milion dinara · uzeti u obzir + Aku",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 39450
+          }
+        ],
+        "ozetBaslik": "PADEŽ FİNAL FİLTRESİ",
+        "ozetGosterMs": 43683,
+        "ozetParcalar": [
+          {
+            "metin": "Lok/Dat",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Ins",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Gen/Aku",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36a3_zaman",
+      "lang": "tr",
+      "text": "Son beş ünitenin tüm hâl kuralları tek çizgide: na fakultetu Lokativ, pripadati Dativ ister.",
+      "startMs": 220,
+      "endMs": 6727
+    },
+    {
+      "index": 2,
+      "sahneId": "u36a3_zaman",
+      "lang": "tr",
+      "text": "sa karticom ve slažem se sa Instrumental, milion dinara ve sve veći broj ise Genitiv alır.",
+      "startMs": 6967,
+      "endMs": 14202
+    },
+    {
+      "index": 3,
+      "sahneId": "u36a3_tahmin",
+      "lang": "tr",
+      "text": "Aynı cümlede iki farklı edat veya miktar kuralını doğru tutmak gerçek B1 refleksidir.",
+      "startMs": 14502,
+      "endMs": 19557
+    },
+    {
+      "index": 4,
+      "sahneId": "u36a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bir milyon dinar ve kursta hangisi? Birinci: milion dinari u kursu. İkinci: milion dinara na kursu. Düşün!",
+      "startMs": 19777,
+      "endMs": 30315
+    },
+    {
+      "index": 5,
+      "sahneId": "u36a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: milion dinara na kursu. Her iki hâl de tam yerinde.",
+      "startMs": 31865,
+      "endMs": 36817
+    },
+    {
+      "index": 6,
+      "sahneId": "u36a3_ozet",
+      "lang": "tr",
+      "text": "Özetle: edatları isimlerden bağımsız değil kalıp olarak hafızada tut.",
+      "startMs": 37117,
+      "endMs": 41123
+    },
+    {
+      "index": 7,
+      "sahneId": "u36a3_ozet",
+      "lang": "tr",
+      "text": "Böylece doğal konuşma hızında duraksamadan her zaman doğru hâl ekini çıkarabilirsin.",
+      "startMs": 41363,
+      "endMs": 46027
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Padež Final Filtresi",
+    "aciklama": "Hâli ve örneği seç.",
+    "gruplar": [
+      {
+        "etiket": "Hâl",
+        "secenekler": [
+          {
+            "id": "ld",
+            "etiket": "Lok / Dat"
+          },
+          {
+            "id": "ig",
+            "etiket": "Ins / Gen"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Birinci"
+          },
+          {
+            "id": "2",
+            "etiket": "İkinci"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ld|1": {
+        "sr": "Učim na kursu i fakultetu.",
+        "cins": "eril",
+        "vurgu": "na kursu",
+        "tr": "Kursta ve fakültede öğreniyorum.",
+        "kural": "na + Lokativ."
+      },
+      "ld|2": {
+        "sr": "Pripadam srednjoj klasi.",
+        "cins": "disil",
+        "vurgu": "srednjoj klasi",
+        "tr": "Orta sınıfa aitim.",
+        "kural": "pripadati + Dativ."
+      },
+      "ig|1": {
+        "sr": "Slažem se sa tvojim stavom.",
+        "cins": "eril",
+        "vurgu": "tvojim stavom",
+        "tr": "Tutumuna katılıyorum.",
+        "kural": "sa + Instrumental."
+      },
+      "ig|2": {
+        "sr": "Sve veći broj ljudi uči.",
+        "cins": "eril",
+        "vurgu": "ljudi",
+        "tr": "Giderek daha çok insan öğreniyor.",
+        "kural": "broj + Genitiv çoğul."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kursta öğreniyorum.",
+        "kelimeler": [
+          "Učim",
+          "na",
+          "kursu."
+        ],
+        "kural": "na + Lokativ."
+      },
+      {
+        "tr": "Giderek daha çok insan öğreniyor.",
+        "kelimeler": [
+          "Sve",
+          "veći",
+          "broj",
+          "ljudi",
+          "uči."
+        ],
+        "kural": "broj + Genitiv çoğul."
+      }
+    ]
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "surum": 3,
+  "id": "u32-para-bankacilik-pasif",
+  "unite": "unite-32",
+  "sahneler": [
+    {
+      "id": "u32_vid_kopru",
+      "baslik": "1. Para Fiillerinde Görünüş",
+      "altyaziBaslik": "štedeti/uštedeti · podizati/podići · uplaćivati/uplatiti",
+      "ornekSr": "Svaki mesec štedim i uspeo sam da uštedim za put.",
+      "startMs": 220,
+      "endMs": 15106,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Bankacılık Görünüş Çiftleri",
+        "etiket": "Süreç ↔ Tamamlanmış işlem",
+        "trParca": "Biriktir / Yatır →",
+        "trFiil": "štedeti / uštedeti",
+        "slotlar": [
+          {
+            "metin": "štedeti",
+            "alt": "biriktir (süreç)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "uštedeti",
+            "alt": "biriktirdi bitti",
+            "rol": "ok",
+            "gosterMs": 4301
+          },
+          {
+            "metin": "uplatiti",
+            "alt": "yatırdı bitti",
+            "rol": "warn",
+            "gosterMs": 8177
+          }
+        ],
+        "parantezBaslik": "trošiti/potrošiti · podizati/podići · otplaćivati/otplatiti",
+        "parantezBasMs": 11757,
+        "parantezBitMs": 13990
+      }
+    },
+    {
+      "id": "u32_pasif_donusum",
+      "baslik": "2. Bankacılıkta Pasif",
+      "altyaziBaslik": "kredit je odobren · transakcija je izvršena",
+      "ornekSr": "Kredit je odobren, a rata je uplaćena na vreme.",
+      "startMs": 15106,
+      "endMs": 27917,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Resmî İşlem Bildirimleri",
+        "durumlar": [
+          {
+            "ms": 15106,
+            "etiket": "Eril Pasif",
+            "aciklama": "kredit / račun / prenos.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "kredit je odobren",
+                "alt": "kredi onaylandı",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "račun je plaćen",
+                "alt": "fatura ödendi",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 21512,
+            "etiket": "Dişil Pasif",
+            "aciklama": "transakcija / uplata / rata.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "uplata je primljena",
+                "alt": "ödeme alındı",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "rata je uplaćena",
+                "alt": "taksit yatırıldı",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u32_gen_tahmin",
+      "baslik": "3. Para ve Büyük Sayılar",
+      "altyaziBaslik": "5+ → Genitiv çoğul (dinara, evra/evra, dolara)",
+      "ornekSr": "Kredit iznosi pet hiljada evra.",
+      "startMs": 27917,
+      "endMs": 50945,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ 5 sonrası yalın çoğul",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Cena je deset ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dolari",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28077
+          },
+          {
+            "baslik": "✓ 5 sonrası Genitiv çoğul",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Cena je deset ",
+                "rol": "notr"
+              },
+              {
+                "metin": "dolara",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 30509
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Fiyat on dolar\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Cena je deset dolari."
+            },
+            {
+              "id": "dogru",
+              "metin": "Cena je deset dolara."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 5 ve üstü sayılar para biriminde Genitiv çoğul alır: dolara.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! dolari Nominativ çoğuldur; deset sonrası dolara gerekir.",
+          "kilitDurum": "Cevap: Cena je deset dolara.",
+          "kilitMesaj": "Cevap: Cena je deset dolara.",
+          "soruBasMs": 33977,
+          "geriSayimBasMs": 43276,
+          "geriSayimBitMs": 44826,
+          "cevapBasMs": 44826
+        }
+      }
+    },
+    {
+      "id": "u32_oran_zaman",
+      "baslik": "4. Orantı ve Sorun Kalıbı",
+      "altyaziBaslik": "što više…, to više… · imati problema sa + Ins",
+      "ornekSr": "Imam problema sa karticom, ali što više štedim, to sam mirniji.",
+      "startMs": 50945,
+      "endMs": 63541,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Bütçe & Sorun İfadeleri",
+        "etiket": "Orantı · Sorun · Taksit",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "što više…",
+            "ornekSr": "ne kadar çok",
+            "gosterMs": 51125
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "ok",
+            "etiket": "to više…",
+            "ornekSr": "o kadar çok",
+            "gosterMs": 53824
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "warn",
+            "etiket": "sa karticom",
+            "ornekSr": "Instrumental",
+            "gosterMs": 56523
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "acc",
+            "etiket": "u ratama",
+            "ornekSr": "taksitle",
+            "gosterMs": 59222
+          }
+        ]
+      }
+    },
+    {
+      "id": "u32_ozet",
+      "baslik": "5. Ünite 32 Özeti",
+      "altyaziBaslik": "vid · pasif · što…, to… · 5+ Genitiv çoğul",
+      "ornekSr": "Uplata od sto evra je primljena.",
+      "startMs": 63541,
+      "endMs": 77540,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "İşlem & Pasif",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "štedeti/uštedeti · kredit je odobren",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 63798
+          },
+          {
+            "baslik": "Orantı & Sayı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "što više…, to… · pet dolara / milion dinara",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 67064
+          }
+        ],
+        "ozetBaslik": "PARA & BANKACILIK SETİ",
+        "ozetGosterMs": 73457,
+        "ozetParcalar": [
+          {
+            "metin": "Vid",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Pasif",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "5+ Genitiv",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u32_vid_kopru",
+      "lang": "tr",
+      "text": "Bankacılık ve bütçe dilinde her işlem çift hâllidir: düzenli štedeti süreçtir, hedefe ulaşıp uštedeti ise sonuçtur.",
+      "startMs": 220,
+      "endMs": 8141
+    },
+    {
+      "index": 2,
+      "sahneId": "u32_vid_kopru",
+      "lang": "tr",
+      "text": "Aynı yapı para çekme ve yatırmada da çalışır: podizati ve podići, uplaćivati ve uplatiti.",
+      "startMs": 8381,
+      "endMs": 14786
+    },
+    {
+      "index": 3,
+      "sahneId": "u32_pasif_donusum",
+      "lang": "tr",
+      "text": "Banka mesajlarında ve e-postalarda edilgen yapı her yerdedir: Kredit je odobren ve Račun je plaćen.",
+      "startMs": 15106,
+      "endMs": 21634
+    },
+    {
+      "index": 4,
+      "sahneId": "u32_pasif_donusum",
+      "lang": "tr",
+      "text": "Dişil işlemlerde ortaç {-na} eki alır: Uplata je primljena ve Transakcija je izvršena.",
+      "startMs": 21874,
+      "endMs": 27597
+    },
+    {
+      "index": 5,
+      "sahneId": "u32_gen_tahmin",
+      "lang": "tr",
+      "text": "Büyük sayılar ve para birimleri söylerken hâl uyumu hemen dikkat çeker; şimdi kısa bir kontrol yapalım.",
+      "startMs": 27917,
+      "endMs": 33757
+    },
+    {
+      "index": 6,
+      "sahneId": "u32_gen_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fiyat on dolar hangisi? Birinci: Cena je deset dolari. İkinci: Cena je deset dolara. Düşün!",
+      "startMs": 33977,
+      "endMs": 43276
+    },
+    {
+      "index": 7,
+      "sahneId": "u32_gen_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Cena je deset dolara. Beş ve üstü sayılar Genitiv çoğul ister.",
+      "startMs": 44826,
+      "endMs": 50625
+    },
+    {
+      "index": 8,
+      "sahneId": "u32_oran_zaman",
+      "lang": "tr",
+      "text": "Finansal plan kurarken Što više štedim, to sam mirniji orantısını kullanabilirsin.",
+      "startMs": 50945,
+      "endMs": 56279
+    },
+    {
+      "index": 9,
+      "sahneId": "u32_oran_zaman",
+      "lang": "tr",
+      "text": "Kart veya hesap sorunu bildirirken Imam problema sa ve Instrumental gelir: sa karticom, sa računom.",
+      "startMs": 56519,
+      "endMs": 63221
+    },
+    {
+      "index": 10,
+      "sahneId": "u32_ozet",
+      "lang": "tr",
+      "text": "Ünite 32 ile banka işlemlerini, kredi konuşmalarını ve büyük tutarları doğal Sırpçayla anlatabilirsin.",
+      "startMs": 63541,
+      "endMs": 69702
+    },
+    {
+      "index": 11,
+      "sahneId": "u32_ozet",
+      "lang": "tr",
+      "text": "Unutma: beş ve üstü para biriminde dinara / dolara / evra, sorunda sa Instrumental!",
+      "startMs": 69942,
+      "endMs": 77180
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Bankacılık B1 Laboratuvarı",
+    "aciklama": "Yapıyı ve tutarı seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "pas",
+            "etiket": "Pasif işlem"
+          },
+          {
+            "id": "sor",
+            "etiket": "Sorun / Sayı"
+          }
+        ]
+      },
+      {
+        "etiket": "Seçim",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Kredi / Dinar"
+          },
+          {
+            "id": "2",
+            "etiket": "Taksit / Dolar"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pas|1": {
+        "sr": "Kredit je odobren juče.",
+        "cins": "eril",
+        "vurgu": "odobren",
+        "tr": "Kredi dün onaylandı.",
+        "kural": "Eril pasif."
+      },
+      "pas|2": {
+        "sr": "Rata je uplaćena na vreme.",
+        "cins": "disil",
+        "vurgu": "uplaćena",
+        "tr": "Taksit zamanında yatırıldı.",
+        "kural": "Dişil pasif."
+      },
+      "sor|1": {
+        "sr": "Imam milion dinara na računu.",
+        "cins": "eril",
+        "vurgu": "dinara",
+        "tr": "Hesapta bir milyon dinarım var.",
+        "kural": "Büyük sayı + Genitiv."
+      },
+      "sor|2": {
+        "sr": "Plaćam u ratama, dvadeset dolara.",
+        "cins": "eril",
+        "vurgu": "dolara",
+        "tr": "Taksitle, yirmi dolar ödüyorum.",
+        "kural": "u ratama · 5+ Genitiv."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kredi dün onaylandı.",
+        "kelimeler": [
+          "Kredit",
+          "je",
+          "odobren",
+          "juče."
+        ],
+        "kural": "Eril pasif ortaç."
+      },
+      {
+        "tr": "Kartımla sorunum var.",
+        "kelimeler": [
+          "Imam",
+          "problema",
+          "sa",
+          "karticom."
+        ],
+        "kural": "sa + Instrumental."
+      }
+    ]
+  }
+}

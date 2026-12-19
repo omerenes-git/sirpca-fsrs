@@ -1,0 +1,319 @@
+{
+  "surum": 3,
+  "id": "u33-alt-03-anonim-gorus",
+  "unite": "unite-33",
+  "sahneler": [
+    {
+      "id": "u33a3_zaman",
+      "baslik": "1. Görüş → Karşı Görüş",
+      "altyaziBaslik": "smatra se da…, međutim…",
+      "ornekSr": "Veruje se da tehnologija pomaže; međutim, postoje i izazovi.",
+      "startMs": 220,
+      "endMs": 13473,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Dengeli Toplum Yorumu",
+        "etiket": "Nesnel açılış + karşı denge",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "smatra se da",
+            "ornekSr": "düşünülüyor",
+            "gosterMs": 424
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "ok",
+            "etiket": "veruje se da",
+            "ornekSr": "inanılıyor",
+            "gosterMs": 4161
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "warn",
+            "etiket": "međutim,",
+            "ornekSr": "ne var ki",
+            "gosterMs": 7899
+          }
+        ]
+      }
+    },
+    {
+      "id": "u33a3_tahmin",
+      "baslik": "2. Veruje se da + Virgül & se",
+      "altyaziBaslik": "Veruje se da (Se veruje değil)",
+      "ornekSr": "Veruje se da su reforme potrebne.",
+      "startMs": 13473,
+      "endMs": 37494,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ se başta duruyor",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Se veruje",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " da je važno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13657
+          },
+          {
+            "baslik": "✓ se 2. konumda",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Veruje se",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " da je važno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16449
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Önemli olduğuna inanılıyor\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Se veruje da je važno."
+            },
+            {
+              "id": "dogru",
+              "metin": "Veruje se da je važno."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Wackernagel gereği klitik se ikinci sıradadır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! se cümle başında kalamaz; Veruje se da gerekir.",
+          "kilitDurum": "Cevap: Veruje se da je važno.",
+          "kilitMesaj": "Cevap: Veruje se da je važno.",
+          "soruBasMs": 19881,
+          "geriSayimBasMs": 29640,
+          "geriSayimBitMs": 31190,
+          "cevapBasMs": 31190
+        }
+      }
+    },
+    {
+      "id": "u33a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "smatra se / govori se / veruje se da + međutim",
+      "ornekSr": "Smatra se da je dijalog ključan; međutim, traži strpljenje.",
+      "startMs": 37494,
+      "endMs": 48854,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Toplum Görüşü",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "smatra se / govori se / veruje se da",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37702
+          },
+          {
+            "baslik": "Karşı Argüman",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "međutim, ... (ne var ki)",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 40353
+          }
+        ],
+        "ozetBaslik": "DENGELİ GÖRÜŞ",
+        "ozetGosterMs": 45541,
+        "ozetParcalar": [
+          {
+            "metin": "veruje se da",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "međutim",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u33a3_zaman",
+      "lang": "tr",
+      "text": "Toplumsal bir konuyu tarafsız açarken smatra se da, govori se da veya veruje se da kullanılır.",
+      "startMs": 220,
+      "endMs": 6789
+    },
+    {
+      "index": 2,
+      "sahneId": "u33a3_zaman",
+      "lang": "tr",
+      "text": "Karşı bakış açısını eklemek için noktalı virgül ya da virgülden sonra međutim en şık B1 geçişidir.",
+      "startMs": 7029,
+      "endMs": 13173
+    },
+    {
+      "index": 3,
+      "sahneId": "u33a3_tahmin",
+      "lang": "tr",
+      "text": "Anonim görüş kalıplarında en kritik refleks se zamirinin fiilden sonra gelmesidir; kontrol edelim.",
+      "startMs": 13473,
+      "endMs": 19661
+    },
+    {
+      "index": 4,
+      "sahneId": "u33a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Önemli olduğuna inanılıyor hangisi? Birinci: Se veruje da je važno. İkinci: Veruje se da je važno. Düşün!",
+      "startMs": 19881,
+      "endMs": 29640
+    },
+    {
+      "index": 5,
+      "sahneId": "u33a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Veruje se da je važno. Her zaman smatra se, govori se, veruje se.",
+      "startMs": 31190,
+      "endMs": 37194
+    },
+    {
+      "index": 6,
+      "sahneId": "u33a3_ozet",
+      "lang": "tr",
+      "text": "Görüş yazılarında bu iki adımı birleştir: önce genel kanıyı ver, sonra međutim ile diğer yüzü göster.",
+      "startMs": 37494,
+      "endMs": 44361
+    },
+    {
+      "index": 7,
+      "sahneId": "u33a3_ozet",
+      "lang": "tr",
+      "text": "Bu ritim yazına hem nesnellik hem olgun bir tartışma gücü kazandırır.",
+      "startMs": 44601,
+      "endMs": 48494
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Anonim Görüş Anahtarı",
+    "aciklama": "Açılışı ve devamı seç.",
+    "gruplar": [
+      {
+        "etiket": "Açılış",
+        "secenekler": [
+          {
+            "id": "sm",
+            "etiket": "smatra se"
+          },
+          {
+            "id": "ve",
+            "etiket": "veruje se"
+          }
+        ]
+      },
+      {
+        "etiket": "Denge",
+        "secenekler": [
+          {
+            "id": "tek",
+            "etiket": "Düz"
+          },
+          {
+            "id": "kar",
+            "etiket": "+ međutim"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "sm|tek": {
+        "sr": "Smatra se da je zakon pravedan.",
+        "cins": "eril",
+        "vurgu": "Smatra se da",
+        "tr": "Yasanın adil olduğu düşünülüyor.",
+        "kural": "Nesnel yargı."
+      },
+      "sm|kar": {
+        "sr": "Smatra se da pomaže; međutim, skupo je.",
+        "cins": "notr",
+        "vurgu": "međutim",
+        "tr": "Yardım ettiği düşünülüyor; ancak pahalı.",
+        "kural": "Karşı denge."
+      },
+      "ve|tek": {
+        "sr": "Veruje se da solidarnost jača društvo.",
+        "cins": "disil",
+        "vurgu": "Veruje se da",
+        "tr": "Dayanışmanın toplumu güçlendirdiğine inanılıyor.",
+        "kural": "Anonim kanı."
+      },
+      "ve|kar": {
+        "sr": "Veruje se da je lako; međutim, nije.",
+        "cins": "notr",
+        "vurgu": "međutim",
+        "tr": "Kolay olduğuna inanılıyor; ne var ki değil.",
+        "kural": "Karşı argüman."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Dayanışmanın toplumu güçlendirdiğine inanılıyor.",
+        "kelimeler": [
+          "Veruje",
+          "se",
+          "da",
+          "solidarnost",
+          "jača",
+          "društvo."
+        ],
+        "kural": "se 2. konumda."
+      },
+      {
+        "tr": "Yasa iyi; ancak zaman alıyor.",
+        "kelimeler": [
+          "Zakon",
+          "je",
+          "dobar;",
+          "međutim,",
+          "traži",
+          "vreme."
+        ],
+        "kural": "međutim karşıtlık."
+      }
+    ]
+  }
+}

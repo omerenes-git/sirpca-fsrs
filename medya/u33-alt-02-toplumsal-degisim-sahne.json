@@ -1,0 +1,335 @@
+{
+  "surum": 3,
+  "id": "u33-alt-02-toplumsal-degisim",
+  "unite": "unite-33",
+  "sahneler": [
+    {
+      "id": "u33a2_donusum",
+      "baslik": "1. broj + Genitiv Çoğul",
+      "altyaziBaslik": "Tekil fiil uyumu · isim Genitiv çoğul",
+      "ornekSr": "Sve veći broj studenata uči strane jezike.",
+      "startMs": 220,
+      "endMs": 14510,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Sayısal Eğilim Kalıbı",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "sve veći broj",
+            "aciklama": "Artış bildirir; isim Genitiv çoğul.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Sve veći broj",
+                "alt": "tekil özne",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "mladih putuje.",
+                "alt": "Gen ç. + tekil fiil",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 7365,
+            "etiket": "sve manji broj",
+            "aciklama": "Azalış bildirir; isim Genitiv çoğul.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Sve manji broj",
+                "alt": "tekil özne",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "ljudi čita štampu.",
+                "alt": "Gen ç. + tekil fiil",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u33a2_tahmin",
+      "baslik": "2. broj + Yalın Çoğul Tuzağı",
+      "altyaziBaslik": "broj studenata (broj studenti değil)",
+      "ornekSr": "Sve veći broj studenata radi od kuće.",
+      "startMs": 14510,
+      "endMs": 39382,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yalın çoğul studenti",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Sve veći broj ",
+                "rol": "notr"
+              },
+              {
+                "metin": "studenti",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " putuje.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14711
+          },
+          {
+            "baslik": "✓ Genitiv çoğul studenata",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Sve veći broj ",
+                "rol": "notr"
+              },
+              {
+                "metin": "studenata",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " putuje.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17765
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Giderek daha çok öğrenci seyahat ediyor\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sve veći broj studenti putuje."
+            },
+            {
+              "id": "dogru",
+              "metin": "Sve veći broj studenata putuje."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! broj her zaman Genitiv çoğul alır: studenata.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! studenti Nominativdir; broj sonrası studenata gerekir.",
+          "kilitDurum": "Cevap: Sve veći broj studenata putuje.",
+          "kilitMesaj": "Cevap: Sve veći broj studenata putuje.",
+          "soruBasMs": 20445,
+          "geriSayimBasMs": 32189,
+          "geriSayimBitMs": 33739,
+          "cevapBasMs": 33739
+        }
+      }
+    },
+    {
+      "id": "u33a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sve veći / manji broj + Genitiv çoğul",
+      "ornekSr": "Sve manji broj porodica živi u selima.",
+      "startMs": 39382,
+      "endMs": 49686,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Artış",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "sve veći broj mladih / studenata",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 39571
+          },
+          {
+            "baslik": "Azalış",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "sve manji broj ljudi / porodica",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 41975
+          }
+        ],
+        "ozetBaslik": "EĞİLİM FORMÜLÜ",
+        "ozetGosterMs": 46681,
+        "ozetParcalar": [
+          {
+            "metin": "broj (tekil)",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "+ Gen çoğul",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u33a2_donusum",
+      "lang": "tr",
+      "text": "Toplumsal eğilim anlatan sve veći broj ifadesinde asıl özne broj olduğu için fiil çoğunlukla tekil çekilir.",
+      "startMs": 220,
+      "endMs": 7430
+    },
+    {
+      "index": 2,
+      "sahneId": "u33a2_donusum",
+      "lang": "tr",
+      "text": "Arkasındaki çoğul isim ise mutlaka Genitiv hâline girer: broj mladih, broj studenata, broj ljudi.",
+      "startMs": 7670,
+      "endMs": 14210
+    },
+    {
+      "index": 3,
+      "sahneId": "u33a2_tahmin",
+      "lang": "tr",
+      "text": "Ölçü ve sayı bildiren broj sözcüğü arkasındaki ismin hâlini belirler; hemen test edelim.",
+      "startMs": 14510,
+      "endMs": 20225
+    },
+    {
+      "index": 4,
+      "sahneId": "u33a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Giderek daha çok öğrenci seyahat ediyor hangisi? Birinci: Sve veći broj studenti putuje. İkinci: Sve veći broj studenata putuje. Düşün!",
+      "startMs": 20445,
+      "endMs": 32189
+    },
+    {
+      "index": 5,
+      "sahneId": "u33a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Sve veći broj studenata putuje. İsim daima Genitiv çoğuldur.",
+      "startMs": 33739,
+      "endMs": 39082
+    },
+    {
+      "index": 6,
+      "sahneId": "u33a2_ozet",
+      "lang": "tr",
+      "text": "Bu yapı gazete ve denemelerde demografik ve sosyal değişimleri özetlemenin standart yoludur.",
+      "startMs": 39382,
+      "endMs": 44485
+    },
+    {
+      "index": 7,
+      "sahneId": "u33a2_ozet",
+      "lang": "tr",
+      "text": "Fiili tekil tutup arkasındaki ismi Genitiv çoğula çektiğinde cümlen hemen doğal duyulur.",
+      "startMs": 44725,
+      "endMs": 49326
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sayısal Eğilim Anahtarı",
+    "aciklama": "Yönü ve grubu seç.",
+    "gruplar": [
+      {
+        "etiket": "Yön",
+        "secenekler": [
+          {
+            "id": "art",
+            "etiket": "sve veći"
+          },
+          {
+            "id": "az",
+            "etiket": "sve manji"
+          }
+        ]
+      },
+      {
+        "etiket": "Grup",
+        "secenekler": [
+          {
+            "id": "g",
+            "etiket": "Gençler"
+          },
+          {
+            "id": "p",
+            "etiket": "Aileler"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "art|g": {
+        "sr": "Sve veći broj mladih uči online.",
+        "cins": "eril",
+        "vurgu": "mladih",
+        "tr": "Giderek daha çok genç çevrim içi öğreniyor.",
+        "kural": "Genitiv çoğul."
+      },
+      "art|p": {
+        "sr": "Sve veći broj porodica štedi.",
+        "cins": "disil",
+        "vurgu": "porodica",
+        "tr": "Giderek daha çok aile tasarruf ediyor.",
+        "kural": "Genitiv çoğul."
+      },
+      "az|g": {
+        "sr": "Sve manji broj mladih gleda TV.",
+        "cins": "eril",
+        "vurgu": "Sve manji broj",
+        "tr": "Giderek daha az genç TV izliyor.",
+        "kural": "Tekil fiil gleda."
+      },
+      "az|p": {
+        "sr": "Sve manji broj porodica ostaje.",
+        "cins": "disil",
+        "vurgu": "porodica",
+        "tr": "Giderek daha az aile kalıyor.",
+        "kural": "Tekil fiil ostaje."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Giderek daha çok genç çevrim içi öğreniyor.",
+        "kelimeler": [
+          "Sve",
+          "veći",
+          "broj",
+          "mladih",
+          "uči",
+          "online."
+        ],
+        "kural": "broj + Genitiv çoğul."
+      },
+      {
+        "tr": "Giderek daha az insan gazete okuyor.",
+        "kelimeler": [
+          "Sve",
+          "manji",
+          "broj",
+          "ljudi",
+          "čita",
+          "novine."
+        ],
+        "kural": "sve manji broj + Gen."
+      }
+    ]
+  }
+}

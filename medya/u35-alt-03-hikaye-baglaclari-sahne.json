@@ -1,0 +1,330 @@
+{
+  "surum": 3,
+  "id": "u35-alt-03-hikaye-baglaclari",
+  "unite": "unite-35",
+  "sahneler": [
+    {
+      "id": "u35a3_zaman",
+      "baslik": "1. Anlatı Atmosferi",
+      "altyaziBaslik": "Zaman → Sürpriz → Duygu → Sonuç",
+      "ornekSr": "Mirno smo sedeli, a odjednom je udario grom; srećom, brzo je stalo.",
+      "startMs": 220,
+      "endMs": 14265,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Anıyı Canlandıran Zarflar",
+        "etiket": "Okuyucuyu sahnenin içine al",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "mirno / tiho",
+            "ornekSr": "sakinlik",
+            "gosterMs": 436
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "bad",
+            "etiket": "odjednom",
+            "ornekSr": "dönemeç",
+            "gosterMs": 3407
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "warn",
+            "etiket": "srećom",
+            "ornekSr": "neyse ki",
+            "gosterMs": 6378
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "konačno",
+            "ornekSr": "kapanış",
+            "gosterMs": 9349
+          }
+        ]
+      }
+    },
+    {
+      "id": "u35a3_tahmin",
+      "baslik": "2. odjednom Klitik Yeri",
+      "altyaziBaslik": "Odjednom je (Odjednom počela je değil)",
+      "ornekSr": "Odjednom je počela jaka oluja.",
+      "startMs": 14265,
+      "endMs": 39611,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Klitik 3. sıraya kaydı",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Odjednom počela ",
+                "rol": "notr"
+              },
+              {
+                "metin": "je",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " oluja.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14450
+          },
+          {
+            "baslik": "✓ Zarf + klitik 2. sıra",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Odjednom ",
+                "rol": "notr"
+              },
+              {
+                "metin": "je",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " počela oluja.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17269
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Aniden fırtına başladı\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Odjednom počela je oluja."
+            },
+            {
+              "id": "dogru",
+              "metin": "Odjednom je počela oluja."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Odjednom cümle başında ilk vurgulu ögedir; je hemen 2. sıraya gelir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Zarf varken yardımcı fiil je 3. sıraya kayamaz.",
+          "kilitDurum": "Cevap: Odjednom je počela oluja.",
+          "kilitMesaj": "Cevap: Odjednom je počela oluja.",
+          "soruBasMs": 20232,
+          "geriSayimBasMs": 30585,
+          "geriSayimBitMs": 32135,
+          "cevapBasMs": 32135
+        }
+      }
+    },
+    {
+      "id": "u35a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Zarf + klitik (2. sıra) + fiil",
+      "ornekSr": "Konačno smo stigli kući i osetili olakšanje.",
+      "startMs": 39611,
+      "endMs": 49749,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Dönemeç",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "odjednom je · iznenada je · najednom je",
+                "rol": "bad"
+              }
+            ],
+            "gosterMs": 39797
+          },
+          {
+            "baslik": "Kapanış",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "srećom, ... · konačno smo · najzad smo",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42162
+          }
+        ],
+        "ozetBaslik": "HİKÂYE RİTMİ",
+        "ozetGosterMs": 46792,
+        "ozetParcalar": [
+          {
+            "metin": "Zarf",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Klitik 2.",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Atmosfer",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u35a3_zaman",
+      "lang": "tr",
+      "text": "Sade bir anıyı canlı hikâyeye çeviren şey zarflardır: mirno, tiho, lagano atmosfer kurar.",
+      "startMs": 220,
+      "endMs": 6812
+    },
+    {
+      "index": 2,
+      "sahneId": "u35a3_zaman",
+      "lang": "tr",
+      "text": "Dönemeçte odjednom ya da iznenada, ferahlamada ise srećom ve konačno devreye girer.",
+      "startMs": 7052,
+      "endMs": 13965
+    },
+    {
+      "index": 3,
+      "sahneId": "u35a3_tahmin",
+      "lang": "tr",
+      "text": "Hikâye zarfları cümle başına gelince klitik yardımcı fiili hemen kendi arkasına çeker; kontrol edelim.",
+      "startMs": 14265,
+      "endMs": 20012
+    },
+    {
+      "index": 4,
+      "sahneId": "u35a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Aniden fırtına başladı hangisi? Birinci: Odjednom počela je oluja. İkinci: Odjednom je počela oluja. Düşün!",
+      "startMs": 20232,
+      "endMs": 30585
+    },
+    {
+      "index": 5,
+      "sahneId": "u35a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Odjednom je počela oluja. Aynı düzen iznenada je, konačno smo için de geçerlidir.",
+      "startMs": 32135,
+      "endMs": 39311
+    },
+    {
+      "index": 6,
+      "sahneId": "u35a3_ozet",
+      "lang": "tr",
+      "text": "Bu zarflarla başlattığın her cümlede Wackernagel kuralını hatırla: zarf gelir, klitik hemen peşinden!",
+      "startMs": 39611,
+      "endMs": 45614
+    },
+    {
+      "index": 7,
+      "sahneId": "u35a3_ozet",
+      "lang": "tr",
+      "text": "Böylece hikâyen hem sürükleyici hem kusursuz ritimli okunur.",
+      "startMs": 45854,
+      "endMs": 49389
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hikâye Zarfı & Klitik",
+    "aciklama": "Dönemi ve duyguyu seç.",
+    "gruplar": [
+      {
+        "etiket": "Dönemeç",
+        "secenekler": [
+          {
+            "id": "odj",
+            "etiket": "odjednom"
+          },
+          {
+            "id": "kon",
+            "etiket": "konačno"
+          }
+        ]
+      },
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "sg",
+            "etiket": "Fırtına"
+          },
+          {
+            "id": "mi",
+            "etiket": "Biz"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "odj|sg": {
+        "sr": "Odjednom je počela oluja.",
+        "cins": "disil",
+        "vurgu": "Odjednom je",
+        "tr": "Aniden fırtına başladı.",
+        "kural": "Zarf + je 2. sıra."
+      },
+      "odj|mi": {
+        "sr": "Odjednom smo ugledali svetlo.",
+        "cins": "notr",
+        "vurgu": "Odjednom smo",
+        "tr": "Aniden ışık gördük.",
+        "kural": "Zarf + smo 2. sıra."
+      },
+      "kon|sg": {
+        "sr": "Konačno je stala kiša.",
+        "cins": "disil",
+        "vurgu": "Konačno je",
+        "tr": "Sonunda yağmur durdu.",
+        "kural": "Zarf + je 2. sıra."
+      },
+      "kon|mi": {
+        "sr": "Konačno smo stigli kući.",
+        "cins": "eril",
+        "vurgu": "Konačno smo",
+        "tr": "Sonunda eve vardık.",
+        "kural": "Zarf + smo 2. sıra."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Aniden fırtına başladı.",
+        "kelimeler": [
+          "Odjednom",
+          "je",
+          "počela",
+          "oluja."
+        ],
+        "kural": "je hemen zarftan sonra."
+      },
+      {
+        "tr": "Sonunda eve vardık.",
+        "kelimeler": [
+          "Konačno",
+          "smo",
+          "stigli",
+          "kući."
+        ],
+        "kural": "smo hemen zarftan sonra."
+      }
+    ]
+  }
+}

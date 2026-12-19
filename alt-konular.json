@@ -6032,6 +6032,918 @@
           }
         ]
       }
+    ],
+    "unite-31": [
+      {
+        "id": "u31-alt-01-egitim-gorunus",
+        "unite": "unite-31",
+        "sira": 1,
+        "kisaBaslik": "1. Eğitim Görünüşü",
+        "baslik": "Eğitim fiillerinde görünüş (vid): nesvršeni ↔ svršeni",
+        "altBaslik": "učiti/naučiti · čitati/pročitati · polagati/položiti · upisivati/upisati",
+        "sureMs": 48091,
+        "mp3": "./medya/u31-alt-01-egitim-gorunus.mp3",
+        "timelineUrl": "./medya/u31-alt-01-egitim-gorunus-timeline.json",
+        "veriUrl": "./medya/u31-alt-01-egitim-gorunus-sahne.json",
+        "mp3Bayt": 385197,
+        "konuBaslikEs": [
+          "2) Eğitim Fiillerinde Görünüş"
+        ],
+        "kuralEs": [
+          "Eğitim fiillerinde görünüş (vid): nesvršeni ↔ svršeni"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(učiti|naučiti|polagati|položiti|pročitati|napisati|upisati)\\b",
+        "bolumler": [
+          {
+            "id": "u31a1_kopru",
+            "baslik": "1. Dört Çekirdek Eğitim Çifti",
+            "startMs": 220,
+            "endMs": 15005,
+            "ornekSr": "Učio sam ceo dan i konačno sam naučio lekciju."
+          },
+          {
+            "id": "u31a1_tahmin",
+            "baslik": "2. Sınava Girmek vs Geçmek",
+            "startMs": 15005,
+            "endMs": 39238,
+            "ornekSr": "Položio sam ispit iz srpskog."
+          },
+          {
+            "id": "u31a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 39238,
+            "endMs": 48091,
+            "ornekSr": "Pročitao sam knjigu i napisao esej."
+          }
+        ]
+      },
+      {
+        "id": "u31-alt-02-egitim-lokativ",
+        "unite": "unite-31",
+        "sira": 2,
+        "kisaBaslik": "2. u / na Eğitim",
+        "baslik": "Lokativ ile eğitim aşamaları (u / na)",
+        "altBaslik": "u vrtiću / školi / gimnaziji · na fakultetu / masteru / kursu",
+        "sureMs": 47910,
+        "mp3": "./medya/u31-alt-02-egitim-lokativ.mp3",
+        "timelineUrl": "./medya/u31-alt-02-egitim-lokativ-timeline.json",
+        "veriUrl": "./medya/u31-alt-02-egitim-lokativ-sahne.json",
+        "mp3Bayt": 383853,
+        "konuBaslikEs": [
+          "4) Eğitim Aşamaları — Lokativ"
+        ],
+        "kuralEs": [
+          "Lokativ ile eğitim aşamaları (u / na)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(vrtiću|školi|gimnaziji|fakultetu|masteru|doktoratu|kursu)\\b",
+        "bolumler": [
+          {
+            "id": "u31a2_donusum",
+            "baslik": "1. u ve na Grupları",
+            "startMs": 220,
+            "endMs": 13807,
+            "ornekSr": "Ona je u gimnaziji, a on je na masteru."
+          },
+          {
+            "id": "u31a2_tahmin",
+            "baslik": "2. na kursu Tuzağı",
+            "startMs": 13807,
+            "endMs": 37912,
+            "ornekSr": "Upoznao sam ga na kursu srpskog."
+          },
+          {
+            "id": "u31a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 37912,
+            "endMs": 47910,
+            "ornekSr": "Sutra sam na predavanju u učionici."
+          }
+        ]
+      },
+      {
+        "id": "u31-alt-03-da-bi-se-sve-dok",
+        "unite": "unite-31",
+        "sira": 3,
+        "kisaBaslik": "3. da bi se & sve dok",
+        "baslik": "Kişisiz amaç, şart ve karşıtlık (da bi se / sve dok / bez obzira na to što)",
+        "altBaslik": "da bi se + -lo · sve dok ne · bez obzira na to što",
+        "sureMs": 49730,
+        "mp3": "./medya/u31-alt-03-da-bi-se-sve-dok.mp3",
+        "timelineUrl": "./medya/u31-alt-03-da-bi-se-sve-dok-timeline.json",
+        "veriUrl": "./medya/u31-alt-03-da-bi-se-sve-dok-sahne.json",
+        "mp3Bayt": 398445,
+        "konuBaslikEs": [
+          "3) Kişisiz Amaç Yapısı",
+          "5) Şart ve Karşıtlık Bağlaçları"
+        ],
+        "kuralEs": [
+          "Kişisiz amaç, şart ve karşıtlık (da bi se / sve dok / bez obzira na to što)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(da bi se|sve dok|bez obzira na to što)\\b",
+        "bolumler": [
+          {
+            "id": "u31a3_zaman",
+            "baslik": "1. Üç İleri B1 Bağlacı",
+            "startMs": 220,
+            "endMs": 12656,
+            "ornekSr": "Vežbam sve dok ne zapamtim reč, bez obzira na to što je duga."
+          },
+          {
+            "id": "u31a3_tahmin",
+            "baslik": "2. da bi se Ortaç Uyumu",
+            "startMs": 12656,
+            "endMs": 38084,
+            "ornekSr": "Da bi se razumelo pravilo, treba primer."
+          },
+          {
+            "id": "u31a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 38084,
+            "endMs": 49730,
+            "ornekSr": "Bez obzira na to što je teško, ne odustajem."
+          }
+        ]
+      },
+      {
+        "id": "u31-alt-04-egitim-relativ",
+        "unite": "unite-31",
+        "sira": 4,
+        "kisaBaslik": "4. Eğitim Relativ",
+        "baslik": "İlgi zamirleri (koji / koja / koje) — eğitim bağlamı",
+        "altBaslik": "predmet koji volim · lekcija koju učim · predavanje koje slušam",
+        "sureMs": 46101,
+        "mp3": "./medya/u31-alt-04-egitim-relativ.mp3",
+        "timelineUrl": "./medya/u31-alt-04-egitim-relativ-timeline.json",
+        "veriUrl": "./medya/u31-alt-04-egitim-relativ-sahne.json",
+        "mp3Bayt": 369261,
+        "konuBaslikEs": [],
+        "kuralEs": [
+          "İlgi zamirleri (koji / koja / koje) — eğitim bağlamı"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(koji|koja|koje|koju|kojeg)\\b",
+        "bolumler": [
+          {
+            "id": "u31a4_kopru",
+            "baslik": "1. Üç Cinsiyet Eğitim Örneği",
+            "startMs": 220,
+            "endMs": 12722,
+            "ornekSr": "Lekcija koju danas učimo je jasna."
+          },
+          {
+            "id": "u31a4_tahmin",
+            "baslik": "2. Canlı Eril Relativ Tuzağı",
+            "startMs": 12722,
+            "endMs": 35596,
+            "ornekSr": "Profesor kojeg slušam predaje jasno."
+          },
+          {
+            "id": "u31a4_ozet",
+            "baslik": "3. Özet",
+            "startMs": 35596,
+            "endMs": 46101,
+            "ornekSr": "Predmet koji najviše volim je istorija."
+          }
+        ]
+      }
+    ],
+    "unite-32": [
+      {
+        "id": "u32-alt-01-para-vid-pasif",
+        "unite": "unite-32",
+        "sira": 1,
+        "kisaBaslik": "1. Para Vid & Pasif",
+        "baslik": "Para fiillerinde görünüş (vid) ve bankacılık pasifi",
+        "altBaslik": "uplaćivati/uplatiti · podizati/podići · odobren / izvršena",
+        "sureMs": 44043,
+        "mp3": "./medya/u32-alt-01-para-vid-pasif.mp3",
+        "timelineUrl": "./medya/u32-alt-01-para-vid-pasif-timeline.json",
+        "veriUrl": "./medya/u32-alt-01-para-vid-pasif-sahne.json",
+        "mp3Bayt": 352941,
+        "konuBaslikEs": [
+          "2) Para Fiillerinde Görünüş",
+          "3) Bankacılık ve Edilgen Yapı"
+        ],
+        "kuralEs": [
+          "Para fiillerinde görünüş (vid) ve bankacılık pasifi"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(štedeti|uštedeti|uplatiti|podići|odobren|izvršena|plaćen)\\b",
+        "bolumler": [
+          {
+            "id": "u32a1_donusum",
+            "baslik": "1. Etken Çift → Pasif Mesaj",
+            "startMs": 220,
+            "endMs": 11552,
+            "ornekSr": "Uplatio sam kiriju i uplata je primljena."
+          },
+          {
+            "id": "u32a1_tahmin",
+            "baslik": "2. Dişil İşlem Pasifi Tuzağı",
+            "startMs": 11552,
+            "endMs": 32993,
+            "ornekSr": "Transakcija je uspešno izvršena."
+          },
+          {
+            "id": "u32a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 32993,
+            "endMs": 44043,
+            "ornekSr": "Prenos novca je završen."
+          }
+        ]
+      },
+      {
+        "id": "u32-alt-02-orantili-sorun",
+        "unite": "unite-32",
+        "sira": 2,
+        "kisaBaslik": "2. Orantı & Sorun",
+        "baslik": "Orantısal yapı (što više…, to više…) ve sorun/taksit hâlleri",
+        "altBaslik": "što manje…, to bolje · imati problema sa + Ins · u ratama",
+        "sureMs": 45071,
+        "mp3": "./medya/u32-alt-02-orantili-sorun.mp3",
+        "timelineUrl": "./medya/u32-alt-02-orantili-sorun-timeline.json",
+        "veriUrl": "./medya/u32-alt-02-orantili-sorun-sahne.json",
+        "mp3Bayt": 361005,
+        "konuBaslikEs": [
+          "4) Orantısal Yapı",
+          "5) Sorun Kalıpları"
+        ],
+        "kuralEs": [
+          "Orantısal yapı (što više…, to više…) ve sorun/taksit hâlleri"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(što više|to više|imati problema sa|u ratama|karticom)\\b",
+        "bolumler": [
+          {
+            "id": "u32a2_kopru",
+            "baslik": "1. Üç Finans Kalıbı",
+            "startMs": 220,
+            "endMs": 12886,
+            "ornekSr": "Plaćam u ratama i nemam problema sa računom."
+          },
+          {
+            "id": "u32a2_tahmin",
+            "baslik": "2. sa + Instrumental Tuzağı",
+            "startMs": 12886,
+            "endMs": 35444,
+            "ornekSr": "Imam problema sa karticom."
+          },
+          {
+            "id": "u32a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 35444,
+            "endMs": 45071,
+            "ornekSr": "Što manje trošim, to više štedim."
+          }
+        ]
+      },
+      {
+        "id": "u32-alt-03-para-sayilar-gen",
+        "unite": "unite-32",
+        "sira": 3,
+        "kisaBaslik": "3. Para & Genitiv",
+        "baslik": "Para birimleri ve büyük sayılar (Genitiv çekimi)",
+        "altBaslik": "2–4 Genitiv tekil · 5+, hiljada, milion → Genitiv çoğul",
+        "sureMs": 49321,
+        "mp3": "./medya/u32-alt-03-para-sayilar-gen.mp3",
+        "timelineUrl": "./medya/u32-alt-03-para-sayilar-gen-timeline.json",
+        "veriUrl": "./medya/u32-alt-03-para-sayilar-gen-sahne.json",
+        "mp3Bayt": 395181,
+        "konuBaslikEs": [],
+        "kuralEs": [
+          "Para birimleri ve büyük sayılar (Genitiv çekimi)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(dinara|dolara|evra|milion|hiljada|hiljade)\\b",
+        "bolumler": [
+          {
+            "id": "u32a3_zaman",
+            "baslik": "1. Sayı Aralıkları",
+            "startMs": 220,
+            "endMs": 15291,
+            "ornekSr": "Uštedeo sam dve hiljade evra i petsto dinara."
+          },
+          {
+            "id": "u32a3_tahmin",
+            "baslik": "2. milion + Genitiv Tuzağı",
+            "startMs": 15291,
+            "endMs": 39605,
+            "ornekSr": "Projekat košta milion dinara."
+          },
+          {
+            "id": "u32a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 39605,
+            "endMs": 49321,
+            "ornekSr": "Iznos je trista evra."
+          }
+        ]
+      }
+    ],
+    "unite-33": [
+      {
+        "id": "u33-alt-01-pripadati-soyut",
+        "unite": "unite-33",
+        "sira": 1,
+        "kisaBaslik": "1. pripadati & -ost",
+        "baslik": "Pripadati + Dativ ve soyut isimlerde cinsiyet uyumu",
+        "altBaslik": "pripadati srednjoj klasi · -ost (dişil) · -stvo (nötr)",
+        "sureMs": 46507,
+        "mp3": "./medya/u33-alt-01-pripadati-soyut.mp3",
+        "timelineUrl": "./medya/u33-alt-01-pripadati-soyut-timeline.json",
+        "veriUrl": "./medya/u33-alt-01-pripadati-soyut-sahne.json",
+        "mp3Bayt": 372525,
+        "konuBaslikEs": [
+          "2) ‘Pripadati + Dativ’",
+          "3) Soyut İsimler ve Cinsiyet"
+        ],
+        "kuralEs": [
+          "Pripadati + Dativ ve soyut isimlerde cinsiyet uyumu"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(pripadati|pripadam|jednakost|nezaposlenost|siromaštvo|ravnopravnost)\\b",
+        "bolumler": [
+          {
+            "id": "u33a1_kopru",
+            "baslik": "1. Dativ & Soyut Ekler",
+            "startMs": 220,
+            "endMs": 11465,
+            "ornekSr": "Ova sloboda pripada svakom građaninu."
+          },
+          {
+            "id": "u33a1_tahmin",
+            "baslik": "2. -ost Sıfat Tuzağı",
+            "startMs": 11465,
+            "endMs": 35979,
+            "ornekSr": "Visoka nezaposlenost je ozbiljan problem."
+          },
+          {
+            "id": "u33a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 35979,
+            "endMs": 46507,
+            "ornekSr": "Ekonomsko siromaštvo smanjuje jednakost."
+          }
+        ]
+      },
+      {
+        "id": "u33-alt-02-toplumsal-degisim",
+        "unite": "unite-33",
+        "sira": 2,
+        "kisaBaslik": "2. Toplumsal Değişim",
+        "baslik": "Toplumsal değişim ifadeleri (sve veći / sve manji broj + Genitiv)",
+        "altBaslik": "giderek büyüyen / küçülen sayı + Genitiv çoğul",
+        "sureMs": 49686,
+        "mp3": "./medya/u33-alt-02-toplumsal-degisim.mp3",
+        "timelineUrl": "./medya/u33-alt-02-toplumsal-degisim-timeline.json",
+        "veriUrl": "./medya/u33-alt-02-toplumsal-degisim-sahne.json",
+        "mp3Bayt": 398061,
+        "konuBaslikEs": [
+          "4) Toplumsal Değişim İfadeleri"
+        ],
+        "kuralEs": [
+          "Toplumsal değişim ifadeleri (sve veći / sve manji broj + Genitiv)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(sve veći broj|sve manji broj|broj mladih|broj ljudi)\\b",
+        "bolumler": [
+          {
+            "id": "u33a2_donusum",
+            "baslik": "1. broj + Genitiv Çoğul",
+            "startMs": 220,
+            "endMs": 14510,
+            "ornekSr": "Sve veći broj studenata uči strane jezike."
+          },
+          {
+            "id": "u33a2_tahmin",
+            "baslik": "2. broj + Yalın Çoğul Tuzağı",
+            "startMs": 14510,
+            "endMs": 39382,
+            "ornekSr": "Sve veći broj studenata radi od kuće."
+          },
+          {
+            "id": "u33a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 39382,
+            "endMs": 49686,
+            "ornekSr": "Sve manji broj porodica živi u selima."
+          }
+        ]
+      },
+      {
+        "id": "u33-alt-03-anonim-gorus",
+        "unite": "unite-33",
+        "sira": 3,
+        "kisaBaslik": "3. Anonim Görüş",
+        "baslik": "Anonim toplum görüşü (smatra se / govori se / veruje se da) ve karşı argüman",
+        "altBaslik": "genel kanı + međutim / ali + karşı argüman",
+        "sureMs": 48854,
+        "mp3": "./medya/u33-alt-03-anonim-gorus.mp3",
+        "timelineUrl": "./medya/u33-alt-03-anonim-gorus-timeline.json",
+        "veriUrl": "./medya/u33-alt-03-anonim-gorus-sahne.json",
+        "mp3Bayt": 391341,
+        "konuBaslikEs": [
+          "5) Anonim Toplum Görüşü"
+        ],
+        "kuralEs": [
+          "Anonim toplum görüşü (smatra se / govori se / veruje se da) ve karşı argüman"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(smatra se|govori se|veruje se|međutim)\\b",
+        "bolumler": [
+          {
+            "id": "u33a3_zaman",
+            "baslik": "1. Görüş → Karşı Görüş",
+            "startMs": 220,
+            "endMs": 13473,
+            "ornekSr": "Veruje se da tehnologija pomaže; međutim, postoje i izazovi."
+          },
+          {
+            "id": "u33a3_tahmin",
+            "baslik": "2. Veruje se da + Virgül & se",
+            "startMs": 13473,
+            "endMs": 37494,
+            "ornekSr": "Veruje se da su reforme potrebne."
+          },
+          {
+            "id": "u33a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 37494,
+            "endMs": 48854,
+            "ornekSr": "Smatra se da je dijalog ključan; međutim, traži strpljenje."
+          }
+        ]
+      }
+    ],
+    "unite-34": [
+      {
+        "id": "u34-alt-01-arguman-sirala",
+        "unite": "unite-34",
+        "sira": 1,
+        "kisaBaslik": "1. Argüman Sırala",
+        "baslik": "Argüman sıralama ve karşıtlık (kao prvo / štaviše / iako… ipak / sve u svemu)",
+        "altBaslik": "giriş, pekiştirme, karşıtlık ve sonuç bağlaçları",
+        "sureMs": 49203,
+        "mp3": "./medya/u34-alt-01-arguman-sirala.mp3",
+        "timelineUrl": "./medya/u34-alt-01-arguman-sirala-timeline.json",
+        "veriUrl": "./medya/u34-alt-01-arguman-sirala-sahne.json",
+        "mp3Bayt": 394221,
+        "konuBaslikEs": [
+          "2) Argüman Sıralama Bağlaçları"
+        ],
+        "kuralEs": [
+          "Argüman sıralama ve karşıtlık (kao prvo / štaviše / iako… ipak / sve u svemu)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(kao prvo|štaviše|sve u svemu|iako)\\b",
+        "bolumler": [
+          {
+            "id": "u34a1_zaman",
+            "baslik": "1. Dört Paragraf Bağlacı",
+            "startMs": 220,
+            "endMs": 12564,
+            "ornekSr": "Kao prvo, štedi vreme; štaviše, sve u svemu je praktičnije."
+          },
+          {
+            "id": "u34a1_tahmin",
+            "baslik": "2. štaviše vs međutim",
+            "startMs": 12564,
+            "endMs": 37492,
+            "ornekSr": "Plan je jeftin; štaviše, brzo se primenjuje."
+          },
+          {
+            "id": "u34a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 37492,
+            "endMs": 49203,
+            "ornekSr": "Sve u svemu, ideja je konstruktivna."
+          }
+        ]
+      },
+      {
+        "id": "u34-alt-02-slazem-se-itiraz",
+        "unite": "unite-34",
+        "sira": 2,
+        "kisaBaslik": "2. Katılma & İtiraz",
+        "baslik": "Slažem se sa + Instrumental ve nezaketli itiraz",
+        "altBaslik": "slažem se sa tobom / tvojim stavom · delimično se slažem",
+        "sureMs": 46060,
+        "mp3": "./medya/u34-alt-02-slazem-se-itiraz.mp3",
+        "timelineUrl": "./medya/u34-alt-02-slazem-se-itiraz-timeline.json",
+        "veriUrl": "./medya/u34-alt-02-slazem-se-itiraz-sahne.json",
+        "mp3Bayt": 369069,
+        "konuBaslikEs": [
+          "3) Anlaşma, Kısmi Katılım"
+        ],
+        "kuralEs": [
+          "Slažem se sa + Instrumental ve nezaketli itiraz"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(slažem se|ne slažem se|razumem tvoj stav|sa tobom|sa tvojim)\\b",
+        "bolumler": [
+          {
+            "id": "u34a2_kopru",
+            "baslik": "1. Katılma Yelpazesi",
+            "startMs": 220,
+            "endMs": 13065,
+            "ornekSr": "Delimično se slažem sa tobom, ali gledam i drugu stranu."
+          },
+          {
+            "id": "u34a2_tahmin",
+            "baslik": "2. sa tobom vs sa tebe",
+            "startMs": 13065,
+            "endMs": 35522,
+            "ornekSr": "Potpuno se slažem sa tobom."
+          },
+          {
+            "id": "u34a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 35522,
+            "endMs": 46060,
+            "ornekSr": "Poštujem tvoj stav, ali imam drugačije iskustvo."
+          }
+        ]
+      },
+      {
+        "id": "u34-alt-03-uzeti-u-obzir",
+        "unite": "unite-34",
+        "sira": 3,
+        "kisaBaslik": "3. uzeti u obzir",
+        "baslik": "Treba uzeti u obzir ve Nemoguće je ignorisati (+ Akuzativ)",
+        "altBaslik": "göz önüne almak ve görmezden gelmek + doğrudan nesne",
+        "sureMs": 47370,
+        "mp3": "./medya/u34-alt-03-uzeti-u-obzir.mp3",
+        "timelineUrl": "./medya/u34-alt-03-uzeti-u-obzir-timeline.json",
+        "veriUrl": "./medya/u34-alt-03-uzeti-u-obzir-sahne.json",
+        "mp3Bayt": 379437,
+        "konuBaslikEs": [
+          "4) Karşı Argüman ve Göz Önüne Alma"
+        ],
+        "kuralEs": [
+          "Treba uzeti u obzir ve Nemoguće je ignorisati (+ Akuzativ)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(uzeti u obzir|ignorisati|nemoguće je ignorisati)\\b",
+        "bolumler": [
+          {
+            "id": "u34a3_donusum",
+            "baslik": "1. İki Güçlü Kalıp + Aku",
+            "startMs": 220,
+            "endMs": 12724,
+            "ornekSr": "Treba uzeti u obzir i cenu i kvalitet."
+          },
+          {
+            "id": "u34a3_tahmin",
+            "baslik": "2. Dişil Akuzativ -u Tuzağı",
+            "startMs": 12724,
+            "endMs": 37547,
+            "ornekSr": "Nemoguće je ignorisati tu činjenicu."
+          },
+          {
+            "id": "u34a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 37547,
+            "endMs": 47370,
+            "ornekSr": "Treba uzeti u obzir prednost i manu."
+          }
+        ]
+      }
+    ],
+    "unite-35": [
+      {
+        "id": "u35-alt-01-pluskvamperfekat",
+        "unite": "unite-35",
+        "sira": 1,
+        "kisaBaslik": "1. Pluskvamperfekat",
+        "baslik": "Pluskvamperfekat (bio / bila sam + ortaç) ile uzak geçmiş",
+        "altBaslik": "geçmişte daha önce tamamlanmış olay · çift ortaç uyumu",
+        "sureMs": 44819,
+        "mp3": "./medya/u35-alt-01-pluskvamperfekat.mp3",
+        "timelineUrl": "./medya/u35-alt-01-pluskvamperfekat-timeline.json",
+        "veriUrl": "./medya/u35-alt-01-pluskvamperfekat-sahne.json",
+        "mp3Bayt": 359085,
+        "konuBaslikEs": [
+          "2) Uzak Geçmiş — *Pluskvamperfekat*"
+        ],
+        "kuralEs": [
+          "Pluskvamperfekat (bio / bila sam + ortaç) ile uzak geçmiş"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(bio sam|bila sam|bio je|bila je|bili smo|bila otišla|bio otišao)\\b",
+        "bolumler": [
+          {
+            "id": "u35a1_kopru",
+            "baslik": "1. İki Geçmişten Daha Eskisi",
+            "startMs": 220,
+            "endMs": 12279,
+            "ornekSr": "Kad sam stigao, prijatelj je već bio završio večeru."
+          },
+          {
+            "id": "u35a1_tahmin",
+            "baslik": "2. Çoğul Çift Ortaç Tuzağı",
+            "startMs": 12279,
+            "endMs": 34793,
+            "ornekSr": "Već bili smo završili pre kiše."
+          },
+          {
+            "id": "u35a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 34793,
+            "endMs": 44819,
+            "ornekSr": "Kad smo ušli, film je već bio počeo."
+          }
+        ]
+      },
+      {
+        "id": "u35-alt-02-dolayli-aktarim",
+        "unite": "unite-35",
+        "sira": 2,
+        "kisaBaslik": "2. Dolaylı Aktarım",
+        "baslik": "Doğrudan ↔ dolaylı anlatım (rekao je da / pitao je / vikao je da)",
+        "altBaslik": "düz cümle, soru (da li / gde) ve ünlem aktarımı",
+        "sureMs": 45981,
+        "mp3": "./medya/u35-alt-02-dolayli-aktarim.mp3",
+        "timelineUrl": "./medya/u35-alt-02-dolayli-aktarim-timeline.json",
+        "veriUrl": "./medya/u35-alt-02-dolayli-aktarim-sahne.json",
+        "mp3Bayt": 368301,
+        "konuBaslikEs": [
+          "3) Doğrudan ve Dolaylı Anlatım"
+        ],
+        "kuralEs": [
+          "Doğrudan ↔ dolaylı anlatım (rekao je da / pitao je / vikao je da)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(rekao je da|pitao je|pitao me je|vikao je da|rekla je da)\\b",
+        "bolumler": [
+          {
+            "id": "u35a2_donusum",
+            "baslik": "1. Üç Aktarım Tipi",
+            "startMs": 220,
+            "endMs": 11764,
+            "ornekSr": "Pitao me je da li sam video trag."
+          },
+          {
+            "id": "u35a2_tahmin",
+            "baslik": "2. Dolaylı Soruda da Tuzağı",
+            "startMs": 11764,
+            "endMs": 34930,
+            "ornekSr": "Pitao me je da li dolazim."
+          },
+          {
+            "id": "u35a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 34930,
+            "endMs": 45981,
+            "ornekSr": "Rekla je da će mi poslati priču."
+          }
+        ]
+      },
+      {
+        "id": "u35-alt-03-hikaye-baglaclari",
+        "unite": "unite-35",
+        "sira": 3,
+        "kisaBaslik": "3. Hikâye Zarfları",
+        "baslik": "Hikâye bağlaçları, atmosfer zarfları ve beklenmedik dönemeç",
+        "altBaslik": "tada · odjednom · iznenada · mirno · tiho · konačno · srećom",
+        "sureMs": 49749,
+        "mp3": "./medya/u35-alt-03-hikaye-baglaclari.mp3",
+        "timelineUrl": "./medya/u35-alt-03-hikaye-baglaclari-timeline.json",
+        "veriUrl": "./medya/u35-alt-03-hikaye-baglaclari-sahne.json",
+        "mp3Bayt": 398445,
+        "konuBaslikEs": [
+          "4) Anlatım Zaman Bağlaçları"
+        ],
+        "kuralEs": [
+          "Hikâye bağlaçları, atmosfer zarfları ve beklenmedik dönemeç"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(tada|odjednom|iznenada|najednom|konačno|najzad|srećom)\\b",
+        "bolumler": [
+          {
+            "id": "u35a3_zaman",
+            "baslik": "1. Anlatı Atmosferi",
+            "startMs": 220,
+            "endMs": 14265,
+            "ornekSr": "Mirno smo sedeli, a odjednom je udario grom; srećom, brzo je stalo."
+          },
+          {
+            "id": "u35a3_tahmin",
+            "baslik": "2. odjednom Klitik Yeri",
+            "startMs": 14265,
+            "endMs": 39611,
+            "ornekSr": "Odjednom je počela jaka oluja."
+          },
+          {
+            "id": "u35a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 39611,
+            "endMs": 49749,
+            "ornekSr": "Konačno smo stigli kući i osetili olakšanje."
+          }
+        ]
+      }
+    ],
+    "unite-36": [
+      {
+        "id": "u36-alt-01-b1-zaman-kip",
+        "unite": "unite-36",
+        "sira": 1,
+        "kisaBaslik": "1. Zaman & Kip",
+        "baslik": "B1 zaman ve kip bütünlemesi (Pluskvamperfekat · II. tip şart · Da bi se)",
+        "altBaslik": "uzak geçmiş, varsayımsal şart ve kişisiz amaç tek tabloda",
+        "sureMs": 48393,
+        "mp3": "./medya/u36-alt-01-b1-zaman-kip.mp3",
+        "timelineUrl": "./medya/u36-alt-01-b1-zaman-kip-timeline.json",
+        "veriUrl": "./medya/u36-alt-01-b1-zaman-kip-sahne.json",
+        "mp3Bayt": 387693,
+        "konuBaslikEs": [
+          "1) A1 → A2 → B1 Büyük Harita"
+        ],
+        "kuralEs": [
+          "B1 zaman ve kip bütünlemesi (Pluskvamperfekat · II. tip şart · Da bi se)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(bio otišao|bila otišla|da bi se|da imamo|mogli bismo|bio sam)\\b",
+        "bolumler": [
+          {
+            "id": "u36a1_kopru",
+            "baslik": "1. Üç İleri Kip",
+            "startMs": 220,
+            "endMs": 13422,
+            "ornekSr": "Da bi se uspelo, trebalo bi vežbati svaki dan."
+          },
+          {
+            "id": "u36a1_tahmin",
+            "baslik": "2. da bi se vs Da şartı",
+            "startMs": 13422,
+            "endMs": 38315,
+            "ornekSr": "Da imam više vremena, učio bih više."
+          },
+          {
+            "id": "u36a1_ozet",
+            "baslik": "3. Özet",
+            "startMs": 38315,
+            "endMs": 48393,
+            "ornekSr": "Da bi se naučilo, treba strpljenja."
+          }
+        ]
+      },
+      {
+        "id": "u36-alt-02-relativ-pasif",
+        "unite": "unite-36",
+        "sira": 2,
+        "kisaBaslik": "2. Relativ & Pasif",
+        "baslik": "İlgi zamirleri (koji/koja/koje) ve edilgen yapılar (Pasif · Smatra se da)",
+        "altBaslik": "koji/koju/kojeg/u kojoj · potpisan/poslata · smatra se / veruje se da",
+        "sureMs": 44368,
+        "mp3": "./medya/u36-alt-02-relativ-pasif.mp3",
+        "timelineUrl": "./medya/u36-alt-02-relativ-pasif-timeline.json",
+        "veriUrl": "./medya/u36-alt-02-relativ-pasif-sahne.json",
+        "mp3Bayt": 355437,
+        "konuBaslikEs": [
+          "2) Ünite 31–35 Hızlı Başvuru"
+        ],
+        "kuralEs": [
+          "İlgi zamirleri (koji/koja/koje) ve edilgen yapılar (Pasif · Smatra se da)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(koji|koju|kojeg|u kojoj|potpisan|poslata|smatra se|veruje se)\\b",
+        "bolumler": [
+          {
+            "id": "u36a2_donusum",
+            "baslik": "1. Cümlede Relativ + Pasif",
+            "startMs": 220,
+            "endMs": 12759,
+            "ornekSr": "Smatra se da je ugovor koji je potpisan povoljan."
+          },
+          {
+            "id": "u36a2_tahmin",
+            "baslik": "2. Final Pasif & Relativ",
+            "startMs": 12759,
+            "endMs": 34930,
+            "ornekSr": "Odluka koju smo doneli je potvrđena."
+          },
+          {
+            "id": "u36a2_ozet",
+            "baslik": "3. Özet",
+            "startMs": 34930,
+            "endMs": 44368,
+            "ornekSr": "Govori se da je reforma uspešna."
+          }
+        ]
+      },
+      {
+        "id": "u36-alt-03-padez-baglac",
+        "unite": "unite-36",
+        "sira": 3,
+        "kisaBaslik": "3. Padež & Bağlaç",
+        "baslik": "Padež, edat ve bağlaç bütünlemesi (U31–35 Final Filtresi)",
+        "altBaslik": "na fakultetu · sa karticom · pripadati + Dat · milion dinara · iako… ipak",
+        "sureMs": 46387,
+        "mp3": "./medya/u36-alt-03-padez-baglac.mp3",
+        "timelineUrl": "./medya/u36-alt-03-padez-baglac-timeline.json",
+        "veriUrl": "./medya/u36-alt-03-padez-baglac-sahne.json",
+        "mp3Bayt": 371565,
+        "konuBaslikEs": [
+          "3) Türk Öğrenciler İçin En Kritik"
+        ],
+        "kuralEs": [
+          "Padež, edat ve bağlaç bütünlemesi (U31–35 Final Filtresi)"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(na fakultetu|sa karticom|dinara|dolara|uzeti u obzir|štaviše|sve veći broj)\\b",
+        "bolumler": [
+          {
+            "id": "u36a3_zaman",
+            "baslik": "1. U31–35 Edat Özeti",
+            "startMs": 220,
+            "endMs": 14502,
+            "ornekSr": "Na fakultetu pripadam grupi i nemam problema sa karticom."
+          },
+          {
+            "id": "u36a3_tahmin",
+            "baslik": "2. Final Hâl Filtresi",
+            "startMs": 14502,
+            "endMs": 37117,
+            "ornekSr": "Imam milion dinara i učim na kursu."
+          },
+          {
+            "id": "u36a3_ozet",
+            "baslik": "3. Özet",
+            "startMs": 37117,
+            "endMs": 46387,
+            "ornekSr": "Treba uzeti u obzir sve uslove."
+          }
+        ]
+      },
+      {
+        "id": "u36-alt-04-klitik-b1-hata",
+        "unite": "unite-36",
+        "sira": 4,
+        "kisaBaslik": "4. Klitik & B1 Final",
+        "baslik": "Wackernagel klitik sırası, dolaylı anlatım ve B1 sık hatalar",
+        "altBaslik": "odjednom je · rekao je da · pitao je da li · -ost dişil · B2 köprüsü",
+        "sureMs": 45677,
+        "mp3": "./medya/u36-alt-04-klitik-b1-hata.mp3",
+        "timelineUrl": "./medya/u36-alt-04-klitik-b1-hata-timeline.json",
+        "veriUrl": "./medya/u36-alt-04-klitik-b1-hata-sahne.json",
+        "mp3Bayt": 365997,
+        "konuBaslikEs": [
+          "4) B2’ye Geçiş Önizlemesi"
+        ],
+        "kuralEs": [
+          "Wackernagel klitik sırası, dolaylı anlatım ve B1 sık hatalar"
+        ],
+        "kuralYedekEs": [],
+        "ogeOncelik": 0,
+        "ogeDesen": "\\b(odjednom je|pitao je da li|rekao je da|ravnopravnost|sigurnost)\\b",
+        "bolumler": [
+          {
+            "id": "u36a4_kopru",
+            "baslik": "1. Wackernagel & Dolaylı",
+            "startMs": 220,
+            "endMs": 13116,
+            "ornekSr": "Rekao je da će doći, ali odjednom je pala kiša."
+          },
+          {
+            "id": "u36a4_tahmin",
+            "baslik": "2. Son B1 Tuzağı",
+            "startMs": 13116,
+            "endMs": 35625,
+            "ornekSr": "Pitao me je da li ću doći sutra."
+          },
+          {
+            "id": "u36a4_ozet",
+            "baslik": "3. B1 Final Tebriği",
+            "startMs": 35625,
+            "endMs": 45677,
+            "ornekSr": "Sada govorim i pišem srpski sa puno samopouzdanja!"
+          }
+        ]
+      }
     ]
   }
 }

@@ -1,0 +1,189 @@
+{
+  "id": "u31-alt-02-egitim-lokativ",
+  "unite": "unite-31",
+  "baslik": "Lokativ ile eğitim aşamaları (u / na)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 47910,
+  "durationInFrames": 1438,
+  "sahneler": [
+    {
+      "id": "u31a2_donusum",
+      "baslik": "1. u ve na Grupları",
+      "altyaziBaslik": "Alt eğitim: u · Yüksek/kurs: na",
+      "ornekSr": "Ona je u gimnaziji, a on je na masteru.",
+      "startMs": 220,
+      "endMs": 13807,
+      "startFrame": 7,
+      "endFrame": 414,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u31a2_donusum",
+          "lang": "tr",
+          "text": "Sırpçada eğitim basamağı edatı belirler: vrtić, škola, gimnazija kapalı yapı olarak u alır.",
+          "startMs": 220,
+          "endMs": 6708,
+          "startFrame": 7,
+          "endFrame": 201
+        },
+        {
+          "index": 2,
+          "sahneId": "u31a2_donusum",
+          "lang": "tr",
+          "text": "Yükseköğretim ve programlar na alır: na fakultetu, na masteru, na doktoratu, na kursu.",
+          "startMs": 6948,
+          "endMs": 13507,
+          "startFrame": 208,
+          "endFrame": 405
+        }
+      ]
+    },
+    {
+      "id": "u31a2_tahmin",
+      "baslik": "2. na kursu Tuzağı",
+      "altyaziBaslik": "kurs → na kursu (u kursu değil)",
+      "ornekSr": "Upoznao sam ga na kursu srpskog.",
+      "startMs": 13807,
+      "endMs": 37912,
+      "startFrame": 414,
+      "endFrame": 1137,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u31a2_tahmin",
+          "lang": "tr",
+          "text": "Türkçedeki tek -de eki Sırpçada kurumun türüne göre u veya na olarak ayrılır; hemen deneyelim.",
+          "startMs": 13807,
+          "endMs": 20000,
+          "startFrame": 414,
+          "endFrame": 600
+        },
+        {
+          "index": 4,
+          "sahneId": "u31a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Sırpça kursunda öğreniyorum hangisi? Birinci: Učim u kursu srpskog. İkinci: Učim na kursu srpskog. Düşün!",
+          "startMs": 20220,
+          "endMs": 30389,
+          "startFrame": 607,
+          "endFrame": 912
+        },
+        {
+          "index": 5,
+          "sahneId": "u31a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Učim na kursu srpskog. Etkinlik ve program adları na alır.",
+          "startMs": 31939,
+          "endMs": 37612,
+          "startFrame": 958,
+          "endFrame": 1128
+        }
+      ]
+    },
+    {
+      "id": "u31a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "u školi · na fakultetu · na kursu",
+      "ornekSr": "Sutra sam na predavanju u učionici.",
+      "startMs": 37912,
+      "endMs": 47910,
+      "startFrame": 1137,
+      "endFrame": 1438,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u31a2_ozet",
+          "lang": "tr",
+          "text": "Sınıf ve bina için u, bölüm ve akademik etkinlik için na kullan.",
+          "startMs": 37912,
+          "endMs": 42486,
+          "startFrame": 1137,
+          "endFrame": 1275
+        },
+        {
+          "index": 7,
+          "sahneId": "u31a2_ozet",
+          "lang": "tr",
+          "text": "Bu iki listeyi bir kez zihninde ayırınca eğitim geçmişini akıcı ve hatasız anlatırsın.",
+          "startMs": 42726,
+          "endMs": 47550,
+          "startFrame": 1282,
+          "endFrame": 1426
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u31a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada eğitim basamağı edatı belirler: vrtić, škola, gimnazija kapalı yapı olarak u alır.",
+      "startMs": 220,
+      "endMs": 6708,
+      "startFrame": 7,
+      "endFrame": 201
+    },
+    {
+      "index": 2,
+      "sahneId": "u31a2_donusum",
+      "lang": "tr",
+      "text": "Yükseköğretim ve programlar na alır: na fakultetu, na masteru, na doktoratu, na kursu.",
+      "startMs": 6948,
+      "endMs": 13507,
+      "startFrame": 208,
+      "endFrame": 405
+    },
+    {
+      "index": 3,
+      "sahneId": "u31a2_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki tek -de eki Sırpçada kurumun türüne göre u veya na olarak ayrılır; hemen deneyelim.",
+      "startMs": 13807,
+      "endMs": 20000,
+      "startFrame": 414,
+      "endFrame": 600
+    },
+    {
+      "index": 4,
+      "sahneId": "u31a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sırpça kursunda öğreniyorum hangisi? Birinci: Učim u kursu srpskog. İkinci: Učim na kursu srpskog. Düşün!",
+      "startMs": 20220,
+      "endMs": 30389,
+      "startFrame": 607,
+      "endFrame": 912
+    },
+    {
+      "index": 5,
+      "sahneId": "u31a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Učim na kursu srpskog. Etkinlik ve program adları na alır.",
+      "startMs": 31939,
+      "endMs": 37612,
+      "startFrame": 958,
+      "endFrame": 1128
+    },
+    {
+      "index": 6,
+      "sahneId": "u31a2_ozet",
+      "lang": "tr",
+      "text": "Sınıf ve bina için u, bölüm ve akademik etkinlik için na kullan.",
+      "startMs": 37912,
+      "endMs": 42486,
+      "startFrame": 1137,
+      "endFrame": 1275
+    },
+    {
+      "index": 7,
+      "sahneId": "u31a2_ozet",
+      "lang": "tr",
+      "text": "Bu iki listeyi bir kez zihninde ayırınca eğitim geçmişini akıcı ve hatasız anlatırsın.",
+      "startMs": 42726,
+      "endMs": 47550,
+      "startFrame": 1282,
+      "endFrame": 1426
+    }
+  ]
+}

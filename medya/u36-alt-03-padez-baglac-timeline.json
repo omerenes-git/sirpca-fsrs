@@ -1,0 +1,189 @@
+{
+  "id": "u36-alt-03-padez-baglac",
+  "unite": "unite-36",
+  "baslik": "Padež, edat ve bağlaç bütünlemesi (U31–35 Final Filtresi)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 46387,
+  "durationInFrames": 1392,
+  "sahneler": [
+    {
+      "id": "u36a3_zaman",
+      "baslik": "1. U31–35 Edat Özeti",
+      "altyaziBaslik": "Lok · Ins · Dat · Gen · Aku tek çizgide",
+      "ornekSr": "Na fakultetu pripadam grupi i nemam problema sa karticom.",
+      "startMs": 220,
+      "endMs": 14502,
+      "startFrame": 7,
+      "endFrame": 435,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u36a3_zaman",
+          "lang": "tr",
+          "text": "Son beş ünitenin tüm hâl kuralları tek çizgide: na fakultetu Lokativ, pripadati Dativ ister.",
+          "startMs": 220,
+          "endMs": 6727,
+          "startFrame": 7,
+          "endFrame": 202
+        },
+        {
+          "index": 2,
+          "sahneId": "u36a3_zaman",
+          "lang": "tr",
+          "text": "sa karticom ve slažem se sa Instrumental, milion dinara ve sve veći broj ise Genitiv alır.",
+          "startMs": 6967,
+          "endMs": 14202,
+          "startFrame": 209,
+          "endFrame": 426
+        }
+      ]
+    },
+    {
+      "id": "u36a3_tahmin",
+      "baslik": "2. Final Hâl Filtresi",
+      "altyaziBaslik": "milion dinara + na kursu",
+      "ornekSr": "Imam milion dinara i učim na kursu.",
+      "startMs": 14502,
+      "endMs": 37117,
+      "startFrame": 435,
+      "endFrame": 1114,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u36a3_tahmin",
+          "lang": "tr",
+          "text": "Aynı cümlede iki farklı edat veya miktar kuralını doğru tutmak gerçek B1 refleksidir.",
+          "startMs": 14502,
+          "endMs": 19557,
+          "startFrame": 435,
+          "endFrame": 587
+        },
+        {
+          "index": 4,
+          "sahneId": "u36a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Bir milyon dinar ve kursta hangisi? Birinci: milion dinari u kursu. İkinci: milion dinara na kursu. Düşün!",
+          "startMs": 19777,
+          "endMs": 30315,
+          "startFrame": 593,
+          "endFrame": 909
+        },
+        {
+          "index": 5,
+          "sahneId": "u36a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: milion dinara na kursu. Her iki hâl de tam yerinde.",
+          "startMs": 31865,
+          "endMs": 36817,
+          "startFrame": 956,
+          "endFrame": 1105
+        }
+      ]
+    },
+    {
+      "id": "u36a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Lok · Dat · Ins · Gen · Aku",
+      "ornekSr": "Treba uzeti u obzir sve uslove.",
+      "startMs": 37117,
+      "endMs": 46387,
+      "startFrame": 1114,
+      "endFrame": 1392,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u36a3_ozet",
+          "lang": "tr",
+          "text": "Özetle: edatları isimlerden bağımsız değil kalıp olarak hafızada tut.",
+          "startMs": 37117,
+          "endMs": 41123,
+          "startFrame": 1114,
+          "endFrame": 1234
+        },
+        {
+          "index": 7,
+          "sahneId": "u36a3_ozet",
+          "lang": "tr",
+          "text": "Böylece doğal konuşma hızında duraksamadan her zaman doğru hâl ekini çıkarabilirsin.",
+          "startMs": 41363,
+          "endMs": 46027,
+          "startFrame": 1241,
+          "endFrame": 1381
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u36a3_zaman",
+      "lang": "tr",
+      "text": "Son beş ünitenin tüm hâl kuralları tek çizgide: na fakultetu Lokativ, pripadati Dativ ister.",
+      "startMs": 220,
+      "endMs": 6727,
+      "startFrame": 7,
+      "endFrame": 202
+    },
+    {
+      "index": 2,
+      "sahneId": "u36a3_zaman",
+      "lang": "tr",
+      "text": "sa karticom ve slažem se sa Instrumental, milion dinara ve sve veći broj ise Genitiv alır.",
+      "startMs": 6967,
+      "endMs": 14202,
+      "startFrame": 209,
+      "endFrame": 426
+    },
+    {
+      "index": 3,
+      "sahneId": "u36a3_tahmin",
+      "lang": "tr",
+      "text": "Aynı cümlede iki farklı edat veya miktar kuralını doğru tutmak gerçek B1 refleksidir.",
+      "startMs": 14502,
+      "endMs": 19557,
+      "startFrame": 435,
+      "endFrame": 587
+    },
+    {
+      "index": 4,
+      "sahneId": "u36a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Bir milyon dinar ve kursta hangisi? Birinci: milion dinari u kursu. İkinci: milion dinara na kursu. Düşün!",
+      "startMs": 19777,
+      "endMs": 30315,
+      "startFrame": 593,
+      "endFrame": 909
+    },
+    {
+      "index": 5,
+      "sahneId": "u36a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: milion dinara na kursu. Her iki hâl de tam yerinde.",
+      "startMs": 31865,
+      "endMs": 36817,
+      "startFrame": 956,
+      "endFrame": 1105
+    },
+    {
+      "index": 6,
+      "sahneId": "u36a3_ozet",
+      "lang": "tr",
+      "text": "Özetle: edatları isimlerden bağımsız değil kalıp olarak hafızada tut.",
+      "startMs": 37117,
+      "endMs": 41123,
+      "startFrame": 1114,
+      "endFrame": 1234
+    },
+    {
+      "index": 7,
+      "sahneId": "u36a3_ozet",
+      "lang": "tr",
+      "text": "Böylece doğal konuşma hızında duraksamadan her zaman doğru hâl ekini çıkarabilirsin.",
+      "startMs": 41363,
+      "endMs": 46027,
+      "startFrame": 1241,
+      "endFrame": 1381
+    }
+  ]
+}

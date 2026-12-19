@@ -1,0 +1,293 @@
+{
+  "id": "u32-para-bankacilik-pasif",
+  "unite": "unite-32",
+  "baslik": "Para ve Bankacılık (B1): Görünüş, Pasif, Orantı ve Büyük Sayılar (Genitiv)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 77540,
+  "durationInFrames": 2327,
+  "sahneler": [
+    {
+      "id": "u32_vid_kopru",
+      "baslik": "1. Para Fiillerinde Görünüş",
+      "altyaziBaslik": "štedeti/uštedeti · podizati/podići · uplaćivati/uplatiti",
+      "ornekSr": "Svaki mesec štedim i uspeo sam da uštedim za put.",
+      "startMs": 220,
+      "endMs": 15106,
+      "startFrame": 7,
+      "endFrame": 453,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u32_vid_kopru",
+          "lang": "tr",
+          "text": "Bankacılık ve bütçe dilinde her işlem çift hâllidir: düzenli štedeti süreçtir, hedefe ulaşıp uštedeti ise sonuçtur.",
+          "startMs": 220,
+          "endMs": 8141,
+          "startFrame": 7,
+          "endFrame": 244
+        },
+        {
+          "index": 2,
+          "sahneId": "u32_vid_kopru",
+          "lang": "tr",
+          "text": "Aynı yapı para çekme ve yatırmada da çalışır: podizati ve podići, uplaćivati ve uplatiti.",
+          "startMs": 8381,
+          "endMs": 14786,
+          "startFrame": 251,
+          "endFrame": 444
+        }
+      ]
+    },
+    {
+      "id": "u32_pasif_donusum",
+      "baslik": "2. Bankacılıkta Pasif",
+      "altyaziBaslik": "kredit je odobren · transakcija je izvršena",
+      "ornekSr": "Kredit je odobren, a rata je uplaćena na vreme.",
+      "startMs": 15106,
+      "endMs": 27917,
+      "startFrame": 453,
+      "endFrame": 838,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u32_pasif_donusum",
+          "lang": "tr",
+          "text": "Banka mesajlarında ve e-postalarda edilgen yapı her yerdedir: Kredit je odobren ve Račun je plaćen.",
+          "startMs": 15106,
+          "endMs": 21634,
+          "startFrame": 453,
+          "endFrame": 649
+        },
+        {
+          "index": 4,
+          "sahneId": "u32_pasif_donusum",
+          "lang": "tr",
+          "text": "Dişil işlemlerde ortaç {-na} eki alır: Uplata je primljena ve Transakcija je izvršena.",
+          "startMs": 21874,
+          "endMs": 27597,
+          "startFrame": 656,
+          "endFrame": 828
+        }
+      ]
+    },
+    {
+      "id": "u32_gen_tahmin",
+      "baslik": "3. Para ve Büyük Sayılar",
+      "altyaziBaslik": "5+ → Genitiv çoğul (dinara, evra/evra, dolara)",
+      "ornekSr": "Kredit iznosi pet hiljada evra.",
+      "startMs": 27917,
+      "endMs": 50945,
+      "startFrame": 838,
+      "endFrame": 1528,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u32_gen_tahmin",
+          "lang": "tr",
+          "text": "Büyük sayılar ve para birimleri söylerken hâl uyumu hemen dikkat çeker; şimdi kısa bir kontrol yapalım.",
+          "startMs": 27917,
+          "endMs": 33757,
+          "startFrame": 838,
+          "endFrame": 1013
+        },
+        {
+          "index": 6,
+          "sahneId": "u32_gen_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Fiyat on dolar hangisi? Birinci: Cena je deset dolari. İkinci: Cena je deset dolara. Düşün!",
+          "startMs": 33977,
+          "endMs": 43276,
+          "startFrame": 1019,
+          "endFrame": 1298
+        },
+        {
+          "index": 7,
+          "sahneId": "u32_gen_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Cena je deset dolara. Beş ve üstü sayılar Genitiv çoğul ister.",
+          "startMs": 44826,
+          "endMs": 50625,
+          "startFrame": 1345,
+          "endFrame": 1519
+        }
+      ]
+    },
+    {
+      "id": "u32_oran_zaman",
+      "baslik": "4. Orantı ve Sorun Kalıbı",
+      "altyaziBaslik": "što više…, to više… · imati problema sa + Ins",
+      "ornekSr": "Imam problema sa karticom, ali što više štedim, to sam mirniji.",
+      "startMs": 50945,
+      "endMs": 63541,
+      "startFrame": 1528,
+      "endFrame": 1906,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u32_oran_zaman",
+          "lang": "tr",
+          "text": "Finansal plan kurarken Što više štedim, to sam mirniji orantısını kullanabilirsin.",
+          "startMs": 50945,
+          "endMs": 56279,
+          "startFrame": 1528,
+          "endFrame": 1688
+        },
+        {
+          "index": 9,
+          "sahneId": "u32_oran_zaman",
+          "lang": "tr",
+          "text": "Kart veya hesap sorunu bildirirken Imam problema sa ve Instrumental gelir: sa karticom, sa računom.",
+          "startMs": 56519,
+          "endMs": 63221,
+          "startFrame": 1696,
+          "endFrame": 1897
+        }
+      ]
+    },
+    {
+      "id": "u32_ozet",
+      "baslik": "5. Ünite 32 Özeti",
+      "altyaziBaslik": "vid · pasif · što…, to… · 5+ Genitiv çoğul",
+      "ornekSr": "Uplata od sto evra je primljena.",
+      "startMs": 63541,
+      "endMs": 77540,
+      "startFrame": 1906,
+      "endFrame": 2327,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u32_ozet",
+          "lang": "tr",
+          "text": "Ünite 32 ile banka işlemlerini, kredi konuşmalarını ve büyük tutarları doğal Sırpçayla anlatabilirsin.",
+          "startMs": 63541,
+          "endMs": 69702,
+          "startFrame": 1906,
+          "endFrame": 2091
+        },
+        {
+          "index": 11,
+          "sahneId": "u32_ozet",
+          "lang": "tr",
+          "text": "Unutma: beş ve üstü para biriminde dinara / dolara / evra, sorunda sa Instrumental!",
+          "startMs": 69942,
+          "endMs": 77180,
+          "startFrame": 2098,
+          "endFrame": 2315
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u32_vid_kopru",
+      "lang": "tr",
+      "text": "Bankacılık ve bütçe dilinde her işlem çift hâllidir: düzenli štedeti süreçtir, hedefe ulaşıp uštedeti ise sonuçtur.",
+      "startMs": 220,
+      "endMs": 8141,
+      "startFrame": 7,
+      "endFrame": 244
+    },
+    {
+      "index": 2,
+      "sahneId": "u32_vid_kopru",
+      "lang": "tr",
+      "text": "Aynı yapı para çekme ve yatırmada da çalışır: podizati ve podići, uplaćivati ve uplatiti.",
+      "startMs": 8381,
+      "endMs": 14786,
+      "startFrame": 251,
+      "endFrame": 444
+    },
+    {
+      "index": 3,
+      "sahneId": "u32_pasif_donusum",
+      "lang": "tr",
+      "text": "Banka mesajlarında ve e-postalarda edilgen yapı her yerdedir: Kredit je odobren ve Račun je plaćen.",
+      "startMs": 15106,
+      "endMs": 21634,
+      "startFrame": 453,
+      "endFrame": 649
+    },
+    {
+      "index": 4,
+      "sahneId": "u32_pasif_donusum",
+      "lang": "tr",
+      "text": "Dişil işlemlerde ortaç {-na} eki alır: Uplata je primljena ve Transakcija je izvršena.",
+      "startMs": 21874,
+      "endMs": 27597,
+      "startFrame": 656,
+      "endFrame": 828
+    },
+    {
+      "index": 5,
+      "sahneId": "u32_gen_tahmin",
+      "lang": "tr",
+      "text": "Büyük sayılar ve para birimleri söylerken hâl uyumu hemen dikkat çeker; şimdi kısa bir kontrol yapalım.",
+      "startMs": 27917,
+      "endMs": 33757,
+      "startFrame": 838,
+      "endFrame": 1013
+    },
+    {
+      "index": 6,
+      "sahneId": "u32_gen_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fiyat on dolar hangisi? Birinci: Cena je deset dolari. İkinci: Cena je deset dolara. Düşün!",
+      "startMs": 33977,
+      "endMs": 43276,
+      "startFrame": 1019,
+      "endFrame": 1298
+    },
+    {
+      "index": 7,
+      "sahneId": "u32_gen_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Cena je deset dolara. Beş ve üstü sayılar Genitiv çoğul ister.",
+      "startMs": 44826,
+      "endMs": 50625,
+      "startFrame": 1345,
+      "endFrame": 1519
+    },
+    {
+      "index": 8,
+      "sahneId": "u32_oran_zaman",
+      "lang": "tr",
+      "text": "Finansal plan kurarken Što više štedim, to sam mirniji orantısını kullanabilirsin.",
+      "startMs": 50945,
+      "endMs": 56279,
+      "startFrame": 1528,
+      "endFrame": 1688
+    },
+    {
+      "index": 9,
+      "sahneId": "u32_oran_zaman",
+      "lang": "tr",
+      "text": "Kart veya hesap sorunu bildirirken Imam problema sa ve Instrumental gelir: sa karticom, sa računom.",
+      "startMs": 56519,
+      "endMs": 63221,
+      "startFrame": 1696,
+      "endFrame": 1897
+    },
+    {
+      "index": 10,
+      "sahneId": "u32_ozet",
+      "lang": "tr",
+      "text": "Ünite 32 ile banka işlemlerini, kredi konuşmalarını ve büyük tutarları doğal Sırpçayla anlatabilirsin.",
+      "startMs": 63541,
+      "endMs": 69702,
+      "startFrame": 1906,
+      "endFrame": 2091
+    },
+    {
+      "index": 11,
+      "sahneId": "u32_ozet",
+      "lang": "tr",
+      "text": "Unutma: beş ve üstü para biriminde dinara / dolara / evra, sorunda sa Instrumental!",
+      "startMs": 69942,
+      "endMs": 77180,
+      "startFrame": 2098,
+      "endFrame": 2315
+    }
+  ]
+}

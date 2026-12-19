@@ -1,0 +1,293 @@
+{
+  "id": "u33-toplum-sosyal-adalet",
+  "unite": "unite-33",
+  "baslik": "Toplum ve Sosyal Adalet (B1): pripadati, Soyut İsimler, Değişim ve Anonim Görüş",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 75382,
+  "durationInFrames": 2262,
+  "sahneler": [
+    {
+      "id": "u33_prip_kopru",
+      "baslik": "1. pripadati + Dativ",
+      "altyaziBaslik": "Bir gruba, sınıfa veya topluma ait olmak",
+      "ornekSr": "Pripadam srednjoj klasi i lokalnoj zajednici.",
+      "startMs": 220,
+      "endMs": 12413,
+      "startFrame": 7,
+      "endFrame": 372,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u33_prip_kopru",
+          "lang": "tr",
+          "text": "Toplumsal aidiyet ifade eden pripadati fiili arkasından her zaman Dativ ister.",
+          "startMs": 220,
+          "endMs": 5536,
+          "startFrame": 7,
+          "endFrame": 166
+        },
+        {
+          "index": 2,
+          "sahneId": "u33_prip_kopru",
+          "lang": "tr",
+          "text": "Cinsiyet eklerini duy: pripadam srednjoj klasi, pripadam ovom društvu ve pripadam svom narodu.",
+          "startMs": 5776,
+          "endMs": 12093,
+          "startFrame": 173,
+          "endFrame": 363
+        }
+      ]
+    },
+    {
+      "id": "u33_soyut_donusum",
+      "baslik": "2. Soyut İsim Cinsiyetleri",
+      "altyaziBaslik": "-ost (dişil) · -stvo (nötr) sıfat uyumu",
+      "ornekSr": "Velika jednakost i duboko poverenje grade mirno društvo.",
+      "startMs": 12413,
+      "endMs": 26829,
+      "startFrame": 372,
+      "endFrame": 805,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u33_soyut_donusum",
+          "lang": "tr",
+          "text": "Toplumsal metinlerde soyut isimlerin eki cinsiyeti hemen ele verir: {-ost} ile bitenler ünsüzle bitse bile dişildir.",
+          "startMs": 12413,
+          "endMs": 18870,
+          "startFrame": 372,
+          "endFrame": 566
+        },
+        {
+          "index": 4,
+          "sahneId": "u33_soyut_donusum",
+          "lang": "tr",
+          "text": "Örneği gör: velika jednakost ve visoka nezaposlenost; {-stvo} ise nötrdür: javno zdravstvo.",
+          "startMs": 19110,
+          "endMs": 26509,
+          "startFrame": 573,
+          "endFrame": 795
+        }
+      ]
+    },
+    {
+      "id": "u33_ost_tahmin",
+      "baslik": "3. -ost Dişil Uyumu Tuzağı",
+      "altyaziBaslik": "nezaposlenost / jednakost → dişil · Aktif Tahmin",
+      "ornekSr": "Ravnopravnost je veoma važna za društvo.",
+      "startMs": 26829,
+      "endMs": 51755,
+      "startFrame": 805,
+      "endFrame": 1553,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u33_ost_tahmin",
+          "lang": "tr",
+          "text": "Sırpçada sonu {-ost} ile biten sözcükler Türk öğrencilerin en sık eril sandığı dişil isimlerdir.",
+          "startMs": 26829,
+          "endMs": 32286,
+          "startFrame": 805,
+          "endFrame": 969
+        },
+        {
+          "index": 6,
+          "sahneId": "u33_ost_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Hak eşitliği önemlidir hangisi? Birinci: Ravnopravnost je važan. İkinci: Ravnopravnost je važna. Düşün!",
+          "startMs": 32506,
+          "endMs": 42402,
+          "startFrame": 975,
+          "endFrame": 1272
+        },
+        {
+          "index": 7,
+          "sahneId": "u33_ost_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Ravnopravnost je važna. Aynı kural jednakost, sloboda, svest için de geçerlidir.",
+          "startMs": 43952,
+          "endMs": 51435,
+          "startFrame": 1319,
+          "endFrame": 1543
+        }
+      ]
+    },
+    {
+      "id": "u33_degisim_zaman",
+      "baslik": "4. Toplumsal Değişim & Görüş",
+      "altyaziBaslik": "sve veći broj + Gen · smatra se / govori se / veruje se da",
+      "ornekSr": "Smatra se da sve veći broj mladih traži bolji posao.",
+      "startMs": 51755,
+      "endMs": 64258,
+      "startFrame": 1553,
+      "endFrame": 1928,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u33_degisim_zaman",
+          "lang": "tr",
+          "text": "Sosyal eğilim anlatırken sve veći broj ya da sve manji broj arkasından çoğul Genitiv alır.",
+          "startMs": 51755,
+          "endMs": 57933,
+          "startFrame": 1553,
+          "endFrame": 1738
+        },
+        {
+          "index": 9,
+          "sahneId": "u33_degisim_zaman",
+          "lang": "tr",
+          "text": "Genel görüşü smatra se da ile açıp karşı argümanı međutim ile dengeleyebilirsin.",
+          "startMs": 58173,
+          "endMs": 63938,
+          "startFrame": 1745,
+          "endFrame": 1918
+        }
+      ]
+    },
+    {
+      "id": "u33_ozet",
+      "baslik": "5. Ünite 33 Özeti",
+      "altyaziBaslik": "pripadati + Dat · -ost (d) · sve veći broj + Gen · smatra se da",
+      "ornekSr": "Veruje se da solidarnost jača zajednicu.",
+      "startMs": 64258,
+      "endMs": 75382,
+      "startFrame": 1928,
+      "endFrame": 2262,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u33_ozet",
+          "lang": "tr",
+          "text": "Ünite 33 ile toplumsal meseleleri, demografik değişimleri ve görüşleri dengeli anlatabilirsin.",
+          "startMs": 64258,
+          "endMs": 69774,
+          "startFrame": 1928,
+          "endFrame": 2093
+        },
+        {
+          "index": 11,
+          "sahneId": "u33_ozet",
+          "lang": "tr",
+          "text": "Unutma: {-ost} daima dişildir ve sve veći broj sonrası Genitiv çoğul gelir!",
+          "startMs": 70014,
+          "endMs": 75022,
+          "startFrame": 2100,
+          "endFrame": 2251
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u33_prip_kopru",
+      "lang": "tr",
+      "text": "Toplumsal aidiyet ifade eden pripadati fiili arkasından her zaman Dativ ister.",
+      "startMs": 220,
+      "endMs": 5536,
+      "startFrame": 7,
+      "endFrame": 166
+    },
+    {
+      "index": 2,
+      "sahneId": "u33_prip_kopru",
+      "lang": "tr",
+      "text": "Cinsiyet eklerini duy: pripadam srednjoj klasi, pripadam ovom društvu ve pripadam svom narodu.",
+      "startMs": 5776,
+      "endMs": 12093,
+      "startFrame": 173,
+      "endFrame": 363
+    },
+    {
+      "index": 3,
+      "sahneId": "u33_soyut_donusum",
+      "lang": "tr",
+      "text": "Toplumsal metinlerde soyut isimlerin eki cinsiyeti hemen ele verir: {-ost} ile bitenler ünsüzle bitse bile dişildir.",
+      "startMs": 12413,
+      "endMs": 18870,
+      "startFrame": 372,
+      "endFrame": 566
+    },
+    {
+      "index": 4,
+      "sahneId": "u33_soyut_donusum",
+      "lang": "tr",
+      "text": "Örneği gör: velika jednakost ve visoka nezaposlenost; {-stvo} ise nötrdür: javno zdravstvo.",
+      "startMs": 19110,
+      "endMs": 26509,
+      "startFrame": 573,
+      "endFrame": 795
+    },
+    {
+      "index": 5,
+      "sahneId": "u33_ost_tahmin",
+      "lang": "tr",
+      "text": "Sırpçada sonu {-ost} ile biten sözcükler Türk öğrencilerin en sık eril sandığı dişil isimlerdir.",
+      "startMs": 26829,
+      "endMs": 32286,
+      "startFrame": 805,
+      "endFrame": 969
+    },
+    {
+      "index": 6,
+      "sahneId": "u33_ost_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Hak eşitliği önemlidir hangisi? Birinci: Ravnopravnost je važan. İkinci: Ravnopravnost je važna. Düşün!",
+      "startMs": 32506,
+      "endMs": 42402,
+      "startFrame": 975,
+      "endFrame": 1272
+    },
+    {
+      "index": 7,
+      "sahneId": "u33_ost_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Ravnopravnost je važna. Aynı kural jednakost, sloboda, svest için de geçerlidir.",
+      "startMs": 43952,
+      "endMs": 51435,
+      "startFrame": 1319,
+      "endFrame": 1543
+    },
+    {
+      "index": 8,
+      "sahneId": "u33_degisim_zaman",
+      "lang": "tr",
+      "text": "Sosyal eğilim anlatırken sve veći broj ya da sve manji broj arkasından çoğul Genitiv alır.",
+      "startMs": 51755,
+      "endMs": 57933,
+      "startFrame": 1553,
+      "endFrame": 1738
+    },
+    {
+      "index": 9,
+      "sahneId": "u33_degisim_zaman",
+      "lang": "tr",
+      "text": "Genel görüşü smatra se da ile açıp karşı argümanı međutim ile dengeleyebilirsin.",
+      "startMs": 58173,
+      "endMs": 63938,
+      "startFrame": 1745,
+      "endFrame": 1918
+    },
+    {
+      "index": 10,
+      "sahneId": "u33_ozet",
+      "lang": "tr",
+      "text": "Ünite 33 ile toplumsal meseleleri, demografik değişimleri ve görüşleri dengeli anlatabilirsin.",
+      "startMs": 64258,
+      "endMs": 69774,
+      "startFrame": 1928,
+      "endFrame": 2093
+    },
+    {
+      "index": 11,
+      "sahneId": "u33_ozet",
+      "lang": "tr",
+      "text": "Unutma: {-ost} daima dişildir ve sve veći broj sonrası Genitiv çoğul gelir!",
+      "startMs": 70014,
+      "endMs": 75022,
+      "startFrame": 2100,
+      "endFrame": 2251
+    }
+  ]
+}
