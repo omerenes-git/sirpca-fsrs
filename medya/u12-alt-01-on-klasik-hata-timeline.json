@@ -3,9 +3,9 @@
   "unite": "unite-12",
   "baslik": "A1 Hata Filtresi: Türk Öğrencilerin En Sık Yaptığı 10 Klasik Hata",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 93276,
-  "durationInFrames": 2799,
+  "motor": "gemini-3.8-flash-tts/Zephyr+cift_dil",
+  "totalMs": 113480,
+  "durationInFrames": 3405,
   "sahneler": [
     {
       "id": "ilk_bes_hata",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "1. Klitik · 2. nemam · 3. godina · 4. se Sırası · 5. nikad ne",
       "ornekSr": "Student sam, nemam brata, imam 28 godina i nikad ne kasnim.",
       "startMs": 220,
-      "endMs": 30318,
+      "endMs": 35940,
       "startFrame": 7,
-      "endFrame": 910,
+      "endFrame": 1078,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçedeki düşünce kalıbını doğrudan çevirince ortaya çıkan ilk beş büyük hatayı temizleyelim. Kısa sam ve se cümle başında veya fiil sonunda kalmaz; mutlaka ikinci konuma oturur: Student sam. ve Mi se tuširamo.",
           "startMs": 220,
-          "endMs": 14858,
+          "endMs": 17590,
           "startFrame": 7,
-          "endFrame": 446
+          "endFrame": 528
         },
         {
           "index": 2,
           "sahneId": "ilk_bes_hata",
           "lang": "tr",
           "text": "Sahip değilim anlamında ne imam denmez, birleşik Nemam brata. denir. Yirmi sekiz yaş gibi beşten büyük sayılarda dvadeset osam godina kullanılır ve asla anlamında çift olumsuz şarttır: Nikad ne pijem kafu.",
-          "startMs": 15098,
-          "endMs": 29958,
-          "startFrame": 453,
-          "endFrame": 899
+          "startMs": 17830,
+          "endMs": 35580,
+          "startFrame": 535,
+          "endFrame": 1067
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Son 5 Hata Tuzağı",
       "altyaziBaslik": "6. na poslu · 7. kafu · 8. autobusom · 9. u Beograd · 10. Boli/Treba (Tahmin)",
       "ornekSr": "Na poslu sam, pijem kafu i bole me leđa.",
-      "startMs": 30318,
-      "endMs": 73384,
-      "startFrame": 910,
-      "endFrame": 2202,
+      "startMs": 35940,
+      "endMs": 86920,
+      "startFrame": 1078,
+      "endFrame": 2608,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "son_bes_tahmin",
           "lang": "tr",
           "text": "Son beş hatada ise yer edatı, dişil nesne ve ağrı fiili bir arada sınanır. İş yerinde na poslu, kahve içerken dişil nesne kafu, otobüsle giderken ise edatsız autobusom deriz.",
-          "startMs": 30318,
-          "endMs": 43454,
-          "startFrame": 910,
-          "endFrame": 1304
+          "startMs": 35940,
+          "endMs": 51860,
+          "startFrame": 1078,
+          "endFrame": 1556
         },
         {
           "index": 4,
           "sahneId": "son_bes_tahmin",
           "lang": "tr",
           "text": "Tahmin et. İşteyim, sütlü kahve istiyorum ve sırtım ağrıyor cümlesi hangisidir? Birinci seçenek: U poslu sam, hoću kafa i boli me leđa. İkinci seçenek: Na poslu sam, hoću kafu i bole me leđa. Hangisi doğru, düşün!",
-          "startMs": 43674,
-          "endMs": 59866,
-          "startFrame": 1310,
-          "endFrame": 1796
+          "startMs": 52080,
+          "endMs": 68920,
+          "startFrame": 1562,
+          "endFrame": 2068
         },
         {
           "index": 5,
           "sahneId": "son_bes_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Na poslu sam, hoću kafu i bole me leđa. Çünkü iş yeri na poslu, dişil nesne kafu ve çoğul sırt kelimesi bole me leđa biçimindedir.",
-          "startMs": 61416,
-          "endMs": 73024,
-          "startFrame": 1842,
-          "endFrame": 2191
+          "startMs": 70470,
+          "endMs": 86560,
+          "startFrame": 2114,
+          "endFrame": 2597
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. 10 Hata Özeti",
       "altyaziBaslik": "Idem u Beograd · Plaćam karticom · Trebaju mi lekovi",
       "ornekSr": "Idem u Beograd autobusom i trebaju mi lekovi.",
-      "startMs": 73384,
-      "endMs": 93276,
-      "startFrame": 2202,
-      "endFrame": 2799,
+      "startMs": 86920,
+      "endMs": 113480,
+      "startFrame": 2608,
+      "endFrame": 3405,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "on_hata_ozet",
           "lang": "tr",
           "text": "Son üç kontrolümüzü de söyleyelim: şehre giderken Idem u Beograd, araçta ve ödemede edatsız autobusom ve karticom, çoğul ilaçlara ihtiyacım var derken ise Trebaju mi lekovi. kullanırız.",
-          "startMs": 73384,
-          "endMs": 86383,
-          "startFrame": 2202,
-          "endFrame": 2591
+          "startMs": 86920,
+          "endMs": 105830,
+          "startFrame": 2608,
+          "endFrame": 3175
         },
         {
           "index": 7,
           "sahneId": "on_hata_ozet",
           "lang": "tr",
           "text": "Özetle bu on hata filtresini geçtiğinde artık temel Sırpçanın tüm tuzaklarına karşı bağışıklık kazanmış olursun.",
-          "startMs": 86623,
-          "endMs": 92876,
-          "startFrame": 2599,
-          "endFrame": 2786
+          "startMs": 106070,
+          "endMs": 113080,
+          "startFrame": 3182,
+          "endFrame": 3392
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçedeki düşünce kalıbını doğrudan çevirince ortaya çıkan ilk beş büyük hatayı temizleyelim. Kısa sam ve se cümle başında veya fiil sonunda kalmaz; mutlaka ikinci konuma oturur: Student sam. ve Mi se tuširamo.",
       "startMs": 220,
-      "endMs": 14858,
+      "endMs": 17590,
       "startFrame": 7,
-      "endFrame": 446
+      "endFrame": 528
     },
     {
       "index": 2,
       "sahneId": "ilk_bes_hata",
       "lang": "tr",
       "text": "Sahip değilim anlamında ne imam denmez, birleşik Nemam brata. denir. Yirmi sekiz yaş gibi beşten büyük sayılarda dvadeset osam godina kullanılır ve asla anlamında çift olumsuz şarttır: Nikad ne pijem kafu.",
-      "startMs": 15098,
-      "endMs": 29958,
-      "startFrame": 453,
-      "endFrame": 899
+      "startMs": 17830,
+      "endMs": 35580,
+      "startFrame": 535,
+      "endFrame": 1067
     },
     {
       "index": 3,
       "sahneId": "son_bes_tahmin",
       "lang": "tr",
       "text": "Son beş hatada ise yer edatı, dişil nesne ve ağrı fiili bir arada sınanır. İş yerinde na poslu, kahve içerken dişil nesne kafu, otobüsle giderken ise edatsız autobusom deriz.",
-      "startMs": 30318,
-      "endMs": 43454,
-      "startFrame": 910,
-      "endFrame": 1304
+      "startMs": 35940,
+      "endMs": 51860,
+      "startFrame": 1078,
+      "endFrame": 1556
     },
     {
       "index": 4,
       "sahneId": "son_bes_tahmin",
       "lang": "tr",
       "text": "Tahmin et. İşteyim, sütlü kahve istiyorum ve sırtım ağrıyor cümlesi hangisidir? Birinci seçenek: U poslu sam, hoću kafa i boli me leđa. İkinci seçenek: Na poslu sam, hoću kafu i bole me leđa. Hangisi doğru, düşün!",
-      "startMs": 43674,
-      "endMs": 59866,
-      "startFrame": 1310,
-      "endFrame": 1796
+      "startMs": 52080,
+      "endMs": 68920,
+      "startFrame": 1562,
+      "endFrame": 2068
     },
     {
       "index": 5,
       "sahneId": "son_bes_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Na poslu sam, hoću kafu i bole me leđa. Çünkü iş yeri na poslu, dişil nesne kafu ve çoğul sırt kelimesi bole me leđa biçimindedir.",
-      "startMs": 61416,
-      "endMs": 73024,
-      "startFrame": 1842,
-      "endFrame": 2191
+      "startMs": 70470,
+      "endMs": 86560,
+      "startFrame": 2114,
+      "endFrame": 2597
     },
     {
       "index": 6,
       "sahneId": "on_hata_ozet",
       "lang": "tr",
       "text": "Son üç kontrolümüzü de söyleyelim: şehre giderken Idem u Beograd, araçta ve ödemede edatsız autobusom ve karticom, çoğul ilaçlara ihtiyacım var derken ise Trebaju mi lekovi. kullanırız.",
-      "startMs": 73384,
-      "endMs": 86383,
-      "startFrame": 2202,
-      "endFrame": 2591
+      "startMs": 86920,
+      "endMs": 105830,
+      "startFrame": 2608,
+      "endFrame": 3175
     },
     {
       "index": 7,
       "sahneId": "on_hata_ozet",
       "lang": "tr",
       "text": "Özetle bu on hata filtresini geçtiğinde artık temel Sırpçanın tüm tuzaklarına karşı bağışıklık kazanmış olursun.",
-      "startMs": 86623,
-      "endMs": 92876,
-      "startFrame": 2599,
-      "endFrame": 2786
+      "startMs": 106070,
+      "endMs": 113080,
+      "startFrame": 3182,
+      "endFrame": 3392
     }
   ]
 }

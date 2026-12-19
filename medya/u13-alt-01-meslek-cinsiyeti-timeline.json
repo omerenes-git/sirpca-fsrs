@@ -3,9 +3,9 @@
   "unite": "unite-13",
   "baslik": "Meslek İsimleri: Eril ve Dişil Biçimler (-ka / -ica / -kinja)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 83848,
-  "durationInFrames": 2516,
+  "motor": "gemini-3.8-flash-tts/Zephyr+cift_dil",
+  "totalMs": 91470,
+  "durationInFrames": 2745,
   "sahneler": [
     {
       "id": "meslek_cinsiyet_tablo",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "Türkçede Tek Sözcük → Sırpçada -ka / -ica / -kinja Eki",
       "ornekSr": "On je programer, a ona je programerka.",
       "startMs": 220,
-      "endMs": 32656,
+      "endMs": 38490,
       "startFrame": 7,
-      "endFrame": 980,
+      "endFrame": 1155,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede doktor, mühendis, gazeteci ya da garson dediğimizde kadın ve erkek için aynı kelimeyi kullanırız. Sırpçada ise konuşulan kişinin cinsiyetine göre meslek adı değişir; kadın biçimi en çok ka ekiyle kurulur: profesorka, doktorka, inženjerka, novinarka.",
           "startMs": 220,
-          "endMs": 17791,
+          "endMs": 18010,
           "startFrame": 7,
-          "endFrame": 534
+          "endFrame": 540
         },
         {
           "index": 2,
           "sahneId": "meslek_cinsiyet_tablo",
           "lang": "tr",
           "text": "İkinci yaygın ek itsa ekidir: aşçı kuvar ve kuvarica, garson konobar ve konobarica, şoför vozač ve vozačica. Üniversite öğrencisi ise student ve studentkinja olur.",
-          "startMs": 18031,
-          "endMs": 32296,
-          "startFrame": 541,
-          "endFrame": 969
+          "startMs": 18250,
+          "endMs": 38130,
+          "startFrame": 548,
+          "endFrame": 1144
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Cinsiyet Uyumu Tuzağı",
       "altyaziBaslik": "Marija (Kadın) → doktorka / lekarka (Aktif Tahmin)",
       "ornekSr": "Marija je doktorka u bolnici.",
-      "startMs": 32656,
-      "endMs": 64441,
-      "startFrame": 980,
-      "endFrame": 1933,
+      "startMs": 38490,
+      "endMs": 69870,
+      "startFrame": 1155,
+      "endFrame": 2096,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "meslek_cinsiyet_tahmin",
           "lang": "tr",
           "text": "Türkçeden alışkanlıkla bir kadından söz ederken bile eril meslek adını bırakmak çok yaygın bir hatadır.",
-          "startMs": 32656,
-          "endMs": 38270,
-          "startFrame": 980,
-          "endFrame": 1148
+          "startMs": 38490,
+          "endMs": 44060,
+          "startFrame": 1155,
+          "endFrame": 1322
         },
         {
           "index": 4,
           "sahneId": "meslek_cinsiyet_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Marija hastanede doktor cümlesi hangisidir? Birinci seçenek: Marija je doktor u bolnici. İkinci seçenek: Marija je doktorka u bolnici. Hangisi doğru, düşün!",
-          "startMs": 38490,
-          "endMs": 51523,
-          "startFrame": 1155,
-          "endFrame": 1546
+          "startMs": 44280,
+          "endMs": 57320,
+          "startFrame": 1328,
+          "endFrame": 1720
         },
         {
           "index": 5,
           "sahneId": "meslek_cinsiyet_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Marija je doktorka u bolnici. İster doktorka ister resmî karşılığı lekarka de, kadın özne mutlaka kadın meslek biçimiyle eşleşir.",
-          "startMs": 53073,
-          "endMs": 64081,
-          "startFrame": 1592,
-          "endFrame": 1922
+          "startMs": 58870,
+          "endMs": 69510,
+          "startFrame": 1766,
+          "endFrame": 2085
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Özet",
       "altyaziBaslik": "Marko je novinar, a Ana je novinarka · Artikel Yok",
       "ornekSr": "Marko je novinar, a Ana je novinarka.",
-      "startMs": 64441,
-      "endMs": 83848,
-      "startFrame": 1933,
-      "endFrame": 2516,
+      "startMs": 69870,
+      "endMs": 91470,
+      "startFrame": 2096,
+      "endFrame": 2745,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "meslek_cinsiyet_ozet",
           "lang": "tr",
           "text": "Erkek konuşmacı kendini tanıtırken kadın eki eklemez: Ja radim kao programer. İki kişiyi yan yana tanıtırken de cinsiyet uyumunu kurarız: Marko je novinar, a Ana je novinarka.",
-          "startMs": 64441,
-          "endMs": 75387,
-          "startFrame": 1933,
-          "endFrame": 2262
+          "startMs": 69870,
+          "endMs": 81900,
+          "startFrame": 2096,
+          "endFrame": 2457
         },
         {
           "index": 7,
           "sahneId": "meslek_cinsiyet_ozet",
           "lang": "tr",
           "text": "Özetle mesleklerde artikel konmaz; kadın için programerka, doktorka, kuvarica, studentkinja ekleri eklenir.",
-          "startMs": 75627,
-          "endMs": 83448,
-          "startFrame": 2269,
-          "endFrame": 2503
+          "startMs": 82140,
+          "endMs": 91070,
+          "startFrame": 2464,
+          "endFrame": 2732
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede doktor, mühendis, gazeteci ya da garson dediğimizde kadın ve erkek için aynı kelimeyi kullanırız. Sırpçada ise konuşulan kişinin cinsiyetine göre meslek adı değişir; kadın biçimi en çok ka ekiyle kurulur: profesorka, doktorka, inženjerka, novinarka.",
       "startMs": 220,
-      "endMs": 17791,
+      "endMs": 18010,
       "startFrame": 7,
-      "endFrame": 534
+      "endFrame": 540
     },
     {
       "index": 2,
       "sahneId": "meslek_cinsiyet_tablo",
       "lang": "tr",
       "text": "İkinci yaygın ek itsa ekidir: aşçı kuvar ve kuvarica, garson konobar ve konobarica, şoför vozač ve vozačica. Üniversite öğrencisi ise student ve studentkinja olur.",
-      "startMs": 18031,
-      "endMs": 32296,
-      "startFrame": 541,
-      "endFrame": 969
+      "startMs": 18250,
+      "endMs": 38130,
+      "startFrame": 548,
+      "endFrame": 1144
     },
     {
       "index": 3,
       "sahneId": "meslek_cinsiyet_tahmin",
       "lang": "tr",
       "text": "Türkçeden alışkanlıkla bir kadından söz ederken bile eril meslek adını bırakmak çok yaygın bir hatadır.",
-      "startMs": 32656,
-      "endMs": 38270,
-      "startFrame": 980,
-      "endFrame": 1148
+      "startMs": 38490,
+      "endMs": 44060,
+      "startFrame": 1155,
+      "endFrame": 1322
     },
     {
       "index": 4,
       "sahneId": "meslek_cinsiyet_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Marija hastanede doktor cümlesi hangisidir? Birinci seçenek: Marija je doktor u bolnici. İkinci seçenek: Marija je doktorka u bolnici. Hangisi doğru, düşün!",
-      "startMs": 38490,
-      "endMs": 51523,
-      "startFrame": 1155,
-      "endFrame": 1546
+      "startMs": 44280,
+      "endMs": 57320,
+      "startFrame": 1328,
+      "endFrame": 1720
     },
     {
       "index": 5,
       "sahneId": "meslek_cinsiyet_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Marija je doktorka u bolnici. İster doktorka ister resmî karşılığı lekarka de, kadın özne mutlaka kadın meslek biçimiyle eşleşir.",
-      "startMs": 53073,
-      "endMs": 64081,
-      "startFrame": 1592,
-      "endFrame": 1922
+      "startMs": 58870,
+      "endMs": 69510,
+      "startFrame": 1766,
+      "endFrame": 2085
     },
     {
       "index": 6,
       "sahneId": "meslek_cinsiyet_ozet",
       "lang": "tr",
       "text": "Erkek konuşmacı kendini tanıtırken kadın eki eklemez: Ja radim kao programer. İki kişiyi yan yana tanıtırken de cinsiyet uyumunu kurarız: Marko je novinar, a Ana je novinarka.",
-      "startMs": 64441,
-      "endMs": 75387,
-      "startFrame": 1933,
-      "endFrame": 2262
+      "startMs": 69870,
+      "endMs": 81900,
+      "startFrame": 2096,
+      "endFrame": 2457
     },
     {
       "index": 7,
       "sahneId": "meslek_cinsiyet_ozet",
       "lang": "tr",
       "text": "Özetle mesleklerde artikel konmaz; kadın için programerka, doktorka, kuvarica, studentkinja ekleri eklenir.",
-      "startMs": 75627,
-      "endMs": 83448,
-      "startFrame": 2269,
-      "endFrame": 2503
+      "startMs": 82140,
+      "endMs": 91070,
+      "startFrame": 2464,
+      "endFrame": 2732
     }
   ]
 }

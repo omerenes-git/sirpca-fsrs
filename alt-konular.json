@@ -2530,11 +2530,11 @@
         "kisaBaslik": "1. 10 Klasik Hata Filtresi",
         "baslik": "A1 Hata Filtresi: Türk Öğrencilerin En Sık Yaptığı 10 Klasik Hata",
         "altBaslik": "Sam Enes → Enes sam · nemam · 28 godina · Mi se… · nikad ne · na poslu · kafu · autobusom · Boli/Treba",
-        "sureMs": 93276,
+        "sureMs": 113480,
         "mp3": "./medya/u12-alt-01-on-klasik-hata.mp3",
         "timelineUrl": "./medya/u12-alt-01-on-klasik-hata-timeline.json",
         "veriUrl": "./medya/u12-alt-01-on-klasik-hata-sahne.json",
-        "mp3Bayt": 746733,
+        "mp3Bayt": 908397,
         "konuBaslikEs": [
           "10 klasik hata filtresi"
         ],
@@ -2549,21 +2549,21 @@
             "id": "ilk_bes_hata",
             "baslik": "1. İlk 5 Kritik Hata",
             "startMs": 220,
-            "endMs": 30318,
+            "endMs": 35940,
             "ornekSr": "Student sam, nemam brata, imam 28 godina i nikad ne kasnim."
           },
           {
             "id": "son_bes_tahmin",
             "baslik": "2. Son 5 Hata Tuzağı",
-            "startMs": 30318,
-            "endMs": 73384,
+            "startMs": 35940,
+            "endMs": 86920,
             "ornekSr": "Na poslu sam, pijem kafu i bole me leđa."
           },
           {
             "id": "on_hata_ozet",
             "baslik": "3. 10 Hata Özeti",
-            "startMs": 73384,
-            "endMs": 93276,
+            "startMs": 86920,
+            "endMs": 113480,
             "ornekSr": "Idem u Beograd autobusom i trebaju mi lekovi."
           }
         ]
@@ -2575,11 +2575,11 @@
         "kisaBaslik": "2. Hâller Karma (4 Hâl)",
         "baslik": "Hâller Karma: Lokativ, Akuzativ, Genitiv ve Instrumental Sentezi",
         "altBaslik": "na polici / u kuhinji · u Novi Sad / salatu / sendviče · iz Srbije / malo šećera · karticom",
-        "sureMs": 93151,
+        "sureMs": 107568,
         "mp3": "./medya/u12-alt-02-haller-karma.mp3",
         "timelineUrl": "./medya/u12-alt-02-haller-karma-timeline.json",
         "veriUrl": "./medya/u12-alt-02-haller-karma-sahne.json",
-        "mp3Bayt": 745773,
+        "mp3Bayt": 860973,
         "konuBaslikEs": [
           "tüm a1 gramer haritası"
         ],
@@ -2594,21 +2594,21 @@
             "id": "haller_kopru",
             "baslik": "1. Dört Hâlin Görevi",
             "startMs": 220,
-            "endMs": 31541,
+            "endMs": 36740,
             "ornekSr": "Knjiga je na polici, idem u Novi Sad, uzimam šoljicu kafe."
           },
           {
             "id": "haller_tahmin",
             "baslik": "2. Karma Hâl Tuzağı",
-            "startMs": 31541,
-            "endMs": 71971,
+            "startMs": 36740,
+            "endMs": 81218,
             "ornekSr": "Uzimam šoljicu kafe bez šećera."
           },
           {
             "id": "haller_ozet",
             "baslik": "3. Özet",
-            "startMs": 71971,
-            "endMs": 93151,
+            "startMs": 81218,
+            "endMs": 107568,
             "ornekSr": "Dolazim iz Novog Sada vozom i kupujem sendviče."
           }
         ]
@@ -2620,11 +2620,11 @@
         "kisaBaslik": "3. Klitik, Boli/Treba & Modal",
         "baslik": "Klitik Sırası, Boli/Treba ve Modal Çerçeveler (sam · se · me · mi · moram da)",
         "altBaslik": "sam/se/me/mi/bih 2. konumda · da ardında se · Boli/Bole me · Treba/Trebaju mi · moram/mogu da",
-        "sureMs": 84461,
+        "sureMs": 92680,
         "mp3": "./medya/u12-alt-03-klitik-boli-treba-modal.mp3",
         "timelineUrl": "./medya/u12-alt-03-klitik-boli-treba-modal-timeline.json",
         "veriUrl": "./medya/u12-alt-03-klitik-boli-treba-modal-sahne.json",
-        "mp3Bayt": 676269,
+        "mp3Bayt": 741933,
         "konuBaslikEs": [],
         "kuralEs": [
           "klitik sırası, boli/treba ve modal çerçeveler"
@@ -2637,21 +2637,21 @@
             "id": "klitik_araya",
             "baslik": "1. Klitik ve da + se Sırası",
             "startMs": 220,
-            "endMs": 29828,
+            "endMs": 33420,
             "ornekSr": "Gladan sam, a ona mora da se odmara."
           },
           {
             "id": "boli_treba_tahmin",
             "baslik": "2. Boli/Treba Çoğul Tuzağı",
-            "startMs": 29828,
-            "endMs": 65483,
+            "startMs": 33420,
+            "endMs": 70900,
             "ornekSr": "Bole me oči i boli me grlo."
           },
           {
             "id": "klitik_ozet",
             "baslik": "3. Özet",
-            "startMs": 65483,
-            "endMs": 84461,
+            "startMs": 70900,
+            "endMs": 92680,
             "ornekSr": "Treba mi čaša hladne vode i ne moramo da radimo danas."
           }
         ]
@@ -2663,11 +2663,11 @@
         "kisaBaslik": "4. A1 Bütünleme & İletişim",
         "baslik": "A1 Bütünleme: Karma Dönüşüm ve Gerçek Hayat İletişimi",
         "altBaslik": "nemamo dece · rade · koštaju ove · Skrenite · svežije nego · Htela bih · doktore / na fakultetu",
-        "sureMs": 94739,
+        "sureMs": 95942,
         "mp3": "./medya/u12-alt-04-a1-butunleme-donusum.mp3",
         "timelineUrl": "./medya/u12-alt-04-a1-butunleme-donusum-timeline.json",
         "veriUrl": "./medya/u12-alt-04-a1-butunleme-donusum-sahne.json",
-        "mp3Bayt": 758445,
+        "mp3Bayt": 768045,
         "konuBaslikEs": [],
         "kuralEs": [
           "karma dönüşüm ve gerçek hayat iletişimi"
@@ -2680,21 +2680,21 @@
             "id": "butunleme_donusum",
             "baslik": "1. Karma Dönüşüm",
             "startMs": 220,
-            "endMs": 28581,
+            "endMs": 29640,
             "ornekSr": "Mi nemamo dece. · Koliko koštaju ove bele košulje?"
           },
           {
             "id": "butunleme_tahmin",
             "baslik": "2. Gerçek Hayat Tuzağı",
-            "startMs": 28581,
-            "endMs": 70409,
+            "startMs": 29640,
+            "endMs": 71422,
             "ornekSr": "Koliko koštaju ove plave pantalone?"
           },
           {
             "id": "butunleme_ozet",
             "baslik": "3. Günlük Hayat Özeti",
-            "startMs": 70409,
-            "endMs": 94739,
+            "startMs": 71422,
+            "endMs": 95942,
             "ornekSr": "Moja sestra ima dvadeset dve godine i studira na fakultetu."
           }
         ]
@@ -2708,11 +2708,11 @@
         "kisaBaslik": "1. Meslek Cinsiyeti",
         "baslik": "Meslek İsimleri: Eril ve Dişil Biçimler (-ka / -ica / -kinja)",
         "altBaslik": "programer/ka · doktor/ka · novinar/ka · kuvar/ica · konobar/ica · student/kinja (artikel yok)",
-        "sureMs": 83848,
+        "sureMs": 91470,
         "mp3": "./medya/u13-alt-01-meslek-cinsiyeti.mp3",
         "timelineUrl": "./medya/u13-alt-01-meslek-cinsiyeti-timeline.json",
         "veriUrl": "./medya/u13-alt-01-meslek-cinsiyeti-sahne.json",
-        "mp3Bayt": 671277,
+        "mp3Bayt": 732333,
         "konuBaslikEs": [
           "1) meslek isimleri"
         ],
@@ -2727,21 +2727,21 @@
             "id": "meslek_cinsiyet_tablo",
             "baslik": "1. Eril vs Dişil Meslekler",
             "startMs": 220,
-            "endMs": 32656,
+            "endMs": 38490,
             "ornekSr": "On je programer, a ona je programerka."
           },
           {
             "id": "meslek_cinsiyet_tahmin",
             "baslik": "2. Cinsiyet Uyumu Tuzağı",
-            "startMs": 32656,
-            "endMs": 64441,
+            "startMs": 38490,
+            "endMs": 69870,
             "ornekSr": "Marija je doktorka u bolnici."
           },
           {
             "id": "meslek_cinsiyet_ozet",
             "baslik": "3. Özet",
-            "startMs": 64441,
-            "endMs": 83848,
+            "startMs": 69870,
+            "endMs": 91470,
             "ornekSr": "Marko je novinar, a Ana je novinarka."
           }
         ]
@@ -2753,11 +2753,11 @@
         "kisaBaslik": "2. Radim kao / Bavim se",
         "baslik": "Meslek ve Uzmanlık Alanı Bildirme (Radim kao … / Po profesiji … / Bavim se …)",
         "altBaslik": "Radim kao + Nominativ · Po profesiji sam + Nom · Bavim se + Instrumental (-om/-em) · puno posla · od kuće",
-        "sureMs": 89177,
+        "sureMs": 100461,
         "mp3": "./medya/u13-alt-02-radim-kao-bavim-se.mp3",
         "timelineUrl": "./medya/u13-alt-02-radim-kao-bavim-se-timeline.json",
         "veriUrl": "./medya/u13-alt-02-radim-kao-bavim-se-sahne.json",
-        "mp3Bayt": 713901,
+        "mp3Bayt": 804141,
         "konuBaslikEs": [
           "2) meslek ve uzmanlık alanı bildirme"
         ],
@@ -2772,21 +2772,21 @@
             "id": "uzmanlik_kopru",
             "baslik": "1. Üç Meslek Kalıbı",
             "startMs": 220,
-            "endMs": 29715,
+            "endMs": 34660,
             "ornekSr": "Radim kao programer i bavim se programiranjem."
           },
           {
             "id": "bavim_se_tahmin",
             "baslik": "2. Bavim se Hâl Tuzağı",
-            "startMs": 29715,
-            "endMs": 66914,
+            "startMs": 34660,
+            "endMs": 74030,
             "ornekSr": "Profesionalno se bavim marketingom."
           },
           {
             "id": "uzmanlik_ozet",
             "baslik": "3. İş İfadeleri & Özet",
-            "startMs": 66914,
-            "endMs": 89177,
+            "startMs": 74030,
+            "endMs": 100461,
             "ornekSr": "Imam pet godina iskustva i radim od kuće."
           }
         ]
@@ -2798,11 +2798,11 @@
         "kisaBaslik": "3. Perfekat (Geçmiş Zaman)",
         "baslik": "Perfekat (Geçmiş Zaman): Cinsiyet Uyumu (-o / -la / -li / -le) ve Klitik Sırası",
         "altBaslik": "sam/si/je/smo/ste/su + ortaç (-o/-la/-lo/-li/-le) · išao/išla · bio/bila · jeo/jela · nisam",
-        "sureMs": 87018,
+        "sureMs": 89865,
         "mp3": "./medya/u13-alt-03-perfekat-gecmis-zaman.mp3",
         "timelineUrl": "./medya/u13-alt-03-perfekat-gecmis-zaman-timeline.json",
         "veriUrl": "./medya/u13-alt-03-perfekat-gecmis-zaman-sahne.json",
-        "mp3Bayt": 696621,
+        "mp3Bayt": 719469,
         "konuBaslikEs": [
           "3) perfekat (geçmiş zaman)"
         ],
@@ -2817,21 +2817,21 @@
             "id": "perfekat_donusum",
             "baslik": "1. Perfekat Kurulumu",
             "startMs": 220,
-            "endMs": 33858,
+            "endMs": 35000,
             "ornekSr": "Radio sam u banci. · Radila sam u firmi. · Radili smo zajedno."
           },
           {
             "id": "perfekat_alt_tahmin",
             "baslik": "2. Klitik & Cinsiyet Tuzağı",
-            "startMs": 33858,
-            "endMs": 68271,
+            "startMs": 35000,
+            "endMs": 71255,
             "ornekSr": "Juče sam bio u kancelariji."
           },
           {
             "id": "perfekat_ozet",
             "baslik": "3. Özet",
-            "startMs": 68271,
-            "endMs": 87018,
+            "startMs": 71255,
+            "endMs": 89865,
             "ornekSr": "Ana je već pripremila prezentaciju."
           }
         ]

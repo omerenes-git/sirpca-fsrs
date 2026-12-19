@@ -3,9 +3,9 @@
   "unite": "unite-12",
   "baslik": "Hâller Karma: Lokativ, Akuzativ, Genitiv ve Instrumental Sentezi",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 93151,
-  "durationInFrames": 2795,
+  "motor": "gemini-3.8-flash-tts/Zephyr+cift_dil",
+  "totalMs": 107568,
+  "durationInFrames": 3228,
   "sahneler": [
     {
       "id": "haller_kopru",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "Lokativ (-u/-i) · Akuzativ (-u/-e) · Genitiv (-a/-e) · Instrumental (-om/-em)",
       "ornekSr": "Knjiga je na polici, idem u Novi Sad, uzimam šoljicu kafe.",
       "startMs": 220,
-      "endMs": 31541,
+      "endMs": 36740,
       "startFrame": 7,
-      "endFrame": 946,
+      "endFrame": 1102,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede isimlerin sonuna getirdiğimiz de, i, in ve ile ekleri Sırpçada dört ana hâlle çalışır. Sabit yerde bulunma hâli kullanılır: rafta na polici, mutfakta u kuhinji. Hareket yönü ve tekil nesne belirtme hâlidir: u Novi Sad ve svežu salatu.",
           "startMs": 220,
-          "endMs": 17158,
+          "endMs": 20460,
           "startFrame": 7,
-          "endFrame": 515
+          "endFrame": 614
         },
         {
           "index": 2,
           "sahneId": "haller_kopru",
           "lang": "tr",
           "text": "Kaynak, yakınlık ve miktar ise tamlama hâli alır: Sırbistan'dan iz Srbije, parkın yanında pored parka, biraz şeker malo šećera. Araç ve ödemede ise edatsız araç hâli gelir: karticom ve taksijem.",
-          "startMs": 17398,
-          "endMs": 31181,
-          "startFrame": 522,
-          "endFrame": 935
+          "startMs": 20700,
+          "endMs": 36380,
+          "startFrame": 621,
+          "endFrame": 1091
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Karma Hâl Tuzağı",
       "altyaziBaslik": "šoljica kafe (Genitiv) + bez šećera (Genitiv) + u kuhinji (Aktif Tahmin)",
       "ornekSr": "Uzimam šoljicu kafe bez šećera.",
-      "startMs": 31541,
-      "endMs": 71971,
-      "startFrame": 946,
-      "endFrame": 2159,
+      "startMs": 36740,
+      "endMs": 81218,
+      "startFrame": 1102,
+      "endFrame": 2437,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "haller_tahmin",
           "lang": "tr",
           "text": "Tek bir cümlede birden fazla hâl yan yana gelebilir. Örneğin bir fincan şekersiz kahve derken fincan doğrudan nesnedir ama içindeki kahve ile şekersiz kısmı miktar ve yokluktan dolayı tamlama hâline girer.",
-          "startMs": 31541,
-          "endMs": 44320,
-          "startFrame": 946,
-          "endFrame": 1330
+          "startMs": 36740,
+          "endMs": 49340,
+          "startFrame": 1102,
+          "endFrame": 1480
         },
         {
           "index": 4,
           "sahneId": "haller_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Bir fincan şekersiz kahve alıyorum cümlesi hangisidir? Birinci seçenek: Uzimam šoljicu kafu bez šećer. İkinci seçenek: Uzimam šoljicu kafe bez šećera. Hangisi doğru, düşün!",
-          "startMs": 44540,
-          "endMs": 58795,
-          "startFrame": 1336,
-          "endFrame": 1764
+          "startMs": 49560,
+          "endMs": 63788,
+          "startFrame": 1487,
+          "endFrame": 1914
         },
         {
           "index": 5,
           "sahneId": "haller_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Uzimam šoljicu kafe bez šećera. Fincan šoljicu olarak nesnedir; kahve ve şeker ise tamlama hâlinde kafe ve bez šećera olur.",
-          "startMs": 60345,
-          "endMs": 71611,
-          "startFrame": 1810,
-          "endFrame": 2148
+          "startMs": 65338,
+          "endMs": 80858,
+          "startFrame": 1960,
+          "endFrame": 2426
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Özet",
       "altyaziBaslik": "iz Novog Sada · crvene jabuke i sendviče · Ključ je na stolu u kuhinji",
       "ornekSr": "Dolazim iz Novog Sada vozom i kupujem sendviče.",
-      "startMs": 71971,
-      "endMs": 93151,
-      "startFrame": 2159,
-      "endFrame": 2795,
+      "startMs": 81218,
+      "endMs": 107568,
+      "startFrame": 2437,
+      "endFrame": 3228,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "haller_ozet",
           "lang": "tr",
           "text": "İki kelimelik şehir adı Novi Sad'dan geliyorum derken sıfat da isim de tamlama hâline girer: Dolazim iz Novog Sada. Kırmızı elmalar ve sandviçler alıyoruz cümlesinde ise ikisi de çoğul nesne olur: crvene jabuke i sendviče.",
-          "startMs": 71971,
-          "endMs": 85348,
-          "startFrame": 2159,
-          "endFrame": 2560
+          "startMs": 81218,
+          "endMs": 97258,
+          "startFrame": 2437,
+          "endFrame": 2918
         },
         {
           "index": 7,
           "sahneId": "haller_ozet",
           "lang": "tr",
           "text": "Özetle sabit yer bulunma hâli, yön ve nesne belirtme hâli, çıkış ve miktar tamlama hâli, araç ise araç hâlidir.",
-          "startMs": 85588,
-          "endMs": 92751,
-          "startFrame": 2568,
-          "endFrame": 2783
+          "startMs": 97498,
+          "endMs": 107168,
+          "startFrame": 2925,
+          "endFrame": 3215
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede isimlerin sonuna getirdiğimiz de, i, in ve ile ekleri Sırpçada dört ana hâlle çalışır. Sabit yerde bulunma hâli kullanılır: rafta na polici, mutfakta u kuhinji. Hareket yönü ve tekil nesne belirtme hâlidir: u Novi Sad ve svežu salatu.",
       "startMs": 220,
-      "endMs": 17158,
+      "endMs": 20460,
       "startFrame": 7,
-      "endFrame": 515
+      "endFrame": 614
     },
     {
       "index": 2,
       "sahneId": "haller_kopru",
       "lang": "tr",
       "text": "Kaynak, yakınlık ve miktar ise tamlama hâli alır: Sırbistan'dan iz Srbije, parkın yanında pored parka, biraz şeker malo šećera. Araç ve ödemede ise edatsız araç hâli gelir: karticom ve taksijem.",
-      "startMs": 17398,
-      "endMs": 31181,
-      "startFrame": 522,
-      "endFrame": 935
+      "startMs": 20700,
+      "endMs": 36380,
+      "startFrame": 621,
+      "endFrame": 1091
     },
     {
       "index": 3,
       "sahneId": "haller_tahmin",
       "lang": "tr",
       "text": "Tek bir cümlede birden fazla hâl yan yana gelebilir. Örneğin bir fincan şekersiz kahve derken fincan doğrudan nesnedir ama içindeki kahve ile şekersiz kısmı miktar ve yokluktan dolayı tamlama hâline girer.",
-      "startMs": 31541,
-      "endMs": 44320,
-      "startFrame": 946,
-      "endFrame": 1330
+      "startMs": 36740,
+      "endMs": 49340,
+      "startFrame": 1102,
+      "endFrame": 1480
     },
     {
       "index": 4,
       "sahneId": "haller_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Bir fincan şekersiz kahve alıyorum cümlesi hangisidir? Birinci seçenek: Uzimam šoljicu kafu bez šećer. İkinci seçenek: Uzimam šoljicu kafe bez šećera. Hangisi doğru, düşün!",
-      "startMs": 44540,
-      "endMs": 58795,
-      "startFrame": 1336,
-      "endFrame": 1764
+      "startMs": 49560,
+      "endMs": 63788,
+      "startFrame": 1487,
+      "endFrame": 1914
     },
     {
       "index": 5,
       "sahneId": "haller_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Uzimam šoljicu kafe bez šećera. Fincan šoljicu olarak nesnedir; kahve ve şeker ise tamlama hâlinde kafe ve bez šećera olur.",
-      "startMs": 60345,
-      "endMs": 71611,
-      "startFrame": 1810,
-      "endFrame": 2148
+      "startMs": 65338,
+      "endMs": 80858,
+      "startFrame": 1960,
+      "endFrame": 2426
     },
     {
       "index": 6,
       "sahneId": "haller_ozet",
       "lang": "tr",
       "text": "İki kelimelik şehir adı Novi Sad'dan geliyorum derken sıfat da isim de tamlama hâline girer: Dolazim iz Novog Sada. Kırmızı elmalar ve sandviçler alıyoruz cümlesinde ise ikisi de çoğul nesne olur: crvene jabuke i sendviče.",
-      "startMs": 71971,
-      "endMs": 85348,
-      "startFrame": 2159,
-      "endFrame": 2560
+      "startMs": 81218,
+      "endMs": 97258,
+      "startFrame": 2437,
+      "endFrame": 2918
     },
     {
       "index": 7,
       "sahneId": "haller_ozet",
       "lang": "tr",
       "text": "Özetle sabit yer bulunma hâli, yön ve nesne belirtme hâli, çıkış ve miktar tamlama hâli, araç ise araç hâlidir.",
-      "startMs": 85588,
-      "endMs": 92751,
-      "startFrame": 2568,
-      "endFrame": 2783
+      "startMs": 97498,
+      "endMs": 107168,
+      "startFrame": 2925,
+      "endFrame": 3215
     }
   ]
 }

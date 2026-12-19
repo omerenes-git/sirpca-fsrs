@@ -9,7 +9,7 @@
       "altyaziBaslik": "-ka / -ica (programerka, kuvarica) · Radim kao + Nom · Bavim se + Inst",
       "ornekSr": "Radim kao programer i bavim se programiranjem.",
       "startMs": 220,
-      "endMs": 33172,
+      "endMs": 37440,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "-ka / -ica (programerka, kuvarica) · Radim kao + Nom · Bavim se + Inst",
@@ -40,7 +40,7 @@
             ]
           },
           {
-            "ms": 16734,
+            "ms": 18873,
             "etiket": "3 Meslek Kalıbı: kao (+ Nom) vs Bavim se (+ Inst)",
             "aciklama": "Radim kao / Po profesiji sam + Nominativ; Bavim se + Instrumental (-om/-em).",
             "parcalar": [
@@ -72,8 +72,8 @@
       "baslik": "2. Perfekat (Geçmiş Zaman)",
       "altyaziBaslik": "sam/si/je/smo + ortaç (-o / -la / -li / -le) · Olumsuz: nisam radio",
       "ornekSr": "Juče sam završio projekat, a Ana je pripremila prezentaciju.",
-      "startMs": 33172,
-      "endMs": 62355,
+      "startMs": 37440,
+      "endMs": 69650,
       "sablon": "zaman_cizgisi",
       "veri": {
         "ustBaslik": "Geçmiş Zaman (Perfekat) Cinsiyet & Klitik Çizgisi",
@@ -84,21 +84,21 @@
             "rol": "acc",
             "etiket": "Erkek / Kadın",
             "ornekSr": "Radio sam · Radila sam",
-            "gosterMs": 33372
+            "gosterMs": 37661
           },
           {
             "konumYuzde": 50,
             "rol": "warn",
             "etiket": "Çoğul (Karma -li)",
             "ornekSr": "Radili smo · Radile smo",
-            "gosterMs": 41330
+            "gosterMs": 46444
           },
           {
             "konumYuzde": 82,
             "rol": "ok",
             "etiket": "Olumsuz (Başta!)",
             "ornekSr": "Nisam radio / radila",
-            "gosterMs": 49302
+            "gosterMs": 55243
           }
         ]
       }
@@ -108,8 +108,8 @@
       "baslik": "3. Klitik & Karma Çoğul Tuzağı",
       "altyaziBaslik": "sam Başta Olmaz · Karma Çoğulda -li (Aktif Tahmin)",
       "ornekSr": "Mi smo vodili projekat.",
-      "startMs": 62355,
-      "endMs": 99285,
+      "startMs": 69650,
+      "endMs": 109088,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -131,7 +131,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 62605
+            "gosterMs": 69917
           },
           {
             "baslik": "✓ 2. Sıra smo + Karma Çoğul (-li)",
@@ -151,7 +151,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 68245
+            "gosterMs": 75940
           }
         ],
         "soru": {
@@ -174,10 +174,10 @@
           "yanlisMesaj": "✗ Tuzak! smo cümle başında kalamaz ve karma grupta -le değil -li kullanılır.",
           "kilitDurum": "Cevap: Radili smo u kancelariji juče.",
           "kilitMesaj": "Doğru cevap: Radili smo u kancelariji juče.",
-          "soruBasMs": 73902,
-          "geriSayimBasMs": 87573,
-          "geriSayimBitMs": 89123,
-          "cevapBasMs": 89123
+          "soruBasMs": 80528,
+          "geriSayimBasMs": 94818,
+          "geriSayimBitMs": 96368,
+          "cevapBasMs": 96368
         }
       }
     },
@@ -186,8 +186,8 @@
       "baslik": "4. Modal + da + Prezent & İş Yeri",
       "altyaziBaslik": "Hoću da promenim posao · na poslu / na sastanku / u kancelariji",
       "ornekSr": "Moram da idem na sastanak, pa sam u kancelariji.",
-      "startMs": 99285,
-      "endMs": 129689,
+      "startMs": 109088,
+      "endMs": 137118,
       "sablon": "araya_sikis",
       "veri": {
         "ustBaslik": "Ekavski Bağlaç Yapısı: Fiil 1 + ",
@@ -206,7 +206,7 @@
           "metin": "promenim / idem",
           "alt": "2. fiil aynı kişi"
         },
-        "ayrilmaMs": 107717,
+        "ayrilmaMs": 116862,
         "sonuc": "Hoću da promenim posao.",
         "ornekler": [
           {
@@ -220,7 +220,7 @@
             "son": " (kapalı)"
           }
         ],
-        "ornekGosterMs": 116589,
+        "ornekGosterMs": 125041,
         "cumleParcalari": [
           {
             "metin": "Treba da pripremim prezentaciju",
@@ -235,7 +235,7 @@
             "rol": "ok"
           }
         ],
-        "cumleGosterMs": 123117
+        "cumleGosterMs": 131059
       }
     },
     {
@@ -243,8 +243,8 @@
       "baslik": "5. Ünite 13 Özeti",
       "altyaziBaslik": "ići → išao/išla · sastanak → na sastanku · Ünite 13 Altın Özet",
       "ornekSr": "Radim kao inženjerka i juče sam napisala izveštaj.",
-      "startMs": 129689,
-      "endMs": 157509,
+      "startMs": 137118,
+      "endMs": 172848,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -257,7 +257,7 @@
                 "rol": "warn"
               }
             ],
-            "gosterMs": 129889
+            "gosterMs": 137375
           },
           {
             "baslik": "İş Yeri Lokativi",
@@ -268,11 +268,11 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 138608
+            "gosterMs": 148573
           }
         ],
         "ozetBaslik": "ÜNİTE 13 ALTIN ÖZET",
-        "ozetGosterMs": 149983,
+        "ozetGosterMs": 163182,
         "ozetParcalar": [
           {
             "metin": "Radim kao… · Bavim se -om",
@@ -305,87 +305,87 @@
       "lang": "tr",
       "text": "Türkçede yazılımcı, mühendis ya da öğretmen derken kadın erkek ayrımı yoktur. Sırpçada ise meslek adının kadın biçimi çoğunlukla ka veya itsa ekiyle kurulur: programer ve programerka, inženjer ve inženjerka, kuvar ve kuvarica.",
       "startMs": 220,
-      "endMs": 16494
+      "endMs": 19170
     },
     {
       "index": 2,
       "sahneId": "meslek_donusum",
       "lang": "tr",
       "text": "Meslek söylerken artikelsiz Radim kao programer. veya resmî Po profesiji sam inženjerka. deriz. Uğraşı alanını belirtirken ise dönüşlü fiil Bavim se araç hâli ister: Bavim se programiranjem. ve Bavim se marketingom.",
-      "startMs": 16734,
-      "endMs": 32812
+      "startMs": 19410,
+      "endMs": 37080
     },
     {
       "index": 3,
       "sahneId": "perfekat_zaman_cizgisi",
       "lang": "tr",
       "text": "Türkçedeki di geçmiş zamanın karşılığı Sırpçada iki parçalı Perfekat yapısıdır. Kısa yardımcı fiil ile fiilin geçmiş ortacı birleşir ve ortaç cinsiyete uyar: erkek Radio sam, kadın Radila sam, karma çoğul ise Radili smo. olur.",
-      "startMs": 33172,
-      "endMs": 48862
+      "startMs": 37440,
+      "endMs": 54780
     },
     {
       "index": 4,
       "sahneId": "perfekat_zaman_cizgisi",
       "lang": "tr",
       "text": "İki altın kurala dikkat et. Birincisi kısa sam başta kalamaz; ikincisi olumsuzda yardımcı fiil vurgulu olduğu için başa gelebilir: Nisam radio juče. ve kadın konuşmacıda Nisam radila.",
-      "startMs": 49102,
-      "endMs": 61995
+      "startMs": 55020,
+      "endMs": 69290
     },
     {
       "index": 5,
       "sahneId": "perfekat_tahmin",
       "lang": "tr",
       "text": "Geçmiş zamanda iki tuzağa dikkat etmeliyiz. Birincisi yardımcı sam kelimesini cümle başına koymak, ikincisi ise grupta bir erkek varken kadın çoğul eki olan le ile çekmektir.",
-      "startMs": 62355,
-      "endMs": 73682
+      "startMs": 69650,
+      "endMs": 80308
     },
     {
       "index": 6,
       "sahneId": "perfekat_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Karma bir grupta dün ofiste çalıştık cümlesi hangisidir? Birinci seçenek: Smo radile u kancelariji juče. İkinci seçenek: Radili smo u kancelariji juče. Hangisi doğru, düşün!",
-      "startMs": 73902,
-      "endMs": 87573
+      "startMs": 80528,
+      "endMs": 94818
     },
     {
       "index": 7,
       "sahneId": "perfekat_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Radili smo u kancelariji juče. Kısa smo ikinci sıradadır ve karma grupta her zaman eril çoğul eki olan radili kullanılır.",
-      "startMs": 89123,
-      "endMs": 98925
+      "startMs": 96368,
+      "endMs": 108728
     },
     {
       "index": 8,
       "sahneId": "modal_araya_sikis",
       "lang": "tr",
       "text": "Türkçede iş değiştirmek istiyorum veya toplantıya gitmek zorundayım derken ilk fiil mastardır. Ekavski Sırpçada ise ikinci fiil mastar kalmaz; araya da girer ve iki fiil de çekilir: Hoću da promenim posao. ve Moram da idem na sastanak.",
-      "startMs": 99285,
-      "endMs": 116149
+      "startMs": 109088,
+      "endMs": 127498
     },
     {
       "index": 9,
       "sahneId": "modal_araya_sikis",
       "lang": "tr",
       "text": "İş yeri bulunma hâlinde etkinlikler na ister: işte na poslu, toplantıda na sastanku, molada na pauzi. Kapalı ofis ve şirket ise u alır: u kancelariji ve u kompaniji.",
-      "startMs": 116389,
-      "endMs": 129329
+      "startMs": 127738,
+      "endMs": 136758
     },
     {
       "index": 10,
       "sahneId": "u13_ozet",
       "lang": "tr",
       "text": "Üç düzensiz geçmiş zaman ortacını ve bir yumuşamayı da cebimize koyalım: gitmek fiili išao ve išla, olmak bio ve bila, yemek ise jeo ve jela olur. Toplantıda derken de na sastanku şeklinde k sesi düşer.",
-      "startMs": 129689,
-      "endMs": 145907
+      "startMs": 137118,
+      "endMs": 154698
     },
     {
       "index": 11,
       "sahneId": "u13_ozet",
       "lang": "tr",
       "text": "Özetle meslekte Radim kao programer. ve Bavim se marketingom, geçmişte Radio sam. ve Nisam radila, istekte ise Hoću da promenim posao. diyoruz.",
-      "startMs": 146147,
-      "endMs": 157109
+      "startMs": 154938,
+      "endMs": 172448
     }
   ],
   "oyuncak": {

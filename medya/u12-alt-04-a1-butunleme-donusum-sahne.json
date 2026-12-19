@@ -9,7 +9,7 @@
       "altyaziBaslik": "Olumlu → Olumsuz (nemamo dece) · Tekil → Çoğul (koštaju ove bele košulje)",
       "ornekSr": "Mi nemamo dece. · Koliko koštaju ove bele košulje?",
       "startMs": 220,
-      "endMs": 28581,
+      "endMs": 29640,
       "sablon": "donusum",
       "veri": {
         "ustBaslik": "Olumlu → Olumsuz (nemamo dece) · Tekil → Çoğul (koštaju ove bele košulje)",
@@ -34,7 +34,7 @@
             ]
           },
           {
-            "ms": 14742,
+            "ms": 15284,
             "etiket": "Dönüşmüş Hedef (nemamo + Gen · koštaju + Çoğul)",
             "aciklama": "Olumsuz imati + Genitiv (dece); çoğulda fiil ve 3 öge birden çoğul!",
             "parcalar": [
@@ -60,8 +60,8 @@
       "baslik": "2. Gerçek Hayat Tuzağı",
       "altyaziBaslik": "pantalone Çoğul + karticom + na fakultetu (Aktif Tahmin)",
       "ornekSr": "Koliko koštaju ove plave pantalone?",
-      "startMs": 28581,
-      "endMs": 70409,
+      "startMs": 29640,
+      "endMs": 71422,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -88,7 +88,7 @@
                 "altCizgi": true
               }
             ],
-            "gosterMs": 28831
+            "gosterMs": 29890
           },
           {
             "baslik": "✓ Çoğul Uyumu + Edatsız karticom",
@@ -113,7 +113,7 @@
                 "altCizgi": true
               }
             ],
-            "gosterMs": 32271
+            "gosterMs": 33326
           }
         ],
         "soru": {
@@ -136,10 +136,10 @@
           "yanlisMesaj": "✗ Tuzak! pantalone tekil çekilmez ve ödeme aracında sa konmaz.",
           "kilitDurum": "Cevap: Koliko koštaju ove plave pantalone? Mogu li da platim karticom?",
           "kilitMesaj": "Doğru cevap: Koliko koštaju ove plave pantalone? Mogu li da platim karticom?",
-          "soruBasMs": 35899,
-          "geriSayimBasMs": 56718,
-          "geriSayimBitMs": 58268,
-          "cevapBasMs": 58268
+          "soruBasMs": 37732,
+          "geriSayimBasMs": 56432,
+          "geriSayimBitMs": 57982,
+          "cevapBasMs": 57982
         }
       }
     },
@@ -148,8 +148,8 @@
       "baslik": "3. Günlük Hayat Özeti",
       "altyaziBaslik": "Doktore, boli me glava · dve godine / na fakultetu · svežije nego juče",
       "ornekSr": "Moja sestra ima dvadeset dve godine i studira na fakultetu.",
-      "startMs": 70409,
-      "endMs": 94739,
+      "startMs": 71422,
+      "endMs": 95942,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -162,7 +162,7 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 70609
+            "gosterMs": 71624
           },
           {
             "baslik": "Sayı & Yer & Hava Uyumu",
@@ -173,11 +173,11 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 78973
+            "gosterMs": 80053
           }
         ],
         "ozetBaslik": "A1 BÜTÜNLEME ÖZETİ",
-        "ozetGosterMs": 89062,
+        "ozetGosterMs": 90221,
         "ozetParcalar": [
           {
             "metin": "nemamo dece · tri jabuke",
@@ -210,55 +210,55 @@
       "lang": "tr",
       "text": "Dönüşüm sorularında tek bir detayı değiştirirken cümlenin geri kalanındaki tüm uyumu korumalıyız. Örneğin çocuğumuz var cümlesini olumsuza çevirirken çocuk sözcüğü tamlama hâline döner ve Mi nemamo dece. olur.",
       "startMs": 220,
-      "endMs": 14502
+      "endMs": 14030
     },
     {
       "index": 2,
       "sahneId": "butunleme_donusum",
       "lang": "tr",
       "text": "Bu beyaz gömlek cümlesini çoğul yaptığımızda ise fiil, işaret sıfatı, renk ve isim birlikte çoğula geçer: Koliko koštaju ove bele košulje? Aynı şekilde elmayı üç yaparsak iki dört kuralıyla Kupujem tri jabuke. denir.",
-      "startMs": 14742,
-      "endMs": 28221
+      "startMs": 14270,
+      "endMs": 29280
     },
     {
       "index": 3,
       "sahneId": "butunleme_tahmin",
       "lang": "tr",
       "text": "Gerçek bir mağaza veya doktor diyaloğunda en çok puan kaybettiren nokta pantolon gibi daima çoğul kelimeler ile ödeme aracıdır.",
-      "startMs": 28581,
-      "endMs": 35679
+      "startMs": 29640,
+      "endMs": 37512
     },
     {
       "index": 4,
       "sahneId": "butunleme_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Bu mavi pantolon kaç para, kartla ödeyebilir miyim cümlesi hangisidir? Birinci seçenek: Koliko košta ova plava pantalone? Mogu li da platim sa kartica? İkinci seçenek: Koliko koštaju ove plave pantalone? Mogu li da platim karticom? Hangisi doğru, düşün!",
-      "startMs": 35899,
-      "endMs": 56718
+      "startMs": 37732,
+      "endMs": 56432
     },
     {
       "index": 5,
       "sahneId": "butunleme_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Koliko koštaju ove plave pantalone? Mogu li da platim karticom? Çünkü pantolon daima çoğuldur ve kartla ödemede edatsız karticom kullanılır.",
-      "startMs": 58268,
-      "endMs": 70049
+      "startMs": 57982,
+      "endMs": 71062
     },
     {
       "index": 6,
       "sahneId": "butunleme_ozet",
       "lang": "tr",
       "text": "Günlük hayattan üç örnek cümleyi daha unutma: doktor bey diye seslenirken Doktore, boli me glava, yirmi iki yaşında fakültede okuyor derken dvadeset dve godine i studira na fakultetu, dünden daha serin derken svežije nego juče kullanılır.",
-      "startMs": 70409,
-      "endMs": 85981
+      "startMs": 71422,
+      "endMs": 88362
     },
     {
       "index": 7,
       "sahneId": "butunleme_ozet",
       "lang": "tr",
       "text": "Özetle tüm A1 yapıları tek tek ezberlerden çıkıp artık birbiriyle konuşan canlı cümlelere dönüşmüş oldu.",
-      "startMs": 86221,
-      "endMs": 94339
+      "startMs": 88602,
+      "endMs": 95542
     }
   ],
   "oyuncak": {

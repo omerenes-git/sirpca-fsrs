@@ -9,7 +9,7 @@
       "altyaziBaslik": "sam/se/me/mi 2. Konumda · Bağlaç da Sonrası Hemen se Gelir",
       "ornekSr": "Gladan sam, a ona mora da se odmara.",
       "startMs": 220,
-      "endMs": 29828,
+      "endMs": 33420,
       "sablon": "araya_sikis",
       "veri": {
         "ustBaslik": "Modal + da + ",
@@ -28,7 +28,7 @@
           "metin": "odmara.",
           "alt": "3. tekil çekim"
         },
-        "ayrilmaMs": 8037,
+        "ayrilmaMs": 8985,
         "sonuc": "Mora da se odmara.",
         "ornekler": [
           {
@@ -42,7 +42,7 @@
             "son": " odmaram"
           }
         ],
-        "ornekGosterMs": 16295,
+        "ornekGosterMs": 18245,
         "cumleParcalari": [
           {
             "metin": "Veoma sam umorna",
@@ -57,7 +57,7 @@
             "rol": "ok"
           }
         ],
-        "cumleGosterMs": 23048
+        "cumleGosterMs": 25817
       }
     },
     {
@@ -65,8 +65,8 @@
       "baslik": "2. Boli/Treba Çoğul Tuzağı",
       "altyaziBaslik": "oči → bole · grlo → boli · čaša → treba (Aktif Tahmin)",
       "ornekSr": "Bole me oči i boli me grlo.",
-      "startMs": 29828,
-      "endMs": 65483,
+      "startMs": 33420,
+      "endMs": 70900,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -88,7 +88,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 30078
+            "gosterMs": 33683
           },
           {
             "baslik": "✓ oči → bole · grlo → boli",
@@ -117,7 +117,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 34833
+            "gosterMs": 38681
           }
         ],
         "soru": {
@@ -140,10 +140,10 @@
           "yanlisMesaj": "✗ Tuzak! oči çoğul fiil bole ister → Bole me oči i boli me grlo.",
           "kilitDurum": "Cevap: Bole me oči i boli me grlo.",
           "kilitMesaj": "Doğru cevap: Bole me oči i boli me grlo.",
-          "soruBasMs": 39674,
-          "geriSayimBasMs": 52583,
-          "geriSayimBitMs": 54133,
-          "cevapBasMs": 54133
+          "soruBasMs": 42500,
+          "geriSayimBasMs": 54530,
+          "geriSayimBitMs": 56080,
+          "cevapBasMs": 56080
         }
       }
     },
@@ -152,8 +152,8 @@
       "baslik": "3. Özet",
       "altyaziBaslik": "Treba mi čaša hladne vode · Htela bih · Ne moramo da radimo",
       "ornekSr": "Treba mi čaša hladne vode i ne moramo da radimo danas.",
-      "startMs": 65483,
-      "endMs": 84461,
+      "startMs": 70900,
+      "endMs": 92680,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -166,7 +166,7 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 65683
+            "gosterMs": 71130
           },
           {
             "baslik": "Zorunluluk Yokluğu & Yeterlik",
@@ -177,11 +177,11 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 71672
+            "gosterMs": 78003
           }
         ],
         "ozetBaslik": "KLİTİK & MODAL ÇERÇEVE ÖZETİ",
-        "ozetGosterMs": 79455,
+        "ozetGosterMs": 86935,
         "ozetParcalar": [
           {
             "metin": "Gladan sam · Osećam se",
@@ -214,55 +214,55 @@
       "lang": "tr",
       "text": "Kısa kelimeler olan sam, se, me, mi ve bih her zaman cümlenin ikinci konumundadır. Özne cümleden atıldığında klitik yine yerinde kalır: açım derken Gladan sam, kendimi iyi hissediyorum derken Osećam se dobro. deriz.",
       "startMs": 220,
-      "endMs": 15855
+      "endMs": 16610
     },
     {
       "index": 2,
       "sahneId": "klitik_araya",
       "lang": "tr",
       "text": "Bir modal fiille dönüşlü fiili birleştirdiğimizde ise kısa se parçası cümlenin sonuna değil, da bağlacının hemen arkasına yerleşir: dinlenmek zorunda Mora da se odmara. ve dinlenmem gerekiyor Treba da se odmaram.",
-      "startMs": 16095,
-      "endMs": 29468
+      "startMs": 16850,
+      "endMs": 33060
     },
     {
       "index": 3,
       "sahneId": "boli_treba_tahmin",
       "lang": "tr",
       "text": "Aynı cümlede hem tekil hem çoğul organ geçtiğinde her biri kendi fiilini alır. Benzer biçimde ihtiyaç kalıbında da bardak gibi tekil bir kap özne olur.",
-      "startMs": 29828,
-      "endMs": 39454
+      "startMs": 33420,
+      "endMs": 42280
     },
     {
       "index": 4,
       "sahneId": "boli_treba_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Gözlerim ve boğazım ağrıyor cümlesi hangisidir? Birinci seçenek: Boli me oči i grlo. İkinci seçenek: Bole me oči i boli me grlo. Hangisi doğru, düşün!",
-      "startMs": 39674,
-      "endMs": 52583
+      "startMs": 42500,
+      "endMs": 54530
     },
     {
       "index": 5,
       "sahneId": "boli_treba_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Bole me oči i boli me grlo. Çünkü gözler oči çoğul olduğundan bole, boğaz grlo ise tekil olduğundan boli gerektirir.",
-      "startMs": 54133,
-      "endMs": 65123
+      "startMs": 56080,
+      "endMs": 70540
     },
     {
       "index": 6,
       "sahneId": "klitik_ozet",
       "lang": "tr",
       "text": "Kibar istek ve ihtiyaçta da aynı titizliği koruyalım: bir bardak soğuk suya ihtiyacım var Treba mi čaša hladne vode, kadın konuşmacı olarak limonlu çay rica ediyorum Htela bih čaj sa limunom.",
-      "startMs": 65483,
-      "endMs": 76736
+      "startMs": 70900,
+      "endMs": 84580
     },
     {
       "index": 7,
       "sahneId": "klitik_ozet",
       "lang": "tr",
       "text": "Özetle tüm kısa zamirler ve yardımcı fiiller ikinci konumda durur, da bağlacından sonra ise hemen ilk sırayı alır.",
-      "startMs": 76976,
-      "endMs": 84061
+      "startMs": 84820,
+      "endMs": 92280
     }
   ],
   "oyuncak": {

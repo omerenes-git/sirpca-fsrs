@@ -3,9 +3,9 @@
   "unite": "unite-12",
   "baslik": "Klitik Sırası, Boli/Treba ve Modal Çerçeveler (sam · se · me · mi · moram da)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 84461,
-  "durationInFrames": 2534,
+  "motor": "gemini-3.8-flash-tts/Zephyr+cift_dil",
+  "totalMs": 92680,
+  "durationInFrames": 2781,
   "sahneler": [
     {
       "id": "klitik_araya",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "sam/se/me/mi 2. Konumda · Bağlaç da Sonrası Hemen se Gelir",
       "ornekSr": "Gladan sam, a ona mora da se odmara.",
       "startMs": 220,
-      "endMs": 29828,
+      "endMs": 33420,
       "startFrame": 7,
-      "endFrame": 895,
+      "endFrame": 1003,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Kısa kelimeler olan sam, se, me, mi ve bih her zaman cümlenin ikinci konumundadır. Özne cümleden atıldığında klitik yine yerinde kalır: açım derken Gladan sam, kendimi iyi hissediyorum derken Osećam se dobro. deriz.",
           "startMs": 220,
-          "endMs": 15855,
+          "endMs": 16610,
           "startFrame": 7,
-          "endFrame": 476
+          "endFrame": 498
         },
         {
           "index": 2,
           "sahneId": "klitik_araya",
           "lang": "tr",
           "text": "Bir modal fiille dönüşlü fiili birleştirdiğimizde ise kısa se parçası cümlenin sonuna değil, da bağlacının hemen arkasına yerleşir: dinlenmek zorunda Mora da se odmara. ve dinlenmem gerekiyor Treba da se odmaram.",
-          "startMs": 16095,
-          "endMs": 29468,
-          "startFrame": 483,
-          "endFrame": 884
+          "startMs": 16850,
+          "endMs": 33060,
+          "startFrame": 506,
+          "endFrame": 992
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Boli/Treba Çoğul Tuzağı",
       "altyaziBaslik": "oči → bole · grlo → boli · čaša → treba (Aktif Tahmin)",
       "ornekSr": "Bole me oči i boli me grlo.",
-      "startMs": 29828,
-      "endMs": 65483,
-      "startFrame": 895,
-      "endFrame": 1964,
+      "startMs": 33420,
+      "endMs": 70900,
+      "startFrame": 1003,
+      "endFrame": 2127,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "boli_treba_tahmin",
           "lang": "tr",
           "text": "Aynı cümlede hem tekil hem çoğul organ geçtiğinde her biri kendi fiilini alır. Benzer biçimde ihtiyaç kalıbında da bardak gibi tekil bir kap özne olur.",
-          "startMs": 29828,
-          "endMs": 39454,
-          "startFrame": 895,
-          "endFrame": 1184
+          "startMs": 33420,
+          "endMs": 42280,
+          "startFrame": 1003,
+          "endFrame": 1268
         },
         {
           "index": 4,
           "sahneId": "boli_treba_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Gözlerim ve boğazım ağrıyor cümlesi hangisidir? Birinci seçenek: Boli me oči i grlo. İkinci seçenek: Bole me oči i boli me grlo. Hangisi doğru, düşün!",
-          "startMs": 39674,
-          "endMs": 52583,
-          "startFrame": 1190,
-          "endFrame": 1577
+          "startMs": 42500,
+          "endMs": 54530,
+          "startFrame": 1275,
+          "endFrame": 1636
         },
         {
           "index": 5,
           "sahneId": "boli_treba_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Bole me oči i boli me grlo. Çünkü gözler oči çoğul olduğundan bole, boğaz grlo ise tekil olduğundan boli gerektirir.",
-          "startMs": 54133,
-          "endMs": 65123,
-          "startFrame": 1624,
-          "endFrame": 1954
+          "startMs": 56080,
+          "endMs": 70540,
+          "startFrame": 1682,
+          "endFrame": 2116
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. Özet",
       "altyaziBaslik": "Treba mi čaša hladne vode · Htela bih · Ne moramo da radimo",
       "ornekSr": "Treba mi čaša hladne vode i ne moramo da radimo danas.",
-      "startMs": 65483,
-      "endMs": 84461,
-      "startFrame": 1964,
-      "endFrame": 2534,
+      "startMs": 70900,
+      "endMs": 92680,
+      "startFrame": 2127,
+      "endFrame": 2781,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "klitik_ozet",
           "lang": "tr",
           "text": "Kibar istek ve ihtiyaçta da aynı titizliği koruyalım: bir bardak soğuk suya ihtiyacım var Treba mi čaša hladne vode, kadın konuşmacı olarak limonlu çay rica ediyorum Htela bih čaj sa limunom.",
-          "startMs": 65483,
-          "endMs": 76736,
-          "startFrame": 1964,
-          "endFrame": 2302
+          "startMs": 70900,
+          "endMs": 84580,
+          "startFrame": 2127,
+          "endFrame": 2537
         },
         {
           "index": 7,
           "sahneId": "klitik_ozet",
           "lang": "tr",
           "text": "Özetle tüm kısa zamirler ve yardımcı fiiller ikinci konumda durur, da bağlacından sonra ise hemen ilk sırayı alır.",
-          "startMs": 76976,
-          "endMs": 84061,
-          "startFrame": 2309,
-          "endFrame": 2522
+          "startMs": 84820,
+          "endMs": 92280,
+          "startFrame": 2545,
+          "endFrame": 2768
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Kısa kelimeler olan sam, se, me, mi ve bih her zaman cümlenin ikinci konumundadır. Özne cümleden atıldığında klitik yine yerinde kalır: açım derken Gladan sam, kendimi iyi hissediyorum derken Osećam se dobro. deriz.",
       "startMs": 220,
-      "endMs": 15855,
+      "endMs": 16610,
       "startFrame": 7,
-      "endFrame": 476
+      "endFrame": 498
     },
     {
       "index": 2,
       "sahneId": "klitik_araya",
       "lang": "tr",
       "text": "Bir modal fiille dönüşlü fiili birleştirdiğimizde ise kısa se parçası cümlenin sonuna değil, da bağlacının hemen arkasına yerleşir: dinlenmek zorunda Mora da se odmara. ve dinlenmem gerekiyor Treba da se odmaram.",
-      "startMs": 16095,
-      "endMs": 29468,
-      "startFrame": 483,
-      "endFrame": 884
+      "startMs": 16850,
+      "endMs": 33060,
+      "startFrame": 506,
+      "endFrame": 992
     },
     {
       "index": 3,
       "sahneId": "boli_treba_tahmin",
       "lang": "tr",
       "text": "Aynı cümlede hem tekil hem çoğul organ geçtiğinde her biri kendi fiilini alır. Benzer biçimde ihtiyaç kalıbında da bardak gibi tekil bir kap özne olur.",
-      "startMs": 29828,
-      "endMs": 39454,
-      "startFrame": 895,
-      "endFrame": 1184
+      "startMs": 33420,
+      "endMs": 42280,
+      "startFrame": 1003,
+      "endFrame": 1268
     },
     {
       "index": 4,
       "sahneId": "boli_treba_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Gözlerim ve boğazım ağrıyor cümlesi hangisidir? Birinci seçenek: Boli me oči i grlo. İkinci seçenek: Bole me oči i boli me grlo. Hangisi doğru, düşün!",
-      "startMs": 39674,
-      "endMs": 52583,
-      "startFrame": 1190,
-      "endFrame": 1577
+      "startMs": 42500,
+      "endMs": 54530,
+      "startFrame": 1275,
+      "endFrame": 1636
     },
     {
       "index": 5,
       "sahneId": "boli_treba_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Bole me oči i boli me grlo. Çünkü gözler oči çoğul olduğundan bole, boğaz grlo ise tekil olduğundan boli gerektirir.",
-      "startMs": 54133,
-      "endMs": 65123,
-      "startFrame": 1624,
-      "endFrame": 1954
+      "startMs": 56080,
+      "endMs": 70540,
+      "startFrame": 1682,
+      "endFrame": 2116
     },
     {
       "index": 6,
       "sahneId": "klitik_ozet",
       "lang": "tr",
       "text": "Kibar istek ve ihtiyaçta da aynı titizliği koruyalım: bir bardak soğuk suya ihtiyacım var Treba mi čaša hladne vode, kadın konuşmacı olarak limonlu çay rica ediyorum Htela bih čaj sa limunom.",
-      "startMs": 65483,
-      "endMs": 76736,
-      "startFrame": 1964,
-      "endFrame": 2302
+      "startMs": 70900,
+      "endMs": 84580,
+      "startFrame": 2127,
+      "endFrame": 2537
     },
     {
       "index": 7,
       "sahneId": "klitik_ozet",
       "lang": "tr",
       "text": "Özetle tüm kısa zamirler ve yardımcı fiiller ikinci konumda durur, da bağlacından sonra ise hemen ilk sırayı alır.",
-      "startMs": 76976,
-      "endMs": 84061,
-      "startFrame": 2309,
-      "endFrame": 2522
+      "startMs": 84820,
+      "endMs": 92280,
+      "startFrame": 2545,
+      "endFrame": 2768
     }
   ]
 }

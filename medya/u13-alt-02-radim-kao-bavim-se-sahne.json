@@ -9,7 +9,7 @@
       "altyaziBaslik": "Radim kao (+ Nom) · Po profesiji sam (+ Nom) · Bavim se (+ Inst)",
       "ornekSr": "Radim kao programer i bavim se programiranjem.",
       "startMs": 220,
-      "endMs": 29715,
+      "endMs": 34660,
       "sablon": "kopru",
       "veri": {
         "ustBaslik": "3 Meslek Kalıbı ve İstediği Hâl",
@@ -21,24 +21,24 @@
             "metin": "Radim kao programer.",
             "alt": "günlük (+ Nominativ)",
             "rol": "acc",
-            "gosterMs": 420
+            "gosterMs": 454
           },
           {
             "metin": "Po profesiji sam…",
             "alt": "resmî (+ Nominativ)",
             "rol": "notr",
-            "gosterMs": 8888
+            "gosterMs": 10341
           },
           {
             "metin": "Bavim se marketingom.",
             "alt": "uğraşı (+ Instrumental!)",
             "rol": "ok",
-            "gosterMs": 17330
+            "gosterMs": 20199
           }
         ],
         "parantezBaslik": "Resmî Soru: Šta ste po profesiji? (Mesleğiniz nedir?)",
-        "parantezBasMs": 22264,
-        "parantezBitMs": 24664
+        "parantezBasMs": 25960,
+        "parantezBitMs": 28762
       }
     },
     {
@@ -46,8 +46,8 @@
       "baslik": "2. Bavim se Hâl Tuzağı",
       "altyaziBaslik": "Bavim se + Instrumental: marketingom (marketing değil — Aktif Tahmin)",
       "ornekSr": "Profesionalno se bavim marketingom.",
-      "startMs": 29715,
-      "endMs": 66914,
+      "startMs": 34660,
+      "endMs": 74030,
       "sablon": "tuzak_tahmin",
       "veri": {
         "kartlar": [
@@ -69,7 +69,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 29965
+            "gosterMs": 34925
           },
           {
             "baslik": "✓ se 2. Sıra + Instrumental (-om / -em)",
@@ -97,7 +97,7 @@
                 "rol": "notr"
               }
             ],
-            "gosterMs": 34493
+            "gosterMs": 39717
           }
         ],
         "soru": {
@@ -120,10 +120,10 @@
           "yanlisMesaj": "✗ Tuzak! baviti se sonrası yalın isim kalmaz → Profesionalno se bavim marketingom.",
           "kilitDurum": "Cevap: Profesionalno se bavim marketingom.",
           "kilitMesaj": "Doğru cevap: Profesionalno se bavim marketingom.",
-          "soruBasMs": 39125,
-          "geriSayimBasMs": 53634,
-          "geriSayimBitMs": 55184,
-          "cevapBasMs": 55184
+          "soruBasMs": 45020,
+          "geriSayimBasMs": 58960,
+          "geriSayimBitMs": 60510,
+          "cevapBasMs": 60510
         }
       }
     },
@@ -132,8 +132,8 @@
       "baslik": "3. İş İfadeleri & Özet",
       "altyaziBaslik": "pet godina iskustva · puno posla · rad od kuće · velika kompanija",
       "ornekSr": "Imam pet godina iskustva i radim od kuće.",
-      "startMs": 66914,
-      "endMs": 89177,
+      "startMs": 74030,
+      "endMs": 100461,
       "sablon": "soru_ozet",
       "veri": {
         "kartlar": [
@@ -146,7 +146,7 @@
                 "rol": "acc"
               }
             ],
-            "gosterMs": 67114
+            "gosterMs": 74267
           },
           {
             "baslik": "Şirkette Çalışmak",
@@ -157,11 +157,11 @@
                 "rol": "ok"
               }
             ],
-            "gosterMs": 74082
+            "gosterMs": 82540
           }
         ],
         "ozetBaslik": "MESLEK & UZMANLIK ÖZETİ",
-        "ozetGosterMs": 83194,
+        "ozetGosterMs": 93358,
         "ozetParcalar": [
           {
             "metin": "Radim kao + Nom",
@@ -194,55 +194,55 @@
       "lang": "tr",
       "text": "Türkçede mühendis olarak çalışıyorum, mesleğim öğretmenlik ya da pazarlamayla uğraşıyorum deriz. Sırpçada bu üç ifade üç ayrı yapıya denk gelir. Günlük dilde Radim kao inženjer, resmî ortamda ise Po profesiji sam inženjerka. deriz.",
       "startMs": 220,
-      "endMs": 16890
+      "endMs": 18430
     },
     {
       "index": 2,
       "sahneId": "uzmanlik_kopru",
       "lang": "tr",
       "text": "Alan ve uğraşı bildirirken ise Bavim se fiili mutlaka araç hâli ister. Yani sonuna om ya da em getirilir: Bavim se programiranjem. ve Bavim se marketingom i prodajom.",
-      "startMs": 17130,
-      "endMs": 29355
+      "startMs": 18670,
+      "endMs": 34300
     },
     {
       "index": 3,
       "sahneId": "bavim_se_tahmin",
       "lang": "tr",
       "text": "Türkçede pazarlama ile uğraşıyorum derken ek getiririz. Sırpçada ise Bavim se sonrası ismi yalın bırakmak çok sık yapılan bir hatadır.",
-      "startMs": 29715,
-      "endMs": 38905
+      "startMs": 34660,
+      "endMs": 44800
     },
     {
       "index": 4,
       "sahneId": "bavim_se_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Profesyonel olarak pazarlamayla uğraşıyorum cümlesi hangisidir? Birinci seçenek: Profesionalno se bavim marketing. İkinci seçenek: Profesionalno se bavim marketingom. Hangisi doğru, düşün!",
-      "startMs": 39125,
-      "endMs": 53634
+      "startMs": 45020,
+      "endMs": 58960
     },
     {
       "index": 5,
       "sahneId": "bavim_se_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Profesionalno se bavim marketingom. Dikkat et, cümle başında zarf varken kısa se hemen ikinci sıraya geldi ve marketing ismi om eki aldı.",
-      "startMs": 55184,
-      "endMs": 66554
+      "startMs": 60510,
+      "endMs": 73670
     },
     {
       "index": 6,
       "sahneId": "uzmanlik_ozet",
       "lang": "tr",
       "text": "İş görüşmesinde deneyim ve çalışma biçimi de çok sorulur: beş yıllık deneyim pet godina iskustva, çok işim var imam puno posla, iki yıldır evden çalışıyorum ise već dve godine radim od kuće diye kurulur.",
-      "startMs": 66914,
-      "endMs": 79948
+      "startMs": 74030,
+      "endMs": 89621
     },
     {
       "index": 7,
       "sahneId": "uzmanlik_ozet",
       "lang": "tr",
       "text": "Özetle meslek için Radim kao veya Po profesiji sam, uğraşı alanı için ise araç hâliyle Bavim se programiranjem. diyoruz.",
-      "startMs": 80188,
-      "endMs": 88777
+      "startMs": 89861,
+      "endMs": 100061
     }
   ],
   "oyuncak": {

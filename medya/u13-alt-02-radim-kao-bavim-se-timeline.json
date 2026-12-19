@@ -3,9 +3,9 @@
   "unite": "unite-13",
   "baslik": "Meslek ve Uzmanlık Alanı Bildirme (Radim kao … / Po profesiji … / Bavim se …)",
   "fps": 30,
-  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
-  "totalMs": 89177,
-  "durationInFrames": 2676,
+  "motor": "gemini-3.8-flash-tts/Zephyr+cift_dil",
+  "totalMs": 100461,
+  "durationInFrames": 3014,
   "sahneler": [
     {
       "id": "uzmanlik_kopru",
@@ -13,9 +13,9 @@
       "altyaziBaslik": "Radim kao (+ Nom) · Po profesiji sam (+ Nom) · Bavim se (+ Inst)",
       "ornekSr": "Radim kao programer i bavim se programiranjem.",
       "startMs": 220,
-      "endMs": 29715,
+      "endMs": 34660,
       "startFrame": 7,
-      "endFrame": 891,
+      "endFrame": 1040,
       "segmentler": [
         {
           "index": 1,
@@ -23,19 +23,19 @@
           "lang": "tr",
           "text": "Türkçede mühendis olarak çalışıyorum, mesleğim öğretmenlik ya da pazarlamayla uğraşıyorum deriz. Sırpçada bu üç ifade üç ayrı yapıya denk gelir. Günlük dilde Radim kao inženjer, resmî ortamda ise Po profesiji sam inženjerka. deriz.",
           "startMs": 220,
-          "endMs": 16890,
+          "endMs": 18430,
           "startFrame": 7,
-          "endFrame": 507
+          "endFrame": 553
         },
         {
           "index": 2,
           "sahneId": "uzmanlik_kopru",
           "lang": "tr",
           "text": "Alan ve uğraşı bildirirken ise Bavim se fiili mutlaka araç hâli ister. Yani sonuna om ya da em getirilir: Bavim se programiranjem. ve Bavim se marketingom i prodajom.",
-          "startMs": 17130,
-          "endMs": 29355,
-          "startFrame": 514,
-          "endFrame": 881
+          "startMs": 18670,
+          "endMs": 34300,
+          "startFrame": 560,
+          "endFrame": 1029
         }
       ]
     },
@@ -44,40 +44,40 @@
       "baslik": "2. Bavim se Hâl Tuzağı",
       "altyaziBaslik": "Bavim se + Instrumental: marketingom (marketing değil — Aktif Tahmin)",
       "ornekSr": "Profesionalno se bavim marketingom.",
-      "startMs": 29715,
-      "endMs": 66914,
-      "startFrame": 891,
-      "endFrame": 2007,
+      "startMs": 34660,
+      "endMs": 74030,
+      "startFrame": 1040,
+      "endFrame": 2221,
       "segmentler": [
         {
           "index": 3,
           "sahneId": "bavim_se_tahmin",
           "lang": "tr",
           "text": "Türkçede pazarlama ile uğraşıyorum derken ek getiririz. Sırpçada ise Bavim se sonrası ismi yalın bırakmak çok sık yapılan bir hatadır.",
-          "startMs": 29715,
-          "endMs": 38905,
-          "startFrame": 891,
-          "endFrame": 1167
+          "startMs": 34660,
+          "endMs": 44800,
+          "startFrame": 1040,
+          "endFrame": 1344
         },
         {
           "index": 4,
           "sahneId": "bavim_se_tahmin",
           "lang": "tr",
           "text": "Tahmin et. Profesyonel olarak pazarlamayla uğraşıyorum cümlesi hangisidir? Birinci seçenek: Profesionalno se bavim marketing. İkinci seçenek: Profesionalno se bavim marketingom. Hangisi doğru, düşün!",
-          "startMs": 39125,
-          "endMs": 53634,
-          "startFrame": 1174,
-          "endFrame": 1609
+          "startMs": 45020,
+          "endMs": 58960,
+          "startFrame": 1351,
+          "endFrame": 1769
         },
         {
           "index": 5,
           "sahneId": "bavim_se_tahmin",
           "lang": "tr",
           "text": "Doğru cevap ikinci seçenek: Profesionalno se bavim marketingom. Dikkat et, cümle başında zarf varken kısa se hemen ikinci sıraya geldi ve marketing ismi om eki aldı.",
-          "startMs": 55184,
-          "endMs": 66554,
-          "startFrame": 1656,
-          "endFrame": 1997
+          "startMs": 60510,
+          "endMs": 73670,
+          "startFrame": 1815,
+          "endFrame": 2210
         }
       ]
     },
@@ -86,30 +86,30 @@
       "baslik": "3. İş İfadeleri & Özet",
       "altyaziBaslik": "pet godina iskustva · puno posla · rad od kuće · velika kompanija",
       "ornekSr": "Imam pet godina iskustva i radim od kuće.",
-      "startMs": 66914,
-      "endMs": 89177,
-      "startFrame": 2007,
-      "endFrame": 2676,
+      "startMs": 74030,
+      "endMs": 100461,
+      "startFrame": 2221,
+      "endFrame": 3014,
       "segmentler": [
         {
           "index": 6,
           "sahneId": "uzmanlik_ozet",
           "lang": "tr",
           "text": "İş görüşmesinde deneyim ve çalışma biçimi de çok sorulur: beş yıllık deneyim pet godina iskustva, çok işim var imam puno posla, iki yıldır evden çalışıyorum ise već dve godine radim od kuće diye kurulur.",
-          "startMs": 66914,
-          "endMs": 79948,
-          "startFrame": 2007,
-          "endFrame": 2398
+          "startMs": 74030,
+          "endMs": 89621,
+          "startFrame": 2221,
+          "endFrame": 2689
         },
         {
           "index": 7,
           "sahneId": "uzmanlik_ozet",
           "lang": "tr",
           "text": "Özetle meslek için Radim kao veya Po profesiji sam, uğraşı alanı için ise araç hâliyle Bavim se programiranjem. diyoruz.",
-          "startMs": 80188,
-          "endMs": 88777,
-          "startFrame": 2406,
-          "endFrame": 2663
+          "startMs": 89861,
+          "endMs": 100061,
+          "startFrame": 2696,
+          "endFrame": 3002
         }
       ]
     }
@@ -121,69 +121,69 @@
       "lang": "tr",
       "text": "Türkçede mühendis olarak çalışıyorum, mesleğim öğretmenlik ya da pazarlamayla uğraşıyorum deriz. Sırpçada bu üç ifade üç ayrı yapıya denk gelir. Günlük dilde Radim kao inženjer, resmî ortamda ise Po profesiji sam inženjerka. deriz.",
       "startMs": 220,
-      "endMs": 16890,
+      "endMs": 18430,
       "startFrame": 7,
-      "endFrame": 507
+      "endFrame": 553
     },
     {
       "index": 2,
       "sahneId": "uzmanlik_kopru",
       "lang": "tr",
       "text": "Alan ve uğraşı bildirirken ise Bavim se fiili mutlaka araç hâli ister. Yani sonuna om ya da em getirilir: Bavim se programiranjem. ve Bavim se marketingom i prodajom.",
-      "startMs": 17130,
-      "endMs": 29355,
-      "startFrame": 514,
-      "endFrame": 881
+      "startMs": 18670,
+      "endMs": 34300,
+      "startFrame": 560,
+      "endFrame": 1029
     },
     {
       "index": 3,
       "sahneId": "bavim_se_tahmin",
       "lang": "tr",
       "text": "Türkçede pazarlama ile uğraşıyorum derken ek getiririz. Sırpçada ise Bavim se sonrası ismi yalın bırakmak çok sık yapılan bir hatadır.",
-      "startMs": 29715,
-      "endMs": 38905,
-      "startFrame": 891,
-      "endFrame": 1167
+      "startMs": 34660,
+      "endMs": 44800,
+      "startFrame": 1040,
+      "endFrame": 1344
     },
     {
       "index": 4,
       "sahneId": "bavim_se_tahmin",
       "lang": "tr",
       "text": "Tahmin et. Profesyonel olarak pazarlamayla uğraşıyorum cümlesi hangisidir? Birinci seçenek: Profesionalno se bavim marketing. İkinci seçenek: Profesionalno se bavim marketingom. Hangisi doğru, düşün!",
-      "startMs": 39125,
-      "endMs": 53634,
-      "startFrame": 1174,
-      "endFrame": 1609
+      "startMs": 45020,
+      "endMs": 58960,
+      "startFrame": 1351,
+      "endFrame": 1769
     },
     {
       "index": 5,
       "sahneId": "bavim_se_tahmin",
       "lang": "tr",
       "text": "Doğru cevap ikinci seçenek: Profesionalno se bavim marketingom. Dikkat et, cümle başında zarf varken kısa se hemen ikinci sıraya geldi ve marketing ismi om eki aldı.",
-      "startMs": 55184,
-      "endMs": 66554,
-      "startFrame": 1656,
-      "endFrame": 1997
+      "startMs": 60510,
+      "endMs": 73670,
+      "startFrame": 1815,
+      "endFrame": 2210
     },
     {
       "index": 6,
       "sahneId": "uzmanlik_ozet",
       "lang": "tr",
       "text": "İş görüşmesinde deneyim ve çalışma biçimi de çok sorulur: beş yıllık deneyim pet godina iskustva, çok işim var imam puno posla, iki yıldır evden çalışıyorum ise već dve godine radim od kuće diye kurulur.",
-      "startMs": 66914,
-      "endMs": 79948,
-      "startFrame": 2007,
-      "endFrame": 2398
+      "startMs": 74030,
+      "endMs": 89621,
+      "startFrame": 2221,
+      "endFrame": 2689
     },
     {
       "index": 7,
       "sahneId": "uzmanlik_ozet",
       "lang": "tr",
       "text": "Özetle meslek için Radim kao veya Po profesiji sam, uğraşı alanı için ise araç hâliyle Bavim se programiranjem. diyoruz.",
-      "startMs": 80188,
-      "endMs": 88777,
-      "startFrame": 2406,
-      "endFrame": 2663
+      "startMs": 89861,
+      "endMs": 100061,
+      "startFrame": 2696,
+      "endFrame": 3002
     }
   ]
 }
