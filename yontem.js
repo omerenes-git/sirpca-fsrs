@@ -178,7 +178,7 @@ globalThis.yontemMotoru = (() => {
     const lw = String(kelime || '').toLowerCase();
     if (!metin || lw.length < 2) return null;
     const govde = kelimeGovdesi(lw);
-    const re = /[\p{L}]+/gu;
+    const re = /[\p{L}]+(?:-[\p{L}]+)*/gu;
     let m;
     let aday = null;
     while ((m = re.exec(metin))) {
