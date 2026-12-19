@@ -937,14 +937,268 @@ globalThis.studyoMotor = (() => {
     return { kelimeSayisi, kelimeDk };
   }
 
+  function sesKayitDestegi(ortam = globalThis) {
+    return Boolean(ortam?.navigator?.mediaDevices?.getUserMedia && typeof ortam?.MediaRecorder === 'function');
+  }
+
+  function sesKayitYoneticiOlustur({ ortam = globalThis, onDurum = null, onDegisti = null } = {}) {
+    let recorder = null;
+    let stream = null;
+    let parcalar = [];
+    let kayitUrl = '';
+    let oynatici = null;
+    let kaydediyor = false;
+    let sira = 0;
+
+    const bildir = msg => { try { onDurum?.(msg || ''); } catch {} };
+    const degisti = () => { try { onDegisti?.({ kaydediyor, kayitli: Boolean(kayitUrl) }); } catch {} };
+
+    const akisDurdur = () => {
+      if (stream) {
+        try { stream.getTracks?.().forEach(t => { try { t.stop?.(); } catch {} }); } catch {}
+        stream = null;
+      }
+    };
+
+    const oynatmaDurdur = () => {
+      if (oynatici) {
+        try { oynatici.onended = null; oynatici.onerror = null; oynatici.pause?.(); } catch {}
+        oynatici = null;
+      }
+    };
+
+    const urlIptal = () => {
+      if (kayitUrl) {
+        try { ortam?.URL?.revokeObjectURL?.(kayitUrl); } catch {}
+        kayitUrl = '';
+      }
+    };
+
+    const hataMesaji = e => {
+      const ad = e?.name || '';
+      if (ad === 'NotAllowedError' || ad === 'PermissionDeniedError') {
+        return 'Mikrofon izni verilmedi. Tarayıcı ayarlarından izin verip tekrar deneyebilirsin.';
+      }
+      if (ad === 'NotFoundError' || ad === 'DevicesNotFoundError') {
+        return 'Bağlı bir mikrofon bulunamadı.';
+      }
+      return 'Ses kaydı başlatılamadı.';
+    };
+
+    const baslat = async () => {
+      if (!sesKayitDestegi(ortam)) {
+        bildir('Bu tarayıcı ses kaydını (MediaRecorder) desteklemiyor.');
+        return false;
+      }
+      const aktifSira = ++sira;
+      oynatmaDurdur();
+      if (recorder && kaydediyor) {
+        try { recorder.stop?.(); } catch {}
+      }
+      akisDurdur();
+      urlIptal();
+      parcalar = [];
+      let yeniAkis = null;
+      try {
+        yeniAkis = await ortam.navigator.mediaDevices.getUserMedia({ audio: true });
+      } catch (e) {
+        if (aktifSira !== sira) return false;
+        kaydediyor = false;
+        bildir(hataMesaji(e));
+        degisti();
+        return false;
+      }
+      if (aktifSira !== sira) {
+        try { yeniAkis?.getTracks?.().forEach(t => { try { t.stop?.(); } catch {} }); } catch {}
+        return false;
+      }
+      try {
+        const mime = typeof ortam.MediaRecorder?.isTypeSupported === 'function'
+          ? (['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg'].find(m => ortam.MediaRecorder.isTypeSupported(m)) || '')
+          : '';
+        const rec = mime ? new ortam.MediaRecorder(yeniAkis, { mimeType: mime }) : new ortam.MediaRecorder(yeniAkis);
+        stream = yeniAkis;
+        recorder = rec;
+        kaydediyor = true;
+        rec.ondataavailable = ev => {
+          if (aktifSira !== sira) return;
+          if (ev?.data && (ev.data.size === undefined || ev.data.size > 0)) parcalar.push(ev.data);
+        };
+        rec.onstop = () => {
+          const kapatan = recorder === rec;
+          if (kapatan) recorder = null;
+          akisDurdur();
+          if (aktifSira !== sira) return;
+          kaydediyor = false;
+          if (parcalar.length && typeof ortam.Blob === 'function' && typeof ortam.URL?.createObjectURL === 'function') {
+            const blob = new ortam.Blob(parcalar, { type: rec.mimeType || mime || 'audio/webm' });
+            urlIptal();
+            kayitUrl = ortam.URL.createObjectURL(blob);
+            bildir('Ses kaydın hazır (yalnız bu cihazda bellekte tutulur).');
+          } else {
+            bildir('Kayıt alınamadı; biraz daha uzun konuşup tekrar dene.');
+          }
+          degisti();
+        };
+        rec.onerror = () => {
+          if (aktifSira !== sira) return;
+          recorder = null;
+          kaydediyor = false;
+          akisDurdur();
+          bildir('Ses kaydı sırasında bir hata oluştu.');
+          degisti();
+        };
+        rec.start();
+        bildir('Kayıt sürüyor… Bitirmek için Kaydı Durdur düğmesine bas.');
+        degisti();
+        return true;
+      } catch (e) {
+        try { yeniAkis?.getTracks?.().forEach(t => { try { t.stop?.(); } catch {} }); } catch {}
+        recorder = null;
+        stream = null;
+        kaydediyor = false;
+        bildir(hataMesaji(e));
+        degisti();
+        return false;
+      }
+    };
+
+    const durdur = () => {
+      if (!recorder || !kaydediyor) return false;
+      const rec = recorder;
+      try {
+        rec.stop();
+        return true;
+      } catch {
+        recorder = null;
+        kaydediyor = false;
+        akisDurdur();
+        degisti();
+        return false;
+      }
+    };
+
+    const kendiCal = () => {
+      if (!kayitUrl || typeof ortam.Audio !== 'function') return false;
+      oynatmaDurdur();
+      const a = new ortam.Audio(kayitUrl);
+      oynatici = a;
+      bildir('Kendi kaydın oynatılıyor…');
+      a.onended = () => {
+        if (oynatici !== a) return;
+        oynatici = null;
+        bildir('Kendi kaydın bitti.');
+      };
+      a.onerror = () => {
+        if (oynatici !== a) return;
+        oynatici = null;
+        bildir('Kayıt oynatılamadı.');
+      };
+      try {
+        const p = a.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {
+          if (oynatici === a) { oynatici = null; bildir('Kayıt oynatılamadı.'); }
+        });
+        return true;
+      } catch {
+        oynatici = null;
+        bildir('Kayıt oynatılamadı.');
+        return false;
+      }
+    };
+
+    const yanYanaCal = modelOynatFn => {
+      if (!kayitUrl || typeof modelOynatFn !== 'function') return false;
+      oynatmaDurdur();
+      const aktifSira = ++sira;
+      bildir('Önce model ses çalıyor…');
+      try {
+        modelOynatFn(() => {
+          if (aktifSira !== sira || !kayitUrl) return;
+          bildir('Şimdi kendi kaydın çalıyor…');
+          kendiCal();
+        });
+        return true;
+      } catch {
+        bildir('Model ses oynatılamadı.');
+        return false;
+      }
+    };
+
+    const sil = () => {
+      sira++;
+      oynatmaDurdur();
+      if (recorder) {
+        const rec = recorder;
+        recorder = null;
+        try { rec.ondataavailable = null; rec.onstop = null; rec.onerror = null; rec.stop?.(); } catch {}
+      }
+      akisDurdur();
+      parcalar = [];
+      kaydediyor = false;
+      urlIptal();
+      bildir('Kayıt silindi.');
+      degisti();
+    };
+
+    const temizle = () => {
+      sira++;
+      oynatmaDurdur();
+      if (recorder) {
+        const rec = recorder;
+        recorder = null;
+        try { rec.ondataavailable = null; rec.onstop = null; rec.onerror = null; rec.stop?.(); } catch {}
+      }
+      akisDurdur();
+      parcalar = [];
+      kaydediyor = false;
+      urlIptal();
+    };
+
+    return {
+      baslat,
+      durdur,
+      kendiCal,
+      yanYanaCal,
+      sil,
+      temizle,
+      kaydediyorMu: () => kaydediyor,
+      kayitliMi: () => Boolean(kayitUrl),
+      url: () => kayitUrl,
+    };
+  }
+
   function konusmaModuluCiz(kutu) {
     const aktifKartlar = D.sira.filter(k => !pasifMi(k));
     const mikVar = Boolean(globalThis.calismaYardim?.sesleYazmaDestegi?.());
+    const kayitDestek = sesKayitDestegi();
     let mod = 'golgeleme';
     let havuz = konusmaHavuzuSec(aktifKartlar, D.durum, 12, mod);
     let sira = 0, hiz = 1.0, metinGizli = false, kalanSn = 300, sayacAcik = false;
     let skorlar = [];
     let aktifRec = null;
+    let kayitDurumMetni = '';
+    const kayitDurumGuncelle = () => {
+      const btn = $('#kon-kayit', kutu);
+      const dinleBtn = $('#kon-kayit-dinle', kutu);
+      const yanBtn = $('#kon-yan-yana', kutu);
+      const silBtn = $('#kon-kayit-sil', kutu);
+      const durumEl = $('#kon-kayit-durum', kutu);
+      const kay = kayitYon.kaydediyorMu();
+      const varMi = kayitYon.kayitliMi();
+      if (btn) {
+        btn.setAttribute('aria-pressed', kay ? 'true' : 'false');
+        btn.textContent = kay ? 'Kaydı Durdur' : 'Sesini Kaydet';
+      }
+      if (dinleBtn) dinleBtn.disabled = !varMi || kay;
+      if (yanBtn) yanBtn.disabled = !varMi || kay;
+      if (silBtn) silBtn.disabled = !varMi || kay;
+      if (durumEl) durumEl.textContent = kayitDurumMetni;
+    };
+    const kayitYon = sesKayitYoneticiOlustur({
+      onDurum: msg => { kayitDurumMetni = msg; kayitDurumGuncelle(); },
+      onDegisti: () => kayitDurumGuncelle(),
+    });
 
     const bitirRec = () => {
       if (aktifRec) {
@@ -956,10 +1210,16 @@ globalThis.studyoMotor = (() => {
         try { if (typeof rec.abort === 'function') rec.abort(); else rec.stop(); } catch {}
       }
     };
-    sesDurdurucu = bitirRec;
+    const kayitTemizle = () => {
+      kayitYon.temizle();
+      kayitDurumMetni = '';
+      try { globalThis.sesMotoru?.durdur?.(); } catch {}
+    };
+    sesDurdurucu = () => { bitirRec(); kayitTemizle(); };
 
     const turOzetiCiz = (sebep = 'Tamamlandı') => {
       bitirRec();
+      kayitTemizle();
       if (aktifZamanlayici) { clearInterval(aktifZamanlayici); aktifZamanlayici = null; }
       const calisilan = Math.max(skorlar.filter(x => typeof x === 'number').length, Math.min(sira, havuz.length));
       const gecerli = skorlar.filter(x => typeof x === 'number');
@@ -1050,6 +1310,13 @@ globalThis.studyoMotor = (() => {
             <button type="button" class="btn primary-soft" id="kon-dinle">${SES_SVG} ${mod === 'golgeleme' ? 'Dinle (Model Ses)' : 'Modeli Dinle'}</button>
             ${mikVar ? '<button type="button" class="btn primary mik-btn" id="kon-mik">Mikrofonla Konuş</button>' : ''}
           </div>
+          <div class="kon-kayit-satir" aria-label="Kendi ses kaydı karşılaştırması">
+            <button type="button" class="btn small" id="kon-kayit" aria-pressed="false"${kayitDestek ? '' : ' disabled'}>Sesini Kaydet</button>
+            <button type="button" class="btn small" id="kon-kayit-dinle" disabled>Kendi Kaydını Dinle</button>
+            <button type="button" class="btn small" id="kon-yan-yana" disabled>Model → Kendi Kaydım</button>
+            <button type="button" class="btn small" id="kon-kayit-sil" disabled>Kaydı Sil</button>
+          </div>
+          <p class="small muted" id="kon-kayit-durum" role="status" style="margin:6px 0 0">${kayitDestek ? '' : 'Bu tarayıcı ses kaydını (MediaRecorder) desteklemiyor.'}</p>
           ${!mikVar ? '<p class="small muted" style="margin:10px 0 0">Bu tarayıcıda Web Speech mikrofonu bulunmuyor; cümleyi yüksek sesle söyleyip aşağıya yazarak ya da dinleyerek kontrol edebilirsin.</p>' : ''}
           <div class="row" style="margin-top:12px">
             <input class="giris" id="kon-girdi" style="font-size:16px;padding:10px 12px;flex:1" lang="sr" autocomplete="off" spellcheck="false" placeholder="${mikVar ? 'Mikrofondan gelen metin burada görünür (istersen elle de yazabilirsin)…' : 'Yüksek sesle söyleyip buraya yazabilirsin…'}">
@@ -1082,6 +1349,7 @@ globalThis.studyoMotor = (() => {
         b.onclick = () => {
           if (mod === b.dataset.konMod) return;
           bitirRec();
+          kayitTemizle();
           if (aktifZamanlayici) { clearInterval(aktifZamanlayici); aktifZamanlayici = null; sayacAcik = false; }
           mod = b.dataset.konMod;
           if (mod === 'akicilik') {
@@ -1104,6 +1372,16 @@ globalThis.studyoMotor = (() => {
       $('#kon-sesli-ac', kutu)?.addEventListener('click', () => globalThis.sessizModAyarla?.(false));
       $('#kon-gizle', kutu)?.addEventListener('click', () => { metinGizli = !metinGizli; ciz(); });
       $('#kon-dinle', kutu).onclick = () => seslendir(oge.sr, hiz);
+      $('#kon-kayit', kutu)?.addEventListener('click', () => {
+        if (kayitYon.kaydediyorMu()) kayitYon.durdur();
+        else void kayitYon.baslat();
+      });
+      $('#kon-kayit-dinle', kutu)?.addEventListener('click', () => kayitYon.kendiCal());
+      $('#kon-yan-yana', kutu)?.addEventListener('click', () => {
+        kayitYon.yanYanaCal(bittiCb => seslendir(oge.sr, hiz, { onBitti: bittiCb }));
+      });
+      $('#kon-kayit-sil', kutu)?.addEventListener('click', () => kayitYon.sil());
+      kayitDurumGuncelle();
 
       const sonucCiz = metin => {
         const res = konusmaKarsilastir(metin, oge.sr);
@@ -1169,8 +1447,8 @@ globalThis.studyoMotor = (() => {
         };
       }
 
-      $('#kon-onceki', kutu).onclick = () => { if (sira > 0) { sira--; ciz(); } };
-      $('#kon-sonraki', kutu).onclick = () => { sira++; ciz(); };
+      $('#kon-onceki', kutu).onclick = () => { if (sira > 0) { kayitTemizle(); sira--; ciz(); } };
+      $('#kon-sonraki', kutu).onclick = () => { kayitTemizle(); sira++; ciz(); };
     };
 
     ciz();
@@ -2011,6 +2289,8 @@ globalThis.studyoMotor = (() => {
     sniperDrillBaslat,
     konusmaKarsilastir,
     konusmaHavuzuSec,
+    sesKayitDestegi,
+    sesKayitYoneticiOlustur,
     sprintHavuzuSec,
     sprintSkorlariOku,
     sprintSkorKaydet,
