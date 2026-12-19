@@ -259,6 +259,15 @@ globalThis.calismaYardim = (() => {
       return true;
     };
 
+    // Düzeltme sorusunda cümledeki hatalı biçim (vodu, stol, kuhinja) önce çeldirici olur;
+    // yoksa cevap "cümlede görünmeyen tek taşı seç" oyununa döner ve kural ölçülmez.
+    if (kart?.tur === 'kural' && oge?.tip !== 'bosluk' && kuralOgeTuru(oge) === 'duzelt') {
+      const soruGovde = String(oge.soru || '').replace(/^✗\s*/, '').replace(/\([^()]*\)/g, ' ');
+      const hatalilar = tokenlaraBol(soruGovde).filter(t => !TURKCE_HARF.test(t) && !yasak.has(t.toLowerCase()));
+      const hataSinir = hedefCeldirici + Math.min(2, hatalilar.length);
+      for (const t of hatalilar) dene(t, null, hataSinir);
+    }
+
     if (kart?.tur === 'kelime' && mod === 'tek') {
       const ilkBuyuk = /^[A-ZČĆŠŽĐ]/.test(tokenlar[0] || '');
       const ayniDurumTekil = [];
