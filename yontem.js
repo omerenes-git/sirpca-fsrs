@@ -32,6 +32,9 @@ globalThis.yontemMotoru = (() => {
     { a: /^Ako budem/, b: /^II\. tip şart/, etiket: 'Gerçek şart (ako) mı, gerçek dışı (da …, bih) mı?' },
     { a: /^Pasif yapı/, b: /^Anonim pasif/, etiket: 'Ortaçlı pasif mi, se-pasif mi?' },
     { a: /^Hat Sorunları ve Zamir Klitikleri/, b: /^İhtiyaç İfadesi/, etiket: 'Akuzativ (me) mi, Dativ (mi) mi?' },
+    { a: /^Dönüşlü İyelik Zamiri/, b: /^Onun — njegov/, etiket: 'svoj (kendi) mi, njegov/njen (başkasının) mı?' },
+    { a: /^Vurgulu ve Kısa Zamirler/, b: /^Hat Sorunları ve Zamir Klitikleri/, etiket: 'Tam zamir (mene/njega) mi, kısa klitik (me/ga) mi?' },
+    { a: /^Genitiv Çoğul/, b: /^Sayıdan Sonra İsim ve Yaş Uyumu/, etiket: 'Genitiv çoğul mu, 1 / 2–4 uyumu mu?' },
   ];
   const KARMA_BASLIK = /Karma|Sentez|Bütünle|Hata Filtresi|Hata Düzeltme|Final|Tuzak|sık hata|Sık Tuzak|hatası/i;
 

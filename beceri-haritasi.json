@@ -301,6 +301,38 @@
       "aciklama": "bio/bila sam + ortaç ile önceki geçmiş ve anlatı bağlaçları."
     },
     {
+      "id": "vokativ_seslenme",
+      "ad": "Vokativ (Seslenme Hâli — 5. Hâl)",
+      "seviye": "A1",
+      "onKosullar": [
+        "cinsiyet_iyelik"
+      ],
+      "ilkAdimUnite": "unite-05",
+      "aciklama": "Eril -e/-u, dişil -o/-ice ve k→č, g→ž seslenme dönüşümleri."
+    },
+    {
+      "id": "donuslu_iyelik",
+      "ad": "Dönüşlü İyelik Zamiri (svoj / svoja / svoje)",
+      "seviye": "A2",
+      "onKosullar": [
+        "cinsiyet_iyelik",
+        "akuzativ_nesne"
+      ],
+      "ilkAdimUnite": "unite-14",
+      "aciklama": "Özne sahipliğinde svoj/svoja/svoje ile njegov/njen/njihov ayrımı."
+    },
+    {
+      "id": "belgisiz_zamirler",
+      "ad": "Belgisiz ve Olumsuz Zamirler (neko/niko/svako)",
+      "seviye": "A2",
+      "onKosullar": [
+        "prezent_donuslu",
+        "genitiv_edat"
+      ],
+      "ilkAdimUnite": "unite-19",
+      "aciklama": "Çift olumsuzluk ve edatlı olumsuz yapı (ni sa kim, ni o čemu)."
+    },
+    {
       "id": "kisisel_hatalar",
       "ad": "Kişisel Hata Tekrarları",
       "seviye": "Kişisel",
@@ -387,7 +419,8 @@
       "konular": [
         "lokativ_yer",
         "genitiv_edat",
-        "cinsiyet_iyelik"
+        "cinsiyet_iyelik",
+        "vokativ_seslenme"
       ]
     },
     "unite-06": {
@@ -477,7 +510,8 @@
       "konular": [
         "instrumental_arac",
         "hava_karsilastirma",
-        "prezent_donuslu"
+        "prezent_donuslu",
+        "donuslu_iyelik"
       ]
     },
     "unite-15": {
@@ -528,7 +562,8 @@
       "konular": [
         "duygu_sebep",
         "cinsiyet_iyelik",
-        "genitiv_edat"
+        "genitiv_edat",
+        "belgisiz_zamirler"
       ]
     },
     "unite-20": {
@@ -1297,6 +1332,37 @@
     "unite-36:r:88k7r0": {
       "konuId": "pluskvamperfekat",
       "cokluKonu": true
+    },
+    "unite-05:r:bjcvc2": {
+      "konuId": "vokativ_seslenme"
+    },
+    "unite-07:r:1gzbfqb": {
+      "konuId": "genitiv_edat",
+      "ikincilKonular": [
+        "sayilar_saat"
+      ]
+    },
+    "unite-14:r:krisau": {
+      "konuId": "donuslu_iyelik",
+      "ikincilKonular": [
+        "cinsiyet_iyelik",
+        "akuzativ_nesne"
+      ]
+    },
+    "unite-15:r:1tym59w": {
+      "konuId": "sayilar_saat"
+    },
+    "unite-17:r:1kf088x": {
+      "konuId": "sikayet_iletisim",
+      "ikincilKonular": [
+        "biti_klitik"
+      ]
+    },
+    "unite-19:r:1rs67rr": {
+      "konuId": "belgisiz_zamirler",
+      "ikincilKonular": [
+        "prezent_donuslu"
+      ]
     }
   },
   "ogeler": {
