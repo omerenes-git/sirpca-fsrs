@@ -555,15 +555,16 @@ globalThis.planlayiciMotor = (() => {
     // Pay en baştan harcanmış sayılır; kart adımları kalan bütçeye sığdırılır.
     let harcananMs = garantiMs;
 
-    // Öğrenme yöntemleri (FSRS dışı): ayırt etme, bağlamda kelime, dinleyip anlama, hızlı tur, durum görevi.
-    const yontemSayilari = { ayirt: 0, baglam: 0, dinle_anla: 0, hiz: 0, durum: 0 };
+    // Öğrenme yöntemleri (FSRS dışı): ayırt etme, bağlamda kelime, dinleyip anlama, hızlı tur, durum görevi, zor kelimeler, eşleştirme.
+    const yontemSayilari = { ayirt: 0, baglam: 0, dinle_anla: 0, hiz: 0, durum: 0, zor_kelime: 0, eslestir: 0 };
     let yontemListeler = null;
     const yontemAdimMs = ad => {
       if (ad.adimTuru === 'ayirt') return sureGetir('kural');
-      if (ad.adimTuru === 'baglam') return Math.round(sureGetir('kelime') * 1.4);
+      if (ad.adimTuru === 'baglam' || ad.adimTuru === 'zor_kelime') return Math.round(sureGetir('kelime') * 1.4);
       if (ad.adimTuru === 'dinle_anla') return 15000;
       if (ad.adimTuru === 'hiz') return (ad.hedefMs || 5000) + 3000;
       if (ad.adimTuru === 'durum') return 180000;
+      if (ad.adimTuru === 'eslestir') return Number(ad.tahminiMs) || 30000;
       return 15000;
     };
     // Listeden bütçeye sığdığı kadar adımı hedef diziye ekler; eklenenler listeden çıkar.
@@ -591,6 +592,7 @@ globalThis.planlayiciMotor = (() => {
         dinle_anla: yontemPay.dinle && !sessiz ? yontem.dinleAnlaAdimlariSec({ D, adet: yontemPay.dinle, gun: bugun, haricKartIds: harici }) : [],
         hiz: yontemPay.hiz ? yontem.hizAdimlariSec({ D, adet: yontemPay.hiz, gun: bugun, haricKartIds: harici }) : [],
         durum: durumAdim ? [durumAdim] : [],
+        zor: yontemPay.zor ? yontem.zorKelimeAdimlariSec({ D, adet: yontemPay.zor, ornekBul, ayristir, gun: bugun, haricKartIds: harici }) : [],
       };
       // Tekrarlar bütçeyi doldursa da yöntemler kaybolmasın: bütçenin ~%15'i en baştan ayrılır.
       const rezervSinir = harcananMs + Math.round(butceMs * 0.15);
@@ -601,6 +603,9 @@ globalThis.planlayiciMotor = (() => {
         yontemEkle(yontemRezerv, parca, rezervSinir);
         yontemListeler[tur].splice(0, once - parca.length);
       }
+      // Zor kelimeler için ayrı ~%10 rezerv.
+      const zorSinir = Math.min(butceMs, harcananMs + Math.round(butceMs * 0.10));
+      yontemEkle(yontemRezerv, yontemListeler.zor, zorSinir);
     }
 
     for (const kart of tumVade) {
@@ -704,9 +709,19 @@ globalThis.planlayiciMotor = (() => {
       }
     }
 
+    // Yeni kelime/kalıp paketleri: paketin son yeni kartının hemen arkasına eşleştirme adımı eklenir.
+    const paketler = yontem?.kelimePaketleriKur?.(adimlar, { sesli: !sessiz }) || [];
+    for (const p of [...paketler].reverse()) {
+      if (harcananMs + p.adim.tahminiMs <= butceMs) {
+        adimlar.splice(p.sonIndeks + 1, 0, p.adim);
+        harcananMs += p.adim.tahminiMs;
+        yontemSayilari.eslestir = (yontemSayilari.eslestir || 0) + 1;
+      }
+    }
+
     // Öğrenme yöntemlerinin kalanı: tekrarlar bittiyse kalan süreye eklenir.
     if (yontemListeler && kalanTekrar === 0 && adimlar.length > 0) {
-      for (const tur of ['ayirt', 'baglam', 'dinle_anla', 'hiz', 'durum']) yontemEkle(adimlar, yontemListeler[tur]);
+      for (const tur of ['zor', 'ayirt', 'baglam', 'dinle_anla', 'hiz', 'durum']) yontemEkle(adimlar, yontemListeler[tur]);
     }
 
     const kalanMs = butceMs - harcananMs;

@@ -17,7 +17,7 @@
     'yeniLimit', 'hedef', 'sesOto', 'yeniSira', 'dikte', 'onceGoster',
     'kuralTur', 'yukKoruma', 'ciftAsama', 'kisiselProgram',
     'ilerlemeHedefi', 'tahminYeniGunluk', 'calismaGunleri', 'onceDinle', 'konusmaGorevi',
-    'yontemAdimlari', 'hizOnerisi', 'fsrsW',
+    'yontemAdimlari', 'hizOnerisi', 'fsrsW', 'yildizKelime',
   ];
 
   const VARSAYILAN_AYAR = {
@@ -240,7 +240,7 @@
         if (t >= bestTs) { bestTs = t; bestVal = doc[k]; }
       }
       if (bestVal !== undefined) {
-        out[k] = bestVal;
+        out[k] = Array.isArray(bestVal) ? [...bestVal] : bestVal;
         if (bestTs > 0) ts[k] = bestTs;
       }
     }

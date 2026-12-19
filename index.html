@@ -310,6 +310,18 @@ h3{font-size:.98rem;margin:0 0 8px;color:var(--ink);font-weight:650;letter-spaci
 .durum-hedefler{margin:8px 0 12px;padding-left:22px}
 .durum-hedefler li{margin:4px 0}
 textarea#durum-metin{width:100%;min-height:96px;resize:vertical;font:inherit}
+.es-izgara{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:12px 0;align-items:start}
+.es-sutun{display:grid;gap:8px;min-width:0}
+.es-sutun-baslik{font-size:12.5px;font-weight:600;color:var(--muted);margin:0 0 2px}
+.es-btn{width:100%;min-width:0;min-height:44px;justify-content:flex-start;text-align:left;white-space:normal;overflow-wrap:anywhere;word-break:break-word;line-height:1.35;transition:border-color 150ms var(--ease-out),background-color 150ms var(--ease-out),transform 140ms var(--ease-out)}
+.es-btn:active:not(:disabled){transform:scale(0.98)}
+.es-btn[aria-pressed="true"]{border-color:var(--acc);background:var(--acc-soft);font-weight:600}
+.es-btn.dogru{border-color:var(--ok);background:var(--ok-bg);color:var(--ok);opacity:.88}
+.es-btn.yanlis{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.es-ozet{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:6px}
+.es-ozet li{padding:7px 10px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--panel-2);font-size:14.5px}
+#yildiz[aria-pressed="true"]{border-color:var(--warn-border);background:var(--warn-bg);color:var(--warn)}
+@media (prefers-reduced-motion:reduce){.es-btn{transition:none}.es-btn:active:not(:disabled){transform:none}}
 .ok-sec-btn{text-align:left;padding:9px 13px;border-radius:var(--radius-sm);border:1px solid var(--line-strong);background:var(--panel);cursor:pointer;font-size:14.5px;transition:border-color 140ms var(--ease-out),background-color 140ms var(--ease-out),transform 120ms var(--ease-out)}
 .ok-sec-btn:active:not(:disabled){transform:scale(0.99)}
 .ok-sec-btn.secili{border-color:var(--acc);background:var(--acc-soft);font-weight:600}
@@ -935,12 +947,12 @@ const VARSAYILAN_AYAR = {
   yeniLimit: 20, hedef: 0.9, sesOto: false, yeniSira: 'kural-once',
   pasif: [], ekYeni: {}, dikte: false, onceGoster: true, kuralTur: true,
   yukKoruma: true, ciftAsama: false, kisiselProgram: true,
-  yontemAdimlari: true, hizOnerisi: true,
+  yontemAdimlari: true, hizOnerisi: true, yildizKelime: [],
 };
 const D = {
   uniteler: [], kartlar: new Map(), sira: [], uyarilar: [],
   kayitlar: [], durum: new Map(), ogeBilinen: new Map(),
-  ayar: { ...VARSAYILAN_AYAR },
+  ayar: { ...VARSAYILAN_AYAR, yildizKelime: [] },
   oturum: null, ekran: 'ana',
 };
 globalThis.D = D;
@@ -2924,7 +2936,7 @@ function yedekIslemleriniBagla() {
       const mesaj = `${sonuc.yeni} yeni tekrar eklendi.${ekMesaj}${ayarlariAl ? ' Yedekteki ayarlar uygulandı.' : ''}`;
       try {
         const [kayitlar, ayarlar] = await Promise.all([api('/api/tekrarlar'), api('/api/ayarlar')]);
-        if (ayarlariAl) D.ayar = { ...VARSAYILAN_AYAR, ...ayarlar };
+        if (ayarlariAl) D.ayar = { ...VARSAYILAN_AYAR, ...ayarlar, yildizKelime: Array.isArray(ayarlar?.yildizKelime) ? [...ayarlar.yildizKelime] : [] };
         kayitlariYukle(kayitlar);
         if ($('#yedek-durum') === durum) {
           ayarEkran();
@@ -3203,7 +3215,7 @@ function yarimOturumKaydet(oturum = D.oturum) {
         ...(ad.hedefMs ? { hedefMs: ad.hedefMs } : {}),
         ...(ad.dinleme ? { dinleme: true } : {}),
         ...(ad.uretim ? { uretim: true } : {}),
-      })).filter(x => x.kartId || x.adimTuru === 'studyo' || x.adimTuru === 'durum'),
+      })).filter(x => x.kartId || x.adimTuru === 'studyo' || x.adimTuru === 'durum' || x.adimTuru === 'eslestir'),
       yapilan: oturum.yapilan || 0,
       dogru: oturum.yardimsizIlkDogru || 0,
       yardimsizToplam: oturum.yardimsizIlkToplam || 0,
@@ -3231,7 +3243,7 @@ function planliOturumBaslat(plan, secenek = {}) {
   const kuyruk = adimlar.map(ad => ad.kart || {
     id: ad.id,
     tur: 'studyo',
-    baslik: ad.baslik || (ad.adimTuru === 'durum' ? 'Durum görevi' : 'Stüdyo görevi'),
+    baslik: ad.baslik || (ad.adimTuru === 'durum' ? 'Durum görevi' : ad.adimTuru === 'eslestir' ? 'Kelime paketi eşleştirmesi' : 'Stüdyo görevi'),
     unite: { id: 'studyo', baslik: 'Antrenman Stüdyosu' },
     ogeler: [],
   });
@@ -3304,6 +3316,15 @@ function yarimOturumuSurdur(yarim) {
         id: x.id || 'durum', kart: null, oge: null, ogeId: null, adimTuru: 'durum',
         ekPratik: true, aktarim: false, fsrsKayit: false, baslik: x.baslik || 'Durum görevi',
         tahminiMs: Number(x.tahminiMs) || 180000, konuId: null, ...yontemAlan,
+      });
+      continue;
+    }
+    if (x.adimTuru === 'eslestir') {
+      if (!x.yontemVeri?.ciftler?.length) continue;
+      adimlar.push({
+        id: x.id || 'eslestir', kart: null, oge: null, ogeId: null, adimTuru: 'eslestir',
+        ekPratik: true, aktarim: false, fsrsKayit: false, baslik: x.baslik || 'Kelime paketi',
+        tahminiMs: Number(x.tahminiMs) || 30000, konuId: null, ...yontemAlan,
       });
       continue;
     }
@@ -3459,7 +3480,8 @@ function yontemOzetHtml(ozet) {
   const y = ozet?.yontemSayilari;
   if (!y) return '';
   const parca = [
-    [y.ayirt, 'ayırt etme'], [y.baglam, 'bağlamda kelime'], [y.dinle_anla, 'dinleyip anlama'],
+    [y.ayirt, 'ayırt etme'], [y.baglam, 'bağlamda kelime'], [y.zor_kelime, 'zor kelime'],
+    [y.eslestir, 'kelime paketi eşleştirmesi'], [y.dinle_anla, 'dinleyip anlama'],
     [y.hiz, 'hızlı tur'], [y.durum, 'durum görevi'], [ozet.onTahminSayisi, 'ön tahmin'],
   ].filter(([n]) => n > 0).map(([n, ad]) => `${n} ${ad}`);
   return parca.length ? `<li>Öğrenme yöntemleri: ${parca.join(' · ')}</li>` : '';
@@ -3473,7 +3495,7 @@ function yontemSonucNotuHtml(a) {
   const adim = a?.aktifAdim;
   const parcalar = [];
   if (adim?.kuralGizle && a.kart?.baslik) parcalar.push(`Gereken kural: <b>${esc(a.kart.baslik)}</b>`);
-  if (adim?.adimTuru === 'baglam' && a.oge?.lemma) parcalar.push(`Sözlük biçimi: <b lang="sr">${esc(a.oge.lemma)}</b> → bu cümlede <b lang="sr">${esc(a.oge.hedefBicim || '')}</b>`);
+  if ((adim?.adimTuru === 'baglam' || adim?.adimTuru === 'zor_kelime') && a.oge?.lemma) parcalar.push(`Sözlük biçimi: <b lang="sr">${esc(a.oge.lemma)}</b> → bu cümlede <b lang="sr">${esc(a.oge.hedefBicim || '')}</b>`);
   if (adim?.adimTuru === 'ontahmin') parcalar.push('Tahminin kaydedilmedi; şimdi kuralı öğreneceksin. Doğru cevabı aklında tut.');
   if (a?.hiz?.durum) {
     const sure = `${saniyeYaz(a.ms)} sn (hedef ~${saniyeYaz(a.hiz.hedefMs)} sn)`;
@@ -3644,6 +3666,194 @@ async function durumYzIste(adim) {
   cikti.innerHTML = a.yzHtml;
 }
 
+const YILDIZ_SINIR = 500;
+function yildizliMi(kartId) {
+  return Boolean(kartId && Array.isArray(D.ayar.yildizKelime) && D.ayar.yildizKelime.includes(kartId));
+}
+function yildizButonHtml(kartId, kucuk = false) {
+  const acik = yildizliMi(kartId);
+  return `<button class="btn${kucuk ? ' small' : ''}" id="yildiz" type="button" aria-pressed="${acik ? 'true' : 'false'}">${acik ? '★ Zor listemde' : '☆ Zor listeme ekle'}</button>`;
+}
+function yildizDegistir(kartId, btn = $('#yildiz')) {
+  if (!kartId || typeof kartId !== 'string') return;
+  const mevcut = Array.isArray(D.ayar.yildizKelime) ? D.ayar.yildizKelime.filter(x => typeof x === 'string') : [];
+  const varMi = mevcut.includes(kartId);
+  if (!varMi && mevcut.length >= YILDIZ_SINIR) {
+    toast(`Zor kelime listesi en fazla ${YILDIZ_SINIR} kelime alabilir.`);
+    return;
+  }
+  const sonraki = varMi ? mevcut.filter(x => x !== kartId) : [...mevcut, kartId];
+  D.ayar.yildizKelime = sonraki;
+  ayarKaydet();
+  const yeniDurum = !varMi;
+  if (btn) {
+    btn.setAttribute('aria-pressed', yeniDurum ? 'true' : 'false');
+    btn.textContent = yeniDurum ? '★ Zor listemde' : '☆ Zor listeme ekle';
+  }
+}
+
+function eslestirSirala(n, tohumMetin) {
+  let s = parseInt(fnv(String(tohumMetin || 'es')), 36) >>> 0;
+  if (!s) s = 1;
+  const rnd = globalThis.yontemMotoru?.tohumluRastgele
+    ? globalThis.yontemMotoru.tohumluRastgele(s)
+    : () => { s = (Math.imul(s, 1664525) + 1013904223) >>> 0; return s / 4294967296; };
+  const arr = Array.from({ length: n }, (_, i) => i);
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function eslestirAdimGoster(adim) {
+  const o = D.oturum;
+  if (!o) return;
+  const v = adim.yontemVeri || {};
+  const a = yontemAktifHazirla(o, adim, {
+    eslestir: true,
+    olcumDisi: true,
+    tur: 1,
+    eslesen: [],
+    secSr: null,
+    secTr: null,
+    hata: 0,
+    yanlisCift: null,
+    sesFallback: false,
+  });
+  const ciftler = (v.ciftler || []).filter(c => !D.durum.get(c.kartId)?.biliyorum);
+  if (ciftler.length < 2) {
+    a.cevaplandi = true;
+    a.olcumDisi = true;
+    a.sonuc = { kod: 'bos' };
+    return ekPratikAdimIlerle();
+  }
+  const sesliTur2 = Boolean(v.sesli && !sessizModMu() && sesVar());
+  const dinlemeTuru = a.tur === 2 && sesliTur2 && !a.sesFallback;
+  const srSira = eslestirSirala(ciftler.length, `${adim.id}:${a.tur}:sr`);
+  let trSira = eslestirSirala(ciftler.length, `${adim.id}:${a.tur}:tr`);
+  if (ciftler.length >= 2 && srSira.every((x, i) => x === trSira[i])) {
+    trSira = [...trSira.slice(1), trSira[0]];
+  }
+  const eslesenSr = new Set(a.eslesen.map(e => e.srIdx));
+  const eslesenTr = new Set(a.eslesen.map(e => e.trIdx));
+  const solHtml = srSira.map((i, k) => {
+    const c = ciftler[i];
+    const eslesti = eslesenSr.has(i);
+    const yanlis = a.yanlisCift?.srIdx === i;
+    const secili = a.secSr === i && !eslesti;
+    const sinif = `btn es-btn${eslesti ? ' dogru' : ''}${yanlis ? ' yanlis' : ''}`;
+    const icerik = dinlemeTuru && !eslesti
+      ? `${SES_SVG} <span>Ses ${k + 1}</span>`
+      : `<span lang="sr">${esc(c.sr)}</span>`;
+    return `<button class="${sinif}" type="button" data-es-sr="${i}" aria-pressed="${secili ? 'true' : 'false'}"${eslesti || a.cevaplandi ? ' disabled' : ''}>${icerik}</button>`;
+  }).join('');
+  const sagHtml = trSira.map(i => {
+    const c = ciftler[i];
+    const eslesti = eslesenTr.has(i);
+    const yanlis = a.yanlisCift?.trIdx === i;
+    const secili = a.secTr === i && !eslesti;
+    const sinif = `btn es-btn${eslesti ? ' dogru' : ''}${yanlis ? ' yanlis' : ''}`;
+    return `<button class="${sinif}" type="button" data-es-tr="${i}" aria-pressed="${secili ? 'true' : 'false'}"${eslesti || a.cevaplandi ? ' disabled' : ''}>${esc(c.tr)}</button>`;
+  }).join('');
+  const turBilgi = sesliTur2 ? `Tur ${a.tur}/2` : 'Tur 1/1';
+  const talimat = dinlemeTuru
+    ? 'Sol sütundaki seslere tıklayıp dinle, sağdan Türkçe anlamını eşleştir.'
+    : (a.tur === 2 && a.sesFallback
+      ? 'Ses çalınamadığı için Sırpça yazılar açıldı. Çiftleri eşleştir.'
+      : 'Sırpça kelimeleri Türkçe anlamlarıyla eşleştir. Sol sütuna tıklayınca okunuşu duyulur.');
+  const ozetHtml = a.cevaplandi
+    ? `<p class="sonuc ${a.hata ? 'bad' : 'ok'}"><b>${a.hata ? `Tamamlandı · ${a.hata} yanlış deneme` : 'Harika! Hatasız eşleştirdin.'}</b> (FSRS kaydı yazılmaz)</p>
+       <ul class="es-ozet">${ciftler.map(c => `<li><b lang="sr">${esc(c.sr)}</b> — ${esc(c.tr)}</li>`).join('')}</ul>
+       <button class="btn primary" id="sonraki" type="button">${o.kuyruk.length === 1 ? 'Sonucu gör' : 'Puanlı sorulara geç'} <kbd>Enter</kbd></button>`
+    : `<div class="es-izgara" role="group" aria-label="Kelime eşleştirme">
+         <div class="es-sutun"><div class="es-sutun-baslik">${dinlemeTuru ? 'Dinle' : 'Sırpça'}</div>${solHtml}</div>
+         <div class="es-sutun"><div class="es-sutun-baslik">Türkçe</div>${sagHtml}</div>
+       </div>
+       <p class="small muted" role="status" aria-live="polite">${a.eslesen.length}/${ciftler.length} eşleşti${a.hata ? ` · ${a.hata} yanlış` : ''}</p>`;
+  const devam = yontemAdimIskelet(o, adim, `
+    <div class="tanitim-baslik">${esc(adim.baslik || 'Kelime paketi')} · <span class="muted">${turBilgi}</span></div>
+    ${a.cevaplandi ? '' : `<p class="talimat">${talimat}</p>`}
+    ${ozetHtml}`);
+  if (!devam) return;
+  document.querySelectorAll('[data-es-sr]').forEach(btn => {
+    btn.onclick = () => eslestirSec(adim, 'sr', Number(btn.dataset.esSr));
+  });
+  document.querySelectorAll('[data-es-tr]').forEach(btn => {
+    btn.onclick = () => eslestirSec(adim, 'tr', Number(btn.dataset.esTr));
+  });
+  $('#sonraki')?.addEventListener('click', ekPratikAdimIlerle);
+}
+
+function eslestirSec(adim, taraf, idx) {
+  const o = D.oturum, a = o?.aktif;
+  if (!a || a.cevaplandi || a.aktifAdim?.id !== adim.id || o.duraklatildi) return;
+  const v = adim.yontemVeri || {};
+  const ciftler = (v.ciftler || []).filter(c => !D.durum.get(c.kartId)?.biliyorum);
+  if (idx < 0 || idx >= ciftler.length) return;
+  if (taraf === 'sr' && a.eslesen.some(e => e.srIdx === idx)) return;
+  if (taraf === 'tr' && a.eslesen.some(e => e.trIdx === idx)) return;
+  const sesliTur2 = Boolean(v.sesli && !sessizModMu() && sesVar());
+  if (taraf === 'sr') {
+    const srMetin = ciftler[idx].sr;
+    if (a.tur === 2 && sesliTur2 && !a.sesFallback) {
+      seslendir(srMetin, 0.95, {
+        zorla: true,
+        onBitti: r => {
+          if (r && r.ok === false && D.oturum?.aktif === a && !a.cevaplandi && a.tur === 2) {
+            a.sesFallback = true;
+            eslestirAdimGoster(adim);
+          }
+        },
+      });
+    } else if (!sessizModMu() && sesVar()) {
+      seslendir(srMetin, 0.95, { oto: true });
+    }
+    a.secSr = idx;
+  } else {
+    if (a.secTr === idx) {
+      a.secTr = null;
+      return eslestirAdimGoster(adim);
+    }
+    a.secTr = idx;
+  }
+  if (a.secSr === null || a.secTr === null) return eslestirAdimGoster(adim);
+  const srIdx = a.secSr;
+  const trIdx = a.secTr;
+  const dogru = srIdx === trIdx || ciftler[srIdx].tr === ciftler[trIdx].tr || ciftler[srIdx].sr === ciftler[trIdx].sr;
+  if (a._yanlisZaman) { clearTimeout(a._yanlisZaman); a._yanlisZaman = null; }
+  if (dogru) {
+    a.eslesen.push({ srIdx, trIdx });
+    a.secSr = null;
+    a.secTr = null;
+    a.yanlisCift = null;
+    if (a.eslesen.length >= ciftler.length) {
+      if (a.tur === 1 && sesliTur2) {
+        a.tur = 2;
+        a.eslesen = [];
+        a.sesFallback = false;
+      } else {
+        a.cevaplandi = true;
+        a.olcumDisi = true;
+        a.ms = Math.max(0, Date.now() - a.basla - (a.duraklatmaMs || 0));
+        a.sonuc = { kod: a.hata ? 'yanlis' : 'dogru' };
+      }
+    }
+  } else {
+    a.hata++;
+    a.secSr = null;
+    a.secTr = null;
+    a.yanlisCift = { srIdx, trIdx };
+    a._yanlisZaman = setTimeout(() => {
+      if (D.oturum?.aktif === a && !a.cevaplandi) {
+        a.yanlisCift = null;
+        eslestirAdimGoster(adim);
+      }
+    }, 450);
+  }
+  eslestirAdimGoster(adim);
+}
+
 function oturumdanCik() {
   kartMikTemizle();
   if (D.oturum?.benzer?.tur) return kuralTuruBitir();
@@ -3803,6 +4013,7 @@ function kartGoster(geri = null) {
   if (aktifPlanAdim?.adimTuru === 'studyo' && (!geri || geri.aktifAdim?.adimTuru === 'studyo')) return studyoAdimGoster(aktifPlanAdim);
   if (aktifPlanAdim?.adimTuru === 'dinle_anla' && aktifPlanAdim.yontemVeri) return dinleAnlaAdimGoster(aktifPlanAdim);
   if (aktifPlanAdim?.adimTuru === 'durum' && aktifPlanAdim.yontemVeri) return durumAdimGoster(aktifPlanAdim);
+  if (aktifPlanAdim?.adimTuru === 'eslestir' && aktifPlanAdim.yontemVeri) return eslestirAdimGoster(aktifPlanAdim);
   const ekPratikAdim = Boolean(aktifPlanAdim?.ekPratik);
   const secili = o.benzer?.soru || (o.pratik ? o.kuyruk[0] : null) || (ekPratikAdim && aktifPlanAdim?.oge ? { kart: aktifPlanAdim.kart, oge: aktifPlanAdim.oge } : null);
   const kart = geri?.kart || secili?.kart || o.kuyruk[0];
@@ -4221,6 +4432,7 @@ function kelimeTanit(kart, oge) {
       <span class="chip">${TUR_AD[kart.tur]}</span>
       <span class="chip" title="${esc(kart.unite.baslik)}">${esc(uniteEtiketi(kart.unite))}</span>
       <span style="margin-left:auto"></span>
+      ${yildizButonHtml(kart.id, true)}
       ${kart.unite.konu ? '<button class="btn small" id="konu">' + IKON.kitap + ' Konu</button>' : ''}
     </div>
     <div class="tanitim-baslik"><b lang="sr">${cinsiyetRenklendir(oge.cevap, oge.not)}</b> <button class="ses simge" id="ses-tanit" aria-label="Dinle" title="Dinle">${SES_SVG}</button></div>
@@ -4244,8 +4456,19 @@ function kelimeTanit(kart, oge) {
     o.tanitTas = null;
     o.tanitildi.add(kart.id);
     const idx = o.kuyruk.indexOf(kart);
-    if (idx >= 0) oturumAdimTasi(o, idx, tanitimSonrasiYer(o.kuyruk.length - 1));
-    else if (o.planli) yarimOturumKaydet(o);
+    if (idx >= 0) {
+      let hedef = tanitimSonrasiYer(o.kuyruk.length - 1);
+      if (o.planli && Array.isArray(o.planAdimlar)) {
+        const e = o.planAdimlar.findIndex((ad, j) => j > idx && ad?.adimTuru === 'eslestir' && (ad.yontemVeri?.ciftler || []).some(c => c.kartId === kart.id));
+        if (e > idx) {
+          const paketIdler = new Set((o.planAdimlar[e].yontemVeri?.ciftler || []).map(c => c.kartId));
+          let m = 0;
+          while (o.planAdimlar[e + 1 + m] && o.planAdimlar[e + 1 + m].adimTuru === 'yeni' && paketIdler.has(o.planAdimlar[e + 1 + m].kart?.id)) m++;
+          hedef = e + m;
+        }
+      }
+      oturumAdimTasi(o, idx, hedef);
+    } else if (o.planli) yarimOturumKaydet(o);
     o.secilen = null;
     window.scrollTo(0, 0);
     kartGoster();
@@ -4268,6 +4491,7 @@ function kelimeTanit(kart, oge) {
   }
   $('#cik').onclick = oturumdanCik;
   $('#geri-al')?.addEventListener('click', sonKaydiGeriAl);
+  $('#yildiz')?.addEventListener('click', e => yildizDegistir(kart.id, e.currentTarget));
   $('#konu')?.addEventListener('click', () => konuAc(kart.unite, { kuralBaslik: kart.baslik, oge }));
   $('#ses-tanit').onclick = () => seslendir(dikteMetni(oge));
   $('#ses-tanit-ornek')?.addEventListener('click', () => seslendir(ornek.cumle));
@@ -4511,9 +4735,11 @@ function sonucuGoster(o, a, sesAc = true) {
   else if (tanima && o.pratik) altlik = `<div class="row"><button class="btn primary" id="bildim">Bildim <kbd>Enter</kbd></button><button class="btn" id="bilemedim">Bilemedim</button></div>`;
   else altlik = `<button class="btn primary" id="sonraki">${o.benzer?.tur ? 'Sonraki soru' : o.benzer ? 'Asıl karta dön' : a.ekPratik ? (o.kuyruk.length === 1 ? 'Sonucu gör' : 'Sonraki adım') : o.kuyruk.length === 1 ? 'Sonucu gör' : 'Sonraki soru'} <kbd>Enter</kbd></button>`;
   const kuralSonuc = a.kart?.tur === 'kural';
+  const kelimeVeyaKalip = a.kart?.tur === 'kelime' || a.kart?.tur === 'kalip';
   const sanalSoru = Boolean(a.aktifAdim?.sanalOge);
   const aksiyonlar = (benzer ? '<button class="btn" id="benzer">Benzer soru</button>' : '') +
     (hatali && !a.itiraz && !sanalSoru ? '<button class="btn" id="itiraz">Cevabım da doğru</button>' : '') +
+    (kelimeVeyaKalip ? yildizButonHtml(a.kart.id) : '') +
     (puanlama ? (kuralSonuc
       ? '<button class="btn" id="sonuc-biliyorum" type="button" title="Yalnızca bu soruyu havuzdan çıkar">Bu soruyu biliyorum</button><button class="btn" id="sonuc-tum-konu" type="button" title="Bu kural konusundaki tüm egzersizleri olgun olarak kaydet">Tüm konuyu biliyorum</button>'
       : '<button class="btn" id="sonuc-biliyorum" type="button" title="Bu kartı olgun olarak kaydet">Zaten biliyorum</button>')
@@ -4648,6 +4874,7 @@ function sonucuGoster(o, a, sesAc = true) {
   $('#itiraz')?.addEventListener('click', e => itirazEt(a, e.currentTarget));
   $('#sonuc-biliyorum')?.addEventListener('click', () => (kuralSonuc ? soruyuBiliyorum(a.kart, a.oge) : zatenBiliyorum(a.kart, a.oge)));
   $('#sonuc-tum-konu')?.addEventListener('click', () => zatenBiliyorum(a.kart, a.oge, { tumKonu: true }));
+  $('#yildiz')?.addEventListener('click', e => yildizDegistir(a.kart.id, e.currentTarget));
   $('#ses-ornek')?.addEventListener('click', e => seslendir(e.currentTarget.dataset.sesMetin));
   $('#ses-esdizim')?.addEventListener('click', e => seslendir(e.currentTarget.dataset.sesMetin));
   if (benzer) $('#benzer').onclick = () => {
@@ -5416,6 +5643,7 @@ async function basla() {
       globalThis.beceriMotoru?.haritaHazirla?.()?.catch?.(() => null),
     ]);
     Object.assign(D.ayar, ayar || {});
+    D.ayar.yildizKelime = Array.isArray(D.ayar.yildizKelime) ? [...D.ayar.yildizKelime] : [];
     D.uyarilar = [];
     D.uniteler = icerik.map(f => uniteAyristir(f.ad, f.metin));
     D.kartlar = new Map(); D.sira = [];

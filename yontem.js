@@ -591,18 +591,146 @@ globalThis.yontemMotoru = (() => {
     };
   }
 
+  // ---------------------------------------------------------------- 7) Zor kelimelerim
+  // Sık unutulan (2+ unutma ya da 3+ "Tekrar") veya kullanıcının yıldızladığı kelime/kalıplar.
+  // Yıldızsız bir kelime son 3 FSRS tekrarında "İyi" ya da "Kolay" alınca listeden çıkar (mezun).
+  const ZOR_TURLER = new Set(['kelime', 'kalip']);
+  function zorKelimeleriBul({ D, yildizli = [] } = {}) {
+    const yildiz = new Set(Array.isArray(yildizli) ? yildizli : []);
+    const puanlar = new Map();
+    for (const l of D?.kayitlar || []) {
+      const r = Number(l?.r);
+      if (!l?.c || !Number.isFinite(r) || l.ok === 'biliyorum' || l.ok === 'oge_biliyorum') continue;
+      if (!puanlar.has(l.c)) puanlar.set(l.c, []);
+      puanlar.get(l.c).push({ t: String(l.t || ''), r });
+    }
+    const sonuc = [];
+    for (const k of D?.sira || []) {
+      if (!ZOR_TURLER.has(k?.tur) || pasifMi(D, k)) continue;
+      const st = durumAl(D, k.id);
+      if (!st || st.biliyorum) continue;
+      const yildizliMi = yildiz.has(k.id);
+      const dizi = (puanlar.get(k.id) || []).sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0)).map(x => x.r);
+      const unutma = Number(st.unutma) || 0;
+      const birSayisi = dizi.filter(r => r === 1).length;
+      if (!yildizliMi && unutma < 2 && birSayisi < 3) continue;
+      const son3 = dizi.slice(-3);
+      if (!yildizliMi && son3.length === 3 && son3.every(r => r >= 3)) continue;
+      sonuc.push({ kart: k, st, yildizli: yildizliMi, unutma, birSayisi, puan: (yildizliMi ? 100 : 0) + unutma + birSayisi });
+    }
+    // Yıldızlılar önce; sonra en çok unutulan; eşitlikte en uzun süredir görülmeyen.
+    sonuc.sort((a, b) => (b.puan - a.puan) || ((Number(a.st.son) || 0) - (Number(b.st.son) || 0)));
+    return sonuc;
+  }
+
+  function zorKelimeAdimlariSec({ D, adet = 3, ornekBul = null, ayristir = null, gun = 0, haricKartIds = null, yildizli = null } = {}) {
+    const liste = zorKelimeleriBul({ D, yildizli: yildizli ?? D?.ayar?.yildizKelime ?? [] });
+    const sonuc = [];
+    for (const [sira, z] of liste.entries()) {
+      if (sonuc.length >= adet) break;
+      const k = z.kart;
+      if (haricKartIds?.has?.(k.id)) continue;
+      const oge = k.ogeler?.[0];
+      if (!oge) continue;
+      // Alıştırma türü günden güne döner: bir gün cümlede boşluk, ertesi gün yazarak üretim.
+      let sanal = null;
+      if ((Number(gun) + sira) % 2 === 0 && k.tur === 'kelime' && typeof ornekBul === 'function' && typeof ayristir === 'function') {
+        let ornek = null;
+        try { ornek = ornekBul(k, oge); } catch { ornek = null; }
+        if (ornek?.cumle) sanal = baglamOgesiYap({ kart: k, oge, ornek, kelime: ornek.kelime || '', ayristir });
+      }
+      const etiket = `Zor kelime${z.yildizli ? ' ★' : ''} · FSRS dışı`;
+      const neden = z.yildizli ? 'Zor listene eklediğin kelime.' : `Bu kelimeyi ${z.unutma || z.birSayisi} kez unuttun.`;
+      sonuc.push({
+        id: `zor_kelime:${k.id}`,
+        kart: k,
+        oge: sanal || oge,
+        ogeId: (sanal || oge).id,
+        ...(sanal ? { sanalOge: sanal } : {}),
+        adimTuru: 'zor_kelime',
+        ekPratik: true,
+        fsrsKayit: false,
+        uretim: true,
+        etiket,
+        talimat: sanal
+          ? `${neden} Boşluğa kelimenin bu cümleye uyan biçimini yaz.${sanal.anlam ? ` Anlamı: ${sanal.anlam}` : ''}`
+          : `${neden} Acele etme: önce sesini ve bir cümlede kullanımını hatırla, sonra Sırpçasını yaz.`,
+      });
+    }
+    return sonuc;
+  }
+
+  // ---------------------------------------------------------------- 8) Yeni kelime paketi
+  // Yeni kelimeler 3–6'lık paketlere ayrılır; paket tanıtıldıktan sonra eşleştirme ısınması yapılır
+  // (önce okuyarak, ses varsa sonra dinleyerek), puanlı sorular eşleştirmeden sonra gelir.
+  const PAKET_EN_AZ = 3;
+  const PAKET_EN_COK = 6;
+  const PAKET_CIFT_MS = 5000;
+  const eslesmeMetni = s => String(s || '').replace(/\([^()]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+
+  function kelimePaketleriKur(adimlar, { sesli = true } = {}) {
+    const uyeler = [];
+    (adimlar || []).forEach((a, i) => {
+      if (a?.adimTuru === 'yeni' && ZOR_TURLER.has(a.kart?.tur) && a.oge) uyeler.push({ a, i });
+    });
+    if (uyeler.length < PAKET_EN_AZ) return [];
+    const paketSayisi = Math.ceil(uyeler.length / PAKET_EN_COK);
+    const paketler = [];
+    let bas = 0;
+    for (let p = 0; p < paketSayisi; p++) {
+      const boy = Math.floor(uyeler.length / paketSayisi) + (p < uyeler.length % paketSayisi ? 1 : 0);
+      const parca = uyeler.slice(bas, bas + boy);
+      bas += boy;
+      if (parca.length < PAKET_EN_AZ) continue;
+      const ciftler = parca.map(({ a }) => ({
+        kartId: a.kart.id,
+        sr: eslesmeMetni(a.oge.cevaplar?.[0] || a.oge.cevap),
+        tr: eslesmeMetni(a.oge.soru),
+      })).filter(c => c.sr && c.tr);
+      if (ciftler.length < PAKET_EN_AZ) continue;
+      paketler.push({
+        sonIndeks: parca[parca.length - 1].i,
+        adim: {
+          id: `eslestir:${ciftler[0].kartId}`,
+          kart: null,
+          oge: null,
+          ogeId: null,
+          adimTuru: 'eslestir',
+          ekPratik: true,
+          fsrsKayit: false,
+          etiket: 'Kelime paketi · eşleştirme · FSRS dışı',
+          baslik: `${ciftler.length} kelimelik paket`,
+          tahminiMs: ciftler.length * PAKET_CIFT_MS * (sesli ? 2 : 1),
+          yontemVeri: { ciftler, sesli: Boolean(sesli) },
+        },
+      });
+    }
+    return paketler;
+  }
+
+  function kelimePaketleriUygula(adimlar, secenek = {}) {
+    const sonuc = [...(adimlar || [])];
+    const paketler = kelimePaketleriKur(sonuc, secenek);
+    for (const p of [...paketler].reverse()) sonuc.splice(p.sonIndeks + 1, 0, p.adim);
+    return sonuc;
+  }
+
   // ---------------------------------------------------------------- planlayıcı için toplu seçim
   // Bütçeye göre hangi yöntemlerin ve kaç adımın ekleneceği.
   function yontemPayi(sureDk) {
     const dk = Number(sureDk) || 10;
-    if (dk >= 60) return { ayirt: 6, baglam: 4, dinle: 3, hiz: 8, durum: 1, ontahmin: 2 };
-    if (dk >= 30) return { ayirt: 4, baglam: 3, dinle: 3, hiz: 5, durum: 1, ontahmin: 2 };
-    if (dk >= 20) return { ayirt: 4, baglam: 2, dinle: 2, hiz: 4, durum: 1, ontahmin: 1 };
-    return { ayirt: 2, baglam: 2, dinle: 2, hiz: 0, durum: 0, ontahmin: 1 };
+    if (dk >= 60) return { ayirt: 6, baglam: 4, dinle: 3, hiz: 8, durum: 1, ontahmin: 2, zor: 6 };
+    if (dk >= 30) return { ayirt: 4, baglam: 3, dinle: 3, hiz: 5, durum: 1, ontahmin: 2, zor: 4 };
+    if (dk >= 20) return { ayirt: 4, baglam: 2, dinle: 2, hiz: 4, durum: 1, ontahmin: 1, zor: 3 };
+    return { ayirt: 2, baglam: 2, dinle: 2, hiz: 0, durum: 0, ontahmin: 1, zor: 2 };
   }
 
   return {
     AYIRT_CIFTLERI,
+    zorKelimeleriBul,
+    zorKelimeAdimlariSec,
+    kelimePaketleriKur,
+    kelimePaketleriUygula,
     tohumluRastgele,
     ayirtCiftleriBul,
     ayirtAdimlariSec,
