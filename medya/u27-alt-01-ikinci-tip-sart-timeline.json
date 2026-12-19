@@ -1,0 +1,189 @@
+{
+  "id": "u27-alt-01-ikinci-tip-sart",
+  "unite": "unite-27",
+  "baslik": "II. tip şart cümlesi (Da …, bih / bismo …)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 54647,
+  "durationInFrames": 1640,
+  "sahneler": [
+    {
+      "id": "u27a1_kopru",
+      "baslik": "1. Da + Prezent, Sonuç Potencijal",
+      "altyaziBaslik": "Hayali/varsayımsal durum",
+      "ornekSr": "Da imamo više sunca, koristili bismo solarnu energiju.",
+      "startMs": 220,
+      "endMs": 14189,
+      "startFrame": 7,
+      "endFrame": 426,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u27a1_kopru",
+          "lang": "tr",
+          "text": "Sırpçada varsayımsal şartta Da yan cümlesi şimdiki zamanda, sonuç cümlesi ise Potencijal kipinde kurulur.",
+          "startMs": 220,
+          "endMs": 7446,
+          "startFrame": 7,
+          "endFrame": 223
+        },
+        {
+          "index": 2,
+          "sahneId": "u27a1_kopru",
+          "lang": "tr",
+          "text": "Dikkat: şart tarafında bih/bismo kullanılmaz; Da imamo, mogli bismo denir.",
+          "startMs": 7686,
+          "endMs": 13889,
+          "startFrame": 231,
+          "endFrame": 417
+        }
+      ]
+    },
+    {
+      "id": "u27a1_tahmin",
+      "baslik": "2. Şartta bih Tuzağı",
+      "altyaziBaslik": "Da imamo (Da bismo imali değil)",
+      "ornekSr": "Da imam auto, išao bih na selo.",
+      "startMs": 14189,
+      "endMs": 41268,
+      "startFrame": 426,
+      "endFrame": 1238,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u27a1_tahmin",
+          "lang": "tr",
+          "text": "Varsayımsal şart cümlelerinde amaç kalıbı olan da bih ile şart açılışı olan da sıklıkla karıştırılır.",
+          "startMs": 14189,
+          "endMs": 20927,
+          "startFrame": 426,
+          "endFrame": 628
+        },
+        {
+          "index": 4,
+          "sahneId": "u27a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Arabam olsa köye giderdim hangisi? Birinci: Da bih imao auto, išao bih na selo. İkinci: Da imam auto, išao bih na selo. Düşün!",
+          "startMs": 21147,
+          "endMs": 33456,
+          "startFrame": 634,
+          "endFrame": 1004
+        },
+        {
+          "index": 5,
+          "sahneId": "u27a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Da imam auto, išao bih na selo. İlk tarafta amaç değil şart var.",
+          "startMs": 35006,
+          "endMs": 40968,
+          "startFrame": 1050,
+          "endFrame": 1229
+        }
+      ]
+    },
+    {
+      "id": "u27a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Da + prezent …, bih / bi / bismo …",
+      "ornekSr": "Da štedimo vodu, računi bi bili manji.",
+      "startMs": 41268,
+      "endMs": 54647,
+      "startFrame": 1238,
+      "endFrame": 1640,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u27a1_ozet",
+          "lang": "tr",
+          "text": "Her zaman iki cümleyi ayır: Da şartı şimdiki zaman, sonuç ise Potencijal olur.",
+          "startMs": 41268,
+          "endMs": 46961,
+          "startFrame": 1238,
+          "endFrame": 1409
+        },
+        {
+          "index": 7,
+          "sahneId": "u27a1_ozet",
+          "lang": "tr",
+          "text": "Çevre ve politika tartışmalarında Da imamo…, mogli bismo… iskeleti fikirlerini net ve ikna edici biçimde sunar.",
+          "startMs": 47281,
+          "endMs": 54287,
+          "startFrame": 1418,
+          "endFrame": 1629
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27a1_kopru",
+      "lang": "tr",
+      "text": "Sırpçada varsayımsal şartta Da yan cümlesi şimdiki zamanda, sonuç cümlesi ise Potencijal kipinde kurulur.",
+      "startMs": 220,
+      "endMs": 7446,
+      "startFrame": 7,
+      "endFrame": 223
+    },
+    {
+      "index": 2,
+      "sahneId": "u27a1_kopru",
+      "lang": "tr",
+      "text": "Dikkat: şart tarafında bih/bismo kullanılmaz; Da imamo, mogli bismo denir.",
+      "startMs": 7686,
+      "endMs": 13889,
+      "startFrame": 231,
+      "endFrame": 417
+    },
+    {
+      "index": 3,
+      "sahneId": "u27a1_tahmin",
+      "lang": "tr",
+      "text": "Varsayımsal şart cümlelerinde amaç kalıbı olan da bih ile şart açılışı olan da sıklıkla karıştırılır.",
+      "startMs": 14189,
+      "endMs": 20927,
+      "startFrame": 426,
+      "endFrame": 628
+    },
+    {
+      "index": 4,
+      "sahneId": "u27a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Arabam olsa köye giderdim hangisi? Birinci: Da bih imao auto, išao bih na selo. İkinci: Da imam auto, išao bih na selo. Düşün!",
+      "startMs": 21147,
+      "endMs": 33456,
+      "startFrame": 634,
+      "endFrame": 1004
+    },
+    {
+      "index": 5,
+      "sahneId": "u27a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Da imam auto, išao bih na selo. İlk tarafta amaç değil şart var.",
+      "startMs": 35006,
+      "endMs": 40968,
+      "startFrame": 1050,
+      "endFrame": 1229
+    },
+    {
+      "index": 6,
+      "sahneId": "u27a1_ozet",
+      "lang": "tr",
+      "text": "Her zaman iki cümleyi ayır: Da şartı şimdiki zaman, sonuç ise Potencijal olur.",
+      "startMs": 41268,
+      "endMs": 46961,
+      "startFrame": 1238,
+      "endFrame": 1409
+    },
+    {
+      "index": 7,
+      "sahneId": "u27a1_ozet",
+      "lang": "tr",
+      "text": "Çevre ve politika tartışmalarında Da imamo…, mogli bismo… iskeleti fikirlerini net ve ikna edici biçimde sunar.",
+      "startMs": 47281,
+      "endMs": 54287,
+      "startFrame": 1418,
+      "endFrame": 1629
+    }
+  ]
+}

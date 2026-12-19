@@ -1,0 +1,189 @@
+{
+  "id": "u25-alt-04-b1-baglaclar",
+  "unite": "unite-25",
+  "baslik": "B1 Bağlaçları — iako, mada, pošto, dok",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 55272,
+  "durationInFrames": 1659,
+  "sahneler": [
+    {
+      "id": "u25a4_zaman",
+      "baslik": "1. Dört Bağlaç İşlevi",
+      "altyaziBaslik": "iako · mada · pošto · dok",
+      "ornekSr": "Pošto je kasno, mada sam umoran, završiću zadatak.",
+      "startMs": 220,
+      "endMs": 14633,
+      "startFrame": 7,
+      "endFrame": 439,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u25a4_zaman",
+          "lang": "tr",
+          "text": "Karşıtlık için iako ve mada, bilinen sebebi başa almak için pošto, eşzamanlı iki iş için dok kullan.",
+          "startMs": 220,
+          "endMs": 7924,
+          "startFrame": 7,
+          "endFrame": 238
+        },
+        {
+          "index": 2,
+          "sahneId": "u25a4_zaman",
+          "lang": "tr",
+          "text": "Türkçeden farklı olarak iako ardından yine tam çekimli cümle gelir: Iako je umoran, radi.",
+          "startMs": 8164,
+          "endMs": 14333,
+          "startFrame": 245,
+          "endFrame": 430
+        }
+      ]
+    },
+    {
+      "id": "u25a4_tahmin",
+      "baslik": "2. Sebep vs Karşıtlık Tuzağı",
+      "altyaziBaslik": "pošto (sebep) vs iako (karşıtlık)",
+      "ornekSr": "Iako pada kiša, idem na sastanak.",
+      "startMs": 14633,
+      "endMs": 41867,
+      "startFrame": 439,
+      "endFrame": 1256,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u25a4_tahmin",
+          "lang": "tr",
+          "text": "İki yargı arasındaki mantık bağını yanlış bağlaçla kurmak anlamı tersine çevirebilir; kısa bir tahmin yapalım.",
+          "startMs": 14633,
+          "endMs": 20778,
+          "startFrame": 439,
+          "endFrame": 623
+        },
+        {
+          "index": 4,
+          "sahneId": "u25a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yağmur yağsa da gidiyorum hangisi? Birinci: Pošto pada kiša, idem na sastanak. İkinci: Iako pada kiša, idem na sastanak. Düşün!",
+          "startMs": 20998,
+          "endMs": 32941,
+          "startFrame": 630,
+          "endFrame": 988
+        },
+        {
+          "index": 5,
+          "sahneId": "u25a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Iako pada kiša, idem na sastanak. Sebep pošto, karşıtlık iako ister.",
+          "startMs": 34491,
+          "endMs": 41567,
+          "startFrame": 1035,
+          "endFrame": 1247
+        }
+      ]
+    },
+    {
+      "id": "u25a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "iako/mada · pošto · dok",
+      "ornekSr": "Dok čekamo odgovor, pripremićemo novi plan.",
+      "startMs": 41867,
+      "endMs": 55272,
+      "startFrame": 1256,
+      "endFrame": 1659,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u25a4_ozet",
+          "lang": "tr",
+          "text": "Her B1 cümlesinde bağlacı anlam ilişkisine göre seç: iako, pošto ve dok.",
+          "startMs": 41867,
+          "endMs": 47255,
+          "startFrame": 1256,
+          "endFrame": 1418
+        },
+        {
+          "index": 7,
+          "sahneId": "u25a4_ozet",
+          "lang": "tr",
+          "text": "Kısa cümleleri iako, pošto ve dok ile bağlayarak günlük konuşmada B1 seviyesinde akıcı bir ritim yakalarsın.",
+          "startMs": 47575,
+          "endMs": 54912,
+          "startFrame": 1427,
+          "endFrame": 1647
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25a4_zaman",
+      "lang": "tr",
+      "text": "Karşıtlık için iako ve mada, bilinen sebebi başa almak için pošto, eşzamanlı iki iş için dok kullan.",
+      "startMs": 220,
+      "endMs": 7924,
+      "startFrame": 7,
+      "endFrame": 238
+    },
+    {
+      "index": 2,
+      "sahneId": "u25a4_zaman",
+      "lang": "tr",
+      "text": "Türkçeden farklı olarak iako ardından yine tam çekimli cümle gelir: Iako je umoran, radi.",
+      "startMs": 8164,
+      "endMs": 14333,
+      "startFrame": 245,
+      "endFrame": 430
+    },
+    {
+      "index": 3,
+      "sahneId": "u25a4_tahmin",
+      "lang": "tr",
+      "text": "İki yargı arasındaki mantık bağını yanlış bağlaçla kurmak anlamı tersine çevirebilir; kısa bir tahmin yapalım.",
+      "startMs": 14633,
+      "endMs": 20778,
+      "startFrame": 439,
+      "endFrame": 623
+    },
+    {
+      "index": 4,
+      "sahneId": "u25a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yağmur yağsa da gidiyorum hangisi? Birinci: Pošto pada kiša, idem na sastanak. İkinci: Iako pada kiša, idem na sastanak. Düşün!",
+      "startMs": 20998,
+      "endMs": 32941,
+      "startFrame": 630,
+      "endFrame": 988
+    },
+    {
+      "index": 5,
+      "sahneId": "u25a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Iako pada kiša, idem na sastanak. Sebep pošto, karşıtlık iako ister.",
+      "startMs": 34491,
+      "endMs": 41567,
+      "startFrame": 1035,
+      "endFrame": 1247
+    },
+    {
+      "index": 6,
+      "sahneId": "u25a4_ozet",
+      "lang": "tr",
+      "text": "Her B1 cümlesinde bağlacı anlam ilişkisine göre seç: iako, pošto ve dok.",
+      "startMs": 41867,
+      "endMs": 47255,
+      "startFrame": 1256,
+      "endFrame": 1418
+    },
+    {
+      "index": 7,
+      "sahneId": "u25a4_ozet",
+      "lang": "tr",
+      "text": "Kısa cümleleri iako, pošto ve dok ile bağlayarak günlük konuşmada B1 seviyesinde akıcı bir ritim yakalarsın.",
+      "startMs": 47575,
+      "endMs": 54912,
+      "startFrame": 1427,
+      "endFrame": 1647
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "surum": 3,
+  "id": "u26-alt-04-dolayli-anlatim",
+  "unite": "unite-26",
+  "sahneler": [
+    {
+      "id": "u26a4_donusum",
+      "baslik": "1. Doğrudandan Dolaylıya",
+      "altyaziBaslik": "Özgün zaman korunur, yalnız şahıs değişir",
+      "ornekSr": "Direktor je izjavio da firma raste.",
+      "startMs": 220,
+      "endMs": 14421,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Zaman Değişmez Kuralı",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Doğrudan Söz",
+            "aciklama": "\"Radim ovde\" (şimdiki zaman).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "\"Radim ovde.\"",
+                "alt": "1. tekil prezent",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "\"Doći ću.\"",
+                "alt": "1. tekil futur",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 7320,
+            "etiket": "Dolaylı Aktarım",
+            "aciklama": "Aynı zaman 3. şahsa uyarlanır.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Rekao je da radi.",
+                "alt": "3. tekil prezent",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "Rekao je da će doći.",
+                "alt": "3. tekil futur",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u26a4_tahmin",
+      "baslik": "2. Şimdiki Zaman Aktarımı",
+      "altyaziBaslik": "Prezent korunur · Aktif Tahmin",
+      "ornekSr": "Rekla je da uči srpski.",
+      "startMs": 14421,
+      "endMs": 39848,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Gereksiz geçmişe kaydırma",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Rekla je da ",
+                "rol": "notr"
+              },
+              {
+                "metin": "je učila",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " (şimdi için)",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14615
+          },
+          {
+            "baslik": "✓ Şimdiki zaman korunur",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Rekla je da ",
+                "rol": "notr"
+              },
+              {
+                "metin": "uči",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " srpski.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17570
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Sırpça öğrendiğini söyledi (şu an)\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Rekla je da je učila srpski."
+            },
+            {
+              "id": "dogru",
+              "metin": "Rekla je da uči srpski."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! O anki şimdiki zaman dolaylıda da prezent kalır: uči.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Geçmişe kaydırma yapma; şimdiki zaman korunur.",
+          "kilitDurum": "Cevap: Rekla je da uči srpski.",
+          "kilitMesaj": "Cevap: Rekla je da uči srpski.",
+          "soruBasMs": 20739,
+          "geriSayimBasMs": 31528,
+          "geriSayimBitMs": 33078,
+          "cevapBasMs": 33078
+        }
+      }
+    },
+    {
+      "id": "u26a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "rekao je da · izjavio je da + orijinal zaman",
+      "ornekSr": "Novinar je rekao da su podaci tačni.",
+      "startMs": 39848,
+      "endMs": 53502,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Şimdi → Şimdi",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "\"Radim\" → Rekao je da radi.",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 40098
+          },
+          {
+            "baslik": "Gelecek → Gelecek",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "\"Doći ću\" → Rekao je da će doći.",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 43284
+          }
+        ],
+        "ozetBaslik": "DOLAYLI ANLATIM",
+        "ozetGosterMs": 49520,
+        "ozetParcalar": [
+          {
+            "metin": "da",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Zaman aynı",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Şahıs uyar",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26a4_donusum",
+      "lang": "tr",
+      "text": "Sırpçada dolaylı anlatım çok düzenlidir: konuşanın söylediği zaman aynı kalır, yalnız şahıs zamiri ve fiil eki değişir.",
+      "startMs": 220,
+      "endMs": 7018
+    },
+    {
+      "index": 2,
+      "sahneId": "u26a4_donusum",
+      "lang": "tr",
+      "text": "Örnek: Radim ovde sözü Rekao je da radi ovde, Doći ću ise Rekao je da će doći olur.",
+      "startMs": 7258,
+      "endMs": 14121
+    },
+    {
+      "index": 3,
+      "sahneId": "u26a4_tahmin",
+      "lang": "tr",
+      "text": "Dolaylı aktarımda başka dillerden alışılan zaman kaydırması Sırpçada gerekmez; konuşanın özgün zamanını koru.",
+      "startMs": 14421,
+      "endMs": 20519
+    },
+    {
+      "index": 4,
+      "sahneId": "u26a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Şu an Sırpça öğrendiğini söyledi hangisi? Birinci: Rekla je da je učila srpski. İkinci: Rekla je da uči srpski. Düşün!",
+      "startMs": 20739,
+      "endMs": 31528
+    },
+    {
+      "index": 5,
+      "sahneId": "u26a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Rekla je da uči srpski. Şu anki söz da + prezent olarak aktarılır.",
+      "startMs": 33078,
+      "endMs": 39548
+    },
+    {
+      "index": 6,
+      "sahneId": "u26a4_ozet",
+      "lang": "tr",
+      "text": "Tek kuralı tut: zamanı kaydırma, yalnız şahıs ve iyelik eklerini konuşandan üçüncü kişiye çevir.",
+      "startMs": 39848,
+      "endMs": 45751
+    },
+    {
+      "index": 7,
+      "sahneId": "u26a4_ozet",
+      "lang": "tr",
+      "text": "Kısaca söyleyenin sözündeki zamanı aynen sakla, yalnız kişi zamirini ve fiil çekimini aktaran bakış açısına göre uyarla.",
+      "startMs": 46071,
+      "endMs": 53142
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Dolaylı Aktarım Anahtarı",
+    "aciklama": "Sözü ve aktaranı seç.",
+    "gruplar": [
+      {
+        "etiket": "Zaman",
+        "secenekler": [
+          {
+            "id": "prez",
+            "etiket": "Şimdi"
+          },
+          {
+            "id": "fut",
+            "etiket": "Gelecek"
+          }
+        ]
+      },
+      {
+        "etiket": "Aktaran",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "On (e)"
+          },
+          {
+            "id": "f",
+            "etiket": "Ona (d)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "prez|m": {
+        "sr": "Rekao je da radi u banci.",
+        "cins": "eril",
+        "vurgu": "da radi",
+        "tr": "Bankada çalıştığını söyledi.",
+        "kural": "Prezent korunur."
+      },
+      "prez|f": {
+        "sr": "Rekla je da radi u banci.",
+        "cins": "disil",
+        "vurgu": "Rekla je",
+        "tr": "Bankada çalıştığını söyledi (kadın).",
+        "kural": "Dişil rekla."
+      },
+      "fut|m": {
+        "sr": "Izjavio je da će doći sutra.",
+        "cins": "eril",
+        "vurgu": "da će doći",
+        "tr": "Yarın geleceğini açıkladı.",
+        "kural": "Futur korunur."
+      },
+      "fut|f": {
+        "sr": "Izjavila je da će doći sutra.",
+        "cins": "disil",
+        "vurgu": "Izjavila je",
+        "tr": "Yarın geleceğini açıkladı (kadın).",
+        "kural": "Dişil izjavila."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bankada çalıştığını söyledi.",
+        "kelimeler": [
+          "Rekao",
+          "je",
+          "da",
+          "radi",
+          "u",
+          "banci."
+        ],
+        "kural": "Orijinal prezent radi."
+      },
+      {
+        "tr": "Yarın geleceğini açıkladı.",
+        "kelimeler": [
+          "Izjavila",
+          "je",
+          "da",
+          "će",
+          "doći",
+          "sutra."
+        ],
+        "kural": "Orijinal futur će doći."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u29-alt-04-kultur-kiyas",
+  "unite": "unite-29",
+  "baslik": "Kültür karşılaştırması (drugačije nego u, kao u, što se tiče)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50169,
+  "durationInFrames": 1506,
+  "sahneler": [
+    {
+      "id": "u29a4_zaman",
+      "baslik": "1. Üç Kıyas Aracı",
+      "altyaziBaslik": "kao u · drugačije nego u · što se tiče",
+      "ornekSr": "Običaji su drugačiji nego u Turskoj, ali gostoprimstvo je kao u Turskoj.",
+      "startMs": 220,
+      "endMs": 11688,
+      "startFrame": 7,
+      "endFrame": 351,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u29a4_zaman",
+          "lang": "tr",
+          "text": "İki ülkeyi kıyaslarken kao u benzerlik, drugačije nego u ise fark anlatır ve u Lokativ alır.",
+          "startMs": 220,
+          "endMs": 7072,
+          "startFrame": 7,
+          "endFrame": 212
+        },
+        {
+          "index": 2,
+          "sahneId": "u29a4_zaman",
+          "lang": "tr",
+          "text": "Bir alt başlık açmak içinse što se tiče ve Genitiv kullanılır.",
+          "startMs": 7312,
+          "endMs": 11388,
+          "startFrame": 219,
+          "endFrame": 342
+        }
+      ]
+    },
+    {
+      "id": "u29a4_tahmin",
+      "baslik": "2. nego vs od Tuzağı",
+      "altyaziBaslik": "Edat/yer kıyaslarken drugačije nego u",
+      "ornekSr": "Ovde je drugačije nego u Istanbulu.",
+      "startMs": 11688,
+      "endMs": 37471,
+      "startFrame": 351,
+      "endFrame": 1124,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u29a4_tahmin",
+          "lang": "tr",
+          "text": "İki ülkeyi kıyaslarken yer edatının önüne yanlış karşılaştırma sözcüğü koymak çok sık görülür; hemen ayırt edelim.",
+          "startMs": 11688,
+          "endMs": 18103,
+          "startFrame": 351,
+          "endFrame": 543
+        },
+        {
+          "index": 4,
+          "sahneId": "u29a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Burası İstanbul'dakinden farklı hangisi? Birinci: Ovde je drugačije od u Istanbulu. İkinci: Ovde je drugačije nego u Istanbulu. Düşün!",
+          "startMs": 18323,
+          "endMs": 29648,
+          "startFrame": 550,
+          "endFrame": 889
+        },
+        {
+          "index": 5,
+          "sahneId": "u29a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Ovde je drugačije nego u Istanbulu. Yer edatı önünde hep nego seç.",
+          "startMs": 31198,
+          "endMs": 37171,
+          "startFrame": 936,
+          "endFrame": 1115
+        }
+      ]
+    },
+    {
+      "id": "u29a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "kao u · drugačije nego u + Lokativ",
+      "ornekSr": "Hrana je slična kao u Turskoj.",
+      "startMs": 37471,
+      "endMs": 50169,
+      "startFrame": 1124,
+      "endFrame": 1506,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u29a4_ozet",
+          "lang": "tr",
+          "text": "Özetle: yer kıyaslarken u Lokativi koru ve fark için nego u de.",
+          "startMs": 37471,
+          "endMs": 42464,
+          "startFrame": 1124,
+          "endFrame": 1274
+        },
+        {
+          "index": 7,
+          "sahneId": "u29a4_ozet",
+          "lang": "tr",
+          "text": "İki kültürün benzer ve farklı yanlarını anlatırken kao u ve drugačije nego u kalıplarını Lokativle birlikte kullan.",
+          "startMs": 42784,
+          "endMs": 49809,
+          "startFrame": 1284,
+          "endFrame": 1494
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29a4_zaman",
+      "lang": "tr",
+      "text": "İki ülkeyi kıyaslarken kao u benzerlik, drugačije nego u ise fark anlatır ve u Lokativ alır.",
+      "startMs": 220,
+      "endMs": 7072,
+      "startFrame": 7,
+      "endFrame": 212
+    },
+    {
+      "index": 2,
+      "sahneId": "u29a4_zaman",
+      "lang": "tr",
+      "text": "Bir alt başlık açmak içinse što se tiče ve Genitiv kullanılır.",
+      "startMs": 7312,
+      "endMs": 11388,
+      "startFrame": 219,
+      "endFrame": 342
+    },
+    {
+      "index": 3,
+      "sahneId": "u29a4_tahmin",
+      "lang": "tr",
+      "text": "İki ülkeyi kıyaslarken yer edatının önüne yanlış karşılaştırma sözcüğü koymak çok sık görülür; hemen ayırt edelim.",
+      "startMs": 11688,
+      "endMs": 18103,
+      "startFrame": 351,
+      "endFrame": 543
+    },
+    {
+      "index": 4,
+      "sahneId": "u29a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Burası İstanbul'dakinden farklı hangisi? Birinci: Ovde je drugačije od u Istanbulu. İkinci: Ovde je drugačije nego u Istanbulu. Düşün!",
+      "startMs": 18323,
+      "endMs": 29648,
+      "startFrame": 550,
+      "endFrame": 889
+    },
+    {
+      "index": 5,
+      "sahneId": "u29a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ovde je drugačije nego u Istanbulu. Yer edatı önünde hep nego seç.",
+      "startMs": 31198,
+      "endMs": 37171,
+      "startFrame": 936,
+      "endFrame": 1115
+    },
+    {
+      "index": 6,
+      "sahneId": "u29a4_ozet",
+      "lang": "tr",
+      "text": "Özetle: yer kıyaslarken u Lokativi koru ve fark için nego u de.",
+      "startMs": 37471,
+      "endMs": 42464,
+      "startFrame": 1124,
+      "endFrame": 1274
+    },
+    {
+      "index": 7,
+      "sahneId": "u29a4_ozet",
+      "lang": "tr",
+      "text": "İki kültürün benzer ve farklı yanlarını anlatırken kao u ve drugačije nego u kalıplarını Lokativle birlikte kullan.",
+      "startMs": 42784,
+      "endMs": 49809,
+      "startFrame": 1284,
+      "endFrame": 1494
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "surum": 3,
+  "id": "u26-alt-02-bilgi-kaynagi",
+  "unite": "unite-26",
+  "sahneler": [
+    {
+      "id": "u26a2_donusum",
+      "baslik": "1. prema vs po",
+      "altyaziBaslik": "prema + Dativ · po + Lokativ",
+      "ornekSr": "Prema zvaničnim podacima, inflacija pada.",
+      "startMs": 220,
+      "endMs": 11096,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Kaynak Belirtme Kalıpları",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "prema + Dativ",
+            "aciklama": "Resmî kaynak, rapor veya kişi adı.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "prema izveštaju",
+                "alt": "Dativ -u",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "prema rečima",
+                "alt": "Dativ çoğul",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 5658,
+            "etiket": "po + Lokativ",
+            "aciklama": "Kişisel görüş veya genel kanı.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "po mom mišljenju",
+                "alt": "Lokativ -u",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "po zakonu",
+                "alt": "yasaya göre",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u26a2_tahmin",
+      "baslik": "2. prema + Dativ Tuzağı",
+      "altyaziBaslik": "prema izveštaju (izveštaj değil) · Aktif Tahmin",
+      "ornekSr": "Prema izveštaju, sastanak počinje u deset.",
+      "startMs": 11096,
+      "endMs": 36679,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yalın hâl bırakmak",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Prema ",
+                "rol": "notr"
+              },
+              {
+                "metin": "izveštaj",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ", sve je tačno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11299
+          },
+          {
+            "baslik": "✓ Dativ -u eki",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Prema ",
+                "rol": "notr"
+              },
+              {
+                "metin": "izveštaju",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ", sve je tačno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14385
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Rapora göre her şey doğru\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Prema izveštaj, sve je tačno."
+            },
+            {
+              "id": "dogru",
+              "metin": "Prema izveštaju, sve je tačno."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! prema edatı Dativ ister: izveštaju.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! prema sonrası isim Dativ alır: izveštaju.",
+          "kilitDurum": "Cevap: Prema izveštaju, sve je tačno.",
+          "kilitMesaj": "Cevap: Prema izveštaju, sve je tačno.",
+          "soruBasMs": 17763,
+          "geriSayimBasMs": 28962,
+          "geriSayimBitMs": 30512,
+          "cevapBasMs": 30512
+        }
+      }
+    },
+    {
+      "id": "u26a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "prema + Dativ · po + Lokativ",
+      "ornekSr": "Po mom mišljenju, prema vestima, plan je dobar.",
+      "startMs": 36679,
+      "endMs": 50281,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "prema + Dativ",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "prema izveštaju · prema podacima",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 36928
+          },
+          {
+            "baslik": "po + Lokativ",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "po mom mišljenju · po zakonu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40102
+          }
+        ],
+        "ozetBaslik": "ATIF KALIBI ÖZETİ",
+        "ozetGosterMs": 46314,
+        "ozetParcalar": [
+          {
+            "metin": "prema → Dativ",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "po → Lokativ",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26a2_donusum",
+      "lang": "tr",
+      "text": "Bir habere dayanırken prema ardından Dativ gelir: prema izveštaju veya prema podacima.",
+      "startMs": 220,
+      "endMs": 6386
+    },
+    {
+      "index": 2,
+      "sahneId": "u26a2_donusum",
+      "lang": "tr",
+      "text": "Kendi görüşünü verirken po ve Lokativ kullan: po mom mišljenju.",
+      "startMs": 6626,
+      "endMs": 10796
+    },
+    {
+      "index": 3,
+      "sahneId": "u26a2_tahmin",
+      "lang": "tr",
+      "text": "Türkçede edatlar isimden sonra geldiği için Sırpçada edat sonrası hâl ekini atlamak çok yaygındır; hemen deneyelim.",
+      "startMs": 11096,
+      "endMs": 17543
+    },
+    {
+      "index": 4,
+      "sahneId": "u26a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Rapora göre her şey doğru hangisi? Birinci: Prema izveštaj, sve je tačno. İkinci: Prema izveštaju, sve je tačno. Düşün!",
+      "startMs": 17763,
+      "endMs": 28962
+    },
+    {
+      "index": 5,
+      "sahneId": "u26a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Prema izveštaju, sve je tačno. Eril isimler Dativde {-u} eki alır.",
+      "startMs": 30512,
+      "endMs": 36379
+    },
+    {
+      "index": 6,
+      "sahneId": "u26a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: kaynak verince prema Dativ, görüş bildirince po Lokativ kullanmayı alışkanlık yap.",
+      "startMs": 36679,
+      "endMs": 42979
+    },
+    {
+      "index": 7,
+      "sahneId": "u26a2_ozet",
+      "lang": "tr",
+      "text": "Günlük haber özetlerken prema izveštaju ve po mom mišljenju kalıpları kaynağını net ve güvenilir gösterir.",
+      "startMs": 43299,
+      "endMs": 49921
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Atıf Edatı Laboratuvarı",
+    "aciklama": "Edatı ve kaynağı seç.",
+    "gruplar": [
+      {
+        "etiket": "Edat",
+        "secenekler": [
+          {
+            "id": "prema",
+            "etiket": "prema"
+          },
+          {
+            "id": "po",
+            "etiket": "po"
+          }
+        ]
+      },
+      {
+        "etiket": "Kaynak",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Rapor"
+          },
+          {
+            "id": "2",
+            "etiket": "Görüş"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "prema|1": {
+        "sr": "Prema izveštaju, plan uspeva.",
+        "cins": "eril",
+        "vurgu": "izveštaju",
+        "tr": "Rapora göre plan başarılı.",
+        "kural": "prema + Dativ."
+      },
+      "prema|2": {
+        "sr": "Prema mom mišljenju, to važi.",
+        "cins": "notr",
+        "vurgu": "mišljenju",
+        "tr": "Benim görüşüme göre bu geçerli.",
+        "kural": "prema + nötr Dativ."
+      },
+      "po|1": {
+        "sr": "Po novom zakonu, rok je petak.",
+        "cins": "eril",
+        "vurgu": "zakonu",
+        "tr": "Yeni yasaya göre son gün cuma.",
+        "kural": "po + Lokativ."
+      },
+      "po|2": {
+        "sr": "Po mom mišljenju, vest je jasna.",
+        "cins": "notr",
+        "vurgu": "mišljenju",
+        "tr": "Bence haber açık.",
+        "kural": "po + Lokativ."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bence bu haber doğru.",
+        "kelimeler": [
+          "Po",
+          "mom",
+          "mišljenju,",
+          "ova",
+          "vest",
+          "je",
+          "tačna."
+        ],
+        "kural": "po + Lokativ."
+      },
+      {
+        "tr": "Rapora göre toplantı yarın.",
+        "kelimeler": [
+          "Prema",
+          "izveštaju,",
+          "sastanak",
+          "je",
+          "sutra."
+        ],
+        "kural": "prema + Dativ."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u28-alt-03-sto-se-tice",
+  "unite": "unite-28",
+  "baslik": "Konu öne çıkarma (Što se tiče + Genitiv)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51465,
+  "durationInFrames": 1544,
+  "sahneler": [
+    {
+      "id": "u28a3_kopru",
+      "baslik": "1. Što se tiče + Genitiv",
+      "altyaziBaslik": "Konuyu cümle başına alma kalıbı",
+      "ornekSr": "Što se tiče zdravlja, sve je pod kontrolom.",
+      "startMs": 220,
+      "endMs": 13427,
+      "startFrame": 7,
+      "endFrame": 403,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u28a3_kopru",
+          "lang": "tr",
+          "text": "Sırpçada Što se tiče kalıbı Türkçedeki {-e gelince} demektir ve arkasından her zaman Genitiv alır.",
+          "startMs": 220,
+          "endMs": 6351,
+          "startFrame": 7,
+          "endFrame": 191
+        },
+        {
+          "index": 2,
+          "sahneId": "u28a3_kopru",
+          "lang": "tr",
+          "text": "Eril ve nötr isimler {-a}, dişil {-a} isimler ise {-e} eki alır: pregleda, terapije, zdravlja.",
+          "startMs": 6591,
+          "endMs": 13127,
+          "startFrame": 198,
+          "endFrame": 394
+        }
+      ]
+    },
+    {
+      "id": "u28a3_tahmin",
+      "baslik": "2. Dişil Genitiv Tuzağı",
+      "altyaziBaslik": "cena → cene (cenu değil)",
+      "ornekSr": "Što se tiče cene, veoma je povoljno.",
+      "startMs": 13427,
+      "endMs": 38362,
+      "startFrame": 403,
+      "endFrame": 1151,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u28a3_tahmin",
+          "lang": "tr",
+          "text": "Konuyu öne çıkaran Što se tiče kalıbı akıcı konuşmada çok sık geçer ama arkasındaki isim mutlaka Genitiv ister.",
+          "startMs": 13427,
+          "endMs": 20266,
+          "startFrame": 403,
+          "endFrame": 608
+        },
+        {
+          "index": 4,
+          "sahneId": "u28a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Fiyata gelince pahalı hangisi? Birinci: Što se tiče cenu, skupo je. İkinci: Što se tiče cene, skupo je. Düşün!",
+          "startMs": 20486,
+          "endMs": 31348,
+          "startFrame": 615,
+          "endFrame": 940
+        },
+        {
+          "index": 5,
+          "sahneId": "u28a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Što se tiče cene, skupo je. Bu kalıp hep Genitiv çağırır.",
+          "startMs": 32898,
+          "endMs": 38062,
+          "startFrame": 987,
+          "endFrame": 1142
+        }
+      ]
+    },
+    {
+      "id": "u28a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Što se tiče + eril/nötr -a · dişil -e",
+      "ornekSr": "Što se tiče rezultata, sve je odlično.",
+      "startMs": 38362,
+      "endMs": 51465,
+      "startFrame": 1151,
+      "endFrame": 1544,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u28a3_ozet",
+          "lang": "tr",
+          "text": "Kalıbı kullanırken sonuna hep Genitiv ekini koy: pregleda, terapije, zdravlja.",
+          "startMs": 38362,
+          "endMs": 43242,
+          "startFrame": 1151,
+          "endFrame": 1297
+        },
+        {
+          "index": 7,
+          "sahneId": "u28a3_ozet",
+          "lang": "tr",
+          "text": "Doktor görüşmesi, iş toplantısı veya sınav konuşmasında konuyu değiştirmek için Što se tiče harika bir geçiş anahtarıdır.",
+          "startMs": 43562,
+          "endMs": 51105,
+          "startFrame": 1307,
+          "endFrame": 1533
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28a3_kopru",
+      "lang": "tr",
+      "text": "Sırpçada Što se tiče kalıbı Türkçedeki {-e gelince} demektir ve arkasından her zaman Genitiv alır.",
+      "startMs": 220,
+      "endMs": 6351,
+      "startFrame": 7,
+      "endFrame": 191
+    },
+    {
+      "index": 2,
+      "sahneId": "u28a3_kopru",
+      "lang": "tr",
+      "text": "Eril ve nötr isimler {-a}, dişil {-a} isimler ise {-e} eki alır: pregleda, terapije, zdravlja.",
+      "startMs": 6591,
+      "endMs": 13127,
+      "startFrame": 198,
+      "endFrame": 394
+    },
+    {
+      "index": 3,
+      "sahneId": "u28a3_tahmin",
+      "lang": "tr",
+      "text": "Konuyu öne çıkaran Što se tiče kalıbı akıcı konuşmada çok sık geçer ama arkasındaki isim mutlaka Genitiv ister.",
+      "startMs": 13427,
+      "endMs": 20266,
+      "startFrame": 403,
+      "endFrame": 608
+    },
+    {
+      "index": 4,
+      "sahneId": "u28a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fiyata gelince pahalı hangisi? Birinci: Što se tiče cenu, skupo je. İkinci: Što se tiče cene, skupo je. Düşün!",
+      "startMs": 20486,
+      "endMs": 31348,
+      "startFrame": 615,
+      "endFrame": 940
+    },
+    {
+      "index": 5,
+      "sahneId": "u28a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Što se tiče cene, skupo je. Bu kalıp hep Genitiv çağırır.",
+      "startMs": 32898,
+      "endMs": 38062,
+      "startFrame": 987,
+      "endFrame": 1142
+    },
+    {
+      "index": 6,
+      "sahneId": "u28a3_ozet",
+      "lang": "tr",
+      "text": "Kalıbı kullanırken sonuna hep Genitiv ekini koy: pregleda, terapije, zdravlja.",
+      "startMs": 38362,
+      "endMs": 43242,
+      "startFrame": 1151,
+      "endFrame": 1297
+    },
+    {
+      "index": 7,
+      "sahneId": "u28a3_ozet",
+      "lang": "tr",
+      "text": "Doktor görüşmesi, iş toplantısı veya sınav konuşmasında konuyu değiştirmek için Što se tiče harika bir geçiş anahtarıdır.",
+      "startMs": 43562,
+      "endMs": 51105,
+      "startFrame": 1307,
+      "endFrame": 1533
+    }
+  ]
+}

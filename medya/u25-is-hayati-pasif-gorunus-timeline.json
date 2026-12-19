@@ -1,0 +1,293 @@
+{
+  "id": "u25-is-hayati-pasif-gorunus",
+  "unite": "unite-25",
+  "baslik": "İş Hayatı (B1): Fiil Görünüşü, Pasif, Amaç ve Bağlaçlar",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 95710,
+  "durationInFrames": 2872,
+  "sahneler": [
+    {
+      "id": "u25_vid_kopru",
+      "baslik": "1. Fiil Görünüşü (Vid)",
+      "altyaziBaslik": "nesvršeni (süreç) vs svršeni (sonuç)",
+      "ornekSr": "Svaki dan pišem mejlove, ali danas sam napisao važan izveštaj.",
+      "startMs": 220,
+      "endMs": 20914,
+      "startFrame": 7,
+      "endFrame": 627,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u25_vid_kopru",
+          "lang": "tr",
+          "text": "B1 seviyesinin ilk adımı iş hayatında fiil görünüşüdür: süreç anlatırken nesvršeni olan pisati, bitmiş tek iş için svršeni olan napisati seçilir.",
+          "startMs": 220,
+          "endMs": 10977,
+          "startFrame": 7,
+          "endFrame": 329
+        },
+        {
+          "index": 2,
+          "sahneId": "u25_vid_kopru",
+          "lang": "tr",
+          "text": "Aynı ikili her iş fiilinde karşımıza çıkar: slati ve poslati, potpisivati ve potpisati; Svaki dan pišem, danas sam napisao.",
+          "startMs": 11217,
+          "endMs": 20594,
+          "startFrame": 337,
+          "endFrame": 618
+        }
+      ]
+    },
+    {
+      "id": "u25_pasif_donusum",
+      "baslik": "2. Edilgen Yapı (Pasif)",
+      "altyaziBaslik": "biti + glagolski pridev trpni (-n/-t)",
+      "ornekSr": "Ugovor je potpisan juče i izveštaj je poslat na vreme.",
+      "startMs": 20914,
+      "endMs": 36416,
+      "startFrame": 627,
+      "endFrame": 1092,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u25_pasif_donusum",
+          "lang": "tr",
+          "text": "Resmî e-postalarda edilgen yapı çok kullanılır: biti yardımcı fiili artı {-n} ya da {-t} eki alan edilgen ortaç gelir.",
+          "startMs": 20914,
+          "endMs": 28445,
+          "startFrame": 627,
+          "endFrame": 853
+        },
+        {
+          "index": 4,
+          "sahneId": "u25_pasif_donusum",
+          "lang": "tr",
+          "text": "Ortaç öznenin cinsiyetine uyar: eril Ugovor je potpisan, dişil Ponuda je poslata, nötr Pismo je napisano.",
+          "startMs": 28685,
+          "endMs": 36096,
+          "startFrame": 861,
+          "endFrame": 1083
+        }
+      ]
+    },
+    {
+      "id": "u25_amac_tahmin",
+      "baslik": "3. da bih ve Bağlaç Tuzağı",
+      "altyaziBaslik": "da bih + radni pridev · Aktif Tahmin",
+      "ornekSr": "Učim srpski da bih našao bolji posao u Beogradu.",
+      "startMs": 36416,
+      "endMs": 65091,
+      "startFrame": 1092,
+      "endFrame": 1953,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u25_amac_tahmin",
+          "lang": "tr",
+          "text": "Amaç cümlesinde da bih kalıbından sonra şimdiki zaman değil, mutlaka {-l} geçmiş ortacı kullanılır.",
+          "startMs": 36416,
+          "endMs": 42633,
+          "startFrame": 1092,
+          "endFrame": 1279
+        },
+        {
+          "index": 6,
+          "sahneId": "u25_amac_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Daha iyi iş bulmak için Sırpça öğreniyorum hangisi? Birinci: Učim srpski da bih nađem bolji posao. İkinci: Učim srpski da bih našao bolji posao. Düşün!",
+          "startMs": 42853,
+          "endMs": 55443,
+          "startFrame": 1286,
+          "endFrame": 1663
+        },
+        {
+          "index": 7,
+          "sahneId": "u25_amac_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Učim srpski da bih našao bolji posao. Kişisiz öneride de Trebalo bi da se pošalje mejl denir.",
+          "startMs": 56993,
+          "endMs": 64771,
+          "startFrame": 1710,
+          "endFrame": 1943
+        }
+      ]
+    },
+    {
+      "id": "u25_baglac_zaman",
+      "baslik": "4. B1 Bağlaç Haritası",
+      "altyaziBaslik": "iako · mada · pošto · dok · zbog toga što",
+      "ornekSr": "Iako je kasno, pošto imamo rok, završićemo izveštaj.",
+      "startMs": 65091,
+      "endMs": 81527,
+      "startFrame": 1953,
+      "endFrame": 2446,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u25_baglac_zaman",
+          "lang": "tr",
+          "text": "İş yazışmalarında dört bağlaç cümleyi akıcı yapar: karşıtlık için iako ve mada, bilinen sebep için pošto, eşzamanlı iş için dok.",
+          "startMs": 65091,
+          "endMs": 74252,
+          "startFrame": 1953,
+          "endFrame": 2228
+        },
+        {
+          "index": 9,
+          "sahneId": "u25_baglac_zaman",
+          "lang": "tr",
+          "text": "Örnek cümleyi dinle: Iako je kasno, pošto imamo rok, završićemo izveštaj dok ne zatvore kancelariju.",
+          "startMs": 74492,
+          "endMs": 81207,
+          "startFrame": 2235,
+          "endFrame": 2436
+        }
+      ]
+    },
+    {
+      "id": "u25_ozet",
+      "baslik": "5. Ünite 25 Özeti",
+      "altyaziBaslik": "Görünüş + Pasif + da bih + B1 bağlaçlar",
+      "ornekSr": "Izveštaj je napisan na vreme da bismo dobili ugovor.",
+      "startMs": 81527,
+      "endMs": 95710,
+      "startFrame": 2446,
+      "endFrame": 2872,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u25_ozet",
+          "lang": "tr",
+          "text": "Ünite 25 ile B1 dilbilgisinin temel taşlarını yerleştirdik: fiil görünüşü, edilgen ortaç ve amaç bildirme.",
+          "startMs": 81527,
+          "endMs": 88563,
+          "startFrame": 2446,
+          "endFrame": 2657
+        },
+        {
+          "index": 11,
+          "sahneId": "u25_ozet",
+          "lang": "tr",
+          "text": "Özetle: süreç mi sonuç mu seç, pasifte cinsiyeti uydur ve da bih ardından {-l} ortacını unutma!",
+          "startMs": 88803,
+          "endMs": 95350,
+          "startFrame": 2664,
+          "endFrame": 2860
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25_vid_kopru",
+      "lang": "tr",
+      "text": "B1 seviyesinin ilk adımı iş hayatında fiil görünüşüdür: süreç anlatırken nesvršeni olan pisati, bitmiş tek iş için svršeni olan napisati seçilir.",
+      "startMs": 220,
+      "endMs": 10977,
+      "startFrame": 7,
+      "endFrame": 329
+    },
+    {
+      "index": 2,
+      "sahneId": "u25_vid_kopru",
+      "lang": "tr",
+      "text": "Aynı ikili her iş fiilinde karşımıza çıkar: slati ve poslati, potpisivati ve potpisati; Svaki dan pišem, danas sam napisao.",
+      "startMs": 11217,
+      "endMs": 20594,
+      "startFrame": 337,
+      "endFrame": 618
+    },
+    {
+      "index": 3,
+      "sahneId": "u25_pasif_donusum",
+      "lang": "tr",
+      "text": "Resmî e-postalarda edilgen yapı çok kullanılır: biti yardımcı fiili artı {-n} ya da {-t} eki alan edilgen ortaç gelir.",
+      "startMs": 20914,
+      "endMs": 28445,
+      "startFrame": 627,
+      "endFrame": 853
+    },
+    {
+      "index": 4,
+      "sahneId": "u25_pasif_donusum",
+      "lang": "tr",
+      "text": "Ortaç öznenin cinsiyetine uyar: eril Ugovor je potpisan, dişil Ponuda je poslata, nötr Pismo je napisano.",
+      "startMs": 28685,
+      "endMs": 36096,
+      "startFrame": 861,
+      "endFrame": 1083
+    },
+    {
+      "index": 5,
+      "sahneId": "u25_amac_tahmin",
+      "lang": "tr",
+      "text": "Amaç cümlesinde da bih kalıbından sonra şimdiki zaman değil, mutlaka {-l} geçmiş ortacı kullanılır.",
+      "startMs": 36416,
+      "endMs": 42633,
+      "startFrame": 1092,
+      "endFrame": 1279
+    },
+    {
+      "index": 6,
+      "sahneId": "u25_amac_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Daha iyi iş bulmak için Sırpça öğreniyorum hangisi? Birinci: Učim srpski da bih nađem bolji posao. İkinci: Učim srpski da bih našao bolji posao. Düşün!",
+      "startMs": 42853,
+      "endMs": 55443,
+      "startFrame": 1286,
+      "endFrame": 1663
+    },
+    {
+      "index": 7,
+      "sahneId": "u25_amac_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Učim srpski da bih našao bolji posao. Kişisiz öneride de Trebalo bi da se pošalje mejl denir.",
+      "startMs": 56993,
+      "endMs": 64771,
+      "startFrame": 1710,
+      "endFrame": 1943
+    },
+    {
+      "index": 8,
+      "sahneId": "u25_baglac_zaman",
+      "lang": "tr",
+      "text": "İş yazışmalarında dört bağlaç cümleyi akıcı yapar: karşıtlık için iako ve mada, bilinen sebep için pošto, eşzamanlı iş için dok.",
+      "startMs": 65091,
+      "endMs": 74252,
+      "startFrame": 1953,
+      "endFrame": 2228
+    },
+    {
+      "index": 9,
+      "sahneId": "u25_baglac_zaman",
+      "lang": "tr",
+      "text": "Örnek cümleyi dinle: Iako je kasno, pošto imamo rok, završićemo izveštaj dok ne zatvore kancelariju.",
+      "startMs": 74492,
+      "endMs": 81207,
+      "startFrame": 2235,
+      "endFrame": 2436
+    },
+    {
+      "index": 10,
+      "sahneId": "u25_ozet",
+      "lang": "tr",
+      "text": "Ünite 25 ile B1 dilbilgisinin temel taşlarını yerleştirdik: fiil görünüşü, edilgen ortaç ve amaç bildirme.",
+      "startMs": 81527,
+      "endMs": 88563,
+      "startFrame": 2446,
+      "endFrame": 2657
+    },
+    {
+      "index": 11,
+      "sahneId": "u25_ozet",
+      "lang": "tr",
+      "text": "Özetle: süreç mi sonuç mu seç, pasifte cinsiyeti uydur ve da bih ardından {-l} ortacını unutma!",
+      "startMs": 88803,
+      "endMs": 95350,
+      "startFrame": 2664,
+      "endFrame": 2860
+    }
+  ]
+}

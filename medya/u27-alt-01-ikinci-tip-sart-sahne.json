@@ -1,0 +1,321 @@
+{
+  "surum": 3,
+  "id": "u27-alt-01-ikinci-tip-sart",
+  "unite": "unite-27",
+  "sahneler": [
+    {
+      "id": "u27a1_kopru",
+      "baslik": "1. Da + Prezent, Sonuç Potencijal",
+      "altyaziBaslik": "Hayali/varsayımsal durum",
+      "ornekSr": "Da imamo više sunca, koristili bismo solarnu energiju.",
+      "startMs": 220,
+      "endMs": 14189,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "II. Tip Şart İskeleti",
+        "etiket": "Şartta prezent, sonuçta bih/bi/bismo",
+        "trParca": "Olsa, yapardık →",
+        "trFiil": "Da + prez…, bismo…",
+        "slotlar": [
+          {
+            "metin": "Da imamo",
+            "alt": "şart",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "koristili bismo",
+            "alt": "sonuç",
+            "rol": "ok",
+            "gosterMs": 3932
+          },
+          {
+            "metin": "bilo bi",
+            "alt": "olurdu",
+            "rol": "warn",
+            "gosterMs": 7424
+          }
+        ],
+        "parantezBaslik": "✗ Da bismo imali → ✓ Da imamo (şart cümlesinde Da + prezent)",
+        "parantezBasMs": 10597,
+        "parantezBitMs": 12992
+      }
+    },
+    {
+      "id": "u27a1_tahmin",
+      "baslik": "2. Şartta bih Tuzağı",
+      "altyaziBaslik": "Da imamo (Da bismo imali değil)",
+      "ornekSr": "Da imam auto, išao bih na selo.",
+      "startMs": 14189,
+      "endMs": 41268,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Da + bismo",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Da bih imao",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " auto, išao bih.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14408
+          },
+          {
+            "baslik": "✓ Da + prezent",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Da imam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " auto, išao bih.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17736
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Arabam olsa köye giderdim\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Da bih imao auto, išao bih na selo."
+            },
+            {
+              "id": "dogru",
+              "metin": "Da imam auto, išao bih na selo."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! II. şartta Da cümlesi prezent alır: Da imam.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! da bih amaç bildirir; şart için Da imam gerekir.",
+          "kilitDurum": "Cevap: Da imam auto, išao bih na selo.",
+          "kilitMesaj": "Cevap: Da imam auto, išao bih na selo.",
+          "soruBasMs": 21147,
+          "geriSayimBasMs": 33456,
+          "geriSayimBitMs": 35006,
+          "cevapBasMs": 35006
+        }
+      }
+    },
+    {
+      "id": "u27a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Da + prezent …, bih / bi / bismo …",
+      "ornekSr": "Da štedimo vodu, računi bi bili manji.",
+      "startMs": 41268,
+      "endMs": 54647,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Şart",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Da imam / Da imamo (prezent)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 41513
+          },
+          {
+            "baslik": "Sonuç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "bih / bi / bismo + -l ortacı",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 44635
+          }
+        ],
+        "ozetBaslik": "II. TİP ŞART",
+        "ozetGosterMs": 50745,
+        "ozetParcalar": [
+          {
+            "metin": "Da + prez.",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "bih/bismo",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27a1_kopru",
+      "lang": "tr",
+      "text": "Sırpçada varsayımsal şartta Da yan cümlesi şimdiki zamanda, sonuç cümlesi ise Potencijal kipinde kurulur.",
+      "startMs": 220,
+      "endMs": 7446
+    },
+    {
+      "index": 2,
+      "sahneId": "u27a1_kopru",
+      "lang": "tr",
+      "text": "Dikkat: şart tarafında bih/bismo kullanılmaz; Da imamo, mogli bismo denir.",
+      "startMs": 7686,
+      "endMs": 13889
+    },
+    {
+      "index": 3,
+      "sahneId": "u27a1_tahmin",
+      "lang": "tr",
+      "text": "Varsayımsal şart cümlelerinde amaç kalıbı olan da bih ile şart açılışı olan da sıklıkla karıştırılır.",
+      "startMs": 14189,
+      "endMs": 20927
+    },
+    {
+      "index": 4,
+      "sahneId": "u27a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Arabam olsa köye giderdim hangisi? Birinci: Da bih imao auto, išao bih na selo. İkinci: Da imam auto, išao bih na selo. Düşün!",
+      "startMs": 21147,
+      "endMs": 33456
+    },
+    {
+      "index": 5,
+      "sahneId": "u27a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Da imam auto, išao bih na selo. İlk tarafta amaç değil şart var.",
+      "startMs": 35006,
+      "endMs": 40968
+    },
+    {
+      "index": 6,
+      "sahneId": "u27a1_ozet",
+      "lang": "tr",
+      "text": "Her zaman iki cümleyi ayır: Da şartı şimdiki zaman, sonuç ise Potencijal olur.",
+      "startMs": 41268,
+      "endMs": 46961
+    },
+    {
+      "index": 7,
+      "sahneId": "u27a1_ozet",
+      "lang": "tr",
+      "text": "Çevre ve politika tartışmalarında Da imamo…, mogli bismo… iskeleti fikirlerini net ve ikna edici biçimde sunar.",
+      "startMs": 47281,
+      "endMs": 54287
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "II. Şart Kurucu",
+    "aciklama": "Özne ve eylemi seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "Ben"
+          },
+          {
+            "id": "mi",
+            "etiket": "Biz"
+          }
+        ]
+      },
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "v",
+            "etiket": "Zaman"
+          },
+          {
+            "id": "n",
+            "etiket": "Para"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|v": {
+        "sr": "Da imam vremena, pomogao bih.",
+        "cins": "eril",
+        "vurgu": "Da imam",
+        "tr": "Vaktim olsa yardım ederdim.",
+        "kural": "1. tekil şart."
+      },
+      "ja|n": {
+        "sr": "Da imam novca, kupio bih bicikl.",
+        "cins": "eril",
+        "vurgu": "kupio bih",
+        "tr": "Param olsa bisiklet alırdım.",
+        "kural": "1. tekil sonuç."
+      },
+      "mi|v": {
+        "sr": "Da imamo vremena, pomogli bismo.",
+        "cins": "eril",
+        "vurgu": "pomogli bismo",
+        "tr": "Vaktimiz olsa yardım ederdik.",
+        "kural": "1. çoğul sonuç."
+      },
+      "mi|n": {
+        "sr": "Da imamo novca, čuvali bismo park.",
+        "cins": "eril",
+        "vurgu": "čuvali bismo",
+        "tr": "Paramız olsa parkı korurduk.",
+        "kural": "1. çoğul şart."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Vaktim olsa yardım ederdim.",
+        "kelimeler": [
+          "Da",
+          "imam",
+          "vremena,",
+          "pomogao",
+          "bih."
+        ],
+        "kural": "Da + prez., bih + ortaç."
+      },
+      {
+        "tr": "Parkımız olsa hava temiz olurdu.",
+        "kelimeler": [
+          "Da",
+          "imamo",
+          "park,",
+          "vazduh",
+          "bi",
+          "bio",
+          "čist."
+        ],
+        "kural": "Sonuç bi bio."
+      }
+    ]
+  }
+}

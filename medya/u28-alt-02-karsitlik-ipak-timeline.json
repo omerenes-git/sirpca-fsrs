@@ -1,0 +1,189 @@
+{
+  "id": "u28-alt-02-karsitlik-ipak",
+  "unite": "unite-28",
+  "baslik": "Karşıtlık vurgusu (Mada / Iako …, ipak …)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 56253,
+  "durationInFrames": 1688,
+  "sahneler": [
+    {
+      "id": "u28a2_donusum",
+      "baslik": "1. ipak ile Vurgu",
+      "altyaziBaslik": "Mada / Iako …, ipak …",
+      "ornekSr": "Mada je pregled trajao kratko, ipak je bio temeljan.",
+      "startMs": 220,
+      "endMs": 14275,
+      "startFrame": 7,
+      "endFrame": 428,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u28a2_donusum",
+          "lang": "tr",
+          "text": "Sırpçada Iako veya Mada ile kurulan karşıtlığa ikinci parçada ipak eklemek vurguyu çok doğal yapar.",
+          "startMs": 220,
+          "endMs": 7751,
+          "startFrame": 7,
+          "endFrame": 233
+        },
+        {
+          "index": 2,
+          "sahneId": "u28a2_donusum",
+          "lang": "tr",
+          "text": "Dikkat: bu yapıda ali yerine ipak kullanılır; Iako pada kiša, ipak idemo.",
+          "startMs": 7991,
+          "endMs": 13975,
+          "startFrame": 240,
+          "endFrame": 419
+        }
+      ]
+    },
+    {
+      "id": "u28a2_tahmin",
+      "baslik": "2. Iako + ali Tuzağı",
+      "altyaziBaslik": "Iako..., ipak (ali değil)",
+      "ornekSr": "Iako boli, ipak idem kod lekara.",
+      "startMs": 14275,
+      "endMs": 42001,
+      "startFrame": 428,
+      "endFrame": 1260,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u28a2_tahmin",
+          "lang": "tr",
+          "text": "Türkçeden çevirirken iako cümlesinin sonuna yanlışlıkla ali eklemek çok yaygın bir hatadır; dikkatle seç.",
+          "startMs": 14275,
+          "endMs": 21375,
+          "startFrame": 428,
+          "endFrame": 641
+        },
+        {
+          "index": 4,
+          "sahneId": "u28a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Geç olsa da yine de gidiyorum hangisi? Birinci: Iako je kasno, ali idem. İkinci: Iako je kasno, ipak idem. Düşün!",
+          "startMs": 21595,
+          "endMs": 32754,
+          "startFrame": 648,
+          "endFrame": 983
+        },
+        {
+          "index": 5,
+          "sahneId": "u28a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Iako je kasno, ipak idem. İki karşıtlık bağlacını çakıştırma; ipak zarfını seç.",
+          "startMs": 34304,
+          "endMs": 41701,
+          "startFrame": 1029,
+          "endFrame": 1251
+        }
+      ]
+    },
+    {
+      "id": "u28a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Mada / Iako …, ipak …",
+      "ornekSr": "Mada je skupo, ipak se isplati.",
+      "startMs": 42001,
+      "endMs": 56253,
+      "startFrame": 1260,
+      "endFrame": 1688,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u28a2_ozet",
+          "lang": "tr",
+          "text": "Aklında tut: Iako gördüğünde ali değil, gerekirse ipak kullan.",
+          "startMs": 42001,
+          "endMs": 47349,
+          "startFrame": 1260,
+          "endFrame": 1420
+        },
+        {
+          "index": 7,
+          "sahneId": "u28a2_ozet",
+          "lang": "tr",
+          "text": "Doğal Sırpça ritimde karşıtlık Iako ya da Mada ile açılır, vurgu gerekirse virgülden sonra yalnız ipak eklenir.",
+          "startMs": 47669,
+          "endMs": 55893,
+          "startFrame": 1430,
+          "endFrame": 1677
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada Iako veya Mada ile kurulan karşıtlığa ikinci parçada ipak eklemek vurguyu çok doğal yapar.",
+      "startMs": 220,
+      "endMs": 7751,
+      "startFrame": 7,
+      "endFrame": 233
+    },
+    {
+      "index": 2,
+      "sahneId": "u28a2_donusum",
+      "lang": "tr",
+      "text": "Dikkat: bu yapıda ali yerine ipak kullanılır; Iako pada kiša, ipak idemo.",
+      "startMs": 7991,
+      "endMs": 13975,
+      "startFrame": 240,
+      "endFrame": 419
+    },
+    {
+      "index": 3,
+      "sahneId": "u28a2_tahmin",
+      "lang": "tr",
+      "text": "Türkçeden çevirirken iako cümlesinin sonuna yanlışlıkla ali eklemek çok yaygın bir hatadır; dikkatle seç.",
+      "startMs": 14275,
+      "endMs": 21375,
+      "startFrame": 428,
+      "endFrame": 641
+    },
+    {
+      "index": 4,
+      "sahneId": "u28a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Geç olsa da yine de gidiyorum hangisi? Birinci: Iako je kasno, ali idem. İkinci: Iako je kasno, ipak idem. Düşün!",
+      "startMs": 21595,
+      "endMs": 32754,
+      "startFrame": 648,
+      "endFrame": 983
+    },
+    {
+      "index": 5,
+      "sahneId": "u28a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Iako je kasno, ipak idem. İki karşıtlık bağlacını çakıştırma; ipak zarfını seç.",
+      "startMs": 34304,
+      "endMs": 41701,
+      "startFrame": 1029,
+      "endFrame": 1251
+    },
+    {
+      "index": 6,
+      "sahneId": "u28a2_ozet",
+      "lang": "tr",
+      "text": "Aklında tut: Iako gördüğünde ali değil, gerekirse ipak kullan.",
+      "startMs": 42001,
+      "endMs": 47349,
+      "startFrame": 1260,
+      "endFrame": 1420
+    },
+    {
+      "index": 7,
+      "sahneId": "u28a2_ozet",
+      "lang": "tr",
+      "text": "Doğal Sırpça ritimde karşıtlık Iako ya da Mada ile açılır, vurgu gerekirse virgülden sonra yalnız ipak eklenir.",
+      "startMs": 47669,
+      "endMs": 55893,
+      "startFrame": 1430,
+      "endFrame": 1677
+    }
+  ]
+}

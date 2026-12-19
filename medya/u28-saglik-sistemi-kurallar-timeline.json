@@ -1,0 +1,293 @@
+{
+  "id": "u28-saglik-sistemi-kurallar",
+  "unite": "unite-28",
+  "baslik": "Sağlık Sistemi (B1): Kişisiz Kurallar, Karşıtlık, Što se tiče ve Acil Durumlar",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 81435,
+  "durationInFrames": 2444,
+  "sahneler": [
+    {
+      "id": "u28_kural_kopru",
+      "baslik": "1. Kişisiz Sağlık Kuralları",
+      "altyaziBaslik": "trebalo bi da se · mora se · ne sme se",
+      "ornekSr": "Zdravstvena knjižica mora se overiti pre pregleda.",
+      "startMs": 220,
+      "endMs": 16631,
+      "startFrame": 7,
+      "endFrame": 499,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u28_kural_kopru",
+          "lang": "tr",
+          "text": "Hastane ve eczane dilinde kişisiz kurallar çok sık kullanılır: tavsiye için trebalo bi da se, zorunluluk için mora se ve yasak için ne sme se.",
+          "startMs": 220,
+          "endMs": 9423,
+          "startFrame": 7,
+          "endFrame": 283
+        },
+        {
+          "index": 2,
+          "sahneId": "u28_kural_kopru",
+          "lang": "tr",
+          "text": "Kural cümlesinde özneyi anmadan net bilgi veririz: Pre pregleda mora se pokazati knjižica i ne sme se kasniti.",
+          "startMs": 9663,
+          "endMs": 16311,
+          "startFrame": 290,
+          "endFrame": 489
+        }
+      ]
+    },
+    {
+      "id": "u28_karsit_donusum",
+      "baslik": "2. Karşıtlık: Mada/Iako…, ipak…",
+      "altyaziBaslik": "Karşıtlığı güçlendirmek için ikinci parçada ipak",
+      "ornekSr": "Iako je pregled kratak, ipak je veoma važan.",
+      "startMs": 16631,
+      "endMs": 29317,
+      "startFrame": 499,
+      "endFrame": 880,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u28_karsit_donusum",
+          "lang": "tr",
+          "text": "Karşıtlık bildirirken Iako ya da Mada ile açtığımız cümleyi ikinci yarıda ipak ile güçlendirebiliriz.",
+          "startMs": 16631,
+          "endMs": 24168,
+          "startFrame": 499,
+          "endFrame": 725
+        },
+        {
+          "index": 4,
+          "sahneId": "u28_karsit_donusum",
+          "lang": "tr",
+          "text": "Örneği dinle: Iako je pregled kratak, ipak je veoma važan za zdravlje.",
+          "startMs": 24408,
+          "endMs": 28997,
+          "startFrame": 732,
+          "endFrame": 870
+        }
+      ]
+    },
+    {
+      "id": "u28_tice_tahmin",
+      "baslik": "3. Što se tiče + Genitiv Tuzağı",
+      "altyaziBaslik": "Konu öne çıkarma · Genitiv zorunlu · Aktif Tahmin",
+      "ornekSr": "Što se tiče terapije, osećam se mnogo bolje.",
+      "startMs": 29317,
+      "endMs": 55932,
+      "startFrame": 880,
+      "endFrame": 1678,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u28_tice_tahmin",
+          "lang": "tr",
+          "text": "Konuşmada konuyu başa taşırken Što se tiče kullanılır ve arkasından mutlaka Genitiv gelir.",
+          "startMs": 29317,
+          "endMs": 34901,
+          "startFrame": 880,
+          "endFrame": 1047
+        },
+        {
+          "index": 6,
+          "sahneId": "u28_tice_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Tedaviye gelince daha iyiyim hangisi? Birinci: Što se tiče terapija, bolje sam. İkinci: Što se tiče terapije, bolje sam. Düşün!",
+          "startMs": 35121,
+          "endMs": 47017,
+          "startFrame": 1054,
+          "endFrame": 1411
+        },
+        {
+          "index": 7,
+          "sahneId": "u28_tice_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Što se tiče terapije, bolje sam. Dişil {-a} isimler Genitivde {-e} olur.",
+          "startMs": 48567,
+          "endMs": 55612,
+          "startFrame": 1457,
+          "endFrame": 1668
+        }
+      ]
+    },
+    {
+      "id": "u28_ako_zaman",
+      "baslik": "4. Šta učiniti ako…? Kalıbı",
+      "altyaziBaslik": "Bilgi rehberi ve acil durum başlıkları",
+      "ornekSr": "Šta učiniti ako se stanje naglo pogorša?",
+      "startMs": 55932,
+      "endMs": 68790,
+      "startFrame": 1678,
+      "endFrame": 2064,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u28_ako_zaman",
+          "lang": "tr",
+          "text": "Bilgilendirici metinlerde ve doktor broşürlerinde Šta učiniti ako kalıbı yönlendirici başlık görevi görür.",
+          "startMs": 55932,
+          "endMs": 62369,
+          "startFrame": 1678,
+          "endFrame": 1871
+        },
+        {
+          "index": 9,
+          "sahneId": "u28_ako_zaman",
+          "lang": "tr",
+          "text": "Örnek: Šta učiniti ako se stanje pogorša? Odmah pozovite hitnu pomoć.",
+          "startMs": 62609,
+          "endMs": 68470,
+          "startFrame": 1878,
+          "endFrame": 2054
+        }
+      ]
+    },
+    {
+      "id": "u28_ozet",
+      "baslik": "5. Ünite 28 Özeti",
+      "altyaziBaslik": "mora se · iako… ipak · što se tiče + Gen · šta učiniti ako",
+      "ornekSr": "Što se tiče pregleda, uput mora se doneti ujutru.",
+      "startMs": 68790,
+      "endMs": 81435,
+      "startFrame": 2064,
+      "endFrame": 2444,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u28_ozet",
+          "lang": "tr",
+          "text": "Ünite 28 ile Sırpça sağlık sisteminde kural anlatmayı, konuyu öne çekmeyi ve acil soru kurmayı pekiştirdin.",
+          "startMs": 68790,
+          "endMs": 75334,
+          "startFrame": 2064,
+          "endFrame": 2260
+        },
+        {
+          "index": 11,
+          "sahneId": "u28_ozet",
+          "lang": "tr",
+          "text": "Unutma: što se tiče hep Genitiv alır; karşıtlığı ipak ile vurgulayabilirsin!",
+          "startMs": 75574,
+          "endMs": 81075,
+          "startFrame": 2267,
+          "endFrame": 2432
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28_kural_kopru",
+      "lang": "tr",
+      "text": "Hastane ve eczane dilinde kişisiz kurallar çok sık kullanılır: tavsiye için trebalo bi da se, zorunluluk için mora se ve yasak için ne sme se.",
+      "startMs": 220,
+      "endMs": 9423,
+      "startFrame": 7,
+      "endFrame": 283
+    },
+    {
+      "index": 2,
+      "sahneId": "u28_kural_kopru",
+      "lang": "tr",
+      "text": "Kural cümlesinde özneyi anmadan net bilgi veririz: Pre pregleda mora se pokazati knjižica i ne sme se kasniti.",
+      "startMs": 9663,
+      "endMs": 16311,
+      "startFrame": 290,
+      "endFrame": 489
+    },
+    {
+      "index": 3,
+      "sahneId": "u28_karsit_donusum",
+      "lang": "tr",
+      "text": "Karşıtlık bildirirken Iako ya da Mada ile açtığımız cümleyi ikinci yarıda ipak ile güçlendirebiliriz.",
+      "startMs": 16631,
+      "endMs": 24168,
+      "startFrame": 499,
+      "endFrame": 725
+    },
+    {
+      "index": 4,
+      "sahneId": "u28_karsit_donusum",
+      "lang": "tr",
+      "text": "Örneği dinle: Iako je pregled kratak, ipak je veoma važan za zdravlje.",
+      "startMs": 24408,
+      "endMs": 28997,
+      "startFrame": 732,
+      "endFrame": 870
+    },
+    {
+      "index": 5,
+      "sahneId": "u28_tice_tahmin",
+      "lang": "tr",
+      "text": "Konuşmada konuyu başa taşırken Što se tiče kullanılır ve arkasından mutlaka Genitiv gelir.",
+      "startMs": 29317,
+      "endMs": 34901,
+      "startFrame": 880,
+      "endFrame": 1047
+    },
+    {
+      "index": 6,
+      "sahneId": "u28_tice_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Tedaviye gelince daha iyiyim hangisi? Birinci: Što se tiče terapija, bolje sam. İkinci: Što se tiče terapije, bolje sam. Düşün!",
+      "startMs": 35121,
+      "endMs": 47017,
+      "startFrame": 1054,
+      "endFrame": 1411
+    },
+    {
+      "index": 7,
+      "sahneId": "u28_tice_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Što se tiče terapije, bolje sam. Dişil {-a} isimler Genitivde {-e} olur.",
+      "startMs": 48567,
+      "endMs": 55612,
+      "startFrame": 1457,
+      "endFrame": 1668
+    },
+    {
+      "index": 8,
+      "sahneId": "u28_ako_zaman",
+      "lang": "tr",
+      "text": "Bilgilendirici metinlerde ve doktor broşürlerinde Šta učiniti ako kalıbı yönlendirici başlık görevi görür.",
+      "startMs": 55932,
+      "endMs": 62369,
+      "startFrame": 1678,
+      "endFrame": 1871
+    },
+    {
+      "index": 9,
+      "sahneId": "u28_ako_zaman",
+      "lang": "tr",
+      "text": "Örnek: Šta učiniti ako se stanje pogorša? Odmah pozovite hitnu pomoć.",
+      "startMs": 62609,
+      "endMs": 68470,
+      "startFrame": 1878,
+      "endFrame": 2054
+    },
+    {
+      "index": 10,
+      "sahneId": "u28_ozet",
+      "lang": "tr",
+      "text": "Ünite 28 ile Sırpça sağlık sisteminde kural anlatmayı, konuyu öne çekmeyi ve acil soru kurmayı pekiştirdin.",
+      "startMs": 68790,
+      "endMs": 75334,
+      "startFrame": 2064,
+      "endFrame": 2260
+    },
+    {
+      "index": 11,
+      "sahneId": "u28_ozet",
+      "lang": "tr",
+      "text": "Unutma: što se tiče hep Genitiv alır; karşıtlığı ipak ile vurgulayabilirsin!",
+      "startMs": 75574,
+      "endMs": 81075,
+      "startFrame": 2267,
+      "endFrame": 2432
+    }
+  ]
+}

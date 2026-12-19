@@ -1,0 +1,320 @@
+{
+  "surum": 3,
+  "id": "u26-alt-01-relativ-zamirler",
+  "unite": "unite-26",
+  "sahneler": [
+    {
+      "id": "u26a1_kopru",
+      "baslik": "1. Cinsiyete Göre İlgi Zamiri",
+      "altyaziBaslik": "koji (eril) · koja (dişil) · koje (nötr)",
+      "ornekSr": "Knjiga koju čitam govori o istoriji.",
+      "startMs": 220,
+      "endMs": 12681,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Hâl ve Cinsiyet Seçimi",
+        "etiket": "Cinsiyet öndeki isimden, hâl yan cümleden",
+        "trParca": "Okuduğum →",
+        "trFiil": "koji / koju / koje",
+        "slotlar": [
+          {
+            "metin": "koji",
+            "alt": "eril (cansız)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "koju",
+            "alt": "dişil Aku",
+            "rol": "ok",
+            "gosterMs": 3531
+          },
+          {
+            "metin": "kojeg",
+            "alt": "eril canlı Aku",
+            "rol": "warn",
+            "gosterMs": 6646
+          }
+        ],
+        "parantezBaslik": "Knjiga (dişil) + čitam (Aku) → koju",
+        "parantezBasMs": 9477,
+        "parantezBitMs": 11613
+      }
+    },
+    {
+      "id": "u26a1_tahmin",
+      "baslik": "2. Dişil Akuzativ Tuzağı",
+      "altyaziBaslik": "vest (dişil) → koju · Aktif Tahmin",
+      "ornekSr": "Vest koju sam čuo je važna.",
+      "startMs": 12681,
+      "endMs": 37244,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ koju yerine koja",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Vest ",
+                "rol": "notr"
+              },
+              {
+                "metin": "koja",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam čuo.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12871
+          },
+          {
+            "baslik": "✓ Nesne görevi: koju",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Vest ",
+                "rol": "notr"
+              },
+              {
+                "metin": "koju",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " sam čuo.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15760
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Duyduğum haber önemli\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Vest koja sam čuo je važna."
+            },
+            {
+              "id": "dogru",
+              "metin": "Vest koju sam čuo je važna."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! čuti nesne aldığı için dişil Akuzativ koju olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Vest nesne konumunda olduğu için koja değil koju gelir.",
+          "kilitDurum": "Cevap: Vest koju sam čuo je važna.",
+          "kilitMesaj": "Cevap: Vest koju sam čuo je važna.",
+          "soruBasMs": 19147,
+          "geriSayimBasMs": 29407,
+          "geriSayimBitMs": 30957,
+          "cevapBasMs": 30957
+        }
+      }
+    },
+    {
+      "id": "u26a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "koji · koju · kojeg · koje",
+      "ornekSr": "Novinar kojeg gledamo radi na televiziji.",
+      "startMs": 37244,
+      "endMs": 50718,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Özne (Nom)",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "koji (e) · koja (d) · koje (n)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37491
+          },
+          {
+            "baslik": "Nesne (Aku)",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "koji/kojeg (e) · koju (d) · koje (n)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40635
+          }
+        ],
+        "ozetBaslik": "RELATİV ÇİFT KONTROL",
+        "ozetGosterMs": 46788,
+        "ozetParcalar": [
+          {
+            "metin": "Cinsiyet önden",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Hâl içerden",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26a1_kopru",
+      "lang": "tr",
+      "text": "İlgi zamirinin cinsiyeti öndeki isimden, hâli ise yan cümledeki görevinden gelir.",
+      "startMs": 220,
+      "endMs": 5181
+    },
+    {
+      "index": 2,
+      "sahneId": "u26a1_kopru",
+      "lang": "tr",
+      "text": "Örneğin članak koji čitam eril cansızdır; knjiga koju čitam dişil Akuzativ olduğu için koju olur.",
+      "startMs": 5421,
+      "endMs": 12381
+    },
+    {
+      "index": 3,
+      "sahneId": "u26a1_tahmin",
+      "lang": "tr",
+      "text": "İlgi zamirini seçerken yalnız öndeki isme bakmak yetmez, yan cümlede nesne olup olmadığını da görmek gerekir.",
+      "startMs": 12681,
+      "endMs": 18927
+    },
+    {
+      "index": 4,
+      "sahneId": "u26a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Duyduğum haber önemli hangisi? Birinci: Vest koja sam čuo je važna. İkinci: Vest koju sam čuo je važna. Düşün!",
+      "startMs": 19147,
+      "endMs": 29407
+    },
+    {
+      "index": 5,
+      "sahneId": "u26a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Vest koju sam čuo je važna. Yan cümlede nesne ise koju kullanılır.",
+      "startMs": 30957,
+      "endMs": 36944
+    },
+    {
+      "index": 6,
+      "sahneId": "u26a1_ozet",
+      "lang": "tr",
+      "text": "Her ilgi zamirinde iki soru sor: isim hangi cinsiyet ve yan cümlede özne mi nesne mi?",
+      "startMs": 37244,
+      "endMs": 42506
+    },
+    {
+      "index": 7,
+      "sahneId": "u26a1_ozet",
+      "lang": "tr",
+      "text": "Bu çift kontrol refleksini her haber başlığında dene: önce cinsiyeti sabitle, ardından yan cümledeki fiile göre hâli belirle.",
+      "startMs": 42826,
+      "endMs": 50358
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "İlgi Zamiri Seçici",
+    "aciklama": "İsmi ve görevi seç.",
+    "gruplar": [
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "Članak (e)"
+          },
+          {
+            "id": "f",
+            "etiket": "Vest (d)"
+          }
+        ]
+      },
+      {
+        "etiket": "Görev",
+        "secenekler": [
+          {
+            "id": "nom",
+            "etiket": "Özne"
+          },
+          {
+            "id": "aku",
+            "etiket": "Nesne"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "m|nom": {
+        "sr": "Članak koji je važan.",
+        "cins": "eril",
+        "vurgu": "koji",
+        "tr": "Önemli olan makale.",
+        "kural": "Eril Nominativ."
+      },
+      "m|aku": {
+        "sr": "Članak koji čitam.",
+        "cins": "eril",
+        "vurgu": "koji",
+        "tr": "Okuduğum makale.",
+        "kural": "Cansız eril Akuzativ."
+      },
+      "f|nom": {
+        "sr": "Vest koja je tačna.",
+        "cins": "disil",
+        "vurgu": "koja",
+        "tr": "Doğru olan haber.",
+        "kural": "Dişil Nominativ."
+      },
+      "f|aku": {
+        "sr": "Vest koju čitam.",
+        "cins": "disil",
+        "vurgu": "koju",
+        "tr": "Okuduğum haber.",
+        "kural": "Dişil Akuzativ."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Okuduğum haber çok önemli.",
+        "kelimeler": [
+          "Vest",
+          "koju",
+          "čitam",
+          "je",
+          "veoma",
+          "važna."
+        ],
+        "kural": "Dişil nesne: koju."
+      },
+      {
+        "tr": "İzlediğim film ilginç.",
+        "kelimeler": [
+          "Film",
+          "koji",
+          "gledam",
+          "je",
+          "zanimljiv."
+        ],
+        "kural": "Eril cansız nesne: koji."
+      }
+    ]
+  }
+}

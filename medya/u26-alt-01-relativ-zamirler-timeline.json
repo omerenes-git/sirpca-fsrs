@@ -1,0 +1,189 @@
+{
+  "id": "u26-alt-01-relativ-zamirler",
+  "unite": "unite-26",
+  "baslik": "Relativ Zamirler — koji, koja, koje (Nom ve Aku)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50718,
+  "durationInFrames": 1522,
+  "sahneler": [
+    {
+      "id": "u26a1_kopru",
+      "baslik": "1. Cinsiyete Göre İlgi Zamiri",
+      "altyaziBaslik": "koji (eril) · koja (dişil) · koje (nötr)",
+      "ornekSr": "Knjiga koju čitam govori o istoriji.",
+      "startMs": 220,
+      "endMs": 12681,
+      "startFrame": 7,
+      "endFrame": 380,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u26a1_kopru",
+          "lang": "tr",
+          "text": "İlgi zamirinin cinsiyeti öndeki isimden, hâli ise yan cümledeki görevinden gelir.",
+          "startMs": 220,
+          "endMs": 5181,
+          "startFrame": 7,
+          "endFrame": 155
+        },
+        {
+          "index": 2,
+          "sahneId": "u26a1_kopru",
+          "lang": "tr",
+          "text": "Örneğin članak koji čitam eril cansızdır; knjiga koju čitam dişil Akuzativ olduğu için koju olur.",
+          "startMs": 5421,
+          "endMs": 12381,
+          "startFrame": 163,
+          "endFrame": 371
+        }
+      ]
+    },
+    {
+      "id": "u26a1_tahmin",
+      "baslik": "2. Dişil Akuzativ Tuzağı",
+      "altyaziBaslik": "vest (dişil) → koju · Aktif Tahmin",
+      "ornekSr": "Vest koju sam čuo je važna.",
+      "startMs": 12681,
+      "endMs": 37244,
+      "startFrame": 380,
+      "endFrame": 1117,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u26a1_tahmin",
+          "lang": "tr",
+          "text": "İlgi zamirini seçerken yalnız öndeki isme bakmak yetmez, yan cümlede nesne olup olmadığını da görmek gerekir.",
+          "startMs": 12681,
+          "endMs": 18927,
+          "startFrame": 380,
+          "endFrame": 568
+        },
+        {
+          "index": 4,
+          "sahneId": "u26a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Duyduğum haber önemli hangisi? Birinci: Vest koja sam čuo je važna. İkinci: Vest koju sam čuo je važna. Düşün!",
+          "startMs": 19147,
+          "endMs": 29407,
+          "startFrame": 574,
+          "endFrame": 882
+        },
+        {
+          "index": 5,
+          "sahneId": "u26a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Vest koju sam čuo je važna. Yan cümlede nesne ise koju kullanılır.",
+          "startMs": 30957,
+          "endMs": 36944,
+          "startFrame": 929,
+          "endFrame": 1108
+        }
+      ]
+    },
+    {
+      "id": "u26a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "koji · koju · kojeg · koje",
+      "ornekSr": "Novinar kojeg gledamo radi na televiziji.",
+      "startMs": 37244,
+      "endMs": 50718,
+      "startFrame": 1117,
+      "endFrame": 1522,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u26a1_ozet",
+          "lang": "tr",
+          "text": "Her ilgi zamirinde iki soru sor: isim hangi cinsiyet ve yan cümlede özne mi nesne mi?",
+          "startMs": 37244,
+          "endMs": 42506,
+          "startFrame": 1117,
+          "endFrame": 1275
+        },
+        {
+          "index": 7,
+          "sahneId": "u26a1_ozet",
+          "lang": "tr",
+          "text": "Bu çift kontrol refleksini her haber başlığında dene: önce cinsiyeti sabitle, ardından yan cümledeki fiile göre hâli belirle.",
+          "startMs": 42826,
+          "endMs": 50358,
+          "startFrame": 1285,
+          "endFrame": 1511
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26a1_kopru",
+      "lang": "tr",
+      "text": "İlgi zamirinin cinsiyeti öndeki isimden, hâli ise yan cümledeki görevinden gelir.",
+      "startMs": 220,
+      "endMs": 5181,
+      "startFrame": 7,
+      "endFrame": 155
+    },
+    {
+      "index": 2,
+      "sahneId": "u26a1_kopru",
+      "lang": "tr",
+      "text": "Örneğin članak koji čitam eril cansızdır; knjiga koju čitam dişil Akuzativ olduğu için koju olur.",
+      "startMs": 5421,
+      "endMs": 12381,
+      "startFrame": 163,
+      "endFrame": 371
+    },
+    {
+      "index": 3,
+      "sahneId": "u26a1_tahmin",
+      "lang": "tr",
+      "text": "İlgi zamirini seçerken yalnız öndeki isme bakmak yetmez, yan cümlede nesne olup olmadığını da görmek gerekir.",
+      "startMs": 12681,
+      "endMs": 18927,
+      "startFrame": 380,
+      "endFrame": 568
+    },
+    {
+      "index": 4,
+      "sahneId": "u26a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Duyduğum haber önemli hangisi? Birinci: Vest koja sam čuo je važna. İkinci: Vest koju sam čuo je važna. Düşün!",
+      "startMs": 19147,
+      "endMs": 29407,
+      "startFrame": 574,
+      "endFrame": 882
+    },
+    {
+      "index": 5,
+      "sahneId": "u26a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Vest koju sam čuo je važna. Yan cümlede nesne ise koju kullanılır.",
+      "startMs": 30957,
+      "endMs": 36944,
+      "startFrame": 929,
+      "endFrame": 1108
+    },
+    {
+      "index": 6,
+      "sahneId": "u26a1_ozet",
+      "lang": "tr",
+      "text": "Her ilgi zamirinde iki soru sor: isim hangi cinsiyet ve yan cümlede özne mi nesne mi?",
+      "startMs": 37244,
+      "endMs": 42506,
+      "startFrame": 1117,
+      "endFrame": 1275
+    },
+    {
+      "index": 7,
+      "sahneId": "u26a1_ozet",
+      "lang": "tr",
+      "text": "Bu çift kontrol refleksini her haber başlığında dene: önce cinsiyeti sabitle, ardından yan cümledeki fiile göre hâli belirle.",
+      "startMs": 42826,
+      "endMs": 50358,
+      "startFrame": 1285,
+      "endFrame": 1511
+    }
+  ]
+}

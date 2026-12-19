@@ -1,0 +1,189 @@
+{
+  "id": "u27-alt-02-sve-vise-sto-vise",
+  "unite": "unite-27",
+  "baslik": "Sve više / sve manje i što više …, to …",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 52418,
+  "durationInFrames": 1573,
+  "sahneler": [
+    {
+      "id": "u27a2_donusum",
+      "baslik": "1. Artış ve Orantı",
+      "altyaziBaslik": "sve + karşılaştırma · što…, to…",
+      "ornekSr": "Sve više ljudi vozi bicikl.",
+      "startMs": 220,
+      "endMs": 13305,
+      "startFrame": 7,
+      "endFrame": 399,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u27a2_donusum",
+          "lang": "tr",
+          "text": "Sürekli artan bir eğilim için sve više, azalan için sve manje ve ardından çoğul Genitiv gelir.",
+          "startMs": 220,
+          "endMs": 6569,
+          "startFrame": 7,
+          "endFrame": 197
+        },
+        {
+          "index": 2,
+          "sahneId": "u27a2_donusum",
+          "lang": "tr",
+          "text": "Orantı kurarken što ve to çifti virgülle ayrılır: Što više učimo, to bolje pričamo.",
+          "startMs": 6809,
+          "endMs": 13005,
+          "startFrame": 204,
+          "endFrame": 390
+        }
+      ]
+    },
+    {
+      "id": "u27a2_tahmin",
+      "baslik": "2. Genitiv Miktar Tuzağı",
+      "altyaziBaslik": "sve više + Genitiv",
+      "ornekSr": "U gradu je sve manje drveća.",
+      "startMs": 13305,
+      "endMs": 38315,
+      "startFrame": 399,
+      "endFrame": 1149,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u27a2_tahmin",
+          "lang": "tr",
+          "text": "Miktar belirten sve više ve sve manje kalıplarından sonra isim yalın değil çoğul Genitiv hâlinde olmalıdır.",
+          "startMs": 13305,
+          "endMs": 20265,
+          "startFrame": 399,
+          "endFrame": 608
+        },
+        {
+          "index": 4,
+          "sahneId": "u27a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Giderek daha çok araba var hangisi? Birinci: Ima sve više automobili. İkinci: Ima sve više automobila. Düşün!",
+          "startMs": 20485,
+          "endMs": 30810,
+          "startFrame": 615,
+          "endFrame": 924
+        },
+        {
+          "index": 5,
+          "sahneId": "u27a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Ima sve više automobila. Miktar zarfı her zaman Genitiv ister.",
+          "startMs": 32360,
+          "endMs": 38015,
+          "startFrame": 971,
+          "endFrame": 1140
+        }
+      ]
+    },
+    {
+      "id": "u27a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sve više/manje + Gen · što…, to…",
+      "ornekSr": "Što manje trošimo struju, to je bolje.",
+      "startMs": 38315,
+      "endMs": 52418,
+      "startFrame": 1149,
+      "endFrame": 1573,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u27a2_ozet",
+          "lang": "tr",
+          "text": "Özetle: tek artışta sve više ve Genitiv, iki değişken arasında ise što …, to … kur.",
+          "startMs": 38315,
+          "endMs": 44310,
+          "startFrame": 1149,
+          "endFrame": 1329
+        },
+        {
+          "index": 7,
+          "sahneId": "u27a2_ozet",
+          "lang": "tr",
+          "text": "Grafik ve istatistik yorumlarken sve više eğilimi, što…, to… ise iki değişken arasındaki orantıyı doğrudan verir.",
+          "startMs": 44630,
+          "endMs": 52058,
+          "startFrame": 1339,
+          "endFrame": 1562
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27a2_donusum",
+      "lang": "tr",
+      "text": "Sürekli artan bir eğilim için sve više, azalan için sve manje ve ardından çoğul Genitiv gelir.",
+      "startMs": 220,
+      "endMs": 6569,
+      "startFrame": 7,
+      "endFrame": 197
+    },
+    {
+      "index": 2,
+      "sahneId": "u27a2_donusum",
+      "lang": "tr",
+      "text": "Orantı kurarken što ve to çifti virgülle ayrılır: Što više učimo, to bolje pričamo.",
+      "startMs": 6809,
+      "endMs": 13005,
+      "startFrame": 204,
+      "endFrame": 390
+    },
+    {
+      "index": 3,
+      "sahneId": "u27a2_tahmin",
+      "lang": "tr",
+      "text": "Miktar belirten sve više ve sve manje kalıplarından sonra isim yalın değil çoğul Genitiv hâlinde olmalıdır.",
+      "startMs": 13305,
+      "endMs": 20265,
+      "startFrame": 399,
+      "endFrame": 608
+    },
+    {
+      "index": 4,
+      "sahneId": "u27a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Giderek daha çok araba var hangisi? Birinci: Ima sve više automobili. İkinci: Ima sve više automobila. Düşün!",
+      "startMs": 20485,
+      "endMs": 30810,
+      "startFrame": 615,
+      "endFrame": 924
+    },
+    {
+      "index": 5,
+      "sahneId": "u27a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ima sve više automobila. Miktar zarfı her zaman Genitiv ister.",
+      "startMs": 32360,
+      "endMs": 38015,
+      "startFrame": 971,
+      "endFrame": 1140
+    },
+    {
+      "index": 6,
+      "sahneId": "u27a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: tek artışta sve više ve Genitiv, iki değişken arasında ise što …, to … kur.",
+      "startMs": 38315,
+      "endMs": 44310,
+      "startFrame": 1149,
+      "endFrame": 1329
+    },
+    {
+      "index": 7,
+      "sahneId": "u27a2_ozet",
+      "lang": "tr",
+      "text": "Grafik ve istatistik yorumlarken sve više eğilimi, što…, to… ise iki değişken arasındaki orantıyı doğrudan verir.",
+      "startMs": 44630,
+      "endMs": 52058,
+      "startFrame": 1339,
+      "endFrame": 1562
+    }
+  ]
+}

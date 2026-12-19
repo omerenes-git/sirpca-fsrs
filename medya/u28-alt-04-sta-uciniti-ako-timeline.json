@@ -1,0 +1,189 @@
+{
+  "id": "u28-alt-04-sta-uciniti-ako",
+  "unite": "unite-28",
+  "baslik": "Sağlık durumları, pasif ve Šta učiniti ako…?",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 49448,
+  "durationInFrames": 1484,
+  "sahneler": [
+    {
+      "id": "u28a4_zaman",
+      "baslik": "1. Randevudan Acil Duruma",
+      "altyaziBaslik": "sağlık pasifi ve ako yönergesi",
+      "ornekSr": "Pregled je zakazan, ali šta učiniti ako se stanje pogorša?",
+      "startMs": 220,
+      "endMs": 11427,
+      "startFrame": 7,
+      "endFrame": 343,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u28a4_zaman",
+          "lang": "tr",
+          "text": "Sağlık durumlarını pasifle net anlatırız: pregled je zakazan ve terapija je prepisana.",
+          "startMs": 220,
+          "endMs": 5726,
+          "startFrame": 7,
+          "endFrame": 172
+        },
+        {
+          "index": 2,
+          "sahneId": "u28a4_zaman",
+          "lang": "tr",
+          "text": "Acil rehberlerde ise Šta učiniti ako ile soru kurup hemen somut çözüm verilir.",
+          "startMs": 5966,
+          "endMs": 11127,
+          "startFrame": 179,
+          "endFrame": 334
+        }
+      ]
+    },
+    {
+      "id": "u28a4_tahmin",
+      "baslik": "2. Šta učiniti Tuzağı",
+      "altyaziBaslik": "Infinitiv učiniti kullanılır",
+      "ornekSr": "Šta učiniti ako nemate uput?",
+      "startMs": 11427,
+      "endMs": 36735,
+      "startFrame": 343,
+      "endFrame": 1102,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u28a4_tahmin",
+          "lang": "tr",
+          "text": "Genel bilgilendirme sorularında şahsa göre çekimli fiil yerine mastar biçimi kullanmak rehber tonunu netleştirir.",
+          "startMs": 11427,
+          "endMs": 17445,
+          "startFrame": 343,
+          "endFrame": 523
+        },
+        {
+          "index": 4,
+          "sahneId": "u28a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Genel başlık olarak sevk yoksa ne yapmalı hangisi? Birinci: Šta učinim ako nemam uput? İkinci: Šta učiniti ako nemate uput? Düşün!",
+          "startMs": 17665,
+          "endMs": 29241,
+          "startFrame": 530,
+          "endFrame": 877
+        },
+        {
+          "index": 5,
+          "sahneId": "u28a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Šta učiniti ako nemate uput? Mastar biçim genel rehber tonu verir.",
+          "startMs": 30791,
+          "endMs": 36435,
+          "startFrame": 924,
+          "endFrame": 1093
+        }
+      ]
+    },
+    {
+      "id": "u28a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pregled je zakazan · Šta učiniti ako…?",
+      "ornekSr": "Ako nemate knjižicu, pitajte na šalteru.",
+      "startMs": 36735,
+      "endMs": 49448,
+      "startFrame": 1102,
+      "endFrame": 1484,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u28a4_ozet",
+          "lang": "tr",
+          "text": "Bu iki kalıpla randevu, reçete ve acil bilgi konuşmalarını net ve doğal yürütürsün.",
+          "startMs": 36735,
+          "endMs": 41642,
+          "startFrame": 1102,
+          "endFrame": 1249
+        },
+        {
+          "index": 7,
+          "sahneId": "u28a4_ozet",
+          "lang": "tr",
+          "text": "Sağlık broşürlerinde veya acil durum notlarında Šta učiniti ako ile açılıp kısa bir öneri cümlesiyle yanıt verilir.",
+          "startMs": 41962,
+          "endMs": 49088,
+          "startFrame": 1259,
+          "endFrame": 1473
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28a4_zaman",
+      "lang": "tr",
+      "text": "Sağlık durumlarını pasifle net anlatırız: pregled je zakazan ve terapija je prepisana.",
+      "startMs": 220,
+      "endMs": 5726,
+      "startFrame": 7,
+      "endFrame": 172
+    },
+    {
+      "index": 2,
+      "sahneId": "u28a4_zaman",
+      "lang": "tr",
+      "text": "Acil rehberlerde ise Šta učiniti ako ile soru kurup hemen somut çözüm verilir.",
+      "startMs": 5966,
+      "endMs": 11127,
+      "startFrame": 179,
+      "endFrame": 334
+    },
+    {
+      "index": 3,
+      "sahneId": "u28a4_tahmin",
+      "lang": "tr",
+      "text": "Genel bilgilendirme sorularında şahsa göre çekimli fiil yerine mastar biçimi kullanmak rehber tonunu netleştirir.",
+      "startMs": 11427,
+      "endMs": 17445,
+      "startFrame": 343,
+      "endFrame": 523
+    },
+    {
+      "index": 4,
+      "sahneId": "u28a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Genel başlık olarak sevk yoksa ne yapmalı hangisi? Birinci: Šta učinim ako nemam uput? İkinci: Šta učiniti ako nemate uput? Düşün!",
+      "startMs": 17665,
+      "endMs": 29241,
+      "startFrame": 530,
+      "endFrame": 877
+    },
+    {
+      "index": 5,
+      "sahneId": "u28a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Šta učiniti ako nemate uput? Mastar biçim genel rehber tonu verir.",
+      "startMs": 30791,
+      "endMs": 36435,
+      "startFrame": 924,
+      "endFrame": 1093
+    },
+    {
+      "index": 6,
+      "sahneId": "u28a4_ozet",
+      "lang": "tr",
+      "text": "Bu iki kalıpla randevu, reçete ve acil bilgi konuşmalarını net ve doğal yürütürsün.",
+      "startMs": 36735,
+      "endMs": 41642,
+      "startFrame": 1102,
+      "endFrame": 1249
+    },
+    {
+      "index": 7,
+      "sahneId": "u28a4_ozet",
+      "lang": "tr",
+      "text": "Sağlık broşürlerinde veya acil durum notlarında Šta učiniti ako ile açılıp kısa bir öneri cümlesiyle yanıt verilir.",
+      "startMs": 41962,
+      "endMs": 49088,
+      "startFrame": 1259,
+      "endFrame": 1473
+    }
+  ]
+}

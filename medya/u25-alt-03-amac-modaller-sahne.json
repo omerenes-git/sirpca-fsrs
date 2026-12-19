@@ -1,0 +1,328 @@
+{
+  "surum": 3,
+  "id": "u25-alt-03-amac-modaller",
+  "unite": "unite-25",
+  "sahneler": [
+    {
+      "id": "u25a3_kopru",
+      "baslik": "1. da bih + -l Ortaç",
+      "altyaziBaslik": "Amaç bildirmede bismo/bih + radni pridev",
+      "ornekSr": "Radimo zajedno da bismo brže završili projekat.",
+      "startMs": 220,
+      "endMs": 12544,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Amaç Kalıbı Formülü",
+        "etiket": "Kişiye göre bih/bi/bismo/biste",
+        "trParca": "Yapmak için →",
+        "trFiil": "da bih + -l ortacı",
+        "slotlar": [
+          {
+            "metin": "da bih",
+            "alt": "ben (1.tekil)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "da bismo",
+            "alt": "biz (1.çoğul)",
+            "rol": "ok",
+            "gosterMs": 3495
+          },
+          {
+            "metin": "trebalo bi",
+            "alt": "kişisiz öneri",
+            "rol": "warn",
+            "gosterMs": 6576
+          }
+        ],
+        "parantezBaslik": "Özne aynıysa: da bih + -l ortacı · Kişisiz: trebalo bi da se + 3.tekil",
+        "parantezBasMs": 9375,
+        "parantezBitMs": 11488
+      }
+    },
+    {
+      "id": "u25a3_tahmin",
+      "baslik": "2. da bismo Tuzağı",
+      "altyaziBaslik": "1. çoğulda bi değil bismo · Aktif Tahmin",
+      "ornekSr": "Učimo da bismo napredovali.",
+      "startMs": 12544,
+      "endMs": 37469,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ 1. çoğulda bi",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Učimo ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da bi",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " napredovali.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12736
+          },
+          {
+            "baslik": "✓ 1. çoğulda bismo",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Učimo ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da bismo",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " napredovali.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15651
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"İlerlemek için öğreniyoruz (biz)\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Učimo da bi napredovali."
+            },
+            {
+              "id": "dogru",
+              "metin": "Učimo da bismo napredovali."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Biz öznesinde Potencijal klitik bismo olur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! da bi yerine biz için da bismo gerekir.",
+          "kilitDurum": "Cevap: Učimo da bismo napredovali.",
+          "kilitMesaj": "Cevap: Učimo da bismo napredovali.",
+          "soruBasMs": 19213,
+          "geriSayimBasMs": 29420,
+          "geriSayimBitMs": 30970,
+          "cevapBasMs": 30970
+        }
+      }
+    },
+    {
+      "id": "u25a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "da bih našao · da bismo završili · trebalo bi da se",
+      "ornekSr": "Trebalo bi da se pripremi plan pre sastanka.",
+      "startMs": 37469,
+      "endMs": 51253,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Amaç",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "da bih / da bismo + -l ortacı",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37722
+          },
+          {
+            "baslik": "Kişisiz",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "trebalo bi da se + fiil",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40938
+          }
+        ],
+        "ozetBaslik": "AMAÇ & KİŞİSİZ TON",
+        "ozetGosterMs": 47233,
+        "ozetParcalar": [
+          {
+            "metin": "da bih",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "da bismo",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "trebalo bi da se",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25a3_kopru",
+      "lang": "tr",
+      "text": "Kendi amacımızı söylerken da bih, çoğulda ise da bismo kullanılır ve ardından mutlaka {-l} ortacı gelir.",
+      "startMs": 220,
+      "endMs": 7196
+    },
+    {
+      "index": 2,
+      "sahneId": "u25a3_kopru",
+      "lang": "tr",
+      "text": "Kişisiz tavsiyede Trebalo bi da se pošalje mejl yapısı doğal resmî tondur.",
+      "startMs": 7436,
+      "endMs": 12244
+    },
+    {
+      "index": 3,
+      "sahneId": "u25a3_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki mastarlı amaç yapısı Sırpçada özneye göre değişen yardımcı fiil ister; şimdi çoğul biçimi test edelim.",
+      "startMs": 12544,
+      "endMs": 18993
+    },
+    {
+      "index": 4,
+      "sahneId": "u25a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İlerlemek için öğreniyoruz hangisi? Birinci: Učimo da bi napredovali. İkinci: Učimo da bismo napredovali. Düşün!",
+      "startMs": 19213,
+      "endMs": 29420
+    },
+    {
+      "index": 5,
+      "sahneId": "u25a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Učimo da bismo napredovali. Birinci çoğulda her zaman bismo kullanılır.",
+      "startMs": 30970,
+      "endMs": 37169
+    },
+    {
+      "index": 6,
+      "sahneId": "u25a3_ozet",
+      "lang": "tr",
+      "text": "Unutma: da bih şimdiki zaman değil ortaç alır; kişisiz öneride trebalo bi da se çok şık durur.",
+      "startMs": 37469,
+      "endMs": 43512
+    },
+    {
+      "index": 7,
+      "sahneId": "u25a3_ozet",
+      "lang": "tr",
+      "text": "İş görüşmelerinde ve sunumlarda da bismo ile başlayan cümleler konuşmana hem açıklık hem resmî akıcılık kazandırır.",
+      "startMs": 43832,
+      "endMs": 50893
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Amaç Kalıbı Seçici",
+    "aciklama": "Özne ve türü seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "Ben (eril)"
+          },
+          {
+            "id": "mi",
+            "etiket": "Biz"
+          }
+        ]
+      },
+      {
+        "etiket": "Tür",
+        "secenekler": [
+          {
+            "id": "amac",
+            "etiket": "Amaç"
+          },
+          {
+            "id": "oneri",
+            "etiket": "Kişisiz öneri"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ja|amac": {
+        "sr": "Radim da bih naučio.",
+        "cins": "eril",
+        "vurgu": "da bih naučio",
+        "tr": "Öğrenmek için çalışıyorum.",
+        "kural": "1. tekil da bih + -l."
+      },
+      "mi|amac": {
+        "sr": "Radimo da bismo naučili.",
+        "cins": "eril",
+        "vurgu": "da bismo naučili",
+        "tr": "Öğrenmek için çalışıyoruz.",
+        "kural": "1. çoğul da bismo + -li."
+      },
+      "ja|oneri": {
+        "sr": "Trebalo bi da se pošalje mejl.",
+        "cins": "eril",
+        "vurgu": "Trebalo bi da se",
+        "tr": "E-posta gönderilmeli.",
+        "kural": "Kişisiz tavsiye."
+      },
+      "mi|oneri": {
+        "sr": "Trebalo bi da se proveri ugovor.",
+        "cins": "eril",
+        "vurgu": "Trebalo bi da se",
+        "tr": "Sözleşme kontrol edilmeli.",
+        "kural": "Kişisiz kural."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Projeyi bitirmek için çalışıyoruz.",
+        "kelimeler": [
+          "Radimo",
+          "da",
+          "bismo",
+          "završili",
+          "projekat."
+        ],
+        "kural": "da bismo + završili."
+      },
+      {
+        "tr": "Raporun bugün gönderilmesi gerekir.",
+        "kelimeler": [
+          "Trebalo",
+          "bi",
+          "da",
+          "se",
+          "pošalje",
+          "izveštaj."
+        ],
+        "kural": "Kişisiz modal yapı."
+      }
+    ]
+  }
+}

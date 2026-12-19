@@ -1,0 +1,189 @@
+{
+  "id": "u26-alt-04-dolayli-anlatim",
+  "unite": "unite-26",
+  "baslik": "Dolaylı Anlatım (Indirektni govor) — rekao je da / izjavio je da",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 53502,
+  "durationInFrames": 1606,
+  "sahneler": [
+    {
+      "id": "u26a4_donusum",
+      "baslik": "1. Doğrudandan Dolaylıya",
+      "altyaziBaslik": "Özgün zaman korunur, yalnız şahıs değişir",
+      "ornekSr": "Direktor je izjavio da firma raste.",
+      "startMs": 220,
+      "endMs": 14421,
+      "startFrame": 7,
+      "endFrame": 433,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u26a4_donusum",
+          "lang": "tr",
+          "text": "Sırpçada dolaylı anlatım çok düzenlidir: konuşanın söylediği zaman aynı kalır, yalnız şahıs zamiri ve fiil eki değişir.",
+          "startMs": 220,
+          "endMs": 7018,
+          "startFrame": 7,
+          "endFrame": 211
+        },
+        {
+          "index": 2,
+          "sahneId": "u26a4_donusum",
+          "lang": "tr",
+          "text": "Örnek: Radim ovde sözü Rekao je da radi ovde, Doći ću ise Rekao je da će doći olur.",
+          "startMs": 7258,
+          "endMs": 14121,
+          "startFrame": 218,
+          "endFrame": 424
+        }
+      ]
+    },
+    {
+      "id": "u26a4_tahmin",
+      "baslik": "2. Şimdiki Zaman Aktarımı",
+      "altyaziBaslik": "Prezent korunur · Aktif Tahmin",
+      "ornekSr": "Rekla je da uči srpski.",
+      "startMs": 14421,
+      "endMs": 39848,
+      "startFrame": 433,
+      "endFrame": 1195,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u26a4_tahmin",
+          "lang": "tr",
+          "text": "Dolaylı aktarımda başka dillerden alışılan zaman kaydırması Sırpçada gerekmez; konuşanın özgün zamanını koru.",
+          "startMs": 14421,
+          "endMs": 20519,
+          "startFrame": 433,
+          "endFrame": 616
+        },
+        {
+          "index": 4,
+          "sahneId": "u26a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Şu an Sırpça öğrendiğini söyledi hangisi? Birinci: Rekla je da je učila srpski. İkinci: Rekla je da uči srpski. Düşün!",
+          "startMs": 20739,
+          "endMs": 31528,
+          "startFrame": 622,
+          "endFrame": 946
+        },
+        {
+          "index": 5,
+          "sahneId": "u26a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Rekla je da uči srpski. Şu anki söz da + prezent olarak aktarılır.",
+          "startMs": 33078,
+          "endMs": 39548,
+          "startFrame": 992,
+          "endFrame": 1186
+        }
+      ]
+    },
+    {
+      "id": "u26a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "rekao je da · izjavio je da + orijinal zaman",
+      "ornekSr": "Novinar je rekao da su podaci tačni.",
+      "startMs": 39848,
+      "endMs": 53502,
+      "startFrame": 1195,
+      "endFrame": 1606,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u26a4_ozet",
+          "lang": "tr",
+          "text": "Tek kuralı tut: zamanı kaydırma, yalnız şahıs ve iyelik eklerini konuşandan üçüncü kişiye çevir.",
+          "startMs": 39848,
+          "endMs": 45751,
+          "startFrame": 1195,
+          "endFrame": 1373
+        },
+        {
+          "index": 7,
+          "sahneId": "u26a4_ozet",
+          "lang": "tr",
+          "text": "Kısaca söyleyenin sözündeki zamanı aynen sakla, yalnız kişi zamirini ve fiil çekimini aktaran bakış açısına göre uyarla.",
+          "startMs": 46071,
+          "endMs": 53142,
+          "startFrame": 1382,
+          "endFrame": 1594
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26a4_donusum",
+      "lang": "tr",
+      "text": "Sırpçada dolaylı anlatım çok düzenlidir: konuşanın söylediği zaman aynı kalır, yalnız şahıs zamiri ve fiil eki değişir.",
+      "startMs": 220,
+      "endMs": 7018,
+      "startFrame": 7,
+      "endFrame": 211
+    },
+    {
+      "index": 2,
+      "sahneId": "u26a4_donusum",
+      "lang": "tr",
+      "text": "Örnek: Radim ovde sözü Rekao je da radi ovde, Doći ću ise Rekao je da će doći olur.",
+      "startMs": 7258,
+      "endMs": 14121,
+      "startFrame": 218,
+      "endFrame": 424
+    },
+    {
+      "index": 3,
+      "sahneId": "u26a4_tahmin",
+      "lang": "tr",
+      "text": "Dolaylı aktarımda başka dillerden alışılan zaman kaydırması Sırpçada gerekmez; konuşanın özgün zamanını koru.",
+      "startMs": 14421,
+      "endMs": 20519,
+      "startFrame": 433,
+      "endFrame": 616
+    },
+    {
+      "index": 4,
+      "sahneId": "u26a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Şu an Sırpça öğrendiğini söyledi hangisi? Birinci: Rekla je da je učila srpski. İkinci: Rekla je da uči srpski. Düşün!",
+      "startMs": 20739,
+      "endMs": 31528,
+      "startFrame": 622,
+      "endFrame": 946
+    },
+    {
+      "index": 5,
+      "sahneId": "u26a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Rekla je da uči srpski. Şu anki söz da + prezent olarak aktarılır.",
+      "startMs": 33078,
+      "endMs": 39548,
+      "startFrame": 992,
+      "endFrame": 1186
+    },
+    {
+      "index": 6,
+      "sahneId": "u26a4_ozet",
+      "lang": "tr",
+      "text": "Tek kuralı tut: zamanı kaydırma, yalnız şahıs ve iyelik eklerini konuşandan üçüncü kişiye çevir.",
+      "startMs": 39848,
+      "endMs": 45751,
+      "startFrame": 1195,
+      "endFrame": 1373
+    },
+    {
+      "index": 7,
+      "sahneId": "u26a4_ozet",
+      "lang": "tr",
+      "text": "Kısaca söyleyenin sözündeki zamanı aynen sakla, yalnız kişi zamirini ve fiil çekimini aktaran bakış açısına göre uyarla.",
+      "startMs": 46071,
+      "endMs": 53142,
+      "startFrame": 1382,
+      "endFrame": 1594
+    }
+  ]
+}

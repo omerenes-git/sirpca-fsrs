@@ -1,0 +1,319 @@
+{
+  "surum": 3,
+  "id": "u30-alt-04-yariyil-sentez",
+  "unite": "unite-30",
+  "sahneler": [
+    {
+      "id": "u30a4_kopru",
+      "baslik": "1. Üretim Sırası",
+      "altyaziBaslik": "Bağlaç → Özne/Klitik → Hâl → Cinsiyet",
+      "ornekSr": "Zahvaljujući kursu, znam da sastavim jasnu rečenicu.",
+      "startMs": 220,
+      "endMs": 13136,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Türkçeden Sırpçaya Çeviri",
+        "etiket": "4 kısa kontrolle hatasız üretim",
+        "trParca": "Dört kontrol →",
+        "trFiil": "klitik + hâl + uyum",
+        "slotlar": [
+          {
+            "metin": "1. Bağlaç",
+            "alt": "iako/pošto/da",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "2. Klitik",
+            "alt": "sam/se/bih",
+            "rol": "warn",
+            "gosterMs": 3652
+          },
+          {
+            "metin": "3. Hâl & Uyum",
+            "alt": "Gen/Dat/Aku",
+            "rol": "ok",
+            "gosterMs": 6881
+          }
+        ],
+        "parantezBaslik": "B1 ikinci yarıda (u31–36) eğitim, para, toplum ve Pluskvamperfekat var",
+        "parantezBasMs": 9815,
+        "parantezBitMs": 12029
+      }
+    },
+    {
+      "id": "u30a4_tahmin",
+      "baslik": "2. Sentez Tuzağı",
+      "altyaziBaslik": "kısa klitik sırası ve amaç ortacı",
+      "ornekSr": "Došli smo da bismo potpisali ugovor.",
+      "startMs": 13136,
+      "endMs": 39076,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Eksik bismo uyumu",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Došli smo ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da bi potpisamo",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ugovor.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13345
+          },
+          {
+            "baslik": "✓ da bismo + -li ortacı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Došli smo ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da bismo potpisali",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ugovor.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16526
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Sözleşmeyi imzalamak için geldik\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Došli smo da bi potpisamo ugovor."
+            },
+            {
+              "id": "dogru",
+              "metin": "Došli smo da bismo potpisali ugovor."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! 1. çoğul amaç da bismo + potpisali.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! biz için da bismo ve -li ortacı zorunludur.",
+          "kilitDurum": "Cevap: Došli smo da bismo potpisali ugovor.",
+          "kilitMesaj": "Cevap: Došli smo da bismo potpisali ugovor.",
+          "soruBasMs": 19708,
+          "geriSayimBasMs": 31550,
+          "geriSayimBitMs": 33100,
+          "cevapBasMs": 33100
+        }
+      }
+    },
+    {
+      "id": "u30a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "u25–29 sentezi tamam → u31 eğitim!",
+      "ornekSr": "Spreman sam za drugu polovinu B1 nivoa.",
+      "startMs": 39076,
+      "endMs": 53393,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Kontrol 1–2",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Bağlaç/kip · Wackernagel klitik",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39338
+          },
+          {
+            "baslik": "Kontrol 3–4",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Padež/edat · Cinsiyet ve ortaç uyumu",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42679
+          }
+        ],
+        "ozetBaslik": "YARIYIL HAZIR!",
+        "ozetGosterMs": 49217,
+        "ozetParcalar": [
+          {
+            "metin": "u25–29 ✓",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "u31–36 →",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30a4_kopru",
+      "lang": "tr",
+      "text": "Türkçeden Sırpçaya çevirirken dört adımı sırayla uygula: doğru bağlacı seç, klitiki ikinci sıraya koy, hâli ve cinsiyeti kontrol et.",
+      "startMs": 220,
+      "endMs": 8171
+    },
+    {
+      "index": 2,
+      "sahneId": "u30a4_kopru",
+      "lang": "tr",
+      "text": "Bu alışkanlık oturduğunda B1 ikinci yarıdaki konular çok daha rahat akacaktır.",
+      "startMs": 8411,
+      "endMs": 12836
+    },
+    {
+      "index": 3,
+      "sahneId": "u30a4_tahmin",
+      "lang": "tr",
+      "text": "Tam cümle çevirisinde yardımcı fiil ve ortaç uyumunu aynı anda kontrol etmek gerçek sınav refleksi kazandırır.",
+      "startMs": 13136,
+      "endMs": 19488
+    },
+    {
+      "index": 4,
+      "sahneId": "u30a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sözleşmeyi imzalamak için geldik hangisi? Birinci: Došli smo da bi potpisamo ugovor. İkinci: Došli smo da bismo potpisali ugovor. Düşün!",
+      "startMs": 19708,
+      "endMs": 31550
+    },
+    {
+      "index": 5,
+      "sahneId": "u30a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Došli smo da bismo potpisali ugovor. Hem kişi hem ortaç uyumu tam.",
+      "startMs": 33100,
+      "endMs": 38776
+    },
+    {
+      "index": 6,
+      "sahneId": "u30a4_ozet",
+      "lang": "tr",
+      "text": "B1 yarıyıl sentezi tamam! Şimdi Ünite 31 eğitim ve görünüş çiftleriyle devam etmeye hazırsın.",
+      "startMs": 39076,
+      "endMs": 45911
+    },
+    {
+      "index": 7,
+      "sahneId": "u30a4_ozet",
+      "lang": "tr",
+      "text": "Bu dörtlü kontrolü her uzun Sırpça cümlenin sonunda uygula; B1 ikinci yarıdaki yeni yapılara sağlam bir temelle girersin.",
+      "startMs": 46231,
+      "endMs": 53033
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Yarıyıl Sentez Kontrolü",
+    "aciklama": "Yapıyı ve özneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "amac",
+            "etiket": "Amaç"
+          },
+          {
+            "id": "pas",
+            "etiket": "Pasif"
+          }
+        ]
+      },
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Biz / Sözleşme"
+          },
+          {
+            "id": "2",
+            "etiket": "Ben / Rapor"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "amac|1": {
+        "sr": "Došli smo da bismo potpisali ugovor.",
+        "cins": "eril",
+        "vurgu": "da bismo potpisali",
+        "tr": "Sözleşmeyi imzalamak için geldik.",
+        "kural": "1. çoğul amaç."
+      },
+      "amac|2": {
+        "sr": "Radim da bih napisao izveštaj.",
+        "cins": "eril",
+        "vurgu": "da bih napisao",
+        "tr": "Rapor yazmak için çalışıyorum.",
+        "kural": "1. tekil amaç."
+      },
+      "pas|1": {
+        "sr": "Ugovor je potpisan juče.",
+        "cins": "eril",
+        "vurgu": "potpisan",
+        "tr": "Sözleşme dün imzalandı.",
+        "kural": "Eril pasif."
+      },
+      "pas|2": {
+        "sr": "Ponuda je poslata danas.",
+        "cins": "disil",
+        "vurgu": "poslata",
+        "tr": "Teklif bugün gönderildi.",
+        "kural": "Dişil pasif."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sözleşmeyi imzalamak için geldik.",
+        "kelimeler": [
+          "Došli",
+          "smo",
+          "da",
+          "bismo",
+          "potpisali",
+          "ugovor."
+        ],
+        "kural": "da bismo + potpisali."
+      },
+      {
+        "tr": "Teklif bugün gönderildi.",
+        "kelimeler": [
+          "Ponuda",
+          "je",
+          "poslata",
+          "danas."
+        ],
+        "kural": "Dişil pasif poslata."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u29-alt-01-karmasik-relativ",
+  "unite": "unite-29",
+  "baslik": "Karmaşık relatif zamirler (u kojoj, sa kojom, od kojeg)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 48563,
+  "durationInFrames": 1457,
+  "sahneler": [
+    {
+      "id": "u29a1_kopru",
+      "baslik": "1. Edat + koji",
+      "altyaziBaslik": "Edat hangi hâli isterse koji ona geçer",
+      "ornekSr": "Prijateljica sa kojom pričam živi u Nišu.",
+      "startMs": 220,
+      "endMs": 11450,
+      "startFrame": 7,
+      "endFrame": 344,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u29a1_kopru",
+          "lang": "tr",
+          "text": "Edat geldiğinde ilgi zamiri de o edatın hâline girer: u kojoj, sa kojom ve od kojeg.",
+          "startMs": 220,
+          "endMs": 6041,
+          "startFrame": 7,
+          "endFrame": 181
+        },
+        {
+          "index": 2,
+          "sahneId": "u29a1_kopru",
+          "lang": "tr",
+          "text": "Türkçedeki tek {-dığım} ekinin karşılığı burada edat artı çekimli koji yapısıdır.",
+          "startMs": 6281,
+          "endMs": 11150,
+          "startFrame": 188,
+          "endFrame": 334
+        }
+      ]
+    },
+    {
+      "id": "u29a1_tahmin",
+      "baslik": "2. sa kojom Tuzağı",
+      "altyaziBaslik": "sa + Instrumental dişil -om",
+      "ornekSr": "Koleginica sa kojom radim je ljubazna.",
+      "startMs": 11450,
+      "endMs": 34389,
+      "startFrame": 344,
+      "endFrame": 1032,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u29a1_tahmin",
+          "lang": "tr",
+          "text": "Edat içeren ilgi cümlelerinde ilgi zamirinin yalın kalması anlamı bozar; şimdi Instrumental uyumunu test edelim.",
+          "startMs": 11450,
+          "endMs": 17808,
+          "startFrame": 344,
+          "endFrame": 534
+        },
+        {
+          "index": 4,
+          "sahneId": "u29a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Birlikte çalıştığım kadın hangisi? Birinci: Žena sa koja radim. İkinci: Žena sa kojom radim. Düşün!",
+          "startMs": 18028,
+          "endMs": 27526,
+          "startFrame": 541,
+          "endFrame": 826
+        },
+        {
+          "index": 5,
+          "sahneId": "u29a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Žena sa kojom radim. Dişil Instrumental eki {-om} olur.",
+          "startMs": 29076,
+          "endMs": 34089,
+          "startFrame": 872,
+          "endFrame": 1023
+        }
+      ]
+    },
+    {
+      "id": "u29a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "u kojoj · sa kojom · od kojeg",
+      "ornekSr": "Knjiga o kojoj pričamo je roman.",
+      "startMs": 34389,
+      "endMs": 48563,
+      "startFrame": 1032,
+      "endFrame": 1457,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u29a1_ozet",
+          "lang": "tr",
+          "text": "Önce edata bak, sonra öndeki ismin cinsiyetine göre doğru çekimli koji biçimini seç.",
+          "startMs": 34389,
+          "endMs": 39937,
+          "startFrame": 1032,
+          "endFrame": 1198
+        },
+        {
+          "index": 7,
+          "sahneId": "u29a1_ozet",
+          "lang": "tr",
+          "text": "Her edatlı ilgi cümlesinde edatın hâlini yüksek sesle hatırla: u Lokativ, sa Instrumental, od ise Genitiv ister.",
+          "startMs": 40257,
+          "endMs": 48203,
+          "startFrame": 1208,
+          "endFrame": 1446
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29a1_kopru",
+      "lang": "tr",
+      "text": "Edat geldiğinde ilgi zamiri de o edatın hâline girer: u kojoj, sa kojom ve od kojeg.",
+      "startMs": 220,
+      "endMs": 6041,
+      "startFrame": 7,
+      "endFrame": 181
+    },
+    {
+      "index": 2,
+      "sahneId": "u29a1_kopru",
+      "lang": "tr",
+      "text": "Türkçedeki tek {-dığım} ekinin karşılığı burada edat artı çekimli koji yapısıdır.",
+      "startMs": 6281,
+      "endMs": 11150,
+      "startFrame": 188,
+      "endFrame": 334
+    },
+    {
+      "index": 3,
+      "sahneId": "u29a1_tahmin",
+      "lang": "tr",
+      "text": "Edat içeren ilgi cümlelerinde ilgi zamirinin yalın kalması anlamı bozar; şimdi Instrumental uyumunu test edelim.",
+      "startMs": 11450,
+      "endMs": 17808,
+      "startFrame": 344,
+      "endFrame": 534
+    },
+    {
+      "index": 4,
+      "sahneId": "u29a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Birlikte çalıştığım kadın hangisi? Birinci: Žena sa koja radim. İkinci: Žena sa kojom radim. Düşün!",
+      "startMs": 18028,
+      "endMs": 27526,
+      "startFrame": 541,
+      "endFrame": 826
+    },
+    {
+      "index": 5,
+      "sahneId": "u29a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Žena sa kojom radim. Dişil Instrumental eki {-om} olur.",
+      "startMs": 29076,
+      "endMs": 34089,
+      "startFrame": 872,
+      "endFrame": 1023
+    },
+    {
+      "index": 6,
+      "sahneId": "u29a1_ozet",
+      "lang": "tr",
+      "text": "Önce edata bak, sonra öndeki ismin cinsiyetine göre doğru çekimli koji biçimini seç.",
+      "startMs": 34389,
+      "endMs": 39937,
+      "startFrame": 1032,
+      "endFrame": 1198
+    },
+    {
+      "index": 7,
+      "sahneId": "u29a1_ozet",
+      "lang": "tr",
+      "text": "Her edatlı ilgi cümlesinde edatın hâlini yüksek sesle hatırla: u Lokativ, sa Instrumental, od ise Genitiv ister.",
+      "startMs": 40257,
+      "endMs": 48203,
+      "startFrame": 1208,
+      "endFrame": 1446
+    }
+  ]
+}

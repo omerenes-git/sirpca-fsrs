@@ -1,0 +1,334 @@
+{
+  "surum": 3,
+  "id": "u28-alt-02-karsitlik-ipak",
+  "unite": "unite-28",
+  "sahneler": [
+    {
+      "id": "u28a2_donusum",
+      "baslik": "1. ipak ile Vurgu",
+      "altyaziBaslik": "Mada / Iako …, ipak …",
+      "ornekSr": "Mada je pregled trajao kratko, ipak je bio temeljan.",
+      "startMs": 220,
+      "endMs": 14275,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Karşıtlığı Güçlendirme",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Sade",
+            "aciklama": "Virgülden sonra düz ana cümle.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Iako je umoran,",
+                "alt": "karşıtlık",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "ide na pregled.",
+                "alt": "ana cümle",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "ms": 7248,
+            "etiket": "Vurgulu (+ ipak)",
+            "aciklama": "ipak yine de anlamını pekiştirir.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Iako je umoran,",
+                "alt": "karşıtlık",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "ipak ide na pregled.",
+                "alt": "yine de gidiyor",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u28a2_tahmin",
+      "baslik": "2. Iako + ali Tuzağı",
+      "altyaziBaslik": "Iako..., ipak (ali değil)",
+      "ornekSr": "Iako boli, ipak idem kod lekara.",
+      "startMs": 14275,
+      "endMs": 42001,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Iako ve ali birlikte",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Iako je kasno, ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ali",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " idem.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14485
+          },
+          {
+            "baslik": "✓ Iako ve ipak uyumu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Iako je kasno, ",
+                "rol": "notr"
+              },
+              {
+                "metin": "ipak",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " idem.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 17677
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Geç olsa da yine de gidiyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Iako je kasno, ali idem."
+            },
+            {
+              "id": "dogru",
+              "metin": "Iako je kasno, ipak idem."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Iako cümlesiyle ali değil ipak eşleşir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Türkçedeki gibi ama/ali ekleme; ipak kullan.",
+          "kilitDurum": "Cevap: Iako je kasno, ipak idem.",
+          "kilitMesaj": "Cevap: Iako je kasno, ipak idem.",
+          "soruBasMs": 21595,
+          "geriSayimBasMs": 32754,
+          "geriSayimBitMs": 34304,
+          "cevapBasMs": 34304
+        }
+      }
+    },
+    {
+      "id": "u28a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Mada / Iako …, ipak …",
+      "ornekSr": "Mada je skupo, ipak se isplati.",
+      "startMs": 42001,
+      "endMs": 56253,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Açılış",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "Iako ... / Mada ...",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 42262
+          },
+          {
+            "baslik": "Vurgu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "ipak ... (yine de)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 45588
+          }
+        ],
+        "ozetBaslik": "KARŞITLIK ÇİFTİ",
+        "ozetGosterMs": 52096,
+        "ozetParcalar": [
+          {
+            "metin": "Iako/Mada",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ipak",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada Iako veya Mada ile kurulan karşıtlığa ikinci parçada ipak eklemek vurguyu çok doğal yapar.",
+      "startMs": 220,
+      "endMs": 7751
+    },
+    {
+      "index": 2,
+      "sahneId": "u28a2_donusum",
+      "lang": "tr",
+      "text": "Dikkat: bu yapıda ali yerine ipak kullanılır; Iako pada kiša, ipak idemo.",
+      "startMs": 7991,
+      "endMs": 13975
+    },
+    {
+      "index": 3,
+      "sahneId": "u28a2_tahmin",
+      "lang": "tr",
+      "text": "Türkçeden çevirirken iako cümlesinin sonuna yanlışlıkla ali eklemek çok yaygın bir hatadır; dikkatle seç.",
+      "startMs": 14275,
+      "endMs": 21375
+    },
+    {
+      "index": 4,
+      "sahneId": "u28a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Geç olsa da yine de gidiyorum hangisi? Birinci: Iako je kasno, ali idem. İkinci: Iako je kasno, ipak idem. Düşün!",
+      "startMs": 21595,
+      "endMs": 32754
+    },
+    {
+      "index": 5,
+      "sahneId": "u28a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Iako je kasno, ipak idem. İki karşıtlık bağlacını çakıştırma; ipak zarfını seç.",
+      "startMs": 34304,
+      "endMs": 41701
+    },
+    {
+      "index": 6,
+      "sahneId": "u28a2_ozet",
+      "lang": "tr",
+      "text": "Aklında tut: Iako gördüğünde ali değil, gerekirse ipak kullan.",
+      "startMs": 42001,
+      "endMs": 47349
+    },
+    {
+      "index": 7,
+      "sahneId": "u28a2_ozet",
+      "lang": "tr",
+      "text": "Doğal Sırpça ritimde karşıtlık Iako ya da Mada ile açılır, vurgu gerekirse virgülden sonra yalnız ipak eklenir.",
+      "startMs": 47669,
+      "endMs": 55893
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Karşıtlık Vurgu Laboratuvarı",
+    "aciklama": "Açılışı ve durumu seç.",
+    "gruplar": [
+      {
+        "etiket": "Açılış",
+        "secenekler": [
+          {
+            "id": "ia",
+            "etiket": "Iako"
+          },
+          {
+            "id": "ma",
+            "etiket": "Mada"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Pahalı"
+          },
+          {
+            "id": "2",
+            "etiket": "Ağrı"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ia|1": {
+        "sr": "Iako je skupo, ipak je korisno.",
+        "cins": "notr",
+        "vurgu": "ipak",
+        "tr": "Pahalı olsa da yine de faydalı.",
+        "kural": "Iako…, ipak…"
+      },
+      "ia|2": {
+        "sr": "Iako boli, ipak vežbam.",
+        "cins": "eril",
+        "vurgu": "ipak",
+        "tr": "Ağrısa da yine de egzersiz yapıyorum.",
+        "kural": "Vurgulu karşıtlık."
+      },
+      "ma|1": {
+        "sr": "Mada je skupo, ipak kupujem.",
+        "cins": "eril",
+        "vurgu": "Mada",
+        "tr": "Pahalı olsa da yine de alıyorum.",
+        "kural": "Mada…, ipak…"
+      },
+      "ma|2": {
+        "sr": "Mada imam bol, ipak radim.",
+        "cins": "eril",
+        "vurgu": "ipak",
+        "tr": "Ağrım olsa da yine de çalışıyorum.",
+        "kural": "Doğal B1 karşıtlık."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Pahalı olsa da yine de faydalı.",
+        "kelimeler": [
+          "Iako",
+          "je",
+          "skupo,",
+          "ipak",
+          "je",
+          "korisno."
+        ],
+        "kural": "Iako…, ipak…"
+      },
+      {
+        "tr": "Geç olsa da yine de gidiyorum.",
+        "kelimeler": [
+          "Mada",
+          "je",
+          "kasno,",
+          "ipak",
+          "idem."
+        ],
+        "kural": "Mada…, ipak…"
+      }
+    ]
+  }
+}

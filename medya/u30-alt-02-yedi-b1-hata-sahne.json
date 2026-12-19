@@ -1,0 +1,328 @@
+{
+  "surum": 3,
+  "id": "u30-alt-02-yedi-b1-hata",
+  "unite": "unite-30",
+  "sahneler": [
+    {
+      "id": "u30a2_kopru",
+      "baslik": "1. Hızlı Hata Filtresi",
+      "altyaziBaslik": "En sık yapılan B1 kaymaları",
+      "ornekSr": "Zahvaljujući pomoći, brzo sam se navikao na grad.",
+      "startMs": 220,
+      "endMs": 15007,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Üç Altın Düzeltme",
+        "etiket": "Hâl ve yapı refleksi",
+        "trParca": "Hata → Doğru →",
+        "trFiil": "Dativ · Aku · Gen",
+        "slotlar": [
+          {
+            "metin": "prema + Dat",
+            "alt": "izveštaju",
+            "rol": "acc",
+            "gosterMs": 452
+          },
+          {
+            "metin": "na + Aku",
+            "alt": "na kafu",
+            "rol": "ok",
+            "gosterMs": 4149
+          },
+          {
+            "metin": "tiče + Gen",
+            "alt": "cene",
+            "rol": "warn",
+            "gosterMs": 7846
+          }
+        ],
+        "parantezBaslik": "Olumlu sebep: zahvaljujući + Dativ · Dolaylı: zaman kaymaz",
+        "parantezBasMs": 11205,
+        "parantezBitMs": 13740
+      }
+    },
+    {
+      "id": "u30a2_tahmin",
+      "baslik": "2. prema & naviknuti Testi",
+      "altyaziBaslik": "prema izveštaju (Dativ)",
+      "ornekSr": "Prema izveštaju, sve je spremno.",
+      "startMs": 15007,
+      "endMs": 39042,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Genitiv gibi izveštaja",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Prema ",
+                "rol": "notr"
+              },
+              {
+                "metin": "izveštaja",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ", sve radi.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15200
+          },
+          {
+            "baslik": "✓ Dativ izveštaju",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Prema ",
+                "rol": "notr"
+              },
+              {
+                "metin": "izveštaju",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ", sve radi.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18137
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Rapora göre her şey hazır\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Prema izveštaja, sve je spremno."
+            },
+            {
+              "id": "dogru",
+              "metin": "Prema izveštaju, sve je spremno."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! prema Genitiv değil Dativ ister: izveštaju.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! izveštaja Genitivdir; prema + Dativ = izveštaju.",
+          "kilitDurum": "Cevap: Prema izveštaju, sve je spremno.",
+          "kilitMesaj": "Cevap: Prema izveštaju, sve je spremno.",
+          "soruBasMs": 20722,
+          "geriSayimBasMs": 32012,
+          "geriSayimBitMs": 33562,
+          "cevapBasMs": 33562
+        }
+      }
+    },
+    {
+      "id": "u30a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "prema (Dat) · na (Aku) · tiče (Gen)",
+      "ornekSr": "Što se tiče rezultata, zadovoljni smo.",
+      "startMs": 39042,
+      "endMs": 51340,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Hâl Üçlüsü",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "prema -u · naviknuti na -u · tiče -e/-a",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39267
+          },
+          {
+            "baslik": "Kip & Zaman",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "da bih + -l · rekao je da (zaman aynı)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42137
+          }
+        ],
+        "ozetBaslik": "7 HATA FİLTRESİ",
+        "ozetGosterMs": 47753,
+        "ozetParcalar": [
+          {
+            "metin": "Dativ",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Akuzativ",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Genitiv",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30a2_kopru",
+      "lang": "tr",
+      "text": "Türk öğrencilerin B1'de en çok takıldığı noktalar edat hâlleridir: prema Dativ, naviknuti se na Akuzativ ve što se tiče Genitiv alır.",
+      "startMs": 220,
+      "endMs": 9331
+    },
+    {
+      "index": 2,
+      "sahneId": "u30a2_kopru",
+      "lang": "tr",
+      "text": "Ayrıca da bih sonrası ortaç kullanmayı ve dolaylıda zamanı korumayı kontrol et.",
+      "startMs": 9571,
+      "endMs": 14707
+    },
+    {
+      "index": 3,
+      "sahneId": "u30a2_tahmin",
+      "lang": "tr",
+      "text": "Türk öğrencilerin en sık yaptığı edat hâli kaymasını canlı bir örnekle yakalayıp kalıcı olarak düzeltelim.",
+      "startMs": 15007,
+      "endMs": 20502
+    },
+    {
+      "index": 4,
+      "sahneId": "u30a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Rapora göre her şey hazır hangisi? Birinci: Prema izveštaja, sve je spremno. İkinci: Prema izveštaju, sve je spremno. Düşün!",
+      "startMs": 20722,
+      "endMs": 32012
+    },
+    {
+      "index": 5,
+      "sahneId": "u30a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Prema izveštaju, sve je spremno. Eril Dativ eki {-u} olur.",
+      "startMs": 33562,
+      "endMs": 38742
+    },
+    {
+      "index": 6,
+      "sahneId": "u30a2_ozet",
+      "lang": "tr",
+      "text": "Her yazılı metnini teslim etmeden önce bu beşli kontrol listesinden geçir.",
+      "startMs": 39042,
+      "endMs": 43279
+    },
+    {
+      "index": 7,
+      "sahneId": "u30a2_ozet",
+      "lang": "tr",
+      "text": "Tek bir yanlış hâl anlamı nadiren bozar ama doğru Dativ, Akuzativ ve Genitiv seçimi Sırpçanı doğal kılar.",
+      "startMs": 43599,
+      "endMs": 50980
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Hata Avcısı Laboratuvarı",
+    "aciklama": "Edatı ve kuralı seç.",
+    "gruplar": [
+      {
+        "etiket": "Edat",
+        "secenekler": [
+          {
+            "id": "pr",
+            "etiket": "prema"
+          },
+          {
+            "id": "ti",
+            "etiket": "što se tiče"
+          }
+        ]
+      },
+      {
+        "etiket": "Biçim",
+        "secenekler": [
+          {
+            "id": "ok",
+            "etiket": "Doğru hâl"
+          },
+          {
+            "id": "or",
+            "etiket": "İkinci örnek"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pr|ok": {
+        "sr": "Prema izveštaju, plan je dobar.",
+        "cins": "eril",
+        "vurgu": "izveštaju",
+        "tr": "Rapora göre plan iyi.",
+        "kural": "prema + Dativ."
+      },
+      "pr|or": {
+        "sr": "Prema rečima lekara, mir je važan.",
+        "cins": "disil",
+        "vurgu": "rečima",
+        "tr": "Doktorun sözlerine göre dinlenme önemli.",
+        "kural": "Dativ çoğul."
+      },
+      "ti|ok": {
+        "sr": "Što se tiče cene, dobra je.",
+        "cins": "disil",
+        "vurgu": "cene",
+        "tr": "Fiyata gelince iyi.",
+        "kural": "Dişil Genitiv."
+      },
+      "ti|or": {
+        "sr": "Što se tiče posla, ide dobro.",
+        "cins": "eril",
+        "vurgu": "posla",
+        "tr": "İşe gelince iyi gidiyor.",
+        "kural": "Eril Genitiv."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Rapora göre plan iyi.",
+        "kelimeler": [
+          "Prema",
+          "izveštaju,",
+          "plan",
+          "je",
+          "dobar."
+        ],
+        "kural": "prema + Dativ."
+      },
+      {
+        "tr": "İşe gelince iyi gidiyor.",
+        "kelimeler": [
+          "Što",
+          "se",
+          "tiče",
+          "posla,",
+          "ide",
+          "dobro."
+        ],
+        "kural": "što se tiče + Gen."
+      }
+    ]
+  }
+}

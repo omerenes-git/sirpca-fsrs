@@ -1,0 +1,318 @@
+{
+  "surum": 3,
+  "id": "u28-alt-01-kisisiz-saglik",
+  "unite": "unite-28",
+  "sahneler": [
+    {
+      "id": "u28a1_kopru",
+      "baslik": "1. Kural Dereceleri",
+      "altyaziBaslik": "trebalo bi da se · mora se · ne sme se",
+      "ornekSr": "U bolnici mora se čuvati mir.",
+      "startMs": 220,
+      "endMs": 12221,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Klinik Tonlama",
+        "etiket": "Kişi adı olmadan genel kural",
+        "trParca": "Yapılmalı →",
+        "trFiil": "mora se / ne sme se",
+        "slotlar": [
+          {
+            "metin": "trebalo bi",
+            "alt": "tavsiye",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "mora se",
+            "alt": "zorunluluk",
+            "rol": "warn",
+            "gosterMs": 3409
+          },
+          {
+            "metin": "ne sme se",
+            "alt": "yasak",
+            "rol": "bad",
+            "gosterMs": 6409
+          }
+        ],
+        "parantezBaslik": "da se + 3. tekil veya se + infinitiv",
+        "parantezBasMs": 9135,
+        "parantezBitMs": 11192
+      }
+    },
+    {
+      "id": "u28a1_tahmin",
+      "baslik": "2. ne sme se Yeri Tuzağı",
+      "altyaziBaslik": "Ne sme se (Ne se sme değil)",
+      "ornekSr": "Ne sme se piti hladna voda.",
+      "startMs": 12221,
+      "endMs": 37572,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yanlış klitik sırası",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ne ",
+                "rol": "notr"
+              },
+              {
+                "metin": "se sme",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " pušiti ovde.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12410
+          },
+          {
+            "baslik": "✓ Fiilden sonra se",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ne ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sme se",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " pušiti ovde.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15284
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Burada sigara içilmez\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ne se sme pušiti ovde."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ne sme se pušiti ovde."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! ne + sme tek vurgu grubu sayılır, se ardından gelir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! se hiçbir zaman ne ile fiil arasına girmez.",
+          "kilitDurum": "Cevap: Ne sme se pušiti ovde.",
+          "kilitMesaj": "Cevap: Ne sme se pušiti ovde.",
+          "soruBasMs": 19069,
+          "geriSayimBasMs": 28859,
+          "geriSayimBitMs": 30409,
+          "cevapBasMs": 30409
+        }
+      }
+    },
+    {
+      "id": "u28a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "trebalo bi da se · mora se · ne sme se",
+      "ornekSr": "Trebalo bi da se zakaže kontrola.",
+      "startMs": 37572,
+      "endMs": 49756,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Olumlu",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "trebalo bi da se · mora se",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37795
+          },
+          {
+            "baslik": "Yasak",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "ne sme se + infinitiv / da se",
+                "rol": "bad"
+              }
+            ],
+            "gosterMs": 40638
+          }
+        ],
+        "ozetBaslik": "KLİNİK KURAL KARTI",
+        "ozetGosterMs": 46202,
+        "ozetParcalar": [
+          {
+            "metin": "mora se",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ne sme se",
+            "rol": "bad"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28a1_kopru",
+      "lang": "tr",
+      "text": "Klinik kurallarını kişiden bağımsız söylerken üç kalıp kullanılır: trebalo bi da se, mora se ve ne sme se.",
+      "startMs": 220,
+      "endMs": 6978
+    },
+    {
+      "index": 2,
+      "sahneId": "u28a1_kopru",
+      "lang": "tr",
+      "text": "Örnek: Mora se pokazati knjižica ama Ne sme se prekinuti terapija.",
+      "startMs": 7218,
+      "endMs": 11921
+    },
+    {
+      "index": 3,
+      "sahneId": "u28a1_tahmin",
+      "lang": "tr",
+      "text": "Olumsuzluk parçacığı ne ile fiil arasındaki bağ çok sıkıdır; se klitik yerini hemen bir örnekle sınayalım.",
+      "startMs": 12221,
+      "endMs": 18849
+    },
+    {
+      "index": 4,
+      "sahneId": "u28a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Burada sigara içilmez hangisi? Birinci: Ne se sme pušiti ovde. İkinci: Ne sme se pušiti ovde. Düşün!",
+      "startMs": 19069,
+      "endMs": 28859
+    },
+    {
+      "index": 5,
+      "sahneId": "u28a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ne sme se pušiti ovde. Olumsuzluk ne fiille birleşik okunur, se sonra gelir.",
+      "startMs": 30409,
+      "endMs": 37272
+    },
+    {
+      "index": 6,
+      "sahneId": "u28a1_ozet",
+      "lang": "tr",
+      "text": "Unutma: ne ile fiil ayrılmaz; se her zaman onların hemen ardına konur.",
+      "startMs": 37572,
+      "endMs": 42619
+    },
+    {
+      "index": 7,
+      "sahneId": "u28a1_ozet",
+      "lang": "tr",
+      "text": "Hastane levhaları ve hasta bilgilendirme metinlerini bu üç kalıpla okuduğunda kuralların tamamını anında kavrayabilirsin.",
+      "startMs": 42939,
+      "endMs": 49396
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Klinik Kural Seçici",
+    "aciklama": "Dereceyi ve eylemi seç.",
+    "gruplar": [
+      {
+        "etiket": "Derece",
+        "secenekler": [
+          {
+            "id": "zor",
+            "etiket": "Zorunlu"
+          },
+          {
+            "id": "yas",
+            "etiket": "Yasak"
+          }
+        ]
+      },
+      {
+        "etiket": "Eylem",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Sevk"
+          },
+          {
+            "id": "2",
+            "etiket": "Gürültü"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "zor|1": {
+        "sr": "Mora se uzeti uput.",
+        "cins": "eril",
+        "vurgu": "Mora se",
+        "tr": "Sevk alınmalı.",
+        "kural": "Zorunlu kural."
+      },
+      "zor|2": {
+        "sr": "Mora se poštovati tišina.",
+        "cins": "disil",
+        "vurgu": "Mora se",
+        "tr": "Sessizliğe uyulmalı.",
+        "kural": "Zorunlu kural."
+      },
+      "yas|1": {
+        "sr": "Ne sme se zaboraviti karton.",
+        "cins": "eril",
+        "vurgu": "Ne sme se",
+        "tr": "Dosya unutulmamalı.",
+        "kural": "Yasak."
+      },
+      "yas|2": {
+        "sr": "Ne sme se praviti buka.",
+        "cins": "disil",
+        "vurgu": "Ne sme se",
+        "tr": "Gürültü yapılmamalı.",
+        "kural": "Yasak."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sevk alınmalı.",
+        "kelimeler": [
+          "Mora",
+          "se",
+          "uzeti",
+          "uput."
+        ],
+        "kural": "Kişisiz zorunluluk."
+      },
+      {
+        "tr": "Burada sigara içilmez.",
+        "kelimeler": [
+          "Ne",
+          "sme",
+          "se",
+          "pušiti",
+          "ovde."
+        ],
+        "kural": "ne + sme + se sırası."
+      }
+    ]
+  }
+}

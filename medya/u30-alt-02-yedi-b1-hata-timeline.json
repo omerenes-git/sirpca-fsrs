@@ -1,0 +1,189 @@
+{
+  "id": "u30-alt-02-yedi-b1-hata",
+  "unite": "unite-30",
+  "baslik": "En sık 7 B1 hatasını düzelt",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51340,
+  "durationInFrames": 1541,
+  "sahneler": [
+    {
+      "id": "u30a2_kopru",
+      "baslik": "1. Hızlı Hata Filtresi",
+      "altyaziBaslik": "En sık yapılan B1 kaymaları",
+      "ornekSr": "Zahvaljujući pomoći, brzo sam se navikao na grad.",
+      "startMs": 220,
+      "endMs": 15007,
+      "startFrame": 7,
+      "endFrame": 450,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u30a2_kopru",
+          "lang": "tr",
+          "text": "Türk öğrencilerin B1'de en çok takıldığı noktalar edat hâlleridir: prema Dativ, naviknuti se na Akuzativ ve što se tiče Genitiv alır.",
+          "startMs": 220,
+          "endMs": 9331,
+          "startFrame": 7,
+          "endFrame": 280
+        },
+        {
+          "index": 2,
+          "sahneId": "u30a2_kopru",
+          "lang": "tr",
+          "text": "Ayrıca da bih sonrası ortaç kullanmayı ve dolaylıda zamanı korumayı kontrol et.",
+          "startMs": 9571,
+          "endMs": 14707,
+          "startFrame": 287,
+          "endFrame": 441
+        }
+      ]
+    },
+    {
+      "id": "u30a2_tahmin",
+      "baslik": "2. prema & naviknuti Testi",
+      "altyaziBaslik": "prema izveštaju (Dativ)",
+      "ornekSr": "Prema izveštaju, sve je spremno.",
+      "startMs": 15007,
+      "endMs": 39042,
+      "startFrame": 450,
+      "endFrame": 1171,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u30a2_tahmin",
+          "lang": "tr",
+          "text": "Türk öğrencilerin en sık yaptığı edat hâli kaymasını canlı bir örnekle yakalayıp kalıcı olarak düzeltelim.",
+          "startMs": 15007,
+          "endMs": 20502,
+          "startFrame": 450,
+          "endFrame": 615
+        },
+        {
+          "index": 4,
+          "sahneId": "u30a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Rapora göre her şey hazır hangisi? Birinci: Prema izveštaja, sve je spremno. İkinci: Prema izveštaju, sve je spremno. Düşün!",
+          "startMs": 20722,
+          "endMs": 32012,
+          "startFrame": 622,
+          "endFrame": 960
+        },
+        {
+          "index": 5,
+          "sahneId": "u30a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Prema izveštaju, sve je spremno. Eril Dativ eki {-u} olur.",
+          "startMs": 33562,
+          "endMs": 38742,
+          "startFrame": 1007,
+          "endFrame": 1162
+        }
+      ]
+    },
+    {
+      "id": "u30a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "prema (Dat) · na (Aku) · tiče (Gen)",
+      "ornekSr": "Što se tiče rezultata, zadovoljni smo.",
+      "startMs": 39042,
+      "endMs": 51340,
+      "startFrame": 1171,
+      "endFrame": 1541,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u30a2_ozet",
+          "lang": "tr",
+          "text": "Her yazılı metnini teslim etmeden önce bu beşli kontrol listesinden geçir.",
+          "startMs": 39042,
+          "endMs": 43279,
+          "startFrame": 1171,
+          "endFrame": 1298
+        },
+        {
+          "index": 7,
+          "sahneId": "u30a2_ozet",
+          "lang": "tr",
+          "text": "Tek bir yanlış hâl anlamı nadiren bozar ama doğru Dativ, Akuzativ ve Genitiv seçimi Sırpçanı doğal kılar.",
+          "startMs": 43599,
+          "endMs": 50980,
+          "startFrame": 1308,
+          "endFrame": 1529
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30a2_kopru",
+      "lang": "tr",
+      "text": "Türk öğrencilerin B1'de en çok takıldığı noktalar edat hâlleridir: prema Dativ, naviknuti se na Akuzativ ve što se tiče Genitiv alır.",
+      "startMs": 220,
+      "endMs": 9331,
+      "startFrame": 7,
+      "endFrame": 280
+    },
+    {
+      "index": 2,
+      "sahneId": "u30a2_kopru",
+      "lang": "tr",
+      "text": "Ayrıca da bih sonrası ortaç kullanmayı ve dolaylıda zamanı korumayı kontrol et.",
+      "startMs": 9571,
+      "endMs": 14707,
+      "startFrame": 287,
+      "endFrame": 441
+    },
+    {
+      "index": 3,
+      "sahneId": "u30a2_tahmin",
+      "lang": "tr",
+      "text": "Türk öğrencilerin en sık yaptığı edat hâli kaymasını canlı bir örnekle yakalayıp kalıcı olarak düzeltelim.",
+      "startMs": 15007,
+      "endMs": 20502,
+      "startFrame": 450,
+      "endFrame": 615
+    },
+    {
+      "index": 4,
+      "sahneId": "u30a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Rapora göre her şey hazır hangisi? Birinci: Prema izveštaja, sve je spremno. İkinci: Prema izveštaju, sve je spremno. Düşün!",
+      "startMs": 20722,
+      "endMs": 32012,
+      "startFrame": 622,
+      "endFrame": 960
+    },
+    {
+      "index": 5,
+      "sahneId": "u30a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Prema izveštaju, sve je spremno. Eril Dativ eki {-u} olur.",
+      "startMs": 33562,
+      "endMs": 38742,
+      "startFrame": 1007,
+      "endFrame": 1162
+    },
+    {
+      "index": 6,
+      "sahneId": "u30a2_ozet",
+      "lang": "tr",
+      "text": "Her yazılı metnini teslim etmeden önce bu beşli kontrol listesinden geçir.",
+      "startMs": 39042,
+      "endMs": 43279,
+      "startFrame": 1171,
+      "endFrame": 1298
+    },
+    {
+      "index": 7,
+      "sahneId": "u30a2_ozet",
+      "lang": "tr",
+      "text": "Tek bir yanlış hâl anlamı nadiren bozar ama doğru Dativ, Akuzativ ve Genitiv seçimi Sırpçanı doğal kılar.",
+      "startMs": 43599,
+      "endMs": 50980,
+      "startFrame": 1308,
+      "endFrame": 1529
+    }
+  ]
+}

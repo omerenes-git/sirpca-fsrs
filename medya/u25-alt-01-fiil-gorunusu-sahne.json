@@ -1,0 +1,317 @@
+{
+  "surum": 3,
+  "id": "u25-alt-01-fiil-gorunusu",
+  "unite": "unite-25",
+  "sahneler": [
+    {
+      "id": "u25a1_kopru",
+      "baslik": "1. Süreç vs Sonuç",
+      "altyaziBaslik": "nesvršeni (süreç) ↔ svršeni (bitmiş iş)",
+      "ornekSr": "Juče sam pisao mejl, a danas sam ga poslao.",
+      "startMs": 220,
+      "endMs": 15720,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "İş Fiillerinde Vid Çiftleri",
+        "etiket": "Her fiilin iki yüzü vardır",
+        "trParca": "Zaman akışı →",
+        "trFiil": "yapıyorum / yaptım bitirdim",
+        "slotlar": [
+          {
+            "metin": "pisati",
+            "alt": "süreç",
+            "rol": "acc",
+            "gosterMs": 464
+          },
+          {
+            "metin": "napisati",
+            "alt": "tamamlanmış",
+            "rol": "ok",
+            "gosterMs": 4339
+          },
+          {
+            "metin": "poslati",
+            "alt": "gönderdi bitti",
+            "rol": "warn",
+            "gosterMs": 8214
+          }
+        ],
+        "parantezBaslik": "sada / svaki dan → nesvršeni · konačno / jednom → svršeni",
+        "parantezBasMs": 11734,
+        "parantezBitMs": 14391
+      }
+    },
+    {
+      "id": "u25a1_tahmin",
+      "baslik": "2. Şimdiki Zaman Tuzağı",
+      "altyaziBaslik": "sada / upravo + nesvršeni · Aktif Tahmin",
+      "ornekSr": "Upravo pišem važan izveštaj.",
+      "startMs": 15720,
+      "endMs": 41174,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ sada ile svršeni",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Sada ",
+                "rol": "notr"
+              },
+              {
+                "metin": "napišem",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " izveštaj.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15913
+          },
+          {
+            "baslik": "✓ sada ile nesvršeni",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Sada ",
+                "rol": "notr"
+              },
+              {
+                "metin": "pišem",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " izveštaj.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18851
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Şimdi rapor yazıyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sada napišem izveštaj."
+            },
+            {
+              "id": "dogru",
+              "metin": "Sada pišem izveštaj."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Şimdi süren iş için nesvršeni: Sada pišem izveštaj.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Tamamlanmış napišem tek başına şimdiki zaman olmaz.",
+          "kilitDurum": "Cevap: Sada pišem izveštaj.",
+          "kilitMesaj": "Cevap: Sada pišem izveštaj.",
+          "soruBasMs": 22767,
+          "geriSayimBasMs": 32730,
+          "geriSayimBitMs": 34280,
+          "cevapBasMs": 34280
+        }
+      }
+    },
+    {
+      "id": "u25a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Tekrar/süreç → nesvršeni · Sonuç → svršeni",
+      "ornekSr": "Napisao sam izveštaj i poslao sam ga direktoru.",
+      "startMs": 41174,
+      "endMs": 55585,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Süreç",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "pisati · slati · potpisivati",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 41438
+          },
+          {
+            "baslik": "Sonuç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "napisati · poslati · potpisati",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 44801
+          }
+        ],
+        "ozetBaslik": "VID ALTIN KURALI",
+        "ozetGosterMs": 51382,
+        "ozetParcalar": [
+          {
+            "metin": "Süreç",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Bitmiş iş",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25a1_kopru",
+      "lang": "tr",
+      "text": "Sırpçada çoğu fiilin iki hâli vardır: devam eden süreç veya alışkanlık için nesvršeni, tek seferlik bitmiş sonuç için svršeni kullanılır.",
+      "startMs": 220,
+      "endMs": 9071
+    },
+    {
+      "index": 2,
+      "sahneId": "u25a1_kopru",
+      "lang": "tr",
+      "text": "Örneğin Svaki dan šaljem mejlove süreçtir; ama Poslao sam ugovor bitmiş bir eylemdir.",
+      "startMs": 9311,
+      "endMs": 15420
+    },
+    {
+      "index": 3,
+      "sahneId": "u25a1_tahmin",
+      "lang": "tr",
+      "text": "Özellikle şimdiki zaman ifadelerinde doğru görünüşü seçmek anlamı tamamen belirler; şimdi aktif bir tuzak kontrol edelim.",
+      "startMs": 15720,
+      "endMs": 22547
+    },
+    {
+      "index": 4,
+      "sahneId": "u25a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Şimdi rapor yazıyorum hangisi? Birinci: Sada napišem izveštaj. İkinci: Sada pišem izveštaj. Düşün!",
+      "startMs": 22767,
+      "endMs": 32730
+    },
+    {
+      "index": 5,
+      "sahneId": "u25a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Sada pišem izveštaj. Şu an devam eden iş için daima nesvršeni seçilir.",
+      "startMs": 34280,
+      "endMs": 40874
+    },
+    {
+      "index": 6,
+      "sahneId": "u25a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: svaki dan ve sada süreç fiilini, tek seferde biten sonuç ise svršeni fiilini çağırır.",
+      "startMs": 41174,
+      "endMs": 48449
+    },
+    {
+      "index": 7,
+      "sahneId": "u25a1_ozet",
+      "lang": "tr",
+      "text": "Her yeni fiili defterine tek başına değil, görünüş çiftiyle birlikte yazarak çalış: süreç ve sonuç yan yana dursun.",
+      "startMs": 48769,
+      "endMs": 55225
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Görünüş Çifti Laboratuvarı",
+    "aciklama": "Fiili ve bağlamı seç.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "pis",
+            "etiket": "yazmak"
+          },
+          {
+            "id": "slat",
+            "etiket": "göndermek"
+          }
+        ]
+      },
+      {
+        "etiket": "Bağlam",
+        "secenekler": [
+          {
+            "id": "sur",
+            "etiket": "Her gün"
+          },
+          {
+            "id": "son",
+            "etiket": "Bitti"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pis|sur": {
+        "sr": "Svaki dan pišem mejl.",
+        "cins": "eril",
+        "vurgu": "pišem",
+        "tr": "Her gün e-posta yazarım.",
+        "kural": "Tekrar → nesvršeni."
+      },
+      "pis|son": {
+        "sr": "Napisao sam mejl.",
+        "cins": "eril",
+        "vurgu": "Napisao",
+        "tr": "E-postayı yazıp bitirdim.",
+        "kural": "Sonuç → svršeni."
+      },
+      "slat|sur": {
+        "sr": "Često šaljem ponude.",
+        "cins": "disil",
+        "vurgu": "šaljem",
+        "tr": "Sık sık teklif gönderirim.",
+        "kural": "Tekrar → nesvršeni."
+      },
+      "slat|son": {
+        "sr": "Poslao sam ponudu.",
+        "cins": "disil",
+        "vurgu": "Poslao",
+        "tr": "Teklifi gönderdim.",
+        "kural": "Sonuç → svršeni."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Her gün e-posta yazıyorum.",
+        "kelimeler": [
+          "Svaki",
+          "dan",
+          "pišem",
+          "mejl."
+        ],
+        "kural": "Tekrar eden iş: nesvršeni."
+      },
+      {
+        "tr": "Sözleşmeyi dün imzaladım.",
+        "kelimeler": [
+          "Juče",
+          "sam",
+          "potpisao",
+          "ugovor."
+        ],
+        "kural": "Bitmiş tek iş: svršeni."
+      }
+    ]
+  }
+}

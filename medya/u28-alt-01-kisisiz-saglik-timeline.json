@@ -1,0 +1,189 @@
+{
+  "id": "u28-alt-01-kisisiz-saglik",
+  "unite": "unite-28",
+  "baslik": "Kişisiz sağlık kuralları (trebalo bi da se / mora se / ne sme se)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 49756,
+  "durationInFrames": 1493,
+  "sahneler": [
+    {
+      "id": "u28a1_kopru",
+      "baslik": "1. Kural Dereceleri",
+      "altyaziBaslik": "trebalo bi da se · mora se · ne sme se",
+      "ornekSr": "U bolnici mora se čuvati mir.",
+      "startMs": 220,
+      "endMs": 12221,
+      "startFrame": 7,
+      "endFrame": 367,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u28a1_kopru",
+          "lang": "tr",
+          "text": "Klinik kurallarını kişiden bağımsız söylerken üç kalıp kullanılır: trebalo bi da se, mora se ve ne sme se.",
+          "startMs": 220,
+          "endMs": 6978,
+          "startFrame": 7,
+          "endFrame": 209
+        },
+        {
+          "index": 2,
+          "sahneId": "u28a1_kopru",
+          "lang": "tr",
+          "text": "Örnek: Mora se pokazati knjižica ama Ne sme se prekinuti terapija.",
+          "startMs": 7218,
+          "endMs": 11921,
+          "startFrame": 217,
+          "endFrame": 358
+        }
+      ]
+    },
+    {
+      "id": "u28a1_tahmin",
+      "baslik": "2. ne sme se Yeri Tuzağı",
+      "altyaziBaslik": "Ne sme se (Ne se sme değil)",
+      "ornekSr": "Ne sme se piti hladna voda.",
+      "startMs": 12221,
+      "endMs": 37572,
+      "startFrame": 367,
+      "endFrame": 1127,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u28a1_tahmin",
+          "lang": "tr",
+          "text": "Olumsuzluk parçacığı ne ile fiil arasındaki bağ çok sıkıdır; se klitik yerini hemen bir örnekle sınayalım.",
+          "startMs": 12221,
+          "endMs": 18849,
+          "startFrame": 367,
+          "endFrame": 565
+        },
+        {
+          "index": 4,
+          "sahneId": "u28a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Burada sigara içilmez hangisi? Birinci: Ne se sme pušiti ovde. İkinci: Ne sme se pušiti ovde. Düşün!",
+          "startMs": 19069,
+          "endMs": 28859,
+          "startFrame": 572,
+          "endFrame": 866
+        },
+        {
+          "index": 5,
+          "sahneId": "u28a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Ne sme se pušiti ovde. Olumsuzluk ne fiille birleşik okunur, se sonra gelir.",
+          "startMs": 30409,
+          "endMs": 37272,
+          "startFrame": 912,
+          "endFrame": 1118
+        }
+      ]
+    },
+    {
+      "id": "u28a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "trebalo bi da se · mora se · ne sme se",
+      "ornekSr": "Trebalo bi da se zakaže kontrola.",
+      "startMs": 37572,
+      "endMs": 49756,
+      "startFrame": 1127,
+      "endFrame": 1493,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u28a1_ozet",
+          "lang": "tr",
+          "text": "Unutma: ne ile fiil ayrılmaz; se her zaman onların hemen ardına konur.",
+          "startMs": 37572,
+          "endMs": 42619,
+          "startFrame": 1127,
+          "endFrame": 1279
+        },
+        {
+          "index": 7,
+          "sahneId": "u28a1_ozet",
+          "lang": "tr",
+          "text": "Hastane levhaları ve hasta bilgilendirme metinlerini bu üç kalıpla okuduğunda kuralların tamamını anında kavrayabilirsin.",
+          "startMs": 42939,
+          "endMs": 49396,
+          "startFrame": 1288,
+          "endFrame": 1482
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28a1_kopru",
+      "lang": "tr",
+      "text": "Klinik kurallarını kişiden bağımsız söylerken üç kalıp kullanılır: trebalo bi da se, mora se ve ne sme se.",
+      "startMs": 220,
+      "endMs": 6978,
+      "startFrame": 7,
+      "endFrame": 209
+    },
+    {
+      "index": 2,
+      "sahneId": "u28a1_kopru",
+      "lang": "tr",
+      "text": "Örnek: Mora se pokazati knjižica ama Ne sme se prekinuti terapija.",
+      "startMs": 7218,
+      "endMs": 11921,
+      "startFrame": 217,
+      "endFrame": 358
+    },
+    {
+      "index": 3,
+      "sahneId": "u28a1_tahmin",
+      "lang": "tr",
+      "text": "Olumsuzluk parçacığı ne ile fiil arasındaki bağ çok sıkıdır; se klitik yerini hemen bir örnekle sınayalım.",
+      "startMs": 12221,
+      "endMs": 18849,
+      "startFrame": 367,
+      "endFrame": 565
+    },
+    {
+      "index": 4,
+      "sahneId": "u28a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Burada sigara içilmez hangisi? Birinci: Ne se sme pušiti ovde. İkinci: Ne sme se pušiti ovde. Düşün!",
+      "startMs": 19069,
+      "endMs": 28859,
+      "startFrame": 572,
+      "endFrame": 866
+    },
+    {
+      "index": 5,
+      "sahneId": "u28a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ne sme se pušiti ovde. Olumsuzluk ne fiille birleşik okunur, se sonra gelir.",
+      "startMs": 30409,
+      "endMs": 37272,
+      "startFrame": 912,
+      "endFrame": 1118
+    },
+    {
+      "index": 6,
+      "sahneId": "u28a1_ozet",
+      "lang": "tr",
+      "text": "Unutma: ne ile fiil ayrılmaz; se her zaman onların hemen ardına konur.",
+      "startMs": 37572,
+      "endMs": 42619,
+      "startFrame": 1127,
+      "endFrame": 1279
+    },
+    {
+      "index": 7,
+      "sahneId": "u28a1_ozet",
+      "lang": "tr",
+      "text": "Hastane levhaları ve hasta bilgilendirme metinlerini bu üç kalıpla okuduğunda kuralların tamamını anında kavrayabilirsin.",
+      "startMs": 42939,
+      "endMs": 49396,
+      "startFrame": 1288,
+      "endFrame": 1482
+    }
+  ]
+}

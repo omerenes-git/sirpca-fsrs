@@ -1,0 +1,189 @@
+{
+  "id": "u25-alt-01-fiil-gorunusu",
+  "unite": "unite-25",
+  "baslik": "Fiil Görünüşü — svršeni i nesvršeni glagoli",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 55585,
+  "durationInFrames": 1668,
+  "sahneler": [
+    {
+      "id": "u25a1_kopru",
+      "baslik": "1. Süreç vs Sonuç",
+      "altyaziBaslik": "nesvršeni (süreç) ↔ svršeni (bitmiş iş)",
+      "ornekSr": "Juče sam pisao mejl, a danas sam ga poslao.",
+      "startMs": 220,
+      "endMs": 15720,
+      "startFrame": 7,
+      "endFrame": 472,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u25a1_kopru",
+          "lang": "tr",
+          "text": "Sırpçada çoğu fiilin iki hâli vardır: devam eden süreç veya alışkanlık için nesvršeni, tek seferlik bitmiş sonuç için svršeni kullanılır.",
+          "startMs": 220,
+          "endMs": 9071,
+          "startFrame": 7,
+          "endFrame": 272
+        },
+        {
+          "index": 2,
+          "sahneId": "u25a1_kopru",
+          "lang": "tr",
+          "text": "Örneğin Svaki dan šaljem mejlove süreçtir; ama Poslao sam ugovor bitmiş bir eylemdir.",
+          "startMs": 9311,
+          "endMs": 15420,
+          "startFrame": 279,
+          "endFrame": 463
+        }
+      ]
+    },
+    {
+      "id": "u25a1_tahmin",
+      "baslik": "2. Şimdiki Zaman Tuzağı",
+      "altyaziBaslik": "sada / upravo + nesvršeni · Aktif Tahmin",
+      "ornekSr": "Upravo pišem važan izveštaj.",
+      "startMs": 15720,
+      "endMs": 41174,
+      "startFrame": 472,
+      "endFrame": 1235,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u25a1_tahmin",
+          "lang": "tr",
+          "text": "Özellikle şimdiki zaman ifadelerinde doğru görünüşü seçmek anlamı tamamen belirler; şimdi aktif bir tuzak kontrol edelim.",
+          "startMs": 15720,
+          "endMs": 22547,
+          "startFrame": 472,
+          "endFrame": 676
+        },
+        {
+          "index": 4,
+          "sahneId": "u25a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Şimdi rapor yazıyorum hangisi? Birinci: Sada napišem izveštaj. İkinci: Sada pišem izveštaj. Düşün!",
+          "startMs": 22767,
+          "endMs": 32730,
+          "startFrame": 683,
+          "endFrame": 982
+        },
+        {
+          "index": 5,
+          "sahneId": "u25a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Sada pišem izveštaj. Şu an devam eden iş için daima nesvršeni seçilir.",
+          "startMs": 34280,
+          "endMs": 40874,
+          "startFrame": 1028,
+          "endFrame": 1226
+        }
+      ]
+    },
+    {
+      "id": "u25a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Tekrar/süreç → nesvršeni · Sonuç → svršeni",
+      "ornekSr": "Napisao sam izveštaj i poslao sam ga direktoru.",
+      "startMs": 41174,
+      "endMs": 55585,
+      "startFrame": 1235,
+      "endFrame": 1668,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u25a1_ozet",
+          "lang": "tr",
+          "text": "Özetle: svaki dan ve sada süreç fiilini, tek seferde biten sonuç ise svršeni fiilini çağırır.",
+          "startMs": 41174,
+          "endMs": 48449,
+          "startFrame": 1235,
+          "endFrame": 1453
+        },
+        {
+          "index": 7,
+          "sahneId": "u25a1_ozet",
+          "lang": "tr",
+          "text": "Her yeni fiili defterine tek başına değil, görünüş çiftiyle birlikte yazarak çalış: süreç ve sonuç yan yana dursun.",
+          "startMs": 48769,
+          "endMs": 55225,
+          "startFrame": 1463,
+          "endFrame": 1657
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25a1_kopru",
+      "lang": "tr",
+      "text": "Sırpçada çoğu fiilin iki hâli vardır: devam eden süreç veya alışkanlık için nesvršeni, tek seferlik bitmiş sonuç için svršeni kullanılır.",
+      "startMs": 220,
+      "endMs": 9071,
+      "startFrame": 7,
+      "endFrame": 272
+    },
+    {
+      "index": 2,
+      "sahneId": "u25a1_kopru",
+      "lang": "tr",
+      "text": "Örneğin Svaki dan šaljem mejlove süreçtir; ama Poslao sam ugovor bitmiş bir eylemdir.",
+      "startMs": 9311,
+      "endMs": 15420,
+      "startFrame": 279,
+      "endFrame": 463
+    },
+    {
+      "index": 3,
+      "sahneId": "u25a1_tahmin",
+      "lang": "tr",
+      "text": "Özellikle şimdiki zaman ifadelerinde doğru görünüşü seçmek anlamı tamamen belirler; şimdi aktif bir tuzak kontrol edelim.",
+      "startMs": 15720,
+      "endMs": 22547,
+      "startFrame": 472,
+      "endFrame": 676
+    },
+    {
+      "index": 4,
+      "sahneId": "u25a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Şimdi rapor yazıyorum hangisi? Birinci: Sada napišem izveštaj. İkinci: Sada pišem izveštaj. Düşün!",
+      "startMs": 22767,
+      "endMs": 32730,
+      "startFrame": 683,
+      "endFrame": 982
+    },
+    {
+      "index": 5,
+      "sahneId": "u25a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Sada pišem izveštaj. Şu an devam eden iş için daima nesvršeni seçilir.",
+      "startMs": 34280,
+      "endMs": 40874,
+      "startFrame": 1028,
+      "endFrame": 1226
+    },
+    {
+      "index": 6,
+      "sahneId": "u25a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: svaki dan ve sada süreç fiilini, tek seferde biten sonuç ise svršeni fiilini çağırır.",
+      "startMs": 41174,
+      "endMs": 48449,
+      "startFrame": 1235,
+      "endFrame": 1453
+    },
+    {
+      "index": 7,
+      "sahneId": "u25a1_ozet",
+      "lang": "tr",
+      "text": "Her yeni fiili defterine tek başına değil, görünüş çiftiyle birlikte yazarak çalış: süreç ve sonuç yan yana dursun.",
+      "startMs": 48769,
+      "endMs": 55225,
+      "startFrame": 1463,
+      "endFrame": 1657
+    }
+  ]
+}

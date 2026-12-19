@@ -1,0 +1,189 @@
+{
+  "id": "u25-alt-02-pasif-yapi",
+  "unite": "unite-25",
+  "baslik": "Edilgen Yapı (Pasif) — biti + trpni pridev (-n / -t)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51720,
+  "durationInFrames": 1552,
+  "sahneler": [
+    {
+      "id": "u25a2_donusum",
+      "baslik": "1. -n ve -t Ortaçları",
+      "altyaziBaslik": "biti + trpni pridev · özneyle cinsiyet uyumu",
+      "ornekSr": "Sastanak je završen, a ponuda je poslata.",
+      "startMs": 220,
+      "endMs": 13263,
+      "startFrame": 7,
+      "endFrame": 398,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u25a2_donusum",
+          "lang": "tr",
+          "text": "Sırpçada edilgen yapı biti ile edilgen ortağın birleşimidir: çoğu fiil {-n}, bazıları ise {-t} alır.",
+          "startMs": 220,
+          "endMs": 6912,
+          "startFrame": 7,
+          "endFrame": 207
+        },
+        {
+          "index": 2,
+          "sahneId": "u25a2_donusum",
+          "lang": "tr",
+          "text": "Cinsiyet uyumu şarttır: Ugovor je potpisan, Ponuda je poslata ve Pismo je napisano.",
+          "startMs": 7152,
+          "endMs": 12963,
+          "startFrame": 215,
+          "endFrame": 389
+        }
+      ]
+    },
+    {
+      "id": "u25a2_tahmin",
+      "baslik": "2. Cinsiyet Uyumu Tuzağı",
+      "altyaziBaslik": "dişil özne → -na / -ta · Aktif Tahmin",
+      "ornekSr": "Ponuda je poslata jutros.",
+      "startMs": 13263,
+      "endMs": 36914,
+      "startFrame": 398,
+      "endFrame": 1107,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u25a2_tahmin",
+          "lang": "tr",
+          "text": "Resmî yazışmalarda en sık yapılan hata edilgen ortacın cinsiyet ekini unutmaktır; hemen tek bir örnekle sınayalım.",
+          "startMs": 13263,
+          "endMs": 20053,
+          "startFrame": 398,
+          "endFrame": 602
+        },
+        {
+          "index": 4,
+          "sahneId": "u25a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Teklif gönderildi hangisi? Birinci: Ponuda je poslat. İkinci: Ponuda je poslata. Düşün!",
+          "startMs": 20273,
+          "endMs": 29242,
+          "startFrame": 608,
+          "endFrame": 877
+        },
+        {
+          "index": 5,
+          "sahneId": "u25a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Ponuda je poslata. Özne dişil olunca ortaç {-ta} veya {-na} olur.",
+          "startMs": 30792,
+          "endMs": 36614,
+          "startFrame": 924,
+          "endFrame": 1098
+        }
+      ]
+    },
+    {
+      "id": "u25a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "je potpisan · je poslata · je napisano",
+      "ornekSr": "Projekat je uspešno završen.",
+      "startMs": 36914,
+      "endMs": 51720,
+      "startFrame": 1107,
+      "endFrame": 1552,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u25a2_ozet",
+          "lang": "tr",
+          "text": "Özetle: pasif kurarken önce öznenin cinsiyetine bak, sonra je potpisan / je poslata uyumunu yap.",
+          "startMs": 36914,
+          "endMs": 43592,
+          "startFrame": 1107,
+          "endFrame": 1308
+        },
+        {
+          "index": 7,
+          "sahneId": "u25a2_ozet",
+          "lang": "tr",
+          "text": "Özne erilse tekil ek kısa kalır, dişilse sonuna mutlaka -na veya -ta gelir; kontrol etmek bir saniye sürer.",
+          "startMs": 43912,
+          "endMs": 51360,
+          "startFrame": 1317,
+          "endFrame": 1541
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada edilgen yapı biti ile edilgen ortağın birleşimidir: çoğu fiil {-n}, bazıları ise {-t} alır.",
+      "startMs": 220,
+      "endMs": 6912,
+      "startFrame": 7,
+      "endFrame": 207
+    },
+    {
+      "index": 2,
+      "sahneId": "u25a2_donusum",
+      "lang": "tr",
+      "text": "Cinsiyet uyumu şarttır: Ugovor je potpisan, Ponuda je poslata ve Pismo je napisano.",
+      "startMs": 7152,
+      "endMs": 12963,
+      "startFrame": 215,
+      "endFrame": 389
+    },
+    {
+      "index": 3,
+      "sahneId": "u25a2_tahmin",
+      "lang": "tr",
+      "text": "Resmî yazışmalarda en sık yapılan hata edilgen ortacın cinsiyet ekini unutmaktır; hemen tek bir örnekle sınayalım.",
+      "startMs": 13263,
+      "endMs": 20053,
+      "startFrame": 398,
+      "endFrame": 602
+    },
+    {
+      "index": 4,
+      "sahneId": "u25a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Teklif gönderildi hangisi? Birinci: Ponuda je poslat. İkinci: Ponuda je poslata. Düşün!",
+      "startMs": 20273,
+      "endMs": 29242,
+      "startFrame": 608,
+      "endFrame": 877
+    },
+    {
+      "index": 5,
+      "sahneId": "u25a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ponuda je poslata. Özne dişil olunca ortaç {-ta} veya {-na} olur.",
+      "startMs": 30792,
+      "endMs": 36614,
+      "startFrame": 924,
+      "endFrame": 1098
+    },
+    {
+      "index": 6,
+      "sahneId": "u25a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: pasif kurarken önce öznenin cinsiyetine bak, sonra je potpisan / je poslata uyumunu yap.",
+      "startMs": 36914,
+      "endMs": 43592,
+      "startFrame": 1107,
+      "endFrame": 1308
+    },
+    {
+      "index": 7,
+      "sahneId": "u25a2_ozet",
+      "lang": "tr",
+      "text": "Özne erilse tekil ek kısa kalır, dişilse sonuna mutlaka -na veya -ta gelir; kontrol etmek bir saniye sürer.",
+      "startMs": 43912,
+      "endMs": 51360,
+      "startFrame": 1317,
+      "endFrame": 1541
+    }
+  ]
+}

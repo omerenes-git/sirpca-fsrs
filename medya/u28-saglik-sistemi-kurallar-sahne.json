@@ -1,0 +1,455 @@
+{
+  "surum": 3,
+  "id": "u28-saglik-sistemi-kurallar",
+  "unite": "unite-28",
+  "sahneler": [
+    {
+      "id": "u28_kural_kopru",
+      "baslik": "1. Kişisiz Sağlık Kuralları",
+      "altyaziBaslik": "trebalo bi da se · mora se · ne sme se",
+      "ornekSr": "Zdravstvena knjižica mora se overiti pre pregleda.",
+      "startMs": 220,
+      "endMs": 16631,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Klinik Kuralları Üçlüsü",
+        "etiket": "Kişisiz ton: da se / se + 3. tekil",
+        "trParca": "Yapılmalı / Yasak →",
+        "trFiil": "mora se / ne sme se",
+        "slotlar": [
+          {
+            "metin": "trebalo bi",
+            "alt": "nazik öneri",
+            "rol": "acc",
+            "gosterMs": 446
+          },
+          {
+            "metin": "mora se",
+            "alt": "zorunlu kural",
+            "rol": "warn",
+            "gosterMs": 4719
+          },
+          {
+            "metin": "ne sme se",
+            "alt": "kesin yasak",
+            "rol": "bad",
+            "gosterMs": 8992
+          }
+        ],
+        "parantezBaslik": "Örnek: Ne sme se preskočiti doza. · Mora se pokazati uput.",
+        "parantezBasMs": 12939,
+        "parantezBitMs": 15400
+      }
+    },
+    {
+      "id": "u28_karsit_donusum",
+      "baslik": "2. Karşıtlık: Mada/Iako…, ipak…",
+      "altyaziBaslik": "Karşıtlığı güçlendirmek için ikinci parçada ipak",
+      "ornekSr": "Iako je pregled kratak, ipak je veoma važan.",
+      "startMs": 16631,
+      "endMs": 29317,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Yumuşak → Vurgulu Karşıtlık",
+        "durumlar": [
+          {
+            "ms": 16631,
+            "etiket": "Mada / Iako",
+            "aciklama": "İlk cümlede karşıt koşulu açar.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Iako je skupo,",
+                "alt": "pahalı olsa da",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Mada čekamo,",
+                "alt": "beklesek de",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "ms": 22974,
+            "etiket": "+ ipak (yine de)",
+            "aciklama": "Ana cümlede ipak vurguyu netleştirir.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "ipak je korisno.",
+                "alt": "yine de faydalı",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "ipak ostajemo.",
+                "alt": "yine de kalıyoruz",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u28_tice_tahmin",
+      "baslik": "3. Što se tiče + Genitiv Tuzağı",
+      "altyaziBaslik": "Konu öne çıkarma · Genitiv zorunlu · Aktif Tahmin",
+      "ornekSr": "Što se tiče terapije, osećam se mnogo bolje.",
+      "startMs": 29317,
+      "endMs": 55932,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Yalın hâl bırakmak",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Što se tiče ",
+                "rol": "notr"
+              },
+              {
+                "metin": "terapija",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ", bolje je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 29501
+          },
+          {
+            "baslik": "✓ Genitiv -e/-a eki",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Što se tiče ",
+                "rol": "notr"
+              },
+              {
+                "metin": "terapije",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ", bolje je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 32304
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Tedaviye gelince daha iyiyim\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Što se tiče terapija, bolje sam."
+            },
+            {
+              "id": "dogru",
+              "metin": "Što se tiče terapije, bolje sam."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Što se tiče her zaman Genitiv alır: terapije.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! terapija yalın hâldir; Genitiv biçimi terapije gerekir.",
+          "kilitDurum": "Cevap: Što se tiče terapije, bolje sam.",
+          "kilitMesaj": "Cevap: Što se tiče terapije, bolje sam.",
+          "soruBasMs": 35121,
+          "geriSayimBasMs": 47017,
+          "geriSayimBitMs": 48567,
+          "cevapBasMs": 48567
+        }
+      }
+    },
+    {
+      "id": "u28_ako_zaman",
+      "baslik": "4. Šta učiniti ako…? Kalıbı",
+      "altyaziBaslik": "Bilgi rehberi ve acil durum başlıkları",
+      "ornekSr": "Šta učiniti ako se stanje naglo pogorša?",
+      "startMs": 55932,
+      "endMs": 68790,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Acil Durum Adımları",
+        "etiket": "Soru kalıbı → net yönerge",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "Šta učiniti",
+            "ornekSr": "ne yapmalı",
+            "gosterMs": 56116
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "ako...",
+            "ornekSr": "eğer (koşul)",
+            "gosterMs": 58871
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "bad",
+            "etiket": "pozovite 194",
+            "ornekSr": "acil hattı ara",
+            "gosterMs": 61626
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "odmorite se",
+            "ornekSr": "dinlen",
+            "gosterMs": 64382
+          }
+        ]
+      }
+    },
+    {
+      "id": "u28_ozet",
+      "baslik": "5. Ünite 28 Özeti",
+      "altyaziBaslik": "mora se · iako… ipak · što se tiče + Gen · šta učiniti ako",
+      "ornekSr": "Što se tiče pregleda, uput mora se doneti ujutru.",
+      "startMs": 68790,
+      "endMs": 81435,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Kurallar",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "trebalo bi da se · mora se · ne sme se",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 69022
+          },
+          {
+            "baslik": "Söylem",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "iako…, ipak… · što se tiče + Gen · šta učiniti ako…?",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 71972
+          }
+        ],
+        "ozetBaslik": "SAĞLIK SİSTEMİ B1 SETİ",
+        "ozetGosterMs": 77747,
+        "ozetParcalar": [
+          {
+            "metin": "mora se",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "iako… ipak",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "što se tiče",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28_kural_kopru",
+      "lang": "tr",
+      "text": "Hastane ve eczane dilinde kişisiz kurallar çok sık kullanılır: tavsiye için trebalo bi da se, zorunluluk için mora se ve yasak için ne sme se.",
+      "startMs": 220,
+      "endMs": 9423
+    },
+    {
+      "index": 2,
+      "sahneId": "u28_kural_kopru",
+      "lang": "tr",
+      "text": "Kural cümlesinde özneyi anmadan net bilgi veririz: Pre pregleda mora se pokazati knjižica i ne sme se kasniti.",
+      "startMs": 9663,
+      "endMs": 16311
+    },
+    {
+      "index": 3,
+      "sahneId": "u28_karsit_donusum",
+      "lang": "tr",
+      "text": "Karşıtlık bildirirken Iako ya da Mada ile açtığımız cümleyi ikinci yarıda ipak ile güçlendirebiliriz.",
+      "startMs": 16631,
+      "endMs": 24168
+    },
+    {
+      "index": 4,
+      "sahneId": "u28_karsit_donusum",
+      "lang": "tr",
+      "text": "Örneği dinle: Iako je pregled kratak, ipak je veoma važan za zdravlje.",
+      "startMs": 24408,
+      "endMs": 28997
+    },
+    {
+      "index": 5,
+      "sahneId": "u28_tice_tahmin",
+      "lang": "tr",
+      "text": "Konuşmada konuyu başa taşırken Što se tiče kullanılır ve arkasından mutlaka Genitiv gelir.",
+      "startMs": 29317,
+      "endMs": 34901
+    },
+    {
+      "index": 6,
+      "sahneId": "u28_tice_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Tedaviye gelince daha iyiyim hangisi? Birinci: Što se tiče terapija, bolje sam. İkinci: Što se tiče terapije, bolje sam. Düşün!",
+      "startMs": 35121,
+      "endMs": 47017
+    },
+    {
+      "index": 7,
+      "sahneId": "u28_tice_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Što se tiče terapije, bolje sam. Dişil {-a} isimler Genitivde {-e} olur.",
+      "startMs": 48567,
+      "endMs": 55612
+    },
+    {
+      "index": 8,
+      "sahneId": "u28_ako_zaman",
+      "lang": "tr",
+      "text": "Bilgilendirici metinlerde ve doktor broşürlerinde Šta učiniti ako kalıbı yönlendirici başlık görevi görür.",
+      "startMs": 55932,
+      "endMs": 62369
+    },
+    {
+      "index": 9,
+      "sahneId": "u28_ako_zaman",
+      "lang": "tr",
+      "text": "Örnek: Šta učiniti ako se stanje pogorša? Odmah pozovite hitnu pomoć.",
+      "startMs": 62609,
+      "endMs": 68470
+    },
+    {
+      "index": 10,
+      "sahneId": "u28_ozet",
+      "lang": "tr",
+      "text": "Ünite 28 ile Sırpça sağlık sisteminde kural anlatmayı, konuyu öne çekmeyi ve acil soru kurmayı pekiştirdin.",
+      "startMs": 68790,
+      "endMs": 75334
+    },
+    {
+      "index": 11,
+      "sahneId": "u28_ozet",
+      "lang": "tr",
+      "text": "Unutma: što se tiče hep Genitiv alır; karşıtlığı ipak ile vurgulayabilirsin!",
+      "startMs": 75574,
+      "endMs": 81075
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sağlık Kuralları Laboratuvarı",
+    "aciklama": "Yapıyı ve klinik durumu seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "kural",
+            "etiket": "Kural"
+          },
+          {
+            "id": "tice",
+            "etiket": "Što se tiče"
+          }
+        ]
+      },
+      {
+        "etiket": "Durum",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Sevk / İlaç"
+          },
+          {
+            "id": "2",
+            "etiket": "Sigorta"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "kural|1": {
+        "sr": "Mora se uzeti uput od lekara.",
+        "cins": "eril",
+        "vurgu": "Mora se",
+        "tr": "Doktordan sevk alınmalı.",
+        "kural": "Kişisiz zorunluluk."
+      },
+      "kural|2": {
+        "sr": "Ne sme se kasniti na kontrolu.",
+        "cins": "disil",
+        "vurgu": "Ne sme se",
+        "tr": "Kontrole geç kalınmamalı.",
+        "kural": "Kişisiz yasak."
+      },
+      "tice|1": {
+        "sr": "Što se tiče terapije, ide dobro.",
+        "cins": "disil",
+        "vurgu": "terapije",
+        "tr": "Tedaviye gelince iyi gidiyor.",
+        "kural": "Dişil Genitiv -e."
+      },
+      "tice|2": {
+        "sr": "Što se tiče osiguranja, važi ovde.",
+        "cins": "notr",
+        "vurgu": "osiguranja",
+        "tr": "Sigortaya gelince burada geçerli.",
+        "kural": "Nötr Genitiv -a."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sigortaya gelince burada geçerli.",
+        "kelimeler": [
+          "Što",
+          "se",
+          "tiče",
+          "osiguranja,",
+          "važi",
+          "ovde."
+        ],
+        "kural": "što se tiče + Genitiv."
+      },
+      {
+        "tr": "İlaç dozu atlanmamalı.",
+        "kelimeler": [
+          "Ne",
+          "sme",
+          "se",
+          "preskočiti",
+          "doza."
+        ],
+        "kural": "Kişisiz yasak ne sme se."
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "surum": 3,
+  "id": "u26-alt-03-anonim-pasif",
+  "unite": "unite-26",
+  "sahneler": [
+    {
+      "id": "u26a3_kopru",
+      "baslik": "1. Özne Olmadan Aktarım",
+      "altyaziBaslik": "3. tekil fiil + se + da",
+      "ornekSr": "Smatra se da je obrazovanje ključno.",
+      "startMs": 220,
+      "endMs": 13367,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Anonim Pasif Kalıpları",
+        "etiket": "Kim söyledi? Genel olarak…",
+        "trParca": "-dığı düşünülüyor →",
+        "trFiil": "smatra se da",
+        "slotlar": [
+          {
+            "metin": "smatra se",
+            "alt": "düşünülüyor",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "tvrdi se",
+            "alt": "iddia ediliyor",
+            "rol": "warn",
+            "gosterMs": 3713
+          },
+          {
+            "metin": "govori se",
+            "alt": "söyleniyor",
+            "rol": "ok",
+            "gosterMs": 7000
+          }
+        ],
+        "parantezBaslik": "Tümü 3. tekil çekimli + se (klitik 2. konumda)",
+        "parantezBasMs": 9986,
+        "parantezBitMs": 12240
+      }
+    },
+    {
+      "id": "u26a3_tahmin",
+      "baslik": "2. se Klitik Yeri Tuzağı",
+      "altyaziBaslik": "Smatra se da (Se smatra değil) · Aktif Tahmin",
+      "ornekSr": "Govori se da će cene pasti.",
+      "startMs": 13367,
+      "endMs": 39166,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ se cümle başında",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Se govori",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " da će pasti.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13570
+          },
+          {
+            "baslik": "✓ se 2. konumda",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Govori se",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " da će pasti.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16656
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Fiyatların düşeceği söyleniyor\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Se govori da će cene pasti."
+            },
+            {
+              "id": "dogru",
+              "metin": "Govori se da će cene pasti."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Wackernagel gereği se ikinci konumda: Govori se da...",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! se klitiktir, asla cümle başında duramaz.",
+          "kilitDurum": "Cevap: Govori se da će cene pasti.",
+          "kilitMesaj": "Cevap: Govori se da će cene pasti.",
+          "soruBasMs": 20312,
+          "geriSayimBasMs": 31232,
+          "geriSayimBitMs": 32782,
+          "cevapBasMs": 32782
+        }
+      }
+    },
+    {
+      "id": "u26a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "smatra se da · tvrdi se da · govori se da",
+      "ornekSr": "Tvrdi se da je sistem bezbedan.",
+      "startMs": 39166,
+      "endMs": 51151,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Fiiller",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "smatra se · tvrdi se · govori se",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 39386
+          },
+          {
+            "baslik": "Bağlaç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "her zaman + da + tam cümle",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 42182
+          }
+        ],
+        "ozetBaslik": "ANONİM PASİF FORMÜLÜ",
+        "ozetGosterMs": 47655,
+        "ozetParcalar": [
+          {
+            "metin": "3. tekil",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "se (2. sıra)",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "da",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26a3_kopru",
+      "lang": "tr",
+      "text": "Gazete dilinde kimin konuştuğu önemli değilse üçüncü tekil fiile se eklenir: smatra se, tvrdi se, govori se.",
+      "startMs": 220,
+      "endMs": 7412
+    },
+    {
+      "index": 2,
+      "sahneId": "u26a3_kopru",
+      "lang": "tr",
+      "text": "Ardından da bağlacı gelir; se ise cümlenin ikinci konumunu asla bırakmaz.",
+      "startMs": 7652,
+      "endMs": 13067
+    },
+    {
+      "index": 3,
+      "sahneId": "u26a3_tahmin",
+      "lang": "tr",
+      "text": "Anonim pasif kalıpları kısa olsa da se klitik yerini şaşırdığında cümle hemen yapay duyulur; şimdi kontrol edelim.",
+      "startMs": 13367,
+      "endMs": 20092
+    },
+    {
+      "index": 4,
+      "sahneId": "u26a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fiyatların düşeceği söyleniyor hangisi? Birinci: Se govori da će cene pasti. İkinci: Govori se da će cene pasti. Düşün!",
+      "startMs": 20312,
+      "endMs": 31232
+    },
+    {
+      "index": 5,
+      "sahneId": "u26a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Govori se da će cene pasti. Klitik se her zaman ikinci sıradadır.",
+      "startMs": 32782,
+      "endMs": 38866
+    },
+    {
+      "index": 6,
+      "sahneId": "u26a3_ozet",
+      "lang": "tr",
+      "text": "Bu üç kalıp haberleri ve yorumları doğal Sırpçayla özetlemenin en kısa yoludur.",
+      "startMs": 39166,
+      "endMs": 43590
+    },
+    {
+      "index": 7,
+      "sahneId": "u26a3_ozet",
+      "lang": "tr",
+      "text": "Bu kalıplar nesnel yorum yaparken çok işe yarar; klitik se her zaman ilk vurgulu sözcüğün hemen ardından gelir.",
+      "startMs": 43910,
+      "endMs": 50791
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Anonim Pasif Seçici",
+    "aciklama": "Fiili ve devamını seç.",
+    "gruplar": [
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "sm",
+            "etiket": "smatra se"
+          },
+          {
+            "id": "tv",
+            "etiket": "tvrdi se"
+          }
+        ]
+      },
+      {
+        "etiket": "İddia",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "doğru"
+          },
+          {
+            "id": "2",
+            "etiket": "büyüyecek"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "sm|1": {
+        "sr": "Smatra se da je vest tačna.",
+        "cins": "disil",
+        "vurgu": "Smatra se",
+        "tr": "Haberin doğru olduğu düşünülüyor.",
+        "kural": "Genel kanı kalıbı."
+      },
+      "sm|2": {
+        "sr": "Smatra se da će grad rasti.",
+        "cins": "eril",
+        "vurgu": "Smatra se",
+        "tr": "Şehrin büyüyeceği düşünülüyor.",
+        "kural": "da + Futur I."
+      },
+      "tv|1": {
+        "sr": "Tvrdi se da je vest tačna.",
+        "cins": "disil",
+        "vurgu": "Tvrdi se",
+        "tr": "Haberin doğru olduğu iddia ediliyor.",
+        "kural": "tvrditi = iddia etmek."
+      },
+      "tv|2": {
+        "sr": "Tvrdi se da će grad rasti.",
+        "cins": "eril",
+        "vurgu": "Tvrdi se",
+        "tr": "Şehrin büyüyeceği iddia ediliyor.",
+        "kural": "Anonim iddia."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Haberin doğru olduğu düşünülüyor.",
+        "kelimeler": [
+          "Smatra",
+          "se",
+          "da",
+          "je",
+          "vest",
+          "tačna."
+        ],
+        "kural": "se 2. konumda."
+      },
+      {
+        "tr": "Fiyatların düşeceği söyleniyor.",
+        "kelimeler": [
+          "Govori",
+          "se",
+          "da",
+          "će",
+          "cene",
+          "pasti."
+        ],
+        "kural": "govori se + da."
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "id": "u29-kultur-karmasik-relativ",
+  "unite": "unite-29",
+  "baslik": "Kültür (B1): Karmaşık İlgi Zamirleri, to što, naviknuti se na ve toliko…, da…",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 76242,
+  "durationInFrames": 2288,
+  "sahneler": [
+    {
+      "id": "u29_rel_kopru",
+      "baslik": "1. Edatlı İlgi Zamirleri",
+      "altyaziBaslik": "u kojoj · sa kojom · od kojeg",
+      "ornekSr": "Grad u kojem živim poznat je po festivalima.",
+      "startMs": 220,
+      "endMs": 16386,
+      "startFrame": 7,
+      "endFrame": 492,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u29_rel_kopru",
+          "lang": "tr",
+          "text": "Kültür ve seyahat cümlelerinde ilgi zamiri edatla birlikte çekilir: yer için u kojoj, birliktelik için sa kojom, kaynak için od kojeg.",
+          "startMs": 220,
+          "endMs": 8751,
+          "startFrame": 7,
+          "endFrame": 263
+        },
+        {
+          "index": 2,
+          "sahneId": "u29_rel_kopru",
+          "lang": "tr",
+          "text": "Cinsiyet öndeki isimden, hâl ise yan cümledeki edattan gelir: Grad u kojem živim ve Kafana u kojoj sedimo.",
+          "startMs": 8991,
+          "endMs": 16066,
+          "startFrame": 270,
+          "endFrame": 482
+        }
+      ]
+    },
+    {
+      "id": "u29_tosto_donusum",
+      "baslik": "2. to što ve toliko…, da…",
+      "altyaziBaslik": "Soyut durumu niteleme ve sonuç vurgusu",
+      "ornekSr": "Sviđa mi se to što su ljudi toliko topli da se lako navikneš.",
+      "startMs": 16386,
+      "endMs": 27905,
+      "startFrame": 492,
+      "endFrame": 837,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u29_tosto_donusum",
+          "lang": "tr",
+          "text": "Bir tek nesneyi değil tüm bir durumu beğenirken Sviđa mi se to što kalıbını kullan.",
+          "startMs": 16386,
+          "endMs": 21346,
+          "startFrame": 492,
+          "endFrame": 640
+        },
+        {
+          "index": 4,
+          "sahneId": "u29_tosto_donusum",
+          "lang": "tr",
+          "text": "Yoğunluk ve sonucunu bağlamak için virgüllü toliko …, da … kurulur: Toliko je lepo da želim da ostanem.",
+          "startMs": 21586,
+          "endMs": 27585,
+          "startFrame": 648,
+          "endFrame": 828
+        }
+      ]
+    },
+    {
+      "id": "u29_navik_tahmin",
+      "baslik": "3. naviknuti se na + Akuzativ",
+      "altyaziBaslik": "na sonrası hareket/yönelme Akuzativ · Aktif Tahmin",
+      "ornekSr": "Navikao sam se na domaću kafu.",
+      "startMs": 27905,
+      "endMs": 52097,
+      "startFrame": 837,
+      "endFrame": 1563,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u29_navik_tahmin",
+          "lang": "tr",
+          "text": "Bir kültüre veya alışkanlığa alışmak naviknuti se na ile kurulur ve daima Akuzativ ister.",
+          "startMs": 27905,
+          "endMs": 33849,
+          "startFrame": 837,
+          "endFrame": 1015
+        },
+        {
+          "index": 6,
+          "sahneId": "u29_navik_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Kahveye alıştım hangisi? Birinci: Navikao sam se na kafi. İkinci: Navikao sam se na kafu. Düşün!",
+          "startMs": 34069,
+          "endMs": 43728,
+          "startFrame": 1022,
+          "endFrame": 1312
+        },
+        {
+          "index": 7,
+          "sahneId": "u29_navik_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Navikao sam se na kafu. Dişil isim na ile Akuzativ {-u} alır.",
+          "startMs": 45278,
+          "endMs": 51777,
+          "startFrame": 1358,
+          "endFrame": 1553
+        }
+      ]
+    },
+    {
+      "id": "u29_kiyas_zaman",
+      "baslik": "4. Kültür Karşılaştırması",
+      "altyaziBaslik": "drugačije nego u · kao u · što se tiče",
+      "ornekSr": "U Srbiji je doručak drugačiji nego u Turskoj.",
+      "startMs": 52097,
+      "endMs": 64413,
+      "startFrame": 1563,
+      "endFrame": 1932,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u29_kiyas_zaman",
+          "lang": "tr",
+          "text": "Türkiye ve Sırbistan kültürlerini kıyaslarken kao u benzerlik, drugačije nego u ise fark anlatır.",
+          "startMs": 52097,
+          "endMs": 58657,
+          "startFrame": 1563,
+          "endFrame": 1760
+        },
+        {
+          "index": 9,
+          "sahneId": "u29_kiyas_zaman",
+          "lang": "tr",
+          "text": "Örneği duy: Kafana je kao u starom filmu, ali praznici su drugačiji nego u Turskoj.",
+          "startMs": 58897,
+          "endMs": 64093,
+          "startFrame": 1767,
+          "endFrame": 1923
+        }
+      ]
+    },
+    {
+      "id": "u29_ozet",
+      "baslik": "5. Ünite 29 Özeti",
+      "altyaziBaslik": "u kojoj · to što · naviknuti se na · toliko…, da…",
+      "ornekSr": "Uživam u kulturi na koju sam se brzo navikao.",
+      "startMs": 64413,
+      "endMs": 76242,
+      "startFrame": 1932,
+      "endFrame": 2288,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u29_ozet",
+          "lang": "tr",
+          "text": "Ünite 29 ile kültür deneyimini zengin, doğal ve bağlantılı Sırpça cümlelerle anlatabilirsin.",
+          "startMs": 64413,
+          "endMs": 69931,
+          "startFrame": 1932,
+          "endFrame": 2098
+        },
+        {
+          "index": 11,
+          "sahneId": "u29_ozet",
+          "lang": "tr",
+          "text": "Unutma: edatlı koji hâlini edattan alır, naviknuti se na hep Akuzativ ister!",
+          "startMs": 70171,
+          "endMs": 75882,
+          "startFrame": 2105,
+          "endFrame": 2276
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29_rel_kopru",
+      "lang": "tr",
+      "text": "Kültür ve seyahat cümlelerinde ilgi zamiri edatla birlikte çekilir: yer için u kojoj, birliktelik için sa kojom, kaynak için od kojeg.",
+      "startMs": 220,
+      "endMs": 8751,
+      "startFrame": 7,
+      "endFrame": 263
+    },
+    {
+      "index": 2,
+      "sahneId": "u29_rel_kopru",
+      "lang": "tr",
+      "text": "Cinsiyet öndeki isimden, hâl ise yan cümledeki edattan gelir: Grad u kojem živim ve Kafana u kojoj sedimo.",
+      "startMs": 8991,
+      "endMs": 16066,
+      "startFrame": 270,
+      "endFrame": 482
+    },
+    {
+      "index": 3,
+      "sahneId": "u29_tosto_donusum",
+      "lang": "tr",
+      "text": "Bir tek nesneyi değil tüm bir durumu beğenirken Sviđa mi se to što kalıbını kullan.",
+      "startMs": 16386,
+      "endMs": 21346,
+      "startFrame": 492,
+      "endFrame": 640
+    },
+    {
+      "index": 4,
+      "sahneId": "u29_tosto_donusum",
+      "lang": "tr",
+      "text": "Yoğunluk ve sonucunu bağlamak için virgüllü toliko …, da … kurulur: Toliko je lepo da želim da ostanem.",
+      "startMs": 21586,
+      "endMs": 27585,
+      "startFrame": 648,
+      "endFrame": 828
+    },
+    {
+      "index": 5,
+      "sahneId": "u29_navik_tahmin",
+      "lang": "tr",
+      "text": "Bir kültüre veya alışkanlığa alışmak naviknuti se na ile kurulur ve daima Akuzativ ister.",
+      "startMs": 27905,
+      "endMs": 33849,
+      "startFrame": 837,
+      "endFrame": 1015
+    },
+    {
+      "index": 6,
+      "sahneId": "u29_navik_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kahveye alıştım hangisi? Birinci: Navikao sam se na kafi. İkinci: Navikao sam se na kafu. Düşün!",
+      "startMs": 34069,
+      "endMs": 43728,
+      "startFrame": 1022,
+      "endFrame": 1312
+    },
+    {
+      "index": 7,
+      "sahneId": "u29_navik_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Navikao sam se na kafu. Dişil isim na ile Akuzativ {-u} alır.",
+      "startMs": 45278,
+      "endMs": 51777,
+      "startFrame": 1358,
+      "endFrame": 1553
+    },
+    {
+      "index": 8,
+      "sahneId": "u29_kiyas_zaman",
+      "lang": "tr",
+      "text": "Türkiye ve Sırbistan kültürlerini kıyaslarken kao u benzerlik, drugačije nego u ise fark anlatır.",
+      "startMs": 52097,
+      "endMs": 58657,
+      "startFrame": 1563,
+      "endFrame": 1760
+    },
+    {
+      "index": 9,
+      "sahneId": "u29_kiyas_zaman",
+      "lang": "tr",
+      "text": "Örneği duy: Kafana je kao u starom filmu, ali praznici su drugačiji nego u Turskoj.",
+      "startMs": 58897,
+      "endMs": 64093,
+      "startFrame": 1767,
+      "endFrame": 1923
+    },
+    {
+      "index": 10,
+      "sahneId": "u29_ozet",
+      "lang": "tr",
+      "text": "Ünite 29 ile kültür deneyimini zengin, doğal ve bağlantılı Sırpça cümlelerle anlatabilirsin.",
+      "startMs": 64413,
+      "endMs": 69931,
+      "startFrame": 1932,
+      "endFrame": 2098
+    },
+    {
+      "index": 11,
+      "sahneId": "u29_ozet",
+      "lang": "tr",
+      "text": "Unutma: edatlı koji hâlini edattan alır, naviknuti se na hep Akuzativ ister!",
+      "startMs": 70171,
+      "endMs": 75882,
+      "startFrame": 2105,
+      "endFrame": 2276
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u26-alt-02-bilgi-kaynagi",
+  "unite": "unite-26",
+  "baslik": "Bilgi Kaynağı — prema + Dativ, po + Lokativ",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 50281,
+  "durationInFrames": 1509,
+  "sahneler": [
+    {
+      "id": "u26a2_donusum",
+      "baslik": "1. prema vs po",
+      "altyaziBaslik": "prema + Dativ · po + Lokativ",
+      "ornekSr": "Prema zvaničnim podacima, inflacija pada.",
+      "startMs": 220,
+      "endMs": 11096,
+      "startFrame": 7,
+      "endFrame": 333,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u26a2_donusum",
+          "lang": "tr",
+          "text": "Bir habere dayanırken prema ardından Dativ gelir: prema izveštaju veya prema podacima.",
+          "startMs": 220,
+          "endMs": 6386,
+          "startFrame": 7,
+          "endFrame": 192
+        },
+        {
+          "index": 2,
+          "sahneId": "u26a2_donusum",
+          "lang": "tr",
+          "text": "Kendi görüşünü verirken po ve Lokativ kullan: po mom mišljenju.",
+          "startMs": 6626,
+          "endMs": 10796,
+          "startFrame": 199,
+          "endFrame": 324
+        }
+      ]
+    },
+    {
+      "id": "u26a2_tahmin",
+      "baslik": "2. prema + Dativ Tuzağı",
+      "altyaziBaslik": "prema izveštaju (izveštaj değil) · Aktif Tahmin",
+      "ornekSr": "Prema izveštaju, sastanak počinje u deset.",
+      "startMs": 11096,
+      "endMs": 36679,
+      "startFrame": 333,
+      "endFrame": 1100,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u26a2_tahmin",
+          "lang": "tr",
+          "text": "Türkçede edatlar isimden sonra geldiği için Sırpçada edat sonrası hâl ekini atlamak çok yaygındır; hemen deneyelim.",
+          "startMs": 11096,
+          "endMs": 17543,
+          "startFrame": 333,
+          "endFrame": 526
+        },
+        {
+          "index": 4,
+          "sahneId": "u26a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Rapora göre her şey doğru hangisi? Birinci: Prema izveštaj, sve je tačno. İkinci: Prema izveštaju, sve je tačno. Düşün!",
+          "startMs": 17763,
+          "endMs": 28962,
+          "startFrame": 533,
+          "endFrame": 869
+        },
+        {
+          "index": 5,
+          "sahneId": "u26a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Prema izveštaju, sve je tačno. Eril isimler Dativde {-u} eki alır.",
+          "startMs": 30512,
+          "endMs": 36379,
+          "startFrame": 915,
+          "endFrame": 1091
+        }
+      ]
+    },
+    {
+      "id": "u26a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "prema + Dativ · po + Lokativ",
+      "ornekSr": "Po mom mišljenju, prema vestima, plan je dobar.",
+      "startMs": 36679,
+      "endMs": 50281,
+      "startFrame": 1100,
+      "endFrame": 1509,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u26a2_ozet",
+          "lang": "tr",
+          "text": "Özetle: kaynak verince prema Dativ, görüş bildirince po Lokativ kullanmayı alışkanlık yap.",
+          "startMs": 36679,
+          "endMs": 42979,
+          "startFrame": 1100,
+          "endFrame": 1289
+        },
+        {
+          "index": 7,
+          "sahneId": "u26a2_ozet",
+          "lang": "tr",
+          "text": "Günlük haber özetlerken prema izveštaju ve po mom mišljenju kalıpları kaynağını net ve güvenilir gösterir.",
+          "startMs": 43299,
+          "endMs": 49921,
+          "startFrame": 1299,
+          "endFrame": 1498
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26a2_donusum",
+      "lang": "tr",
+      "text": "Bir habere dayanırken prema ardından Dativ gelir: prema izveštaju veya prema podacima.",
+      "startMs": 220,
+      "endMs": 6386,
+      "startFrame": 7,
+      "endFrame": 192
+    },
+    {
+      "index": 2,
+      "sahneId": "u26a2_donusum",
+      "lang": "tr",
+      "text": "Kendi görüşünü verirken po ve Lokativ kullan: po mom mišljenju.",
+      "startMs": 6626,
+      "endMs": 10796,
+      "startFrame": 199,
+      "endFrame": 324
+    },
+    {
+      "index": 3,
+      "sahneId": "u26a2_tahmin",
+      "lang": "tr",
+      "text": "Türkçede edatlar isimden sonra geldiği için Sırpçada edat sonrası hâl ekini atlamak çok yaygındır; hemen deneyelim.",
+      "startMs": 11096,
+      "endMs": 17543,
+      "startFrame": 333,
+      "endFrame": 526
+    },
+    {
+      "index": 4,
+      "sahneId": "u26a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Rapora göre her şey doğru hangisi? Birinci: Prema izveštaj, sve je tačno. İkinci: Prema izveštaju, sve je tačno. Düşün!",
+      "startMs": 17763,
+      "endMs": 28962,
+      "startFrame": 533,
+      "endFrame": 869
+    },
+    {
+      "index": 5,
+      "sahneId": "u26a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Prema izveštaju, sve je tačno. Eril isimler Dativde {-u} eki alır.",
+      "startMs": 30512,
+      "endMs": 36379,
+      "startFrame": 915,
+      "endFrame": 1091
+    },
+    {
+      "index": 6,
+      "sahneId": "u26a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: kaynak verince prema Dativ, görüş bildirince po Lokativ kullanmayı alışkanlık yap.",
+      "startMs": 36679,
+      "endMs": 42979,
+      "startFrame": 1100,
+      "endFrame": 1289
+    },
+    {
+      "index": 7,
+      "sahneId": "u26a2_ozet",
+      "lang": "tr",
+      "text": "Günlük haber özetlerken prema izveštaju ve po mom mišljenju kalıpları kaynağını net ve güvenilir gösterir.",
+      "startMs": 43299,
+      "endMs": 49921,
+      "startFrame": 1299,
+      "endFrame": 1498
+    }
+  ]
+}

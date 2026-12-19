@@ -1,0 +1,189 @@
+{
+  "id": "u27-alt-04-sebep-yapilari",
+  "unite": "unite-27",
+  "baslik": "Sebep yapıları — zbog, zahvaljujući, usled, jer",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 55425,
+  "durationInFrames": 1663,
+  "sahneler": [
+    {
+      "id": "u27a4_zaman",
+      "baslik": "1. Edat mı, Bağlaç mı?",
+      "altyaziBaslik": "zbog/usled (Gen) · zahvaljujući (Dat) · jer (cümle)",
+      "ornekSr": "Otkazali smo izlet zbog kiše, jer je bio jak vetar.",
+      "startMs": 220,
+      "endMs": 15657,
+      "startFrame": 7,
+      "endFrame": 470,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u27a4_zaman",
+          "lang": "tr",
+          "text": "Sebep bir isimse edat seç: olumsuzda zbog veya resmî usled Genitiv alır, olumluda zahvaljujući Dativ alır.",
+          "startMs": 220,
+          "endMs": 8550,
+          "startFrame": 7,
+          "endFrame": 256
+        },
+        {
+          "index": 2,
+          "sahneId": "u27a4_zaman",
+          "lang": "tr",
+          "text": "Tam bir cümle geliyorsa bağlaç gerekir: cümle içinde jer, başta ise zato što veya pošto.",
+          "startMs": 8790,
+          "endMs": 15357,
+          "startFrame": 264,
+          "endFrame": 461
+        }
+      ]
+    },
+    {
+      "id": "u27a4_tahmin",
+      "baslik": "2. zbog vs jer Tuzağı",
+      "altyaziBaslik": "Fiil varsa jer/zato što, isim varsa zbog",
+      "ornekSr": "Ne izlazim jer pada kiša.",
+      "startMs": 15657,
+      "endMs": 41096,
+      "startFrame": 470,
+      "endFrame": 1233,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u27a4_tahmin",
+          "lang": "tr",
+          "text": "Sebep ifadelerinde edat ile bağlaç arasındaki tek fark arkadan bir isim mi yoksa çekimli tam cümle mi geldiğidir.",
+          "startMs": 15657,
+          "endMs": 21830,
+          "startFrame": 470,
+          "endFrame": 655
+        },
+        {
+          "index": 4,
+          "sahneId": "u27a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yağmur yağdığı için çıkmıyorum hangisi? Birinci: Ne izlazim zbog pada kiša. İkinci: Ne izlazim jer pada kiša. Düşün!",
+          "startMs": 22050,
+          "endMs": 32531,
+          "startFrame": 662,
+          "endFrame": 976
+        },
+        {
+          "index": 5,
+          "sahneId": "u27a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Ne izlazim jer pada kiša. İsimse zbog kiše, cümleyse jer pada kiša.",
+          "startMs": 34081,
+          "endMs": 40796,
+          "startFrame": 1022,
+          "endFrame": 1224
+        }
+      ]
+    },
+    {
+      "id": "u27a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "zbog/usled + Gen · zahvaljujući + Dat · jer + cümle",
+      "ornekSr": "Usled suše cene su porasle.",
+      "startMs": 41096,
+      "endMs": 55425,
+      "startFrame": 1233,
+      "endFrame": 1663,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u27a4_ozet",
+          "lang": "tr",
+          "text": "Önce arkadan isim mi fiil mi geldiğine bak; sonra olumlu veya olumsuz tona göre edatı seç.",
+          "startMs": 41096,
+          "endMs": 46263,
+          "startFrame": 1233,
+          "endFrame": 1388
+        },
+        {
+          "index": 7,
+          "sahneId": "u27a4_ozet",
+          "lang": "tr",
+          "text": "Yazarken her sebep öbeğini bir kez denetle: isim varsa zbog veya zahvaljujući, fiil varsa jer ya da zato što.",
+          "startMs": 46583,
+          "endMs": 55065,
+          "startFrame": 1397,
+          "endFrame": 1652
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27a4_zaman",
+      "lang": "tr",
+      "text": "Sebep bir isimse edat seç: olumsuzda zbog veya resmî usled Genitiv alır, olumluda zahvaljujući Dativ alır.",
+      "startMs": 220,
+      "endMs": 8550,
+      "startFrame": 7,
+      "endFrame": 256
+    },
+    {
+      "index": 2,
+      "sahneId": "u27a4_zaman",
+      "lang": "tr",
+      "text": "Tam bir cümle geliyorsa bağlaç gerekir: cümle içinde jer, başta ise zato što veya pošto.",
+      "startMs": 8790,
+      "endMs": 15357,
+      "startFrame": 264,
+      "endFrame": 461
+    },
+    {
+      "index": 3,
+      "sahneId": "u27a4_tahmin",
+      "lang": "tr",
+      "text": "Sebep ifadelerinde edat ile bağlaç arasındaki tek fark arkadan bir isim mi yoksa çekimli tam cümle mi geldiğidir.",
+      "startMs": 15657,
+      "endMs": 21830,
+      "startFrame": 470,
+      "endFrame": 655
+    },
+    {
+      "index": 4,
+      "sahneId": "u27a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yağmur yağdığı için çıkmıyorum hangisi? Birinci: Ne izlazim zbog pada kiša. İkinci: Ne izlazim jer pada kiša. Düşün!",
+      "startMs": 22050,
+      "endMs": 32531,
+      "startFrame": 662,
+      "endFrame": 976
+    },
+    {
+      "index": 5,
+      "sahneId": "u27a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ne izlazim jer pada kiša. İsimse zbog kiše, cümleyse jer pada kiša.",
+      "startMs": 34081,
+      "endMs": 40796,
+      "startFrame": 1022,
+      "endFrame": 1224
+    },
+    {
+      "index": 6,
+      "sahneId": "u27a4_ozet",
+      "lang": "tr",
+      "text": "Önce arkadan isim mi fiil mi geldiğine bak; sonra olumlu veya olumsuz tona göre edatı seç.",
+      "startMs": 41096,
+      "endMs": 46263,
+      "startFrame": 1233,
+      "endFrame": 1388
+    },
+    {
+      "index": 7,
+      "sahneId": "u27a4_ozet",
+      "lang": "tr",
+      "text": "Yazarken her sebep öbeğini bir kez denetle: isim varsa zbog veya zahvaljujući, fiil varsa jer ya da zato što.",
+      "startMs": 46583,
+      "endMs": 55065,
+      "startFrame": 1397,
+      "endFrame": 1652
+    }
+  ]
+}

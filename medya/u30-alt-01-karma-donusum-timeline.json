@@ -1,0 +1,189 @@
+{
+  "id": "u30-alt-01-karma-donusum",
+  "unite": "unite-30",
+  "baslik": "Karma dönüşüm (pasif, şart, da bih, relatif)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51323,
+  "durationInFrames": 1540,
+  "sahneler": [
+    {
+      "id": "u30a1_donusum",
+      "baslik": "1. Dörtlü Dönüşüm Zinciri",
+      "altyaziBaslik": "pasif · şart · da bih · relatif",
+      "ornekSr": "Članak koji je napisan pomaže nam da bismo razumeli.",
+      "startMs": 220,
+      "endMs": 12657,
+      "startFrame": 7,
+      "endFrame": 380,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u30a1_donusum",
+          "lang": "tr",
+          "text": "Yarıyıl dönüşümünde dört yapıyı karıştırmadan kurmayı dene: pasif, ilgi zamiri, şart ve amaç.",
+          "startMs": 220,
+          "endMs": 5841,
+          "startFrame": 7,
+          "endFrame": 175
+        },
+        {
+          "index": 2,
+          "sahneId": "u30a1_donusum",
+          "lang": "tr",
+          "text": "Aynı kökü yan yana gör: Da učim, znao bih şarttır; Učim da bih znao ise amaçtır.",
+          "startMs": 6081,
+          "endMs": 12357,
+          "startFrame": 182,
+          "endFrame": 371
+        }
+      ]
+    },
+    {
+      "id": "u30a1_tahmin",
+      "baslik": "2. Şart vs Amaç Tuzağı",
+      "altyaziBaslik": "Da + prezent (şart) vs da bih + -l (amaç)",
+      "ornekSr": "Da imam vremena, čitao bih više.",
+      "startMs": 12657,
+      "endMs": 38172,
+      "startFrame": 380,
+      "endFrame": 1145,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u30a1_tahmin",
+          "lang": "tr",
+          "text": "Aynı kökten kurulan şart ve amaç yapıları dışarıdan benzer görünür; işlev farkını tek soruda netleştirelim.",
+          "startMs": 12657,
+          "endMs": 18708,
+          "startFrame": 380,
+          "endFrame": 561
+        },
+        {
+          "index": 4,
+          "sahneId": "u30a1_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Vaktim olsa daha çok okurdum hangisi? Birinci: Da bih imao vremena, čitao bih. İkinci: Da imam vremena, čitao bih. Düşün!",
+          "startMs": 18928,
+          "endMs": 30587,
+          "startFrame": 568,
+          "endFrame": 918
+        },
+        {
+          "index": 5,
+          "sahneId": "u30a1_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Da imam vremena, čitao bih. Amaçla şartı asla karıştırma.",
+          "startMs": 32137,
+          "endMs": 37872,
+          "startFrame": 964,
+          "endFrame": 1136
+        }
+      ]
+    },
+    {
+      "id": "u30a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pasif · relativ · II. şart · da bih",
+      "ornekSr": "Knjiga koju sam kupio je prevedena.",
+      "startMs": 38172,
+      "endMs": 51323,
+      "startFrame": 1145,
+      "endFrame": 1540,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u30a1_ozet",
+          "lang": "tr",
+          "text": "Özetle: yapıyı seçmeden önce cümlenin işlevini adlandır: pasif, niteleme, şart veya amaç.",
+          "startMs": 38172,
+          "endMs": 43983,
+          "startFrame": 1145,
+          "endFrame": 1319
+        },
+        {
+          "index": 7,
+          "sahneId": "u30a1_ozet",
+          "lang": "tr",
+          "text": "B1 yarıyılında bu dört dönüşümü hızlıca yapabildiğinde okuma ve yazma metinlerini zahmetsizce yeniden kurabilirsin.",
+          "startMs": 44303,
+          "endMs": 50963,
+          "startFrame": 1329,
+          "endFrame": 1529
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30a1_donusum",
+      "lang": "tr",
+      "text": "Yarıyıl dönüşümünde dört yapıyı karıştırmadan kurmayı dene: pasif, ilgi zamiri, şart ve amaç.",
+      "startMs": 220,
+      "endMs": 5841,
+      "startFrame": 7,
+      "endFrame": 175
+    },
+    {
+      "index": 2,
+      "sahneId": "u30a1_donusum",
+      "lang": "tr",
+      "text": "Aynı kökü yan yana gör: Da učim, znao bih şarttır; Učim da bih znao ise amaçtır.",
+      "startMs": 6081,
+      "endMs": 12357,
+      "startFrame": 182,
+      "endFrame": 371
+    },
+    {
+      "index": 3,
+      "sahneId": "u30a1_tahmin",
+      "lang": "tr",
+      "text": "Aynı kökten kurulan şart ve amaç yapıları dışarıdan benzer görünür; işlev farkını tek soruda netleştirelim.",
+      "startMs": 12657,
+      "endMs": 18708,
+      "startFrame": 380,
+      "endFrame": 561
+    },
+    {
+      "index": 4,
+      "sahneId": "u30a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Vaktim olsa daha çok okurdum hangisi? Birinci: Da bih imao vremena, čitao bih. İkinci: Da imam vremena, čitao bih. Düşün!",
+      "startMs": 18928,
+      "endMs": 30587,
+      "startFrame": 568,
+      "endFrame": 918
+    },
+    {
+      "index": 5,
+      "sahneId": "u30a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Da imam vremena, čitao bih. Amaçla şartı asla karıştırma.",
+      "startMs": 32137,
+      "endMs": 37872,
+      "startFrame": 964,
+      "endFrame": 1136
+    },
+    {
+      "index": 6,
+      "sahneId": "u30a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: yapıyı seçmeden önce cümlenin işlevini adlandır: pasif, niteleme, şart veya amaç.",
+      "startMs": 38172,
+      "endMs": 43983,
+      "startFrame": 1145,
+      "endFrame": 1319
+    },
+    {
+      "index": 7,
+      "sahneId": "u30a1_ozet",
+      "lang": "tr",
+      "text": "B1 yarıyılında bu dört dönüşümü hızlıca yapabildiğinde okuma ve yazma metinlerini zahmetsizce yeniden kurabilirsin.",
+      "startMs": 44303,
+      "endMs": 50963,
+      "startFrame": 1329,
+      "endFrame": 1529
+    }
+  ]
+}

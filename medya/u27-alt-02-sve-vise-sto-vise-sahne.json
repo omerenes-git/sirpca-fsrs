@@ -1,0 +1,334 @@
+{
+  "surum": 3,
+  "id": "u27-alt-02-sve-vise-sto-vise",
+  "unite": "unite-27",
+  "sahneler": [
+    {
+      "id": "u27a2_donusum",
+      "baslik": "1. Artış ve Orantı",
+      "altyaziBaslik": "sve + karşılaştırma · što…, to…",
+      "ornekSr": "Sve više ljudi vozi bicikl.",
+      "startMs": 220,
+      "endMs": 13305,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Değişim Kalıpları",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "sve više / manje",
+            "aciklama": "Tek yönlü artış veya azalış.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "sve više sunca",
+                "alt": "giderek çok",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "sve manje kiše",
+                "alt": "giderek az",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 6762,
+            "etiket": "što više…, to…",
+            "aciklama": "İki şeyin birlikte değişimi.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Što više učimo,",
+                "alt": "ne kadar çok",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "to bolje pričamo.",
+                "alt": "o kadar iyi",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u27a2_tahmin",
+      "baslik": "2. Genitiv Miktar Tuzağı",
+      "altyaziBaslik": "sve više + Genitiv",
+      "ornekSr": "U gradu je sve manje drveća.",
+      "startMs": 13305,
+      "endMs": 38315,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ sve više + yalın isim",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ima sve više ",
+                "rol": "notr"
+              },
+              {
+                "metin": "automobili",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13504
+          },
+          {
+            "baslik": "✓ sve više + Genitiv",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ima sve više ",
+                "rol": "notr"
+              },
+              {
+                "metin": "automobila",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16528
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Giderek daha çok araba var\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ima sve više automobili."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ima sve više automobila."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! više miktar bildirdiği için çoğul Genitiv: automobila.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! sve više sonrası isim Genitiv alır: automobila.",
+          "kilitDurum": "Cevap: Ima sve više automobila.",
+          "kilitMesaj": "Cevap: Ima sve više automobila.",
+          "soruBasMs": 20485,
+          "geriSayimBasMs": 30810,
+          "geriSayimBitMs": 32360,
+          "cevapBasMs": 32360
+        }
+      }
+    },
+    {
+      "id": "u27a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "sve više/manje + Gen · što…, to…",
+      "ornekSr": "Što manje trošimo struju, to je bolje.",
+      "startMs": 38315,
+      "endMs": 52418,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Tek yön",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "sve više / sve manje + Genitiv",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38574
+          },
+          {
+            "baslik": "Orantı",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "što više…, to više / to manje…",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41864
+          }
+        ],
+        "ozetBaslik": "ORANTI FORMÜLÜ",
+        "ozetGosterMs": 48305,
+        "ozetParcalar": [
+          {
+            "metin": "sve više",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "što…, to…",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27a2_donusum",
+      "lang": "tr",
+      "text": "Sürekli artan bir eğilim için sve više, azalan için sve manje ve ardından çoğul Genitiv gelir.",
+      "startMs": 220,
+      "endMs": 6569
+    },
+    {
+      "index": 2,
+      "sahneId": "u27a2_donusum",
+      "lang": "tr",
+      "text": "Orantı kurarken što ve to çifti virgülle ayrılır: Što više učimo, to bolje pričamo.",
+      "startMs": 6809,
+      "endMs": 13005
+    },
+    {
+      "index": 3,
+      "sahneId": "u27a2_tahmin",
+      "lang": "tr",
+      "text": "Miktar belirten sve više ve sve manje kalıplarından sonra isim yalın değil çoğul Genitiv hâlinde olmalıdır.",
+      "startMs": 13305,
+      "endMs": 20265
+    },
+    {
+      "index": 4,
+      "sahneId": "u27a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Giderek daha çok araba var hangisi? Birinci: Ima sve više automobili. İkinci: Ima sve više automobila. Düşün!",
+      "startMs": 20485,
+      "endMs": 30810
+    },
+    {
+      "index": 5,
+      "sahneId": "u27a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ima sve više automobila. Miktar zarfı her zaman Genitiv ister.",
+      "startMs": 32360,
+      "endMs": 38015
+    },
+    {
+      "index": 6,
+      "sahneId": "u27a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: tek artışta sve više ve Genitiv, iki değişken arasında ise što …, to … kur.",
+      "startMs": 38315,
+      "endMs": 44310
+    },
+    {
+      "index": 7,
+      "sahneId": "u27a2_ozet",
+      "lang": "tr",
+      "text": "Grafik ve istatistik yorumlarken sve više eğilimi, što…, to… ise iki değişken arasındaki orantıyı doğrudan verir.",
+      "startMs": 44630,
+      "endMs": 52058
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Orantı Laboratuvarı",
+    "aciklama": "Kalıbı ve konuyu seç.",
+    "gruplar": [
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "sve",
+            "etiket": "sve više/manje"
+          },
+          {
+            "id": "sto",
+            "etiket": "što…, to…"
+          }
+        ]
+      },
+      {
+        "etiket": "Tema",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Enerji"
+          },
+          {
+            "id": "2",
+            "etiket": "Çalışma"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "sve|1": {
+        "sr": "Sve manje ljudi koristi ugalj.",
+        "cins": "eril",
+        "vurgu": "Sve manje",
+        "tr": "Giderek daha az insan kömür kullanıyor.",
+        "kural": "Genitiv ljudi."
+      },
+      "sve|2": {
+        "sr": "Sve više studenata uči srpski.",
+        "cins": "eril",
+        "vurgu": "Sve više",
+        "tr": "Giderek daha çok öğrenci Sırpça öğreniyor.",
+        "kural": "Genitiv studenata."
+      },
+      "sto|1": {
+        "sr": "Što više štedimo, to manje plaćamo.",
+        "cins": "eril",
+        "vurgu": "Što više",
+        "tr": "Ne kadar çok tasarruf edersek o kadar az öderiz.",
+        "kural": "Orantı çifti."
+      },
+      "sto|2": {
+        "sr": "Što više vežbamo, to bolje znamo.",
+        "cins": "eril",
+        "vurgu": "to bolje",
+        "tr": "Ne kadar çok çalışırsak o kadar iyi biliriz.",
+        "kural": "Karşılaştırmalı to."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Giderek daha çok insan bisiklet sürüyor.",
+        "kelimeler": [
+          "Sve",
+          "više",
+          "ljudi",
+          "vozi",
+          "bicikl."
+        ],
+        "kural": "sve više + Gen."
+      },
+      {
+        "tr": "Ne kadar çok çalışırsak o kadar iyi.",
+        "kelimeler": [
+          "Što",
+          "više",
+          "radimo,",
+          "to",
+          "je",
+          "bolje."
+        ],
+        "kural": "što…, to…"
+      }
+    ]
+  }
+}

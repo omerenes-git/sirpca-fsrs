@@ -1,0 +1,481 @@
+{
+  "surum": 3,
+  "id": "u26-medya-relativ-dolayli",
+  "unite": "unite-26",
+  "sahneler": [
+    {
+      "id": "u26_relativ_kopru",
+      "baslik": "1. İlgi Zamiri (koji/koja/koje)",
+      "altyaziBaslik": "Cinsiyet ve sayıya göre ilgi zamiri",
+      "ornekSr": "Članak koji čitam je veoma važan.",
+      "startMs": 220,
+      "endMs": 13448,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "İki Cümleyi Tek Cümleye Bağla",
+        "etiket": "Nitelik ismin cinsiyetine uyar",
+        "trParca": "Okuduğum makale →",
+        "trFiil": "koji / koja / koje",
+        "slotlar": [
+          {
+            "metin": "koji",
+            "alt": "eril (članak)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "koja",
+            "alt": "dişil (vest)",
+            "rol": "ok",
+            "gosterMs": 3846
+          },
+          {
+            "metin": "koje",
+            "alt": "nötr (pismo)",
+            "rol": "warn",
+            "gosterMs": 7290
+          }
+        ],
+        "parantezBaslik": "Canlı eril Akuzativde: kojeg (čovek kojeg vidim)",
+        "parantezBasMs": 10472,
+        "parantezBitMs": 12456
+      }
+    },
+    {
+      "id": "u26_kaynak_donusum",
+      "baslik": "2. Bilgi Kaynağı ve Anonim Pasif",
+      "altyaziBaslik": "prema + Dativ · po + Lokativ · smatra se da",
+      "ornekSr": "Prema rečima stručnjaka, smatra se da je vest tačna.",
+      "startMs": 13448,
+      "endMs": 28258,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Medya Atıf Yapıları",
+        "durumlar": [
+          {
+            "ms": 13448,
+            "etiket": "Kaynak Bildirme",
+            "aciklama": "prema + Dativ (göre) · po + Lokativ (görüşüne göre).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Prema izveštaju",
+                "alt": "prema + Dativ",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Po mom mišljenju",
+                "alt": "po + Lokativ",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 20853,
+            "etiket": "Anonim Pasif",
+            "aciklama": "Kimliği belirtmeden genel görüş: smatra se / tvrdi se / govori se da.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Smatra se da...",
+                "alt": "düşünülüyor ki",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Tvrdi se da...",
+                "alt": "iddia ediliyor ki",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u26_dolayli_tahmin",
+      "baslik": "3. Dolaylı Anlatım Tuzağı",
+      "altyaziBaslik": "rekao je da + orijinal zaman · Aktif Tahmin",
+      "ornekSr": "Novinar je rekao da piše novi članak.",
+      "startMs": 28258,
+      "endMs": 52614,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ İngilizce gibi zaman kaydırma",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Rekao je da ",
+                "rol": "notr"
+              },
+              {
+                "metin": "je pisao",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " (şimdi için)",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28426
+          },
+          {
+            "baslik": "✓ Orijinal zamanı koru",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Rekao je da ",
+                "rol": "notr"
+              },
+              {
+                "metin": "piše",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " novi članak.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 30976
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Yarın geleceğini söyledi\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Rekao je da bi došao sutra."
+            },
+            {
+              "id": "dogru",
+              "metin": "Rekao je da će doći sutra."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Sırpça dolaylı anlatımda orijinal zaman korunur: će doći.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Gelecek aktarılırken Futur I korunur: će doći.",
+          "kilitDurum": "Cevap: Rekao je da će doći sutra.",
+          "kilitMesaj": "Cevap: Rekao je da će doći sutra.",
+          "soruBasMs": 34093,
+          "geriSayimBasMs": 44365,
+          "geriSayimBitMs": 45915,
+          "cevapBasMs": 45915
+        }
+      }
+    },
+    {
+      "id": "u26_yapi_zaman",
+      "baslik": "4. Haber Cümlesi Hattı",
+      "altyaziBaslik": "Kaynak → Anonim pasif → Relativ → Dolaylı aktarım",
+      "ornekSr": "Prema medijima, govori se da je film koji gledamo nagrađen.",
+      "startMs": 52614,
+      "endMs": 67009,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Güvenilir Haber Kurma Adımları",
+        "etiket": "Kaynak → Görüş → Nitelik → Aktarım",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "prema",
+            "ornekSr": "Dativ kaynak",
+            "gosterMs": 52820
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "smatra se",
+            "ornekSr": "genel kanı",
+            "gosterMs": 55904
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "ok",
+            "etiket": "koji/a/e",
+            "ornekSr": "nitelik eki",
+            "gosterMs": 58989
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "acc",
+            "etiket": "izjavio je da",
+            "ornekSr": "alıntı zaman",
+            "gosterMs": 62074
+          }
+        ]
+      }
+    },
+    {
+      "id": "u26_ozet",
+      "baslik": "5. Ünite 26 Özeti",
+      "altyaziBaslik": "koji/a/e · prema/po · smatra se · rekao je da",
+      "ornekSr": "Ministar je izjavio da će nova mera važiti od ponedeljka.",
+      "startMs": 67009,
+      "endMs": 78805,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "İlgi & Atıf",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "koji / koja / koje · prema + Dat · po + Lok",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 67225
+          },
+          {
+            "baslik": "Aktarım",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "smatra se da · rekao je da + orijinal zaman",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 69978
+          }
+        ],
+        "ozetBaslik": "MEDYA & AKTARIM SETİ",
+        "ozetGosterMs": 75364,
+        "ozetParcalar": [
+          {
+            "metin": "koji/a/e",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "prema + Dat",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "smatra se",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "rekao je da",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26_relativ_kopru",
+      "lang": "tr",
+      "text": "Haber dilinde iki cümleyi ilgi zamiri bağlar: eril isim için koji, dişil için koja, nötr için koje kullanılır.",
+      "startMs": 220,
+      "endMs": 7694
+    },
+    {
+      "index": 2,
+      "sahneId": "u26_relativ_kopru",
+      "lang": "tr",
+      "text": "Örnekleri duy: Članak koji čitam, Vest koju slušam ve Pismo koje pišem.",
+      "startMs": 7934,
+      "endMs": 13128
+    },
+    {
+      "index": 3,
+      "sahneId": "u26_kaynak_donusum",
+      "lang": "tr",
+      "text": "Bilgi kaynağı verirken prema her zaman Dativ alır: prema izveštaju; po ise Lokativ alır: po mom mišljenju.",
+      "startMs": 13448,
+      "endMs": 20579
+    },
+    {
+      "index": 4,
+      "sahneId": "u26_kaynak_donusum",
+      "lang": "tr",
+      "text": "Kimin söylediğini anmadan haber aktarmak için smatra se da, tvrdi se da ve govori se da kalıpları kullanılır.",
+      "startMs": 20819,
+      "endMs": 27938
+    },
+    {
+      "index": 5,
+      "sahneId": "u26_dolayli_tahmin",
+      "lang": "tr",
+      "text": "Sırpça dolaylı anlatımda İngilizcedeki gibi zaman kaydırma yapılmaz; özgün konuşmanın zamanı korunur.",
+      "startMs": 28258,
+      "endMs": 33873
+    },
+    {
+      "index": 6,
+      "sahneId": "u26_dolayli_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın geleceğini söyledi hangisi? Birinci: Rekao je da bi došao sutra. İkinci: Rekao je da će doći sutra. Düşün!",
+      "startMs": 34093,
+      "endMs": 44365
+    },
+    {
+      "index": 7,
+      "sahneId": "u26_dolayli_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Rekao je da će doći sutra. Sözün aslındaki Futur I aynen kalır.",
+      "startMs": 45915,
+      "endMs": 52294
+    },
+    {
+      "index": 8,
+      "sahneId": "u26_yapi_zaman",
+      "lang": "tr",
+      "text": "Tek bir haber cümlesinde dört yapıyı zincirleyebilirsin: prema ile kaynağı aç, smatra se da ile genel yargıyı kur.",
+      "startMs": 52614,
+      "endMs": 59935
+    },
+    {
+      "index": 9,
+      "sahneId": "u26_yapi_zaman",
+      "lang": "tr",
+      "text": "Ardından koji ile ismi nitele ve izjavio je da ile özgün açıklamayı zaman değiştirmeden aktar.",
+      "startMs": 60175,
+      "endMs": 66689
+    },
+    {
+      "index": 10,
+      "sahneId": "u26_ozet",
+      "lang": "tr",
+      "text": "Ünite 26 ile Sırpça haber okurken ve görüş aktarırken gereken dört temel aracı öğrendin.",
+      "startMs": 67009,
+      "endMs": 72574
+    },
+    {
+      "index": 11,
+      "sahneId": "u26_ozet",
+      "lang": "tr",
+      "text": "Unutma: prema Dativ alır, koji cinsiyete uyar ve dolaylı anlatımda zaman değişmez!",
+      "startMs": 72814,
+      "endMs": 78445
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Medya Cümle Laboratuvarı",
+    "aciklama": "Yapıyı ve zamanı seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "rel",
+            "etiket": "Relativ"
+          },
+          {
+            "id": "atf",
+            "etiket": "Kaynak"
+          },
+          {
+            "id": "akt",
+            "etiket": "Aktarım"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "A"
+          },
+          {
+            "id": "2",
+            "etiket": "B"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "rel|1": {
+        "sr": "Članak koji čitam je dug.",
+        "cins": "eril",
+        "vurgu": "koji",
+        "tr": "Okuduğum makale uzun.",
+        "kural": "Eril Nominativ/Akuzativ."
+      },
+      "rel|2": {
+        "sr": "Vest koju slušam je važna.",
+        "cins": "disil",
+        "vurgu": "koju",
+        "tr": "Dinlediğim haber önemli.",
+        "kural": "Dişil Akuzativ koju."
+      },
+      "atf|1": {
+        "sr": "Prema izveštaju, broj raste.",
+        "cins": "eril",
+        "vurgu": "Prema izveštaju",
+        "tr": "Rapora göre sayı artıyor.",
+        "kural": "prema + Dativ."
+      },
+      "atf|2": {
+        "sr": "Po mom mišljenju, to je tačno.",
+        "cins": "notr",
+        "vurgu": "Po mom mišljenju",
+        "tr": "Bence bu doğru.",
+        "kural": "po + Lokativ."
+      },
+      "akt|1": {
+        "sr": "Rekao je da čita vesti.",
+        "cins": "eril",
+        "vurgu": "da čita",
+        "tr": "Haberleri okuduğunu söyledi.",
+        "kural": "Orijinal şimdiki zaman."
+      },
+      "akt|2": {
+        "sr": "Izjavio je da će doći sutra.",
+        "cins": "eril",
+        "vurgu": "da će doći",
+        "tr": "Yarın geleceğini açıkladı.",
+        "kural": "Orijinal gelecek zaman."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Rapora göre haber doğru.",
+        "kelimeler": [
+          "Prema",
+          "izveštaju,",
+          "vest",
+          "je",
+          "tačna."
+        ],
+        "kural": "prema + Dativ izveštaju."
+      },
+      {
+        "tr": "Yarın geleceğini söyledi.",
+        "kelimeler": [
+          "Rekao",
+          "je",
+          "da",
+          "će",
+          "doći",
+          "sutra."
+        ],
+        "kural": "Orijinal Futur I korunur."
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "surum": 3,
+  "id": "u29-alt-01-karmasik-relativ",
+  "unite": "unite-29",
+  "sahneler": [
+    {
+      "id": "u29a1_kopru",
+      "baslik": "1. Edat + koji",
+      "altyaziBaslik": "Edat hangi hâli isterse koji ona geçer",
+      "ornekSr": "Prijateljica sa kojom pričam živi u Nišu.",
+      "startMs": 220,
+      "endMs": 11450,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Üç Yaygın Edat",
+        "etiket": "u (Lok) · sa (Ins) · od (Gen)",
+        "trParca": "Konuştuğum →",
+        "trFiil": "sa kojom / u kojoj",
+        "slotlar": [
+          {
+            "metin": "u kojoj",
+            "alt": "Lokativ (d)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "sa kojom",
+            "alt": "Instr. (d)",
+            "rol": "ok",
+            "gosterMs": 3204
+          },
+          {
+            "metin": "od kojeg",
+            "alt": "Genitiv (e)",
+            "rol": "warn",
+            "gosterMs": 6011
+          }
+        ],
+        "parantezBaslik": "Eril: u kojem · sa kojim · od kojeg",
+        "parantezBasMs": 8562,
+        "parantezBitMs": 10487
+      }
+    },
+    {
+      "id": "u29a1_tahmin",
+      "baslik": "2. sa kojom Tuzağı",
+      "altyaziBaslik": "sa + Instrumental dişil -om",
+      "ornekSr": "Koleginica sa kojom radim je ljubazna.",
+      "startMs": 11450,
+      "endMs": 34389,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Edatla yalın koja",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Žena ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa koja",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " radim.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11633
+          },
+          {
+            "baslik": "✓ Instrumental sa kojom",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Žena ",
+                "rol": "notr"
+              },
+              {
+                "metin": "sa kojom",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " radim.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14409
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Birlikte çalıştığım kadın\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Žena sa koja radim."
+            },
+            {
+              "id": "dogru",
+              "metin": "Žena sa kojom radim."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! sa edatı Instrumental ister: sa kojom.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Edat sonrası yalın koja kalamaz; sa kojom olur.",
+          "kilitDurum": "Cevap: Žena sa kojom radim.",
+          "kilitMesaj": "Cevap: Žena sa kojom radim.",
+          "soruBasMs": 18028,
+          "geriSayimBasMs": 27526,
+          "geriSayimBitMs": 29076,
+          "cevapBasMs": 29076
+        }
+      }
+    },
+    {
+      "id": "u29a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "u kojoj · sa kojom · od kojeg",
+      "ornekSr": "Knjiga o kojoj pričamo je roman.",
+      "startMs": 34389,
+      "endMs": 48563,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Dişil",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "u kojoj (Lok) · sa kojom (Ins) · od koje (Gen)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 34649
+          },
+          {
+            "baslik": "Eril / Nötr",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "u kojem (Lok) · sa kojim (Ins) · od kojeg (Gen)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 37956
+          }
+        ],
+        "ozetBaslik": "EDAT + RELATİV",
+        "ozetGosterMs": 44429,
+        "ozetParcalar": [
+          {
+            "metin": "u Lok",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "sa Ins",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "od Gen",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29a1_kopru",
+      "lang": "tr",
+      "text": "Edat geldiğinde ilgi zamiri de o edatın hâline girer: u kojoj, sa kojom ve od kojeg.",
+      "startMs": 220,
+      "endMs": 6041
+    },
+    {
+      "index": 2,
+      "sahneId": "u29a1_kopru",
+      "lang": "tr",
+      "text": "Türkçedeki tek {-dığım} ekinin karşılığı burada edat artı çekimli koji yapısıdır.",
+      "startMs": 6281,
+      "endMs": 11150
+    },
+    {
+      "index": 3,
+      "sahneId": "u29a1_tahmin",
+      "lang": "tr",
+      "text": "Edat içeren ilgi cümlelerinde ilgi zamirinin yalın kalması anlamı bozar; şimdi Instrumental uyumunu test edelim.",
+      "startMs": 11450,
+      "endMs": 17808
+    },
+    {
+      "index": 4,
+      "sahneId": "u29a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Birlikte çalıştığım kadın hangisi? Birinci: Žena sa koja radim. İkinci: Žena sa kojom radim. Düşün!",
+      "startMs": 18028,
+      "endMs": 27526
+    },
+    {
+      "index": 5,
+      "sahneId": "u29a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Žena sa kojom radim. Dişil Instrumental eki {-om} olur.",
+      "startMs": 29076,
+      "endMs": 34089
+    },
+    {
+      "index": 6,
+      "sahneId": "u29a1_ozet",
+      "lang": "tr",
+      "text": "Önce edata bak, sonra öndeki ismin cinsiyetine göre doğru çekimli koji biçimini seç.",
+      "startMs": 34389,
+      "endMs": 39937
+    },
+    {
+      "index": 7,
+      "sahneId": "u29a1_ozet",
+      "lang": "tr",
+      "text": "Her edatlı ilgi cümlesinde edatın hâlini yüksek sesle hatırla: u Lokativ, sa Instrumental, od ise Genitiv ister.",
+      "startMs": 40257,
+      "endMs": 48203
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Edatlı İlgi Zamiri Seçici",
+    "aciklama": "Edatı ve ismi seç.",
+    "gruplar": [
+      {
+        "etiket": "Edat",
+        "secenekler": [
+          {
+            "id": "u",
+            "etiket": "u (Lok)"
+          },
+          {
+            "id": "sa",
+            "etiket": "sa (Ins)"
+          }
+        ]
+      },
+      {
+        "etiket": "İsim",
+        "secenekler": [
+          {
+            "id": "f",
+            "etiket": "kafana/žena (d)"
+          },
+          {
+            "id": "m",
+            "etiket": "grad/drug (e)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "u|f": {
+        "sr": "Kafana u kojoj sedim.",
+        "cins": "disil",
+        "vurgu": "u kojoj",
+        "tr": "Oturduğum lokanta.",
+        "kural": "Dişil Lokativ."
+      },
+      "u|m": {
+        "sr": "Grad u kojem živim.",
+        "cins": "eril",
+        "vurgu": "u kojem",
+        "tr": "Yaşadığım şehir.",
+        "kural": "Eril Lokativ."
+      },
+      "sa|f": {
+        "sr": "Žena sa kojom pričam.",
+        "cins": "disil",
+        "vurgu": "sa kojom",
+        "tr": "Konuştuğum kadın.",
+        "kural": "Dişil Instrumental."
+      },
+      "sa|m": {
+        "sr": "Drug sa kojim radim.",
+        "cins": "eril",
+        "vurgu": "sa kojim",
+        "tr": "Birlikte çalıştığım arkadaş.",
+        "kural": "Eril Instrumental."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Birlikte çalıştığım arkadaş iyi.",
+        "kelimeler": [
+          "Drug",
+          "sa",
+          "kojim",
+          "radim",
+          "je",
+          "dobar."
+        ],
+        "kural": "sa + eril Ins kojim."
+      },
+      {
+        "tr": "Oturduğum lokanta eski.",
+        "kelimeler": [
+          "Kafana",
+          "u",
+          "kojoj",
+          "sedim",
+          "je",
+          "stara."
+        ],
+        "kural": "u + dişil Lok kojoj."
+      }
+    ]
+  }
+}

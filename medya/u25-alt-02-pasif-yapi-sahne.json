@@ -1,0 +1,339 @@
+{
+  "surum": 3,
+  "id": "u25-alt-02-pasif-yapi",
+  "unite": "unite-25",
+  "sahneler": [
+    {
+      "id": "u25a2_donusum",
+      "baslik": "1. -n ve -t Ortaçları",
+      "altyaziBaslik": "biti + trpni pridev · özneyle cinsiyet uyumu",
+      "ornekSr": "Sastanak je završen, a ponuda je poslata.",
+      "startMs": 220,
+      "endMs": 13263,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Edilgen Yapı Ekleri",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Eril / Dişil",
+            "aciklama": "Ek özneye uyar: -n/-na, -t/-ta.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Ugovor je potpisan",
+                "alt": "eril -n",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Ponuda je poslata",
+                "alt": "dişil -ta",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6742,
+            "etiket": "Nötr / Çoğul",
+            "aciklama": "Nötr -no/-to, çoğul -ni/-ne.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Pismo je napisano",
+                "alt": "nötr -no",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Mejli su poslati",
+                "alt": "çoğul -ti",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u25a2_tahmin",
+      "baslik": "2. Cinsiyet Uyumu Tuzağı",
+      "altyaziBaslik": "dişil özne → -na / -ta · Aktif Tahmin",
+      "ornekSr": "Ponuda je poslata jutros.",
+      "startMs": 13263,
+      "endMs": 36914,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ dişil öznede eril ortaç",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ponuda je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "poslat",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13445
+          },
+          {
+            "baslik": "✓ dişil uyum -ta",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ponuda je ",
+                "rol": "notr"
+              },
+              {
+                "metin": "poslata",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16205
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Teklif gönderildi\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ponuda je poslat."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ponuda je poslata."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! ponuda dişil olduğu için ortaç -ta alır: poslata.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! ponuda dişil; poslat değil poslata gerekir.",
+          "kilitDurum": "Cevap: Ponuda je poslata.",
+          "kilitMesaj": "Cevap: Ponuda je poslata.",
+          "soruBasMs": 20273,
+          "geriSayimBasMs": 29242,
+          "geriSayimBitMs": 30792,
+          "cevapBasMs": 30792
+        }
+      }
+    },
+    {
+      "id": "u25a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "je potpisan · je poslata · je napisano",
+      "ornekSr": "Projekat je uspešno završen.",
+      "startMs": 36914,
+      "endMs": 51720,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "-n ekli",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "potpisan · napisan · završen",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37185
+          },
+          {
+            "baslik": "-t ekli",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "poslat · prihvaćen · zatvoren",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40640
+          }
+        ],
+        "ozetBaslik": "PASİF FORMÜLÜ",
+        "ozetGosterMs": 47402,
+        "ozetParcalar": [
+          {
+            "metin": "biti",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "-n / -t",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "uyum",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25a2_donusum",
+      "lang": "tr",
+      "text": "Sırpçada edilgen yapı biti ile edilgen ortağın birleşimidir: çoğu fiil {-n}, bazıları ise {-t} alır.",
+      "startMs": 220,
+      "endMs": 6912
+    },
+    {
+      "index": 2,
+      "sahneId": "u25a2_donusum",
+      "lang": "tr",
+      "text": "Cinsiyet uyumu şarttır: Ugovor je potpisan, Ponuda je poslata ve Pismo je napisano.",
+      "startMs": 7152,
+      "endMs": 12963
+    },
+    {
+      "index": 3,
+      "sahneId": "u25a2_tahmin",
+      "lang": "tr",
+      "text": "Resmî yazışmalarda en sık yapılan hata edilgen ortacın cinsiyet ekini unutmaktır; hemen tek bir örnekle sınayalım.",
+      "startMs": 13263,
+      "endMs": 20053
+    },
+    {
+      "index": 4,
+      "sahneId": "u25a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Teklif gönderildi hangisi? Birinci: Ponuda je poslat. İkinci: Ponuda je poslata. Düşün!",
+      "startMs": 20273,
+      "endMs": 29242
+    },
+    {
+      "index": 5,
+      "sahneId": "u25a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ponuda je poslata. Özne dişil olunca ortaç {-ta} veya {-na} olur.",
+      "startMs": 30792,
+      "endMs": 36614
+    },
+    {
+      "index": 6,
+      "sahneId": "u25a2_ozet",
+      "lang": "tr",
+      "text": "Özetle: pasif kurarken önce öznenin cinsiyetine bak, sonra je potpisan / je poslata uyumunu yap.",
+      "startMs": 36914,
+      "endMs": 43592
+    },
+    {
+      "index": 7,
+      "sahneId": "u25a2_ozet",
+      "lang": "tr",
+      "text": "Özne erilse tekil ek kısa kalır, dişilse sonuna mutlaka -na veya -ta gelir; kontrol etmek bir saniye sürer.",
+      "startMs": 43912,
+      "endMs": 51360
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Pasif Uyum Anahtarı",
+    "aciklama": "Cinsiyeti ve fiili seç.",
+    "gruplar": [
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "Ugovor (e)"
+          },
+          {
+            "id": "f",
+            "etiket": "Ponuda (d)"
+          }
+        ]
+      },
+      {
+        "etiket": "Fiil",
+        "secenekler": [
+          {
+            "id": "potp",
+            "etiket": "imzala"
+          },
+          {
+            "id": "posl",
+            "etiket": "gönder"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "m|potp": {
+        "sr": "Ugovor je potpisan.",
+        "cins": "eril",
+        "vurgu": "potpisan",
+        "tr": "Sözleşme imzalandı.",
+        "kural": "Eril -n."
+      },
+      "f|potp": {
+        "sr": "Ponuda je potpisana.",
+        "cins": "disil",
+        "vurgu": "potpisana",
+        "tr": "Teklif imzalandı.",
+        "kural": "Dişil -na."
+      },
+      "m|posl": {
+        "sr": "Ugovor je poslat.",
+        "cins": "eril",
+        "vurgu": "poslat",
+        "tr": "Sözleşme gönderildi.",
+        "kural": "Eril -t."
+      },
+      "f|posl": {
+        "sr": "Ponuda je poslata.",
+        "cins": "disil",
+        "vurgu": "poslata",
+        "tr": "Teklif gönderildi.",
+        "kural": "Dişil -ta."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Mektup dün yazıldı.",
+        "kelimeler": [
+          "Pismo",
+          "je",
+          "napisano",
+          "juče."
+        ],
+        "kural": "Nötr pasif ortaç napisano."
+      },
+      {
+        "tr": "Teklif bugün gönderildi.",
+        "kelimeler": [
+          "Ponuda",
+          "je",
+          "poslata",
+          "danas."
+        ],
+        "kural": "Dişil pasif ortaç poslata."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u29-alt-03-naviknuti-se-na",
+  "unite": "unite-29",
+  "baslik": "Naviknuti se na + Akuzativ",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51441,
+  "durationInFrames": 1544,
+  "sahneler": [
+    {
+      "id": "u29a3_kopru",
+      "baslik": "1. Alışmak Çifti ve Hâl",
+      "altyaziBaslik": "navikavati se (süreç) · naviknuti se (sonuç) + na Aku",
+      "ornekSr": "Polako se navikavam na život u Beogradu.",
+      "startMs": 220,
+      "endMs": 11555,
+      "startFrame": 7,
+      "endFrame": 347,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u29a3_kopru",
+          "lang": "tr",
+          "text": "Süreç anlatırken navikavam se, tamamen alışmışken navikao sam se kullanılır.",
+          "startMs": 220,
+          "endMs": 5603,
+          "startFrame": 7,
+          "endFrame": 168
+        },
+        {
+          "index": 2,
+          "sahneId": "u29a3_kopru",
+          "lang": "tr",
+          "text": "Hangi görünüş olursa olsun edat na gelir ve arkasındaki isim mutlaka Akuzativ olur.",
+          "startMs": 5843,
+          "endMs": 11255,
+          "startFrame": 175,
+          "endFrame": 338
+        }
+      ]
+    },
+    {
+      "id": "u29a3_tahmin",
+      "baslik": "2. na + Akuzativ Tuzağı",
+      "altyaziBaslik": "hladnoća → hladnoću",
+      "ornekSr": "Brzo se navikla na zimu.",
+      "startMs": 11555,
+      "endMs": 36796,
+      "startFrame": 347,
+      "endFrame": 1104,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u29a3_tahmin",
+          "lang": "tr",
+          "text": "Alışmak fiilinden sonra gelen na edatı yer değil yönelme mantığı taşır; hemen dişil isimle kontrol edelim.",
+          "startMs": 11555,
+          "endMs": 18039,
+          "startFrame": 347,
+          "endFrame": 541
+        },
+        {
+          "index": 4,
+          "sahneId": "u29a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Kışa çabuk alıştı hangisi? Birinci: Brzo se navikla na zimi. İkinci: Brzo se navikla na zimu. Düşün!",
+          "startMs": 18259,
+          "endMs": 28070,
+          "startFrame": 548,
+          "endFrame": 842
+        },
+        {
+          "index": 5,
+          "sahneId": "u29a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Brzo se navikla na zimu. Unutma: dönüşlü se ile geçmişte je düşer.",
+          "startMs": 29620,
+          "endMs": 36496,
+          "startFrame": 889,
+          "endFrame": 1095
+        }
+      ]
+    },
+    {
+      "id": "u29a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "naviknuti se na + Akuzativ",
+      "ornekSr": "Navikao sam se na brzi ritam grada.",
+      "startMs": 36796,
+      "endMs": 51441,
+      "startFrame": 1104,
+      "endFrame": 1544,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u29a3_ozet",
+          "lang": "tr",
+          "text": "Özetle: alışmak fiilini na edatı ve Akuzativle sabitle, üçüncü tekilde je düşür.",
+          "startMs": 36796,
+          "endMs": 42939,
+          "startFrame": 1104,
+          "endFrame": 1288
+        },
+        {
+          "index": 7,
+          "sahneId": "u29a3_ozet",
+          "lang": "tr",
+          "text": "Yeni bir şehirdeki alışkanlıklarını anlatırken hem süreç (navikavam se) hem sonuç (navikao sam se) biçimini rahatça kullan.",
+          "startMs": 43259,
+          "endMs": 51081,
+          "startFrame": 1298,
+          "endFrame": 1532
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29a3_kopru",
+      "lang": "tr",
+      "text": "Süreç anlatırken navikavam se, tamamen alışmışken navikao sam se kullanılır.",
+      "startMs": 220,
+      "endMs": 5603,
+      "startFrame": 7,
+      "endFrame": 168
+    },
+    {
+      "index": 2,
+      "sahneId": "u29a3_kopru",
+      "lang": "tr",
+      "text": "Hangi görünüş olursa olsun edat na gelir ve arkasındaki isim mutlaka Akuzativ olur.",
+      "startMs": 5843,
+      "endMs": 11255,
+      "startFrame": 175,
+      "endFrame": 338
+    },
+    {
+      "index": 3,
+      "sahneId": "u29a3_tahmin",
+      "lang": "tr",
+      "text": "Alışmak fiilinden sonra gelen na edatı yer değil yönelme mantığı taşır; hemen dişil isimle kontrol edelim.",
+      "startMs": 11555,
+      "endMs": 18039,
+      "startFrame": 347,
+      "endFrame": 541
+    },
+    {
+      "index": 4,
+      "sahneId": "u29a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kışa çabuk alıştı hangisi? Birinci: Brzo se navikla na zimi. İkinci: Brzo se navikla na zimu. Düşün!",
+      "startMs": 18259,
+      "endMs": 28070,
+      "startFrame": 548,
+      "endFrame": 842
+    },
+    {
+      "index": 5,
+      "sahneId": "u29a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Brzo se navikla na zimu. Unutma: dönüşlü se ile geçmişte je düşer.",
+      "startMs": 29620,
+      "endMs": 36496,
+      "startFrame": 889,
+      "endFrame": 1095
+    },
+    {
+      "index": 6,
+      "sahneId": "u29a3_ozet",
+      "lang": "tr",
+      "text": "Özetle: alışmak fiilini na edatı ve Akuzativle sabitle, üçüncü tekilde je düşür.",
+      "startMs": 36796,
+      "endMs": 42939,
+      "startFrame": 1104,
+      "endFrame": 1288
+    },
+    {
+      "index": 7,
+      "sahneId": "u29a3_ozet",
+      "lang": "tr",
+      "text": "Yeni bir şehirdeki alışkanlıklarını anlatırken hem süreç (navikavam se) hem sonuç (navikao sam se) biçimini rahatça kullan.",
+      "startMs": 43259,
+      "endMs": 51081,
+      "startFrame": 1298,
+      "endFrame": 1532
+    }
+  ]
+}

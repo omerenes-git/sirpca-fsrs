@@ -1,0 +1,189 @@
+{
+  "id": "u29-alt-02-to-sto-toliko-da",
+  "unite": "unite-29",
+  "baslik": "Sviđa mi se to što … i toliko …, da …",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 47055,
+  "durationInFrames": 1412,
+  "sahneler": [
+    {
+      "id": "u29a2_donusum",
+      "baslik": "1. İki Kullanışlı Kalıp",
+      "altyaziBaslik": "to što + durum · toliko…, da + sonuç",
+      "ornekSr": "Sviđa mi se to što je muzika toliko živa da svi plešu.",
+      "startMs": 220,
+      "endMs": 10840,
+      "startFrame": 7,
+      "endFrame": 325,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u29a2_donusum",
+          "lang": "tr",
+          "text": "Tek bir şey yerine tüm bir gerçeği beğenirken to što kullanılır: Sviđa mi se to što su ljudi topli.",
+          "startMs": 220,
+          "endMs": 6142,
+          "startFrame": 7,
+          "endFrame": 184
+        },
+        {
+          "index": 2,
+          "sahneId": "u29a2_donusum",
+          "lang": "tr",
+          "text": "Yoğunluk ve sonucu toliko …, da … çifti bağlar; virgülü unutma.",
+          "startMs": 6382,
+          "endMs": 10540,
+          "startFrame": 191,
+          "endFrame": 316
+        }
+      ]
+    },
+    {
+      "id": "u29a2_tahmin",
+      "baslik": "2. to što vs to da Tuzağı",
+      "altyaziBaslik": "olgu beğenmede to što",
+      "ornekSr": "Sviđa mi se to što ovde ima mnogo parkova.",
+      "startMs": 10840,
+      "endMs": 34995,
+      "startFrame": 325,
+      "endFrame": 1050,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u29a2_tahmin",
+          "lang": "tr",
+          "text": "Somut ve gerçekleşen bir olguyu beğenirken kullanılan bağlaç çiftini yanlış seçmemek için kısa bir test yapalım.",
+          "startMs": 10840,
+          "endMs": 16833,
+          "startFrame": 325,
+          "endFrame": 505
+        },
+        {
+          "index": 4,
+          "sahneId": "u29a2_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Sakin olması hoşuma gidiyor hangisi? Birinci: Sviđa mi se to da je mirno. İkinci: Sviđa mi se to što je mirno. Düşün!",
+          "startMs": 17053,
+          "endMs": 27726,
+          "startFrame": 512,
+          "endFrame": 832
+        },
+        {
+          "index": 5,
+          "sahneId": "u29a2_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Sviđa mi se to što je mirno. Gerçek olguyu to što taşır.",
+          "startMs": 29276,
+          "endMs": 34695,
+          "startFrame": 878,
+          "endFrame": 1041
+        }
+      ]
+    },
+    {
+      "id": "u29a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "to što · toliko…, da…",
+      "ornekSr": "Toliko sam umoran da idem da spavam.",
+      "startMs": 34995,
+      "endMs": 47055,
+      "startFrame": 1050,
+      "endFrame": 1412,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u29a2_ozet",
+          "lang": "tr",
+          "text": "Bu iki kalıp B1 yazma ve konuşma sınavlarında cümlelerine anında doğallık katar.",
+          "startMs": 34995,
+          "endMs": 39610,
+          "startFrame": 1050,
+          "endFrame": 1188
+        },
+        {
+          "index": 7,
+          "sahneId": "u29a2_ozet",
+          "lang": "tr",
+          "text": "Kültür deneyimini anlatırken Sviđa mi se to što ve toliko…, da… cümlelerine canlı ve kişisel bir ton verir.",
+          "startMs": 39930,
+          "endMs": 46695,
+          "startFrame": 1198,
+          "endFrame": 1401
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29a2_donusum",
+      "lang": "tr",
+      "text": "Tek bir şey yerine tüm bir gerçeği beğenirken to što kullanılır: Sviđa mi se to što su ljudi topli.",
+      "startMs": 220,
+      "endMs": 6142,
+      "startFrame": 7,
+      "endFrame": 184
+    },
+    {
+      "index": 2,
+      "sahneId": "u29a2_donusum",
+      "lang": "tr",
+      "text": "Yoğunluk ve sonucu toliko …, da … çifti bağlar; virgülü unutma.",
+      "startMs": 6382,
+      "endMs": 10540,
+      "startFrame": 191,
+      "endFrame": 316
+    },
+    {
+      "index": 3,
+      "sahneId": "u29a2_tahmin",
+      "lang": "tr",
+      "text": "Somut ve gerçekleşen bir olguyu beğenirken kullanılan bağlaç çiftini yanlış seçmemek için kısa bir test yapalım.",
+      "startMs": 10840,
+      "endMs": 16833,
+      "startFrame": 325,
+      "endFrame": 505
+    },
+    {
+      "index": 4,
+      "sahneId": "u29a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sakin olması hoşuma gidiyor hangisi? Birinci: Sviđa mi se to da je mirno. İkinci: Sviđa mi se to što je mirno. Düşün!",
+      "startMs": 17053,
+      "endMs": 27726,
+      "startFrame": 512,
+      "endFrame": 832
+    },
+    {
+      "index": 5,
+      "sahneId": "u29a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Sviđa mi se to što je mirno. Gerçek olguyu to što taşır.",
+      "startMs": 29276,
+      "endMs": 34695,
+      "startFrame": 878,
+      "endFrame": 1041
+    },
+    {
+      "index": 6,
+      "sahneId": "u29a2_ozet",
+      "lang": "tr",
+      "text": "Bu iki kalıp B1 yazma ve konuşma sınavlarında cümlelerine anında doğallık katar.",
+      "startMs": 34995,
+      "endMs": 39610,
+      "startFrame": 1050,
+      "endFrame": 1188
+    },
+    {
+      "index": 7,
+      "sahneId": "u29a2_ozet",
+      "lang": "tr",
+      "text": "Kültür deneyimini anlatırken Sviđa mi se to što ve toliko…, da… cümlelerine canlı ve kişisel bir ton verir.",
+      "startMs": 39930,
+      "endMs": 46695,
+      "startFrame": 1198,
+      "endFrame": 1401
+    }
+  ]
+}

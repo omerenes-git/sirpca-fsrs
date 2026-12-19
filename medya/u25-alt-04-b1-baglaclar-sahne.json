@@ -1,0 +1,331 @@
+{
+  "surum": 3,
+  "id": "u25-alt-04-b1-baglaclar",
+  "unite": "unite-25",
+  "sahneler": [
+    {
+      "id": "u25a4_zaman",
+      "baslik": "1. Dört Bağlaç İşlevi",
+      "altyaziBaslik": "iako · mada · pošto · dok",
+      "ornekSr": "Pošto je kasno, mada sam umoran, završiću zadatak.",
+      "startMs": 220,
+      "endMs": 14633,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Cümleyi Bağlama Mantığı",
+        "etiket": "Karşıtlık · Sebep · Süre",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "warn",
+            "etiket": "iako",
+            "ornekSr": "-se de / rağmen",
+            "gosterMs": 442
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "mada",
+            "ornekSr": "her ne kadar",
+            "gosterMs": 3491
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "acc",
+            "etiket": "pošto",
+            "ornekSr": "madem / -dığı için",
+            "gosterMs": 6540
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "dok",
+            "ornekSr": "-iken / süresince",
+            "gosterMs": 9588
+          }
+        ]
+      }
+    },
+    {
+      "id": "u25a4_tahmin",
+      "baslik": "2. Sebep vs Karşıtlık Tuzağı",
+      "altyaziBaslik": "pošto (sebep) vs iako (karşıtlık)",
+      "ornekSr": "Iako pada kiša, idem na sastanak.",
+      "startMs": 14633,
+      "endMs": 41867,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ karşıtlığa pošto",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Pošto",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " pada kiša, idem.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14841
+          },
+          {
+            "baslik": "✓ karşıtlığa iako",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Iako",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " pada kiša, idem.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18003
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Yağmur yağsa da toplantıya gidiyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Pošto pada kiša, idem na sastanak."
+            },
+            {
+              "id": "dogru",
+              "metin": "Iako pada kiša, idem na sastanak."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Karşıtlık ilişkisinde iako (veya mada) gerekir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! pošto sebep bildirir; karşıtlıkta iako seçilir.",
+          "kilitDurum": "Cevap: Iako pada kiša, idem na sastanak.",
+          "kilitMesaj": "Cevap: Iako pada kiša, idem na sastanak.",
+          "soruBasMs": 20998,
+          "geriSayimBasMs": 32941,
+          "geriSayimBitMs": 34491,
+          "cevapBasMs": 34491
+        }
+      }
+    },
+    {
+      "id": "u25a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "iako/mada · pošto · dok",
+      "ornekSr": "Dok čekamo odgovor, pripremićemo novi plan.",
+      "startMs": 41867,
+      "endMs": 55272,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Karşıtlık",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "iako / mada + tam cümle",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 42113
+          },
+          {
+            "baslik": "Sebep & Süre",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "pošto (madem) · dok (iken)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 45241
+          }
+        ],
+        "ozetBaslik": "B1 BAĞLAÇ KARTI",
+        "ozetGosterMs": 51362,
+        "ozetParcalar": [
+          {
+            "metin": "iako",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "pošto",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dok",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25a4_zaman",
+      "lang": "tr",
+      "text": "Karşıtlık için iako ve mada, bilinen sebebi başa almak için pošto, eşzamanlı iki iş için dok kullan.",
+      "startMs": 220,
+      "endMs": 7924
+    },
+    {
+      "index": 2,
+      "sahneId": "u25a4_zaman",
+      "lang": "tr",
+      "text": "Türkçeden farklı olarak iako ardından yine tam çekimli cümle gelir: Iako je umoran, radi.",
+      "startMs": 8164,
+      "endMs": 14333
+    },
+    {
+      "index": 3,
+      "sahneId": "u25a4_tahmin",
+      "lang": "tr",
+      "text": "İki yargı arasındaki mantık bağını yanlış bağlaçla kurmak anlamı tersine çevirebilir; kısa bir tahmin yapalım.",
+      "startMs": 14633,
+      "endMs": 20778
+    },
+    {
+      "index": 4,
+      "sahneId": "u25a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yağmur yağsa da gidiyorum hangisi? Birinci: Pošto pada kiša, idem na sastanak. İkinci: Iako pada kiša, idem na sastanak. Düşün!",
+      "startMs": 20998,
+      "endMs": 32941
+    },
+    {
+      "index": 5,
+      "sahneId": "u25a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Iako pada kiša, idem na sastanak. Sebep pošto, karşıtlık iako ister.",
+      "startMs": 34491,
+      "endMs": 41567
+    },
+    {
+      "index": 6,
+      "sahneId": "u25a4_ozet",
+      "lang": "tr",
+      "text": "Her B1 cümlesinde bağlacı anlam ilişkisine göre seç: iako, pošto ve dok.",
+      "startMs": 41867,
+      "endMs": 47255
+    },
+    {
+      "index": 7,
+      "sahneId": "u25a4_ozet",
+      "lang": "tr",
+      "text": "Kısa cümleleri iako, pošto ve dok ile bağlayarak günlük konuşmada B1 seviyesinde akıcı bir ritim yakalarsın.",
+      "startMs": 47575,
+      "endMs": 54912
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Bağlaç Seçim Anahtarı",
+    "aciklama": "İlişkiyi ve konuyu seç.",
+    "gruplar": [
+      {
+        "etiket": "İlişki",
+        "secenekler": [
+          {
+            "id": "kar",
+            "etiket": "Karşıtlık"
+          },
+          {
+            "id": "seb",
+            "etiket": "Sebep"
+          }
+        ]
+      },
+      {
+        "etiket": "Bağlam",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Yorgunluk"
+          },
+          {
+            "id": "2",
+            "etiket": "Vakit"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "kar|1": {
+        "sr": "Iako sam umoran, radim.",
+        "cins": "eril",
+        "vurgu": "Iako",
+        "tr": "Yorgun olsam da çalışıyorum.",
+        "kural": "Karşıtlık → iako."
+      },
+      "kar|2": {
+        "sr": "Mada je kasno, pišem mejl.",
+        "cins": "eril",
+        "vurgu": "Mada",
+        "tr": "Geç olsa da e-posta yazıyorum.",
+        "kural": "Karşıtlık → mada."
+      },
+      "seb|1": {
+        "sr": "Pošto sam umoran, odmoram se.",
+        "cins": "eril",
+        "vurgu": "Pošto",
+        "tr": "Yorgun olduğum için dinleniyorum.",
+        "kural": "Bilinen sebep → pošto."
+      },
+      "seb|2": {
+        "sr": "Pošto je kasno, idemo kući.",
+        "cins": "eril",
+        "vurgu": "Pošto",
+        "tr": "Geç olduğu için eve gidiyoruz.",
+        "kural": "Bilinen sebep → pošto."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yorgun olsam da çalışıyorum.",
+        "kelimeler": [
+          "Iako",
+          "sam",
+          "umoran,",
+          "radim."
+        ],
+        "kural": "iako + tam cümle."
+      },
+      {
+        "tr": "Geç olduğu için eve gidiyoruz.",
+        "kelimeler": [
+          "Pošto",
+          "je",
+          "kasno,",
+          "idemo",
+          "kući."
+        ],
+        "kural": "pošto sebep bağlacı."
+      }
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "surum": 3,
+  "id": "u29-alt-04-kultur-kiyas",
+  "unite": "unite-29",
+  "sahneler": [
+    {
+      "id": "u29a4_zaman",
+      "baslik": "1. Üç Kıyas Aracı",
+      "altyaziBaslik": "kao u · drugačije nego u · što se tiče",
+      "ornekSr": "Običaji su drugačiji nego u Turskoj, ali gostoprimstvo je kao u Turskoj.",
+      "startMs": 220,
+      "endMs": 11688,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Karşılaştırma Şeması",
+        "etiket": "Benzer · Farklı · Odak",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "ok",
+            "etiket": "kao u + Lok",
+            "ornekSr": "aynı / gibi",
+            "gosterMs": 396
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "drugačije nego",
+            "ornekSr": "farklıdır",
+            "gosterMs": 3630
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "acc",
+            "etiket": "što se tiče",
+            "ornekSr": "-e gelince",
+            "gosterMs": 6864
+          }
+        ]
+      }
+    },
+    {
+      "id": "u29a4_tahmin",
+      "baslik": "2. nego vs od Tuzağı",
+      "altyaziBaslik": "Edat/yer kıyaslarken drugačije nego u",
+      "ornekSr": "Ovde je drugačije nego u Istanbulu.",
+      "startMs": 11688,
+      "endMs": 37471,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ drugačije od u",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ovde je drugačije ",
+                "rol": "notr"
+              },
+              {
+                "metin": "od u",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " Istanbulu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11892
+          },
+          {
+            "baslik": "✓ drugačije nego u",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ovde je drugačije ",
+                "rol": "notr"
+              },
+              {
+                "metin": "nego u",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " Istanbulu.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14994
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Burası İstanbul’dakinden farklı\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ovde je drugačije od u Istanbulu."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ovde je drugačije nego u Istanbulu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Edat öbeği kıyaslanırken nego u kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! od u yan yana gelmez; nego u gerekir.",
+          "kilitDurum": "Cevap: Ovde je drugačije nego u Istanbulu.",
+          "kilitMesaj": "Cevap: Ovde je drugačije nego u Istanbulu.",
+          "soruBasMs": 18323,
+          "geriSayimBasMs": 29648,
+          "geriSayimBitMs": 31198,
+          "cevapBasMs": 31198
+        }
+      }
+    },
+    {
+      "id": "u29a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "kao u · drugačije nego u + Lokativ",
+      "ornekSr": "Hrana je slična kao u Turskoj.",
+      "startMs": 37471,
+      "endMs": 50169,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Benzerlik",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "kao u Turskoj / u Srbiji",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 37704
+          },
+          {
+            "baslik": "Fark",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "drugačije nego u Turskoj",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 40667
+          }
+        ],
+        "ozetBaslik": "KÜLTÜR KIYASI",
+        "ozetGosterMs": 46465,
+        "ozetParcalar": [
+          {
+            "metin": "kao u",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "nego u",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29a4_zaman",
+      "lang": "tr",
+      "text": "İki ülkeyi kıyaslarken kao u benzerlik, drugačije nego u ise fark anlatır ve u Lokativ alır.",
+      "startMs": 220,
+      "endMs": 7072
+    },
+    {
+      "index": 2,
+      "sahneId": "u29a4_zaman",
+      "lang": "tr",
+      "text": "Bir alt başlık açmak içinse što se tiče ve Genitiv kullanılır.",
+      "startMs": 7312,
+      "endMs": 11388
+    },
+    {
+      "index": 3,
+      "sahneId": "u29a4_tahmin",
+      "lang": "tr",
+      "text": "İki ülkeyi kıyaslarken yer edatının önüne yanlış karşılaştırma sözcüğü koymak çok sık görülür; hemen ayırt edelim.",
+      "startMs": 11688,
+      "endMs": 18103
+    },
+    {
+      "index": 4,
+      "sahneId": "u29a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Burası İstanbul'dakinden farklı hangisi? Birinci: Ovde je drugačije od u Istanbulu. İkinci: Ovde je drugačije nego u Istanbulu. Düşün!",
+      "startMs": 18323,
+      "endMs": 29648
+    },
+    {
+      "index": 5,
+      "sahneId": "u29a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ovde je drugačije nego u Istanbulu. Yer edatı önünde hep nego seç.",
+      "startMs": 31198,
+      "endMs": 37171
+    },
+    {
+      "index": 6,
+      "sahneId": "u29a4_ozet",
+      "lang": "tr",
+      "text": "Özetle: yer kıyaslarken u Lokativi koru ve fark için nego u de.",
+      "startMs": 37471,
+      "endMs": 42464
+    },
+    {
+      "index": 7,
+      "sahneId": "u29a4_ozet",
+      "lang": "tr",
+      "text": "İki kültürün benzer ve farklı yanlarını anlatırken kao u ve drugačije nego u kalıplarını Lokativle birlikte kullan.",
+      "startMs": 42784,
+      "endMs": 49809
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Kültür Kıyas Seçici",
+    "aciklama": "İlişkiyi ve ülkeyi seç.",
+    "gruplar": [
+      {
+        "etiket": "İlişki",
+        "secenekler": [
+          {
+            "id": "ben",
+            "etiket": "Benzer"
+          },
+          {
+            "id": "far",
+            "etiket": "Farklı"
+          }
+        ]
+      },
+      {
+        "etiket": "Ülke",
+        "secenekler": [
+          {
+            "id": "tr",
+            "etiket": "Türkiye"
+          },
+          {
+            "id": "sr",
+            "etiket": "Sırbistan"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "ben|tr": {
+        "sr": "Gostoprimstvo je kao u Turskoj.",
+        "cins": "notr",
+        "vurgu": "kao u Turskoj",
+        "tr": "Misafirperverlik Türkiye’deki gibi.",
+        "kural": "kao u + Lokativ."
+      },
+      "ben|sr": {
+        "sr": "Kafa je jaka kao u Srbiji.",
+        "cins": "disil",
+        "vurgu": "kao u Srbiji",
+        "tr": "Kahve Sırbistan’daki gibi sert.",
+        "kural": "kao u + Lokativ."
+      },
+      "far|tr": {
+        "sr": "Praznici su drugačiji nego u Turskoj.",
+        "cins": "eril",
+        "vurgu": "nego u Turskoj",
+        "tr": "Bayramlar Türkiye’dekinden farklı.",
+        "kural": "nego u + Lokativ."
+      },
+      "far|sr": {
+        "sr": "Ritam je drugačiji nego u Srbiji.",
+        "cins": "eril",
+        "vurgu": "nego u Srbiji",
+        "tr": "Ritim Sırbistan’dakinden farklı.",
+        "kural": "nego u + Lokativ."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Burası İstanbul’dakinden farklı.",
+        "kelimeler": [
+          "Ovde",
+          "je",
+          "drugačije",
+          "nego",
+          "u",
+          "Istanbulu."
+        ],
+        "kural": "nego u + Lokativ."
+      },
+      {
+        "tr": "Misafirperverlik Türkiye’deki gibi.",
+        "kelimeler": [
+          "Gostoprimstvo",
+          "je",
+          "kao",
+          "u",
+          "Turskoj."
+        ],
+        "kural": "kao u + Lokativ."
+      }
+    ]
+  }
+}

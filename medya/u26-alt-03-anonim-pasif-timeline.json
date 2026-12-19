@@ -1,0 +1,189 @@
+{
+  "id": "u26-alt-03-anonim-pasif",
+  "unite": "unite-26",
+  "baslik": "Anonim Pasif — smatra se, tvrdi se, govori se",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51151,
+  "durationInFrames": 1535,
+  "sahneler": [
+    {
+      "id": "u26a3_kopru",
+      "baslik": "1. Özne Olmadan Aktarım",
+      "altyaziBaslik": "3. tekil fiil + se + da",
+      "ornekSr": "Smatra se da je obrazovanje ključno.",
+      "startMs": 220,
+      "endMs": 13367,
+      "startFrame": 7,
+      "endFrame": 401,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u26a3_kopru",
+          "lang": "tr",
+          "text": "Gazete dilinde kimin konuştuğu önemli değilse üçüncü tekil fiile se eklenir: smatra se, tvrdi se, govori se.",
+          "startMs": 220,
+          "endMs": 7412,
+          "startFrame": 7,
+          "endFrame": 222
+        },
+        {
+          "index": 2,
+          "sahneId": "u26a3_kopru",
+          "lang": "tr",
+          "text": "Ardından da bağlacı gelir; se ise cümlenin ikinci konumunu asla bırakmaz.",
+          "startMs": 7652,
+          "endMs": 13067,
+          "startFrame": 230,
+          "endFrame": 392
+        }
+      ]
+    },
+    {
+      "id": "u26a3_tahmin",
+      "baslik": "2. se Klitik Yeri Tuzağı",
+      "altyaziBaslik": "Smatra se da (Se smatra değil) · Aktif Tahmin",
+      "ornekSr": "Govori se da će cene pasti.",
+      "startMs": 13367,
+      "endMs": 39166,
+      "startFrame": 401,
+      "endFrame": 1175,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u26a3_tahmin",
+          "lang": "tr",
+          "text": "Anonim pasif kalıpları kısa olsa da se klitik yerini şaşırdığında cümle hemen yapay duyulur; şimdi kontrol edelim.",
+          "startMs": 13367,
+          "endMs": 20092,
+          "startFrame": 401,
+          "endFrame": 603
+        },
+        {
+          "index": 4,
+          "sahneId": "u26a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Fiyatların düşeceği söyleniyor hangisi? Birinci: Se govori da će cene pasti. İkinci: Govori se da će cene pasti. Düşün!",
+          "startMs": 20312,
+          "endMs": 31232,
+          "startFrame": 609,
+          "endFrame": 937
+        },
+        {
+          "index": 5,
+          "sahneId": "u26a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Govori se da će cene pasti. Klitik se her zaman ikinci sıradadır.",
+          "startMs": 32782,
+          "endMs": 38866,
+          "startFrame": 983,
+          "endFrame": 1166
+        }
+      ]
+    },
+    {
+      "id": "u26a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "smatra se da · tvrdi se da · govori se da",
+      "ornekSr": "Tvrdi se da je sistem bezbedan.",
+      "startMs": 39166,
+      "endMs": 51151,
+      "startFrame": 1175,
+      "endFrame": 1535,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u26a3_ozet",
+          "lang": "tr",
+          "text": "Bu üç kalıp haberleri ve yorumları doğal Sırpçayla özetlemenin en kısa yoludur.",
+          "startMs": 39166,
+          "endMs": 43590,
+          "startFrame": 1175,
+          "endFrame": 1308
+        },
+        {
+          "index": 7,
+          "sahneId": "u26a3_ozet",
+          "lang": "tr",
+          "text": "Bu kalıplar nesnel yorum yaparken çok işe yarar; klitik se her zaman ilk vurgulu sözcüğün hemen ardından gelir.",
+          "startMs": 43910,
+          "endMs": 50791,
+          "startFrame": 1317,
+          "endFrame": 1524
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26a3_kopru",
+      "lang": "tr",
+      "text": "Gazete dilinde kimin konuştuğu önemli değilse üçüncü tekil fiile se eklenir: smatra se, tvrdi se, govori se.",
+      "startMs": 220,
+      "endMs": 7412,
+      "startFrame": 7,
+      "endFrame": 222
+    },
+    {
+      "index": 2,
+      "sahneId": "u26a3_kopru",
+      "lang": "tr",
+      "text": "Ardından da bağlacı gelir; se ise cümlenin ikinci konumunu asla bırakmaz.",
+      "startMs": 7652,
+      "endMs": 13067,
+      "startFrame": 230,
+      "endFrame": 392
+    },
+    {
+      "index": 3,
+      "sahneId": "u26a3_tahmin",
+      "lang": "tr",
+      "text": "Anonim pasif kalıpları kısa olsa da se klitik yerini şaşırdığında cümle hemen yapay duyulur; şimdi kontrol edelim.",
+      "startMs": 13367,
+      "endMs": 20092,
+      "startFrame": 401,
+      "endFrame": 603
+    },
+    {
+      "index": 4,
+      "sahneId": "u26a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fiyatların düşeceği söyleniyor hangisi? Birinci: Se govori da će cene pasti. İkinci: Govori se da će cene pasti. Düşün!",
+      "startMs": 20312,
+      "endMs": 31232,
+      "startFrame": 609,
+      "endFrame": 937
+    },
+    {
+      "index": 5,
+      "sahneId": "u26a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Govori se da će cene pasti. Klitik se her zaman ikinci sıradadır.",
+      "startMs": 32782,
+      "endMs": 38866,
+      "startFrame": 983,
+      "endFrame": 1166
+    },
+    {
+      "index": 6,
+      "sahneId": "u26a3_ozet",
+      "lang": "tr",
+      "text": "Bu üç kalıp haberleri ve yorumları doğal Sırpçayla özetlemenin en kısa yoludur.",
+      "startMs": 39166,
+      "endMs": 43590,
+      "startFrame": 1175,
+      "endFrame": 1308
+    },
+    {
+      "index": 7,
+      "sahneId": "u26a3_ozet",
+      "lang": "tr",
+      "text": "Bu kalıplar nesnel yorum yaparken çok işe yarar; klitik se her zaman ilk vurgulu sözcüğün hemen ardından gelir.",
+      "startMs": 43910,
+      "endMs": 50791,
+      "startFrame": 1317,
+      "endFrame": 1524
+    }
+  ]
+}

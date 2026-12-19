@@ -1,0 +1,332 @@
+{
+  "surum": 3,
+  "id": "u27-alt-04-sebep-yapilari",
+  "unite": "unite-27",
+  "sahneler": [
+    {
+      "id": "u27a4_zaman",
+      "baslik": "1. Edat mı, Bağlaç mı?",
+      "altyaziBaslik": "zbog/usled (Gen) · zahvaljujući (Dat) · jer (cümle)",
+      "ornekSr": "Otkazali smo izlet zbog kiše, jer je bio jak vetar.",
+      "startMs": 220,
+      "endMs": 15657,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Dört Sebep Aracı",
+        "etiket": "İsim önüne edat, fiil önüne bağlaç",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "bad",
+            "etiket": "zbog",
+            "ornekSr": "Gen · olumsuz",
+            "gosterMs": 457
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "usled",
+            "ornekSr": "Gen · resmî",
+            "gosterMs": 3723
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "ok",
+            "etiket": "zahvaljujući",
+            "ornekSr": "Dat · olumlu",
+            "gosterMs": 6989
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "acc",
+            "etiket": "jer",
+            "ornekSr": "bağlaç + fiil",
+            "gosterMs": 10254
+          }
+        ]
+      }
+    },
+    {
+      "id": "u27a4_tahmin",
+      "baslik": "2. zbog vs jer Tuzağı",
+      "altyaziBaslik": "Fiil varsa jer/zato što, isim varsa zbog",
+      "ornekSr": "Ne izlazim jer pada kiša.",
+      "startMs": 15657,
+      "endMs": 41096,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ fiil önünde zbog",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Ne izlazim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "zbog",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " pada kiša.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15849
+          },
+          {
+            "baslik": "✓ fiil önünde jer",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Ne izlazim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "jer",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " pada kiša.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18763
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Yağmur yağdığı için çıkmıyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Ne izlazim zbog pada kiša."
+            },
+            {
+              "id": "dogru",
+              "metin": "Ne izlazim jer pada kiša."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Tam cümle geldiği için jer (veya zato što) kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! zbog yalnız isim alır (zbog kiše); fiil varsa jer.",
+          "kilitDurum": "Cevap: Ne izlazim jer pada kiša.",
+          "kilitMesaj": "Cevap: Ne izlazim jer pada kiša.",
+          "soruBasMs": 22050,
+          "geriSayimBasMs": 32531,
+          "geriSayimBitMs": 34081,
+          "cevapBasMs": 34081
+        }
+      }
+    },
+    {
+      "id": "u27a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "zbog/usled + Gen · zahvaljujući + Dat · jer + cümle",
+      "ornekSr": "Usled suše cene su porasle.",
+      "startMs": 41096,
+      "endMs": 55425,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "İsim + Edat",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "zbog / usled (Gen) · zahvaljujući (Dat)",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 41359
+          },
+          {
+            "baslik": "Cümle + Bağlaç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "jer · zato što · pošto",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 44702
+          }
+        ],
+        "ozetBaslik": "SEBEP HARİTASI",
+        "ozetGosterMs": 51246,
+        "ozetParcalar": [
+          {
+            "metin": "zbog + Gen",
+            "rol": "bad"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "zahvaljujući + Dat",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "jer + fiil",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27a4_zaman",
+      "lang": "tr",
+      "text": "Sebep bir isimse edat seç: olumsuzda zbog veya resmî usled Genitiv alır, olumluda zahvaljujući Dativ alır.",
+      "startMs": 220,
+      "endMs": 8550
+    },
+    {
+      "index": 2,
+      "sahneId": "u27a4_zaman",
+      "lang": "tr",
+      "text": "Tam bir cümle geliyorsa bağlaç gerekir: cümle içinde jer, başta ise zato što veya pošto.",
+      "startMs": 8790,
+      "endMs": 15357
+    },
+    {
+      "index": 3,
+      "sahneId": "u27a4_tahmin",
+      "lang": "tr",
+      "text": "Sebep ifadelerinde edat ile bağlaç arasındaki tek fark arkadan bir isim mi yoksa çekimli tam cümle mi geldiğidir.",
+      "startMs": 15657,
+      "endMs": 21830
+    },
+    {
+      "index": 4,
+      "sahneId": "u27a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yağmur yağdığı için çıkmıyorum hangisi? Birinci: Ne izlazim zbog pada kiša. İkinci: Ne izlazim jer pada kiša. Düşün!",
+      "startMs": 22050,
+      "endMs": 32531
+    },
+    {
+      "index": 5,
+      "sahneId": "u27a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Ne izlazim jer pada kiša. İsimse zbog kiše, cümleyse jer pada kiša.",
+      "startMs": 34081,
+      "endMs": 40796
+    },
+    {
+      "index": 6,
+      "sahneId": "u27a4_ozet",
+      "lang": "tr",
+      "text": "Önce arkadan isim mi fiil mi geldiğine bak; sonra olumlu veya olumsuz tona göre edatı seç.",
+      "startMs": 41096,
+      "endMs": 46263
+    },
+    {
+      "index": 7,
+      "sahneId": "u27a4_ozet",
+      "lang": "tr",
+      "text": "Yazarken her sebep öbeğini bir kez denetle: isim varsa zbog veya zahvaljujući, fiil varsa jer ya da zato što.",
+      "startMs": 46583,
+      "endMs": 55065
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sebep Seçim Laboratuvarı",
+    "aciklama": "Yapıyı ve tonu seç.",
+    "gruplar": [
+      {
+        "etiket": "Tür",
+        "secenekler": [
+          {
+            "id": "isim",
+            "etiket": "İsim"
+          },
+          {
+            "id": "cumle",
+            "etiket": "Cümle"
+          }
+        ]
+      },
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          {
+            "id": "pos",
+            "etiket": "Olumlu"
+          },
+          {
+            "id": "neg",
+            "etiket": "Olumsuz"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "isim|pos": {
+        "sr": "Uspeli smo zahvaljujući pomoći.",
+        "cins": "disil",
+        "vurgu": "zahvaljujući",
+        "tr": "Yardım sayesinde başardık.",
+        "kural": "Olumlu + Dativ."
+      },
+      "isim|neg": {
+        "sr": "Kasnimo zbog gužve.",
+        "cins": "disil",
+        "vurgu": "zbog gužve",
+        "tr": "Kalabalık yüzünden gecikiyoruz.",
+        "kural": "Olumsuz + Genitiv."
+      },
+      "cumle|pos": {
+        "sr": "Srećni smo jer je park čist.",
+        "cins": "eril",
+        "vurgu": "jer",
+        "tr": "Park temiz olduğu için mutluyuz.",
+        "kural": "Bağlaç jer + cümle."
+      },
+      "cumle|neg": {
+        "sr": "Ostajemo jer pada kiša.",
+        "cins": "disil",
+        "vurgu": "jer",
+        "tr": "Yağmur yağdığı için kalıyoruz.",
+        "kural": "Bağlaç jer + cümle."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kalabalık yüzünden gecikiyoruz.",
+        "kelimeler": [
+          "Kasnimo",
+          "zbog",
+          "gužve."
+        ],
+        "kural": "zbog + Genitiv."
+      },
+      {
+        "tr": "Yağmur yağdığı için çıkamıyoruz.",
+        "kelimeler": [
+          "Ne",
+          "možemo",
+          "da",
+          "izađemo",
+          "jer",
+          "pada",
+          "kiša."
+        ],
+        "kural": "jer + cümle."
+      }
+    ]
+  }
+}

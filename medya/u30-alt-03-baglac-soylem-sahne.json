@@ -1,0 +1,331 @@
+{
+  "surum": 3,
+  "id": "u30-alt-03-baglac-soylem",
+  "unite": "unite-30",
+  "sahneler": [
+    {
+      "id": "u30a3_zaman",
+      "baslik": "1. Söylem Köprüleri",
+      "altyaziBaslik": "konu → sebep → karşıtlık → değerlendirme",
+      "ornekSr": "Što se tiče rada, pošto učim, ipak napredujem.",
+      "startMs": 220,
+      "endMs": 11441,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Akıcı Paragraf Sırası",
+        "etiket": "B1 yazma iskeleti",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "što se tiče",
+            "ornekSr": "konuyu aç",
+            "gosterMs": 393
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "pošto",
+            "ornekSr": "gerekçe ver",
+            "gosterMs": 2766
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "bad",
+            "etiket": "iako… ipak",
+            "ornekSr": "dengele",
+            "gosterMs": 5140
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "to što",
+            "ornekSr": "özetle",
+            "gosterMs": 7514
+          }
+        ]
+      }
+    },
+    {
+      "id": "u30a3_tahmin",
+      "baslik": "2. Bağlaç Anlam Tuzağı",
+      "altyaziBaslik": "pošto (sebep) vs iako (karşıtlık)",
+      "ornekSr": "Pošto je kasno, idemo kući.",
+      "startMs": 11441,
+      "endMs": 40194,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Sebebe iako",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Iako",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " pada kiša, nosim kišobran.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11658
+          },
+          {
+            "baslik": "✓ Sebebe pošto",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Pošto",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " pada kiša, nosim kišobran.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14958
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Yağmur yağdığı için şemsiye taşıyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Iako pada kiša, nosim kišobran."
+            },
+            {
+              "id": "dogru",
+              "metin": "Pošto pada kiša, nosim kišobran."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Doğal sebep-sonuç için pošto kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! iako zıtlık kurar; şemsiye taşımak beklenen sonuçtur: pošto.",
+          "kilitDurum": "Cevap: Pošto pada kiša, nosim kišobran.",
+          "kilitMesaj": "Cevap: Pošto pada kiša, nosim kišobran.",
+          "soruBasMs": 17790,
+          "geriSayimBasMs": 30545,
+          "geriSayimBitMs": 32095,
+          "cevapBasMs": 32095
+        }
+      }
+    },
+    {
+      "id": "u30a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "beklenen → pošto · ters → iako",
+      "ornekSr": "Pošto imamo vremena, možemo ostati.",
+      "startMs": 40194,
+      "endMs": 51904,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Mantıklı sonuç",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "pošto (madem / -dığı için)",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 40409
+          },
+          {
+            "baslik": "Ters sonuç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "iako / mada (…, ipak …)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 43141
+          }
+        ],
+        "ozetBaslik": "SÖYLEM PUSULASI",
+        "ozetGosterMs": 48489,
+        "ozetParcalar": [
+          {
+            "metin": "pošto",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "iako",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "to što",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30a3_zaman",
+      "lang": "tr",
+      "text": "Sırpça paragrafta dört bağlaç cümleleri akıcı bağlar: što se tiče, pošto, iako ve to što.",
+      "startMs": 220,
+      "endMs": 6534
+    },
+    {
+      "index": 2,
+      "sahneId": "u30a3_zaman",
+      "lang": "tr",
+      "text": "Bunları bilinçli kullandığında kısa cümleler yerine olgun bir B1 metni kurarsın.",
+      "startMs": 6774,
+      "endMs": 11141
+    },
+    {
+      "index": 3,
+      "sahneId": "u30a3_tahmin",
+      "lang": "tr",
+      "text": "Doğal sonuç ile ters sonuç arasındaki ayrım doğru bağlacı seçmenin en hızlı anahtarıdır; hemen test edelim.",
+      "startMs": 11441,
+      "endMs": 17570
+    },
+    {
+      "index": 4,
+      "sahneId": "u30a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yağmur yağdığı için şemsiye taşıyorum hangisi? Birinci: Iako pada kiša, nosim kišobran. İkinci: Pošto pada kiša, nosim kišobran. Düşün!",
+      "startMs": 17790,
+      "endMs": 30545
+    },
+    {
+      "index": 5,
+      "sahneId": "u30a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Pošto pada kiša, nosim kišobran. Beklenen sonuç pošto, ters sonuç iako ister.",
+      "startMs": 32095,
+      "endMs": 39894
+    },
+    {
+      "index": 6,
+      "sahneId": "u30a3_ozet",
+      "lang": "tr",
+      "text": "Her bağlaç öncesi kendine şu soruyu sor: sonuç beklenen mi yoksa ters mi?",
+      "startMs": 40194,
+      "endMs": 44672
+    },
+    {
+      "index": 7,
+      "sahneId": "u30a3_ozet",
+      "lang": "tr",
+      "text": "Söylem bağlaçlarını doğru yerleştirdiğinde kısa notlardan akıcı paragraf ve resmi e-posta düzeyine rahatça geçersin.",
+      "startMs": 44992,
+      "endMs": 51544
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Söylem Bağlacı Seçici",
+    "aciklama": "İlişkiyi ve konuyu seç.",
+    "gruplar": [
+      {
+        "etiket": "İlişki",
+        "secenekler": [
+          {
+            "id": "bek",
+            "etiket": "Beklenen"
+          },
+          {
+            "id": "ter",
+            "etiket": "Ters"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Yağmur"
+          },
+          {
+            "id": "2",
+            "etiket": "Yorgunluk"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "bek|1": {
+        "sr": "Pošto pada kiša, uzimam kišobran.",
+        "cins": "eril",
+        "vurgu": "Pošto",
+        "tr": "Yağmur yağdığı için şemsiye alıyorum.",
+        "kural": "Beklenen sonuç."
+      },
+      "bek|2": {
+        "sr": "Pošto sam umoran, odmaram se.",
+        "cins": "eril",
+        "vurgu": "Pošto",
+        "tr": "Yorgun olduğum için dinleniyorum.",
+        "kural": "Beklenen sonuç."
+      },
+      "ter|1": {
+        "sr": "Iako pada kiša, šetamo.",
+        "cins": "eril",
+        "vurgu": "Iako",
+        "tr": "Yağmur yağsa da yürüyoruz.",
+        "kural": "Ters sonuç."
+      },
+      "ter|2": {
+        "sr": "Iako sam umoran, ipak radim.",
+        "cins": "eril",
+        "vurgu": "ipak",
+        "tr": "Yorgun olsam da yine de çalışıyorum.",
+        "kural": "Ters + ipak."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Yağmur yağdığı için şemsiye alıyorum.",
+        "kelimeler": [
+          "Pošto",
+          "pada",
+          "kiša,",
+          "uzimam",
+          "kišobran."
+        ],
+        "kural": "pošto sebep."
+      },
+      {
+        "tr": "Yağmur yağsa da yürüyoruz.",
+        "kelimeler": [
+          "Iako",
+          "pada",
+          "kiša,",
+          "šetamo."
+        ],
+        "kural": "iako karşıtlık."
+      }
+    ]
+  }
+}

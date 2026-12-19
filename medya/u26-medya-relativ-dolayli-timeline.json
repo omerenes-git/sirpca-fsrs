@@ -1,0 +1,293 @@
+{
+  "id": "u26-medya-relativ-dolayli",
+  "unite": "unite-26",
+  "baslik": "Medya (B1): İlgi Zamiri, Bilgi Kaynağı, Anonim Pasif ve Dolaylı Anlatım",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 78805,
+  "durationInFrames": 2365,
+  "sahneler": [
+    {
+      "id": "u26_relativ_kopru",
+      "baslik": "1. İlgi Zamiri (koji/koja/koje)",
+      "altyaziBaslik": "Cinsiyet ve sayıya göre ilgi zamiri",
+      "ornekSr": "Članak koji čitam je veoma važan.",
+      "startMs": 220,
+      "endMs": 13448,
+      "startFrame": 7,
+      "endFrame": 403,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u26_relativ_kopru",
+          "lang": "tr",
+          "text": "Haber dilinde iki cümleyi ilgi zamiri bağlar: eril isim için koji, dişil için koja, nötr için koje kullanılır.",
+          "startMs": 220,
+          "endMs": 7694,
+          "startFrame": 7,
+          "endFrame": 231
+        },
+        {
+          "index": 2,
+          "sahneId": "u26_relativ_kopru",
+          "lang": "tr",
+          "text": "Örnekleri duy: Članak koji čitam, Vest koju slušam ve Pismo koje pišem.",
+          "startMs": 7934,
+          "endMs": 13128,
+          "startFrame": 238,
+          "endFrame": 394
+        }
+      ]
+    },
+    {
+      "id": "u26_kaynak_donusum",
+      "baslik": "2. Bilgi Kaynağı ve Anonim Pasif",
+      "altyaziBaslik": "prema + Dativ · po + Lokativ · smatra se da",
+      "ornekSr": "Prema rečima stručnjaka, smatra se da je vest tačna.",
+      "startMs": 13448,
+      "endMs": 28258,
+      "startFrame": 403,
+      "endFrame": 848,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u26_kaynak_donusum",
+          "lang": "tr",
+          "text": "Bilgi kaynağı verirken prema her zaman Dativ alır: prema izveštaju; po ise Lokativ alır: po mom mišljenju.",
+          "startMs": 13448,
+          "endMs": 20579,
+          "startFrame": 403,
+          "endFrame": 617
+        },
+        {
+          "index": 4,
+          "sahneId": "u26_kaynak_donusum",
+          "lang": "tr",
+          "text": "Kimin söylediğini anmadan haber aktarmak için smatra se da, tvrdi se da ve govori se da kalıpları kullanılır.",
+          "startMs": 20819,
+          "endMs": 27938,
+          "startFrame": 625,
+          "endFrame": 838
+        }
+      ]
+    },
+    {
+      "id": "u26_dolayli_tahmin",
+      "baslik": "3. Dolaylı Anlatım Tuzağı",
+      "altyaziBaslik": "rekao je da + orijinal zaman · Aktif Tahmin",
+      "ornekSr": "Novinar je rekao da piše novi članak.",
+      "startMs": 28258,
+      "endMs": 52614,
+      "startFrame": 848,
+      "endFrame": 1578,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u26_dolayli_tahmin",
+          "lang": "tr",
+          "text": "Sırpça dolaylı anlatımda İngilizcedeki gibi zaman kaydırma yapılmaz; özgün konuşmanın zamanı korunur.",
+          "startMs": 28258,
+          "endMs": 33873,
+          "startFrame": 848,
+          "endFrame": 1016
+        },
+        {
+          "index": 6,
+          "sahneId": "u26_dolayli_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yarın geleceğini söyledi hangisi? Birinci: Rekao je da bi došao sutra. İkinci: Rekao je da će doći sutra. Düşün!",
+          "startMs": 34093,
+          "endMs": 44365,
+          "startFrame": 1023,
+          "endFrame": 1331
+        },
+        {
+          "index": 7,
+          "sahneId": "u26_dolayli_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Rekao je da će doći sutra. Sözün aslındaki Futur I aynen kalır.",
+          "startMs": 45915,
+          "endMs": 52294,
+          "startFrame": 1377,
+          "endFrame": 1569
+        }
+      ]
+    },
+    {
+      "id": "u26_yapi_zaman",
+      "baslik": "4. Haber Cümlesi Hattı",
+      "altyaziBaslik": "Kaynak → Anonim pasif → Relativ → Dolaylı aktarım",
+      "ornekSr": "Prema medijima, govori se da je film koji gledamo nagrađen.",
+      "startMs": 52614,
+      "endMs": 67009,
+      "startFrame": 1578,
+      "endFrame": 2010,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u26_yapi_zaman",
+          "lang": "tr",
+          "text": "Tek bir haber cümlesinde dört yapıyı zincirleyebilirsin: prema ile kaynağı aç, smatra se da ile genel yargıyı kur.",
+          "startMs": 52614,
+          "endMs": 59935,
+          "startFrame": 1578,
+          "endFrame": 1798
+        },
+        {
+          "index": 9,
+          "sahneId": "u26_yapi_zaman",
+          "lang": "tr",
+          "text": "Ardından koji ile ismi nitele ve izjavio je da ile özgün açıklamayı zaman değiştirmeden aktar.",
+          "startMs": 60175,
+          "endMs": 66689,
+          "startFrame": 1805,
+          "endFrame": 2001
+        }
+      ]
+    },
+    {
+      "id": "u26_ozet",
+      "baslik": "5. Ünite 26 Özeti",
+      "altyaziBaslik": "koji/a/e · prema/po · smatra se · rekao je da",
+      "ornekSr": "Ministar je izjavio da će nova mera važiti od ponedeljka.",
+      "startMs": 67009,
+      "endMs": 78805,
+      "startFrame": 2010,
+      "endFrame": 2365,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u26_ozet",
+          "lang": "tr",
+          "text": "Ünite 26 ile Sırpça haber okurken ve görüş aktarırken gereken dört temel aracı öğrendin.",
+          "startMs": 67009,
+          "endMs": 72574,
+          "startFrame": 2010,
+          "endFrame": 2177
+        },
+        {
+          "index": 11,
+          "sahneId": "u26_ozet",
+          "lang": "tr",
+          "text": "Unutma: prema Dativ alır, koji cinsiyete uyar ve dolaylı anlatımda zaman değişmez!",
+          "startMs": 72814,
+          "endMs": 78445,
+          "startFrame": 2184,
+          "endFrame": 2353
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u26_relativ_kopru",
+      "lang": "tr",
+      "text": "Haber dilinde iki cümleyi ilgi zamiri bağlar: eril isim için koji, dişil için koja, nötr için koje kullanılır.",
+      "startMs": 220,
+      "endMs": 7694,
+      "startFrame": 7,
+      "endFrame": 231
+    },
+    {
+      "index": 2,
+      "sahneId": "u26_relativ_kopru",
+      "lang": "tr",
+      "text": "Örnekleri duy: Članak koji čitam, Vest koju slušam ve Pismo koje pišem.",
+      "startMs": 7934,
+      "endMs": 13128,
+      "startFrame": 238,
+      "endFrame": 394
+    },
+    {
+      "index": 3,
+      "sahneId": "u26_kaynak_donusum",
+      "lang": "tr",
+      "text": "Bilgi kaynağı verirken prema her zaman Dativ alır: prema izveštaju; po ise Lokativ alır: po mom mišljenju.",
+      "startMs": 13448,
+      "endMs": 20579,
+      "startFrame": 403,
+      "endFrame": 617
+    },
+    {
+      "index": 4,
+      "sahneId": "u26_kaynak_donusum",
+      "lang": "tr",
+      "text": "Kimin söylediğini anmadan haber aktarmak için smatra se da, tvrdi se da ve govori se da kalıpları kullanılır.",
+      "startMs": 20819,
+      "endMs": 27938,
+      "startFrame": 625,
+      "endFrame": 838
+    },
+    {
+      "index": 5,
+      "sahneId": "u26_dolayli_tahmin",
+      "lang": "tr",
+      "text": "Sırpça dolaylı anlatımda İngilizcedeki gibi zaman kaydırma yapılmaz; özgün konuşmanın zamanı korunur.",
+      "startMs": 28258,
+      "endMs": 33873,
+      "startFrame": 848,
+      "endFrame": 1016
+    },
+    {
+      "index": 6,
+      "sahneId": "u26_dolayli_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yarın geleceğini söyledi hangisi? Birinci: Rekao je da bi došao sutra. İkinci: Rekao je da će doći sutra. Düşün!",
+      "startMs": 34093,
+      "endMs": 44365,
+      "startFrame": 1023,
+      "endFrame": 1331
+    },
+    {
+      "index": 7,
+      "sahneId": "u26_dolayli_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Rekao je da će doći sutra. Sözün aslındaki Futur I aynen kalır.",
+      "startMs": 45915,
+      "endMs": 52294,
+      "startFrame": 1377,
+      "endFrame": 1569
+    },
+    {
+      "index": 8,
+      "sahneId": "u26_yapi_zaman",
+      "lang": "tr",
+      "text": "Tek bir haber cümlesinde dört yapıyı zincirleyebilirsin: prema ile kaynağı aç, smatra se da ile genel yargıyı kur.",
+      "startMs": 52614,
+      "endMs": 59935,
+      "startFrame": 1578,
+      "endFrame": 1798
+    },
+    {
+      "index": 9,
+      "sahneId": "u26_yapi_zaman",
+      "lang": "tr",
+      "text": "Ardından koji ile ismi nitele ve izjavio je da ile özgün açıklamayı zaman değiştirmeden aktar.",
+      "startMs": 60175,
+      "endMs": 66689,
+      "startFrame": 1805,
+      "endFrame": 2001
+    },
+    {
+      "index": 10,
+      "sahneId": "u26_ozet",
+      "lang": "tr",
+      "text": "Ünite 26 ile Sırpça haber okurken ve görüş aktarırken gereken dört temel aracı öğrendin.",
+      "startMs": 67009,
+      "endMs": 72574,
+      "startFrame": 2010,
+      "endFrame": 2177
+    },
+    {
+      "index": 11,
+      "sahneId": "u26_ozet",
+      "lang": "tr",
+      "text": "Unutma: prema Dativ alır, koji cinsiyete uyar ve dolaylı anlatımda zaman değişmez!",
+      "startMs": 72814,
+      "endMs": 78445,
+      "startFrame": 2184,
+      "endFrame": 2353
+    }
+  ]
+}

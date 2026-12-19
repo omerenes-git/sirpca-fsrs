@@ -1,0 +1,293 @@
+{
+  "id": "u27-cevre-kondicional-sebep",
+  "unite": "unite-27",
+  "baslik": "Çevre (B1): II. Tip Şart, Orantı, Ahlaki Yükümlülük ve Sebep Yapıları",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 84063,
+  "durationInFrames": 2522,
+  "sahneler": [
+    {
+      "id": "u27_sart_kopru",
+      "baslik": "1. II. Tip Şart (Kondicional)",
+      "altyaziBaslik": "Da + prezent …, bih / bismo + -l ortacı",
+      "ornekSr": "Da imamo više parkova, grad bi bio čistiji.",
+      "startMs": 220,
+      "endMs": 15593,
+      "startFrame": 7,
+      "endFrame": 468,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u27_sart_kopru",
+          "lang": "tr",
+          "text": "Çevre konularında varsayım kurarken II. tip şart kullanılır: Da cümlesinde şimdiki zaman, sonuçta ise Potencijal bulunur.",
+          "startMs": 220,
+          "endMs": 9374,
+          "startFrame": 7,
+          "endFrame": 281
+        },
+        {
+          "index": 2,
+          "sahneId": "u27_sart_kopru",
+          "lang": "tr",
+          "text": "Örneği duy: Da imamo više parkova, grad bi bio čistiji i mogli bismo lakše da dišemo.",
+          "startMs": 9614,
+          "endMs": 15273,
+          "startFrame": 288,
+          "endFrame": 458
+        }
+      ]
+    },
+    {
+      "id": "u27_oran_donusum",
+      "baslik": "2. sve više ve što više…, to…",
+      "altyaziBaslik": "Giderek artma ve orantısal değişim",
+      "ornekSr": "Što više recikliramo, to manje otpada imamo.",
+      "startMs": 15593,
+      "endMs": 28049,
+      "startFrame": 468,
+      "endFrame": 841,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u27_oran_donusum",
+          "lang": "tr",
+          "text": "Giderek büyüyen eğilim için sve više veya sve manje kalıbı kullanılır.",
+          "startMs": 15593,
+          "endMs": 20557,
+          "startFrame": 468,
+          "endFrame": 617
+        },
+        {
+          "index": 4,
+          "sahneId": "u27_oran_donusum",
+          "lang": "tr",
+          "text": "İki değişkeni bağlarken virgüllü što više …, to … yapısı kurulur: Što više recikliramo, to manje otpada imamo.",
+          "startMs": 20797,
+          "endMs": 27729,
+          "startFrame": 624,
+          "endFrame": 832
+        }
+      ]
+    },
+    {
+      "id": "u27_sebep_tahmin",
+      "baslik": "3. zbog vs zahvaljujući Tuzağı",
+      "altyaziBaslik": "Olumsuz sebep (zbog) vs olumlu sebep (zahvaljujući)",
+      "ornekSr": "Zahvaljujući reciklaži, grad je čistiji.",
+      "startMs": 28049,
+      "endMs": 58008,
+      "startFrame": 841,
+      "endFrame": 1740,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u27_sebep_tahmin",
+          "lang": "tr",
+          "text": "Sebep edatları duygusal ton taşır: zbog ve usled Genitiv alır, zahvaljujući ise olumlu sebeple Dativ ister.",
+          "startMs": 28049,
+          "endMs": 35776,
+          "startFrame": 841,
+          "endFrame": 1073
+        },
+        {
+          "index": 6,
+          "sahneId": "u27_sebep_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Geri dönüşüm sayesinde şehir temiz hangisi? Birinci: Zbog reciklaže, grad je čistiji. İkinci: Zahvaljujući reciklaži, grad je čistiji. Düşün!",
+          "startMs": 35996,
+          "endMs": 48323,
+          "startFrame": 1080,
+          "endFrame": 1450
+        },
+        {
+          "index": 7,
+          "sahneId": "u27_sebep_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Zahvaljujući reciklaži, grad je čistiji. Olumlu nedenlerde her zaman zahvaljujući seç.",
+          "startMs": 49873,
+          "endMs": 57688,
+          "startFrame": 1496,
+          "endFrame": 1731
+        }
+      ]
+    },
+    {
+      "id": "u27_ahlak_zaman",
+      "baslik": "4. Ahlaki Yükümlülük",
+      "altyaziBaslik": "moralo bi se · ne bi smelo da se",
+      "ornekSr": "Moralo bi se više štedeti i ne bi smelo da se zagađuje.",
+      "startMs": 58008,
+      "endMs": 70183,
+      "startFrame": 1740,
+      "endFrame": 2105,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u27_ahlak_zaman",
+          "lang": "tr",
+          "text": "Toplumsal sorumlulukta moralo bi se güçlü gereklilik, ne bi smelo da se ise kesin ahlaki yasak bildirir.",
+          "startMs": 58008,
+          "endMs": 65025,
+          "startFrame": 1740,
+          "endFrame": 1951
+        },
+        {
+          "index": 9,
+          "sahneId": "u27_ahlak_zaman",
+          "lang": "tr",
+          "text": "Örneği duy: Moralo bi se više štedeti i ne bi smelo da se zagađuje priroda.",
+          "startMs": 65265,
+          "endMs": 69863,
+          "startFrame": 1958,
+          "endFrame": 2096
+        }
+      ]
+    },
+    {
+      "id": "u27_ozet",
+      "baslik": "5. Ünite 27 Özeti",
+      "altyaziBaslik": "II. şart · sve/što više · moralo bi se · sebep",
+      "ornekSr": "Da čuvamo prirodu, život bi bio zdraviji.",
+      "startMs": 70183,
+      "endMs": 84063,
+      "startFrame": 2105,
+      "endFrame": 2522,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u27_ozet",
+          "lang": "tr",
+          "text": "Ünite 27 ile çevre sorunları hakkında varsayım, orantı ve gerekçeli öneri kurmayı tamamladın.",
+          "startMs": 70183,
+          "endMs": 75774,
+          "startFrame": 2105,
+          "endFrame": 2273
+        },
+        {
+          "index": 11,
+          "sahneId": "u27_ozet",
+          "lang": "tr",
+          "text": "Kısaca: olumlu neden zahvaljujući, olumsuz zbog ve Da şartında sonuç daima bih/bismo!",
+          "startMs": 76014,
+          "endMs": 83703,
+          "startFrame": 2280,
+          "endFrame": 2511
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27_sart_kopru",
+      "lang": "tr",
+      "text": "Çevre konularında varsayım kurarken II. tip şart kullanılır: Da cümlesinde şimdiki zaman, sonuçta ise Potencijal bulunur.",
+      "startMs": 220,
+      "endMs": 9374,
+      "startFrame": 7,
+      "endFrame": 281
+    },
+    {
+      "index": 2,
+      "sahneId": "u27_sart_kopru",
+      "lang": "tr",
+      "text": "Örneği duy: Da imamo više parkova, grad bi bio čistiji i mogli bismo lakše da dišemo.",
+      "startMs": 9614,
+      "endMs": 15273,
+      "startFrame": 288,
+      "endFrame": 458
+    },
+    {
+      "index": 3,
+      "sahneId": "u27_oran_donusum",
+      "lang": "tr",
+      "text": "Giderek büyüyen eğilim için sve više veya sve manje kalıbı kullanılır.",
+      "startMs": 15593,
+      "endMs": 20557,
+      "startFrame": 468,
+      "endFrame": 617
+    },
+    {
+      "index": 4,
+      "sahneId": "u27_oran_donusum",
+      "lang": "tr",
+      "text": "İki değişkeni bağlarken virgüllü što više …, to … yapısı kurulur: Što više recikliramo, to manje otpada imamo.",
+      "startMs": 20797,
+      "endMs": 27729,
+      "startFrame": 624,
+      "endFrame": 832
+    },
+    {
+      "index": 5,
+      "sahneId": "u27_sebep_tahmin",
+      "lang": "tr",
+      "text": "Sebep edatları duygusal ton taşır: zbog ve usled Genitiv alır, zahvaljujući ise olumlu sebeple Dativ ister.",
+      "startMs": 28049,
+      "endMs": 35776,
+      "startFrame": 841,
+      "endFrame": 1073
+    },
+    {
+      "index": 6,
+      "sahneId": "u27_sebep_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Geri dönüşüm sayesinde şehir temiz hangisi? Birinci: Zbog reciklaže, grad je čistiji. İkinci: Zahvaljujući reciklaži, grad je čistiji. Düşün!",
+      "startMs": 35996,
+      "endMs": 48323,
+      "startFrame": 1080,
+      "endFrame": 1450
+    },
+    {
+      "index": 7,
+      "sahneId": "u27_sebep_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Zahvaljujući reciklaži, grad je čistiji. Olumlu nedenlerde her zaman zahvaljujući seç.",
+      "startMs": 49873,
+      "endMs": 57688,
+      "startFrame": 1496,
+      "endFrame": 1731
+    },
+    {
+      "index": 8,
+      "sahneId": "u27_ahlak_zaman",
+      "lang": "tr",
+      "text": "Toplumsal sorumlulukta moralo bi se güçlü gereklilik, ne bi smelo da se ise kesin ahlaki yasak bildirir.",
+      "startMs": 58008,
+      "endMs": 65025,
+      "startFrame": 1740,
+      "endFrame": 1951
+    },
+    {
+      "index": 9,
+      "sahneId": "u27_ahlak_zaman",
+      "lang": "tr",
+      "text": "Örneği duy: Moralo bi se više štedeti i ne bi smelo da se zagađuje priroda.",
+      "startMs": 65265,
+      "endMs": 69863,
+      "startFrame": 1958,
+      "endFrame": 2096
+    },
+    {
+      "index": 10,
+      "sahneId": "u27_ozet",
+      "lang": "tr",
+      "text": "Ünite 27 ile çevre sorunları hakkında varsayım, orantı ve gerekçeli öneri kurmayı tamamladın.",
+      "startMs": 70183,
+      "endMs": 75774,
+      "startFrame": 2105,
+      "endFrame": 2273
+    },
+    {
+      "index": 11,
+      "sahneId": "u27_ozet",
+      "lang": "tr",
+      "text": "Kısaca: olumlu neden zahvaljujući, olumsuz zbog ve Da şartında sonuç daima bih/bismo!",
+      "startMs": 76014,
+      "endMs": 83703,
+      "startFrame": 2280,
+      "endFrame": 2511
+    }
+  ]
+}

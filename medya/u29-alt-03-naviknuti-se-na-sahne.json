@@ -1,0 +1,318 @@
+{
+  "surum": 3,
+  "id": "u29-alt-03-naviknuti-se-na",
+  "unite": "unite-29",
+  "sahneler": [
+    {
+      "id": "u29a3_kopru",
+      "baslik": "1. Alışmak Çifti ve Hâl",
+      "altyaziBaslik": "navikavati se (süreç) · naviknuti se (sonuç) + na Aku",
+      "ornekSr": "Polako se navikavam na život u Beogradu.",
+      "startMs": 220,
+      "endMs": 11555,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Alışmak Fiilinin İki Hâli",
+        "etiket": "Her zaman na + Akuzativ",
+        "trParca": "Alışıyorum / Alıştım →",
+        "trFiil": "na + Akuzativ",
+        "slotlar": [
+          {
+            "metin": "navikavam se",
+            "alt": "süreç",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "naviknem se",
+            "alt": "sonuç",
+            "rol": "ok",
+            "gosterMs": 3232
+          },
+          {
+            "metin": "na život",
+            "alt": "Akuzativ",
+            "rol": "warn",
+            "gosterMs": 6066
+          }
+        ],
+        "parantezBaslik": "Dişil isimler -u: na kafu, na muziku, na hladnoću",
+        "parantezBasMs": 8640,
+        "parantezBitMs": 10583
+      }
+    },
+    {
+      "id": "u29a3_tahmin",
+      "baslik": "2. na + Akuzativ Tuzağı",
+      "altyaziBaslik": "hladnoća → hladnoću",
+      "ornekSr": "Brzo se navikla na zimu.",
+      "startMs": 11555,
+      "endMs": 36796,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ na + Lokativ zimi",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Navikla se na ",
+                "rol": "notr"
+              },
+              {
+                "metin": "zimi",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11743
+          },
+          {
+            "baslik": "✓ na + Akuzativ zimu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Navikla se na ",
+                "rol": "notr"
+              },
+              {
+                "metin": "zimu",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ".",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14595
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Kışa çabuk alıştı\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Brzo se navikla na zimi."
+            },
+            {
+              "id": "dogru",
+              "metin": "Brzo se navikla na zimu."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! naviknuti se na + Akuzativ: na zimu.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! zimi Lokativdir; alışmak fiili Akuzativ zimu ister.",
+          "kilitDurum": "Cevap: Brzo se navikla na zimu.",
+          "kilitMesaj": "Cevap: Brzo se navikla na zimu.",
+          "soruBasMs": 18259,
+          "geriSayimBasMs": 28070,
+          "geriSayimBitMs": 29620,
+          "cevapBasMs": 29620
+        }
+      }
+    },
+    {
+      "id": "u29a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "naviknuti se na + Akuzativ",
+      "ornekSr": "Navikao sam se na brzi ritam grada.",
+      "startMs": 36796,
+      "endMs": 51441,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Görünüş",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "navikavam se ↔ navikao / navikla sam se",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 37064
+          },
+          {
+            "baslik": "Edat & Hâl",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "na + Akuzativ (kafu, zimu, ritam)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 40482
+          }
+        ],
+        "ozetBaslik": "ALIŞMAK KALIBI",
+        "ozetGosterMs": 47170,
+        "ozetParcalar": [
+          {
+            "metin": "na + Aku",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "se (je düşer)",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29a3_kopru",
+      "lang": "tr",
+      "text": "Süreç anlatırken navikavam se, tamamen alışmışken navikao sam se kullanılır.",
+      "startMs": 220,
+      "endMs": 5603
+    },
+    {
+      "index": 2,
+      "sahneId": "u29a3_kopru",
+      "lang": "tr",
+      "text": "Hangi görünüş olursa olsun edat na gelir ve arkasındaki isim mutlaka Akuzativ olur.",
+      "startMs": 5843,
+      "endMs": 11255
+    },
+    {
+      "index": 3,
+      "sahneId": "u29a3_tahmin",
+      "lang": "tr",
+      "text": "Alışmak fiilinden sonra gelen na edatı yer değil yönelme mantığı taşır; hemen dişil isimle kontrol edelim.",
+      "startMs": 11555,
+      "endMs": 18039
+    },
+    {
+      "index": 4,
+      "sahneId": "u29a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Kışa çabuk alıştı hangisi? Birinci: Brzo se navikla na zimi. İkinci: Brzo se navikla na zimu. Düşün!",
+      "startMs": 18259,
+      "endMs": 28070
+    },
+    {
+      "index": 5,
+      "sahneId": "u29a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Brzo se navikla na zimu. Unutma: dönüşlü se ile geçmişte je düşer.",
+      "startMs": 29620,
+      "endMs": 36496
+    },
+    {
+      "index": 6,
+      "sahneId": "u29a3_ozet",
+      "lang": "tr",
+      "text": "Özetle: alışmak fiilini na edatı ve Akuzativle sabitle, üçüncü tekilde je düşür.",
+      "startMs": 36796,
+      "endMs": 42939
+    },
+    {
+      "index": 7,
+      "sahneId": "u29a3_ozet",
+      "lang": "tr",
+      "text": "Yeni bir şehirdeki alışkanlıklarını anlatırken hem süreç (navikavam se) hem sonuç (navikao sam se) biçimini rahatça kullan.",
+      "startMs": 43259,
+      "endMs": 51081
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "naviknuti se Laboratuvarı",
+    "aciklama": "Zamanı ve nesneyi seç.",
+    "gruplar": [
+      {
+        "etiket": "Zaman",
+        "secenekler": [
+          {
+            "id": "sur",
+            "etiket": "Alışıyorum"
+          },
+          {
+            "id": "bit",
+            "etiket": "Alıştım"
+          }
+        ]
+      },
+      {
+        "etiket": "Nesne",
+        "secenekler": [
+          {
+            "id": "kaf",
+            "etiket": "kafa (d)"
+          },
+          {
+            "id": "rit",
+            "etiket": "ritam (e)"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "sur|kaf": {
+        "sr": "Navikavam se na domaću kafu.",
+        "cins": "disil",
+        "vurgu": "na domaću kafu",
+        "tr": "Ev yapımı kahveye alışıyorum.",
+        "kural": "Süreç + Aku."
+      },
+      "sur|rit": {
+        "sr": "Navikavam se na brzi ritam.",
+        "cins": "eril",
+        "vurgu": "na brzi ritam",
+        "tr": "Hızlı ritme alışıyorum.",
+        "kural": "Süreç + cansız Aku."
+      },
+      "bit|kaf": {
+        "sr": "Navikao sam se na domaću kafu.",
+        "cins": "disil",
+        "vurgu": "Navikao sam se",
+        "tr": "Ev yapımı kahveye alıştım.",
+        "kural": "Sonuç + Aku."
+      },
+      "bit|rit": {
+        "sr": "Navikla se na brzi ritam.",
+        "cins": "eril",
+        "vurgu": "Navikla se",
+        "tr": "Hızlı ritme alıştı (kadın).",
+        "kural": "3. tekil je düşer."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Kahveye alışıyorum.",
+        "kelimeler": [
+          "Navikavam",
+          "se",
+          "na",
+          "kafu."
+        ],
+        "kural": "nesvršeni + na Aku."
+      },
+      {
+        "tr": "Kışa çabuk alıştı.",
+        "kelimeler": [
+          "Brzo",
+          "se",
+          "navikla",
+          "na",
+          "zimu."
+        ],
+        "kural": "se var, je düşer."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "u30-alt-04-yariyil-sentez",
+  "unite": "unite-30",
+  "baslik": "Türkçeden Sırpçaya B1 yarıyıl sentezi",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 53393,
+  "durationInFrames": 1602,
+  "sahneler": [
+    {
+      "id": "u30a4_kopru",
+      "baslik": "1. Üretim Sırası",
+      "altyaziBaslik": "Bağlaç → Özne/Klitik → Hâl → Cinsiyet",
+      "ornekSr": "Zahvaljujući kursu, znam da sastavim jasnu rečenicu.",
+      "startMs": 220,
+      "endMs": 13136,
+      "startFrame": 7,
+      "endFrame": 394,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u30a4_kopru",
+          "lang": "tr",
+          "text": "Türkçeden Sırpçaya çevirirken dört adımı sırayla uygula: doğru bağlacı seç, klitiki ikinci sıraya koy, hâli ve cinsiyeti kontrol et.",
+          "startMs": 220,
+          "endMs": 8171,
+          "startFrame": 7,
+          "endFrame": 245
+        },
+        {
+          "index": 2,
+          "sahneId": "u30a4_kopru",
+          "lang": "tr",
+          "text": "Bu alışkanlık oturduğunda B1 ikinci yarıdaki konular çok daha rahat akacaktır.",
+          "startMs": 8411,
+          "endMs": 12836,
+          "startFrame": 252,
+          "endFrame": 385
+        }
+      ]
+    },
+    {
+      "id": "u30a4_tahmin",
+      "baslik": "2. Sentez Tuzağı",
+      "altyaziBaslik": "kısa klitik sırası ve amaç ortacı",
+      "ornekSr": "Došli smo da bismo potpisali ugovor.",
+      "startMs": 13136,
+      "endMs": 39076,
+      "startFrame": 394,
+      "endFrame": 1172,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u30a4_tahmin",
+          "lang": "tr",
+          "text": "Tam cümle çevirisinde yardımcı fiil ve ortaç uyumunu aynı anda kontrol etmek gerçek sınav refleksi kazandırır.",
+          "startMs": 13136,
+          "endMs": 19488,
+          "startFrame": 394,
+          "endFrame": 585
+        },
+        {
+          "index": 4,
+          "sahneId": "u30a4_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Sözleşmeyi imzalamak için geldik hangisi? Birinci: Došli smo da bi potpisamo ugovor. İkinci: Došli smo da bismo potpisali ugovor. Düşün!",
+          "startMs": 19708,
+          "endMs": 31550,
+          "startFrame": 591,
+          "endFrame": 946
+        },
+        {
+          "index": 5,
+          "sahneId": "u30a4_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Došli smo da bismo potpisali ugovor. Hem kişi hem ortaç uyumu tam.",
+          "startMs": 33100,
+          "endMs": 38776,
+          "startFrame": 993,
+          "endFrame": 1163
+        }
+      ]
+    },
+    {
+      "id": "u30a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "u25–29 sentezi tamam → u31 eğitim!",
+      "ornekSr": "Spreman sam za drugu polovinu B1 nivoa.",
+      "startMs": 39076,
+      "endMs": 53393,
+      "startFrame": 1172,
+      "endFrame": 1602,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u30a4_ozet",
+          "lang": "tr",
+          "text": "B1 yarıyıl sentezi tamam! Şimdi Ünite 31 eğitim ve görünüş çiftleriyle devam etmeye hazırsın.",
+          "startMs": 39076,
+          "endMs": 45911,
+          "startFrame": 1172,
+          "endFrame": 1377
+        },
+        {
+          "index": 7,
+          "sahneId": "u30a4_ozet",
+          "lang": "tr",
+          "text": "Bu dörtlü kontrolü her uzun Sırpça cümlenin sonunda uygula; B1 ikinci yarıdaki yeni yapılara sağlam bir temelle girersin.",
+          "startMs": 46231,
+          "endMs": 53033,
+          "startFrame": 1387,
+          "endFrame": 1591
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30a4_kopru",
+      "lang": "tr",
+      "text": "Türkçeden Sırpçaya çevirirken dört adımı sırayla uygula: doğru bağlacı seç, klitiki ikinci sıraya koy, hâli ve cinsiyeti kontrol et.",
+      "startMs": 220,
+      "endMs": 8171,
+      "startFrame": 7,
+      "endFrame": 245
+    },
+    {
+      "index": 2,
+      "sahneId": "u30a4_kopru",
+      "lang": "tr",
+      "text": "Bu alışkanlık oturduğunda B1 ikinci yarıdaki konular çok daha rahat akacaktır.",
+      "startMs": 8411,
+      "endMs": 12836,
+      "startFrame": 252,
+      "endFrame": 385
+    },
+    {
+      "index": 3,
+      "sahneId": "u30a4_tahmin",
+      "lang": "tr",
+      "text": "Tam cümle çevirisinde yardımcı fiil ve ortaç uyumunu aynı anda kontrol etmek gerçek sınav refleksi kazandırır.",
+      "startMs": 13136,
+      "endMs": 19488,
+      "startFrame": 394,
+      "endFrame": 585
+    },
+    {
+      "index": 4,
+      "sahneId": "u30a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sözleşmeyi imzalamak için geldik hangisi? Birinci: Došli smo da bi potpisamo ugovor. İkinci: Došli smo da bismo potpisali ugovor. Düşün!",
+      "startMs": 19708,
+      "endMs": 31550,
+      "startFrame": 591,
+      "endFrame": 946
+    },
+    {
+      "index": 5,
+      "sahneId": "u30a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Došli smo da bismo potpisali ugovor. Hem kişi hem ortaç uyumu tam.",
+      "startMs": 33100,
+      "endMs": 38776,
+      "startFrame": 993,
+      "endFrame": 1163
+    },
+    {
+      "index": 6,
+      "sahneId": "u30a4_ozet",
+      "lang": "tr",
+      "text": "B1 yarıyıl sentezi tamam! Şimdi Ünite 31 eğitim ve görünüş çiftleriyle devam etmeye hazırsın.",
+      "startMs": 39076,
+      "endMs": 45911,
+      "startFrame": 1172,
+      "endFrame": 1377
+    },
+    {
+      "index": 7,
+      "sahneId": "u30a4_ozet",
+      "lang": "tr",
+      "text": "Bu dörtlü kontrolü her uzun Sırpça cümlenin sonunda uygula; B1 ikinci yarıdaki yeni yapılara sağlam bir temelle girersin.",
+      "startMs": 46231,
+      "endMs": 53033,
+      "startFrame": 1387,
+      "endFrame": 1591
+    }
+  ]
+}

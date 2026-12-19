@@ -1,0 +1,456 @@
+{
+  "surum": 3,
+  "id": "u27-cevre-kondicional-sebep",
+  "unite": "unite-27",
+  "sahneler": [
+    {
+      "id": "u27_sart_kopru",
+      "baslik": "1. II. Tip Şart (Kondicional)",
+      "altyaziBaslik": "Da + prezent …, bih / bismo + -l ortacı",
+      "ornekSr": "Da imamo više parkova, grad bi bio čistiji.",
+      "startMs": 220,
+      "endMs": 15593,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Varsayımsal Şart Kalıbı",
+        "etiket": "Da yan cümlesi + Potencijal",
+        "trParca": "Olsa, olurdu →",
+        "trFiil": "Da…, bih / bismo…",
+        "slotlar": [
+          {
+            "metin": "Da imamo",
+            "alt": "şart (prezent)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "grad bi bio",
+            "alt": "sonuç (bi)",
+            "rol": "ok",
+            "gosterMs": 4434
+          },
+          {
+            "metin": "mogli bismo",
+            "alt": "biz (bismo)",
+            "rol": "warn",
+            "gosterMs": 8437
+          }
+        ],
+        "parantezBaslik": "İngilizce/Türkçe gibi değil: Da + prezent, sonuçta Potencijal!",
+        "parantezBasMs": 12134,
+        "parantezBitMs": 14440
+      }
+    },
+    {
+      "id": "u27_oran_donusum",
+      "baslik": "2. sve više ve što više…, to…",
+      "altyaziBaslik": "Giderek artma ve orantısal değişim",
+      "ornekSr": "Što više recikliramo, to manje otpada imamo.",
+      "startMs": 15593,
+      "endMs": 28049,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Değişim ve Orantı İfadeleri",
+        "durumlar": [
+          {
+            "ms": 15593,
+            "etiket": "sve više / sve manje",
+            "aciklama": "Giderek daha fazla / giderek daha az.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "sve više ljudi",
+                "alt": "giderek daha çok",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "sve manje vode",
+                "alt": "giderek daha az",
+                "rol": "warn"
+              }
+            ]
+          },
+          {
+            "ms": 21821,
+            "etiket": "što više…, to…",
+            "aciklama": "Ne kadar çok…, o kadar… (virgülle iki parça).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Što više recikliramo,",
+                "alt": "ne kadar çok",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "to manje otpada.",
+                "alt": "o kadar az",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u27_sebep_tahmin",
+      "baslik": "3. zbog vs zahvaljujući Tuzağı",
+      "altyaziBaslik": "Olumsuz sebep (zbog) vs olumlu sebep (zahvaljujući)",
+      "ornekSr": "Zahvaljujući reciklaži, grad je čistiji.",
+      "startMs": 28049,
+      "endMs": 58008,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ olumlu sebepte zbog",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Zbog",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " tvoje pomoći smo uspeli.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28260
+          },
+          {
+            "baslik": "✓ olumlu sebepte zahvaljujući",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Zahvaljujući",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " tvojoj pomoći smo uspeli.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 31470
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Geri dönüşüm sayesinde şehir daha temiz\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Zbog reciklaže, grad je čistiji."
+            },
+            {
+              "id": "dogru",
+              "metin": "Zahvaljujući reciklaži, grad je čistiji."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Olumlu sebep sayesinde = zahvaljujući + Dativ.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! zbog Genitiv ister ve çoğunlukla olumsuz sonuç anlatır.",
+          "kilitDurum": "Cevap: Zahvaljujući reciklaži, grad je čistiji.",
+          "kilitMesaj": "Cevap: Zahvaljujući reciklaži, grad je čistiji.",
+          "soruBasMs": 35996,
+          "geriSayimBasMs": 48323,
+          "geriSayimBitMs": 49873,
+          "cevapBasMs": 49873
+        }
+      }
+    },
+    {
+      "id": "u27_ahlak_zaman",
+      "baslik": "4. Ahlaki Yükümlülük",
+      "altyaziBaslik": "moralo bi se · ne bi smelo da se",
+      "ornekSr": "Moralo bi se više štedeti i ne bi smelo da se zagađuje.",
+      "startMs": 58008,
+      "endMs": 70183,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Yükümlülük Dereceleri",
+        "etiket": "Tavsiyeden kesin yasağa",
+        "noktalar": [
+          {
+            "konumYuzde": 18,
+            "rol": "acc",
+            "etiket": "trebalo bi da se",
+            "ornekSr": "yapılmalı (öneri)",
+            "gosterMs": 58182
+          },
+          {
+            "konumYuzde": 50,
+            "rol": "warn",
+            "etiket": "moralo bi se",
+            "ornekSr": "yapılması şart",
+            "gosterMs": 61660
+          },
+          {
+            "konumYuzde": 82,
+            "rol": "bad",
+            "etiket": "ne bi smelo",
+            "ornekSr": "asla yapılmamalı",
+            "gosterMs": 65139
+          }
+        ]
+      }
+    },
+    {
+      "id": "u27_ozet",
+      "baslik": "5. Ünite 27 Özeti",
+      "altyaziBaslik": "II. şart · sve/što više · moralo bi se · sebep",
+      "ornekSr": "Da čuvamo prirodu, život bi bio zdraviji.",
+      "startMs": 70183,
+      "endMs": 84063,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Şart & Orantı",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Da imamo…, mogli bismo… · što više…, to…",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 70437
+          },
+          {
+            "baslik": "Yükümlülük & Sebep",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "moralo bi se · zbog + Gen · zahvaljujući + Dat",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 73676
+          }
+        ],
+        "ozetBaslik": "ÇEVRE & GEREKÇE SETİ",
+        "ozetGosterMs": 80015,
+        "ozetParcalar": [
+          {
+            "metin": "Da…, bi",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "što više",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "moralo bi se",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "zahvaljujući",
+            "rol": "acc"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27_sart_kopru",
+      "lang": "tr",
+      "text": "Çevre konularında varsayım kurarken II. tip şart kullanılır: Da cümlesinde şimdiki zaman, sonuçta ise Potencijal bulunur.",
+      "startMs": 220,
+      "endMs": 9374
+    },
+    {
+      "index": 2,
+      "sahneId": "u27_sart_kopru",
+      "lang": "tr",
+      "text": "Örneği duy: Da imamo više parkova, grad bi bio čistiji i mogli bismo lakše da dišemo.",
+      "startMs": 9614,
+      "endMs": 15273
+    },
+    {
+      "index": 3,
+      "sahneId": "u27_oran_donusum",
+      "lang": "tr",
+      "text": "Giderek büyüyen eğilim için sve više veya sve manje kalıbı kullanılır.",
+      "startMs": 15593,
+      "endMs": 20557
+    },
+    {
+      "index": 4,
+      "sahneId": "u27_oran_donusum",
+      "lang": "tr",
+      "text": "İki değişkeni bağlarken virgüllü što više …, to … yapısı kurulur: Što više recikliramo, to manje otpada imamo.",
+      "startMs": 20797,
+      "endMs": 27729
+    },
+    {
+      "index": 5,
+      "sahneId": "u27_sebep_tahmin",
+      "lang": "tr",
+      "text": "Sebep edatları duygusal ton taşır: zbog ve usled Genitiv alır, zahvaljujući ise olumlu sebeple Dativ ister.",
+      "startMs": 28049,
+      "endMs": 35776
+    },
+    {
+      "index": 6,
+      "sahneId": "u27_sebep_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Geri dönüşüm sayesinde şehir temiz hangisi? Birinci: Zbog reciklaže, grad je čistiji. İkinci: Zahvaljujući reciklaži, grad je čistiji. Düşün!",
+      "startMs": 35996,
+      "endMs": 48323
+    },
+    {
+      "index": 7,
+      "sahneId": "u27_sebep_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Zahvaljujući reciklaži, grad je čistiji. Olumlu nedenlerde her zaman zahvaljujući seç.",
+      "startMs": 49873,
+      "endMs": 57688
+    },
+    {
+      "index": 8,
+      "sahneId": "u27_ahlak_zaman",
+      "lang": "tr",
+      "text": "Toplumsal sorumlulukta moralo bi se güçlü gereklilik, ne bi smelo da se ise kesin ahlaki yasak bildirir.",
+      "startMs": 58008,
+      "endMs": 65025
+    },
+    {
+      "index": 9,
+      "sahneId": "u27_ahlak_zaman",
+      "lang": "tr",
+      "text": "Örneği duy: Moralo bi se više štedeti i ne bi smelo da se zagađuje priroda.",
+      "startMs": 65265,
+      "endMs": 69863
+    },
+    {
+      "index": 10,
+      "sahneId": "u27_ozet",
+      "lang": "tr",
+      "text": "Ünite 27 ile çevre sorunları hakkında varsayım, orantı ve gerekçeli öneri kurmayı tamamladın.",
+      "startMs": 70183,
+      "endMs": 75774
+    },
+    {
+      "index": 11,
+      "sahneId": "u27_ozet",
+      "lang": "tr",
+      "text": "Kısaca: olumlu neden zahvaljujući, olumsuz zbog ve Da şartında sonuç daima bih/bismo!",
+      "startMs": 76014,
+      "endMs": 83703
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Çevre & Şart Laboratuvarı",
+    "aciklama": "Yapıyı ve tonu seç.",
+    "gruplar": [
+      {
+        "etiket": "Yapı",
+        "secenekler": [
+          {
+            "id": "sart",
+            "etiket": "II. Şart"
+          },
+          {
+            "id": "sebep",
+            "etiket": "Sebep"
+          }
+        ]
+      },
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Olumlu"
+          },
+          {
+            "id": "2",
+            "etiket": "Uyarı"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "sart|1": {
+        "sr": "Da čuvamo šume, vazduh bi bio čist.",
+        "cins": "eril",
+        "vurgu": "bi bio",
+        "tr": "Ormanları korusak hava temiz olurdu.",
+        "kural": "Da + prez, bi + -l."
+      },
+      "sart|2": {
+        "sr": "Da manje trošimo, imali bismo više.",
+        "cins": "eril",
+        "vurgu": "imali bismo",
+        "tr": "Az harcasak daha çok olurdu.",
+        "kural": "1. çoğul bismo."
+      },
+      "sebep|1": {
+        "sr": "Zahvaljujući parku, vazduh je bolji.",
+        "cins": "eril",
+        "vurgu": "Zahvaljujući parku",
+        "tr": "Park sayesinde hava daha iyi.",
+        "kural": "Olumlu + Dativ."
+      },
+      "sebep|2": {
+        "sr": "Zbog dima, vazduh je loš.",
+        "cins": "eril",
+        "vurgu": "Zbog dima",
+        "tr": "Duman yüzünden hava kötü.",
+        "kural": "Olumsuz + Genitiv."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Daha çok geri dönüştürürsek daha az atık olur.",
+        "kelimeler": [
+          "Što",
+          "više",
+          "recikliramo,",
+          "to",
+          "manje",
+          "otpada."
+        ],
+        "kural": "što više…, to…"
+      },
+      {
+        "tr": "Park sayesinde hava daha temiz.",
+        "kelimeler": [
+          "Zahvaljujući",
+          "parku,",
+          "vazduh",
+          "je",
+          "čistiji."
+        ],
+        "kural": "zahvaljujući + Dativ."
+      }
+    ]
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "surum": 3,
+  "id": "u29-alt-02-to-sto-toliko-da",
+  "unite": "unite-29",
+  "sahneler": [
+    {
+      "id": "u29a2_donusum",
+      "baslik": "1. İki Kullanışlı Kalıp",
+      "altyaziBaslik": "to što + durum · toliko…, da + sonuç",
+      "ornekSr": "Sviđa mi se to što je muzika toliko živa da svi plešu.",
+      "startMs": 220,
+      "endMs": 10840,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Durum ve Sonuç Bağlama",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "to što",
+            "aciklama": "Tüm bir olgu veya davranış için.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Sviđa mi se to što",
+                "alt": "hoşuma gidiyor",
+                "rol": "ok"
+              },
+              {
+                "id": "b",
+                "metin": "su svi ljubazni.",
+                "alt": "herkes nazik",
+                "rol": "acc"
+              }
+            ]
+          },
+          {
+            "ms": 5530,
+            "etiket": "toliko…, da…",
+            "aciklama": "Yoğunluk + doğurduğu sonuç.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Toliko je lepo,",
+                "alt": "o kadar güzel ki",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "da ostajemo.",
+                "alt": "kalıyoruz",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u29a2_tahmin",
+      "baslik": "2. to što vs to da Tuzağı",
+      "altyaziBaslik": "olgu beğenmede to što",
+      "ornekSr": "Sviđa mi se to što ovde ima mnogo parkova.",
+      "startMs": 10840,
+      "endMs": 34995,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Sviđa mi se što eksik to",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Sviđa mi se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "to da",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " je mirno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11032
+          },
+          {
+            "baslik": "✓ Doğal Sırpça: to što",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Sviđa mi se ",
+                "rol": "notr"
+              },
+              {
+                "metin": "to što",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " je mirno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13949
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Sakin olması hoşuma gidiyor\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Sviđa mi se to da je mirno."
+            },
+            {
+              "id": "dogru",
+              "metin": "Sviđa mi se to što je mirno."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Gerçek bir durumu değerlendirirken to što kullanılır.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Beğenilen somut olgu için to da değil to što gerekir.",
+          "kilitDurum": "Cevap: Sviđa mi se to što je mirno.",
+          "kilitMesaj": "Cevap: Sviđa mi se to što je mirno.",
+          "soruBasMs": 17053,
+          "geriSayimBasMs": 27726,
+          "geriSayimBitMs": 29276,
+          "cevapBasMs": 29276
+        }
+      }
+    },
+    {
+      "id": "u29a2_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "to što · toliko…, da…",
+      "ornekSr": "Toliko sam umoran da idem da spavam.",
+      "startMs": 34995,
+      "endMs": 47055,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Olgu",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Sviđa mi se to što + cümle",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 35216
+          },
+          {
+            "baslik": "Sonuç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "toliko + sıfat/zarf, da + sonuç",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 38030
+          }
+        ],
+        "ozetBaslik": "İFADE GÜCÜ İKİLİSİ",
+        "ozetGosterMs": 43538,
+        "ozetParcalar": [
+          {
+            "metin": "to što",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "toliko…, da…",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u29a2_donusum",
+      "lang": "tr",
+      "text": "Tek bir şey yerine tüm bir gerçeği beğenirken to što kullanılır: Sviđa mi se to što su ljudi topli.",
+      "startMs": 220,
+      "endMs": 6142
+    },
+    {
+      "index": 2,
+      "sahneId": "u29a2_donusum",
+      "lang": "tr",
+      "text": "Yoğunluk ve sonucu toliko …, da … çifti bağlar; virgülü unutma.",
+      "startMs": 6382,
+      "endMs": 10540
+    },
+    {
+      "index": 3,
+      "sahneId": "u29a2_tahmin",
+      "lang": "tr",
+      "text": "Somut ve gerçekleşen bir olguyu beğenirken kullanılan bağlaç çiftini yanlış seçmemek için kısa bir test yapalım.",
+      "startMs": 10840,
+      "endMs": 16833
+    },
+    {
+      "index": 4,
+      "sahneId": "u29a2_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Sakin olması hoşuma gidiyor hangisi? Birinci: Sviđa mi se to da je mirno. İkinci: Sviđa mi se to što je mirno. Düşün!",
+      "startMs": 17053,
+      "endMs": 27726
+    },
+    {
+      "index": 5,
+      "sahneId": "u29a2_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Sviđa mi se to što je mirno. Gerçek olguyu to što taşır.",
+      "startMs": 29276,
+      "endMs": 34695
+    },
+    {
+      "index": 6,
+      "sahneId": "u29a2_ozet",
+      "lang": "tr",
+      "text": "Bu iki kalıp B1 yazma ve konuşma sınavlarında cümlelerine anında doğallık katar.",
+      "startMs": 34995,
+      "endMs": 39610
+    },
+    {
+      "index": 7,
+      "sahneId": "u29a2_ozet",
+      "lang": "tr",
+      "text": "Kültür deneyimini anlatırken Sviđa mi se to što ve toliko…, da… cümlelerine canlı ve kişisel bir ton verir.",
+      "startMs": 39930,
+      "endMs": 46695
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "to što / toliko Laboratuvarı",
+    "aciklama": "Kalıbı ve duygusunu seç.",
+    "gruplar": [
+      {
+        "etiket": "Kalıp",
+        "secenekler": [
+          {
+            "id": "to",
+            "etiket": "to što"
+          },
+          {
+            "id": "tl",
+            "etiket": "toliko…, da…"
+          }
+        ]
+      },
+      {
+        "etiket": "Bağlam",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Müzik"
+          },
+          {
+            "id": "2",
+            "etiket": "İnsanlar"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "to|1": {
+        "sr": "Sviđa mi se to što sviraju uživo.",
+        "cins": "disil",
+        "vurgu": "to što",
+        "tr": "Canlı çalmaları hoşuma gidiyor.",
+        "kural": "Olgu beğenisi."
+      },
+      "to|2": {
+        "sr": "Sviđa mi se to što su srdačni.",
+        "cins": "eril",
+        "vurgu": "to što",
+        "tr": "İçten olmaları hoşuma gidiyor.",
+        "kural": "Olgu beğenisi."
+      },
+      "tl|1": {
+        "sr": "Muzika je toliko dobra da plešemo.",
+        "cins": "disil",
+        "vurgu": "toliko dobra",
+        "tr": "Müzik o kadar iyi ki dans ediyoruz.",
+        "kural": "Sonuç da."
+      },
+      "tl|2": {
+        "sr": "Ljudi su toliko topli da ostajemo.",
+        "cins": "eril",
+        "vurgu": "toliko topli",
+        "tr": "İnsanlar o kadar sıcak ki kalıyoruz.",
+        "kural": "Sonuç da."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Sakin olması hoşuma gidiyor.",
+        "kelimeler": [
+          "Sviđa",
+          "mi",
+          "se",
+          "to",
+          "što",
+          "je",
+          "mirno."
+        ],
+        "kural": "to što + olgu."
+      },
+      {
+        "tr": "O kadar yorgunum ki uyuyorum.",
+        "kelimeler": [
+          "Toliko",
+          "sam",
+          "umoran",
+          "da",
+          "spavam."
+        ],
+        "kural": "toliko…, da…"
+      }
+    ]
+  }
+}

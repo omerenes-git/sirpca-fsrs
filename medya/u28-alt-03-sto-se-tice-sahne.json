@@ -1,0 +1,331 @@
+{
+  "surum": 3,
+  "id": "u28-alt-03-sto-se-tice",
+  "unite": "unite-28",
+  "sahneler": [
+    {
+      "id": "u28a3_kopru",
+      "baslik": "1. Što se tiče + Genitiv",
+      "altyaziBaslik": "Konuyu cümle başına alma kalıbı",
+      "ornekSr": "Što se tiče zdravlja, sve je pod kontrolom.",
+      "startMs": 220,
+      "endMs": 13427,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Üç Cinsiyette Genitiv",
+        "etiket": "Her zaman Genitiv ister",
+        "trParca": "-e gelince →",
+        "trFiil": "Što se tiče + Gen",
+        "slotlar": [
+          {
+            "metin": "pregleda",
+            "alt": "eril (-a)",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "terapije",
+            "alt": "dişil (-e)",
+            "rol": "ok",
+            "gosterMs": 3729
+          },
+          {
+            "metin": "zdravlja",
+            "alt": "nötr (-a)",
+            "rol": "warn",
+            "gosterMs": 7031
+          }
+        ],
+        "parantezBaslik": "Što se tiče + mene / tebe / cene / rezultata",
+        "parantezBasMs": 10031,
+        "parantezBitMs": 12295
+      }
+    },
+    {
+      "id": "u28a3_tahmin",
+      "baslik": "2. Dişil Genitiv Tuzağı",
+      "altyaziBaslik": "cena → cene (cenu değil)",
+      "ornekSr": "Što se tiče cene, veoma je povoljno.",
+      "startMs": 13427,
+      "endMs": 38362,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Akuzativ -u",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Što se tiče ",
+                "rol": "notr"
+              },
+              {
+                "metin": "cenu",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": ", skupo je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 13631
+          },
+          {
+            "baslik": "✓ Genitiv -e",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Što se tiče ",
+                "rol": "notr"
+              },
+              {
+                "metin": "cene",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": ", skupo je.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16726
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Fiyata gelince pahalı\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Što se tiče cenu, skupo je."
+            },
+            {
+              "id": "dogru",
+              "metin": "Što se tiče cene, skupo je."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Dişil Genitiv eki -e olur: cene.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! cenu Akuzativdir; Što se tiče Genitiv ister: cene.",
+          "kilitDurum": "Cevap: Što se tiče cene, skupo je.",
+          "kilitMesaj": "Cevap: Što se tiče cene, skupo je.",
+          "soruBasMs": 20486,
+          "geriSayimBasMs": 31348,
+          "geriSayimBitMs": 32898,
+          "cevapBasMs": 32898
+        }
+      }
+    },
+    {
+      "id": "u28a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "Što se tiče + eril/nötr -a · dişil -e",
+      "ornekSr": "Što se tiče rezultata, sve je odlično.",
+      "startMs": 38362,
+      "endMs": 51465,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Eril / Nötr",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "pregleda · zdravlja · osiguranja",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38602
+          },
+          {
+            "baslik": "Dişil",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "terapije · cene · bolnice",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41660
+          }
+        ],
+        "ozetBaslik": "ŠTO SE TIČE + GEN",
+        "ozetGosterMs": 47643,
+        "ozetParcalar": [
+          {
+            "metin": "eril -a",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "dişil -e",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "nötr -a",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28a3_kopru",
+      "lang": "tr",
+      "text": "Sırpçada Što se tiče kalıbı Türkçedeki {-e gelince} demektir ve arkasından her zaman Genitiv alır.",
+      "startMs": 220,
+      "endMs": 6351
+    },
+    {
+      "index": 2,
+      "sahneId": "u28a3_kopru",
+      "lang": "tr",
+      "text": "Eril ve nötr isimler {-a}, dişil {-a} isimler ise {-e} eki alır: pregleda, terapije, zdravlja.",
+      "startMs": 6591,
+      "endMs": 13127
+    },
+    {
+      "index": 3,
+      "sahneId": "u28a3_tahmin",
+      "lang": "tr",
+      "text": "Konuyu öne çıkaran Što se tiče kalıbı akıcı konuşmada çok sık geçer ama arkasındaki isim mutlaka Genitiv ister.",
+      "startMs": 13427,
+      "endMs": 20266
+    },
+    {
+      "index": 4,
+      "sahneId": "u28a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Fiyata gelince pahalı hangisi? Birinci: Što se tiče cenu, skupo je. İkinci: Što se tiče cene, skupo je. Düşün!",
+      "startMs": 20486,
+      "endMs": 31348
+    },
+    {
+      "index": 5,
+      "sahneId": "u28a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Što se tiče cene, skupo je. Bu kalıp hep Genitiv çağırır.",
+      "startMs": 32898,
+      "endMs": 38062
+    },
+    {
+      "index": 6,
+      "sahneId": "u28a3_ozet",
+      "lang": "tr",
+      "text": "Kalıbı kullanırken sonuna hep Genitiv ekini koy: pregleda, terapije, zdravlja.",
+      "startMs": 38362,
+      "endMs": 43242
+    },
+    {
+      "index": 7,
+      "sahneId": "u28a3_ozet",
+      "lang": "tr",
+      "text": "Doktor görüşmesi, iş toplantısı veya sınav konuşmasında konuyu değiştirmek için Što se tiče harika bir geçiş anahtarıdır.",
+      "startMs": 43562,
+      "endMs": 51105
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Što se tiče Çekim Anahtarı",
+    "aciklama": "İsmi ve devamını seç.",
+    "gruplar": [
+      {
+        "etiket": "Cinsiyet",
+        "secenekler": [
+          {
+            "id": "m",
+            "etiket": "pregled (e)"
+          },
+          {
+            "id": "f",
+            "etiket": "terapija (d)"
+          }
+        ]
+      },
+      {
+        "etiket": "Sonuç",
+        "secenekler": [
+          {
+            "id": "ok",
+            "etiket": "İyi"
+          },
+          {
+            "id": "zor",
+            "etiket": "Zor"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "m|ok": {
+        "sr": "Što se tiče pregleda, sve je dobro.",
+        "cins": "eril",
+        "vurgu": "pregleda",
+        "tr": "Muayeneye gelince her şey iyi.",
+        "kural": "Eril Genitiv -a."
+      },
+      "m|zor": {
+        "sr": "Što se tiče pregleda, čekam dugo.",
+        "cins": "eril",
+        "vurgu": "pregleda",
+        "tr": "Muayeneye gelince uzun bekliyorum.",
+        "kural": "Eril Genitiv -a."
+      },
+      "f|ok": {
+        "sr": "Što se tiče terapije, uspešna je.",
+        "cins": "disil",
+        "vurgu": "terapije",
+        "tr": "Tedaviye gelince başarılı.",
+        "kural": "Dişil Genitiv -e."
+      },
+      "f|zor": {
+        "sr": "Što se tiče terapije, traje dugo.",
+        "cins": "disil",
+        "vurgu": "terapije",
+        "tr": "Tedaviye gelince uzun sürüyor.",
+        "kural": "Dişil Genitiv -e."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Muayeneye gelince her şey iyi.",
+        "kelimeler": [
+          "Što",
+          "se",
+          "tiče",
+          "pregleda,",
+          "sve",
+          "je",
+          "dobro."
+        ],
+        "kural": "Eril Genitiv -a."
+      },
+      {
+        "tr": "Fiyata gelince çok uygun.",
+        "kelimeler": [
+          "Što",
+          "se",
+          "tiče",
+          "cene,",
+          "veoma",
+          "je",
+          "povoljno."
+        ],
+        "kural": "Dişil Genitiv -e."
+      }
+    ]
+  }
+}

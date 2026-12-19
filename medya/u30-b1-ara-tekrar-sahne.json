@@ -1,0 +1,457 @@
+{
+  "surum": 3,
+  "id": "u30-b1-ara-tekrar",
+  "unite": "unite-30",
+  "sahneler": [
+    {
+      "id": "u30_harita_kopru",
+      "baslik": "1. B1 İlk Yarı Haritası",
+      "altyaziBaslik": "Ünite 25–29 çekirdek yapıları tek bakışta",
+      "ornekSr": "Iako je kasno, radim da bih završio projekat.",
+      "startMs": 220,
+      "endMs": 12619,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "5 Ünitenin Omurgası",
+        "etiket": "Vid · Pasif · Relativ · Şart · Aktarım",
+        "trParca": "İlk yarı çekirdeği →",
+        "trFiil": "5 ana sütun",
+        "slotlar": [
+          {
+            "metin": "pasif -n/-t",
+            "alt": "u25–26",
+            "rol": "acc",
+            "gosterMs": 440
+          },
+          {
+            "metin": "Da…, bih",
+            "alt": "u27 şart",
+            "rol": "ok",
+            "gosterMs": 3619
+          },
+          {
+            "metin": "što se tiče",
+            "alt": "u28–29",
+            "rol": "warn",
+            "gosterMs": 6847
+          }
+        ],
+        "parantezBaslik": "Kural sırası: klitik → görünüş → cinsiyet → doğru hâl",
+        "parantezBasMs": 9829,
+        "parantezBitMs": 11689
+      }
+    },
+    {
+      "id": "u30_donusum",
+      "baslik": "2. Karma Yapı Dönüşümü",
+      "altyaziBaslik": "Etken → Pasif · Doğrudan → Dolaylı",
+      "ornekSr": "Izveštaj je poslat, a direktor je rekao da će doći.",
+      "startMs": 12619,
+      "endMs": 25990,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Tek Cümlede İki Dönüşüm",
+        "durumlar": [
+          {
+            "ms": 12619,
+            "etiket": "Pasif Dönüşüm",
+            "aciklama": "Etken fiili biti + -n/-t ortacına çevir.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Potpisali su ugovor",
+                "alt": "etken",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Ugovor je potpisan",
+                "alt": "pasif",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 19304,
+            "etiket": "Dolaylı Dönüşüm",
+            "aciklama": "Zamanı değiştirmeden 3. şahsa aktar.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "\"Doći ću sutra.\"",
+                "alt": "doğrudan",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Rekao je da će doći.",
+                "alt": "dolaylı",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u30_hata_tahmin",
+      "baslik": "3. 7 B1 Hatasından Kritik Test",
+      "altyaziBaslik": "da bih + ortaç · Aktif Tahmin",
+      "ornekSr": "Učim srpski da bih govorio tečno.",
+      "startMs": 25990,
+      "endMs": 50572,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Şartta ve amaçta karışıklık",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Učim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da bih govorim",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " tečno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 26158
+          },
+          {
+            "baslik": "✓ da bih + radni pridev",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Učim ",
+                "rol": "notr"
+              },
+              {
+                "metin": "da bih govorio",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " tečno.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 28714
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Akıcı konuşmak için öğreniyorum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Učim da bih govorim tečno."
+            },
+            {
+              "id": "dogru",
+              "metin": "Učim da bih govorio tečno."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! da bih ardından daima -l ortacı (govorio/govorila) gelir.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! da bih + prezent olmaz; radni pridev govorio gerekir.",
+          "kilitDurum": "Cevap: Učim da bih govorio tečno.",
+          "kilitMesaj": "Cevap: Učim da bih govorio tečno.",
+          "soruBasMs": 31471,
+          "geriSayimBasMs": 42130,
+          "geriSayimBitMs": 43680,
+          "cevapBasMs": 43680
+        }
+      }
+    },
+    {
+      "id": "u30_akıs_zaman",
+      "baslik": "4. Söylem Akışı (u25–29)",
+      "altyaziBaslik": "iako · pošto · što se tiče · to što",
+      "ornekSr": "Što se tiče kursa, pošto redovno učim, ipak napredujem.",
+      "startMs": 50572,
+      "endMs": 62230,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Bağlaç Zinciri",
+        "etiket": "Konu → Sebep → Karşıtlık → Değerlendirme",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "što se tiče",
+            "ornekSr": "konu + Gen",
+            "gosterMs": 50739
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "warn",
+            "etiket": "pošto",
+            "ornekSr": "sebep",
+            "gosterMs": 53237
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "bad",
+            "etiket": "iako… ipak",
+            "ornekSr": "karşıtlık",
+            "gosterMs": 55735
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "ok",
+            "etiket": "to što",
+            "ornekSr": "olgu",
+            "gosterMs": 58233
+          }
+        ]
+      }
+    },
+    {
+      "id": "u30_ozet",
+      "baslik": "5. B1 Yarıyıl Özeti",
+      "altyaziBaslik": "Üniteler 25–29 temiz · 31–36 seni bekliyor!",
+      "ornekSr": "Da redovno vežbam, govorio bih još bolje.",
+      "startMs": 62230,
+      "endMs": 75281,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Dilbilgisi",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Vid · Pasif · II. şart · da bih · Relativ",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 62469
+          },
+          {
+            "baslik": "Söylem",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "prema/po · smatra se · što se tiče · to što",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 65515
+          }
+        ],
+        "ozetBaslik": "B1 İLK YARI TAMAMLANDI",
+        "ozetGosterMs": 71474,
+        "ozetParcalar": [
+          {
+            "metin": "Pasif",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "II. Şart",
+            "rol": "ok"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Relativ",
+            "rol": "warn"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30_harita_kopru",
+      "lang": "tr",
+      "text": "B1 yarıyılında iş, medya, çevre, sağlık ve kültür konularını beş güçlü yapıya bağladık.",
+      "startMs": 220,
+      "endMs": 5432
+    },
+    {
+      "index": 2,
+      "sahneId": "u30_harita_kopru",
+      "lang": "tr",
+      "text": "Pasif ortaç, ikinci tip şart, da bih amaç kalıbı, ilgi zamiri ve što se tiče artık bir bütün.",
+      "startMs": 5672,
+      "endMs": 12299
+    },
+    {
+      "index": 3,
+      "sahneId": "u30_donusum",
+      "lang": "tr",
+      "text": "Ara tekrarda iki kritik dönüşümü otomatikleştir: etken cümleden Ugovor je potpisan pasifine geç.",
+      "startMs": 12619,
+      "endMs": 18949
+    },
+    {
+      "index": 4,
+      "sahneId": "u30_donusum",
+      "lang": "tr",
+      "text": "Dolaylı aktarımda ise özgün zamanı koru: Doći ću sutra sözü Rekao je da će doći sutra olur.",
+      "startMs": 19189,
+      "endMs": 25670
+    },
+    {
+      "index": 5,
+      "sahneId": "u30_hata_tahmin",
+      "lang": "tr",
+      "text": "İlk yarının en sık yedi hatasından biri da bih sonrası şimdiki zaman kullanmaktır.",
+      "startMs": 25990,
+      "endMs": 31251
+    },
+    {
+      "index": 6,
+      "sahneId": "u30_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Akıcı konuşmak için öğreniyorum hangisi? Birinci: Učim da bih govorim tečno. İkinci: Učim da bih govorio tečno. Düşün!",
+      "startMs": 31471,
+      "endMs": 42130
+    },
+    {
+      "index": 7,
+      "sahneId": "u30_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Učim da bih govorio tečno. Amaç da bih daima {-l} ortacı alır.",
+      "startMs": 43680,
+      "endMs": 50252
+    },
+    {
+      "index": 8,
+      "sahneId": "u30_akıs_zaman",
+      "lang": "tr",
+      "text": "Uzun B1 paragraflarında sırayı kur: što se tiče konuyu açar, pošto sebebi verir.",
+      "startMs": 50572,
+      "endMs": 56364
+    },
+    {
+      "index": 9,
+      "sahneId": "u30_akıs_zaman",
+      "lang": "tr",
+      "text": "Karşıtlık iako ve ipak ile, değerlendirme ise to što ile kapanır.",
+      "startMs": 56604,
+      "endMs": 61910
+    },
+    {
+      "index": 10,
+      "sahneId": "u30_ozet",
+      "lang": "tr",
+      "text": "Tebrikler! B1 ilk yarısı tamam; şimdi eğitim, para, toplum, tartışma ve hikâye anlatmaya geçebilirsin.",
+      "startMs": 62230,
+      "endMs": 69808
+    },
+    {
+      "index": 11,
+      "sahneId": "u30_ozet",
+      "lang": "tr",
+      "text": "Unutma: klitik, görünüş, hâl ve cinsiyet kontrolü her cümlede senin sigortandır!",
+      "startMs": 70048,
+      "endMs": 74921
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "B1 Yarıyıl Sentez Laboratuvarı",
+    "aciklama": "Yapıyı ve örneği seç.",
+    "gruplar": [
+      {
+        "etiket": "Alan",
+        "secenekler": [
+          {
+            "id": "don",
+            "etiket": "Dönüşüm"
+          },
+          {
+            "id": "hata",
+            "etiket": "Kritik Tuzak"
+          }
+        ]
+      },
+      {
+        "etiket": "Örnek",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "A"
+          },
+          {
+            "id": "2",
+            "etiket": "B"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "don|1": {
+        "sr": "Ponuda je poslata na vreme.",
+        "cins": "disil",
+        "vurgu": "poslata",
+        "tr": "Teklif zamanında gönderildi.",
+        "kural": "Dişil pasif ortaç."
+      },
+      "don|2": {
+        "sr": "Rekao je da će doći sutra.",
+        "cins": "eril",
+        "vurgu": "da će doći",
+        "tr": "Yarın geleceğini söyledi.",
+        "kural": "Dolaylıda Futur korunur."
+      },
+      "hata|1": {
+        "sr": "Učim da bih govorio tečno.",
+        "cins": "eril",
+        "vurgu": "da bih govorio",
+        "tr": "Akıcı konuşmak için öğreniyorum.",
+        "kural": "da bih + -l ortacı."
+      },
+      "hata|2": {
+        "sr": "Što se tiče cene, dobra je.",
+        "cins": "disil",
+        "vurgu": "cene",
+        "tr": "Fiyata gelince iyi.",
+        "kural": "što se tiče + Genitiv."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Vaktim olsa daha çok çalışırdım.",
+        "kelimeler": [
+          "Da",
+          "imam",
+          "vremena,",
+          "radio",
+          "bih",
+          "više."
+        ],
+        "kural": "II. tip şart."
+      },
+      {
+        "tr": "Fiyata gelince çok uygun.",
+        "kelimeler": [
+          "Što",
+          "se",
+          "tiče",
+          "cene,",
+          "veoma",
+          "je",
+          "povoljna."
+        ],
+        "kural": "što se tiče + Genitiv."
+      }
+    ]
+  }
+}

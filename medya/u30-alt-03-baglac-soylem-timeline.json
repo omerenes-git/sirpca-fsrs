@@ -1,0 +1,189 @@
+{
+  "id": "u30-alt-03-baglac-soylem",
+  "unite": "unite-30",
+  "baslik": "Bağlaçlar ve söylem akışı (iako, pošto, što se tiče, to što)",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51904,
+  "durationInFrames": 1558,
+  "sahneler": [
+    {
+      "id": "u30a3_zaman",
+      "baslik": "1. Söylem Köprüleri",
+      "altyaziBaslik": "konu → sebep → karşıtlık → değerlendirme",
+      "ornekSr": "Što se tiče rada, pošto učim, ipak napredujem.",
+      "startMs": 220,
+      "endMs": 11441,
+      "startFrame": 7,
+      "endFrame": 343,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u30a3_zaman",
+          "lang": "tr",
+          "text": "Sırpça paragrafta dört bağlaç cümleleri akıcı bağlar: što se tiče, pošto, iako ve to što.",
+          "startMs": 220,
+          "endMs": 6534,
+          "startFrame": 7,
+          "endFrame": 196
+        },
+        {
+          "index": 2,
+          "sahneId": "u30a3_zaman",
+          "lang": "tr",
+          "text": "Bunları bilinçli kullandığında kısa cümleler yerine olgun bir B1 metni kurarsın.",
+          "startMs": 6774,
+          "endMs": 11141,
+          "startFrame": 203,
+          "endFrame": 334
+        }
+      ]
+    },
+    {
+      "id": "u30a3_tahmin",
+      "baslik": "2. Bağlaç Anlam Tuzağı",
+      "altyaziBaslik": "pošto (sebep) vs iako (karşıtlık)",
+      "ornekSr": "Pošto je kasno, idemo kući.",
+      "startMs": 11441,
+      "endMs": 40194,
+      "startFrame": 343,
+      "endFrame": 1206,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u30a3_tahmin",
+          "lang": "tr",
+          "text": "Doğal sonuç ile ters sonuç arasındaki ayrım doğru bağlacı seçmenin en hızlı anahtarıdır; hemen test edelim.",
+          "startMs": 11441,
+          "endMs": 17570,
+          "startFrame": 343,
+          "endFrame": 527
+        },
+        {
+          "index": 4,
+          "sahneId": "u30a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Yağmur yağdığı için şemsiye taşıyorum hangisi? Birinci: Iako pada kiša, nosim kišobran. İkinci: Pošto pada kiša, nosim kišobran. Düşün!",
+          "startMs": 17790,
+          "endMs": 30545,
+          "startFrame": 534,
+          "endFrame": 916
+        },
+        {
+          "index": 5,
+          "sahneId": "u30a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Pošto pada kiša, nosim kišobran. Beklenen sonuç pošto, ters sonuç iako ister.",
+          "startMs": 32095,
+          "endMs": 39894,
+          "startFrame": 963,
+          "endFrame": 1197
+        }
+      ]
+    },
+    {
+      "id": "u30a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "beklenen → pošto · ters → iako",
+      "ornekSr": "Pošto imamo vremena, možemo ostati.",
+      "startMs": 40194,
+      "endMs": 51904,
+      "startFrame": 1206,
+      "endFrame": 1558,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u30a3_ozet",
+          "lang": "tr",
+          "text": "Her bağlaç öncesi kendine şu soruyu sor: sonuç beklenen mi yoksa ters mi?",
+          "startMs": 40194,
+          "endMs": 44672,
+          "startFrame": 1206,
+          "endFrame": 1340
+        },
+        {
+          "index": 7,
+          "sahneId": "u30a3_ozet",
+          "lang": "tr",
+          "text": "Söylem bağlaçlarını doğru yerleştirdiğinde kısa notlardan akıcı paragraf ve resmi e-posta düzeyine rahatça geçersin.",
+          "startMs": 44992,
+          "endMs": 51544,
+          "startFrame": 1350,
+          "endFrame": 1546
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30a3_zaman",
+      "lang": "tr",
+      "text": "Sırpça paragrafta dört bağlaç cümleleri akıcı bağlar: što se tiče, pošto, iako ve to što.",
+      "startMs": 220,
+      "endMs": 6534,
+      "startFrame": 7,
+      "endFrame": 196
+    },
+    {
+      "index": 2,
+      "sahneId": "u30a3_zaman",
+      "lang": "tr",
+      "text": "Bunları bilinçli kullandığında kısa cümleler yerine olgun bir B1 metni kurarsın.",
+      "startMs": 6774,
+      "endMs": 11141,
+      "startFrame": 203,
+      "endFrame": 334
+    },
+    {
+      "index": 3,
+      "sahneId": "u30a3_tahmin",
+      "lang": "tr",
+      "text": "Doğal sonuç ile ters sonuç arasındaki ayrım doğru bağlacı seçmenin en hızlı anahtarıdır; hemen test edelim.",
+      "startMs": 11441,
+      "endMs": 17570,
+      "startFrame": 343,
+      "endFrame": 527
+    },
+    {
+      "index": 4,
+      "sahneId": "u30a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Yağmur yağdığı için şemsiye taşıyorum hangisi? Birinci: Iako pada kiša, nosim kišobran. İkinci: Pošto pada kiša, nosim kišobran. Düşün!",
+      "startMs": 17790,
+      "endMs": 30545,
+      "startFrame": 534,
+      "endFrame": 916
+    },
+    {
+      "index": 5,
+      "sahneId": "u30a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Pošto pada kiša, nosim kišobran. Beklenen sonuç pošto, ters sonuç iako ister.",
+      "startMs": 32095,
+      "endMs": 39894,
+      "startFrame": 963,
+      "endFrame": 1197
+    },
+    {
+      "index": 6,
+      "sahneId": "u30a3_ozet",
+      "lang": "tr",
+      "text": "Her bağlaç öncesi kendine şu soruyu sor: sonuç beklenen mi yoksa ters mi?",
+      "startMs": 40194,
+      "endMs": 44672,
+      "startFrame": 1206,
+      "endFrame": 1340
+    },
+    {
+      "index": 7,
+      "sahneId": "u30a3_ozet",
+      "lang": "tr",
+      "text": "Söylem bağlaçlarını doğru yerleştirdiğinde kısa notlardan akıcı paragraf ve resmi e-posta düzeyine rahatça geçersin.",
+      "startMs": 44992,
+      "endMs": 51544,
+      "startFrame": 1350,
+      "endFrame": 1546
+    }
+  ]
+}

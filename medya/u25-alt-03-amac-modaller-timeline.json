@@ -1,0 +1,189 @@
+{
+  "id": "u25-alt-03-amac-modaller",
+  "unite": "unite-25",
+  "baslik": "Amaç ve Kişisiz Modaller — da bih, trebalo bi da se",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 51253,
+  "durationInFrames": 1538,
+  "sahneler": [
+    {
+      "id": "u25a3_kopru",
+      "baslik": "1. da bih + -l Ortaç",
+      "altyaziBaslik": "Amaç bildirmede bismo/bih + radni pridev",
+      "ornekSr": "Radimo zajedno da bismo brže završili projekat.",
+      "startMs": 220,
+      "endMs": 12544,
+      "startFrame": 7,
+      "endFrame": 376,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u25a3_kopru",
+          "lang": "tr",
+          "text": "Kendi amacımızı söylerken da bih, çoğulda ise da bismo kullanılır ve ardından mutlaka {-l} ortacı gelir.",
+          "startMs": 220,
+          "endMs": 7196,
+          "startFrame": 7,
+          "endFrame": 216
+        },
+        {
+          "index": 2,
+          "sahneId": "u25a3_kopru",
+          "lang": "tr",
+          "text": "Kişisiz tavsiyede Trebalo bi da se pošalje mejl yapısı doğal resmî tondur.",
+          "startMs": 7436,
+          "endMs": 12244,
+          "startFrame": 223,
+          "endFrame": 367
+        }
+      ]
+    },
+    {
+      "id": "u25a3_tahmin",
+      "baslik": "2. da bismo Tuzağı",
+      "altyaziBaslik": "1. çoğulda bi değil bismo · Aktif Tahmin",
+      "ornekSr": "Učimo da bismo napredovali.",
+      "startMs": 12544,
+      "endMs": 37469,
+      "startFrame": 376,
+      "endFrame": 1124,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u25a3_tahmin",
+          "lang": "tr",
+          "text": "Türkçedeki mastarlı amaç yapısı Sırpçada özneye göre değişen yardımcı fiil ister; şimdi çoğul biçimi test edelim.",
+          "startMs": 12544,
+          "endMs": 18993,
+          "startFrame": 376,
+          "endFrame": 570
+        },
+        {
+          "index": 4,
+          "sahneId": "u25a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. İlerlemek için öğreniyoruz hangisi? Birinci: Učimo da bi napredovali. İkinci: Učimo da bismo napredovali. Düşün!",
+          "startMs": 19213,
+          "endMs": 29420,
+          "startFrame": 576,
+          "endFrame": 883
+        },
+        {
+          "index": 5,
+          "sahneId": "u25a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Učimo da bismo napredovali. Birinci çoğulda her zaman bismo kullanılır.",
+          "startMs": 30970,
+          "endMs": 37169,
+          "startFrame": 929,
+          "endFrame": 1115
+        }
+      ]
+    },
+    {
+      "id": "u25a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "da bih našao · da bismo završili · trebalo bi da se",
+      "ornekSr": "Trebalo bi da se pripremi plan pre sastanka.",
+      "startMs": 37469,
+      "endMs": 51253,
+      "startFrame": 1124,
+      "endFrame": 1538,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u25a3_ozet",
+          "lang": "tr",
+          "text": "Unutma: da bih şimdiki zaman değil ortaç alır; kişisiz öneride trebalo bi da se çok şık durur.",
+          "startMs": 37469,
+          "endMs": 43512,
+          "startFrame": 1124,
+          "endFrame": 1305
+        },
+        {
+          "index": 7,
+          "sahneId": "u25a3_ozet",
+          "lang": "tr",
+          "text": "İş görüşmelerinde ve sunumlarda da bismo ile başlayan cümleler konuşmana hem açıklık hem resmî akıcılık kazandırır.",
+          "startMs": 43832,
+          "endMs": 50893,
+          "startFrame": 1315,
+          "endFrame": 1527
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u25a3_kopru",
+      "lang": "tr",
+      "text": "Kendi amacımızı söylerken da bih, çoğulda ise da bismo kullanılır ve ardından mutlaka {-l} ortacı gelir.",
+      "startMs": 220,
+      "endMs": 7196,
+      "startFrame": 7,
+      "endFrame": 216
+    },
+    {
+      "index": 2,
+      "sahneId": "u25a3_kopru",
+      "lang": "tr",
+      "text": "Kişisiz tavsiyede Trebalo bi da se pošalje mejl yapısı doğal resmî tondur.",
+      "startMs": 7436,
+      "endMs": 12244,
+      "startFrame": 223,
+      "endFrame": 367
+    },
+    {
+      "index": 3,
+      "sahneId": "u25a3_tahmin",
+      "lang": "tr",
+      "text": "Türkçedeki mastarlı amaç yapısı Sırpçada özneye göre değişen yardımcı fiil ister; şimdi çoğul biçimi test edelim.",
+      "startMs": 12544,
+      "endMs": 18993,
+      "startFrame": 376,
+      "endFrame": 570
+    },
+    {
+      "index": 4,
+      "sahneId": "u25a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. İlerlemek için öğreniyoruz hangisi? Birinci: Učimo da bi napredovali. İkinci: Učimo da bismo napredovali. Düşün!",
+      "startMs": 19213,
+      "endMs": 29420,
+      "startFrame": 576,
+      "endFrame": 883
+    },
+    {
+      "index": 5,
+      "sahneId": "u25a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Učimo da bismo napredovali. Birinci çoğulda her zaman bismo kullanılır.",
+      "startMs": 30970,
+      "endMs": 37169,
+      "startFrame": 929,
+      "endFrame": 1115
+    },
+    {
+      "index": 6,
+      "sahneId": "u25a3_ozet",
+      "lang": "tr",
+      "text": "Unutma: da bih şimdiki zaman değil ortaç alır; kişisiz öneride trebalo bi da se çok şık durur.",
+      "startMs": 37469,
+      "endMs": 43512,
+      "startFrame": 1124,
+      "endFrame": 1305
+    },
+    {
+      "index": 7,
+      "sahneId": "u25a3_ozet",
+      "lang": "tr",
+      "text": "İş görüşmelerinde ve sunumlarda da bismo ile başlayan cümleler konuşmana hem açıklık hem resmî akıcılık kazandırır.",
+      "startMs": 43832,
+      "endMs": 50893,
+      "startFrame": 1315,
+      "endFrame": 1527
+    }
+  ]
+}

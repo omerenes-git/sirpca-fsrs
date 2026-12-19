@@ -1,0 +1,340 @@
+{
+  "surum": 3,
+  "id": "u30-alt-01-karma-donusum",
+  "unite": "unite-30",
+  "sahneler": [
+    {
+      "id": "u30a1_donusum",
+      "baslik": "1. Dörtlü Dönüşüm Zinciri",
+      "altyaziBaslik": "pasif · şart · da bih · relatif",
+      "ornekSr": "Članak koji je napisan pomaže nam da bismo razumeli.",
+      "startMs": 220,
+      "endMs": 12657,
+      "sablon": "donusum",
+      "veri": {
+        "ustBaslik": "Aynı Bilgi, Farklı Yapı",
+        "durumlar": [
+          {
+            "ms": 220,
+            "etiket": "Pasif + Relativ",
+            "aciklama": "İki cümleyi ilgi zamiri ve pasifle bağla.",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Ugovor je potpisan.",
+                "alt": "pasif",
+                "rol": "acc"
+              },
+              {
+                "id": "b",
+                "metin": "Ugovor koji je potpisan.",
+                "alt": "relativ",
+                "rol": "ok"
+              }
+            ]
+          },
+          {
+            "ms": 6438,
+            "etiket": "Şart + Amaç",
+            "aciklama": "Da + prez (şart) vs da bih + -l (amaç).",
+            "parcalar": [
+              {
+                "id": "a",
+                "metin": "Da učim, znao bih.",
+                "alt": "II. şart",
+                "rol": "warn"
+              },
+              {
+                "id": "b",
+                "metin": "Učim da bih znao.",
+                "alt": "amaç",
+                "rol": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "u30a1_tahmin",
+      "baslik": "2. Şart vs Amaç Tuzağı",
+      "altyaziBaslik": "Da + prezent (şart) vs da bih + -l (amaç)",
+      "ornekSr": "Da imam vremena, čitao bih više.",
+      "startMs": 12657,
+      "endMs": 38172,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ Şartta da bih",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Da bih imao",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " vremena, čitao bih.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 12861
+          },
+          {
+            "baslik": "✓ Şartta Da + prezent",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Da imam",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " vremena, čitao bih.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 15958
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Vaktim olsa daha çok okurdum\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Da bih imao vremena, čitao bih."
+            },
+            {
+              "id": "dogru",
+              "metin": "Da imam vremena, čitao bih."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Varsayım şartı Da + prezent ile kurulur.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! da bih amaç içindir; şartta Da imam kullanılır.",
+          "kilitDurum": "Cevap: Da imam vremena, čitao bih.",
+          "kilitMesaj": "Cevap: Da imam vremena, čitao bih.",
+          "soruBasMs": 18928,
+          "geriSayimBasMs": 30587,
+          "geriSayimBitMs": 32137,
+          "cevapBasMs": 32137
+        }
+      }
+    },
+    {
+      "id": "u30a1_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pasif · relativ · II. şart · da bih",
+      "ornekSr": "Knjiga koju sam kupio je prevedena.",
+      "startMs": 38172,
+      "endMs": 51323,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Niteleme",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "Ugovor koji je potpisan",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 38413
+          },
+          {
+            "baslik": "Koşul vs Amaç",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Da imam… (şart) · da bih imao (amaç)",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 41482
+          }
+        ],
+        "ozetBaslik": "DÖNÜŞÜM KONTROLÜ",
+        "ozetGosterMs": 47487,
+        "ozetParcalar": [
+          {
+            "metin": "pasif",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "relativ",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "şart/amaç",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30a1_donusum",
+      "lang": "tr",
+      "text": "Yarıyıl dönüşümünde dört yapıyı karıştırmadan kurmayı dene: pasif, ilgi zamiri, şart ve amaç.",
+      "startMs": 220,
+      "endMs": 5841
+    },
+    {
+      "index": 2,
+      "sahneId": "u30a1_donusum",
+      "lang": "tr",
+      "text": "Aynı kökü yan yana gör: Da učim, znao bih şarttır; Učim da bih znao ise amaçtır.",
+      "startMs": 6081,
+      "endMs": 12357
+    },
+    {
+      "index": 3,
+      "sahneId": "u30a1_tahmin",
+      "lang": "tr",
+      "text": "Aynı kökten kurulan şart ve amaç yapıları dışarıdan benzer görünür; işlev farkını tek soruda netleştirelim.",
+      "startMs": 12657,
+      "endMs": 18708
+    },
+    {
+      "index": 4,
+      "sahneId": "u30a1_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Vaktim olsa daha çok okurdum hangisi? Birinci: Da bih imao vremena, čitao bih. İkinci: Da imam vremena, čitao bih. Düşün!",
+      "startMs": 18928,
+      "endMs": 30587
+    },
+    {
+      "index": 5,
+      "sahneId": "u30a1_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Da imam vremena, čitao bih. Amaçla şartı asla karıştırma.",
+      "startMs": 32137,
+      "endMs": 37872
+    },
+    {
+      "index": 6,
+      "sahneId": "u30a1_ozet",
+      "lang": "tr",
+      "text": "Özetle: yapıyı seçmeden önce cümlenin işlevini adlandır: pasif, niteleme, şart veya amaç.",
+      "startMs": 38172,
+      "endMs": 43983
+    },
+    {
+      "index": 7,
+      "sahneId": "u30a1_ozet",
+      "lang": "tr",
+      "text": "B1 yarıyılında bu dört dönüşümü hızlıca yapabildiğinde okuma ve yazma metinlerini zahmetsizce yeniden kurabilirsin.",
+      "startMs": 44303,
+      "endMs": 50963
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Karma Dönüşüm Laboratuvarı",
+    "aciklama": "İşlevi ve cümleyi seç.",
+    "gruplar": [
+      {
+        "etiket": "İşlev",
+        "secenekler": [
+          {
+            "id": "sart",
+            "etiket": "II. Şart"
+          },
+          {
+            "id": "amac",
+            "etiket": "Amaç"
+          }
+        ]
+      },
+      {
+        "etiket": "Özne",
+        "secenekler": [
+          {
+            "id": "ja",
+            "etiket": "Ben"
+          },
+          {
+            "id": "mi",
+            "etiket": "Biz"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "sart|ja": {
+        "sr": "Da učim više, znao bih.",
+        "cins": "eril",
+        "vurgu": "Da učim",
+        "tr": "Daha çok çalışsam bilirdim.",
+        "kural": "Şart: Da + prez."
+      },
+      "sart|mi": {
+        "sr": "Da učimo više, znali bismo.",
+        "cins": "eril",
+        "vurgu": "znali bismo",
+        "tr": "Daha çok çalışsak bilirdik.",
+        "kural": "1. çoğul bismo."
+      },
+      "amac|ja": {
+        "sr": "Učim da bih znao.",
+        "cins": "eril",
+        "vurgu": "da bih znao",
+        "tr": "Bilmek için çalışıyorum.",
+        "kural": "Amaç: da bih + -l."
+      },
+      "amac|mi": {
+        "sr": "Učimo da bismo znali.",
+        "cins": "eril",
+        "vurgu": "da bismo znali",
+        "tr": "Bilmek için çalışıyoruz.",
+        "kural": "Amaç: da bismo + -li."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Bilmek için çalışıyoruz.",
+        "kelimeler": [
+          "Učimo",
+          "da",
+          "bismo",
+          "znali."
+        ],
+        "kural": "da bismo + -li."
+      },
+      {
+        "tr": "Vaktim olsa okurdum.",
+        "kelimeler": [
+          "Da",
+          "imam",
+          "vremena,",
+          "čitao",
+          "bih."
+        ],
+        "kural": "II. tip şart."
+      }
+    ]
+  }
+}

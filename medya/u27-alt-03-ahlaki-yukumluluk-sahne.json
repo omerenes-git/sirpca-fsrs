@@ -1,0 +1,321 @@
+{
+  "surum": 3,
+  "id": "u27-alt-03-ahlaki-yukumluluk",
+  "unite": "unite-27",
+  "sahneler": [
+    {
+      "id": "u27a3_kopru",
+      "baslik": "1. Üç Yükümlülük Düzeyi",
+      "altyaziBaslik": "öneri → şart → yasak",
+      "ornekSr": "Ne bi smelo da se baca otpad u reku.",
+      "startMs": 220,
+      "endMs": 15881,
+      "sablon": "kopru",
+      "veri": {
+        "ustBaslik": "Sosyal Kural Tonları",
+        "etiket": "Kişisiz biçimde nötr -lo/-to",
+        "trParca": "Yapılmamalı →",
+        "trFiil": "ne bi smelo da se",
+        "slotlar": [
+          {
+            "metin": "trebalo bi",
+            "alt": "nazik öneri",
+            "rol": "acc",
+            "gosterMs": 466
+          },
+          {
+            "metin": "moralo bi se",
+            "alt": "güçlü şart",
+            "rol": "warn",
+            "gosterMs": 4381
+          },
+          {
+            "metin": "ne bi smelo",
+            "alt": "kesin yasak",
+            "rol": "bad",
+            "gosterMs": 8297
+          }
+        ],
+        "parantezBaslik": "Kişisiz olunca ortaç hep nötr tekil: moralo, trebalo, smelo",
+        "parantezBasMs": 11854,
+        "parantezBitMs": 14539
+      }
+    },
+    {
+      "id": "u27a3_tahmin",
+      "baslik": "2. Nötr Ortaç Tuzağı",
+      "altyaziBaslik": "moralo bi se (morao değil)",
+      "ornekSr": "Moralo bi se više reciklirati.",
+      "startMs": 15881,
+      "endMs": 40522,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ kişisizde eril morao",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Morao bi se",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " štedeti novac.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 16072
+          },
+          {
+            "baslik": "✓ kişisizde nötr moralo",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ ",
+                "rol": "notr"
+              },
+              {
+                "metin": "Moralo bi se",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " štedeti novac.",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 18980
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Daha çok tasarruf edilmeli\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Morao bi se više štedeti."
+            },
+            {
+              "id": "dogru",
+              "metin": "Moralo bi se više štedeti."
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Kişisiz cümlede ortaç her zaman nötr tekildir: moralo.",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Belirli erkek özne yok; eril morao yerine nötr moralo gelir.",
+          "kilitDurum": "Cevap: Moralo bi se više štedeti.",
+          "kilitMesaj": "Cevap: Moralo bi se više štedeti.",
+          "soruBasMs": 22282,
+          "geriSayimBasMs": 32717,
+          "geriSayimBitMs": 34267,
+          "cevapBasMs": 34267
+        }
+      }
+    },
+    {
+      "id": "u27a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "moralo bi se · ne bi smelo da se",
+      "ornekSr": "Moralo bi se zaštititi jezero.",
+      "startMs": 40522,
+      "endMs": 54518,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Gereklilik",
+            "rol": "warn",
+            "parcalar": [
+              {
+                "metin": "moralo bi se + infinitiv / da se",
+                "rol": "warn"
+              }
+            ],
+            "gosterMs": 40779
+          },
+          {
+            "baslik": "Yasak",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "ne bi smelo da se + 3. tekil",
+                "rol": "bad"
+              }
+            ],
+            "gosterMs": 44044
+          }
+        ],
+        "ozetBaslik": "KİŞİSİZ YÜKÜMLÜLÜK",
+        "ozetGosterMs": 50436,
+        "ozetParcalar": [
+          {
+            "metin": "moralo bi se",
+            "rol": "warn"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "ne bi smelo",
+            "rol": "bad"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27a3_kopru",
+      "lang": "tr",
+      "text": "Çevre ve toplum kurallarında nötr tekil ortaç kullanılır: trebalo bi, güçlü gereklilik için moralo bi se ve yasak için ne bi smelo da se.",
+      "startMs": 220,
+      "endMs": 8802
+    },
+    {
+      "index": 2,
+      "sahneId": "u27a3_kopru",
+      "lang": "tr",
+      "text": "Dikkat: özne olmadığından morao değil daima nötr moralo ve smelo biçimleri seçilir.",
+      "startMs": 9042,
+      "endMs": 15581
+    },
+    {
+      "index": 3,
+      "sahneId": "u27a3_tahmin",
+      "lang": "tr",
+      "text": "Kişisiz yükümlülükte belirli bir özne bulunmadığı için eril ortaç kullanmak Sırpçada hemen göze batar; test edelim.",
+      "startMs": 15881,
+      "endMs": 22062
+    },
+    {
+      "index": 4,
+      "sahneId": "u27a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Daha çok tasarruf edilmeli hangisi? Birinci: Morao bi se više štedeti. İkinci: Moralo bi se više štedeti. Düşün!",
+      "startMs": 22282,
+      "endMs": 32717
+    },
+    {
+      "index": 5,
+      "sahneId": "u27a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Moralo bi se više štedeti. Kişisiz modal ortaç daima {-lo} ile biter.",
+      "startMs": 34267,
+      "endMs": 40222
+    },
+    {
+      "index": 6,
+      "sahneId": "u27a3_ozet",
+      "lang": "tr",
+      "text": "Kuralı kilitle: belirli kişi yoksa nötr tekil moralo bi se ve ne bi smelo da se kullan.",
+      "startMs": 40522,
+      "endMs": 46521
+    },
+    {
+      "index": 7,
+      "sahneId": "u27a3_ozet",
+      "lang": "tr",
+      "text": "Kamu spotları, yönetmelikler ve öneri yazılarında nötr tekil moralo bi se ve ne bi smelo da se en doğal tercihtir.",
+      "startMs": 46841,
+      "endMs": 54158
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Yükümlülük Derece Laboratuvarı",
+    "aciklama": "Ton ve konuyu seç.",
+    "gruplar": [
+      {
+        "etiket": "Ton",
+        "secenekler": [
+          {
+            "id": "zor",
+            "etiket": "Şart"
+          },
+          {
+            "id": "yas",
+            "etiket": "Yasak"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Su"
+          },
+          {
+            "id": "2",
+            "etiket": "Çöp"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "zor|1": {
+        "sr": "Moralo bi se štedeti vodu.",
+        "cins": "disil",
+        "vurgu": "Moralo bi se",
+        "tr": "Su tasarruf edilmeli.",
+        "kural": "Nötr kişisiz şart."
+      },
+      "zor|2": {
+        "sr": "Moralo bi se odvajati otpad.",
+        "cins": "eril",
+        "vurgu": "Moralo bi se",
+        "tr": "Atık ayrıştırılmalı.",
+        "kural": "Sosyal sorumluluk."
+      },
+      "yas|1": {
+        "sr": "Ne bi smelo da se zagađuje reka.",
+        "cins": "disil",
+        "vurgu": "Ne bi smelo",
+        "tr": "Nehir kirletilmemeli.",
+        "kural": "Nötr yasak kalıbı."
+      },
+      "yas|2": {
+        "sr": "Ne bi smelo da se baca smeće.",
+        "cins": "notr",
+        "vurgu": "Ne bi smelo",
+        "tr": "Çöp atılmamalı.",
+        "kural": "Kesin ahlaki yasak."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Su tasarruf edilmeli.",
+        "kelimeler": [
+          "Moralo",
+          "bi",
+          "se",
+          "štedeti",
+          "vodu."
+        ],
+        "kural": "Kişisiz nötr moralo bi se."
+      },
+      {
+        "tr": "Çöp atılmamalı.",
+        "kelimeler": [
+          "Ne",
+          "bi",
+          "smelo",
+          "da",
+          "se",
+          "baca",
+          "smeće."
+        ],
+        "kural": "Kişisiz yasak kalıbı."
+      }
+    ]
+  }
+}

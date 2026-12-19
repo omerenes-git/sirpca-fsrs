@@ -1,0 +1,189 @@
+{
+  "id": "u27-alt-03-ahlaki-yukumluluk",
+  "unite": "unite-27",
+  "baslik": "Ahlaki yükümlülük — moralo bi se / ne bi smelo da se",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 54518,
+  "durationInFrames": 1636,
+  "sahneler": [
+    {
+      "id": "u27a3_kopru",
+      "baslik": "1. Üç Yükümlülük Düzeyi",
+      "altyaziBaslik": "öneri → şart → yasak",
+      "ornekSr": "Ne bi smelo da se baca otpad u reku.",
+      "startMs": 220,
+      "endMs": 15881,
+      "startFrame": 7,
+      "endFrame": 476,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u27a3_kopru",
+          "lang": "tr",
+          "text": "Çevre ve toplum kurallarında nötr tekil ortaç kullanılır: trebalo bi, güçlü gereklilik için moralo bi se ve yasak için ne bi smelo da se.",
+          "startMs": 220,
+          "endMs": 8802,
+          "startFrame": 7,
+          "endFrame": 264
+        },
+        {
+          "index": 2,
+          "sahneId": "u27a3_kopru",
+          "lang": "tr",
+          "text": "Dikkat: özne olmadığından morao değil daima nötr moralo ve smelo biçimleri seçilir.",
+          "startMs": 9042,
+          "endMs": 15581,
+          "startFrame": 271,
+          "endFrame": 467
+        }
+      ]
+    },
+    {
+      "id": "u27a3_tahmin",
+      "baslik": "2. Nötr Ortaç Tuzağı",
+      "altyaziBaslik": "moralo bi se (morao değil)",
+      "ornekSr": "Moralo bi se više reciklirati.",
+      "startMs": 15881,
+      "endMs": 40522,
+      "startFrame": 476,
+      "endFrame": 1216,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u27a3_tahmin",
+          "lang": "tr",
+          "text": "Kişisiz yükümlülükte belirli bir özne bulunmadığı için eril ortaç kullanmak Sırpçada hemen göze batar; test edelim.",
+          "startMs": 15881,
+          "endMs": 22062,
+          "startFrame": 476,
+          "endFrame": 662
+        },
+        {
+          "index": 4,
+          "sahneId": "u27a3_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Daha çok tasarruf edilmeli hangisi? Birinci: Morao bi se više štedeti. İkinci: Moralo bi se više štedeti. Düşün!",
+          "startMs": 22282,
+          "endMs": 32717,
+          "startFrame": 668,
+          "endFrame": 982
+        },
+        {
+          "index": 5,
+          "sahneId": "u27a3_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci: Moralo bi se više štedeti. Kişisiz modal ortaç daima {-lo} ile biter.",
+          "startMs": 34267,
+          "endMs": 40222,
+          "startFrame": 1028,
+          "endFrame": 1207
+        }
+      ]
+    },
+    {
+      "id": "u27a3_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "moralo bi se · ne bi smelo da se",
+      "ornekSr": "Moralo bi se zaštititi jezero.",
+      "startMs": 40522,
+      "endMs": 54518,
+      "startFrame": 1216,
+      "endFrame": 1636,
+      "segmentler": [
+        {
+          "index": 6,
+          "sahneId": "u27a3_ozet",
+          "lang": "tr",
+          "text": "Kuralı kilitle: belirli kişi yoksa nötr tekil moralo bi se ve ne bi smelo da se kullan.",
+          "startMs": 40522,
+          "endMs": 46521,
+          "startFrame": 1216,
+          "endFrame": 1396
+        },
+        {
+          "index": 7,
+          "sahneId": "u27a3_ozet",
+          "lang": "tr",
+          "text": "Kamu spotları, yönetmelikler ve öneri yazılarında nötr tekil moralo bi se ve ne bi smelo da se en doğal tercihtir.",
+          "startMs": 46841,
+          "endMs": 54158,
+          "startFrame": 1405,
+          "endFrame": 1625
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u27a3_kopru",
+      "lang": "tr",
+      "text": "Çevre ve toplum kurallarında nötr tekil ortaç kullanılır: trebalo bi, güçlü gereklilik için moralo bi se ve yasak için ne bi smelo da se.",
+      "startMs": 220,
+      "endMs": 8802,
+      "startFrame": 7,
+      "endFrame": 264
+    },
+    {
+      "index": 2,
+      "sahneId": "u27a3_kopru",
+      "lang": "tr",
+      "text": "Dikkat: özne olmadığından morao değil daima nötr moralo ve smelo biçimleri seçilir.",
+      "startMs": 9042,
+      "endMs": 15581,
+      "startFrame": 271,
+      "endFrame": 467
+    },
+    {
+      "index": 3,
+      "sahneId": "u27a3_tahmin",
+      "lang": "tr",
+      "text": "Kişisiz yükümlülükte belirli bir özne bulunmadığı için eril ortaç kullanmak Sırpçada hemen göze batar; test edelim.",
+      "startMs": 15881,
+      "endMs": 22062,
+      "startFrame": 476,
+      "endFrame": 662
+    },
+    {
+      "index": 4,
+      "sahneId": "u27a3_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Daha çok tasarruf edilmeli hangisi? Birinci: Morao bi se više štedeti. İkinci: Moralo bi se više štedeti. Düşün!",
+      "startMs": 22282,
+      "endMs": 32717,
+      "startFrame": 668,
+      "endFrame": 982
+    },
+    {
+      "index": 5,
+      "sahneId": "u27a3_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Moralo bi se više štedeti. Kişisiz modal ortaç daima {-lo} ile biter.",
+      "startMs": 34267,
+      "endMs": 40222,
+      "startFrame": 1028,
+      "endFrame": 1207
+    },
+    {
+      "index": 6,
+      "sahneId": "u27a3_ozet",
+      "lang": "tr",
+      "text": "Kuralı kilitle: belirli kişi yoksa nötr tekil moralo bi se ve ne bi smelo da se kullan.",
+      "startMs": 40522,
+      "endMs": 46521,
+      "startFrame": 1216,
+      "endFrame": 1396
+    },
+    {
+      "index": 7,
+      "sahneId": "u27a3_ozet",
+      "lang": "tr",
+      "text": "Kamu spotları, yönetmelikler ve öneri yazılarında nötr tekil moralo bi se ve ne bi smelo da se en doğal tercihtir.",
+      "startMs": 46841,
+      "endMs": 54158,
+      "startFrame": 1405,
+      "endFrame": 1625
+    }
+  ]
+}

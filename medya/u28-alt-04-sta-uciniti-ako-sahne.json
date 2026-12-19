@@ -1,0 +1,324 @@
+{
+  "surum": 3,
+  "id": "u28-alt-04-sta-uciniti-ako",
+  "unite": "unite-28",
+  "sahneler": [
+    {
+      "id": "u28a4_zaman",
+      "baslik": "1. Randevudan Acil Duruma",
+      "altyaziBaslik": "sağlık pasifi ve ako yönergesi",
+      "ornekSr": "Pregled je zakazan, ali šta učiniti ako se stanje pogorša?",
+      "startMs": 220,
+      "endMs": 11427,
+      "sablon": "zaman_cizgisi",
+      "veri": {
+        "ustBaslik": "Sağlık Akışı",
+        "etiket": "Kayıt → Muayene → Acil önlem",
+        "noktalar": [
+          {
+            "konumYuzde": 15,
+            "rol": "acc",
+            "etiket": "zakazan je",
+            "ornekSr": "randevu alındı",
+            "gosterMs": 392
+          },
+          {
+            "konumYuzde": 38,
+            "rol": "ok",
+            "etiket": "prepisana je",
+            "ornekSr": "ilaç yazıldı",
+            "gosterMs": 2763
+          },
+          {
+            "konumYuzde": 63,
+            "rol": "warn",
+            "etiket": "šta učiniti",
+            "ornekSr": "ne yapmalı?",
+            "gosterMs": 5134
+          },
+          {
+            "konumYuzde": 88,
+            "rol": "bad",
+            "etiket": "ako se pogorša",
+            "ornekSr": "kötüleşirse",
+            "gosterMs": 7505
+          }
+        ]
+      }
+    },
+    {
+      "id": "u28a4_tahmin",
+      "baslik": "2. Šta učiniti Tuzağı",
+      "altyaziBaslik": "Infinitiv učiniti kullanılır",
+      "ornekSr": "Šta učiniti ako nemate uput?",
+      "startMs": 11427,
+      "endMs": 36735,
+      "sablon": "tuzak_tahmin",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "✗ učiniti yerine çekim",
+            "rol": "bad",
+            "parcalar": [
+              {
+                "metin": "✗ Šta ",
+                "rol": "notr"
+              },
+              {
+                "metin": "učinim",
+                "rol": "bad",
+                "altCizgi": true
+              },
+              {
+                "metin": " ako...? (genel)",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 11629
+          },
+          {
+            "baslik": "✓ Genel rehberde infinitiv",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "✓ Šta ",
+                "rol": "notr"
+              },
+              {
+                "metin": "učiniti",
+                "rol": "ok",
+                "altCizgi": true
+              },
+              {
+                "metin": " ako...?",
+                "rol": "notr"
+              }
+            ],
+            "gosterMs": 14706
+          }
+        ],
+        "soru": {
+          "baslik": "Tahmin Et: \"Sevk yoksa ne yapmalı? (genel başlık)\"",
+          "secenekler": [
+            {
+              "id": "yanlis",
+              "metin": "Šta učinim ako nemam uput?"
+            },
+            {
+              "id": "dogru",
+              "metin": "Šta učiniti ako nemate uput?"
+            }
+          ],
+          "dogruId": "dogru",
+          "bekleAlt": "Doğru karta dokun veya Cevabı göster'e bas.",
+          "dogruDurum": "Harika!",
+          "dogruMesaj": "✓ Doğru! Genel rehber başlığında infinitiv: Šta učiniti ako...?",
+          "yanlisDurum": "Tuzak!",
+          "yanlisMesaj": "✗ Tuzak! Genel bilgi sorusu učiniti mastarıyla kurulur.",
+          "kilitDurum": "Cevap: Šta učiniti ako nemate uput?",
+          "kilitMesaj": "Cevap: Šta učiniti ako nemate uput?",
+          "soruBasMs": 17665,
+          "geriSayimBasMs": 29241,
+          "geriSayimBitMs": 30791,
+          "cevapBasMs": 30791
+        }
+      }
+    },
+    {
+      "id": "u28a4_ozet",
+      "baslik": "3. Özet",
+      "altyaziBaslik": "pregled je zakazan · Šta učiniti ako…?",
+      "ornekSr": "Ako nemate knjižicu, pitajte na šalteru.",
+      "startMs": 36735,
+      "endMs": 49448,
+      "sablon": "soru_ozet",
+      "veri": {
+        "kartlar": [
+          {
+            "baslik": "Pasif durum",
+            "rol": "acc",
+            "parcalar": [
+              {
+                "metin": "pregled je zakazan · lek je prepisan",
+                "rol": "acc"
+              }
+            ],
+            "gosterMs": 36968
+          },
+          {
+            "baslik": "Rehber sorusu",
+            "rol": "ok",
+            "parcalar": [
+              {
+                "metin": "Šta učiniti ako se pogorša?",
+                "rol": "ok"
+              }
+            ],
+            "gosterMs": 39934
+          }
+        ],
+        "ozetBaslik": "SAĞLIK İLETİŞİMİ",
+        "ozetGosterMs": 45740,
+        "ozetParcalar": [
+          {
+            "metin": "pasif",
+            "rol": "acc"
+          },
+          {
+            "metin": " · ",
+            "rol": "notr"
+          },
+          {
+            "metin": "Šta učiniti ako",
+            "rol": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u28a4_zaman",
+      "lang": "tr",
+      "text": "Sağlık durumlarını pasifle net anlatırız: pregled je zakazan ve terapija je prepisana.",
+      "startMs": 220,
+      "endMs": 5726
+    },
+    {
+      "index": 2,
+      "sahneId": "u28a4_zaman",
+      "lang": "tr",
+      "text": "Acil rehberlerde ise Šta učiniti ako ile soru kurup hemen somut çözüm verilir.",
+      "startMs": 5966,
+      "endMs": 11127
+    },
+    {
+      "index": 3,
+      "sahneId": "u28a4_tahmin",
+      "lang": "tr",
+      "text": "Genel bilgilendirme sorularında şahsa göre çekimli fiil yerine mastar biçimi kullanmak rehber tonunu netleştirir.",
+      "startMs": 11427,
+      "endMs": 17445
+    },
+    {
+      "index": 4,
+      "sahneId": "u28a4_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Genel başlık olarak sevk yoksa ne yapmalı hangisi? Birinci: Šta učinim ako nemam uput? İkinci: Šta učiniti ako nemate uput? Düşün!",
+      "startMs": 17665,
+      "endMs": 29241
+    },
+    {
+      "index": 5,
+      "sahneId": "u28a4_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci: Šta učiniti ako nemate uput? Mastar biçim genel rehber tonu verir.",
+      "startMs": 30791,
+      "endMs": 36435
+    },
+    {
+      "index": 6,
+      "sahneId": "u28a4_ozet",
+      "lang": "tr",
+      "text": "Bu iki kalıpla randevu, reçete ve acil bilgi konuşmalarını net ve doğal yürütürsün.",
+      "startMs": 36735,
+      "endMs": 41642
+    },
+    {
+      "index": 7,
+      "sahneId": "u28a4_ozet",
+      "lang": "tr",
+      "text": "Sağlık broşürlerinde veya acil durum notlarında Šta učiniti ako ile açılıp kısa bir öneri cümlesiyle yanıt verilir.",
+      "startMs": 41962,
+      "endMs": 49088
+    }
+  ],
+  "oyuncak": {
+    "tip": "donusturucu",
+    "baslik": "Sağlık Durum & Rehber Seçici",
+    "aciklama": "Kalem ve durumu seç.",
+    "gruplar": [
+      {
+        "etiket": "Tür",
+        "secenekler": [
+          {
+            "id": "pas",
+            "etiket": "Pasif durum"
+          },
+          {
+            "id": "reh",
+            "etiket": "Šta učiniti"
+          }
+        ]
+      },
+      {
+        "etiket": "Konu",
+        "secenekler": [
+          {
+            "id": "1",
+            "etiket": "Muayene"
+          },
+          {
+            "id": "2",
+            "etiket": "İlaç"
+          }
+        ]
+      }
+    ],
+    "sonuclar": {
+      "pas|1": {
+        "sr": "Pregled je zakazan za sutra.",
+        "cins": "eril",
+        "vurgu": "zakazan",
+        "tr": "Muayene yarın için ayarlandı.",
+        "kural": "Eril pasif ortaç."
+      },
+      "pas|2": {
+        "sr": "Doza je tačno prepisana.",
+        "cins": "disil",
+        "vurgu": "prepisana",
+        "tr": "Doz tam olarak yazıldı.",
+        "kural": "Dişil pasif ortaç."
+      },
+      "reh|1": {
+        "sr": "Šta učiniti ako kasnim na pregled?",
+        "cins": "eril",
+        "vurgu": "Šta učiniti",
+        "tr": "Muayeneye geç kalırsam ne yapmalı?",
+        "kural": "Genel rehber mastarı."
+      },
+      "reh|2": {
+        "sr": "Šta učiniti ako preskočim dozu?",
+        "cins": "disil",
+        "vurgu": "ako preskočim",
+        "tr": "Dozu atlarsam ne yapmalı?",
+        "kural": "ako + prezent."
+      }
+    },
+    "cumleKur": [
+      {
+        "tr": "Muayene yarına ayarlandı.",
+        "kelimeler": [
+          "Pregled",
+          "je",
+          "zakazan",
+          "za",
+          "sutra."
+        ],
+        "kural": "Eril pasif."
+      },
+      {
+        "tr": "Sevk yoksa ne yapmalı?",
+        "kelimeler": [
+          "Šta",
+          "učiniti",
+          "ako",
+          "nemate",
+          "uput?"
+        ],
+        "kural": "Genel rehber kalıbı."
+      }
+    ]
+  }
+}

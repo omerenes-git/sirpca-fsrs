@@ -1,0 +1,293 @@
+{
+  "id": "u30-b1-ara-tekrar",
+  "unite": "unite-30",
+  "baslik": "B1 Ara Tekrar (25–29): Karma Dönüşüm, 7 Tuzak ve Yarıyıl Sentezi",
+  "fps": 30,
+  "motor": "edge-tts/tr-TR-EmelNeural+sr-RS-SophieNeural",
+  "totalMs": 75281,
+  "durationInFrames": 2259,
+  "sahneler": [
+    {
+      "id": "u30_harita_kopru",
+      "baslik": "1. B1 İlk Yarı Haritası",
+      "altyaziBaslik": "Ünite 25–29 çekirdek yapıları tek bakışta",
+      "ornekSr": "Iako je kasno, radim da bih završio projekat.",
+      "startMs": 220,
+      "endMs": 12619,
+      "startFrame": 7,
+      "endFrame": 379,
+      "segmentler": [
+        {
+          "index": 1,
+          "sahneId": "u30_harita_kopru",
+          "lang": "tr",
+          "text": "B1 yarıyılında iş, medya, çevre, sağlık ve kültür konularını beş güçlü yapıya bağladık.",
+          "startMs": 220,
+          "endMs": 5432,
+          "startFrame": 7,
+          "endFrame": 163
+        },
+        {
+          "index": 2,
+          "sahneId": "u30_harita_kopru",
+          "lang": "tr",
+          "text": "Pasif ortaç, ikinci tip şart, da bih amaç kalıbı, ilgi zamiri ve što se tiče artık bir bütün.",
+          "startMs": 5672,
+          "endMs": 12299,
+          "startFrame": 170,
+          "endFrame": 369
+        }
+      ]
+    },
+    {
+      "id": "u30_donusum",
+      "baslik": "2. Karma Yapı Dönüşümü",
+      "altyaziBaslik": "Etken → Pasif · Doğrudan → Dolaylı",
+      "ornekSr": "Izveštaj je poslat, a direktor je rekao da će doći.",
+      "startMs": 12619,
+      "endMs": 25990,
+      "startFrame": 379,
+      "endFrame": 780,
+      "segmentler": [
+        {
+          "index": 3,
+          "sahneId": "u30_donusum",
+          "lang": "tr",
+          "text": "Ara tekrarda iki kritik dönüşümü otomatikleştir: etken cümleden Ugovor je potpisan pasifine geç.",
+          "startMs": 12619,
+          "endMs": 18949,
+          "startFrame": 379,
+          "endFrame": 568
+        },
+        {
+          "index": 4,
+          "sahneId": "u30_donusum",
+          "lang": "tr",
+          "text": "Dolaylı aktarımda ise özgün zamanı koru: Doći ću sutra sözü Rekao je da će doći sutra olur.",
+          "startMs": 19189,
+          "endMs": 25670,
+          "startFrame": 576,
+          "endFrame": 770
+        }
+      ]
+    },
+    {
+      "id": "u30_hata_tahmin",
+      "baslik": "3. 7 B1 Hatasından Kritik Test",
+      "altyaziBaslik": "da bih + ortaç · Aktif Tahmin",
+      "ornekSr": "Učim srpski da bih govorio tečno.",
+      "startMs": 25990,
+      "endMs": 50572,
+      "startFrame": 780,
+      "endFrame": 1517,
+      "segmentler": [
+        {
+          "index": 5,
+          "sahneId": "u30_hata_tahmin",
+          "lang": "tr",
+          "text": "İlk yarının en sık yedi hatasından biri da bih sonrası şimdiki zaman kullanmaktır.",
+          "startMs": 25990,
+          "endMs": 31251,
+          "startFrame": 780,
+          "endFrame": 938
+        },
+        {
+          "index": 6,
+          "sahneId": "u30_hata_tahmin",
+          "lang": "tr",
+          "text": "Tahmin et. Akıcı konuşmak için öğreniyorum hangisi? Birinci: Učim da bih govorim tečno. İkinci: Učim da bih govorio tečno. Düşün!",
+          "startMs": 31471,
+          "endMs": 42130,
+          "startFrame": 944,
+          "endFrame": 1264
+        },
+        {
+          "index": 7,
+          "sahneId": "u30_hata_tahmin",
+          "lang": "tr",
+          "text": "Doğru cevap ikinci seçenek: Učim da bih govorio tečno. Amaç da bih daima {-l} ortacı alır.",
+          "startMs": 43680,
+          "endMs": 50252,
+          "startFrame": 1310,
+          "endFrame": 1508
+        }
+      ]
+    },
+    {
+      "id": "u30_akıs_zaman",
+      "baslik": "4. Söylem Akışı (u25–29)",
+      "altyaziBaslik": "iako · pošto · što se tiče · to što",
+      "ornekSr": "Što se tiče kursa, pošto redovno učim, ipak napredujem.",
+      "startMs": 50572,
+      "endMs": 62230,
+      "startFrame": 1517,
+      "endFrame": 1867,
+      "segmentler": [
+        {
+          "index": 8,
+          "sahneId": "u30_akıs_zaman",
+          "lang": "tr",
+          "text": "Uzun B1 paragraflarında sırayı kur: što se tiče konuyu açar, pošto sebebi verir.",
+          "startMs": 50572,
+          "endMs": 56364,
+          "startFrame": 1517,
+          "endFrame": 1691
+        },
+        {
+          "index": 9,
+          "sahneId": "u30_akıs_zaman",
+          "lang": "tr",
+          "text": "Karşıtlık iako ve ipak ile, değerlendirme ise to što ile kapanır.",
+          "startMs": 56604,
+          "endMs": 61910,
+          "startFrame": 1698,
+          "endFrame": 1857
+        }
+      ]
+    },
+    {
+      "id": "u30_ozet",
+      "baslik": "5. B1 Yarıyıl Özeti",
+      "altyaziBaslik": "Üniteler 25–29 temiz · 31–36 seni bekliyor!",
+      "ornekSr": "Da redovno vežbam, govorio bih još bolje.",
+      "startMs": 62230,
+      "endMs": 75281,
+      "startFrame": 1867,
+      "endFrame": 2259,
+      "segmentler": [
+        {
+          "index": 10,
+          "sahneId": "u30_ozet",
+          "lang": "tr",
+          "text": "Tebrikler! B1 ilk yarısı tamam; şimdi eğitim, para, toplum, tartışma ve hikâye anlatmaya geçebilirsin.",
+          "startMs": 62230,
+          "endMs": 69808,
+          "startFrame": 1867,
+          "endFrame": 2094
+        },
+        {
+          "index": 11,
+          "sahneId": "u30_ozet",
+          "lang": "tr",
+          "text": "Unutma: klitik, görünüş, hâl ve cinsiyet kontrolü her cümlede senin sigortandır!",
+          "startMs": 70048,
+          "endMs": 74921,
+          "startFrame": 2101,
+          "endFrame": 2248
+        }
+      ]
+    }
+  ],
+  "segmentler": [
+    {
+      "index": 1,
+      "sahneId": "u30_harita_kopru",
+      "lang": "tr",
+      "text": "B1 yarıyılında iş, medya, çevre, sağlık ve kültür konularını beş güçlü yapıya bağladık.",
+      "startMs": 220,
+      "endMs": 5432,
+      "startFrame": 7,
+      "endFrame": 163
+    },
+    {
+      "index": 2,
+      "sahneId": "u30_harita_kopru",
+      "lang": "tr",
+      "text": "Pasif ortaç, ikinci tip şart, da bih amaç kalıbı, ilgi zamiri ve što se tiče artık bir bütün.",
+      "startMs": 5672,
+      "endMs": 12299,
+      "startFrame": 170,
+      "endFrame": 369
+    },
+    {
+      "index": 3,
+      "sahneId": "u30_donusum",
+      "lang": "tr",
+      "text": "Ara tekrarda iki kritik dönüşümü otomatikleştir: etken cümleden Ugovor je potpisan pasifine geç.",
+      "startMs": 12619,
+      "endMs": 18949,
+      "startFrame": 379,
+      "endFrame": 568
+    },
+    {
+      "index": 4,
+      "sahneId": "u30_donusum",
+      "lang": "tr",
+      "text": "Dolaylı aktarımda ise özgün zamanı koru: Doći ću sutra sözü Rekao je da će doći sutra olur.",
+      "startMs": 19189,
+      "endMs": 25670,
+      "startFrame": 576,
+      "endFrame": 770
+    },
+    {
+      "index": 5,
+      "sahneId": "u30_hata_tahmin",
+      "lang": "tr",
+      "text": "İlk yarının en sık yedi hatasından biri da bih sonrası şimdiki zaman kullanmaktır.",
+      "startMs": 25990,
+      "endMs": 31251,
+      "startFrame": 780,
+      "endFrame": 938
+    },
+    {
+      "index": 6,
+      "sahneId": "u30_hata_tahmin",
+      "lang": "tr",
+      "text": "Tahmin et. Akıcı konuşmak için öğreniyorum hangisi? Birinci: Učim da bih govorim tečno. İkinci: Učim da bih govorio tečno. Düşün!",
+      "startMs": 31471,
+      "endMs": 42130,
+      "startFrame": 944,
+      "endFrame": 1264
+    },
+    {
+      "index": 7,
+      "sahneId": "u30_hata_tahmin",
+      "lang": "tr",
+      "text": "Doğru cevap ikinci seçenek: Učim da bih govorio tečno. Amaç da bih daima {-l} ortacı alır.",
+      "startMs": 43680,
+      "endMs": 50252,
+      "startFrame": 1310,
+      "endFrame": 1508
+    },
+    {
+      "index": 8,
+      "sahneId": "u30_akıs_zaman",
+      "lang": "tr",
+      "text": "Uzun B1 paragraflarında sırayı kur: što se tiče konuyu açar, pošto sebebi verir.",
+      "startMs": 50572,
+      "endMs": 56364,
+      "startFrame": 1517,
+      "endFrame": 1691
+    },
+    {
+      "index": 9,
+      "sahneId": "u30_akıs_zaman",
+      "lang": "tr",
+      "text": "Karşıtlık iako ve ipak ile, değerlendirme ise to što ile kapanır.",
+      "startMs": 56604,
+      "endMs": 61910,
+      "startFrame": 1698,
+      "endFrame": 1857
+    },
+    {
+      "index": 10,
+      "sahneId": "u30_ozet",
+      "lang": "tr",
+      "text": "Tebrikler! B1 ilk yarısı tamam; şimdi eğitim, para, toplum, tartışma ve hikâye anlatmaya geçebilirsin.",
+      "startMs": 62230,
+      "endMs": 69808,
+      "startFrame": 1867,
+      "endFrame": 2094
+    },
+    {
+      "index": 11,
+      "sahneId": "u30_ozet",
+      "lang": "tr",
+      "text": "Unutma: klitik, görünüş, hâl ve cinsiyet kontrolü her cümlede senin sigortandır!",
+      "startMs": 70048,
+      "endMs": 74921,
+      "startFrame": 2101,
+      "endFrame": 2248
+    }
+  ]
+}
