@@ -551,7 +551,7 @@ globalThis.studyoMotor = (() => {
       const hamD = g => w[4] - Math.exp(w[5] * (g - 1)) + 1;
       const ilkD = g => clamp(hamD(g), 1, 10);
       const sonrakiD = (D, g) => clamp(w[7] * hamD(4) + (1 - w[7]) * (D + (-w[6] * (g - 3)) * (10 - D) / 9), 1, 10);
-      const kisaS = (S, g) => { let inc = Math.exp(w[17] * (g - 3 + w[18])) * Math.pow(S, -w[19]); if (g >= 3) inc = Math.max(inc, 1); return Math.max(S * inc, 0.001); };
+      const kisaS = (S, g) => { let inc = Math.exp(w[17] * (g - 3 + w[18])) * Math.pow(S, -w[19]); if (g >= 2) inc = Math.max(inc, 1); return Math.max(S * inc, 0.001); };
       const hatirlaS = (D, S, r, g) => S * (1 + Math.exp(w[8]) * (11 - D) * Math.pow(S, -w[9]) * (Math.exp((1 - r) * w[10]) - 1) * (g === 2 ? w[15] : 1) * (g === 4 ? w[16] : 1));
       const unutS = (D, S, r) => Math.max(Math.min(w[11] * Math.pow(D, -w[12]) * (Math.pow(S + 1, w[13]) - 1) * Math.exp((1 - r) * w[14]), S / Math.exp(w[17] * w[18])), 0.001);
 

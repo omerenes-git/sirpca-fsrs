@@ -921,7 +921,7 @@ const FSRS = (() => {
   const hamD = g => W[4] - Math.exp(W[5] * (g - 1)) + 1;
   const ilkD = g => clamp(hamD(g), 1, 10);
   const sonrakiD = (D, g) => { const d2 = D + (-W[6] * (g - 3)) * (10 - D) / 9; return clamp(W[7] * hamD(4) + (1 - W[7]) * d2, 1, 10); };
-  const kisaS = (S, g) => { let inc = Math.exp(W[17] * (g - 3 + W[18])) * Math.pow(S, -W[19]); if (g >= 3) inc = Math.max(inc, 1); return Math.max(S * inc, 0.001); };
+  const kisaS = (S, g) => { let inc = Math.exp(W[17] * (g - 3 + W[18])) * Math.pow(S, -W[19]); if (g >= 2) inc = Math.max(inc, 1); return Math.max(S * inc, 0.001); };
   const hatirlaS = (D, S, r, g) => S * (1 + Math.exp(W[8]) * (11 - D) * Math.pow(S, -W[9]) * (Math.exp((1 - r) * W[10]) - 1) * (g === 2 ? W[15] : 1) * (g === 4 ? W[16] : 1));
   const unutS = (D, S, r) => Math.max(Math.min(W[11] * Math.pow(D, -W[12]) * (Math.pow(S + 1, W[13]) - 1) * Math.exp((1 - r) * W[14]), S / Math.exp(W[17] * W[18])), 0.001);
   function adim(st, g, gecen) {
