@@ -2818,12 +2818,18 @@ function ayarEkran() {
   $('#fsrs-hesapla')?.addEventListener('click', () => {
     const yazi = $('#fsrs-kisisel-yazi');
     const YMf = globalThis.yontemMotoru;
-    if (!YMf?.fsrsOptimizeEt) return;
+    if (!YMf?.fsrsOptimizeEtAsenkron) return;
+    const dugme = $('#fsrs-hesapla');
+    if (dugme.disabled) return;
+    dugme.disabled = true;
     yazi.textContent = 'Hesaplanıyor…';
-    setTimeout(() => {
-      const r = YMf.fsrsOptimizeEt({ kayitlar: D.kayitlar, w: VARSAYILAN_W, gunNoFn: t => gunNo(t), kartVarMi: id => D.kartlar.has(id) });
+    YMf.fsrsOptimizeEtAsenkron(
+      { kayitlar: D.kayitlar, w: VARSAYILAN_W, gunNoFn: t => gunNo(t), kartVarMi: id => D.kartlar.has(id) },
+      ({ adim, toplam }) => { yazi.textContent = `Hesaplanıyor… (${adim}/${toplam})`; },
+    ).then(r => {
+      dugme.disabled = false;
       if (!r.ok) { yazi.textContent = r.neden; return; }
-      const fark = r.testOnce !== null ? ` (test kaybı ${r.testOnce.toFixed(3)} → ${r.testSonra.toFixed(3)}, ${r.gozlem} gözlem)` : '';
+      const fark = r.testOnce !== null ? ` (görülmemiş kayıtlarda kayıp ${r.testOnce.toFixed(3)} → ${r.testSonra.toFixed(3)}, ${r.gozlem} gözlem)` : '';
       if (!r.iyilesti) { yazi.textContent = r.neden + fark; return; }
       if (typeof window.confirm === 'function' && !window.confirm(`${r.neden}${fark}\n\nKişisel ağırlıklar uygulansın mı? Tüm aralıklar yeniden hesaplanır.`)) {
         yazi.textContent = 'Kişisel ağırlıklar uygulanmadı.' + fark;
@@ -2834,7 +2840,7 @@ function ayarEkran() {
       durumuKur();
       toast('Kişisel FSRS ağırlıkları uygulandı');
       ayarEkran();
-    }, 30);
+    }).catch(() => { dugme.disabled = false; yazi.textContent = 'Hesaplama tamamlanamadı.'; });
   });
   $('#fsrs-sifirla')?.addEventListener('click', () => {
     // Silmek yerine açık null yazılır: senkron birleştirme null'ı daha yeni değer olarak taşır,

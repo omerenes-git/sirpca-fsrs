@@ -539,27 +539,64 @@ globalThis.yontemMotoru = (() => {
     return { kayip: n ? ll / n : null, n };
   }
 
-  function testeAyir(diziler) {
-    const egitim = [], test = [];
+  // Dizileri hızlı kayıp hesabı için düz dizilere çevirir (optimizasyonda yüzlerce kez okunur).
+  function paketle(diziler) {
+    let m = 0;
+    for (const d of diziler) m += d.olaylar.length;
+    const g = new Uint8Array(m), gecen = new Float64Array(m), ilk = new Uint8Array(m);
+    let i = 0;
     for (const d of diziler) {
-      let h = 2166136261;
-      for (const ch of String(d.kartId)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
-      (h % 5 === 0 ? test : egitim).push(d);
+      d.olaylar.forEach((o, j) => { g[i] = o.g; gecen[i] = o.gecen; ilk[i] = j === 0 ? 1 : 0; i++; });
     }
-    return { egitim, test };
+    return { g, gecen, ilk, m };
   }
 
-  // Koordinat inişiyle FSRS ağırlıklarını kişisel kayıtlara uydurur; test bölümünde iyileşmezse önermez.
-  function fsrsOptimizeEt({ kayitlar, w, gunNoFn, kartVarMi = null, enAzGozlem = 1000, turSayisi = 4 } = {}) {
-    if (!agirlikGecerliMi(w)) return { ok: false, neden: 'Başlangıç ağırlıkları geçersiz.' };
-    const diziler = tekrarDizileri(kayitlar, gunNoFn, kartVarMi);
-    const { egitim, test } = testeAyir(diziler);
-    const tumOnce = kayipHesapla(w, diziler);
-    if (tumOnce.n < enAzGozlem) {
-      return { ok: false, gozlem: tumOnce.n, enAzGozlem, neden: `Kişisel ayar için en az ${enAzGozlem} çok günlü tekrar gerekir (şu an ${tumOnce.n}).` };
+  // kayipHesapla ile aynı sonucu verir (aynı formüller, aynı işlem sırası); sabitler bir kez hesaplanır.
+  function hizliKayip(w, p) {
+    const DECAY = -w[20], FACTOR = Math.pow(0.9, 1 / DECAY) - 1;
+    const hamD = [0, 1, 2, 3, 4].map(g => w[4] - Math.exp(w[5] * (g - 1)) + 1);
+    const ilkD = hamD.map(x => Math.min(10, Math.max(1, x)));
+    const kisaCarpan = [0, 1, 2, 3, 4].map(g => Math.exp(w[17] * (g - 3 + w[18])));
+    const e8 = Math.exp(w[8]), unutBolen = Math.exp(w[17] * w[18]), d4 = hamD[4];
+    const { g: G, gecen: T, ilk: ILK, m } = p;
+    let ll = 0, n = 0, S = 0, D = 0;
+    for (let i = 0; i < m; i++) {
+      const g = G[i];
+      if (ILK[i]) { S = Math.max(w[g - 1], 0.001); D = ilkD[g]; continue; }
+      const t = T[i];
+      if (t < 1) {
+        let inc = kisaCarpan[g] * Math.pow(S, -w[19]);
+        if (g >= 2) inc = Math.max(inc, 1);
+        S = Math.max(S * inc, 0.001);
+      } else {
+        const rHam = Math.pow(1 + FACTOR * t / S, DECAY);
+        const r = Math.min(0.9999, Math.max(0.0001, rHam));
+        ll += g > 1 ? -Math.log(r) : -Math.log(1 - r);
+        n++;
+        if (g === 1) {
+          S = Math.max(Math.min(w[11] * Math.pow(D, -w[12]) * (Math.pow(S + 1, w[13]) - 1) * Math.exp((1 - rHam) * w[14]), S / unutBolen), 0.001);
+        } else {
+          S = S * (1 + e8 * (11 - D) * Math.pow(S, -w[9]) * (Math.exp((1 - rHam) * w[10]) - 1) * (g === 2 ? w[15] : 1) * (g === 4 ? w[16] : 1));
+        }
+      }
+      const d2 = D + (-w[6] * (g - 3)) * (10 - D) / 9;
+      D = Math.min(10, Math.max(1, w[7] * d4 + (1 - w[7]) * d2));
     }
+    return { kayip: n ? ll / n : null, n };
+  }
+
+  // Kartlar kimliğin FNV özetine göre katlara ayrılır; aynı kartın tüm tekrarları aynı kattadır.
+  function katNo(kartId, katSayisi) {
+    let h = 2166136261;
+    for (const ch of String(kartId)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+    return h % katSayisi;
+  }
+
+  // Koordinat inişi: her ağırlığı sırayla çarpanlarla dener, eğitim kaybını düşüreni tutar.
+  function agirlikUydur(w, paket, turSayisi) {
     let enIyi = [...w];
-    let enIyiKayip = kayipHesapla(enIyi, egitim).kayip;
+    let enIyiKayip = hizliKayip(enIyi, paket).kayip;
+    if (enIyiKayip === null) return enIyi;
     let carpanlar = [0.6, 0.8, 1.25, 1.6];
     for (let tur = 0; tur < turSayisi; tur++) {
       for (const i of AYARLANAN) {
@@ -569,29 +606,80 @@ globalThis.yontemMotoru = (() => {
           aday[i] = Math.min(ust, Math.max(alt, (aday[i] === 0 ? 0.05 : aday[i]) * c));
           if (aday[i] === enIyi[i]) continue;
           if (!(aday[0] <= aday[1] && aday[1] <= aday[2] && aday[2] <= aday[3])) continue;
-          const k = kayipHesapla(aday, egitim).kayip;
+          const k = hizliKayip(aday, paket).kayip;
           if (k !== null && k < enIyiKayip - 1e-6) { enIyi = aday; enIyiKayip = k; }
         }
       }
       carpanlar = carpanlar.map(c => 1 + (c - 1) / 2);
     }
-    const yuvarla = x => Math.round(x * 10000) / 10000;
-    enIyi = enIyi.map(yuvarla);
-    const egitimOnce = kayipHesapla(w, egitim).kayip;
-    const egitimSonra = kayipHesapla(enIyi, egitim).kayip;
-    const testOnce = test.length ? kayipHesapla(w, test).kayip : null;
-    const testSonra = test.length ? kayipHesapla(enIyi, test).kayip : null;
-    const iyilesti = testOnce !== null && testSonra !== null ? testSonra < testOnce - 0.001 : false;
+    return enIyi.map(x => Math.round(x * 10000) / 10000);
+  }
+
+  // FSRS ağırlıklarını kişisel kayıtlara uydurur.
+  // Karar k katlı çapraz doğrulamayla verilir: her kat, kendisi hariç kartlarla uydurulan ağırlıklarla
+  // tahmin edilir; böylece her gözlem bir kez "görülmemiş veri" olur ve karar tek bir %20'lik bölümün
+  // şansına kalmaz. Önerilen ağırlıklar ise tüm kayıtlarla uydurulur.
+  // Üreteç: her ağırlık uydurmasından önce { adim, toplam } verir; böylece arayüz hesap sürerken
+  // donmadan ilerleme gösterebilir (fsrsOptimizeEtAsenkron). Dönüş değeri sonuç nesnesidir.
+  function* fsrsOptimizeSureci({ kayitlar, w, gunNoFn, kartVarMi = null, enAzGozlem = 1000, turSayisi = 4, katSayisi = 5 } = {}) {
+    if (!agirlikGecerliMi(w)) return { ok: false, neden: 'Başlangıç ağırlıkları geçersiz.' };
+    const diziler = tekrarDizileri(kayitlar, gunNoFn, kartVarMi);
+    const tum = paketle(diziler);
+    const tumOnce = hizliKayip(w, tum);
+    if (tumOnce.n < enAzGozlem) {
+      return { ok: false, gozlem: tumOnce.n, enAzGozlem, neden: `Kişisel ayar için en az ${enAzGozlem} çok günlü tekrar gerekir (şu an ${tumOnce.n}).` };
+    }
+    const katlar = Array.from({ length: katSayisi }, () => ({ egitim: [], test: [] }));
+    for (const d of diziler) {
+      const k = katNo(d.kartId, katSayisi);
+      katlar.forEach((kat, j) => (j === k ? kat.test : kat.egitim).push(d));
+    }
+    let llOnce = 0, llSonra = 0, testGozlem = 0;
+    for (const kat of katlar) {
+      if (!kat.test.length || !kat.egitim.length) continue;
+      const pTest = paketle(kat.test);
+      const once = hizliKayip(w, pTest);
+      if (!once.n) continue;
+      yield { adim: katlar.indexOf(kat) + 1, toplam: katSayisi + 1 };
+      const wKat = agirlikUydur(w, paketle(kat.egitim), turSayisi);
+      llOnce += once.kayip * once.n;
+      llSonra += hizliKayip(wKat, pTest).kayip * once.n;
+      testGozlem += once.n;
+    }
+    yield { adim: katSayisi + 1, toplam: katSayisi + 1 };
+    const enIyi = agirlikUydur(w, tum, turSayisi);
+    const testOnce = testGozlem ? llOnce / testGozlem : null;
+    const testSonra = testGozlem ? llSonra / testGozlem : null;
+    const iyilesti = testOnce !== null && testSonra < testOnce - 0.001 && agirlikGecerliMi(enIyi);
     return {
       ok: true,
       w: enIyi,
       gozlem: tumOnce.n,
-      egitimOnce, egitimSonra, testOnce, testSonra,
-      iyilesti: iyilesti && agirlikGecerliMi(enIyi),
+      testGozlem,
+      egitimOnce: tumOnce.kayip,
+      egitimSonra: hizliKayip(enIyi, tum).kayip,
+      testOnce, testSonra,
+      iyilesti,
       neden: iyilesti
-        ? 'Kişisel ağırlıklar ayrılmış test kayıtlarında tahmini iyileştirdi.'
-        : 'Kişisel ağırlıklar ayrılmış test kayıtlarında belirgin iyileşme sağlamadı; varsayılan ağırlıklar kalmalı.',
+        ? 'Kişisel ağırlıklar görülmemiş kayıtlarda (çapraz doğrulama) tahmini iyileştirdi.'
+        : 'Kişisel ağırlıklar görülmemiş kayıtlarda (çapraz doğrulama) belirgin iyileşme sağlamadı; varsayılan ağırlıklar kalmalı.',
     };
+  }
+
+  function fsrsOptimizeEt(secenek = {}) {
+    const surec = fsrsOptimizeSureci(secenek);
+    for (;;) { const a = surec.next(); if (a.done) return a.value; }
+  }
+
+  // Her uydurma adımı arasında olay döngüsüne döner; ilerleme({ adim, toplam }) isteğe bağlıdır.
+  async function fsrsOptimizeEtAsenkron(secenek = {}, ilerleme = null) {
+    const surec = fsrsOptimizeSureci(secenek);
+    for (;;) {
+      const a = surec.next();
+      if (a.done) return a.value;
+      if (typeof ilerleme === 'function') ilerleme(a.value);
+      await new Promise(coz => setTimeout(coz, 0));
+    }
   }
 
   // ---------------------------------------------------------------- 7) Zor kelimelerim
@@ -790,7 +878,10 @@ globalThis.yontemMotoru = (() => {
     fsrsYap,
     tekrarDizileri,
     kayipHesapla,
+    paketle,
+    hizliKayip,
     fsrsOptimizeEt,
+    fsrsOptimizeEtAsenkron,
     yontemPayi,
   };
 })();

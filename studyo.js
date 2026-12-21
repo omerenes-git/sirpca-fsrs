@@ -534,84 +534,23 @@ globalThis.studyoMotor = (() => {
     };
   }
 
-  function fsrsOptimizeEt(kayitlar, temelW, gunNoFn) {
-    const sirali = (kayitlar || [])
-      .filter(l => l && l.ok !== 'oge_biliyorum' && l.ok !== 'biliyorum' && l.r >= 1 && l.r <= 4 && Number.isFinite(Date.parse(l.t)))
-      .slice()
-      .sort((a, b) => Date.parse(a.t) - Date.parse(b.t));
-    if (sirali.length < 1000 || !Array.isArray(temelW) || temelW.length < 21) {
-      return { basarili: false, sebep: 'En az 1.000 gerçek tekrar gerekli.' };
+  // Kişisel kalibrasyon, Ayarlar'daki düğmeyle aynı motoru (yontem.js, çapraz doğrulamalı) kullanır;
+  // burada yalnız sonuç gösterilir, ağırlıklar Ayarlar → Kişisel FSRS ağırlıkları bölümünden uygulanır.
+  function fsrsOptimizeEt(kayitlar, gunNoFn) {
+    const YMf = globalThis.yontemMotoru;
+    if (!YMf?.fsrsOptimizeEtAsenkron || typeof VARSAYILAN_W === 'undefined') {
+      return Promise.resolve({ ok: false, neden: 'FSRS ayar motoru yüklenemedi.' });
     }
+    return YMf.fsrsOptimizeEtAsenkron({ kayitlar, w: VARSAYILAN_W, gunNoFn, kartVarMi: id => D.kartlar.has(id) });
+  }
 
-    const logLossHesapla = w => {
-      const DECAY = -w[20], FACTOR = Math.pow(0.9, 1 / DECAY) - 1;
-      const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
-      const R = (t, S) => Math.pow(1 + FACTOR * t / S, DECAY);
-      const ilkS = g => Math.max(w[g - 1], 0.001);
-      const hamD = g => w[4] - Math.exp(w[5] * (g - 1)) + 1;
-      const ilkD = g => clamp(hamD(g), 1, 10);
-      const sonrakiD = (D, g) => clamp(w[7] * hamD(4) + (1 - w[7]) * (D + (-w[6] * (g - 3)) * (10 - D) / 9), 1, 10);
-      const kisaS = (S, g) => { let inc = Math.exp(w[17] * (g - 3 + w[18])) * Math.pow(S, -w[19]); if (g >= 2) inc = Math.max(inc, 1); return Math.max(S * inc, 0.001); };
-      const hatirlaS = (D, S, r, g) => S * (1 + Math.exp(w[8]) * (11 - D) * Math.pow(S, -w[9]) * (Math.exp((1 - r) * w[10]) - 1) * (g === 2 ? w[15] : 1) * (g === 4 ? w[16] : 1));
-      const unutS = (D, S, r) => Math.max(Math.min(w[11] * Math.pow(D, -w[12]) * (Math.pow(S + 1, w[13]) - 1) * Math.exp((1 - r) * w[14]), S / Math.exp(w[17] * w[18])), 0.001);
-
-      const durum = new Map();
-      let ll = 0, n = 0;
-      for (const l of sirali) {
-        const t = Date.parse(l.t);
-        const st = durum.get(l.c);
-        if (!st) {
-          durum.set(l.c, { S: ilkS(l.r), D: ilkD(l.r), son: t });
-        } else {
-          const gecen = Math.max(0, gunNoFn(t) - gunNoFn(st.son));
-          if (gecen >= 1) {
-            const r = Math.min(0.999, Math.max(0.001, R(gecen, st.S)));
-            const y = l.r === 1 ? 0 : 1;
-            ll += -(y * Math.log(r) + (1 - y) * Math.log(1 - r));
-            n++;
-            const S = l.r === 1 ? unutS(st.D, st.S, r) : hatirlaS(st.D, st.S, r, l.r);
-            durum.set(l.c, { S, D: sonrakiD(st.D, l.r), son: t });
-          } else {
-            durum.set(l.c, { S: kisaS(st.S, l.r), D: sonrakiD(st.D, l.r), son: t });
-          }
-        }
-      }
-      return n ? ll / n : Infinity;
-    };
-
-    const enIyiW = [...temelW];
-    const onceki = logLossHesapla(enIyiW);
-    let mevcut = onceki;
-    const hedefler = [
-      { i: 0, min: 0.05, max: 5, adim: 0.15 },
-      { i: 1, min: 0.2, max: 10, adim: 0.3 },
-      { i: 2, min: 0.5, max: 20, adim: 0.5 },
-      { i: 3, min: 1.5, max: 40, adim: 1.2 },
-      { i: 8, min: 0.4, max: 3.5, adim: 0.2 },
-      { i: 11, min: 0.2, max: 4.0, adim: 0.2 },
-    ];
-    for (let tur = 0; tur < 2; tur++) {
-      for (const h of hedefler) {
-        const d = h.adim / (tur + 1);
-        for (const yon of [-1, 1]) {
-          const aday = [...enIyiW];
-          aday[h.i] = Math.min(h.max, Math.max(h.min, aday[h.i] + yon * d));
-          if (h.i <= 3 && !(aday[0] <= aday[1] && aday[1] <= aday[2] && aday[2] <= aday[3])) continue;
-          const l = logLossHesapla(aday);
-          if (l + 1e-4 < mevcut) {
-            mevcut = l;
-            enIyiW[h.i] = Math.round(aday[h.i] * 10000) / 10000;
-          }
-        }
-      }
-    }
-    return {
-      basarili: true,
-      oncekiLogLoss: Math.round(onceki * 1000) / 1000,
-      yeniLogLoss: Math.round(mevcut * 1000) / 1000,
-      iyilesme: Math.round((onceki - mevcut) * 1000) / 1000,
-      w: enIyiW,
-    };
+  function kalibrasyonMetni(r) {
+    if (!r?.ok || r.testOnce == null) return '';
+    const tarih = r.tarih ? ` (${String(r.tarih).slice(0, 10)})` : '';
+    const kayip = `görülmemiş kayıtlarda kayıp ${r.testOnce.toFixed(3)} → ${r.testSonra.toFixed(3)}, ${r.gozlem} gözlem`;
+    return r.iyilesti
+      ? `Son kalibrasyon${tarih}: kişisel ağırlıklar tahmini iyileştiriyor (${kayip}). Uygulamak için Ayarlar → Kişisel FSRS ağırlıkları → Kayıtlarıma göre hesapla.`
+      : `Son kalibrasyon${tarih}: varsayılan FSRS-6 ağırlıkları sana uygun (${kayip}).`;
   }
 
   let aktifSekme = 'konusma';
@@ -2158,9 +2097,7 @@ globalThis.studyoMotor = (() => {
     );
     let kayitliKal = null;
     try { kayitliKal = JSON.parse(localStorage.getItem(FSRS_KAL_ANAHTAR) || 'null'); } catch {}
-    const kayitliKalMetin = kayitliKal?.basarili
-      ? `Son kalibrasyon (${String(kayitliKal.tarih || '').slice(0, 10)}): Log-Loss ${kayitliKal.oncekiLogLoss} → ${kayitliKal.yeniLogLoss} (${kayitliKal.iyilesme > 0 ? '-' + kayitliKal.iyilesme + ' iyileşme' : 'varsayılan FSRS-6 zaten optimal'}).`
-      : '';
+    const kayitliKalMetin = kalibrasyonMetni(kayitliKal);
 
     kutu.innerHTML = `
       <section class="panel">
@@ -2256,12 +2193,19 @@ globalThis.studyoMotor = (() => {
         dnaKocModuluCiz(kutu);
       };
     });
-    $('#fsrs-opt-btn', kutu)?.addEventListener('click', () => {
-      const sonuc = fsrsOptimizeEt(D.kayitlar, W, gunNo);
+    $('#fsrs-opt-btn', kutu)?.addEventListener('click', async e => {
+      const btn = e.currentTarget;
       const out = $('#fsrs-opt-sonuc', kutu);
-      if (!sonuc.basarili) { if (out) out.textContent = sonuc.sebep; return; }
-      try { localStorage.setItem(FSRS_KAL_ANAHTAR, JSON.stringify({ tarih: new Date().toISOString(), ...sonuc })); } catch {}
-      if (out) out.textContent = `Kalibrasyon tamamlandı: Log-Loss ${sonuc.oncekiLogLoss} → ${sonuc.yeniLogLoss} (${sonuc.iyilesme > 0 ? '-' + sonuc.iyilesme + ' iyileşme' : 'varsayılan FSRS-6 zaten optimal'}).`;
+      if (btn.disabled) return;
+      btn.disabled = true;
+      if (out) out.textContent = 'Hesaplanıyor…';
+      let sonuc;
+      try { sonuc = await fsrsOptimizeEt(D.kayitlar, gunNo); } catch { sonuc = { ok: false, neden: 'Hesaplama tamamlanamadı.' }; }
+      btn.disabled = false;
+      if (!sonuc.ok) { if (out) out.textContent = sonuc.neden; return; }
+      const kayit = { tarih: new Date().toISOString(), ok: true, gozlem: sonuc.gozlem, testOnce: sonuc.testOnce, testSonra: sonuc.testSonra, iyilesti: sonuc.iyilesti };
+      try { localStorage.setItem(FSRS_KAL_ANAHTAR, JSON.stringify(kayit)); } catch {}
+      if (out) out.textContent = kalibrasyonMetni(kayit);
       toast('FSRS-6 kalibrasyon analizi tamamlandı');
     });
   }
