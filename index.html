@@ -964,8 +964,36 @@ const pasifMi = c => D.ayar.pasif.includes(c.unite.id);
 function maksAralik() { return 3650; }
 function aralikGun(S) { return Math.min(maksAralik(), Math.max(1, Math.round(FSRS.aralik(S, D.ayar.hedef)))); }
 
-function araliklar(st, gecen) {
-  const [zor, iyi, kolay] = [2, 3, 4].map(g => aralikGun(FSRS.adim(st || null, g, st ? gecen : 0).S));
+// Aralık bulanıklaştırma (FSRS "fuzz"; ts-fsrs/py-fsrs ile aynı bantlar). Aynı gün öğrenilen kartların
+// hep aynı gün vadeye gelip yığılmasını önler. Kayıtlar her açılışta yeniden oynatıldığından rastgelelik
+// kart kimliği + tekrar sayısından türetilir: her cihazda, her açılışta ve düğme önizlemesinde aynı sonuç.
+const BULANIK_BANTLAR = [[2.5, 7, 0.15], [7, 20, 0.1], [20, Infinity, 0.05]];
+function bulanikOran(tohum) {
+  let h = 0x811c9dc5;
+  for (const ch of String(tohum)) { h ^= ch.codePointAt(0); h = Math.imul(h, 0x01000193); }
+  h ^= h >>> 16; h = Math.imul(h, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); h ^= h >>> 16;
+  return (h >>> 0) / 4294967296;
+}
+function bulanikSinirlar(gun, gecen) {
+  let delta = 1;
+  for (const [bas, son, oran] of BULANIK_BANTLAR) delta += oran * Math.max(Math.min(gun, son) - bas, 0);
+  let alt = Math.max(2, Math.round(gun - delta));
+  const ust = Math.min(Math.round(gun + delta), maksAralik());
+  if (gun > gecen) alt = Math.max(alt, gecen + 1);
+  return [Math.min(alt, ust), ust];
+}
+function bulaniklastir(gun, gecen, oran) {
+  if (oran == null || gun < 2.5) return gun;
+  const [alt, ust] = bulanikSinirlar(gun, gecen);
+  return Math.floor(oran * (ust - alt + 1) + alt);
+}
+function bulanikTohum(kartId, st) { return `${kartId}:${st?.tekrar || 0}`; }
+
+// tohum verilirse aralıklar bulanıklaştırılır; üç puan aynı oranı kullanır, sonra Zor ≤ İyi < Kolay korunur.
+function araliklar(st, gecen, tohum = null) {
+  const oran = tohum == null ? null : bulanikOran(tohum);
+  const gec = st ? gecen : 0;
+  const [zor, iyi, kolay] = [2, 3, 4].map(g => bulaniklastir(aralikGun(FSRS.adim(st || null, g, gec).S), gec, oran));
   const z = Math.min(zor, iyi);
   const i = Math.max(iyi, z + 1);
   return [z, i, Math.max(kolay, i + 1)];
@@ -1378,9 +1406,10 @@ function kayitUygula(l) {
   }
   let st = D.durum.get(l.c);
   if (l.ok === 'biliyorum') {
-    const aralik = 365;
+    // Toplu "Zaten biliyorum" işaretlenen kartlar bir yıl sonra aynı güne yığılmasın diye bulanıklaştırılır.
+    const aralik = bulaniklastir(365, st ? gunNo(t) - gunNo(st.son) : 0, bulanikOran(bulanikTohum(l.c, st)));
     st = {
-      S: Math.max(st?.S || 0, aralik),
+      S: Math.max(st?.S || 0, 365),
       D: 1,
       tekrar: (st?.tekrar || 0) + 1,
       unutma: st?.unutma || 0,
@@ -1401,7 +1430,7 @@ function kayitUygula(l) {
     D.durum.set(l.c, st);
     return;
   }
-  const aralik = g === 1 ? 0 : araliklar(st || null, st ? gunNo(t) - gunNo(st.son) : 0)[g - 2];
+  const aralik = g === 1 ? 0 : araliklar(st || null, st ? gunNo(t) - gunNo(st.son) : 0, bulanikTohum(l.c, st))[g - 2];
   if (!st) { st = { ...FSRS.adim(null, g), tekrar: 0, unutma: 0, ilk: t, son: t, ogeSon: {}, ogePuan: {} }; }
   else { Object.assign(st, FSRS.adim(st, g, gunNo(t) - gunNo(st.son))); if (g === 1) st.unutma++; }
   st.tekrar++; st.son = t; st.sonPuan = g;
@@ -1439,7 +1468,7 @@ function durumuKur() {
 function onizle(kart, g, simdi = Date.now()) {
   const st = D.durum.get(kart.id);
   if (g === 1) return 10 / 1440;
-  return araliklar(st || null, st ? gunNo(simdi) - gunNo(st.son) : 0)[g - 2];
+  return araliklar(st || null, st ? gunNo(simdi) - gunNo(st.son) : 0, bulanikTohum(kart.id, st))[g - 2];
 }
 
 // ------------------------------------------------------------ sunucu & çevrimdışı kuyruk
