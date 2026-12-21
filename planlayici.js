@@ -223,6 +223,7 @@ globalThis.planlayiciMotor = (() => {
   const TANITIM_KELIME_MS = 18000;
   const TANITIM_KURAL_MS = 25000;
   const PEKISTIRME_MS = 60000;
+  const OGRENME_ADIMI_ORAN = 0.6;
 
   function adimTahminiSureMs(adim, D, sureGetir) {
     if (!adim) return 0;
@@ -232,12 +233,15 @@ globalThis.planlayiciMotor = (() => {
     if (adim.adimTuru === 'yeni' && kart) {
       const gorulmedi = typeof D?.durum?.has === 'function' ? !D.durum.has(kart.id) : !D?.durum?.[kart.id];
       if (gorulmedi) {
+        // Aynı gün öğrenme adımı: yeni kart oturumda bir kez daha sorulur (ikinci soru daha kısa sürer).
+        const adimMs = Math.round(temelMs * OGRENME_ADIMI_ORAN);
         if (kart.tur === 'kural') {
-          return temelMs + TANITIM_KURAL_MS + (D?.ayar?.kuralTur !== false ? PEKISTIRME_MS : 0);
+          return temelMs + adimMs + TANITIM_KURAL_MS + (D?.ayar?.kuralTur !== false ? PEKISTIRME_MS : 0);
         }
         if (kart.tur === 'kelime' || kart.tur === 'kalip') {
-          return temelMs + (D?.ayar?.onceGoster !== false ? TANITIM_KELIME_MS : 0);
+          return temelMs + adimMs + (D?.ayar?.onceGoster !== false ? TANITIM_KELIME_MS : 0);
         }
+        return temelMs + adimMs;
       }
     }
     return temelMs;

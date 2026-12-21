@@ -989,6 +989,17 @@ function bulaniklastir(gun, gecen, oran) {
 }
 function bulanikTohum(kartId, st) { return `${kartId}:${st?.tekrar || 0}`; }
 
+// Aynı gün öğrenme adımı: yeni bir karta ilk kez Zor/İyi verilince kart kalıcı aralığa geçmeden önce
+// 10 dk sonra (oturumda birkaç kart sonra) bir kez daha sorulur; ikinci cevap FSRS'in kısa vadeli
+// kararlılığıyla mezuniyet aralığını belirler. Kolay adımı atlar, Tekrar zaten 10 dk'ya döner.
+// Kural kayıttan belirlenir (yeni alan yok): yalnız bu tarihten sonraki cevaplara uygulanır, böylece
+// geçmiş kayıtların vadeleri değişmez ve tüm cihazlar aynı sonucu hesaplar.
+const OGRENME_ADIMI_BASLANGIC = Date.parse('2026-12-21T10:00:00Z');
+const OGRENME_ADIMI_DK = 10;
+function ogrenmeAdimiMi(stOnce, g, t) {
+  return !stOnce && (g === 2 || g === 3) && t >= OGRENME_ADIMI_BASLANGIC;
+}
+
 // tohum verilirse aralıklar bulanıklaştırılır; üç puan aynı oranı kullanır, sonra Zor ≤ İyi < Kolay korunur.
 function araliklar(st, gecen, tohum = null) {
   const oran = tohum == null ? null : bulanikOran(tohum);
@@ -1430,11 +1441,12 @@ function kayitUygula(l) {
     D.durum.set(l.c, st);
     return;
   }
-  const aralik = g === 1 ? 0 : araliklar(st || null, st ? gunNo(t) - gunNo(st.son) : 0, bulanikTohum(l.c, st))[g - 2];
+  const adim = ogrenmeAdimiMi(st, g, t);
+  const aralik = g === 1 || adim ? 0 : araliklar(st || null, st ? gunNo(t) - gunNo(st.son) : 0, bulanikTohum(l.c, st))[g - 2];
   if (!st) { st = { ...FSRS.adim(null, g), tekrar: 0, unutma: 0, ilk: t, son: t, ogeSon: {}, ogePuan: {} }; }
   else { Object.assign(st, FSRS.adim(st, g, gunNo(t) - gunNo(st.son))); if (g === 1) st.unutma++; }
   st.tekrar++; st.son = t; st.sonPuan = g;
-  st.vade = g === 1 ? t + 10 * DK : gunBasi(gunNo(t) + aralik);
+  st.vade = g === 1 ? t + 10 * DK : adim ? t + OGRENME_ADIMI_DK * DK : gunBasi(gunNo(t) + aralik);
   if (l.i != null) {
     st.ogeSon[l.i] = t;
     (st.ogePuan = st.ogePuan || {})[l.i] = g; st.sonOgeId = l.i;
@@ -1468,6 +1480,7 @@ function durumuKur() {
 function onizle(kart, g, simdi = Date.now()) {
   const st = D.durum.get(kart.id);
   if (g === 1) return 10 / 1440;
+  if (ogrenmeAdimiMi(st, g, simdi)) return OGRENME_ADIMI_DK / 1440;
   return araliklar(st || null, st ? gunNo(simdi) - gunNo(st.son) : 0, bulanikTohum(kart.id, st))[g - 2];
 }
 
@@ -5381,6 +5394,8 @@ function puanla(g) {
     return toast(mesaj, 3500);
   }
   const yeniKural = !D.durum.has(a.kart.id);
+  const simdiMs = Date.now();
+  const ogrenmeAdimi = ogrenmeAdimiMi(D.durum.get(a.kart.id), g, simdiMs);
   a.puanlandi = true;
   document.querySelectorAll('.puan button').forEach(b => { b.disabled = true; });
   o.uzat = false;
@@ -5389,7 +5404,7 @@ function puanla(g) {
     ...planliGeriAlAnlikAl(o),
     eklenenIdler: [],
   };
-  const kayit = kayitOlustur(a, g, Date.now());
+  const kayit = kayitOlustur(a, g, simdiMs);
   o.geriAl.eklenenIdler.push(kayit.id);
   D.kayitlar.push(kayit);
   kayitUygula(kayit);
@@ -5412,13 +5427,16 @@ function puanla(g) {
   }
   o.sonOge[a.kart.id] = a.oge.id;
   o.kuyruk.shift();
-  const yeniSiraPos = Math.min(3, o.kuyruk.length);
-  if (g === 1) o.kuyruk.splice(yeniSiraPos, 0, a.kart);
+  // Tekrar 3 kart, öğrenme adımı 4 kart sonra yeniden sorulur. Arada en az 2 kart kalmıyorsa öğrenme adımı
+  // hemen ardı ardına sorulmaz; kart 10 dk'lık vadesiyle sonraki oturumda (ya da ertesi gün) gelir.
+  const yenidenSor = g === 1 || (ogrenmeAdimi && o.kuyruk.length >= 2);
+  const yenidenAra = g === 1 ? 3 : 4;
+  if (yenidenSor) o.kuyruk.splice(Math.min(yenidenAra, o.kuyruk.length), 0, a.kart);
   if (o.planli && Array.isArray(o.planAdimlar)) {
     o.planAdimlar.shift();
-    if (g === 1) {
-      o.planAdimlar.splice(Math.min(3, o.planAdimlar.length), 0, {
-        id: `tekrar_yeniden:${a.kart.id}`,
+    if (yenidenSor) {
+      o.planAdimlar.splice(Math.min(yenidenAra, o.planAdimlar.length), 0, {
+        id: `${g === 1 ? 'tekrar_yeniden' : 'ogrenme_adimi'}:${a.kart.id}`,
         kart: a.kart,
         oge: a.oge,
         ogeId: a.oge.id,
