@@ -956,6 +956,8 @@ const D = {
   kayitlar: [], durum: new Map(), ogeBilinen: new Map(),
   ayar: { ...VARSAYILAN_AYAR, yildizKelime: [] },
   oturum: null, ekran: 'ana',
+  zorSonPratik: zorPratikYukle(),
+  yildizOge: yildizOgeYukle(),
 };
 globalThis.D = D;
 const pasifMi = c => D.ayar.pasif.includes(c.unite.id);
@@ -1930,7 +1932,7 @@ function kelimeListesiAc(uniteId) {
       const tr = kart.tur === 'tanima' ? oge.cevap : oge.soru;
       const durum = kartDurumu(kart);
       const st = D.durum.get(kart.id);
-      const zor = Boolean(st && (st.unutma >= 2 || st.sonPuan === 1));
+      const zor = yildizliMi(kart.id) || Boolean(st && (st.unutma >= 2 || st.sonPuan === 1));
       return { kart, oge, sr, tr, durum, zor };
     });
   if (!tum.length) return null;
@@ -2595,6 +2597,21 @@ function odakEkran() {
 
 function zorlandiklarimiCalis() {
   const sorular = [], gorulen = new Set();
+  // Önce "Zor listeme ekle" ile işaretlenenler (en uzun süredir çalışılmayan önce), sonra son puanı Tekrar/Zor olanlar.
+  const sp = id => Number(D.zorSonPratik?.[id]) || 0;
+  const yildizli = (Array.isArray(D.ayar.yildizKelime) ? D.ayar.yildizKelime : [])
+    .map(id => D.kartlar.get(id))
+    .filter(kart => kart && !pasifMi(kart) && kart.ogeler?.length
+      && !(kart.tur === 'dikte' && (sessizModMu() || D.ayar.dikte !== true || !sesVar())))
+    .sort((x, y) => sp(x.id) - sp(y.id));
+  for (const kart of yildizli) {
+    if (sorular.length >= PRATIK_LIMIT) break;
+    const ym = globalThis.yontemMotoru;
+    const oge = ym?.zorOgeSec ? ym.zorOgeSec({ D, kart, gun: gunNo(Date.now()), yildizOge: D.yildizOge }) : kart.ogeler[0];
+    if (!oge) continue; // havuzdaki tüm egzersizler "biliyorum" ile çıkarılmış
+    gorulen.add(kart.id);
+    sorular.push({ kart, oge });
+  }
   for (let i = D.kayitlar.length - 1; i >= 0 && sorular.length < PRATIK_LIMIT; i--) {
     const l = D.kayitlar[i];
     if (gorulen.has(l.c)) continue;
@@ -2606,7 +2623,7 @@ function zorlandiklarimiCalis() {
   }
   if (sorular.length) return pratikBaslat(sorular, 'Zorlandıklarım', 'ana');
   const el = $('#pratik-durum');
-  el.textContent = 'Aktif ünitelerde son puanı Tekrar veya Zor olan kart yok.';
+  el.textContent = 'Aktif ünitelerde zor listende kart ya da son puanı Tekrar veya Zor olan kart yok.';
   el.hidden = false;
 }
 
@@ -3509,6 +3526,9 @@ function yontemSonucNotuHtml(a) {
 }
 
 function yontemAdimIskelet(o, adim, govdeHtml) {
+  // Tek bir karta ait yöntem adımlarında (ör. dinleyip anlama) zor listeye ekleme düğmesi gösterilir;
+  // birden çok kelimeli eşleştirmede gösterilmez.
+  const yontemYildizKart = adim?.adimTuru !== 'eslestir' && typeof adim?.kart?.id === 'string' && TUR_AD[adim.kart.tur] ? adim.kart : null;
   const toplam = Math.max(o.toplam, o.yapilan + o.kuyruk.length);
   const oran = Math.min(100, 100 * o.yapilan / toplam);
   const duraklatKutuHtml = o.duraklatildi
@@ -3523,9 +3543,10 @@ function yontemAdimIskelet(o, adim, govdeHtml) {
   </div>
   ${duraklatKutuHtml}
   <div class="panel kart">
-    <div class="meta"><span class="chip yontem-chip">${esc(adim.etiket || 'Ek pratik · FSRS dışı')}</span></div>
+    <div class="meta"><span class="chip yontem-chip">${esc(adim.etiket || 'Ek pratik · FSRS dışı')}</span>${yontemYildizKart ? `<span style="margin-left:auto"></span>${yildizButonHtml(yontemYildizKart.id, true)}` : ''}</div>
     ${govdeHtml}
   </div>`;
+  if (yontemYildizKart) $('#yildiz')?.addEventListener('click', e => yildizDegistir(yontemYildizKart.id, e.currentTarget, adim.oge?.id));
   $('#cik').onclick = oturumdanCik;
   $('#oturum-duraklat').onclick = oturumDuraklatDegistir;
   $('#oturum-devam')?.addEventListener('click', oturumDuraklatDegistir);
@@ -3669,6 +3690,42 @@ async function durumYzIste(adim) {
 }
 
 const YILDIZ_SINIR = 500;
+// Zor listedeki kartların en son ne zaman zor-liste pratiğinde çalışıldığı (kartId → ms).
+// FSRS dışıdır; yalnızca günlük plandaki "Zor kelime" adımlarının her gün aynı kartları seçmemesi için.
+// Not: zorPratikYukle D oluşturulurken (bu satırlardan önce) çağrılır; bu yüzden anahtar const değil, fonksiyon.
+function zorPratikAnahtar() { return 'sirpca-zor-pratik-v1'; }
+function zorPratikYukle() {
+  try {
+    const v = JSON.parse(localStorage.getItem(zorPratikAnahtar()) || '{}');
+    return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+  } catch { return {}; }
+}
+function zorPratikKaydet(kartId) {
+  if (!kartId || typeof kartId !== 'string') return;
+  const harita = D.zorSonPratik && typeof D.zorSonPratik === 'object' ? D.zorSonPratik : {};
+  harita[kartId] = Date.now();
+  const anahtarlar = Object.keys(harita);
+  if (anahtarlar.length > 1000) {
+    anahtarlar.sort((a, b) => harita[a] - harita[b]).slice(0, anahtarlar.length - 1000).forEach(k => delete harita[k]);
+  }
+  D.zorSonPratik = harita;
+  try { localStorage.setItem(zorPratikAnahtar(), JSON.stringify(harita)); } catch { /* kayıt yapılamazsa yalnızca sıralama etkilenir */ }
+}
+// Çok öğeli kartlarda (kural havuzu vb.) hangi egzersizin yıldızlandığı (kartId → ogeId). Cihaza özel.
+function yildizOgeAnahtar() { return 'sirpca-yildiz-oge-v1'; }
+function yildizOgeYukle() {
+  try {
+    const v = JSON.parse(localStorage.getItem(yildizOgeAnahtar()) || '{}');
+    return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+  } catch { return {}; }
+}
+function yildizOgeKaydet(kartId, ogeId) {
+  const harita = D.yildizOge && typeof D.yildizOge === 'object' ? D.yildizOge : {};
+  if (ogeId == null) delete harita[kartId];
+  else harita[kartId] = String(ogeId);
+  D.yildizOge = harita;
+  try { localStorage.setItem(yildizOgeAnahtar(), JSON.stringify(harita)); } catch { /* yalnızca öğe seçimi etkilenir */ }
+}
 function yildizliMi(kartId) {
   return Boolean(kartId && Array.isArray(D.ayar.yildizKelime) && D.ayar.yildizKelime.includes(kartId));
 }
@@ -3676,7 +3733,7 @@ function yildizButonHtml(kartId, kucuk = false) {
   const acik = yildizliMi(kartId);
   return `<button class="btn${kucuk ? ' small' : ''}" id="yildiz" type="button" aria-pressed="${acik ? 'true' : 'false'}">${acik ? '★ Zor listemde' : '☆ Zor listeme ekle'}</button>`;
 }
-function yildizDegistir(kartId, btn = $('#yildiz')) {
+function yildizDegistir(kartId, btn = $('#yildiz'), ogeId = null) {
   if (!kartId || typeof kartId !== 'string') return;
   const mevcut = Array.isArray(D.ayar.yildizKelime) ? D.ayar.yildizKelime.filter(x => typeof x === 'string') : [];
   const varMi = mevcut.includes(kartId);
@@ -3687,6 +3744,11 @@ function yildizDegistir(kartId, btn = $('#yildiz')) {
   const sonraki = varMi ? mevcut.filter(x => x !== kartId) : [...mevcut, kartId];
   D.ayar.yildizKelime = sonraki;
   ayarKaydet();
+  // Çok öğeli kartta yıldızlanan egzersizi hatırla (sanal/türetilmiş öğe kimlikleri kaydedilmez).
+  const kart = D.kartlar.get(kartId);
+  const gercekOge = ogeId != null && kart?.ogeler?.length > 1 && kart.ogeler.some(o => String(o.id) === String(ogeId));
+  if (varMi) yildizOgeKaydet(kartId, null);
+  else if (gercekOge) yildizOgeKaydet(kartId, ogeId);
   const yeniDurum = !varMi;
   if (btn) {
     btn.setAttribute('aria-pressed', yeniDurum ? 'true' : 'false');
@@ -3900,6 +3962,8 @@ function cinsiyetKartGoster() {
     <div class="meta">
       <span class="chip">Cinsiyet pratiği</span>
       <span class="chip" title="${esc(s.kart.unite.baslik)}">${esc(uniteEtiketi(s.kart.unite))}</span>
+      <span style="margin-left:auto"></span>
+      ${yildizButonHtml(s.kart.id, true)}
     </div>
     <div class="soru" lang="sr"><span class="bos">___</span> ${esc(s.isim)}</div>
     <p class="small muted" style="margin-top:0">${esc(s.anlam)}${s.oge.not ? ` · ${esc(s.oge.not)}` : ''}</p>
@@ -3910,6 +3974,7 @@ function cinsiyetKartGoster() {
     </div>
   </div>`;
   $('#cik').onclick = oturumdanCik;
+  $('#yildiz')?.addEventListener('click', e => yildizDegistir(s.kart.id, e.currentTarget, s.oge?.id));
   document.querySelectorAll('[data-cins]').forEach(btn => {
     btn.onclick = () => cinsiyetCevapla(btn.dataset.cins);
   });
@@ -4497,7 +4562,7 @@ function kelimeTanit(kart, oge) {
   }
   $('#cik').onclick = oturumdanCik;
   $('#geri-al')?.addEventListener('click', sonKaydiGeriAl);
-  $('#yildiz')?.addEventListener('click', e => yildizDegistir(kart.id, e.currentTarget));
+  $('#yildiz')?.addEventListener('click', e => yildizDegistir(kart.id, e.currentTarget, oge?.id));
   $('#konu')?.addEventListener('click', () => konuAc(kart.unite, { kuralBaslik: kart.baslik, oge }));
   $('#ses-tanit').onclick = () => seslendir(dikteMetni(oge));
   $('#ses-tanit-ornek')?.addEventListener('click', () => seslendir(ornek.cumle));
@@ -4738,14 +4803,14 @@ function sonucuGoster(o, a, sesAc = true) {
       ${['Tekrar', 'Zor', 'İyi', 'Kolay'].map((ad, i) => `<button class="k${i + 1} ${a.oneri === i + 1 ? 'oneri' : ''}" data-g="${i + 1}"${(i + 1) > maksPuan ? ` disabled title="${kilitUnvan}"` : ''}><b>${ad}</b><span>${aralikList[i]} · <kbd>${i + 1}</kbd></span></button>`).join('')}
     </div>
     ${kilitUyariHtml}`;
-  else if (tanima && o.pratik) altlik = `<div class="row"><button class="btn primary" id="bildim">Bildim <kbd>Enter</kbd></button><button class="btn" id="bilemedim">Bilemedim</button></div>`;
+  else if (tanima && (o.pratik || a.ekPratik)) altlik = `<div class="row"><button class="btn primary" id="bildim">Bildim <kbd>Enter</kbd></button><button class="btn" id="bilemedim">Bilemedim</button></div>`;
   else altlik = `<button class="btn primary" id="sonraki">${o.benzer?.tur ? 'Sonraki soru' : o.benzer ? 'Asıl karta dön' : a.ekPratik ? (o.kuyruk.length === 1 ? 'Sonucu gör' : 'Sonraki adım') : o.kuyruk.length === 1 ? 'Sonucu gör' : 'Sonraki soru'} <kbd>Enter</kbd></button>`;
   const kuralSonuc = a.kart?.tur === 'kural';
-  const kelimeVeyaKalip = a.kart?.tur === 'kelime' || a.kart?.tur === 'kalip';
+  const yildizUygun = typeof a.kart?.id === 'string' && Boolean(TUR_AD[a.kart.tur]);
   const sanalSoru = Boolean(a.aktifAdim?.sanalOge);
   const aksiyonlar = (benzer ? '<button class="btn" id="benzer">Benzer soru</button>' : '') +
     (hatali && !a.itiraz && !sanalSoru ? '<button class="btn" id="itiraz">Cevabım da doğru</button>' : '') +
-    (kelimeVeyaKalip ? yildizButonHtml(a.kart.id) : '') +
+    (yildizUygun ? yildizButonHtml(a.kart.id) : '') +
     (puanlama ? (kuralSonuc
       ? '<button class="btn" id="sonuc-biliyorum" type="button" title="Yalnızca bu soruyu havuzdan çıkar">Bu soruyu biliyorum</button><button class="btn" id="sonuc-tum-konu" type="button" title="Bu kural konusundaki tüm egzersizleri olgun olarak kaydet">Tüm konuyu biliyorum</button>'
       : '<button class="btn" id="sonuc-biliyorum" type="button" title="Bu kartı olgun olarak kaydet">Zaten biliyorum</button>')
@@ -4875,12 +4940,14 @@ function sonucuGoster(o, a, sesAc = true) {
     toast('Öneri geçici olarak atlandı');
   });
   $('#sonraki')?.addEventListener('click', o.benzer ? benzerdenDon : o.eleme ? elemeIlerle : a.ekPratik ? ekPratikAdimIlerle : pratikIlerle);
-  $('#bildim')?.addEventListener('click', () => { a.sonuc.kod = 'dogru'; pratikIlerle(); });
-  $('#bilemedim')?.addEventListener('click', () => { a.sonuc.kod = 'yanlis'; pratikIlerle(); });
+  // Tanıma kartında öz değerlendirme: serbest pratikte ve plandaki ek pratik (ör. zor liste) adımında.
+  const ozIlerle = () => (a.ekPratik ? ekPratikAdimIlerle() : pratikIlerle());
+  $('#bildim')?.addEventListener('click', () => { a.sonuc.kod = 'dogru'; ozIlerle(); });
+  $('#bilemedim')?.addEventListener('click', () => { a.sonuc.kod = 'yanlis'; ozIlerle(); });
   $('#itiraz')?.addEventListener('click', e => itirazEt(a, e.currentTarget));
   $('#sonuc-biliyorum')?.addEventListener('click', () => (kuralSonuc ? soruyuBiliyorum(a.kart, a.oge) : zatenBiliyorum(a.kart, a.oge)));
   $('#sonuc-tum-konu')?.addEventListener('click', () => zatenBiliyorum(a.kart, a.oge, { tumKonu: true }));
-  $('#yildiz')?.addEventListener('click', e => yildizDegistir(a.kart.id, e.currentTarget));
+  $('#yildiz')?.addEventListener('click', e => yildizDegistir(a.kart.id, e.currentTarget, a.oge?.id));
   $('#ses-ornek')?.addEventListener('click', e => seslendir(e.currentTarget.dataset.sesMetin));
   $('#ses-esdizim')?.addEventListener('click', e => seslendir(e.currentTarget.dataset.sesMetin));
   if (benzer) $('#benzer').onclick = () => {
@@ -5091,7 +5158,8 @@ function ekPratikAdimIlerle() {
   if (a.ilerlendi) return;
   a.ilerlendi = true;
   o.yapilan++;
-  const yardimsizMi = !a.olcumDisi && !a.taslaCevaplandi && !(a.ipucuSeviye > 0) && !a.kelimeIpucuAcildi && a.sonuc?.kod !== 'bos';
+  if (a.aktifAdim?.adimTuru === 'zor_kelime') zorPratikKaydet(a.kart?.id);
+  const yardimsizMi = !a.olcumDisi && !a.taslaCevaplandi && !(a.ipucuSeviye > 0) && !a.kelimeIpucuAcildi && a.sonuc?.kod !== 'bos' && a.sonuc?.kod !== 'oz';
   const ilkAnahtar = `${a.kart.id}#${a.oge?.id ?? '0'}`;
   if (yardimsizMi && !o.gorulenIlkOge?.has?.(ilkAnahtar)) {
     o.gorulenIlkOge?.add?.(ilkAnahtar);
@@ -5121,6 +5189,7 @@ function pratikIlerle() {
   const o = D.oturum, a = o?.aktif;
   if (!o?.pratik || !a?.cevaplandi || o.benzer) return;
   o.yapilan++;
+  if (yildizliMi(a.kart?.id)) zorPratikKaydet(a.kart.id);
   if (a.sonuc.kod === 'dogru') o.dogru++;
   else {
     const k = a.kart;
@@ -5615,7 +5684,7 @@ document.addEventListener('keydown', e => {
       e.preventDefault();
       if (o.benzer) benzerdenDon();
       else if (o.eleme) elemeIlerle();
-      else if (a.ekPratik) ekPratikAdimIlerle();
+      else if (a.ekPratik) { if (a.sonuc?.kod === 'oz' && a.oge?.tip === 'tanima') a.sonuc.kod = 'dogru'; ekPratikAdimIlerle(); }
       else { if (a.sonuc?.kod === 'oz') a.sonuc.kod = 'dogru'; pratikIlerle(); }
     }
     return;

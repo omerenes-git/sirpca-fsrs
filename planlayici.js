@@ -592,7 +592,7 @@ globalThis.planlayiciMotor = (() => {
         dinle_anla: yontemPay.dinle && !sessiz ? yontem.dinleAnlaAdimlariSec({ D, adet: yontemPay.dinle, gun: bugun, haricKartIds: harici }) : [],
         hiz: yontemPay.hiz ? yontem.hizAdimlariSec({ D, adet: yontemPay.hiz, gun: bugun, haricKartIds: harici }) : [],
         durum: durumAdim ? [durumAdim] : [],
-        zor: yontemPay.zor ? yontem.zorKelimeAdimlariSec({ D, adet: yontemPay.zor, ornekBul, ayristir, gun: bugun, haricKartIds: harici }) : [],
+        zor: yontemPay.zor ? yontem.zorKelimeAdimlariSec({ D, adet: yontemPay.zor, ornekBul, ayristir, gun: bugun, haricKartIds: harici, sessiz }) : [],
       };
       // Tekrarlar bütçeyi doldursa da yöntemler kaybolmasın: bütçenin ~%15'i en baştan ayrılır.
       const rezervSinir = harcananMs + Math.round(butceMs * 0.15);
