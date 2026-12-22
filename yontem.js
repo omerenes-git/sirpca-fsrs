@@ -692,8 +692,10 @@ globalThis.yontemMotoru = (() => {
   function zorKelimeleriBul({ D, yildizli = [], sonPratik = null } = {}) {
     const yildiz = new Set(Array.isArray(yildizli) ? yildizli : []);
     const puanlar = new Map();
+    const bilinenT = new Map(); // kartId → son "Zaten biliyorum" zamanı
     for (const l of D?.kayitlar || []) {
       const r = Number(l?.r);
+      if (l?.c && l.ok === 'biliyorum' && String(l.t || '') > (bilinenT.get(l.c) || '')) bilinenT.set(l.c, String(l.t));
       if (!l?.c || !Number.isFinite(r) || l.ok === 'biliyorum' || l.ok === 'oge_biliyorum') continue;
       if (!puanlar.has(l.c)) puanlar.set(l.c, []);
       puanlar.get(l.c).push({ t: String(l.t || ''), r });
@@ -704,11 +706,14 @@ globalThis.yontemMotoru = (() => {
       if (!(ZOR_TURLER.has(k?.tur) || (yildizliMi && YILDIZ_TURLER.has(k?.tur))) || pasifMi(D, k)) continue;
       const st = durumAl(D, k.id);
       if (!st || st.biliyorum) continue;
-      const dizi = (puanlar.get(k.id) || []).sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0)).map(x => x.r);
+      const sirali = (puanlar.get(k.id) || []).sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0));
+      const dizi = sirali.map(x => x.r);
       const unutma = Number(st.unutma) || 0;
       const birSayisi = dizi.filter(r => r === 1).length;
       if (!yildizliMi && unutma < 2 && birSayisi < 3) continue;
       const son3 = dizi.slice(-3);
+      // "Zaten biliyorum" son sözse yıldızsız kelime listeden çıkar; sonra "Tekrar" alırsa geri döner.
+      if (!yildizliMi && bilinenT.has(k.id) && !sirali.some(x => x.r === 1 && x.t > bilinenT.get(k.id))) continue;
       if (!yildizliMi && son3.length === 3 && son3.every(r => r >= 3)) continue;
       sonuc.push({ kart: k, st, yildizli: yildizliMi, unutma, birSayisi, puan: (yildizliMi ? 100 : 0) + unutma + birSayisi });
     }
