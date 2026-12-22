@@ -3,6 +3,7 @@
 // Sırpça FSRS — Çift Modlu PWA (IndexedDB) + Özel GitHub Repo CRDT Senkronu
 // DİKKAT: api.github.com CORS whitelist'inde Cache-Control yoktur — asla Cache-Control başlığı gönderme.
 (() => {
+  const ORTAK = globalThis.ortak || (typeof require === 'function' ? require('./ortak.js') : null);
   const UYGULAMA = 'sirpca-fsrs';
   const IDB_ADI = 'sirpca-fsrs-idb';
   const IDB_DEPO = 'kv';
@@ -40,7 +41,7 @@
 
   const cihazTemizle = s => String(s || '').trim().replace(/[^A-Za-z0-9_-]/g, '_').replace(/^_+|_+$/g, '').slice(0, 40) || 'tablet';
   const kisaId = () => (globalThis.crypto?.randomUUID ? crypto.randomUUID().replace(/-/g, '').slice(0, 6) : Math.random().toString(36).slice(2, 8));
-  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const esc = ORTAK.esc;
 
   function toBase64Utf8(str) {
     const bytes = new TextEncoder().encode(str);
@@ -901,7 +902,6 @@
 
   const senkron = {
     pwaModu: () => mod === 'pwa',
-    yerelModu: () => mod === 'yerel',
     baslat,
     yerelApi,
     esitle,

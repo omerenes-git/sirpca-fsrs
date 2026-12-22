@@ -1,6 +1,6 @@
 'use strict';
 const $ = s => document.querySelector(s);
-const esc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const esc = globalThis.ortak.esc;
 const no = n => String(n + 1).padStart(2, '0');
 const saat = ['08.00', '09.00', '11.00', '12.00', '22.00'];
 const durak = ['Sesli mesaj', 'Tramvay', 'Cinsiyet molası', 'Sohbet', 'Akşam notu'];

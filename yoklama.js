@@ -1,6 +1,7 @@
 'use strict';
 // Kelime yoklaması: bilinen ünite kelimelerini 10 soruluk hızlı kontrolle geçme.
 globalThis.kelimeYoklama = (() => {
+  const ORTAK = globalThis.ortak || (typeof require === 'function' ? require('./ortak.js') : null);
   const SORU_SAYISI = 10;
   const TOPLU_ESIK = 9;
 
@@ -47,14 +48,7 @@ globalThis.kelimeYoklama = (() => {
     return null;
   }
 
-  function karistir(dizi, rnd) {
-    const k = [...dizi];
-    for (let i = k.length - 1; i > 0; i--) {
-      const j = Math.floor(rnd() * (i + 1));
-      [k[i], k[j]] = [k[j], k[i]];
-    }
-    return k;
-  }
+  const karistir = (dizi, rnd) => ORTAK.karistir(dizi, rnd);
 
   function sec(unite, durum, tohum = 1, tumUniteler = null) {
     const yeni = yeniKelimeler(unite, durum);

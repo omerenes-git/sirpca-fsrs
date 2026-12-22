@@ -3,6 +3,7 @@
 /* Kişisel Sırpça Öğrenme Sistemi — Süre Bütçeli Günlük Program,
    Aktarım Pratiği, Hikâye Kalıcılığı ve Haftalık Öğretmen Raporu Motoru. */
 globalThis.planlayiciMotor = (() => {
+  const ORTAK = globalThis.ortak || (typeof require === 'function' ? require('./ortak.js') : null);
   const SURE_SECENEKLERI = [10, 20, 30, 60];
   const DURAKLATMA_ESIK_MS = 90000;
   const GUN_MS = 86400000;
@@ -156,11 +157,7 @@ globalThis.planlayiciMotor = (() => {
   }
 
   function yukCarpaniHesapla(vadeSayisi, dunIlkDogruOrani = null) {
-    let carpan = vadeSayisi > 200 ? 0 : vadeSayisi > 120 ? 0.5 : 1;
-    if (typeof dunIlkDogruOrani === 'number' && Number.isFinite(dunIlkDogruOrani) && dunIlkDogruOrani < 0.6) {
-      carpan *= 0.5;
-    }
-    return carpan;
+    return ORTAK.yukCarpani(vadeSayisi, dunIlkDogruOrani);
   }
 
   function dunIlkDogruOraniHesapla(kayitlar, bugun, D = null) {
@@ -168,17 +165,7 @@ globalThis.planlayiciMotor = (() => {
     const norm = bm()?.kayitlariNormalizeEt
       ? bm().kayitlariNormalizeEt(kayitlar, D?.iptalIdler)
       : (Array.isArray(kayitlar) ? kayitlar : []);
-    const dunku = norm
-      .filter(l => l && l.ok !== 'oge_biliyorum' && (l._gun ?? gunNoAl(l.t)) === dun)
-      .sort((a, b) => Date.parse(a.t || 0) - Date.parse(b.t || 0));
-    const ilk = new Map();
-    for (const l of dunku) {
-      if (l.c && !ilk.has(l.c)) ilk.set(l.c, l);
-    }
-    const puanli = [...ilk.values()].filter(l => l.ok);
-    if (!puanli.length) return null;
-    const dogru = puanli.filter(l => globalThis.ortak.basariliMi(l)).length;
-    return dogru / puanli.length;
+    return ORTAK.ilkDogruOrani(norm, dun, gunNoAl);
   }
 
   function kullanilabilirYeniKota({

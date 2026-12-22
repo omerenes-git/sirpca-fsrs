@@ -2,9 +2,9 @@
 
 // Sırpça FSRS — Konu Anlatımı Animasyon Motoru v3 (Lazy JSON + FLIP Kinetik + Duraklat-Bekle + Kendin Dene)
 (() => {
+  const ORTAK = globalThis.ortak || (typeof require === 'function' ? require('./ortak.js') : null);
   const MEDYA_CACHE = 'sirpca-medya-v1';
   const EFEKT_ANAHTAR = 'sirpca-anim-efekt';
-  const GITHUB_PAGES_SINIR_MB = 1000;
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
   const ANIMASYONLAR = {
@@ -683,9 +683,9 @@
   let altKatalogIstek = null;
   let sesCtx = null;
 
-  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const esc = ORTAK.esc;
   const normTr = s => String(s || '').toLocaleLowerCase('tr-TR').replace(/[“”„]/g, '"').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim();
-  const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+  const clamp = ORTAK.clamp;
   const lerp = (a, b, t) => a + (b - a) * t;
   const lerp01 = (t, t0, t1) => (t1 <= t0 ? (t >= t1 ? 1 : 0) : clamp((t - t0) / (t1 - t0), 0, 1));
   const easeOutCubic = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
@@ -938,21 +938,6 @@
       if (t >= segmentler[i].startMs && t <= segmentler[i].endMs) return segmentler[i];
     }
     return null;
-  }
-  function boyutProjeksiyonu(mp4Bayt, mp3Bayt, adet = 120) {
-    const n = Math.max(1, Number(adet) || 120);
-    const mp4Mb = ((Number(mp4Bayt) || 0) * n) / (1024 * 1024);
-    const mp3Mb = ((Number(mp3Bayt) || 0) * n) / (1024 * 1024);
-    return {
-      adet: n,
-      sinirMb: GITHUB_PAGES_SINIR_MB,
-      mp4ToplamMb: Number(mp4Mb.toFixed(1)),
-      mp3ToplamMb: Number(mp3Mb.toFixed(1)),
-      mp4Yuzde: Number(((mp4Mb / GITHUB_PAGES_SINIR_MB) * 100).toFixed(1)),
-      mp3Yuzde: Number(((mp3Mb / GITHUB_PAGES_SINIR_MB) * 100).toFixed(1)),
-      mp4SinirIci: mp4Mb < GITHUB_PAGES_SINIR_MB,
-      mp3SinirIci: mp3Mb < GITHUB_PAGES_SINIR_MB,
-    };
   }
 
   // Her sahnenin kritik zaman noktalarından sessiz "Adım Adım" listesi çıkarır
@@ -1556,11 +1541,8 @@
 
   // ------------------------------------------------------------ "Kendin Dene" Etkileşimli Oyuncak Motoru
   function karistir(dizi) {
-    const kopya = [...dizi];
-    for (let i = kopya.length - 1; i > 0; i--) {
-      const j = (i * 7 + 3) % (i + 1);
-      [kopya[i], kopya[j]] = [kopya[j], kopya[i]];
-    }
+    let k = 0;
+    const kopya = ORTAK.karistir(dizi, () => (((++k) * 7 + 3) % 97) / 97);
     if (kopya.every((x, i) => x === dizi[i]) && kopya.length > 1) {
       [kopya[0], kopya[kopya.length - 1]] = [kopya[kopya.length - 1], kopya[0]];
     }
@@ -2478,7 +2460,6 @@
     oyuncakKur,
     sahneBul,
     altyaziBul,
-    boyutProjeksiyonu,
     konuIcinHtml,
     bagla,
     temizle,

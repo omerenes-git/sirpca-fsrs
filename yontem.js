@@ -12,6 +12,7 @@
      dinle_anla  — Dinleyip anlama: Sırpça cümle dinlenir, dört Türkçe anlamdan doğrusu seçilir.
      durum       — Durum görevi: ünitenin kalıplarıyla 2–4 cümlelik kısa üretim (isteğe bağlı YZ geri bildirimi). */
 globalThis.yontemMotoru = (() => {
+  const ORTAK = globalThis.ortak || (typeof require === 'function' ? require('./ortak.js') : null);
   const GUN_MS = 86400000;
 
   // Türk öğrencilerin en sık karıştırdığı kural çiftleri (kural başlıklarına göre).
@@ -60,16 +61,8 @@ globalThis.yontemMotoru = (() => {
     };
   }
 
-  function karistir(dizi, rnd) {
-    const a = [...dizi];
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(rnd() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  }
-
-  const isaretsiz = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  const karistir = (dizi, rnd) => ORTAK.karistir(dizi, rnd);
+  const isaretsiz = ORTAK.isaretsiz;
   const sozcukler = s => isaretsiz(s).replace(/[^\p{L}\s'-]/gu, ' ').split(/\s+/).filter(Boolean);
   const temizMetin = s => String(s || '').replace(/\([^()]*\)/g, ' ').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
 
@@ -544,26 +537,10 @@ globalThis.yontemMotoru = (() => {
     return Array.isArray(w) && w.length === 21 && w.every((x, i) => typeof x === 'number' && Number.isFinite(x) && x >= SINIRLAR[i][0] && x <= SINIRLAR[i][1]);
   }
 
-  // calis.html'deki FSRS-6 ile aynı formüller, ağırlık parametreli.
+  // calis.html'deki FSRS-6 ile aynı formüller, ortak.js üzerinden ağırlık parametreli.
   function fsrsYap(w) {
-    const DECAY = -w[20], FACTOR = Math.pow(0.9, 1 / DECAY) - 1;
-    const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
-    const R = (t, S) => Math.pow(1 + FACTOR * t / S, DECAY);
-    const ilkS = g => Math.max(w[g - 1], 0.001);
-    const hamD = g => w[4] - Math.exp(w[5] * (g - 1)) + 1;
-    const ilkD = g => clamp(hamD(g), 1, 10);
-    const sonrakiD = (D, g) => { const d2 = D + (-w[6] * (g - 3)) * (10 - D) / 9; return clamp(w[7] * hamD(4) + (1 - w[7]) * d2, 1, 10); };
-    const kisaS = (S, g) => { let inc = Math.exp(w[17] * (g - 3 + w[18])) * Math.pow(S, -w[19]); if (g >= 2) inc = Math.max(inc, 1); return Math.max(S * inc, 0.001); };
-    const hatirlaS = (D, S, r, g) => S * (1 + Math.exp(w[8]) * (11 - D) * Math.pow(S, -w[9]) * (Math.exp((1 - r) * w[10]) - 1) * (g === 2 ? w[15] : 1) * (g === 4 ? w[16] : 1));
-    const unutS = (D, S, r) => Math.max(Math.min(w[11] * Math.pow(D, -w[12]) * (Math.pow(S + 1, w[13]) - 1) * Math.exp((1 - r) * w[14]), S / Math.exp(w[17] * w[18])), 0.001);
-    function adim(st, g, gecen) {
-      if (!st) return { S: ilkS(g), D: ilkD(g) };
-      let S;
-      if (gecen < 1) S = kisaS(st.S, g);
-      else { const r = R(gecen, st.S); S = g === 1 ? unutS(st.D, st.S, r) : hatirlaS(st.D, st.S, r, g); }
-      return { S, D: sonrakiD(st.D, g) };
-    }
-    return { adim, R };
+    const f = ORTAK.fsrsFormul(w);
+    return { adim: f.adim, R: f.R };
   }
 
   // Kayıtları kart başına { g, gecen } dizilerine çevirir (uygulamanın kayitUygula sırasıyla aynı).

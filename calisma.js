@@ -7,6 +7,7 @@
    4. Bağlam örnekleri (baglam.json + korpus taraması)
    5. Tarayıcı Web Speech API (sr-RS) ile sesle yazma desteği kontrolü */
 globalThis.calismaYardim = (() => {
+  const ORTAK = globalThis.ortak || (typeof require === 'function' ? require('./ortak.js') : null);
   const GIRIS_MODU_ANAHTAR = 'sirpca-giris-modu';
   const GECERLI_MODLAR = new Set(['klavye', 'kademeli', 'tas', 'mezuniyet']);
 
@@ -500,6 +501,9 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     if (bosluk) return (BICIM_OZEL.get(k) || BICIM_BOSLUK.get(k) || []).filter(uygun);
     const sifat = cumle.some(t => KISI_YARDIMCI.has(String(t).toLowerCase())) ? [] : (BICIM_SIFAT.get(k) || []);
     return [...new Set([...(BICIM_ACIK.get(k) || []), ...sifat])].filter(uygun);
+  }
+  function sifatMi(kelime) {
+    return BICIM_SIFAT.has(String(kelime || '').toLowerCase());
   }
 
   let ornekDizini = new Map();
@@ -1018,7 +1022,7 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
   // Türkçede ayrı sözcük olarak geçmeyen Sırpça işlev sözcükleri (on, ona, su, da, mi, ne bilerek yok).
   const SIRPCA_ISLEV = new Set(['je', 'sam', 'si', 'smo', 'ste', 'se', 'li', 'na', 'ja', 'ti', 'vi', 'oni', 'i', 'u', 'sa', 'od', 'za', 'ova', 'ovo', 'ovaj', 'to', 'nije', 'ima', 'imam']);
   const sozcukler = metin => String(metin || '').toLowerCase().replace(/[^\p{L}\s]/gu, ' ').split(/\s+/).filter(Boolean);
-  const isaretsiz = metin => String(metin || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  const isaretsiz = ORTAK.isaretsiz;
   function kuralOgeTuru(oge) {
     if (!oge) return null;
     if (oge.tip === 'bosluk') return 'bosluk';
@@ -1067,6 +1071,7 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     tasUygunMu,
     karttaTasAcikMi,
     bicimAilesi,
+    sifatMi,
     taslariUret,
     isimCinsiyeti,
     cinsiyetEkleMetin,

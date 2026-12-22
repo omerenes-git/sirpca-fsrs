@@ -2,6 +2,7 @@
 
 // Sırpça FSRS — Ses Motoru: önceden üretilmiş sinir ağı Sırpça sesleri (MP3, <audio>) → yedek olarak tarayıcı TTS (Sırpça → Hırvatça/Boşnakça)
 (() => {
+  const ORTAK = globalThis.ortak || (typeof require === 'function' ? require('./ortak.js') : null);
   const TERCIH_ANAHTAR = 'sirpca-ses-tercih';
   // Eski sürümün indirdiği Piper modeli (~107 MB); artık kullanılmıyor, açılışta silinir.
   const ESKI_PIPER_CACHE = 'sirpca-ses-v1';
@@ -18,8 +19,8 @@
     return 'medya/kart/';
   })();
 
-  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+  const esc = ORTAK.esc;
+  const clamp = ORTAK.clamp;
   const toastBildir = (msg, ms) => { try { globalThis.toast?.(msg, ms); } catch {} };
 
   let tumSesler = [];
@@ -639,12 +640,10 @@
   const sesMotoru = {
     baslat,
     hazirSesBul,
-    hazirSesVarMi: () => Boolean(hazirDizin),
     hepsiniIndir,
     sesVar,
     sirpcaSesHazirMi,
     tarayiciSesi: () => seciliSirpcaSes,
-    uygunSesleriAl: () => uygunSesler.slice(),
     sesDurumu,
     seslendir,
     durdur,
@@ -661,7 +660,6 @@
         hazirDizin = null; oynatici = null; kilitAcildi = false;
         zamanlayicilariTemizle();
       },
-      tarayiciBasarisizAyarla: v => { tarayiciBasarisiz = Boolean(v); },
       hazirDizinKur,
       oynaticiAyarla: a => { oynatici = a; kilitAcildi = true; },
     },

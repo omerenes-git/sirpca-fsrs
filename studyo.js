@@ -8,6 +8,7 @@
    5. B1 Yazma Stüdyosu (yazma.js ile entegre)
    6. Kişisel Koçluk & FSRS-6 Parametre Kalibrasyonu */
 globalThis.studyoMotor = (() => {
+  const ORTAK = globalThis.ortak || (typeof require === 'function' ? require('./ortak.js') : null);
   const SPRINT_SKOR_ANAHTAR = 'sirpca-sprint-skorlar';
   const FSRS_KAL_ANAHTAR = 'sirpca-fsrs-kalibrasyon';
   const GUN_MS = 86400000;
@@ -88,11 +89,32 @@ globalThis.studyoMotor = (() => {
 
     const ga = temizKelimeler(g);
     const ha = temizKelimeler(hedef);
-    if (ga.length >= 2 && ha.length >= 2) {
-      const haSet = new Set(ha);
-      const ortak = ga.filter(w => haSet.has(w)).length;
-      if (ortak >= Math.min(ga.length, ha.length) - 1 && ga.join(' ') !== ha.join(' ')) {
-        if (ga.some(w => KLITIK_KELIMELER.has(w)) || ha.some(w => KLITIK_KELIMELER.has(w))) return 'klitik';
+    const havuzG = new Map();
+    const havuzH = new Map();
+    for (const w of ga) havuzG.set(w, (havuzG.get(w) || 0) + 1);
+    for (const w of ha) havuzH.set(w, (havuzH.get(w) || 0) + 1);
+    const sadeceG = [];
+    const sadeceH = [];
+    for (const w of ga) {
+      const hAdet = havuzH.get(w) || 0;
+      if (hAdet > 0) havuzH.set(w, hAdet - 1);
+      else sadeceG.push(w);
+    }
+    for (const w of ha) {
+      const gAdet = havuzG.get(w) || 0;
+      if (gAdet > 0) havuzG.set(w, gAdet - 1);
+      else sadeceH.push(w);
+    }
+    const tumFark = [...sadeceG, ...sadeceH];
+    if (tumFark.length > 0 && tumFark.every(w => KLITIK_KELIMELER.has(w))) return 'klitik';
+    if (tumFark.length === 0 && ga.join(' ') !== ha.join(' ') && (
+      ga.some((w, i) => KLITIK_KELIMELER.has(w) && ha[i] !== w) ||
+      ha.some((w, i) => KLITIK_KELIMELER.has(w) && ga[i] !== w)
+    )) return 'klitik';
+    if (sadeceG.length === 1 && sadeceH.length === 1) {
+      const cy = globalThis.calismaYardim;
+      if (cy?.sifatMi?.(sadeceH[0]) && cy?.bicimAilesi?.(sadeceH[0], { bosluk: true })?.includes(sadeceG[0])) {
+        return 'cinsiyet';
       }
     }
 
@@ -326,13 +348,7 @@ globalThis.studyoMotor = (() => {
       else if (S >= 7) genc.push(paket);
       else diger.push(paket);
     }
-    const karistir = arr => {
-      for (let i = arr.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [arr[i], arr[j]] = [arr[j], arr[i]];
-      }
-      return arr;
-    };
+    const karistir = arr => ORTAK.karistir(arr);
     const kaynak = olgun.length >= 6 ? 'olgun' : (olgun.length + genc.length) >= 6 ? 'olgun+genc' : 'karma';
     const birlesik = [...karistir(olgun), ...karistir(genc), ...karistir(diger)].slice(0, adet);
     return { kaynak, sorular: birlesik, olgunSayisi: olgun.length };

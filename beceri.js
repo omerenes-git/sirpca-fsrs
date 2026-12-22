@@ -500,18 +500,6 @@ globalThis.beceriMotoru = (() => {
     return '0';
   }
 
-  function kayitAnahtariYerel(k, simdi = null) {
-    if (typeof k === 'string') return k;
-    if (!k || typeof k !== 'object') return '';
-    if (k.id) return String(k.id);
-    const c = k.c || k.kartId || k.kart?.id || '';
-    const gun = Number.isFinite(k._gun) ? k._gun
-      : Number.isFinite(k.gun) ? k.gun : gunNoYerel(k.t ?? simdi ?? Date.now());
-    const ogeId = kayitOgeDegeri(k);
-    if (!c || gun === null) return '';
-    return `${gun}:${c}:${ogeId}`;
-  }
-
   function kayitGunOgeAnahtari(k, simdi = null) {
     if (!k || typeof k !== 'object') return '';
     const c = k.c || k.kartId || k.kart?.id || '';
@@ -1606,7 +1594,6 @@ globalThis.beceriMotoru = (() => {
     yerelDurumYaz,
     yerelDurumTemizle,
     yerelDurumBirlestir,
-    kayitAnahtariYerel,
     kayitOgeDegeri,
     kayitlariNormalizeEt,
     hataSinifDuzelt,
