@@ -591,12 +591,12 @@ globalThis.planlayiciMotor = (() => {
       const harici = new Set(tumVade.map(k => k.id));
       const durumAdim = yontemPay.durum ? yontem.durumAdimiSec({ D, gun: bugun }) : null;
       yontemListeler = {
-        ayirt: yontemPay.ayirt ? yontem.ayirtAdimlariSec({ D, adet: yontemPay.ayirt, gun: bugun }) : [],
+        ayirt: yontemPay.ayirt ? yontem.ayirtAdimlariSec({ D, simdi, adet: yontemPay.ayirt, gun: bugun }) : [],
         baglam: yontemPay.baglam ? yontem.baglamAdimlariSec({ D, adet: yontemPay.baglam, ornekBul, ayristir, simdi, haricKartIds: harici }) : [],
-        dinle_anla: yontemPay.dinle && !sessiz ? yontem.dinleAnlaAdimlariSec({ D, adet: yontemPay.dinle, gun: bugun, haricKartIds: harici }) : [],
-        hiz: yontemPay.hiz ? yontem.hizAdimlariSec({ D, adet: yontemPay.hiz, gun: bugun, haricKartIds: harici }) : [],
+        dinle_anla: yontemPay.dinle && !sessiz ? yontem.dinleAnlaAdimlariSec({ D, simdi, adet: yontemPay.dinle, gun: bugun, haricKartIds: harici }) : [],
+        hiz: yontemPay.hiz ? yontem.hizAdimlariSec({ D, simdi, adet: yontemPay.hiz, gun: bugun, haricKartIds: harici }) : [],
         durum: durumAdim ? [durumAdim] : [],
-        zor: yontemPay.zor ? yontem.zorKelimeAdimlariSec({ D, adet: yontemPay.zor, ornekBul, ayristir, gun: bugun, haricKartIds: harici, sessiz }) : [],
+        zor: yontemPay.zor ? yontem.zorKelimeAdimlariSec({ D, simdi, adet: yontemPay.zor, ornekBul, ayristir, gun: bugun, haricKartIds: harici, sessiz }) : [],
       };
       // Tekrarlar bütçeyi doldursa da yöntemler kaybolmasın: bütçenin ~%15'i en baştan ayrılır.
       const rezervSinir = harcananMs + Math.round(butceMs * 0.15);
@@ -641,6 +641,8 @@ globalThis.planlayiciMotor = (() => {
     const darHata = p7?.darHatalar?.[0] || p30?.darHatalar?.[0] || null;
     const oneriKonu = adayZayif || (darHata?.konuId ? { id: darHata.konuId, etiket: darHata.kural, dar: true, darHata } : null);
     let kullanilanOneriAnahtar = null;
+    // Ek pratikte yakında doğru bilinen sorular destek ve aktarımda da hemen yinelenmez.
+    const ekDinlenen = ym()?.ekDinlenenler?.(D, simdi) || new Set();
 
     if (kalanTekrar === 0 && (butceMs - harcananMs) >= 45000 && oneriKonu && motor?.kisaDestekPlaniHazirla) {
       const destekAtlandi = motor.oneriAtlandiMi?.(`konu:${oneriKonu.id}`, bugun, 7, aktifYerel) ||
@@ -650,6 +652,7 @@ globalThis.planlayiciMotor = (() => {
           hedefKonuId: oneriKonu.id,
           D,
           adet: sureButcesiDk >= 30 ? 4 : 2,
+          haricOgeler: ekDinlenen,
         });
         const soruMs = sureGetir('kural');
         for (const s of destekPlan?.sorular || []) {
@@ -782,7 +785,7 @@ globalThis.planlayiciMotor = (() => {
             kayitlar,
             simdi,
             adet: sureButcesiDk >= 30 ? 3 : 2,
-            haricOgeAnahtarlari: eklenenKalicilikKeys,
+            haricOgeAnahtarlari: new Set([...eklenenKalicilikKeys, ...ekDinlenen]),
           });
           adayAktarim = aktarimBilgi.sorular || [];
         }

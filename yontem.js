@@ -78,6 +78,28 @@ globalThis.yontemMotoru = (() => {
     return Number.isFinite(Number(t)) ? Number(t) : (typeof t === 'string' ? Date.parse(t) || 0 : 0);
   }
 
+  // ---------------------------------------------------------------- Ek pratik dinlenmesi
+  // Ek pratik cevapları FSRS'e yazılmaz; hangi sorunun ne zaman bilindiği D.ekPratikSon'da tutulur:
+  // "kartId#ogeId" → { t: ms, n: üst üste doğru, g: dinlenme günü }. Doğru bilinen soru giderek uzayan
+  // sürelerle dinlenir; yanlış bilinen dinlenmez.
+  const EK_DINLENME_GUN = [3, 7, 14, 30];
+  function ekPratikKaydi(onceki, sonuc, simdi = Date.now()) {
+    const n = Number(onceki?.n) || 0;
+    if (sonuc === 'biliyorum') return { t: simdi, n: EK_DINLENME_GUN.length, g: 30 };
+    if (sonuc === 'dogru') return { t: simdi, n: n + 1, g: EK_DINLENME_GUN[Math.min(n, EK_DINLENME_GUN.length - 1)] };
+    if (sonuc === 'yardimli') return { t: simdi, n, g: 1 };
+    return { t: simdi, n: 0, g: 0 };
+  }
+  function ekDinlenenler(D, simdi = Date.now()) {
+    const kume = new Set();
+    for (const [anahtar, v] of Object.entries(D?.ekPratikSon || {})) {
+      const gun = Number(v?.g) || 0;
+      // Yarım gün pay: akşam çalışılan soru, süresi dolduğu gün sabah da gelebilsin.
+      if (gun > 0 && simdi - Number(v.t) < (gun - 0.5) * GUN_MS) kume.add(anahtar);
+    }
+    return kume;
+  }
+
   // ---------------------------------------------------------------- 1) Ayırt etme
   function kuralKartlari(D) {
     return (D?.sira || []).filter(k => k?.tur === 'kural' && (k.ogeler || []).length >= 2 && !pasifMi(D, k));
@@ -116,20 +138,22 @@ globalThis.yontemMotoru = (() => {
     return ciftler;
   }
 
-  function enEskiOgeler(D, kart, adet) {
+  function enEskiOgeler(D, kart, adet, dinlenen = null) {
     const st = durumAl(D, kart.id);
     const bilinen = D?.ogeBilinen?.get?.(kart.id);
     return (kart.ogeler || [])
-      .filter(o => !bilinen?.has?.(o.id))
+      .filter(o => !bilinen?.has?.(o.id) && !dinlenen?.has?.(`${kart.id}#${o.id}`))
       .map((o, i) => ({ o, t: ogeSonGorulme(st, o.id), i }))
       .sort((x, y) => (x.t - y.t) || (x.i - y.i))
       .slice(0, adet)
       .map(x => x.o);
   }
 
-  function ayirtAdimlariSec({ D, adet = 4, gun = 0, haricKartIds = null } = {}) {
+  function ayirtAdimlariSec({ D, adet = 4, gun = 0, haricKartIds = null, simdi = Date.now() } = {}) {
+    const dinlenen = ekDinlenenler(D, simdi);
     const ciftler = ayirtCiftleriBul(D)
-      .filter(c => !haricKartIds?.has?.(c.a.id) && !haricKartIds?.has?.(c.b.id));
+      .filter(c => !haricKartIds?.has?.(c.a.id) && !haricKartIds?.has?.(c.b.id))
+      .filter(c => enEskiOgeler(D, c.a, 1, dinlenen).length && enEskiOgeler(D, c.b, 1, dinlenen).length);
     if (!ciftler.length) return [];
     // Listedeki öncelikli çiftler önce; içlerinde en uzun süredir birlikte görülmeyen.
     const sonGorulme = c => Math.max(Number(durumAl(D, c.a.id)?.son) || 0, Number(durumAl(D, c.b.id)?.son) || 0);
@@ -141,8 +165,8 @@ globalThis.yontemMotoru = (() => {
     const havuz = sirali.slice(0, Math.min(3, sirali.length));
     const cift = havuz[Math.abs(Number(gun) || 0) % havuz.length];
     const yari = Math.max(1, Math.floor(adet / 2));
-    const aOgeler = enEskiOgeler(D, cift.a, yari);
-    const bOgeler = enEskiOgeler(D, cift.b, adet - yari);
+    const aOgeler = enEskiOgeler(D, cift.a, yari, dinlenen);
+    const bOgeler = enEskiOgeler(D, cift.b, adet - yari, dinlenen);
     if (!aOgeler.length || !bOgeler.length) return [];
     const rnd = tohumluRastgele((Number(gun) || 1) * 7919 + aOgeler.length);
     const karisik = karistir([
@@ -222,11 +246,12 @@ globalThis.yontemMotoru = (() => {
 
   function baglamAdimlariSec({ D, adet = 3, ornekBul, ayristir, simdi = Date.now(), haricKartIds = null } = {}) {
     if (typeof ornekBul !== 'function' || typeof ayristir !== 'function') return [];
+    const dinlenen = ekDinlenenler(D, simdi);
     const adaylar = [];
     for (const k of D?.sira || []) {
       if (k?.tur !== 'kelime' || pasifMi(D, k) || haricKartIds?.has?.(k.id)) continue;
       const st = durumAl(D, k.id);
-      if (!st || !(Number(st.S) >= 7)) continue;
+      if (!st || !(Number(st.S) >= 7) || dinlenen.has(`${k.id}#${k.ogeler?.[0]?.id}`)) continue;
       adaylar.push({ k, st });
     }
     // En uzun süredir görülmeyen olgun kelimeler önce (bağlam tekrarı unutulmaya yakın olana).
@@ -254,7 +279,6 @@ globalThis.yontemMotoru = (() => {
         talimat: `Boşluğa kelimenin bu cümleye uyan biçimini yaz.${sanal.anlam ? ` Anlamı: ${sanal.anlam}` : ''}`,
       });
     }
-    void simdi;
     return sonuc;
   }
 
@@ -276,7 +300,8 @@ globalThis.yontemMotoru = (() => {
     return { oneri: mevcutOneri, durum: 'normal', hedefMs };
   }
 
-  function hizAdimlariSec({ D, adet = 5, gun = 0, haricKartIds = null } = {}) {
+  function hizAdimlariSec({ D, adet = 5, gun = 0, haricKartIds = null, simdi = Date.now() } = {}) {
+    const dinlenen = ekDinlenenler(D, simdi);
     const adaylar = [];
     for (const k of D?.sira || []) {
       if (!k || !['kelime', 'kalip'].includes(k.tur) || pasifMi(D, k) || haricKartIds?.has?.(k.id)) continue;
@@ -284,7 +309,7 @@ globalThis.yontemMotoru = (() => {
       const st = durumAl(D, k.id);
       if (!st || !(Number(st.S) >= 14) || (Number(st.tekrar) || 0) < 2 || Number(st.sonPuan) === 1) continue;
       const oge = k.ogeler?.[0];
-      if (!oge?.cevap || oge.tip === 'tanima') continue;
+      if (!oge?.cevap || oge.tip === 'tanima' || dinlenen.has(`${k.id}#${oge.id}`)) continue;
       adaylar.push({ k, oge, no: k.unite.no, uzunluk: [...String(oge.cevap)].length });
     }
     // Temel üniteler (sıklık vekili) ve kısa cevaplar önce; aynı güne aynı set gelmesin diye döndürülür.
@@ -357,9 +382,10 @@ globalThis.yontemMotoru = (() => {
     return { sr, dogru, secenekler, dogruIndeks: secenekler.indexOf(dogru) };
   }
 
-  function dinleAnlaAdimlariSec({ D, adet = 3, gun = 0, haricKartIds = null } = {}) {
+  function dinleAnlaAdimlariSec({ D, adet = 3, gun = 0, haricKartIds = null, simdi = Date.now() } = {}) {
+    const dinlenen = ekDinlenenler(D, simdi);
     const kaliplar = (D?.sira || []).filter(k => k?.tur === 'kalip' && !pasifMi(D, k));
-    const gorulmus = kaliplar.filter(k => durumAl(D, k.id) && !haricKartIds?.has?.(k.id));
+    const gorulmus = kaliplar.filter(k => durumAl(D, k.id) && !haricKartIds?.has?.(k.id) && !dinlenen.has(`${k.id}#${k.ogeler?.[0]?.id}`));
     if (!gorulmus.length) return [];
     const rnd = tohumluRastgele((Number(gun) || 1) * 15485863 + gorulmus.length);
     // Hatırlama olasılığı orta düzeydeki (ne çok yeni ne çok olgun) kalıplar önce.
@@ -729,11 +755,11 @@ globalThis.yontemMotoru = (() => {
 
   // Çok öğeli kartlarda (ör. kural havuzu) hangi egzersizin çalışılacağı:
   // 1) kullanıcının yıldızladığı öğe, 2) en son Tekrar/Zor aldığı öğe, 3) günden güne dönen öğe.
-  function zorOgeSec({ D, kart, gun = 0, yildizOge = null } = {}) {
+  function zorOgeSec({ D, kart, gun = 0, yildizOge = null, dinlenen = null } = {}) {
     // "Bu soruyu biliyorum" ile havuzdan çıkarılan egzersizler hiç seçilmez.
     const bilinen = D?.ogeBilinen?.get?.(kart?.id);
     const ogeler = (Array.isArray(kart?.ogeler) ? kart.ogeler : [])
-      .filter(o => !(bilinen?.has?.(o.id) || bilinen?.has?.(String(o.id))));
+      .filter(o => !(bilinen?.has?.(o.id) || bilinen?.has?.(String(o.id))) && !dinlenen?.has?.(`${kart.id}#${o.id}`));
     if (!ogeler.length) return null;
     if (ogeler.length === 1) return ogeler[0];
     const bul = id => (id == null ? null : ogeler.find(o => String(o.id) === String(id)) || null);
@@ -752,7 +778,8 @@ globalThis.yontemMotoru = (() => {
     return ogeler[n % ogeler.length];
   }
 
-  function zorKelimeAdimlariSec({ D, adet = 3, ornekBul = null, ayristir = null, gun = 0, haricKartIds = null, yildizli = null, sonPratik = null, yildizOge = null, sessiz = false } = {}) {
+  function zorKelimeAdimlariSec({ D, adet = 3, ornekBul = null, ayristir = null, gun = 0, haricKartIds = null, yildizli = null, sonPratik = null, yildizOge = null, sessiz = false, simdi = Date.now() } = {}) {
+    const dinlenen = ekDinlenenler(D, simdi);
     const liste = zorKelimeleriBul({ D, yildizli: yildizli ?? D?.ayar?.yildizKelime ?? [], sonPratik: sonPratik ?? D?.zorSonPratik ?? null });
     const sonuc = [];
     for (const [sira, z] of liste.entries()) {
@@ -761,7 +788,7 @@ globalThis.yontemMotoru = (() => {
       if (haricKartIds?.has?.(k.id)) continue;
       // Planlayıcıyla aynı kural: sessiz modda ya da dikte kapalıyken dikte kartı (ses gerektirir) seçilmez.
       if (k.tur === 'dikte' && (sessiz || D?.ayar?.dikte !== true)) continue;
-      const oge = zorOgeSec({ D, kart: k, gun: Number(gun) + sira, yildizOge: yildizOge ?? D?.yildizOge ?? null });
+      const oge = zorOgeSec({ D, kart: k, gun: Number(gun) + sira, yildizOge: yildizOge ?? D?.yildizOge ?? null, dinlenen });
       if (!oge) continue;
       // Alıştırma türü günden güne döner: bir gün cümlede boşluk, ertesi gün yazarak üretim.
       let sanal = null;
@@ -865,6 +892,8 @@ globalThis.yontemMotoru = (() => {
     kelimePaketleriKur,
     kelimePaketleriUygula,
     tohumluRastgele,
+    ekPratikKaydi,
+    ekDinlenenler,
     ayirtCiftleriBul,
     ayirtAdimlariSec,
     cumledeBicimBul,

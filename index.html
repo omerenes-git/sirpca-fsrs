@@ -957,6 +957,7 @@ const D = {
   ayar: { ...VARSAYILAN_AYAR, yildizKelime: [] },
   oturum: null, ekran: 'ana',
   zorSonPratik: zorPratikYukle(),
+  ekPratikSon: ekPratikSonYukle(),
   yildizOge: yildizOgeYukle(),
 };
 globalThis.D = D;
@@ -3750,6 +3751,34 @@ function zorPratikYukle() {
     return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
   } catch { return {}; }
 }
+// Ek pratikte bilinen soruların dinlenme kaydı ("kartId#ogeId" → { t, n, g }); kuralları yontem.js'te.
+function ekPratikSonAnahtar() { return 'sirpca-ek-pratik-v1'; }
+function ekPratikSonYukle() {
+  try {
+    const v = JSON.parse(localStorage.getItem(ekPratikSonAnahtar()) || '{}');
+    return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+  } catch { return {}; }
+}
+function ekPratikSonYaz(harita) {
+  const anahtarlar = Object.keys(harita);
+  if (anahtarlar.length > 2000) {
+    anahtarlar.sort((a, b) => harita[a].t - harita[b].t).slice(0, anahtarlar.length - 2000).forEach(k => delete harita[k]);
+  }
+  D.ekPratikSon = harita;
+  try { localStorage.setItem(ekPratikSonAnahtar(), JSON.stringify(harita)); } catch { /* yalnızca ek pratik seçimi etkilenir */ }
+}
+// Bağlam cümlesi gibi sanal sorular kartın gerçek öğesiyle izlenir.
+function ekPratikSoruAnahtari(a) {
+  const oge = a?.aktifAdim?.sanalOge ? a.kart?.ogeler?.[0] : a?.oge;
+  return a?.kart?.id && oge ? `${a.kart.id}#${oge.id}` : null;
+}
+function ekPratikSonKaydet(a, sonuc) {
+  const anahtar = ekPratikSoruAnahtari(a), ym = globalThis.yontemMotoru;
+  if (!anahtar || !ym?.ekPratikKaydi) return;
+  const harita = { ...(D.ekPratikSon || {}) };
+  harita[anahtar] = ym.ekPratikKaydi(harita[anahtar], sonuc, Date.now());
+  ekPratikSonYaz(harita);
+}
 function zorPratikKaydet(kartId) {
   if (!kartId || typeof kartId !== 'string') return;
   const harita = D.zorSonPratik && typeof D.zorSonPratik === 'object' ? D.zorSonPratik : {};
@@ -5207,6 +5236,8 @@ function kisaDestekBaslat(asilAktif, kontrol) {
 function ekPratikSonucIsle(o, a) {
   if (a.aktifAdim?.adimTuru === 'zor_kelime') zorPratikKaydet(a.kart?.id);
   const yardimsizMi = !a.olcumDisi && !a.taslaCevaplandi && !(a.ipucuSeviye > 0) && !a.kelimeIpucuAcildi && a.sonuc?.kod !== 'bos' && a.sonuc?.kod !== 'oz';
+  const kod = a.sonuc?.kod;
+  ekPratikSonKaydet(a, kod === 'dogru' && yardimsizMi ? 'dogru' : ['dogru', 'oz', 'isaret', 'yazim'].includes(kod) ? 'yardimli' : 'yanlis');
   const ilkAnahtar = `${a.kart.id}#${a.oge?.id ?? '0'}`;
   if (yardimsizMi && !o.gorulenIlkOge?.has?.(ilkAnahtar)) {
     o.gorulenIlkOge?.add?.(ilkAnahtar);
@@ -5229,13 +5260,20 @@ function ekPratikSonucIsle(o, a) {
 // ekPratikSonucIsle'nin kalıcı depoya yazdıklarının önceki hâli; "Geri al" bunu geri yükler.
 function ekPratikOncesiAl(a) {
   const adim = a.aktifAdim;
-  if (adim?.adimTuru === 'zor_kelime') return { kartId: a.kart.id, zorT: D.zorSonPratik?.[a.kart.id] };
-  if (adim?.adimTuru !== 'kalicilik' || !adim.kalipAnahtar) return null;
+  const soruAnahtar = ekPratikSoruAnahtari(a);
+  const ortak = { soruAnahtar, soruSon: D.ekPratikSon?.[soruAnahtar] };
+  if (adim?.adimTuru === 'zor_kelime') return { ...ortak, kartId: a.kart.id, zorT: D.zorSonPratik?.[a.kart.id] };
+  if (adim?.adimTuru !== 'kalicilik' || !adim.kalipAnahtar) return ortak;
   const depo = typeof localStorage !== 'undefined' ? localStorage : null;
-  return { kalipAnahtar: adim.kalipAnahtar, takip: globalThis.beceriMotoru?.yerelDurumOku?.(depo)?.hataKalicilik?.[adim.kalipAnahtar] };
+  return { ...ortak, kalipAnahtar: adim.kalipAnahtar, takip: globalThis.beceriMotoru?.yerelDurumOku?.(depo)?.hataKalicilik?.[adim.kalipAnahtar] };
 }
 
 function ekPratikOncesiniYukle(once) {
+  if (once?.soruAnahtar) {
+    const harita = { ...(D.ekPratikSon || {}) };
+    if (once.soruSon === undefined) delete harita[once.soruAnahtar]; else harita[once.soruAnahtar] = once.soruSon;
+    ekPratikSonYaz(harita);
+  }
   if (once?.kartId) {
     const harita = { ...(D.zorSonPratik || {}) };
     if (once.zorT === undefined) delete harita[once.kartId]; else harita[once.kartId] = once.zorT;
@@ -5321,7 +5359,6 @@ function soruyuBiliyorum(hedefKart = null, hedefOge = null) {
   if (kart.tur !== 'kural') return zatenBiliyorum(kart, hedefOge);
   const oge = hedefOge || a?.oge || o.benzer?.soru?.oge || o.secilen?.oge || ogeSec(kart);
   const kalanSayi = kalanOgeler(kart, true).filter(x => x.id !== oge.id).length;
-  if (!o.benzer?.tur && kalanSayi === 0) return zatenBiliyorum(kart, oge, { tumKonu: true });
   if (yanlisSonrasiOnayGerekliMi(a, kart) && typeof window.confirm === 'function') {
     if (!window.confirm('Cevabı göremeden üretemedin. Yine de bu soruyu „biliyorum“ olarak havuzdan çıkarmak istiyor musun?')) return;
   }
@@ -5333,9 +5370,10 @@ function soruyuBiliyorum(hedefKart = null, hedefOge = null) {
     secilen: o.benzer?.tur ? null : { kart, oge },
     benzer: o.benzer?.tur ? { ...o.benzer, sorular: [...o.benzer.sorular], tekrarlar: new Set(o.benzer.tekrarlar) } : null,
   };
-  if (a?.ekPratik && a.cevaplandi) {
+  if (a?.ekPratik) {
     o.geriAl.ekPratikOnce = ekPratikOncesiAl(a);
-    ekPratikSonucIsle(o, a);
+    if (a.cevaplandi) ekPratikSonucIsle(o, a);
+    ekPratikSonKaydet(a, 'biliyorum');
   }
   const ms = a ? Date.now() - a.basla : 0;
   const kayit = kayitOlustur({ kart, oge, ms, sonuc: { kod: 'oge_biliyorum' }, girdi: '' }, 4, Date.now());
@@ -5343,6 +5381,22 @@ function soruyuBiliyorum(hedefKart = null, hedefOge = null) {
   kayitUygula(kayit);
   kaydet(kayit);
   o.geriAl.eklenenIdler.push(kayit.id);
+  if (kalanSayi === 0) {
+    // Konudaki bütün sorular tek tek bilindi: kart da kapanır ki bilinen sorular vadesi gelince geri dönmesin.
+    o.geriAl.eklenenIdler.push(biliniyorKaydet(kart, oge).id);
+    if (o.benzer?.tur) o.benzer = null; else o.yapilan++;
+    if (!o.ilkCevaplar.has(kart.id)) o.ilkCevaplar.set(kart.id, { kart, oge, kod: 'dogru' });
+    o.sonOge[kart.id] = oge.id;
+    o.secilen = null;
+    oturumAdimCikar(o, kart, { tumunu: true });
+    if (o.planli) {
+      o.toplam = o.yapilan + o.kuyruk.length;
+      yarimOturumKaydet(o);
+    }
+    toast('Bu soru havuzdan çıkarıldı; konunun son sorusuydu, konu tamamlandı');
+    window.scrollTo(0, 0);
+    return kartGoster();
+  }
   if (o.benzer?.tur) {
     const tur = o.benzer;
     tur.sira++;
@@ -5384,8 +5438,7 @@ function zatenBiliyorum(hedefKart = null, hedefOge = null, secenek = {}) {
   // Bağlam cümlesi gibi sanal sorular kayda kartın gerçek öğesiyle geçer.
   const oge = a?.aktifAdim?.sanalOge && hamOge === a.aktifAdim.sanalOge ? kart.ogeler[0] : hamOge;
   if (kart.tur === 'kural' && !secenek.tumKonu) {
-    const kalanSayi = kalanOgeler(kart, true).filter(x => x.id !== oge.id).length;
-    if (kalanSayi > 0) return soruyuBiliyorum(kart, oge);
+    return soruyuBiliyorum(kart, oge);
   }
   if (hedefKart && !o.kuyruk.includes(kart)) return;
   if (yanlisSonrasiOnayGerekliMi(a, kart) && typeof window.confirm === 'function') {
@@ -5403,9 +5456,10 @@ function zatenBiliyorum(hedefKart = null, hedefOge = null, secenek = {}) {
     ...planliGeriAlAnlikAl(o),
     eklenenIdler: [],
   };
-  if (a?.ekPratik && a.cevaplandi) {
+  if (a?.ekPratik) {
     o.geriAl.ekPratikOnce = ekPratikOncesiAl(a);
-    ekPratikSonucIsle(o, a);
+    if (a.cevaplandi) ekPratikSonucIsle(o, a);
+    ekPratikSonKaydet(a, 'biliyorum');
   }
   const simdi = Date.now();
   const ms = a && a.kart === kart ? simdi - a.basla : 0;
