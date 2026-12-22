@@ -3636,9 +3636,9 @@ function dinleAnlaAdimGoster(adim) {
     ${yaziAcik ? `<p class="soru" lang="sr">${esc(v.sr)}</p>` : ''}
     <div class="dinle-secenekler" role="group" aria-label="Anlam seçenekleri">${seceneklerHtml}</div>
     ${sonucHtml}
-    <div class="row"><button class="btn" id="biliyorum" type="button" title="Bu kartı olgun olarak kaydet (Alt+B)">Zaten biliyorum</button></div>`);
+    <div class="row"><button class="btn" id="biliyorum" type="button" title="${adim.kart.tur === 'kural' ? 'Yalnız bu soruyu havuzdan çıkar' : 'Bu kartı olgun olarak kaydet'} (Alt+B)">${adim.kart.tur === 'kural' ? 'Bu soruyu biliyorum' : 'Zaten biliyorum'}</button></div>`);
   if (!devam) return;
-  $('#biliyorum').onclick = () => zatenBiliyorum(adim.kart, adim.oge);
+  $('#biliyorum').onclick = () => (adim.kart.tur === 'kural' ? soruyuBiliyorum(adim.kart, adim.oge) : zatenBiliyorum(adim.kart, adim.oge));
   const sr = v.sr;
   $('#dinle').onclick = () => seslendir(sr, 0.95, { zorla: true });
   $('#dinle-hizli').onclick = () => seslendir(sr, 1.15, { zorla: true });

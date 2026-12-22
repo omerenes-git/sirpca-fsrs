@@ -356,19 +356,42 @@ globalThis.yontemMotoru = (() => {
   }
 
   // ---------------------------------------------------------------- 5) Dinleyip anlama
-  function dinleAnlaSorusuYap(kart, havuz, rnd) {
-    const oge = kart?.ogeler?.[0];
-    const sr = temizMetin(oge?.cevap);
-    const dogru = temizMetin(oge?.soru);
-    if (!sr || !dogru) return null;
-    const dogruNorm = isaretsiz(dogru);
+  // Dinleme kaynakları: kalıp kartlarının tamamı ve kural havuzlarındaki Türkçe → Sırpça tam cümleler.
+  // Söz dizimi ve düşebilen özne zamiri anlamı değiştirmez: „Ja se vraćam u šest" = „U šest se vraćam".
+  const cumleAnahtari = s => sozcukler(temizMetin(s)).filter(w => !['ja', 'ti', 'mi', 'vi'].includes(w)).sort().join(' ');
+
+  const dinlemeOnbellek = new WeakMap();
+  function dinlemeKaynagiBul(kart, oge) {
+    if (!dinlemeOnbellek.has(oge)) dinlemeOnbellek.set(oge, dinlemeKaynagiYap(kart, oge));
+    return dinlemeOnbellek.get(oge);
+  }
+
+  function dinlemeKaynagiYap(kart, oge) {
+    const kural = kart?.tur === 'kural';
+    let soru = String(oge?.soru || '');
+    if (kural) {
+      if (oge?.tip !== 'cift' || globalThis.calismaYardim?.kuralOgeTuru?.(oge) !== 'cevir') return null;
+      soru = soru.replace(/^Türkçedeki cümleyi[^:]*:\s*/, '');
+    }
+    // Birden çok kabul edilen cevap varsa ilki dinletilir; hepsi çeldirici elemede kullanılır.
+    const kabul = oge?.cevaplar?.length ? oge.cevaplar : [oge?.cevap];
+    const sr = temizMetin(kabul[0]);
+    const tr = temizMetin(soru).replace(/\s+([.,!?])/g, '$1');
+    if (!sr || !tr || /\.\.\.|…/.test(sr + tr)) return null;
+    // Diyalog parçaları ve „… yazıyla yaz" gibi yönergeler anlam sorusu olamaz; tek sözcük de cümle değildir.
+    if (kural && (/^[—–-]|___|=>|\byaz(?:ınız|ın)?[.:]?$/i.test(tr) || sr.split(/\s+/).length < 3 || !/[.!?]$/.test(sr))) return null;
+    return { kart, oge, sr, tr, anahtarlar: new Set(kabul.map(cumleAnahtari)) };
+  }
+
+  function dinleAnlaSorusuYap(kaynak, havuz, rnd) {
+    if (!kaynak) return null;
+    const { sr, tr: dogru, anahtarlar } = kaynak;
     const uzunluk = dogru.length;
     const celdiriciler = [];
-    const gorulen = new Set([dogruNorm]);
+    const gorulen = new Set([isaretsiz(dogru)]);
     const adaylar = (havuz || [])
-      .filter(k => k && k.id !== kart.id && k.ogeler?.[0]?.soru)
-      .map(k => ({ k, tr: temizMetin(k.ogeler[0].soru), ayniUnite: k.unite?.id === kart.unite?.id }))
-      .filter(x => x.tr)
+      .filter(x => x !== kaynak && ![...x.anahtarlar].some(a => anahtarlar.has(a)))
+      .map(x => ({ tr: x.tr, ayniUnite: x.kart.unite?.id === kaynak.kart.unite?.id }))
       .sort((x, y) => (Number(y.ayniUnite) - Number(x.ayniUnite)) || (Math.abs(x.tr.length - uzunluk) - Math.abs(y.tr.length - uzunluk)));
     for (const x of adaylar.slice(0, 12)) {
       const n = isaretsiz(x.tr);
@@ -384,26 +407,43 @@ globalThis.yontemMotoru = (() => {
 
   function dinleAnlaAdimlariSec({ D, adet = 3, gun = 0, haricKartIds = null, simdi = Date.now() } = {}) {
     const dinlenen = ekDinlenenler(D, simdi);
-    const kaliplar = (D?.sira || []).filter(k => k?.tur === 'kalip' && !pasifMi(D, k));
-    const gorulmus = kaliplar.filter(k => durumAl(D, k.id) && !haricKartIds?.has?.(k.id) && !dinlenen.has(`${k.id}#${k.ogeler?.[0]?.id}`));
-    if (!gorulmus.length) return [];
-    const rnd = tohumluRastgele((Number(gun) || 1) * 15485863 + gorulmus.length);
-    // Hatırlama olasılığı orta düzeydeki (ne çok yeni ne çok olgun) kalıplar önce.
-    const sirali = [...gorulmus].sort((a, b) => {
-      const sa = Number(durumAl(D, a.id)?.S) || 0;
-      const sb = Number(durumAl(D, b.id)?.S) || 0;
-      return Math.abs(Math.log(sa + 1) - Math.log(15)) - Math.abs(Math.log(sb + 1) - Math.log(15));
-    });
+    const calisilan = (D?.sira || []).filter(k => (k?.tur === 'kalip' || k?.tur === 'kural') && !pasifMi(D, k));
+    const havuz = [];
+    const adaylar = { kalip: [], kural: [] };
+    for (const k of calisilan) {
+      const kaynaklar = (k.tur === 'kalip' ? (k.ogeler || []).slice(0, 1) : (k.ogeler || [])).map(o => dinlemeKaynagiBul(k, o)).filter(Boolean);
+      havuz.push(...kaynaklar);
+      if (!durumAl(D, k.id) || haricKartIds?.has?.(k.id)) continue;
+      const uygun = new Set(enEskiOgeler(D, k, Infinity, dinlenen));
+      adaylar[k.tur].push(...kaynaklar.filter(x => uygun.has(x.oge)));
+    }
+    const toplam = adaylar.kalip.length + adaylar.kural.length;
+    if (!toplam) return [];
+    const rnd = tohumluRastgele((Number(gun) || 1) * 15485863 + toplam);
+    // Hatırlama olasılığı orta düzeydeki (ne çok yeni ne çok olgun) kartlar önce.
+    const uzaklik = x => Math.abs(Math.log((Number(durumAl(D, x.kart.id)?.S) || 0) + 1) - Math.log(15));
+    const hazirla = liste => {
+      const sirali = karistir(liste, rnd).sort((a, b) => uzaklik(a) - uzaklik(b));
+      return karistir(sirali.slice(0, adet * 8), rnd);
+    };
+    const listeler = [hazirla(adaylar.kalip), hazirla(adaylar.kural)];
     const sonuc = [];
-    for (const k of karistir(sirali.slice(0, adet * 5), rnd)) {
-      if (sonuc.length >= adet) break;
-      const soru = dinleAnlaSorusuYap(k, kaliplar, rnd);
+    const uniteler = new Set();
+    // Kalıp ve kural cümleleri dönüşümlü gelir; henüz sorulmamış ünite öne alınır.
+    for (let sira = 0; sonuc.length < adet && listeler.some(l => l.length); sira++) {
+      const liste = listeler[sira % 2];
+      if (!liste.length) continue;
+      const yeni = liste.findIndex(x => !uniteler.has(x.kart.unite?.id));
+      const [kaynak] = liste.splice(Math.max(0, yeni), 1);
+      const soru = dinleAnlaSorusuYap(kaynak, havuz, rnd);
       if (!soru) continue;
+      const { kart, oge } = kaynak;
+      uniteler.add(kart.unite?.id);
       sonuc.push({
-        id: `dinle_anla:${k.id}`,
-        kart: k,
-        oge: k.ogeler[0],
-        ogeId: k.ogeler[0].id,
+        id: kart.tur === 'kural' ? `dinle_anla:${kart.id}#${oge.id}` : `dinle_anla:${kart.id}`,
+        kart,
+        oge,
+        ogeId: oge.id,
         adimTuru: 'dinle_anla',
         ekPratik: true,
         fsrsKayit: false,
@@ -878,9 +918,9 @@ globalThis.yontemMotoru = (() => {
   // Bütçeye göre hangi yöntemlerin ve kaç adımın ekleneceği.
   function yontemPayi(sureDk) {
     const dk = Number(sureDk) || 10;
-    if (dk >= 60) return { ayirt: 6, baglam: 4, dinle: 3, hiz: 8, durum: 1, ontahmin: 2, zor: 6 };
-    if (dk >= 30) return { ayirt: 4, baglam: 3, dinle: 3, hiz: 5, durum: 1, ontahmin: 2, zor: 4 };
-    if (dk >= 20) return { ayirt: 4, baglam: 2, dinle: 2, hiz: 4, durum: 1, ontahmin: 1, zor: 3 };
+    if (dk >= 60) return { ayirt: 6, baglam: 4, dinle: 5, hiz: 8, durum: 1, ontahmin: 2, zor: 6 };
+    if (dk >= 30) return { ayirt: 4, baglam: 3, dinle: 4, hiz: 5, durum: 1, ontahmin: 2, zor: 4 };
+    if (dk >= 20) return { ayirt: 4, baglam: 2, dinle: 3, hiz: 4, durum: 1, ontahmin: 1, zor: 3 };
     return { ayirt: 2, baglam: 2, dinle: 2, hiz: 0, durum: 0, ontahmin: 1, zor: 2 };
   }
 

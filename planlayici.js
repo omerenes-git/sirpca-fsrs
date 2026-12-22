@@ -600,7 +600,7 @@ globalThis.planlayiciMotor = (() => {
       };
       // Tekrarlar bütçeyi doldursa da yöntemler kaybolmasın: bütçenin ~%15'i en baştan ayrılır.
       const rezervSinir = harcananMs + Math.round(butceMs * 0.15);
-      const pay = { ayirt: 2, baglam: 1, dinle_anla: 1 };
+      const pay = { ayirt: 2, baglam: 1, dinle_anla: 2 };
       for (const [tur, adet] of Object.entries(pay)) {
         const parca = (yontemListeler[tur] || []).slice(0, adet);
         const once = parca.length;

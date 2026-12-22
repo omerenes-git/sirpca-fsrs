@@ -40,6 +40,468 @@ globalThis.calismaYardim = (() => {
     }
   }
 
+  /* Biçim aileleri: taş seçenekleri sorunun ölçtüğü kuraldan (cinsiyet, hâl, kişi, zaman, edat) gelsin diye.
+     Satır başı işareti türü belirler:
+       f/m/n kökler    dişil / eril (cansız, -om) / nötr isim; hâl biçimleri türetilir
+       s eril:kök      sıfat (topao:topl → topao topla toplo topli toplu); "s crven" düzenli sıfat
+       v ek kökler     şimdiki zaman kişileri (ek: a, i, e)
+       r kökler        geçmiş ortacı (radi → radio radila radili raditi); yalnız boşlukta
+       = a b c         karşılıklı aile; "/" sonrası (çoğul, belirsiz hâl) yalnız boşlukta seçenek olur
+       ~ a b c         karşılıklı aile, yalnız boşlukta
+       > x: a b c      yalnız boşlukta, x için bu seçenekler (öteki ailelerin yerine geçer) */
+  const BICIM_AILELERI = `
+f srbij italij sestr kuhinj polic kuć vod kaf sup kartic gotovin jakn košulj suknj stanic raskrsnic glav alergij kap salat kiš kancelarij porodic antalij plaž fotografij visin hran rezervacij porudžbin zamen garancij generacij manjin istin kultur firm klas škol sred subot nedelj ulic čorb majic cen žen kolegic večer prezentacij profesij
+m beograd stan park hleb limun kaput autobus voz avion bicikl brod aerodrom balkon krevet prozor sport ispit mrak internet frižider račun kvalitet savet signal semafor peron istanbul festival kurs master fakultet grad restoran telefon budžet džemper pomfrit
+n mlek kupatil iskustv jezer pism jel društv mest
+s crven bel mlad star lep hladan:hladn topao:topl mokar:mokr suv bolestan:bolesn umoran:umorn ukusan:ukusn zanimljiv dosadan:dosadn srećan:srećn tužan:tužn oblačan:oblačn slan zauzet otvoren slomljen pokvaren prljav oštećen napisan potpisan predstavljen uplaćen plaćen zakazan urađen neophodan:neophodn važan:važn velik pogrešan:pogrešn odvojen uzbuđen nervozan:nervozn
+v i rad govor uč vol nos plat preskoč pomer završ polaz dolaz sprem vid trč popun promen
+v a im nem pit čit sluš gled prob pad duv sij spav uzim plać razgovar odmar pokuš prič igr pliv crt ustaj oseć mor završav pročit
+v e pij jed id dođ stign otkaž potpiš pleš per
+r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada napisa odobri pročita smanji dobi zazvoni čita položi nauči kupi uči završi uradi prihvati moli
+= turska tursku turskoj turskom / turske
+= nemačka nemačku nemačkoj nemačkom / nemačke
+= engleska englesku engleskoj engleskom / engleske
+= srpski srpska srpsku srpskom / srpske
+= knjiga knjigu knjizi knjigom / knjige
+= muzika muziku muzici muzikom / muzike
+= apoteka apoteku apoteci apotekom / apoteke
+= jabuka jabuku jabuci jabukom / jabuke
+= košarka košarku košarci košarkom / košarke
+= usluga uslugu usluzi uslugom / usluge
+= buka buku buci bukom / buke
+= joga jogu jogom / joge
+= devojka devojku devojci devojkom / devojke devojaka
+= soba sobu sobi sobom / sobe
+= hladnoća hladnoću hladnoći hladnoćom / hladnoće
+= brat brata bratu bratom / brate braća
+= gospodin gospodina gospodinu gospodinom / gospodine
+= gospođa gospođu gospođi gospođom / gospođo
+= doktor doktora doktoru doktorom / doktore
+= profesor profesora profesoru profesorom / profesore
+= prijatelj prijatelja prijatelju prijateljem / prijatelji
+= prijateljica prijateljicu prijateljici prijateljicom / prijateljice
+= drug druga drugu drugom / druže
+= čovek čoveka čoveku čovekom / čoveče
+= marija mariju mariji marijom / marijo
+= milica milicu milici milicom / milice
+= ljudi ljude ljudima / čovek
+= dete deteta detetu detetom / deca
+= tehničar tehničara tehničaru tehničarom / tehničari
+= pas psa psu psom / psi
+= sto stola stolu stolom / stolovi
+= taksi taksija taksiju taksijem
+= posao posla poslu poslom
+= ručak ručka ručku ručkom
+= novac novca novcu novcem
+= šećer šećera šećeru šećerom
+= ključ ključa ključu ključem
+= pasoš pasoša pasošu pasošem
+= sastanak sastanka sastanku sastankom / sastanci
+= sendvič sendviča sendviču sendvičem / sendviče sendviči
+= paradajz paradajza paradajzu paradajzom / paradajze paradajzi
+= dinar dinaru dinarom / dinara dinari dinare
+= evro evru evrom / evra evri
+= dolar dolaru dolarom / dolara dolari
+= hiljada hiljadu hiljadi / hiljade
+= milion milionu milionom / miliona milioni
+= posto postotak postotka
+= minut minutu minutom / minuta minuti
+= sat satu satom / sata sati
+= dan danu danom / dana dani
+= mesec mesecu mesecom / meseca meseci
+= godina godinu godini godinom / godine
+= noć noću / noći noćima
+= so solju / soli
+= stvar stvarju / stvari stvarima
+= reč rečju / reči rečima
+= vreme vremena vremenu vremenom
+= problem problema problemu problemom / problemi
+= stepen stepenu stepenom / stepena stepeni
+= maj maja maju majem
+= avgust avgusta avgustu avgustom
+= decembar decembra decembru decembrom
+= pantalone pantalona pantalonama
+= cipela cipelu cipelom / cipele cipelama
+= kola kolima kolo
+= oko oči očima
+= uho uši ušima
+= grlo grla grlu grlom
+= leđa leđima
+= plivanje plivanja plivanju plivanjem
+= programiranje programiranja programiranju programiranjem
+= čekanje čekanja čekanju čekanjem
+= osoblje osoblja osoblju osobljem
+= poštovanje poštovanja poštovanju poštovanjem
+= mišljenje mišljenja mišljenju mišljenjem
+= istraživanje istraživanja istraživanju istraživanjem
+= zdravlje zdravlja zdravlju zdravljem
+= osiguranje osiguranja osiguranju osiguranjem
+= stanovništvo stanovništva stanovništvu stanovništvom
+= novine novina novinama
+= podatak podatka podatku / podaci podacima
+= trošak troška trošku / troškovi troškova troškovima
+= faktor faktora faktoru / faktori faktore
+= rata ratu rati / rate ratama
+= orah oraha / orasi orahe
+= balkon balkona balkonu balkonom
+= ćevap ćevapu / ćevapi ćevapa ćevape
+= osnovni osnovna osnovno osnovnu osnovnoj osnovnom
+= svež sveža sveže svežu
+= riba ribu ribi ribom / ribe
+= slučaj slučaja slučaju slučajem
+= ana anu ani anom / ane
+= more mora moru morem
+= meso mesa mesu mesom
+= pomoć pomoći pomoću
+= moj moja moje moju mog mom mojoj
+= tvoj tvoja tvoje tvoju tvog tvom tvojoj
+= naš naša naše našu našeg našem našoj
+= vaš vaša vaše vašu vašeg vašem vašoj
+= njegov njegova njegovo njegovu njegovog
+= njen njena njeno njenu njenog
+= svoj svoja svoje svoju svog svom svojoj svojim
+= ovaj ova ovo ovu ovog ovom
+= koji koja koje koju kojem kojoj kojom kojim kojeg
+= prvi prva prvo prvu
+= drugi druga drugo drugu
+= treći treća treće treću
+= jedan jedna jedno jednu jednom
+= dva dve dvoje
+= tri troje treći
+= mali mala malo malu
+= mlada mladu mladi mladih mladima
+= srednja srednju srednjoj srednjom
+= morska morsku morskoj morskom
+= sopstvena sopstvenu sopstvenoj sopstvenom
+= novi nova novo novom novog
+= riblja riblju ribljoj
+= sam si je smo ste su
+= nisam nisi nije nismo niste nisu
+= ću ćeš će ćemo ćete
+= neću nećeš neće nećemo nećete
+= bih bi bismo biste
+= hoću hoćeš hoće hoćemo hoćete
+= mogu možeš može možemo možete
+= idem ideš ide idemo idete idu
+= jedem jedeš jede jedemo jedete jedu
+= pijem piješ pije pijemo pijete piju
+= pišem pišeš piše pišemo pišete pišu
+= zovem zoveš zove zovemo zovete zovu
+= vraćam vraćaš vraća vraćamo vraćate vraćaju
+= putujem putuješ putuje putujemo putujete putuju
+= razumem razumeš razume razumemo razumete razumeju
+= štedim štediš štedi štedimo štede
+= smatra smatram smatraš smatramo smatraju
+= tvrdi tvrdim tvrdiš tvrde
+= misli mislim misliš misle
+= veruje verujem veruješ veruju
+= raste rastem rastu
+= umire umirem umiru
+= košta koštam koštaju
+= boli bolim bole
+= znači značim značiš znače
+= nedostaje nedostajem nedostaju
+= sviđa sviđam sviđaju
+~ išao išla išli ići
+~ došao došla došli doći
+~ mogao mogla mogli moći
+~ jeo jela jeli jesti
+~ sekao sekla sekli seći
+~ uštedeo uštedela uštedeli uštedeti
+~ navikao navikla navikli naviknuti
+~ prijavio prijavila prijavili prijaviti
+~ javio javila javili javiti
+~ doneo donela doneli doneti
+~ uspeo uspela uspeli uspeti
+~ razmislio razmislila razmislili razmisliti
+~ reciklirao reciklirala reciklirali reciklirati
+~ ostao ostala ostali ostati
+~ programer programera programeru programerom
+~ doktorka doktorku doktorke doktorki
+~ novinar novinara novinaru novinarom
+~ novinarka novinarku novinarke novinarki
+~ nego kao ali da
+~ zato jer ako ali
+> na: u iz od
+> u: na iz sa
+> od: iz do za
+> do: od iz za
+> sa: bez od u
+> bez: sa od za
+> i: ili a do
+> ne: nije nisam nema
+> li: je da se
+> se: me te si
+> me: mi ja moj
+> mi: me ja moj
+> te: ti moj tvoj
+> ti: te tvoj on
+> vas: vi vam nam
+> vam: vas vi nas
+> joj: je nju ona
+> mu: ga on njega
+> ga: mu on njemu
+> tebe: ti tebi te
+> njega: on njemu ga
+> mene: ja meni me
+> meni: ja mene me
+> nju: ona njoj je
+> njima: oni njih ih
+> nas: mi nama nam
+> da: što ako jer
+> šta: čega čemu ko
+> gde: ko šta kuda
+> kada: gde ko šta
+> koliko: kako kada koji
+> odakle: gde kuda kako
+> ko: koga kome kim
+> kim: ko koga kome
+> čemu: šta čega čim
+> što: šta koji koje
+> to: taj ta tim
+> tim: to ta taj
+> polako: polagan polagana polaganu
+> jednom: jedan jedna jednu
+> oboje: oba obe obema
+> troje: tri treći treća
+> dvoje: dva dve drugi
+> četvoro: četvrti četvrta četvrtog
+> petoro: peti peta petog
+> pet: peti peta petog
+> šezdeset: šezdeseti šesti šestog
+> četiri: četvoro četvrti četvrta
+> deset: deseti deseta desetog
+> puta: put putu putem
+> nekoliko: neki neke nekog
+> kafa: kafu kafi kafom
+> rečima: reč rečju rečnik
+> peške: pešak pešaka pešaci
+> leti: leto letu letom
+> zimi: zima zimu zimom
+> proleće: proleća prolećem prolećni
+> jesen: jesenji jesenja jesenju
+> toplije: topliji toplija toplo
+> hladnije: hladniji hladnija hladno
+> bolje: bolji bolja dobro
+> gore: gori gora loše
+> dobro: dobar dobra dobri
+> levo: levi levu levog
+> desno: desni desnu desnog
+> daleko: daleki dalekog dalekom
+> blizu: bliži bliska blizak
+> treba: trebaju trebaš trebao
+> trebaju: treba trebaš trebam
+> trebalo: trebao trebala trebali
+> smelo: smeo smela smeli
+> pada: padaju padam padaš
+> idite: idi ide idemo
+> skrenite: skreni skreće skrenemo
+> skreni: skrenite skreće skrenem
+> pređite: pređi prelazi pređemo
+> pijte: pij pije pijemo
+> odmorite: odmori odmaraš odmorim
+> sačekajte: sačekaj sačeka sačekam
+> odmaraj: odmarajte odmara odmaram
+> probaj: probajte proba probam
+> razmisli: razmislite razmislim razmisle
+> nemoj: nemojte nemam nema
+> piše: pišem pišu pisati
+> pišem: napišem pisati pisao
+> čitam: pročitam čitati čitao
+> završavam: završim završiti završavao
+> završiti: završavati završavam završim
+> napisao: pisao napisali napisati
+> napisala: pisala napisali napisati
+> pročitao: čitao pročitali pročitati
+> čitao: pročitao čitali čitati
+> polažem: položim polagati položio
+> položio: položila položili položiti
+> štedim: štedeti štedeo uštedeti
+> dolazim: dolazi dolaze dolaziti
+> dolaze: dolazi dolazim dolaziti
+> dođem: dođe dođeš doći
+> stignem: stižem stići stigao
+> stignemo: stignem stigne stići
+> polazi: polaze pođe polazim
+> probam: proba probaš probati
+> platim: plati platiš platiti
+> popunim: popuni popuniš popuniti
+> otkažem: otkaže otkazati otkažeš
+> potpišem: potpiše potpisati potpišeš
+> pripremim: pripremi pripremiti pripreme
+> promene: promenim promeni promeniti
+> ostavite: ostavim ostavi ostaviti
+> pomerimo: pomerim pomeri pomeriti
+> otvorimo: otvorim otvori otvoriti
+> odeš: odem ode otići
+> pročitaš: pročitam pročita pročitati
+> pokušaš: pokušam pokuša pokušati
+> pričaš: pričam priča pričati
+> uvede: uvedu uvedem uvesti
+> preskočiti: preskoči preskočim preskočio
+> uraditi: uradi uradim uradio
+> čitaju: čita čitam čitamo
+> idu: ide idem idemo
+> perem: pere peru peremo
+> plešu: pleše plešem plešemo
+> gledala: gledao gledali gledati
+> padala: padao padalo padati
+> naučilo: naučio naučila naučiti
+> bude: budem budu budeš
+> budem: bude budeš budu
+> budeš: bude budem budu
+> bilo: bio bila bili
+> uzeti: uzeo uzmem uzme
+> doneti: doneo donesem donese
+> doći: došao dođem dođe
+> jesti: jeo jedem jede
+> piti: pio pijem pije
+> platiti: platio platim plati
+> ići: išao idem ide
+> uzeću: uzećeš uzeće uzmem
+> poslaću: poslaćeš poslaće pošaljem
+> javiću: javićeš javiće javim
+> zapisaću: zapisaćeš zapisaće zapišem
+> stanem: stane stati stao
+> radim: radi raditi radio
+> slažem: slaže slažu slagati
+> učiniti: učinim učini učinio
+> ovde: ovaj ova ovog
+> niko: neko nikoga ništa
+> nikoga: niko nikome ništa
+> neko: niko nekoga nešto
+> svako: svakog svakome ništa
+> ništa: nešto niko ničega
+> nešto: ništa neko nečega
+> ničega: ništa ničemu nešto
+> nigde: negde svuda niko
+> sve: svi sva svaka
+> više: visoko mnogo veći
+> manje: mali malo manji
+> dok: jer ali zato
+> pošto: jer ali zato
+> iako: jer pošto zato
+> mada: jer pošto zato
+> jer: nego da ili zato
+> ipak: zato jer iako
+> tek: uvek nikad sutra
+> već: nikad još uvek
+> upravo: uvek nikad sutra
+> nedavno: nikad sutra uskoro
+> prvo: onda prvi prva
+> onda: prvo dok pošto
+> možda: nikad juče nedavno
+> verovatno: nikad juče verovatan
+> zbog: uprkos zahvaljujući bez
+> zahvaljujući: zbog uprkos bez
+> usled: uprkos zahvaljujući bez
+> toga: to tome taj
+> prema: zbog bez iz
+> tiče: tiču tičem ticati
+> toliko: tolika toliki kolika
+> kao: nego od da
+> obzir: obzira obziru obzirom
+> obzira: obzir obziru obzirom
+> moguće: mogući moguća mogućoj
+> nemoguće: nemogući nemoguća nemogućoj
+> štaviše: ipak iako umesto
+> svemu: sve svega svi
+> najednom: ipak uvek nikad
+> neće: neću nećemo hoće
+> duva: duvaju duvam duvati
+> lekarka: lekarku lekarke lekarki
+> izvinite: izvini izvinim izvinjava
+> uradi: urade uradim uraditi
+> živim: živi žive živiš
+> hteo: hteli hteti hoću
+> htela: hteli hteti hoću
+> raduje: radujem raduju radovati
+> radi: rade radim raditi
+> priču: priča priče pričom
+> skratim: skrati skratiti skratio
+> svim: svi sve svih
+> nekog: neki neko nekome
+> razgovaramo: porazgovaramo razgovarati razgovarali
+> imaš: imam imaju imati
+> druga: drugi drugo drugu
+> vama: vas vam vi
+> tobom: tebe tebi ti
+> sad: sadu sadom
+> sadu: sad sadom
+> zdravstvenog: zdravstveno zdravstvenom zdravstveni
+> hitnom: hitan hitna hitnog
+> sestro: sestra sestru sestri
+> svojom: svoja svoju svojoj
+> uzbuđene: uzbuđeni uzbuđena uzbuđen
+> poslati: poslat poslata poslate
+> vremena: vreme vremenu vremenom
+> vodila: vodio vodili voditi
+`;
+  const { ACIK: BICIM_ACIK, BOSLUK: BICIM_BOSLUK, OZEL: BICIM_OZEL, SIFAT: BICIM_SIFAT, UCLU: BICIM_UCLU } = (() => {
+    const ACIK = new Map(), BOSLUK = new Map(), OZEL = new Map(), SIFAT = new Map(), UCLU = new Map();
+    const ekle = (harita, liste, adaylar = liste) => {
+      for (const k of liste) {
+        const v = harita.get(k) || harita.set(k, []).get(k);
+        for (const a of adaylar) if (a !== k && !v.includes(a)) v.push(a);
+      }
+    };
+    // İlk üç biçimi eril/dişil/nötr olan aileler: cinsiyet sorusunda üçü birlikte görünür.
+    const UCLU_BASLARI = new Set(['moj', 'tvoj', 'naš', 'vaš', 'njegov', 'njen', 'svoj', 'ovaj', 'koji', 'prvi', 'drugi', 'treći', 'jedan', 'mali', 'novi', 'svež', 'osnovni']);
+    const EKLER = { f: ['a', 'u', 'i', 'om'], m: ['', 'a', 'u', 'om'], n: ['o', 'a', 'u', 'om'] };
+    const KISILER = {
+      a: ['am', 'aš', 'a', 'amo', 'ate', 'aju'],
+      i: ['im', 'iš', 'i', 'imo', 'ite', 'e'],
+      e: ['em', 'eš', 'e', 'emo', 'ete', 'u'],
+    };
+    for (const satir of BICIM_AILELERI.split('\n')) {
+      const [tur, ...parca] = satir.trim().split(/\s+/);
+      if (!tur) continue;
+      if (EKLER[tur]) {
+        for (const kok of parca) {
+          const tekil = EKLER[tur].map(e => kok + e);
+          ekle(ACIK, tekil);
+          if (tur === 'f') { ekle(BOSLUK, [...tekil, `${kok}e`]); ekle(ACIK, [`${kok}e`], tekil); } else ekle(BOSLUK, tekil);
+        }
+      } else if (tur === 's') {
+        for (const p of parca) {
+          const [eril, kok = eril] = p.split(':');
+          ekle(SIFAT, [eril, `${kok}a`, `${kok}o`, `${kok}u`]);
+          ekle(UCLU, [eril, `${kok}a`, `${kok}o`]);
+          ekle(BOSLUK, [eril, `${kok}a`, `${kok}o`, `${kok}i`, `${kok}u`]);
+        }
+      } else if (tur === 'v') {
+        const [ek, ...kokler] = parca;
+        for (const kok of kokler) { const l = KISILER[ek].map(e => kok + e); ekle(ACIK, l); ekle(BOSLUK, l); }
+      } else if (tur === 'r') {
+        for (const k of parca) ekle(BOSLUK, [`${k}o`, `${k}la`, `${k}li`, `${k}ti`]);
+      } else if (tur === '>') {
+        OZEL.set(parca[0].slice(0, -1), parca.slice(1));
+      } else {
+        const i = parca.indexOf('/');
+        const acik = i < 0 ? parca : parca.slice(0, i);
+        const hepsi = parca.filter(x => x !== '/');
+        if (tur === '=') ekle(ACIK, hepsi, acik);
+        if (UCLU_BASLARI.has(parca[0])) ekle(UCLU, parca.slice(0, 3));
+        ekle(BOSLUK, hepsi);
+      }
+    }
+    return { ACIK, BOSLUK, OZEL, SIFAT, UCLU };
+  })();
+  const KISI_YARDIMCI = new Set(['sam', 'si', 'smo', 'ste', 'nisam', 'nisi', 'nismo', 'niste', 'bih', 'bismo', 'biste', 'budem', 'budeš', 'ću', 'ćeš', 'neću', 'nećeš', 'osećam', 'osećaš']);
+
+  // Kelimenin aynı kuraldan öteki biçimleri. Cümle kurmada (boşluk dışı) yalnız Türkçesinden ayırt edilebilenler verilir:
+  // geçmiş ortacı ve „umoran sam" gibi konuşanın cinsiyetine bağlı sıfatlar seçenek olmaz.
+  function bicimAilesi(kelime, { bosluk = false, cumle = [] } = {}) {
+    const k = String(kelime || '').toLowerCase();
+    // „Jedem jabuku" yerine „Jedem jabuke", „U proleće" yerine „Na proleće" de doğrudur: bunlar yanlış seçenek olamaz.
+    const cogul = k.endsWith('u') ? `${k.slice(0, -1)}e` : '';
+    const mevsim = cumle.some(t => ['proleće', 'jesen'].includes(String(t).toLowerCase()));
+    const uygun = a => a !== cogul && !(mevsim && a === 'na');
+    if (bosluk) return (BICIM_OZEL.get(k) || BICIM_BOSLUK.get(k) || []).filter(uygun);
+    const sifat = cumle.some(t => KISI_YARDIMCI.has(String(t).toLowerCase())) ? [] : (BICIM_SIFAT.get(k) || []);
+    return [...new Set([...(BICIM_ACIK.get(k) || []), ...sifat])].filter(uygun);
+  }
+
   let ornekDizini = new Map();
   let baglamHaritasi = new Map();
 
@@ -243,7 +705,7 @@ globalThis.calismaYardim = (() => {
     const tokenlar = tokenlaraBol(hedef);
     const mod = tokenlar.length === 1 ? 'tek' : 'cumle';
     const yasak = yasakliKumeKur(oge, tokenlar);
-    const tabanCeldirici = mod === 'tek' ? 3 : Math.min(3, Math.max(2, Math.floor(tokenlar.length / 3) + 1));
+    const tabanCeldirici = mod === 'tek' || oge?.tip === 'bosluk' ? 3 : Math.min(3, Math.max(2, Math.floor(tokenlar.length / 3) + 1));
     const hedefCeldirici = zor ? tabanCeldirici + 2 : tabanCeldirici;
 
     const celdiriciler = [];
@@ -322,6 +784,19 @@ globalThis.calismaYardim = (() => {
       }
       for (const w of YEDEK_KELIMELER) dene(w, null);
     } else {
+      // Önce ölçülen kuralın biçimleri: her kelimeden sırayla birer tane (topla → topao, toplo, topli).
+      const karisik = (liste, ad) => liste.slice().sort((a, b) => fnvYerel(`${tohum}:${ad}:${a}`) - fnvYerel(`${tohum}:${ad}:${b}`));
+      const bosluk = oge?.tip === 'bosluk';
+      const aileler = karisik([...new Set(tokenlar)], 'b')
+        .map(tok => {
+          const uclu = BICIM_UCLU.get(tok.toLowerCase()) || [];
+          const liste = karisik(bicimAilesi(tok, { bosluk, cumle: tokenlar }), tok);
+          return { tok, adaylar: [...liste.filter(a => uclu.includes(a)), ...liste.filter(a => !uclu.includes(a))] };
+        })
+        .filter(x => x.adaylar.length);
+      while (celdiriciler.length < hedefCeldirici && aileler.some(x => x.adaylar.length)) {
+        for (const x of aileler) while (x.adaylar.length && !dene(x.adaylar.shift(), x.tok));
+      }
       for (const tok of tokenlar) {
         const grup = CELDIRICI_HARITA.get(tok.toLowerCase());
         if (!grup) continue;
@@ -591,6 +1066,7 @@ globalThis.calismaYardim = (() => {
     zorlukKademesi,
     tasUygunMu,
     karttaTasAcikMi,
+    bicimAilesi,
     taslariUret,
     isimCinsiyeti,
     cinsiyetEkleMetin,
