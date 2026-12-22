@@ -182,7 +182,7 @@ globalThis.yontemMotoru = (() => {
       ekPratik: true,
       fsrsKayit: false,
       kuralGizle: true,
-      etiket: 'Ayırt etme · FSRS dışı',
+      etiket: 'Ayırt etme',
       talimat: `${cift.etiket} Kuralın adı gizli: hangisinin gerektiğine sen karar ver.`,
       ciftEtiket: cift.etiket,
     }));
@@ -275,7 +275,7 @@ globalThis.yontemMotoru = (() => {
         adimTuru: 'baglam',
         ekPratik: true,
         fsrsKayit: false,
-        etiket: 'Bağlamda kelime · FSRS dışı',
+        etiket: 'Bağlamda kelime',
         talimat: `Boşluğa kelimenin bu cümleye uyan biçimini yaz.${sanal.anlam ? ` Anlamı: ${sanal.anlam}` : ''}`,
       });
     }
@@ -325,7 +325,7 @@ globalThis.yontemMotoru = (() => {
       ekPratik: true,
       fsrsKayit: false,
       hedefMs: hizHedefMs(oge.cevap),
-      etiket: 'Hızlı tur · FSRS dışı',
+      etiket: 'Hızlı tur',
       talimat: `İyi bildiğin bir kart: düşünmeden, hızlıca yaz (hedef ~${Math.round(hizHedefMs(oge.cevap) / 1000)} sn).`,
     }));
   }
@@ -350,7 +350,7 @@ globalThis.yontemMotoru = (() => {
       adimTuru: 'ontahmin',
       ekPratik: true,
       fsrsKayit: false,
-      etiket: 'Ön tahmin · FSRS dışı',
+      etiket: 'Ön tahmin',
       talimat: 'Bu kuralı henüz öğrenmedin: bir tahmin yap. Yanlış olması sorun değil; birazdan kural anlatılacak ve tahmin etmek öğrendiğini daha kalıcı yapar.',
     };
   }
@@ -448,7 +448,7 @@ globalThis.yontemMotoru = (() => {
         ekPratik: true,
         fsrsKayit: false,
         dinleme: true,
-        etiket: 'Dinleyip anlama · FSRS dışı',
+        etiket: 'Dinleyip anlama',
         yontemVeri: soru,
       });
     }
@@ -504,7 +504,7 @@ globalThis.yontemMotoru = (() => {
       ekPratik: true,
       fsrsKayit: false,
       uretim: true,
-      etiket: 'Durum görevi · FSRS dışı',
+      etiket: 'Durum görevi',
       baslik: `Durum görevi: ${gorev.baslik}`,
       yontemVeri: gorev,
     };
@@ -838,7 +838,7 @@ globalThis.yontemMotoru = (() => {
         if (ornek?.cumle) sanal = baglamOgesiYap({ kart: k, oge, ornek, kelime: ornek.kelime || '', ayristir });
       }
       const kelimeMi = ZOR_TURLER.has(k.tur);
-      const etiket = `${kelimeMi ? 'Zor kelime' : 'Zor listem'}${z.yildizli ? ' ★' : ''} · FSRS dışı`;
+      const etiket = `${kelimeMi ? 'Zor kelime' : 'Zor listem'}${z.yildizli ? ' ★' : ''}`;
       const neden = z.yildizli ? `Zor listene eklediğin ${kelimeMi ? 'kelime' : 'soru'}.` : `Bu kelimeyi ${z.unutma || z.birSayisi} kez unuttun.`;
       sonuc.push({
         id: `zor_kelime:${k.id}`,
@@ -897,7 +897,7 @@ globalThis.yontemMotoru = (() => {
           adimTuru: 'eslestir',
           ekPratik: true,
           fsrsKayit: false,
-          etiket: 'Kelime paketi · eşleştirme · FSRS dışı',
+          etiket: 'Kelime paketi · eşleştirme',
           baslik: `${ciftler.length} kelimelik paket`,
           tahminiMs: ciftler.length * PAKET_CIFT_MS * (sesli ? 2 : 1),
           yontemVeri: { ciftler, sesli: Boolean(sesli) },

@@ -682,7 +682,7 @@ const ilerlemeEkran = (() => {
         odakOnerisi: rapor.oncelikliIhtiyac?.neden || rapor.sonrakiAdim?.etiket || '',
       }));
       const kaynakNotu = sonuc.kaynak === 'yz'
-        ? 'YZ haftalık geri bildirim (FSRS dışı)'
+        ? 'YZ haftalık geri bildirim'
         : `Yerel özet (${sonuc.neden || 'çevrimdışı/kapalı'})`;
       ciktiEl.innerHTML = sonuc.veri
         ? `<b>${esc(kaynakNotu)}:</b> ${esc(sonuc.veri.ozet || '')}${sonuc.veri.odakOnerisi ? ` — <span>${esc(sonuc.veri.odakOnerisi)}</span>` : ''}`

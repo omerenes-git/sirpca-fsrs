@@ -330,7 +330,7 @@ globalThis.planlayiciMotor = (() => {
           sekme: 'sprint',
           parcaId: null,
           baslik: '3 dk Refleks Hız Turu',
-          aciklama: 'Kısa süreli otomatik Sırpça üretim refleksi (FSRS dışı).',
+          aciklama: 'Kısa süreli otomatik Sırpça üretim refleksi.',
           tahminiMs: 180000,
           yaziliEsdeger: true,
         });
@@ -866,14 +866,14 @@ globalThis.planlayiciMotor = (() => {
       } else if (eklenenYeni >= adayYeniSirali.length) {
         kisaPlanNedeni = `Aktif ünitelerdeki uygun yeni kartlar bittiği ve kart tekrarı yapılmadığı için program ${oturumTahminiDk} dk ile sınırlı kaldı.`;
       } else {
-        kisaPlanNedeni = `Günlük yeni kart sınırın (${kota.kaliciYeniLimit}) korunduğu ve uygun ek görev bulunmadığı için seçilen ${sureButcesiDk} dk bütçenin ${oturumTahminiDk} dk'sı planlandı.`;
+        kisaPlanNedeni = `Günlük yeni kart sınırın (${kota.kaliciYeniLimit}) korunduğu ve uygun ek görev bulunmadığı için ${sureButcesiDk} dk yerine ${oturumTahminiDk} dk planlandı.`;
       }
     }
 
     let gerekce = '';
     if (!kayitlar.length) {
       gerekce = adimlar.length
-        ? `İlk oturumun için ${sureButcesiDk} dk bütçeye ${yeniSayisi} temel kart${studyoSayisi ? ` ve ${studyoSayisi} Stüdyo görevi` : ''} yerleştirildi.`
+        ? `İlk oturumun için ${sureButcesiDk} dk içine ${yeniSayisi} temel kart${studyoSayisi ? ` ve ${studyoSayisi} Stüdyo görevi` : ''} yerleştirildi.`
         : 'Şu anda aktif ünitelerde çalışılacak kart yok.';
     } else if (kalanTekrar > 0) {
       gerekce = `${tumVade.length} vadesi gelen tekrardan ${tekrarSayisi} tanesi ${sureButcesiDk} dk içine alındı (${kalanTekrar} tekrar kaldı).${yukAzaltildi ? ' Tekrarlar biriktiği için yeni kart yükü bugün azaltıldı.' : ''}`;
@@ -891,8 +891,8 @@ globalThis.planlayiciMotor = (() => {
       if (aktarimSayisi) parcalar.push(`${aktarimSayisi} aktarım`);
       if (studyoSayisi) parcalar.push(`${studyoSayisi} Stüdyo görevi`);
       const yontemToplam = Object.values(yontemSayilari).reduce((t, x) => t + x, 0);
-      if (yontemToplam) parcalar.push(`${yontemToplam} yöntem adımı`);
-      gerekce = `${sureButcesiDk} dk bütçe için ${parcalar.join(', ')} planlandı${sessiz ? ' (sessiz mod: yazılı eşdeğer).' : '.'}`;
+      if (yontemToplam) parcalar.push(`${yontemToplam} alıştırma`);
+      gerekce = `${sureButcesiDk} dk için ${parcalar.join(', ')} planlandı${sessiz ? ' (sessiz mod: yazılı eşdeğer).' : '.'}`;
     } else {
       gerekce = p30?.genel?.yeterli
         ? 'Bugünkü vadesi gelen tekrarların ve hedeflerin tamamı temiz.'
