@@ -94,7 +94,6 @@ function yeniler(adet, secenek = {}) {
   if (D.ayar.yeniSira === 'karisik') liste = liste.slice().sort((a, b) => fnv(a.id) < fnv(b.id) ? -1 : 1);
   return liste.slice(0, adet);
 }
-function seri() { return gunlukSeri(D.kayitlar).seri; }
 
 // ------------------------------------------------------------ Bugün ekranı yardımcıları
 const TAHMIN_GUN = 14, VARSAYILAN_KART_MS = 12000, TAKILAN_ESIK = 4;
@@ -210,7 +209,13 @@ function seslendir(metin, hiz = 0.95, secenek = {}) {
 
 // ------------------------------------------------------------ markdown (konu)
 function satirIci(s) {
-  return esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+  // Kod parçaları önce ayrılır: dil bilgisinde yanlış biçimi gösteren `*` italik sanılmasın.
+  const kodlar = [];
+  return esc(s).replace(/`([^`]+)`/g, (_, kod) => `\u0000${kodlar.push(kod) - 1}\u0000`)
+    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+    .replace(/\*(?=[^\s*])([^*]*[^\s*])\*/g, '<em>$1</em>')
+    .replace(/<\/b> \| <b>/g, '</b> · <b>')
+    .replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${kodlar[i]}</code>`)
     .replace(/\[tr\](.+?)\[\/tr\]/g, '<span class="tr">$1</span>').replace(/\[\/?tr\]/g, '');
 }
 function md(src, secenek = {}) {
@@ -658,7 +663,7 @@ function anaEkran() {
     ? (plan.ozet.toplamAdim ? `Yaklaşık ${plan.oturumTahminiDk} dk: ${ozetParcalar.join(', ')}.` : (yeniKartVar ? 'Bugünkü çalışma sıran bitti.' : 'Şu anda çalışılacak kart yok.'))
     : (kartVar ? `Yaklaşık ${tahminiDakika(vade + yeni, D.kayitlar)} dk: ${ozetParcalar.join(', ')}.` : (yeniKartVar ? 'Bugünkü çalışma sıran bitti.' : 'Şu anda çalışılacak kart yok.'));
   const planYeniKartlar = kisiselAcik ? (plan.adimlar || []).filter(a => a.adimTuru === 'yeni' && a.kart).map(a => a.kart) : [];
-  const odak = uniteOdagi(planYeniKartlar.length ? planYeniKartlar : yeniler(yeni));
+  const odak = uniteOdagi(kisiselAcik ? planYeniKartlar : yeniler(yeni));
   const odakMetin = odak.kelime !== null && odak.kural !== null
     ? (odak.kelime === odak.kural ? `Ünite ${odak.kelime}` : `Kelime: Ünite ${odak.kelime} · Kural: Ünite ${odak.kural}`)
     : odak.kelime !== null ? `Kelime: Ünite ${odak.kelime}`
@@ -811,34 +816,6 @@ function anaEkran() {
     D.ayar.ekYeni = { [bugun()]: (D.ayar.ekYeni?.[bugun()] || 0) + 10 };
     ayarKaydet(); anaEkran();
   });
-}
-
-function gelecekTekrarlarHtml() {
-  const aktif = D.sira.filter(k => !pasifMi(k));
-  const say = { yeni: 0, ogren: 0, genc: 0, olgun: 0 };
-  for (const k of aktif) say[kartDurumu(k)]++;
-  const top = aktif.length || 1, yuz = x => (100 * x / top).toFixed(2) + '%';
-  const b = bugun(), tahmin = Array(7).fill(0);
-  for (const k of aktif) { const st = D.durum.get(k.id); if (!st) continue; const g = Math.max(0, gunNo(st.vade) - b); if (g < 7) tahmin[g]++; }
-  const mx = Math.max(1, ...tahmin), gunAd = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
-  const sr = seri();
-  return `<div class="panel">
-    <h2>Tekrar takvimi</h2>
-    <p class="small muted">${aktif.length} aktif kart${sr ? ` · ${sr} günlük seri` : ''}</p>
-    <div class="prog">
-      <i style="width:${yuz(say.olgun)};background:var(--ok)"></i>
-      <i style="width:${yuz(say.genc)};background:var(--acc)"></i>
-      <i style="width:${yuz(say.ogren)};background:var(--warn)"></i>
-    </div>
-    <div class="legend">
-      <span><i class="dot" style="background:var(--ok)"></i>Olgun ${say.olgun}</span>
-      <span><i class="dot" style="background:var(--acc)"></i>Genç ${say.genc}</span>
-      <span><i class="dot" style="background:var(--warn)"></i>Öğreniliyor ${say.ogren}</span>
-      <span><i class="dot" style="background:var(--chip)"></i>Yeni ${say.yeni}</span>
-    </div>
-    <h3 class="small">Önümüzdeki 7 gün</h3>
-    <div class="forecast">${tahmin.map((n, i) => `<div><b>${n}</b><i style="height:${(70 * n / mx).toFixed(0)}%"></i>${i === 0 ? 'Bugün' : gunAd[new Date(gunBasi(b + i)).getDay()]}</div>`).join('')}</div>
-  </div>`;
 }
 
 const PRATIK_LIMIT = 10;

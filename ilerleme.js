@@ -204,15 +204,12 @@ const ilerlemeEkran = (() => {
       .ilr-secim select,.ilr-secim input{border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--panel-2);color:inherit;padding:7px 10px;min-height:40px}
       .ilr-secim input{width:6.5rem;font-variant-numeric:tabular-nums}
       .ilr-tahmin{background:var(--panel-2);border:1px solid var(--line);padding:10px 13px;border-radius:var(--radius);margin-top:12px}
-      .ilr-zayif{list-style:none;padding:0;margin:0}
-      .ilr-zayif li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
-      .ilr-zayif li:first-child{border-top:0}
       .ilr-aktivite{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;align-items:end;height:126px;margin:14px 0 8px;padding-top:16px}
       .ilr-akt-sutun{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:var(--muted);min-width:0}
       .ilr-akt-yigin{width:76%;display:flex;flex-direction:column;justify-content:flex-end;border-radius:4px 4px 0 0;overflow:hidden;min-height:2px;background:var(--bg-subtle)}
       .ilr-akt-yigin i{display:block;width:100%}
       .ilr-akt-sayi{font-size:11px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;margin-bottom:2px}
-      .ilr-akt-etiket{margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+      .ilr-akt-etiket{flex-shrink:0;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
       .ilr-donut-kapsam{display:grid;grid-template-columns:130px 1fr;gap:18px;align-items:center;margin:10px 0 16px}
       .ilr-donut{width:130px;height:130px;display:block}
       .ilr-donut-ana{font-size:18px;font-weight:700;fill:var(--ink);font-variant-numeric:tabular-nums}
@@ -263,7 +260,7 @@ const ilerlemeEkran = (() => {
       </div>
       <div class="ilr-aktivite" role="img" aria-label="Son 14 günlük çalışma aktivitesi grafiği">
         ${aktivite.map(g => {
-          const boy = g.toplam ? Math.max(6, Math.round(82 * g.toplam / aktMax)) : 2;
+          const boy = g.toplam ? Math.max(6, Math.round(66 * g.toplam / aktMax)) : 2;
           const dogruOran = g.toplam ? (100 * g.dogru / g.toplam).toFixed(1) : 0;
           const zorOran = g.toplam ? (100 * g.zor / g.toplam).toFixed(1) : 0;
           return `<div class="ilr-akt-sutun" title="${g.tarih}: ${g.toplam} cevap (${g.dogru} iyi/doğru, ${g.zor} tekrar/zor)">

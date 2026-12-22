@@ -869,9 +869,10 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     const tok = tokenlaraBol(cumle);
     if (tok.length < 3 || tok.length > 14) return;
     const anahtarCumle = cumle.toLowerCase();
-    if (gorulenCumle.has(anahtarCumle)) return;
-    gorulenCumle.add(anahtarCumle);
+    const onceki = gorulenCumle.get(anahtarCumle);
+    if (onceki) { if (!onceki.anlam && anlam) onceki.anlam = anlam; return; }
     const kayit = { cumle, anlam: anlam || '', uniteNo: Number.isInteger(uniteNo) ? uniteNo : null, uzunluk: tok.length };
+    gorulenCumle.set(anahtarCumle, kayit);
     const eklenen = new Set();
     for (const w of tok) {
       const lw = w.toLowerCase();
@@ -882,17 +883,26 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     }
   }
 
+  // Örnek cümlenin Türkçesi: düzeltme/dönüştürme sorusunun metni çeviri değildir, gösterilmez.
+  function ornekAnlami(kart, oge) {
+    if (oge.tip !== 'cift' || !oge.soru) return '';
+    if (kart.tur === 'kalip') return oge.soru;
+    if (kuralOgeTuru(oge) !== 'cevir') return '';
+    const metin = ORTAK.soruMetniTemizle(oge.soru);
+    const diyalogCevabi = metin.match(/^—.*—\s*\((.+)\)$/);
+    return diyalogCevabi ? diyalogCevabi[1] : metin.replace(/\s*\([^()]*\)$/, '');
+  }
+
   function ornekCumleIndeksiKur(uniteler, okumaParcalari = null) {
     const dizin = new Map();
-    const gorulenCumle = new Set();
+    const gorulenCumle = new Map();
     for (const u of uniteler || []) {
       const uniteNo = Number.isInteger(u.no) ? u.no : null;
       for (const k of u.kartlar || []) {
         if (k.tur !== 'kalip' && k.tur !== 'kural') continue;
         for (const oge of k.ogeler || []) {
           const ham = oge.cevaplar?.[0] || oge.cevap || '';
-          const anlam = oge.tip === 'cift' && oge.soru ? oge.soru : '';
-          ornekDizineEkle(dizin, gorulenCumle, ham, anlam, uniteNo);
+          ornekDizineEkle(dizin, gorulenCumle, ham, ornekAnlami(k, oge), uniteNo);
         }
       }
       if (typeof u.konu === 'string' && u.konu) {
@@ -903,7 +913,7 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
           if (!trEs) continue;
           const sr = s.slice(1).replace(/\[tr\].*?\[\/tr\]/gi, '').replace(/[*_`]/g, '').replace(/^[\s✓→—–-]+/, '').trim();
           const anlam = trEs[1].replace(/[*_`]/g, '').trim();
-          if (sr && /^[A-ZČĆŠŽĐ]/.test(sr)) {
+          if (sr && /^[A-ZČĆŠŽĐ]/.test(sr) && !/[ıİğĞşŞüÜöÖçÇ]/.test(sr)) {
             ornekDizineEkle(dizin, gorulenCumle, sr, anlam, uniteNo);
           }
         }

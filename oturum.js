@@ -463,7 +463,7 @@ function studyoAdimGoster(adim) {
     <button class="btn small" id="cik" title="Esc">Çık</button>
     <button class="btn small" id="oturum-duraklat" type="button">${o.duraklatildi ? 'Devam et' : 'Duraklat'}</button>
     <div class="prog" role="progressbar" aria-label="Oturum" aria-valuenow="${Math.round(oran)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${oran}%;background:var(--acc)"></i></div>
-    <span class="small muted">${o.plan.sureButcesiDk} dk program · ${o.yapilan + 1}/${toplam}</span>
+    <span class="small muted">${oturumSureEtiketi(o)}</span>
   </div>
   ${duraklatKutuHtml}
   <div class="panel kart">
@@ -546,7 +546,7 @@ function yontemAdimIskelet(o, adim, govdeHtml) {
     <button class="btn small" id="cik" title="Esc">Çık</button>
     <button class="btn small" id="oturum-duraklat" type="button">${o.duraklatildi ? 'Devam et' : 'Duraklat'}</button>
     <div class="prog" role="progressbar" aria-label="Oturum" aria-valuenow="${Math.round(oran)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${oran}%;background:var(--acc)"></i></div>
-    <span class="small muted">${o.plan.sureButcesiDk} dk program · ${o.yapilan + 1}/${toplam}</span>
+    <span class="small muted">${oturumSureEtiketi(o)}</span>
   </div>
   ${duraklatKutuHtml}
   <div class="panel kart">
@@ -972,10 +972,7 @@ function oturumdanCik() {
   ekranGoster(donus, donus === 'studyo' ? { sekme: 'dna' } : {});
 }
 
-const CEVIR_ONEK_RX = /^Türkçedeki\s+(?:"[^"]+"\s+)?(?:cümleyi|cümlesini)\s+(?:hatasız\s+)?Sırpçaya\s+çevir:\s*/i;
-function soruMetniTemizle(metin) {
-  return String(metin ?? '').replace(CEVIR_ONEK_RX, '').trim();
-}
+const soruMetniTemizle = globalThis.ortak.soruMetniTemizle;
 function soruHtml(oge) {
   if (oge.tip === 'bosluk') {
     const metin = oge.parcalar.map((p, i) => i % 2 ? `<span class="bos">___</span>` : esc(p)).join('');
@@ -1114,6 +1111,10 @@ function tasAlaniniBagla({ kart, oge, tohum, giris, tasModuBaslangic, aktifMi, d
   };
 }
 
+function oturumSureEtiketi(o) {
+  return o.planli ? `${o.plan.sureButcesiDk} dk · ${o.yapilan + 1}. adım` : `10 dk · ${o.yapilan + 1}. kart`;
+}
+
 function kartGoster(geri = null) {
   const o = D.oturum;
   if (!o) return oturumBitti();
@@ -1216,9 +1217,6 @@ function kartGoster(geri = null) {
   const konuDugmeHtml = !kuralGizle && (kart.unite.konu || kart.unite.yazmaGorevleri?.length)
     ? `<button class="btn small" id="konu"${altKonuKart ? ` title="${esc(altKonuKart.baslik)}"` : ''}>${IKON.kitap} Konu${altKonuKart ? ' <span class="anim-chip-mini" aria-hidden="true">▶</span>' : ''}</button>`
     : '';
-  const sureEtiketi = o.planli
-    ? `${o.plan.sureButcesiDk} dk · ${o.yapilan + 1}. adım`
-    : `10 dk · ${o.yapilan + 1}. kart`;
   const duraklatKutuHtml = o.duraklatildi
     ? `<div class="duraklat-kutu" id="oturum-duraklat-kutu"><div><b>Oturum duraklatıldı</b><p class="small muted" style="margin:2px 0 0">Geçen bekleme süresi hem kart süresinden hem oturum süresinden çıkarılır.</p></div><button class="btn primary" id="oturum-devam" type="button">Devam et</button></div>`
     : '';
@@ -1233,7 +1231,7 @@ function kartGoster(geri = null) {
     ${o.geriAl && (!o.benzer || o.benzer.tur) && !o.pratik ? '<button class="btn small" id="geri-al" type="button" title="Son kartı geri al (Ctrl+Z)">' + IKON.geriAl + ' Geri al</button>' : ''}
     <div class="prog" role="progressbar" aria-label="Oturum" aria-valuenow="${Math.round(oran)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${oran}%;background:var(--acc)"></i></div>
     <span class="small muted">${o.benzer?.tur ? `Pekiştirme ${o.benzer.sira + 1} / ${o.benzer.sorular.length}` : o.benzer ? 'Ek pratik' : o.bitis
-      ? sureEtiketi
+      ? oturumSureEtiketi(o)
       : `${o.yapilan + 1} / ${toplam}`}</span>
   </div>
   ${duraklatKutuHtml}

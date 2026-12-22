@@ -31,6 +31,10 @@ globalThis.ortak = (() => {
 
   const isaretsiz = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
 
+  // "Türkçedeki cümleyi Sırpçaya çevir:" gibi yönerge önekini yalnız görüntüde atar; kart kimliği ham soruyla kalır.
+  const CEVIR_ONEK_RX = /^Türkçedeki\s+(?:"[^"]+"\s+)?(?:cümleyi|cümlesini)\s+(?:hatasız\s+)?Sırpçaya\s+çevir:\s*/i;
+  const soruMetniTemizle = metin => String(metin ?? '').replace(CEVIR_ONEK_RX, '').trim();
+
   function yukCarpani(vadeSayisi, dunIlkDogruOrani = null) {
     let carpan = vadeSayisi > 200 ? 0 : vadeSayisi > 120 ? 0.5 : 1;
     if (typeof dunIlkDogruOrani === 'number' && Number.isFinite(dunIlkDogruOrani) && dunIlkDogruOrani < 0.6) {
@@ -82,6 +86,7 @@ globalThis.ortak = (() => {
     clamp,
     karistir,
     isaretsiz,
+    soruMetniTemizle,
     yukCarpani,
     ilkDogruOrani,
     fsrsFormul,
