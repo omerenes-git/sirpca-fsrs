@@ -578,7 +578,7 @@ globalThis.studyoMotor = (() => {
       ['okuma', 'Okuma & Dinleme'],
       ['sprint', '3 dk Refleks'],
       ['yazma', 'B1 Yazma'],
-      ['dna', 'Hata DNA & Koç'],
+      ['dna', 'Hatalarım ve öneriler'],
     ];
 
     const planDonusHtml = (typeof D !== 'undefined' && D?.planStudyoDonus)
@@ -1732,8 +1732,11 @@ globalThis.studyoMotor = (() => {
     const lib = globalThis.okumaKutuphanesi;
     if (!lib) { kutu.innerHTML = '<div class="panel"><p class="muted">Okuma kütüphanesi yüklenemedi.</p></div>'; return; }
     const liste = lib.parcalar();
-    let secili = (baslangicParcaId && liste.find(p => p.id === baslangicParcaId)) || liste[0];
-    let sevFiltre = 'tumu';
+    const varsayilanSev = globalThis.ilerlemeEkran?.yardimci?.siradakiUnite?.()?.sv || 'A1';
+    let secili = baslangicParcaId
+      ? (liste.find(p => p.id === baslangicParcaId) || liste[0])
+      : (liste.find(p => p.seviye === varsayilanSev) || liste[0]);
+    let sevFiltre = baslangicParcaId ? (secili?.seviye || 'tumu') : varsayilanSev;
     let hiz = 1.0, metinGizli = false, oynuyor = false, oynatmaJetonu = 0;
     let beklemeTimer = null, bekciTimer = null;
     let cevaplar = {}, kontrolEdildi = false;
@@ -1838,7 +1841,7 @@ globalThis.studyoMotor = (() => {
             ${secili.kelimeler.map(k => `<span class="ok-kel-hap"><b lang="sr">${esc(k.sr)}</b> <span class="muted">— ${esc(k.tr)}</span></span>`).join('')}
           </div>` : ''}
           <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
-          <h3>B1 Anlama Soruları (3 Soru)</h3>
+          <h3>Anlama soruları</h3>
           <div class="ok-sorular">
             ${secili.sorular.map((s, qi) => {
               const secim = cevaplar[qi];
@@ -2103,8 +2106,8 @@ globalThis.studyoMotor = (() => {
       <section class="panel">
         <div class="row spread" style="margin-bottom:8px">
           <div>
-            <h2 style="margin:0 0 4px">Otomatik Hata DNA’sı (Son 30 Gün)</h2>
-            <p class="small muted" style="margin:0">Yanlış cevapların tarayıcıda Sırpça dil bilgisi kalıplarına ayrılır. En çok kaçak veren alana tek tıkla 5 dakikalık Sniper Drill başlat.</p>
+            <h2 style="margin:0 0 4px">Son 30 günün hataları</h2>
+            <p class="small muted" style="margin:0">Yanlış cevapların tarayıcıda Sırpça dil bilgisi kalıplarına ayrılır. En sık hata yaptığın alana tek tıkla 5 dakikalık hata çalışması başlat.</p>
           </div>
           ${dna.toplamHata ? `<span class="chip">${dna.toplamHata} hata analiz edildi</span>` : ''}
         </div>
@@ -2114,17 +2117,17 @@ globalThis.studyoMotor = (() => {
             return `<div class="dna-satir${birincil ? ' en-buyuk' : ''}">
             <div class="dna-bilgi">
               <div class="row spread">
-                <b>${birincil ? '1. Kaçak · ' : ''}${esc(k.ad)}</b>
+                <b>${birincil ? 'En sık hata · ' : ''}${esc(k.ad)}</b>
                 <span class="small"><b>${k.adet}</b> <span class="muted">(%${Math.round(k.oran * 100)})</span></span>
               </div>
               <div class="prog" style="margin:6px 0"><i style="width:${Math.max(4, Math.round(k.oran * 100))}%;background:${birincil ? 'var(--bad)' : 'var(--warn)'}"></i></div>
               <p class="small muted" style="margin:0">${esc(k.aciklama)}</p>
               ${k.ornekler.length ? `<div class="dna-ornekler">${k.ornekler.map(o => `<span class="dna-ornek-hap"><del lang="sr">${esc(o.girdi)}</del> → <b lang="sr">${esc(o.beklenen)}</b></span>`).join('')}</div>` : ''}
             </div>
-            <button type="button" class="btn ${birincil ? 'primary' : 'small'}" data-sniper="${esc(k.id)}">5 dk Sniper Drill</button>
+            <button type="button" class="btn ${birincil ? 'primary' : 'small'}" data-sniper="${esc(k.id)}">5 dk hata çalışması</button>
           </div>`;
           }).join('')}
-        </div>` : '<p class="small muted">Son 30 günde analiz edilecek hata kaydı yok. Çalıştıkça Hata DNA’n otomatik oluşur.</p>'}
+        </div>` : '<p class="small muted">Son 30 günde analiz edilecek hata kaydı yok. Çalıştıkça hata özetin otomatik oluşur.</p>'}
       </section>
 
       <section class="panel">
@@ -2216,7 +2219,7 @@ globalThis.studyoMotor = (() => {
     const sorular = sniperDrillSorulari(katId, dna, aktifKartlar, 12);
     if (!sorular.length) return toast('Bu hata kategorisi için aktif soru bulunamadı.');
     const katBilgi = DNA_KATEGORILER.find(k => k.id === katId);
-    pratikBaslat(sorular, `5 dk Sniper Drill · ${katBilgi?.kisa || katId}`, donus);
+    pratikBaslat(sorular, `5 dk hata çalışması · ${katBilgi?.kisa || katId}`, donus);
   }
 
   return {

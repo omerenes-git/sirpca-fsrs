@@ -514,6 +514,17 @@ kbd{font:11.5px ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--
 .unite .ad{font-weight:600}
 .unite .alt{font-size:13px;color:var(--muted);margin-top:3px;font-variant-numeric:tabular-nums}
 .unite input[type=checkbox]{width:19px;height:19px;accent-color:var(--acc);cursor:pointer}
+.unite-sev-grup{border-top:1px solid var(--line);padding:4px 0}
+.unite-sev-grup:first-child{border-top:0}
+.unite-sev-grup>summary{cursor:pointer;padding:10px 6px;margin:0 -6px;font-weight:650;font-size:1rem;border-radius:var(--radius-sm);display:flex;align-items:center;gap:8px;list-style-position:inside}
+.unite-sev-grup>summary:hover{background:var(--panel-2)}
+.unite-eylemler{align-items:flex-start;flex-wrap:wrap;justify-content:flex-end}
+.unite-diger{position:relative}
+.unite-diger>summary{cursor:pointer;list-style:none;border:1px solid var(--line-strong);background:var(--panel-2);color:var(--ink);border-radius:var(--radius-sm);padding:5px 10px;font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:4px}
+.unite-diger>summary::-webkit-details-marker{display:none}
+.unite-diger>summary::after{content:'▾';font-size:11px;color:var(--muted)}
+.unite-diger[open]>summary::after{content:'▴'}
+.unite-diger-ic{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;justify-content:flex-end}
 .mini{height:5px;margin-top:7px}
 label.ayar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 0;border-top:1px solid var(--line);cursor:pointer}
 label.ayar>span:first-child{min-width:0;flex:1}
@@ -2313,14 +2324,14 @@ function anaEkran() {
       <button class="serit-kapat" id="donus-kapat" type="button" aria-label="Aradan dönüş önerisini bugün için kapat" title="Bugün için kapat">×</button>
     </div>
   </div>` : '';
-  const sniperHtml = sniperGoster ? `<div class="sniper-serit" role="region" aria-label="Hata DNA Sniper Drill">
+  const sniperHtml = sniperGoster ? `<div class="sniper-serit" role="region" aria-label="Hata çalışması">
     <div class="sniper-serit-metin">
-      <b>En Büyük Kaçak: ${esc(dna.enBuyukKacak.ad)} (${dna.enBuyukKacak.adet} hata · %${Math.round(dna.enBuyukKacak.oran * 100)})</b>
+      <b>En sık hata: ${esc(dna.enBuyukKacak.ad)} (${dna.enBuyukKacak.adet} hata · %${Math.round(dna.enBuyukKacak.oran * 100)})</b>
       <span class="small muted">${esc(dna.enBuyukKacak.aciklama)}</span>
     </div>
     <div class="sniper-serit-islem">
-      <button class="btn primary small" id="bugun-sniper" type="button">5 dk Sniper Drill</button>
-      <button class="serit-kapat" id="bugun-sniper-kapat" type="button" aria-label="Sniper Drill önerisini bugün için kapat" title="Bugün için kapat">×</button>
+      <button class="btn primary small" id="bugun-sniper" type="button">5 dk hata çalışması</button>
+      <button class="serit-kapat" id="bugun-sniper-kapat" type="button" aria-label="Hata çalışması önerisini bugün için kapat" title="Bugün için kapat">×</button>
     </div>
   </div>` : '';
   const kocSeritHtml = kocGoster ? `<div class="sniper-serit koc-serit" role="region" aria-label="Kişisel Koç Önerisi">
@@ -2469,8 +2480,8 @@ function anaEkran() {
       </button>
       <button type="button" class="studyo-hizli-kart" data-hizli-studyo="dna">
         <span class="sh-ust">${IKON.hedef}<span class="chip">Analiz</span></span>
-        <b>Hata DNA &amp; Koç</b>
-        <span class="small muted">Son 30 gün hata analizi, Sniper Drill ve FSRS kalibrasyonu</span>
+        <b>Hatalarım ve öneriler</b>
+        <span class="small muted">Son 30 gün hata analizi, hata çalışması ve FSRS kalibrasyonu</span>
       </button>
     </section>
   </details>` : ''}
@@ -2670,7 +2681,10 @@ function odakEkran() {
     </div>
   </div>`;
   const unite = $('#odak-unite'), konu = $('#odak-konu'), basla = $('#odak-basla');
+  const siradakiId = globalThis.ilerlemeEkran?.yardimci?.siradakiUnite?.()?.u?.id || null;
   if (uniteler.some(u => u.id === odakUnite)) unite.value = odakUnite;
+  else if (siradakiId && uniteler.some(u => u.id === siradakiId)) unite.value = siradakiId;
+  else if (uniteler[0]) unite.value = uniteler[0].id;
   const seciliKartlar = () => {
     const u = uniteler.find(x => x.id === unite.value);
     return (u?.kartlar || []).filter(k => konu.value === 'tumu' || konu.value === k.tur || konu.value === k.id);
@@ -2757,13 +2771,54 @@ function uniteSeviyesi(u) {
 }
 
 function uniteEkran() {
-  const sevSay = { tumu: D.uniteler.length, A1: 0, A2: 0, B1: 0, kisisel: 0 };
-  for (const u of D.uniteler) { const s = uniteSeviyesi(u); if (s in sevSay) sevSay[s]++; }
+  const siradaki = globalThis.ilerlemeEkran?.yardimci?.siradakiUnite?.() || null;
+  const hedefId = siradaki?.u?.id || null;
+  const hedefSev = siradaki?.sv || 'A1';
+  const gorunurUniteler = D.uniteler.filter(u => !(u.no === null && u.kartlar.length === 0));
+  const sevSay = { tumu: gorunurUniteler.length, A1: 0, A2: 0, B1: 0, kisisel: 0 };
+  for (const u of gorunurUniteler) { const s = uniteSeviyesi(u); if (s in sevSay) sevSay[s]++; }
+  const grupSirasi = [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['kisisel', 'Kişisel']];
+  const satirHtml = u => {
+    const kartlar = u.kartlar, n = kartlar.length;
+    const gorulen = kartlar.filter(k => D.durum.has(k.id)).length;
+    const olgun = kartlar.filter(k => kartDurumu(k) === 'olgun').length;
+    const vade = kartlar.filter(k => D.durum.has(k.id) && D.durum.get(k.id).vade <= Date.now()).length;
+    const tur = t => kartlar.filter(k => k.tur === t).length;
+    const kelimeSay = tur('kelime') + tur('tanima');
+    const yoklanacak = kartlar.filter(k => k.tur === 'kelime' && !D.durum.has(k.id)).length;
+    const satir = kartlar.filter(k => k.tur === 'kural').reduce((a, k) => a + k.ogeler.length, 0);
+    const aktif = !D.ayar.pasif.includes(u.id);
+    const sev = uniteSeviyesi(u);
+    const sevAd = sev === 'kisisel' ? 'Kişisel' : sev;
+    const gosterBaslik = ['A1', 'A2', 'B1'].includes(sev)
+      ? String(u.baslik || '').replace(new RegExp(`\\s*\\(${sev}\\)\\s*$`, 'i'), '')
+      : u.baslik;
+    const okumaVar = u.no !== null && u.no !== undefined && Boolean(globalThis.okumaKutuphanesi);
+    const digerDugmeler = [
+      kelimeSay ? `<button class="btn small" data-kelimeler="${esc(u.id)}">Kelimeler (${kelimeSay})</button>` : '',
+      okumaVar ? `<button class="btn small" data-okuma="${u.no}">Okuma</button>` : '',
+      yoklanacak >= 10 ? `<button class="btn small" data-yokla="${esc(u.id)}">Kelimeleri yokla</button>` : '',
+    ].filter(Boolean).join('');
+    return `<div class="unite" data-unite-satir="${esc(u.id)}">
+      <input type="checkbox" data-u="${esc(u.id)}" ${aktif ? 'checked' : ''} aria-label="Aktif">
+      <div class="unite-ana">
+        <div class="unite-baslik-satir"><span class="sev-rozet sev-${esc(sev)}">${esc(sevAd)}</span><span class="ad">${esc(gosterBaslik)}</span>${vade ? `<span class="vade-rozet">vade ${vade}</span>` : ''}</div>
+        ${u.ilkAdim ? `<div class="alt">${esc(u.ilkAdim.hedef)}</div>
+        <details class="unite-sayilar"><summary>${gorulen} / ${n} kart görüldü</summary>` : ''}
+        <div class="alt">kelime ${tur('kelime')}${tur('tanima') ? ` · tanıma ${tur('tanima')}` : ''} · kalıp ${tur('kalip')}${tur('dikte') ? ` · dikte ${tur('dikte')}` : ''} · kural ${tur('kural')} (${satir} egzersiz)${u.ilkAdim ? '' : ` · görüldü ${gorulen}/${n}`}</div>${u.ilkAdim ? '</details>' : ''}
+        <div class="prog mini"><i style="width:${(100 * olgun / (n || 1)).toFixed(1)}%;background:var(--ok)"></i><i style="width:${(100 * (gorulen - olgun) / (n || 1)).toFixed(1)}%;background:var(--acc);opacity:.5"></i></div>
+      </div>
+      <span class="row unite-eylemler">
+        <button class="btn ${u.id === hedefId ? 'primary' : 'primary-soft'} small" data-konu="${esc(u.id)}">${IKON.kitap} Konu${globalThis.animasyonOynatici?.uniteIcinVar?.(u.id) ? ' <span class="anim-chip-mini" aria-hidden="true">▶</span>' : ''}</button>
+        ${digerDugmeler ? `<details class="unite-diger"><summary>Diğer</summary><div class="unite-diger-ic">${digerDugmeler}</div></details>` : ''}
+      </span>
+    </div>`;
+  };
   const listeHtml = () => {
     const ham = uniteAramaMetni.trim();
     const arananTr = ham.toLocaleLowerCase('tr-TR');
     const arananStd = ham.toLowerCase();
-    const suzulen = D.uniteler.filter(u => {
+    const suzulen = gorunurUniteler.filter(u => {
       if (uniteFiltreSeviye !== 'tumu' && uniteSeviyesi(u) !== uniteFiltreSeviye) return false;
       if (ham) {
         const metin = [u.baslik, u.ilkAdim?.hedef, u.ilkAdim?.ornek].join(' ').replaceAll('**', '');
@@ -2773,34 +2828,16 @@ function uniteEkran() {
       }
       return true;
     });
-    return suzulen.map(u => {
-      const kartlar = u.kartlar, n = kartlar.length;
-      const gorulen = kartlar.filter(k => D.durum.has(k.id)).length;
-      const olgun = kartlar.filter(k => kartDurumu(k) === 'olgun').length;
-      const vade = kartlar.filter(k => D.durum.has(k.id) && D.durum.get(k.id).vade <= Date.now()).length;
-      const tur = t => kartlar.filter(k => k.tur === t).length;
-      const kelimeSay = tur('kelime') + tur('tanima');
-      const yoklanacak = kartlar.filter(k => k.tur === 'kelime' && !D.durum.has(k.id)).length;
-      const satir = kartlar.filter(k => k.tur === 'kural').reduce((a, k) => a + k.ogeler.length, 0);
-      const aktif = !D.ayar.pasif.includes(u.id);
-      const sev = uniteSeviyesi(u);
-      const sevAd = sev === 'kisisel' ? 'Kişisel' : sev;
-      const okumaVar = u.no !== null && u.no !== undefined && Boolean(globalThis.okumaKutuphanesi);
-      return `<div class="unite">
-        <input type="checkbox" data-u="${esc(u.id)}" ${aktif ? 'checked' : ''} aria-label="Aktif">
-        <div class="unite-ana">
-          <div class="unite-baslik-satir"><span class="sev-rozet sev-${esc(sev)}">${esc(sevAd)}</span><span class="ad">${esc(u.baslik)}</span>${vade ? `<span class="vade-rozet">vade ${vade}</span>` : ''}</div>
-          ${u.ilkAdim ? `<div class="alt">${esc(u.ilkAdim.hedef)}</div>
-          <details class="unite-sayilar"><summary>${gorulen} / ${n} kart görüldü</summary>` : ''}
-          <div class="alt">kelime ${tur('kelime')}${tur('tanima') ? ` · tanıma ${tur('tanima')}` : ''} · kalıp ${tur('kalip')}${tur('dikte') ? ` · dikte ${tur('dikte')}` : ''} · kural ${tur('kural')} (${satir} egzersiz)${u.ilkAdim ? '' : ` · görüldü ${gorulen}/${n}`}</div>${u.ilkAdim ? '</details>' : ''}
-          <div class="prog mini"><i style="width:${(100 * olgun / (n || 1)).toFixed(1)}%;background:var(--ok)"></i><i style="width:${(100 * (gorulen - olgun) / (n || 1)).toFixed(1)}%;background:var(--acc);opacity:.5"></i></div>
-        </div>
-        <span class="row unite-eylemler"><button class="btn small" data-konu="${esc(u.id)}">${IKON.kitap} Konu${globalThis.animasyonOynatici?.uniteIcinVar?.(u.id) ? ' <span class="anim-chip-mini" aria-hidden="true">▶</span>' : ''}</button>
-        ${kelimeSay ? `<button class="btn small" data-kelimeler="${esc(u.id)}">Kelimeler (${kelimeSay})</button>` : ''}
-        ${okumaVar ? `<button class="btn small" data-okuma="${u.no}">Okuma</button>` : ''}
-        ${yoklanacak >= 10 ? `<button class="btn small" data-yokla="${esc(u.id)}">Kelimeleri yokla</button>` : ''}</span>
-      </div>`;
-    }).join('') || '<p class="small muted">Eşleşen ünite bulunamadı.</p>';
+    if (!suzulen.length) return '<p class="small muted">Eşleşen ünite bulunamadı.</p>';
+    return grupSirasi.map(([kod, ad]) => {
+      const grup = suzulen.filter(u => uniteSeviyesi(u) === kod);
+      if (!grup.length) return '';
+      const acik = Boolean(ham) || (uniteFiltreSeviye !== 'tumu' ? uniteFiltreSeviye === kod : kod === hedefSev);
+      return `<details class="unite-sev-grup" data-sev-grup="${kod}"${acik ? ' open' : ''}>
+        <summary>${ad} <span class="small muted">(${grup.length} ünite)</span></summary>
+        ${grup.map(satirHtml).join('')}
+      </details>`;
+    }).join('');
   };
   const sekmeler = [
     ['tumu', 'Tümü'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['kisisel', 'Kişisel'],
@@ -2844,65 +2881,48 @@ function uniteEkran() {
   };
   $('#hepsi').onclick = () => { D.ayar.pasif = []; ayarKaydet(); uniteEkran(); };
   $('#hicbiri').onclick = () => { D.ayar.pasif = D.uniteler.map(u => u.id); ayarKaydet(); uniteEkran(); };
+  if (!uniteAramaMetni.trim() && hedefId) {
+    try { document.querySelector(`[data-unite-satir="${hedefId}"]`)?.scrollIntoView?.({ block: 'center' }); } catch {}
+  }
 }
 
 function ayarEkran() {
   const a = D.ayar;
+  let temaSecim = '';
+  try {
+    const kayitli = localStorage.getItem(TEMA_ANAHTAR);
+    if (kayitli === 'light' || kayitli === 'dark') temaSecim = kayitli;
+  } catch {}
   $('#app').innerHTML = `<div class="panel">
     <h1 class="ekran-baslik" style="margin-bottom:14px">Ayarlar</h1>
-    <h2>Günlük tempo ve sıralama</h2>
     <label class="ayar"><span>Günlük yeni kart<br><span class="small muted">Kural kartı da 1 yeni sayılır.</span></span>
       <span><input type="number" min="0" max="500" id="yl" value="${a.yeniLimit}"><br>
       <span class="small muted" id="yl-uyari"${a.yeniLimit > 40 ? '' : ' hidden'}>40 üstü yeni kart tekrar yükünü hızla artırabilir.</span></span></label>
-    <label class="ayar"><span>Hedef hatırlama oranı<br><span class="small muted">Yüksek = daha sık tekrar. 0,90 önerilir.</span></span>
-      <select id="hd">${[0.85, 0.88, 0.9, 0.92, 0.95].map(x => `<option value="${x}" ${x === a.hedef ? 'selected' : ''}>%${Math.round(x * 100)}</option>`).join('')}</select></label>
-    <div class="ayar"><span>Kişisel FSRS ağırlıkları<br><span class="small muted" id="fsrs-kisisel-yazi">${a.fsrsW ? 'Kendi kayıtlarından hesaplanan ağırlıklar kullanılıyor.' : 'Varsayılan FSRS-6 ağırlıkları kullanılıyor. 1.000 çok günlü tekrardan sonra kendi kayıtlarına göre ayarlanabilir.'}</span></span>
-      <span class="row"><button class="btn small" id="fsrs-hesapla" type="button">Kayıtlarıma göre hesapla</button>${a.fsrsW ? '<button class="btn small" id="fsrs-sifirla" type="button">Varsayılana dön</button>' : ''}</span></div>
-    <label class="ayar"><span>Yeni kart sırası<br><span class="small muted">Karışık: aktif ünitelerin hepsinden dağıtarak.</span></span>
-      <select id="ys"><option value="kural-once" ${a.yeniSira === 'kural-once' ? 'selected' : ''}>Önce kural, sonra kalıp ve kelime</option><option value="sirali" ${a.yeniSira === 'sirali' ? 'selected' : ''}>Ünite sırasıyla</option><option value="karisik" ${a.yeniSira === 'karisik' ? 'selected' : ''}>Karışık</option></select></label>
-  </div>
-  <div class="panel">
-    <h2>Çalışma deneyimi</h2>
     <label class="ayar"><span>Cevabı otomatik seslendir<br><span class="small muted" id="ses-durum-yazi">Ses: ${esc(globalThis.sesMotoru ? globalThis.sesMotoru.sesDurumu() : (sirpcaSes?.name || 'Sırpça ses bulunamadı'))}</span></span>
       <input type="checkbox" id="so" ${a.sesOto ? 'checked' : ''}></label>
-    <label class="ayar"><span>Dikte kartları (Slušanje · varsayılan kapalı)<br><span class="small muted">Her kalıp cümlesi ayrıca dinlenip yazılır. Değişince sayfa yenilenir.</span></span>
-      <input type="checkbox" id="dk" ${a.dikte === true ? 'checked' : ''}></label>
-    <label class="ayar"><span>Günlük programda konuşma görevleri<br><span class="small muted">Kapalıyken Bugün planına konuşma/gölgeleme görevi eklenmez; günlük pay her gün dinlemeye ayrılır.</span></span>
-      <input type="checkbox" id="kg" ${a.konusmaGorevi !== false ? 'checked' : ''}></label>
-    <label class="ayar"><span>Anlam kartlarında önce dinle<br><span class="small muted">Sırpça → anlam kartlarında yazı gizli başlar ve cümle seslendirilir; gerekirse “Yazıyı göster”e basarsın. Sessiz modda kapalıdır.</span></span>
-      <input type="checkbox" id="od" ${a.onceDinle !== false ? 'checked' : ''}></label>
-    <label class="ayar"><span>Yeni kelimeyi önce göster<br><span class="small muted">Yeni kelime ve kalıp önce anlamı ve sesiyle tanıtılır, bir kez yazılır; asıl soru birkaç kart sonra gelir.</span></span>
-      <input type="checkbox" id="og" ${a.onceGoster !== false ? 'checked' : ''}></label>
-    <label class="ayar"><span>Kelimelerde çift aşamalı yol (SR → TR → Üretim)<br><span class="small muted">Yeni kelimeler önce hızlı anlama (Sırpça → Türkçe) olarak gelir; S ≥ 7 gün olunca otomatik Türkçe → Sırpça üretime geçer.</span></span>
-      <input type="checkbox" id="ca" ${a.ciftAsama ? 'checked' : ''}></label>
-    <label class="ayar"><span>Kuralda pekiştirme turu</span>
-      <input type="checkbox" id="kt" ${a.kuralTur !== false ? 'checked' : ''}></label>
-    <label class="ayar"><span>Kişisel günlük program<br><span class="small muted">Süre seçimi (10/20/30/60 dk), hedefe göre sıralama ve haftalık öğretmen raporunu açar. Kapatınca klasik akış kullanılır.</span></span>
-      <input type="checkbox" id="kp" ${a.kisiselProgram !== false ? 'checked' : ''}></label>
-    <label class="ayar"><span>Tekrar birikince yeni kartı azalt</span>
-      <input type="checkbox" id="yk" ${a.yukKoruma !== false ? 'checked' : ''}></label>
-    <label class="ayar"><span>Öğrenme yöntemi adımları<br><span class="small muted">Bugün planına ayırt etme, bağlamda kelime, dinleyip anlama, hızlı tur, ön tahmin ve durum görevi ekler. FSRS kayıtlarını değiştirmez.</span></span>
-      <input type="checkbox" id="ya" ${a.yontemAdimlari !== false ? 'checked' : ''}></label>
-    <label class="ayar"><span>Hıza göre puan önerisi<br><span class="small muted">Doğru ve yardımsız cevapta: çok hızlıysan Kolay, yavaşsan İyi önerilir. Son karar yine senin.</span></span>
-      <input type="checkbox" id="ho" ${a.hizOnerisi !== false ? 'checked' : ''}></label>
-    ${globalThis.yzMotoru ? `<label class="ayar"><span>İsteğe bağlı yapay zekâ (varsayılan kapalı)<br><span class="small muted" id="yz-durum-yazi">Yapay zekâ kapalı (varsayılan); tüm pratik ve raporlar yerel çalışır. Anahtar asla tarayıcıda tutulmaz.</span></span>
-      <input type="checkbox" id="yz-etkin" ${globalThis.yzMotoru.etkinMi?.() ? 'checked' : ''}></label>` : ''}
-    ${globalThis.calismaYardim ? `<label class="ayar"><span>Cevap giriş modu (bu cihaz)<br><span class="small muted">Varsayılan: tüm yazılı sorularda kelime taşları. Akıllı Mezuniyet olgun kartları (S ≥ 21g) otomatik klavyeye geçirir.</span></span>
+    ${globalThis.calismaYardim ? `<label class="ayar"><span>Cevap giriş modu<br><span class="small muted">Varsayılan olarak kelime taşları kullanılır.</span></span>
       <select id="gm">${[
         ['tas', 'Kelime taşları (varsayılan)'],
         ['mezuniyet', 'Akıllı Mezuniyet (S < 7g taş → 7–21g zorlu → ≥21g klavye)'],
         ['kademeli', 'Yeni kartlarda kelime taşları (kademeli)'],
         ['klavye', 'Klavye'],
       ].map(([v, ad]) => `<option value="${v}" ${globalThis.calismaYardim.girisModuOku() === v ? 'selected' : ''}>${ad}</option>`).join('')}</select></label>` : ''}
-    ${globalThis.sesMotoru ? globalThis.sesMotoru.ayarPaneliHtml() : ''}
+    <label class="ayar"><span>Konuşma görevleri<br><span class="small muted">Kapalıyken günlük planda konuşma yerine dinleme verilir.</span></span>
+      <input type="checkbox" id="kg" ${a.konusmaGorevi !== false ? 'checked' : ''}></label>
+    <label class="ayar"><span>Tema</span>
+      <select id="ayar-tema">
+        <option value="" ${temaSecim === '' ? 'selected' : ''}>Sistem</option>
+        <option value="light" ${temaSecim === 'light' ? 'selected' : ''}>Açık</option>
+        <option value="dark" ${temaSecim === 'dark' ? 'selected' : ''}>Koyu</option>
+      </select></label>
   </div>
   ${globalThis.senkron ? globalThis.senkron.ayarPaneliHtml() : ''}
   <div class="panel">
-    <h2>Veri ve yedekleme</h2>
-    <p class="small">İçerik: ${D.uniteler.length} ünite · ${D.sira.length} kart. Kayıt: ${D.kayitlar.length} tekrar.</p>
+    <h2>Yedek indir / geri yükle</h2>
+    <p class="small">İçerik: ${D.uniteler.length} ünite · ${D.sira.length} kart · ${D.kayitlar.length} tekrar.</p>
     <p class="small muted">${globalThis.senkron?.pwaModu?.()
-      ? 'Çevrimdışı PWA modu: kayıtlar cihazın IndexedDB deposunda tutulur; GitHub senkronu açıksa bilgisayarlarınla otomatik birleşir.'
-      : 'İçerik <code>icerik/*.md</code> dosyalarından her açılışta okunur; dosyaya satır ekleyip sayfayı yenilemen yeterli. İlerleme <code>ilerleme/</code> klasöründe, her bilgisayar kendi dosyasına yazar.'}</p>
+      ? 'Kayıtlar bu cihazın IndexedDB deposunda tutulur.'
+      : 'İlerleme <code>ilerleme/</code> klasöründe cihaz başına ayrı dosyaya yazılır.'}</p>
     <div class="row">
       <button class="btn" id="yedek-indir">Yedek indir</button>
       <button class="btn" id="yedek-sec">Yedekten geri yükle</button>
@@ -2915,10 +2935,42 @@ function ayarEkran() {
     </div>
     <p id="yedek-durum" class="small muted" role="status"></p>
   </div>
-  <div class="panel">
-    <h2>İçerik kontrolü</h2>
-    ${D.uyarilar.length ? `<div class="uyari">${D.uyarilar.map(esc).join('\n')}</div>` : '<p class="small muted">Sorun yok.</p>'}
-  </div>`;
+  <details class="panel" id="ayar-gelismis"${D.uyarilar.length ? ' open' : ''}>
+    <summary style="cursor:pointer;font-weight:650;font-size:1.05rem;padding:4px 0">Gelişmiş ayarlar${D.uyarilar.length ? ` (${D.uyarilar.length} uyarı)` : ''}</summary>
+    <div style="margin-top:12px">
+      <h2>Tempo ve sıralama</h2>
+      <label class="ayar"><span>Hedef hatırlama oranı<br><span class="small muted">Önerilen değer %90’dır.</span></span>
+        <select id="hd">${[0.85, 0.88, 0.9, 0.92, 0.95].map(x => `<option value="${x}" ${x === a.hedef ? 'selected' : ''}>%${Math.round(x * 100)}</option>`).join('')}</select></label>
+      <div class="ayar"><span>Kişisel FSRS ağırlıkları<br><span class="small muted" id="fsrs-kisisel-yazi">${a.fsrsW ? 'Kendi kayıtlarından hesaplanan ağırlıklar kullanılıyor.' : '1.000 çok günlü tekrardan sonra kişisel ayar yapılabilir.'}</span></span>
+        <span class="row"><button class="btn small" id="fsrs-hesapla" type="button">Kayıtlarıma göre hesapla</button>${a.fsrsW ? '<button class="btn small" id="fsrs-sifirla" type="button">Varsayılana dön</button>' : ''}</span></div>
+      <label class="ayar"><span>Yeni kart sırası<br><span class="small muted">Aktif ünitelerden hangi sırayla kart seçileceğini belirler.</span></span>
+        <select id="ys"><option value="kural-once" ${a.yeniSira === 'kural-once' ? 'selected' : ''}>Önce kural, sonra kalıp ve kelime</option><option value="sirali" ${a.yeniSira === 'sirali' ? 'selected' : ''}>Ünite sırasıyla</option><option value="karisik" ${a.yeniSira === 'karisik' ? 'selected' : ''}>Karışık</option></select></label>
+      <h2 style="margin-top:16px">Çalışma davranışı</h2>
+      <label class="ayar"><span>Dikte kartları<br><span class="small muted">Kalıp cümlelerini dinleyip yazma kartlarını açar ve sayfayı yeniler.</span></span>
+        <input type="checkbox" id="dk" ${a.dikte === true ? 'checked' : ''}></label>
+      <label class="ayar"><span>Anlam kartlarında önce dinle<br><span class="small muted">Sırpça anlam kartlarında yazı gizli başlar ve cümle seslendirilir.</span></span>
+        <input type="checkbox" id="od" ${a.onceDinle !== false ? 'checked' : ''}></label>
+      <label class="ayar"><span>Yeni kelimeyi önce göster<br><span class="small muted">Yeni kelime ve kalıp önce tanıtılıp bir kez yazılır.</span></span>
+        <input type="checkbox" id="og" ${a.onceGoster !== false ? 'checked' : ''}></label>
+      <label class="ayar"><span>Kelimelerde çift aşamalı yol<br><span class="small muted">Yeni kelimeler önce anlama, sonra üretim olarak gelir.</span></span>
+        <input type="checkbox" id="ca" ${a.ciftAsama ? 'checked' : ''}></label>
+      <label class="ayar"><span>Kuralda pekiştirme turu</span>
+        <input type="checkbox" id="kt" ${a.kuralTur !== false ? 'checked' : ''}></label>
+      <label class="ayar"><span>Kişisel günlük program<br><span class="small muted">Süre seçimi ve haftalık raporu etkinleştirir.</span></span>
+        <input type="checkbox" id="kp" ${a.kisiselProgram !== false ? 'checked' : ''}></label>
+      <label class="ayar"><span>Tekrar birikince yeni kartı azalt</span>
+        <input type="checkbox" id="yk" ${a.yukKoruma !== false ? 'checked' : ''}></label>
+      <label class="ayar"><span>Ek alıştırma adımları<br><span class="small muted">Bugün planına kısa bağlam ve ayırt etme alıştırmaları ekler.</span></span>
+        <input type="checkbox" id="ya" ${a.yontemAdimlari !== false ? 'checked' : ''}></label>
+      <label class="ayar"><span>Hıza göre puan önerisi<br><span class="small muted">Doğru ve yardımsız cevapta hıza göre puan önerir.</span></span>
+        <input type="checkbox" id="ho" ${a.hizOnerisi !== false ? 'checked' : ''}></label>
+      ${globalThis.yzMotoru ? `<label class="ayar"><span>İsteğe bağlı yapay zekâ<br><span class="small muted" id="yz-durum-yazi">Yapay zekâ kapalı; tüm özellikler yerel çalışır.</span></span>
+        <input type="checkbox" id="yz-etkin" ${globalThis.yzMotoru.etkinMi?.() ? 'checked' : ''}></label>` : ''}
+      ${globalThis.sesMotoru ? globalThis.sesMotoru.ayarPaneliHtml() : ''}
+      <h2 style="margin-top:16px">İçerik kontrolü</h2>
+      ${D.uyarilar.length ? `<div class="uyari">${D.uyarilar.map(esc).join('\n')}</div>` : '<p class="small muted">Sorun yok.</p>'}
+    </div>
+  </details>`;
   $('#yl').onchange = e => { a.yeniLimit = Math.max(0, parseInt(e.target.value, 10) || 0); ayarKaydet(); };
   $('#yl').oninput = e => { $('#yl-uyari').hidden = !(Number(e.target.value) > 40); };
   $('#hd').onchange = e => { a.hedef = parseFloat(e.target.value); ayarKaydet(); durumuKur(); };
@@ -2990,6 +3042,14 @@ function ayarEkran() {
     };
   }
   if ($('#gm') && globalThis.calismaYardim) $('#gm').onchange = e => globalThis.calismaYardim.girisModuYaz(e.target.value);
+  if ($('#ayar-tema')) $('#ayar-tema').onchange = e => {
+    const v = e.target.value;
+    try {
+      if (v === 'light' || v === 'dark') localStorage.setItem(TEMA_ANAHTAR, v);
+      else localStorage.removeItem(TEMA_ANAHTAR);
+    } catch {}
+    temaUygula(v === 'light' || v === 'dark' ? v : null);
+  };
   $('#dk').onchange = async e => { a.dikte = e.target.checked; ayarKaydet(); if (await ayarYazimi) location.reload(); };
   yedekIslemleriniBagla();
   globalThis.sesMotoru?.ayarPaneliBagla?.(ayarEkran);
