@@ -177,7 +177,7 @@ globalThis.planlayiciMotor = (() => {
     }
     const puanli = [...ilk.values()].filter(l => l.ok);
     if (!puanli.length) return null;
-    const dogru = puanli.filter(l => l.ok === 'dogru' || l.ok === 'biliyorum' || (l.ok === 'oz' && Number(l.r) >= 3)).length;
+    const dogru = puanli.filter(l => globalThis.ortak.basariliMi(l)).length;
     return dogru / puanli.length;
   }
 

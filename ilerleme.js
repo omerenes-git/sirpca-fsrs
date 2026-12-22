@@ -72,7 +72,7 @@ const ilerlemeEkran = (() => {
       const veri = harita.get(g);
       if (!veri) continue;
       veri.toplam++;
-      if (l.ok === 'biliyorum' || l.r >= 3) veri.dogru++;
+      if (globalThis.ortak.basariliMi(l)) veri.dogru++;
       else veri.zor++;
       if (l.ms > 0) veri.ms += l.ms;
     }
@@ -90,7 +90,7 @@ const ilerlemeEkran = (() => {
       const t = Date.parse(l.t);
       if (!(t >= sinir)) continue;
       toplamTekrar++;
-      const ok = bil || l.r >= 3 || l.ok === 'dogru';
+      const ok = globalThis.ortak.basariliMi(l);
       if (ok) basarili++;
       if (!bil) {
         yanitlananTekrar++;
@@ -208,7 +208,7 @@ const ilerlemeEkran = (() => {
       if (!konular.has(id)) konular.set(id, { id, kart, hata: 0, toplam: 0 });
       const k = konular.get(id);
       k.toplam++;
-      if (l.r <= 2) k.hata++;
+      if (!globalThis.ortak.basariliMi(l)) k.hata++;
     }
     return [...konular.values()].filter(k => k.hata)
       .sort((a, b) => b.hata - a.hata || b.hata / b.toplam - a.hata / a.toplam).slice(0, 3)

@@ -371,7 +371,7 @@ globalThis.studyoMotor = (() => {
       const t = Date.parse(l.t);
       if (!(t >= sinir30) || l.ok === 'biliyorum') continue;
       son30Yanit++;
-      if (l.ok === 'dogru' || l.ok === 'harf' || (l.ok === 'oz' && l.r >= 3)) son30Dogru++;
+      if (globalThis.ortak.basariliMi(l)) son30Dogru++;
       if (l.ok === 'bos') son30Bos++;
     }
 
