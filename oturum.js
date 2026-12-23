@@ -2774,6 +2774,7 @@ function oturumBitti() {
     ${oneri ? `<p class="small muted">Sıradaki pratik · ${esc(oneri.baslik)}</p>` : ''}
     <div class="row" style="justify-content:center">
       ${sonBitenOturum ? '<button class="btn" id="bitti-geri-al" type="button">' + IKON.geriAl + ' Son kartı geri al</button>' : ''}
+      ${globalThis.kocMotoru && ozet.takilan.length ? '<button class="btn" id="koc-oturum" type="button">Hatalarımı koça sor</button>' : ''}
       ${oneri ? `<button class="btn primary" id="oturum-pratik">Bu konudan ${oneri.sorular.length} soru çöz</button>` : ''}
       <button class="btn${oneri ? '' : ' primary'}" id="ana">Bugün’e dön</button>
     </div>
@@ -2782,6 +2783,7 @@ function oturumBitti() {
     btn.onclick = () => seslendir(btn.dataset.ozetSes);
   });
   $('#ana').onclick = () => ekranGoster('ana');
+  $('#koc-oturum')?.addEventListener('click', () => globalThis.kocMotoru.ac('Bugünkü hatalarımın ortak nedenleri ne?'));
   $('#bitti-geri-al')?.addEventListener('click', bittiGeriAl);
   if (oneri) $('#oturum-pratik').onclick = () => pratikBaslat(oneri.sorular, oneri.baslik, 'ana');
 }
