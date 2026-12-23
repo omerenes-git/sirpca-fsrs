@@ -129,95 +129,46 @@ const ilerlemeEkran = (() => {
     return { toplam: kartlar.length, kalan, hiz, gunSayisi, satirlar };
   }
 
-  // Bir günün sonuna kadar görülmüş kart sayısı; bugünkü değer her zaman şu anki toplamdır.
-  function gorulmeGecmisi(kartlar) {
-    const b = bugun(), hedef = new Set(kartlar.filter(k => kartDurumu(k) !== 'yeni').map(k => k.id)), ilk = new Map();
-    for (const l of D.kayitlar) {
-      const g = gunNo(Date.parse(l.t));
-      if (l.ok === 'oge_biliyorum' || !Number.isFinite(g) || !hedef.has(l.c)) continue;
-      ilk.set(l.c, Math.min(ilk.get(l.c) ?? b, g));
-    }
-    const gunler = [...ilk.values()].sort((a, c) => a - c), tarihsiz = hedef.size - gunler.length;
-    const f = g => tarihsiz + gunler.filter(x => x <= g).length;
-    f.ilk = gunler.length ? b - gunler[0] : 0;
-    return f;
-  }
-
-  // Yatay eksen gün (0 = bugün), dikey eksen görülen kart. Uzak tahmin yakındakini ezmesin diye ufuk sınırlıdır.
-  function yolOlcegi(t, gunluk, ilkGun, en) {
-    const plan = Math.ceil(t.kalan / gunluk), gidisat = t.hiz ? Math.ceil(t.kalan / t.hiz) : null;
-    const ufuk = Math.max(1, gidisat === null ? plan : Math.min(Math.max(gidisat, plan), Math.ceil(2.5 * Math.min(gidisat, plan))));
-    const geri = ilkGun ? Math.min(ilkGun + 1, Math.max(14, Math.round(ufuk * 0.45))) : 0;
-    const boy = en > 520 ? 290 : 230, sol = 6, sag = 10, ust = 30, alt = 26;
-    return {
-      en, boy, ust, taban: boy - alt, ufuk, geri, plan, gidisat,
-      x: g => sol + (g + geri) / (ufuk + geri) * (en - sol - sag),
-      y: n => boy - alt - n / t.toplam * (boy - alt - ust),
-      gun: px => Math.round((px - sol) / (en - sol - sag) * (ufuk + geri) - geri),
-    };
-  }
-
   const tarihYaz = (g, ay = 'short', yil = 'numeric') => new Date(gunBasi(bugun() + g)).toLocaleDateString('tr-TR', { day: 'numeric', month: ay, ...(yil ? { year: yil } : {}) });
   const uzakMi = g => g > 3650;
 
-  function yolGrafigi(t, gunluk, gecmis, o) {
-    const b = bugun(), gorulen = t.toplam - t.kalan, n = v => v.toFixed(1);
-    const nokta = (g, k) => `${n(o.x(g))},${n(o.y(k))}`;
-    const gecmisNokta = [];
-    for (let g = -o.geri; g <= 0; g++) gecmisNokta.push(nokta(g, gecmis(b + g)));
-    const son = hiz => { const g = Math.min(o.ufuk, t.kalan / hiz); return [g, gorulen + hiz * g]; };
-    // Aynı kart sayısında biten seviyeler tek çizgide birleşir.
-    const esikler = new Map();
-    for (const s of t.satirlar) if (s.kalan) esikler.set(s.kalan, [...(esikler.get(s.kalan) || []), s.sv]);
-    const izgara = [...esikler].map(([kalan, sv]) => {
-      const y = o.y(gorulen + kalan);
-      return `<line class="ilr-yol-izgara" x1="0" x2="${o.en}" y1="${n(y)}" y2="${n(y)}"/><text class="ilr-yol-yazi" x="2" y="${n(y - 6)}">${sv.join(', ')} sonu</text>`;
-    }).join('');
-    const bugunX = o.x(0), aylar = [], ilkAy = new Date(gunBasi(b - o.geri));
-    for (let i = 1; i < 240; i++) {
-      const d = new Date(ilkAy.getFullYear(), ilkAy.getMonth() + i, 1), g = gunNo(d.getTime() + 12 * 36e5) - b;
-      if (g > o.ufuk) break;
-      const x = o.x(g);
-      if (Math.abs(x - bugunX) < 44 || x < 14 || x > o.en - 18 || (aylar.length && x - aylar.at(-1).x < 46)) continue;
-      aylar.push({ x, ad: d.toLocaleDateString('tr-TR', d.getMonth() ? { month: 'short' } : { month: 'short', year: '2-digit' }) });
+  // Yolun üstündeki seviye durakları (yer: yolun yüzdesi). Aynı yerde bitenler birleşir;
+  // kısa yolda (pay: panel eninin yüzdesi) sonrakine binecek durak gizlenir, bitiş hep kalır.
+  function yolDuraklari(satirlar, pay) {
+    const duraklar = [], toplam = satirlar.at(-1).kalan;
+    for (const s of satirlar) {
+      if (!s.kalan) continue;
+      const yer = 100 * s.kalan / toplam;
+      if (duraklar.at(-1)?.yer === yer) duraklar.at(-1).sv += `, ${s.sv}`;
+      else duraklar.push({ sv: s.sv, yer });
     }
-    const noktalar = (hiz, sinif) => [...esikler.keys()].map(kalan => [Math.ceil(kalan / hiz), kalan]).filter(([g]) => g <= o.ufuk)
-      .map(([g, kalan]) => `<circle class="${sinif}" cx="${n(o.x(g))}" cy="${n(o.y(gorulen + kalan))}" r="5"/>`).join('');
-    // Bitiş tarihleri uçlara yazılır; sığmayan ikincisi yalnız tabloda kalır.
-    let bos = 0;
-    const uclar = [o.plan, o.gidisat].filter(g => g !== null && g <= o.ufuk).sort((a, c) => a - c).map(g => {
-      const x = Math.min(o.en - 1, o.x(g) + 6);
-      if (x - 82 < bos) return '';
-      bos = x;
-      return `<text class="ilr-yol-uc" text-anchor="end" x="${n(x)}" y="13">${tarihYaz(g)}</text>`;
-    }).join('');
-    const [pg, pk] = son(gunluk), gd = t.hiz ? son(t.hiz) : null;
-    return `<svg class="ilr-yol" viewBox="0 0 ${o.en} ${o.boy}" width="${o.en}" height="${o.boy}" role="slider" tabindex="0" aria-label="Görülen kart sayısının geçmişi ve bitiş tahminleri; günler oklarla gezilir" aria-valuemin="${-o.geri}" aria-valuemax="${o.ufuk}" aria-valuenow="0" aria-valuetext="Bugün: ${sayi.format(gorulen)} kart görüldü">
-      ${izgara}<line class="ilr-yol-taban" x1="0" x2="${o.en}" y1="${o.taban}" y2="${o.taban}"/>
-      ${o.geri ? `<line class="ilr-yol-bugun" x1="${n(bugunX)}" x2="${n(bugunX)}" y1="${n(o.y(gorulen))}" y2="${o.taban}"/>` : ''}
-      <g class="ilr-yol-cizgi">
-        ${o.geri ? `<polygon class="ilr-yol-alan" points="${nokta(-o.geri, 0)} ${gecmisNokta.join(' ')} ${nokta(0, 0)}"/>` : ''}
-        <polyline class="ilr-yol-plan" points="${nokta(0, gorulen)} ${nokta(pg, pk)}"/>
-        ${gd ? `<polyline class="ilr-yol-gidisat" points="${nokta(0, gorulen)} ${nokta(...gd)}"/>` : ''}
-        ${o.geri ? `<polyline class="ilr-yol-gecmis" points="${gecmisNokta.join(' ')}"/>` : ''}
-        ${noktalar(gunluk, 'n-plan')}${t.hiz ? noktalar(t.hiz, 'n-gidisat') : ''}
-        <circle class="n-bugun" cx="${n(bugunX)}" cy="${n(o.y(gorulen))}" r="6"/>
-      </g>
-      ${uclar}<line class="ilr-yol-imlec" x1="0" x2="0" y1="${o.ust}" y2="${o.taban}" visibility="hidden"/>
-      <text class="ilr-yol-yazi guclu" text-anchor="${bugunX < 24 ? 'start' : 'middle'}" x="${n(bugunX < 24 ? 2 : bugunX)}" y="${o.boy - 8}">Bugün</text>
-      ${aylar.map(a => `<text class="ilr-yol-yazi" text-anchor="middle" x="${n(a.x)}" y="${o.boy - 8}">${a.ad}</text>`).join('')}
-    </svg>`;
+    let sinir = Infinity;
+    return duraklar.reverse().filter(d => {
+      if ((sinir - d.yer) * pay / 100 < 7.5) return false;
+      sinir = d.yer;
+      return true;
+    }).reverse();
   }
 
-  // Sürgüyle değişen iki parça: üstte tarih ve grafik, sürgünün altında tablo.
-  function bitisGovde(t, gunluk, gecmis, o) {
-    const ana = o.gidisat ?? o.plan, fark = o.gidisat === null ? 0 : o.gidisat - o.plan;
-    return `<div class="ilr-bitis-bas">
-        <p class="ilr-bitis-tarih"><span>${o.gidisat === null ? `Günde ${sayi.format(gunluk)} yeni kartla biter` : 'Bu gidişle biter'}</span><b>${uzakMi(ana) ? '10 yıldan sonra' : tarihYaz(ana, 'long')}</b></p>
-        ${o.gidisat === null ? '' : `<p class="ilr-bitis-fark">${fark ? `Günde ${sayi.format(gunluk)} yeni kartla <b>${sayi.format(Math.abs(fark))} gün ${fark > 0 ? 'erken' : 'geç'}</b> biter.` : `Günde ${sayi.format(gunluk)} yeni kartla da aynı gün biter.`}</p>`}
-      </div>
-      ${yolGrafigi(t, gunluk, gecmis, o)}
-      <p class="ilr-bilgi" id="ilr-yol-bilgi">${YOL_IPUCU}</p>`;
+  // Tek hız için yol: uzunluğu gün sayısıyla orantılı, kısa olan daha erken biter.
+  function yolSatiri(t, sinif, baslik, gunler, ek, enUzun) {
+    const son = gunler.at(-1), pay = Math.max(3, 100 * son / enUzun);
+    const etiket = t.satirlar.map((x, i) => `${x.sv} ${x.kalan ? tarihYaz(gunler[i]) : 'bitti'}`).join(', ');
+    const duraklar = yolDuraklari(t.satirlar, pay), bugunSigar = duraklar[0].yer * pay / 100 >= 16;
+    return `<div class="ilr-yol ${sinif}">
+        <p class="ilr-yol-bas"><span>${baslik}</span><b>${uzakMi(son) ? '10 yıldan sonra' : tarihYaz(son, 'long')}</b></p>
+        <p class="ilr-yol-sure"><b>${sayi.format(son)} gün</b>${ek ? `<span>${ek}</span>` : ''}</p>
+        <div class="ilr-yol-ray" role="img" aria-label="${etiket}" style="--u:${pay.toFixed(1)}%"><div class="ilr-yol-dolu"><i class="bas">${bugunSigar ? '<span>Bugün</span>' : ''}</i>${duraklar.map(d => `<i style="left:${d.yer.toFixed(1)}%"><span>${d.sv}</span></i>`).join('')}</div></div>
+      </div>`;
+  }
+
+  // Sürgüyle değişen iki parça: üstte yollar, sürgünün altında tablo.
+  function bitisGovde(t, gunluk) {
+    const plan = t.satirlar.map(x => Math.ceil(x.kalan / gunluk)), gidisat = t.hiz ? t.satirlar.map(x => x.gidisat) : null;
+    const enUzun = Math.max(plan.at(-1), gidisat?.at(-1) || 0), fark = gidisat ? gidisat.at(-1) - plan.at(-1) : 0;
+    const ek = !gidisat ? '' : fark ? `${sayi.format(Math.abs(fark))} gün daha ${fark > 0 ? 'erken' : 'geç'}` : 'aynı gün';
+    return `${gidisat ? yolSatiri(t, 'y-gidisat', `Bu gidişle, günde ${sayi.format(t.hiz)} yeni kartla`, gidisat, '', enUzun) : ''}
+      ${yolSatiri(t, 'y-plan', `Günde ${sayi.format(gunluk)} yeni kartla`, plan, ek, enUzun)}`;
   }
 
   function bitisTablosu(t, gunluk) {
@@ -227,30 +178,27 @@ const ilerlemeEkran = (() => {
         <tbody>${t.satirlar.map(x => `<tr><th scope="row">${x.sv}<span>${x.buSeviye ? `${sayi.format(x.buSeviye)} kart` : 'hepsi görüldü'}</span></th><td>${hucre(x.gidisat, x.kalan)}</td><td>${hucre(plan(x), x.kalan)}</td></tr>`).join('')}</tbody></table>
       <p class="small muted">Tarihler bütün yeni kartları ilk kez görmüş olacağın gündür; tekrarlar sonra da sürer.${sinir < gunluk ? ` Günlük yeni kart sınırın şu an ${sayi.format(sinir)}; günde ${sayi.format(gunluk)} kart için Ayarlar’dan yükseltmen gerekir.` : ''}</p>`;
   }
-  const YOL_IPUCU = 'O günü görmek için grafiğe dokun.';
 
-  function bitisBolumu(en) {
+  function bitisBolumu() {
     const kayitli = D.ayar.tahminYeniGunluk;
     let gunluk = Number.isInteger(kayitli) && kayitli >= 1 && kayitli <= 500 ? kayitli : 40;
     const t = bitisTahmini(gunluk);
     if (!t.toplam) return { html: '', bagla() {} };
     if (!t.kalan) return { html: '<section class="panel"><h2>Müfredatın bitişi</h2><p><b>Müfredattaki bütün kartları gördün.</b> Artık tekrarlarla pekiştiriyorsun.</p></section>', bagla() {} };
-    const gecmis = gorulmeGecmisi(D.sira.filter(k => seviye(k.unite?.no) && !pasifMi(k)));
-    let o = yolOlcegi(t, gunluk, gecmis.ilk, en);
     const ust = Math.max(100, gunluk), surguYeri = n => (100 * (n - 1) / (ust - 1)).toFixed(1) + '%';
     const html = `<section class="panel" id="ilr-bitis">
       <h2>Müfredatın bitişi</h2>
-      <div id="ilr-bitis-govde" class="ilk">${bitisGovde(t, gunluk, gecmis, o)}</div>
+      <p class="ilr-bitis-kalan"><b>${sayi.format(t.toplam - t.kalan)}</b> kart gördün, <b>${sayi.format(t.kalan)}</b> kart kaldı.</p>
+      <div id="ilr-bitis-govde" class="ilk">${bitisGovde(t, gunluk)}</div>
       <div class="ilr-gunluk"><label for="ilr-gunluk">Günde kaç yeni kart görsem?</label><output id="ilr-gunluk-deger" for="ilr-gunluk">${gunluk}</output>
         <input id="ilr-gunluk" type="range" min="1" max="${ust}" step="1" value="${gunluk}" style="--p:${surguYeri(gunluk)}"></div>
       <div id="ilr-bitis-tablo">${bitisTablosu(t, gunluk)}</div>
-      <p class="small muted">${t.hiz ? `Son ${t.gunSayisi} günün ortalaması: günde <b>${sayi.format(t.hiz)}</b> yeni kart.${t.gunSayisi < 7 ? ' Henüz az gün var, tahmin kabadır.' : ''}`
+      <p class="small muted">${t.hiz ? `Bu gidiş, son ${t.gunSayisi} günün ortalamasıdır: günde <b>${sayi.format(t.hiz)}</b> yeni kart.${t.gunSayisi < 7 ? ' Henüz az gün var, tahmin kabadır.' : ''}`
         : t.gunSayisi ? `Son ${t.gunSayisi} günde yeni kart görmedin; bu gidişle bitiş tarihi çıkmıyor.` : 'Çalışmaya başlayınca kendi hızına göre tahmin burada görünecek.'}</p>
     </section>`;
     const bagla = () => {
       const govde = $('#ilr-bitis-govde'), giris = $('#ilr-gunluk');
       if (!govde || !giris) return;
-      const ciz = () => { o = yolOlcegi(t, gunluk, gecmis.ilk, en); govde.innerHTML = bitisGovde(t, gunluk, gecmis, o); };
       const oku = e => { const n = Number(e.target.value); return Number.isInteger(n) && n >= 1 && n <= 500 ? n : null; };
       giris.oninput = e => {
         const n = oku(e);
@@ -259,45 +207,10 @@ const ilerlemeEkran = (() => {
         govde.classList?.remove('ilk');
         $('#ilr-gunluk-deger').textContent = String(n);
         giris.style?.setProperty?.('--p', surguYeri(n));
-        ciz();
+        govde.innerHTML = bitisGovde(t, n);
         $('#ilr-bitis-tablo').innerHTML = bitisTablosu(t, n);
       };
       giris.onchange = e => { const n = oku(e); if (n !== null) { D.ayar.tahminYeniGunluk = n; ayarKaydet(); } };
-      const gunGoster = (svg, gun) => {
-        const g = Math.max(-o.geri, Math.min(o.ufuk, gun));
-        const gorulen = t.toplam - t.kalan, k = hiz => sayi.format(Math.min(t.toplam, Math.round(gorulen + hiz * g)));
-        const imlec = svg.querySelector('.ilr-yol-imlec'), x = o.x(g).toFixed(1);
-        imlec.setAttribute('x1', x); imlec.setAttribute('x2', x); imlec.setAttribute('visibility', 'visible');
-        const bilgi = g <= 0 ? `${sayi.format(gecmis(bugun() + g))} kart görmüştün`
-          : `${t.hiz ? `bu gidişle ${k(t.hiz)}, ` : ''}günde ${sayi.format(gunluk)} ile ${k(gunluk)} kart`;
-        svg.setAttribute('aria-valuenow', g);
-        svg.setAttribute('aria-valuetext', `${tarihYaz(g)}: ${bilgi}`);
-        $('#ilr-yol-bilgi').innerHTML = `<b>${tarihYaz(g)}</b> ${bilgi}`;
-      };
-      const goster = e => {
-        const svg = e.target.closest?.('.ilr-yol');
-        if (svg) gunGoster(svg, o.gun(e.clientX - svg.getBoundingClientRect().left));
-      };
-      govde.onkeydown = e => {
-        const svg = e.target.closest?.('.ilr-yol'), g = Number(svg?.getAttribute('aria-valuenow')) || 0;
-        const yeni = { ArrowRight: g + 1, ArrowUp: g + 1, ArrowLeft: g - 1, ArrowDown: g - 1, PageUp: g + 30, PageDown: g - 30, Home: -o.geri, End: o.ufuk }[e.key];
-        if (!svg || yeni === undefined) return;
-        e.preventDefault();
-        gunGoster(svg, yeni);
-      };
-      govde.onpointerdown = goster;
-      govde.onpointermove = goster;
-      govde.onpointerleave = e => {
-        if (e.pointerType === 'touch') return;
-        govde.querySelector('.ilr-yol-imlec')?.setAttribute('visibility', 'hidden');
-        if ($('#ilr-yol-bilgi')) $('#ilr-yol-bilgi').textContent = YOL_IPUCU;
-      };
-      if (typeof ResizeObserver === 'function') new ResizeObserver((_, gozcu) => {
-        // Ekrandan çıkınca boyut 0'a iner ve gözcü bir kez daha çağrılır; o anda bırakılır.
-        if (!govde.isConnected) { gozcu.disconnect(); return; }
-        const yeni = Math.floor(govde.clientWidth);
-        if (yeni > 0 && yeni !== en) { en = yeni; ciz(); }
-      }).observe(govde);
     };
     return { html, bagla };
   }
@@ -525,7 +438,7 @@ const ilerlemeEkran = (() => {
       </details>
     </section>` : '';
 
-    const appEl = $('#app'), bitis = bitisBolumu(Math.max(260, (appEl.clientWidth || 374) - 50));
+    const appEl = $('#app'), bitis = bitisBolumu();
     appEl.innerHTML = `<div id="ilerleme-sayfasi">
       <section class="panel">
         <h1 class="ekran-baslik" style="margin-bottom:8px">İlerleme</h1>
@@ -750,7 +663,7 @@ const ilerlemeEkran = (() => {
       }
     });
   };
-  f.yardimci = { seviye, sulukKartlar, konuSorulari, siradakiUnite, gunlukAktivite, calismaMetrikleri, bitisTahmini, gorulmeGecmisi, yolOlcegi };
+  f.yardimci = { seviye, sulukKartlar, konuSorulari, siradakiUnite, gunlukAktivite, calismaMetrikleri, bitisTahmini, yolDuraklari };
   return f;
 })();
 globalThis.ilerlemeEkran = ilerlemeEkran;
