@@ -329,13 +329,13 @@ const ilerlemeEkran = (() => {
       if (!globalThis.ortak.basariliMi(l)) k.hata++;
     }
     return [...konular.values()].filter(k => k.hata)
-      .sort((a, b) => b.hata - a.hata || b.hata / b.toplam - a.hata / a.toplam).slice(0, 3)
-      .map(k => ({ ...k, ad: `${uniteEtiketi(k.kart.unite)} · ${k.kart.baslik || TUR_AD[k.kart.tur]}`, sorular: konuSorulari(k.kart) }));
+      .sort((a, b) => b.hata - a.hata || b.hata / b.toplam - a.hata / a.toplam)
+      .map(k => ({ ...k, ad: `${uniteEtiketi(k.kart.unite)} · ${k.kart.baslik || TUR_AD[k.kart.tur]}`, sorular: konuSorulari(k.kart) })).filter(k => k.sorular.length).slice(0, 3);
   }
 
   function konuSorulari(kart, adet = 5) {
     const kaynak = kart.tur === 'kural' ? [kart] : kart.unite.kartlar.filter(c => c.tur === kart.tur);
-    return kaynak.flatMap(k => k.ogeler.map(oge => ({ kart: k, oge, son: D.durum.get(k.id)?.ogeSon?.[oge.id] ?? -Infinity })))
+    return kaynak.filter(k => !D.durum.get(k.id)?.kapali).flatMap(k => k.ogeler.filter(oge => !D.ogeBilinen.get(k.id)?.has(oge.id)).map(oge => ({ kart: k, oge, son: D.durum.get(k.id)?.ogeSon?.[oge.id] ?? -Infinity })))
       .sort((a, b) => a.son - b.son).slice(0, adet);
   }
 
@@ -344,7 +344,7 @@ const ilerlemeEkran = (() => {
   }
 
   function sulukKartlar(kartlar, esik = 4) {
-    return kartlar.filter(k => (D.durum.get(k.id)?.unutma || 0) >= esik)
+    return kartlar.filter(k => (D.durum.get(k.id)?.unutma || 0) >= esik && !D.durum.get(k.id).kapali)
       .sort((a, b) => D.durum.get(b.id).unutma - D.durum.get(a.id).unutma);
   }
 

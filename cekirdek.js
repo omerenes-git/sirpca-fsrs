@@ -555,6 +555,7 @@ function kayitUygula(l) {
       sonPuan: 4,
       vade: gunBasi(gunNo(t) + aralik),
       biliyorum: !st ? true : !!st.biliyorum,
+      kapali: true, // son söz "biliyorum": vadesi gelene dek ek pratikte de sorulmaz
       ogeSon: st?.ogeSon || {},
       ogePuan: st?.ogePuan || {},
       sonOgeId: st?.sonOgeId,
@@ -571,7 +572,7 @@ function kayitUygula(l) {
   const aralik = g === 1 || adim ? 0 : araliklar(st || null, st ? gunNo(t) - gunNo(st.son) : 0, bulanikTohum(l.c, st))[g - 2];
   if (!st) { st = { ...FSRS.adim(null, g), tekrar: 0, unutma: 0, ilk: t, son: t, ogeSon: {}, ogePuan: {} }; }
   else { Object.assign(st, FSRS.adim(st, g, gunNo(t) - gunNo(st.son))); if (g === 1) st.unutma++; }
-  st.tekrar++; st.son = t; st.sonPuan = g;
+  st.tekrar++; st.son = t; st.sonPuan = g; st.kapali = false;
   st.vade = g === 1 ? t + 10 * DK : adim ? t + OGRENME_ADIMI_DK * DK : gunBasi(gunNo(t) + aralik);
   if (l.i != null) {
     st.ogeSon[l.i] = t;

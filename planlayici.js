@@ -1159,7 +1159,7 @@ globalThis.planlayiciMotor = (() => {
       const key = `${kart.id}#${oge.id}`;
       if (son7Gorulen.has(key) || haricSet.has(key)) return false;
       // "Bu soruyu biliyorum" ile havuzdan çıkarılan soru aktarım/kalıcılıkta da gelmez.
-      if (D?.ogeBilinen?.get?.(kart.id)?.has?.(oge.id)) return false;
+      if (D?.ogeBilinen?.get?.(kart.id)?.has?.(oge.id) || D?.durum?.get?.(kart.id)?.kapali) return false;
       if (kalipAnahtar && !hedefKalipOgeUygunMu(kart, oge, kalipAnahtar, motor)) return false;
       return true;
     });
@@ -1319,6 +1319,13 @@ globalThis.planlayiciMotor = (() => {
     const norm = motor.kayitlariNormalizeEt ? motor.kayitlariNormalizeEt(aktifKayitlar, D.iptalIdler) : aktifKayitlar;
     const kartMap = kartHaritasiYap(D);
     const gruplar = new Map();
+    // Aslına "biliyorum" denen soru kopyalanmaz. Durum henüz kurulmadığı için kayıtlardan okunur.
+    const bilinenOge = new Set(), sonKayit = new Map();
+    for (const k of norm) {
+      if (!k?.c) continue;
+      if (k.ok === 'oge_biliyorum') bilinenOge.add(`${k.c}#${motor.kayitOgeDegeri ? motor.kayitOgeDegeri(k) : String(k.i ?? '0')}`);
+      else if (!sonKayit.has(k.c) || Date.parse(k.t) >= sonKayit.get(k.c).t) sonKayit.set(k.c, { t: Date.parse(k.t), ok: k.ok });
+    }
     for (const k of norm) {
       if (!k || typeof k.c !== 'string' || k.c.startsWith(OTO_HATA_ONEK)) continue;
       if (k.ok === 'dogru' || k.ok === 'biliyorum' || k.ok === 'oge_biliyorum' || k.ok === 'geri' || k.ok === 'oz') continue;
@@ -1353,10 +1360,12 @@ globalThis.planlayiciMotor = (() => {
       for (const h of [...liste].reverse()) {
         if (gorulen.has(h.ogeAnahtar)) continue;
         gorulen.add(h.ogeAnahtar);
+        if (bilinenOge.has(h.ogeAnahtar) || sonKayit.get(h.kart.id)?.ok === 'biliyorum') continue;
         // İtiraz ("Cevabım da doğru") asıl soruya gidebilsin diye kaynak korunur.
         ogeler.push({ ...h.oge, id: h.ogeAnahtar, kaynak: { dosya: h.kart.unite?.dosya || '', kart: h.kart.id, oge: h.oge.id } });
         if (ogeler.length >= enCokOge) break;
       }
+      if (!ogeler.length) continue;
       const baslik = detay.baslik || detay.kural || kalipAnahtar;
       sonuc.push({
         id: OTO_HATA_ONEK + kisaOzet(kalipAnahtar),

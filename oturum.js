@@ -773,6 +773,14 @@ function yildizButonHtml(kartId, kucuk = false) {
   const acik = yildizliMi(kartId);
   return `<button class="btn${kucuk ? ' small' : ''}" id="yildiz" type="button" aria-pressed="${acik ? 'true' : 'false'}">${acik ? '★ Zor listemde' : '☆ Zor listeme ekle'}</button>`;
 }
+// "Biliyorum" denen kart zor listeden de çıkar; Geri al için önceki hâli o.geriAl'a yazılır.
+function bilineniZorListedenCikar(o, kart) {
+  if (!yildizliMi(kart.id)) return;
+  (o.geriAl.yildizOnce ??= []).push({ id: kart.id, ogeId: D.yildizOge?.[kart.id] ?? null });
+  D.ayar.yildizKelime = D.ayar.yildizKelime.filter(x => x !== kart.id);
+  yildizOgeKaydet(kart.id, null);
+  ayarKaydet();
+}
 function yildizDegistir(kartId, btn = $('#yildiz'), ogeId = null) {
   if (!kartId || typeof kartId !== 'string') return;
   const mevcut = Array.isArray(D.ayar.yildizKelime) ? D.ayar.yildizKelime.filter(x => typeof x === 'string') : [];
@@ -2435,6 +2443,7 @@ function soruyuBiliyorum(hedefKart = null, hedefOge = null) {
   kayitUygula(kayit);
   kaydet(kayit);
   o.geriAl.eklenenIdler.push(kayit.id);
+  if (kalanSayi === 0 || String(D.yildizOge?.[kart.id]) === String(oge.id)) bilineniZorListedenCikar(o, kart);
   if (kalanSayi === 0) {
     // Konudaki bütün sorular tek tek bilindi: kart da kapanır ki bilinen sorular vadesi gelince geri dönmesin.
     o.geriAl.eklenenIdler.push(biliniyorKaydet(kart, oge).id);
@@ -2519,6 +2528,7 @@ function zatenBiliyorum(hedefKart = null, hedefOge = null, secenek = {}) {
   const ms = a && a.kart === kart ? simdi - a.basla : 0;
   const kayit = biliniyorKaydet(kart, oge, ms);
   o.geriAl.eklenenIdler.push(kayit.id);
+  bilineniZorListedenCikar(o, kart);
   o.yapilan++;
   if (!o.ilkCevaplar.has(kart.id)) o.ilkCevaplar.set(kart.id, { kart, oge, kod: 'dogru' });
   o.sonOge[kart.id] = oge.id;
@@ -2531,6 +2541,7 @@ function zatenBiliyorum(hedefKart = null, hedefOge = null, secenek = {}) {
       const ikizOge = ikiz.ogeler[0];
       const ikizKayit = biliniyorKaydet(ikiz, ikizOge);
       o.geriAl.eklenenIdler.push(ikizKayit.id);
+      bilineniZorListedenCikar(o, ikiz);
       oturumAdimCikar(o, ikiz, { tumunu: true });
       ikizKaydedildi = true;
     }
@@ -2649,6 +2660,11 @@ function sonKaydiGeriAl() {
   // Yöntem adımları aynı adımda etkin durumu yeniden kullanır; geri alınan adım temiz başlasın.
   if (o.aktif?.ekPratik) o.aktif = null;
   ekPratikOncesiniYukle(g.ekPratikOnce);
+  if (g.yildizOnce?.length) {
+    D.ayar.yildizKelime = [...new Set([...(D.ayar.yildizKelime || []), ...g.yildizOnce.map(x => x.id)])];
+    for (const x of g.yildizOnce) if (x.ogeId != null) yildizOgeKaydet(x.id, x.ogeId);
+    ayarKaydet();
+  }
   if (o.planli) yarimOturumKaydet(o);
   toast('Son işlem geri alındı');
   window.scrollTo(0, 0);

@@ -133,6 +133,7 @@ globalThis.yontemMotoru = (() => {
 
   function enEskiOgeler(D, kart, adet, dinlenen = null) {
     const st = durumAl(D, kart.id);
+    if (st?.kapali) return [];
     const bilinen = D?.ogeBilinen?.get?.(kart.id);
     return (kart.ogeler || [])
       .filter(o => !bilinen?.has?.(o.id) && !dinlenen?.has?.(`${kart.id}#${o.id}`))
@@ -244,7 +245,7 @@ globalThis.yontemMotoru = (() => {
     for (const k of D?.sira || []) {
       if (k?.tur !== 'kelime' || pasifMi(D, k) || haricKartIds?.has?.(k.id)) continue;
       const st = durumAl(D, k.id);
-      if (!st || !(Number(st.S) >= 7) || dinlenen.has(`${k.id}#${k.ogeler?.[0]?.id}`)) continue;
+      if (!st || st.kapali || !(Number(st.S) >= 7) || dinlenen.has(`${k.id}#${k.ogeler?.[0]?.id}`)) continue;
       adaylar.push({ k, st });
     }
     // En uzun süredir görülmeyen olgun kelimeler önce (bağlam tekrarı unutulmaya yakın olana).
@@ -300,7 +301,7 @@ globalThis.yontemMotoru = (() => {
       if (!k || !['kelime', 'kalip'].includes(k.tur) || pasifMi(D, k) || haricKartIds?.has?.(k.id)) continue;
       if (!Number.isInteger(k.unite?.no)) continue;
       const st = durumAl(D, k.id);
-      if (!st || !(Number(st.S) >= 14) || (Number(st.tekrar) || 0) < 2 || Number(st.sonPuan) === 1) continue;
+      if (!st || st.kapali || !(Number(st.S) >= 14) || (Number(st.tekrar) || 0) < 2 || Number(st.sonPuan) === 1) continue;
       const oge = k.ogeler?.[0];
       if (!oge?.cevap || oge.tip === 'tanima' || dinlenen.has(`${k.id}#${oge.id}`)) continue;
       adaylar.push({ k, oge, no: k.unite.no, uzunluk: [...String(oge.cevap)].length });
