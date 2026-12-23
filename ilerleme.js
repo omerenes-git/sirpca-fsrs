@@ -8,6 +8,7 @@ const ilerlemeEkran = (() => {
   const SON_GUN = 14;
   const sayi = new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 1 });
   const GUN_KISA = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
+  const GUN_UZUN = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
 
   function seviye(no) {
     if (no === null || no === undefined || no < 0) return null; // hatalarim.md (Kişisel)
@@ -38,15 +39,6 @@ const ilerlemeEkran = (() => {
   }
 
   const yuzde = (a, b) => b ? '%' + sayi.format(100 * a / b) : '—';
-  const genislik = (a, b) => (b ? 100 * a / b : 0).toFixed(1) + '%';
-
-  function cubuk(t, etiket) {
-    return `<div class="prog" role="progressbar" aria-label="${esc(etiket)}" aria-valuemin="0" aria-valuemax="${t.kart || 1}" aria-valuenow="${t.goruldu}">
-      <i style="width:${genislik(t.olgun, t.kart)};background:var(--ok)"></i>
-      <i style="width:${genislik(t.goruldu - t.olgun, t.kart)};background:var(--acc);opacity:.55"></i>
-    </div>`;
-  }
-
   function gunlukAktivite(kayitlar, gunSayisi = 14, simdi = Date.now()) {
     const b = gunNo(simdi);
     const harita = new Map();
@@ -137,26 +129,192 @@ const ilerlemeEkran = (() => {
     return { toplam: kartlar.length, kalan, hiz, gunSayisi, satirlar };
   }
 
-  function bitisHtml() {
-    const kayitli = D.ayar.tahminYeniGunluk;
-    const gunluk = Number.isInteger(kayitli) && kayitli >= 1 && kayitli <= 500 ? kayitli : 40;
-    const t = bitisTahmini(gunluk);
-    if (!t.toplam) return '';
-    if (!t.kalan) return '<section class="panel"><h2>Müfredatın bitişi</h2><p><b>Müfredattaki bütün kartları gördün.</b> Artık tekrarlarla pekiştiriyorsun.</p></section>';
-    const tarih = g => new Date(gunBasi(bugun() + g)).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', year: 'numeric' });
-    const hucre = (g, kalan) => (!kalan ? 'Bitti' : g === null ? '—' : `<b>${sayi.format(g)} gün</b><span class="small muted">${g > 3650 ? '10 yıldan çok' : tarih(g)}</span>`);
-    const sinir = D.ayar.yeniLimit;
-    return `<section class="panel" id="ilr-bitis">
-      <h2>Müfredatın bitişi</h2>
-      <p><b>${sayi.format(t.kalan)}</b> kart kaldı; ${sayi.format(t.toplam)} karttan ${sayi.format(t.toplam - t.kalan)} tanesini gördün.</p>
-      <p>${t.hiz ? `Son ${t.gunSayisi} günün ortalaması: günde <b>${sayi.format(t.hiz)}</b> yeni kart.${t.gunSayisi < 7 ? ' Henüz az gün var, tahmin kabadır.' : ''}`
-        : t.gunSayisi ? `Son ${t.gunSayisi} günde yeni kart görmedin; bu gidişle bitiş tarihi çıkmıyor.` : 'Çalışmaya başlayınca kendi hızına göre tahmin burada görünecek.'}</p>
-      <div class="ilr-gunluk"><label for="ilr-gunluk">Günde kaç yeni kart görsem?</label><input id="ilr-gunluk" type="number" min="1" max="500" inputmode="numeric" value="${gunluk}"></div>
-      <table class="ilr-bitis"><thead><tr><th scope="col">Seviye</th><th scope="col">Bu gidişle</th><th scope="col">Günde ${sayi.format(gunluk)} kartla</th></tr></thead>
-        <tbody>${t.satirlar.map(x => `<tr><th scope="row">${x.sv}<span class="small muted">${x.buSeviye ? `${sayi.format(x.buSeviye)} kart` : 'hepsi görüldü'}</span></th><td>${hucre(x.gidisat, x.kalan)}</td><td>${hucre(x.senaryo, x.kalan)}</td></tr>`).join('')}</tbody></table>
-      <p class="small muted">Bütün yeni kartları ilk kez görme tarihidir; tekrarlar bundan sonra da sürer.${sinir < gunluk ? ` Günlük yeni kart sınırın şu an ${sayi.format(sinir)}; günde ${sayi.format(gunluk)} kart için Ayarlar’dan yükseltmen gerekir.` : ''}</p>
-    </section>`;
+  // Bir günün sonuna kadar görülmüş kart sayısı; bugünkü değer her zaman şu anki toplamdır.
+  function gorulmeGecmisi(kartlar) {
+    const b = bugun(), hedef = new Set(kartlar.filter(k => kartDurumu(k) !== 'yeni').map(k => k.id)), ilk = new Map();
+    for (const l of D.kayitlar) {
+      const g = gunNo(Date.parse(l.t));
+      if (l.ok === 'oge_biliyorum' || !Number.isFinite(g) || !hedef.has(l.c)) continue;
+      ilk.set(l.c, Math.min(ilk.get(l.c) ?? b, g));
+    }
+    const gunler = [...ilk.values()].sort((a, c) => a - c), tarihsiz = hedef.size - gunler.length;
+    const f = g => tarihsiz + gunler.filter(x => x <= g).length;
+    f.ilk = gunler.length ? b - gunler[0] : 0;
+    return f;
   }
+
+  // Yatay eksen gün (0 = bugün), dikey eksen görülen kart. Uzak tahmin yakındakini ezmesin diye ufuk sınırlıdır.
+  function yolOlcegi(t, gunluk, ilkGun, en) {
+    const plan = Math.ceil(t.kalan / gunluk), gidisat = t.hiz ? Math.ceil(t.kalan / t.hiz) : null;
+    const ufuk = Math.max(1, gidisat === null ? plan : Math.min(Math.max(gidisat, plan), Math.ceil(2.5 * Math.min(gidisat, plan))));
+    const geri = ilkGun ? Math.min(ilkGun + 1, Math.max(14, Math.round(ufuk * 0.45))) : 0;
+    const boy = en > 520 ? 290 : 230, sol = 6, sag = 10, ust = 30, alt = 26;
+    return {
+      en, boy, ust, taban: boy - alt, ufuk, geri, plan, gidisat,
+      x: g => sol + (g + geri) / (ufuk + geri) * (en - sol - sag),
+      y: n => boy - alt - n / t.toplam * (boy - alt - ust),
+      gun: px => Math.round((px - sol) / (en - sol - sag) * (ufuk + geri) - geri),
+    };
+  }
+
+  const tarihYaz = (g, ay = 'short', yil = 'numeric') => new Date(gunBasi(bugun() + g)).toLocaleDateString('tr-TR', { day: 'numeric', month: ay, ...(yil ? { year: yil } : {}) });
+  const uzakMi = g => g > 3650;
+
+  function yolGrafigi(t, gunluk, gecmis, o) {
+    const b = bugun(), gorulen = t.toplam - t.kalan, n = v => v.toFixed(1);
+    const nokta = (g, k) => `${n(o.x(g))},${n(o.y(k))}`;
+    const gecmisNokta = [];
+    for (let g = -o.geri; g <= 0; g++) gecmisNokta.push(nokta(g, gecmis(b + g)));
+    const son = hiz => { const g = Math.min(o.ufuk, t.kalan / hiz); return [g, gorulen + hiz * g]; };
+    // Aynı kart sayısında biten seviyeler tek çizgide birleşir.
+    const esikler = new Map();
+    for (const s of t.satirlar) if (s.kalan) esikler.set(s.kalan, [...(esikler.get(s.kalan) || []), s.sv]);
+    const izgara = [...esikler].map(([kalan, sv]) => {
+      const y = o.y(gorulen + kalan);
+      return `<line class="ilr-yol-izgara" x1="0" x2="${o.en}" y1="${n(y)}" y2="${n(y)}"/><text class="ilr-yol-yazi" x="2" y="${n(y - 6)}">${sv.join(', ')} sonu</text>`;
+    }).join('');
+    const bugunX = o.x(0), aylar = [], ilkAy = new Date(gunBasi(b - o.geri));
+    for (let i = 1; i < 240; i++) {
+      const d = new Date(ilkAy.getFullYear(), ilkAy.getMonth() + i, 1), g = gunNo(d.getTime() + 12 * 36e5) - b;
+      if (g > o.ufuk) break;
+      const x = o.x(g);
+      if (Math.abs(x - bugunX) < 44 || x < 14 || x > o.en - 18 || (aylar.length && x - aylar.at(-1).x < 46)) continue;
+      aylar.push({ x, ad: d.toLocaleDateString('tr-TR', d.getMonth() ? { month: 'short' } : { month: 'short', year: '2-digit' }) });
+    }
+    const noktalar = (hiz, sinif) => [...esikler.keys()].map(kalan => [Math.ceil(kalan / hiz), kalan]).filter(([g]) => g <= o.ufuk)
+      .map(([g, kalan]) => `<circle class="${sinif}" cx="${n(o.x(g))}" cy="${n(o.y(gorulen + kalan))}" r="5"/>`).join('');
+    // Bitiş tarihleri uçlara yazılır; sığmayan ikincisi yalnız tabloda kalır.
+    let bos = 0;
+    const uclar = [o.plan, o.gidisat].filter(g => g !== null && g <= o.ufuk).sort((a, c) => a - c).map(g => {
+      const x = Math.min(o.en - 1, o.x(g) + 6);
+      if (x - 82 < bos) return '';
+      bos = x;
+      return `<text class="ilr-yol-uc" text-anchor="end" x="${n(x)}" y="13">${tarihYaz(g)}</text>`;
+    }).join('');
+    const [pg, pk] = son(gunluk), gd = t.hiz ? son(t.hiz) : null;
+    return `<svg class="ilr-yol" viewBox="0 0 ${o.en} ${o.boy}" width="${o.en}" height="${o.boy}" role="slider" tabindex="0" aria-label="Görülen kart sayısının geçmişi ve bitiş tahminleri; günler oklarla gezilir" aria-valuemin="${-o.geri}" aria-valuemax="${o.ufuk}" aria-valuenow="0" aria-valuetext="Bugün: ${sayi.format(gorulen)} kart görüldü">
+      ${izgara}<line class="ilr-yol-taban" x1="0" x2="${o.en}" y1="${o.taban}" y2="${o.taban}"/>
+      ${o.geri ? `<line class="ilr-yol-bugun" x1="${n(bugunX)}" x2="${n(bugunX)}" y1="${n(o.y(gorulen))}" y2="${o.taban}"/>` : ''}
+      <g class="ilr-yol-cizgi">
+        ${o.geri ? `<polygon class="ilr-yol-alan" points="${nokta(-o.geri, 0)} ${gecmisNokta.join(' ')} ${nokta(0, 0)}"/>` : ''}
+        <polyline class="ilr-yol-plan" points="${nokta(0, gorulen)} ${nokta(pg, pk)}"/>
+        ${gd ? `<polyline class="ilr-yol-gidisat" points="${nokta(0, gorulen)} ${nokta(...gd)}"/>` : ''}
+        ${o.geri ? `<polyline class="ilr-yol-gecmis" points="${gecmisNokta.join(' ')}"/>` : ''}
+        ${noktalar(gunluk, 'n-plan')}${t.hiz ? noktalar(t.hiz, 'n-gidisat') : ''}
+        <circle class="n-bugun" cx="${n(bugunX)}" cy="${n(o.y(gorulen))}" r="6"/>
+      </g>
+      ${uclar}<line class="ilr-yol-imlec" x1="0" x2="0" y1="${o.ust}" y2="${o.taban}" visibility="hidden"/>
+      <text class="ilr-yol-yazi guclu" text-anchor="${bugunX < 24 ? 'start' : 'middle'}" x="${n(bugunX < 24 ? 2 : bugunX)}" y="${o.boy - 8}">Bugün</text>
+      ${aylar.map(a => `<text class="ilr-yol-yazi" text-anchor="middle" x="${n(a.x)}" y="${o.boy - 8}">${a.ad}</text>`).join('')}
+    </svg>`;
+  }
+
+  // Sürgüyle değişen iki parça: üstte tarih ve grafik, sürgünün altında tablo.
+  function bitisGovde(t, gunluk, gecmis, o) {
+    const ana = o.gidisat ?? o.plan, fark = o.gidisat === null ? 0 : o.gidisat - o.plan;
+    return `<div class="ilr-bitis-bas">
+        <p class="ilr-bitis-tarih"><span>${o.gidisat === null ? `Günde ${sayi.format(gunluk)} yeni kartla biter` : 'Bu gidişle biter'}</span><b>${uzakMi(ana) ? '10 yıldan sonra' : tarihYaz(ana, 'long')}</b></p>
+        ${o.gidisat === null ? '' : `<p class="ilr-bitis-fark">${fark ? `Günde ${sayi.format(gunluk)} yeni kartla <b>${sayi.format(Math.abs(fark))} gün ${fark > 0 ? 'erken' : 'geç'}</b> biter.` : `Günde ${sayi.format(gunluk)} yeni kartla da aynı gün biter.`}</p>`}
+      </div>
+      ${yolGrafigi(t, gunluk, gecmis, o)}
+      <p class="ilr-bilgi" id="ilr-yol-bilgi">${YOL_IPUCU}</p>`;
+  }
+
+  function bitisTablosu(t, gunluk) {
+    const plan = x => Math.ceil(x.kalan / gunluk), sinir = D.ayar.yeniLimit;
+    const hucre = (g, kalan) => (!kalan ? 'Bitti' : g === null ? '—' : `<b>${sayi.format(g)} gün</b><span>${uzakMi(g) ? '10 yıldan çok' : tarihYaz(g)}</span>`);
+    return `<table class="ilr-bitis"><thead><tr><th scope="col">Seviye</th><th scope="col"><i class="ilr-anahtar a-gidisat"></i>Bu gidişle</th><th scope="col"><i class="ilr-anahtar a-plan"></i>Günde ${sayi.format(gunluk)} kartla</th></tr></thead>
+        <tbody>${t.satirlar.map(x => `<tr><th scope="row">${x.sv}<span>${x.buSeviye ? `${sayi.format(x.buSeviye)} kart` : 'hepsi görüldü'}</span></th><td>${hucre(x.gidisat, x.kalan)}</td><td>${hucre(plan(x), x.kalan)}</td></tr>`).join('')}</tbody></table>
+      <p class="small muted">Tarihler bütün yeni kartları ilk kez görmüş olacağın gündür; tekrarlar sonra da sürer.${sinir < gunluk ? ` Günlük yeni kart sınırın şu an ${sayi.format(sinir)}; günde ${sayi.format(gunluk)} kart için Ayarlar’dan yükseltmen gerekir.` : ''}</p>`;
+  }
+  const YOL_IPUCU = 'O günü görmek için grafiğe dokun.';
+
+  function bitisBolumu(en) {
+    const kayitli = D.ayar.tahminYeniGunluk;
+    let gunluk = Number.isInteger(kayitli) && kayitli >= 1 && kayitli <= 500 ? kayitli : 40;
+    const t = bitisTahmini(gunluk);
+    if (!t.toplam) return { html: '', bagla() {} };
+    if (!t.kalan) return { html: '<section class="panel"><h2>Müfredatın bitişi</h2><p><b>Müfredattaki bütün kartları gördün.</b> Artık tekrarlarla pekiştiriyorsun.</p></section>', bagla() {} };
+    const gecmis = gorulmeGecmisi(D.sira.filter(k => seviye(k.unite?.no) && !pasifMi(k)));
+    let o = yolOlcegi(t, gunluk, gecmis.ilk, en);
+    const ust = Math.max(100, gunluk), surguYeri = n => (100 * (n - 1) / (ust - 1)).toFixed(1) + '%';
+    const html = `<section class="panel" id="ilr-bitis">
+      <h2>Müfredatın bitişi</h2>
+      <div id="ilr-bitis-govde" class="ilk">${bitisGovde(t, gunluk, gecmis, o)}</div>
+      <div class="ilr-gunluk"><label for="ilr-gunluk">Günde kaç yeni kart görsem?</label><output id="ilr-gunluk-deger" for="ilr-gunluk">${gunluk}</output>
+        <input id="ilr-gunluk" type="range" min="1" max="${ust}" step="1" value="${gunluk}" style="--p:${surguYeri(gunluk)}"></div>
+      <div id="ilr-bitis-tablo">${bitisTablosu(t, gunluk)}</div>
+      <p class="small muted">${t.hiz ? `Son ${t.gunSayisi} günün ortalaması: günde <b>${sayi.format(t.hiz)}</b> yeni kart.${t.gunSayisi < 7 ? ' Henüz az gün var, tahmin kabadır.' : ''}`
+        : t.gunSayisi ? `Son ${t.gunSayisi} günde yeni kart görmedin; bu gidişle bitiş tarihi çıkmıyor.` : 'Çalışmaya başlayınca kendi hızına göre tahmin burada görünecek.'}</p>
+    </section>`;
+    const bagla = () => {
+      const govde = $('#ilr-bitis-govde'), giris = $('#ilr-gunluk');
+      if (!govde || !giris) return;
+      const ciz = () => { o = yolOlcegi(t, gunluk, gecmis.ilk, en); govde.innerHTML = bitisGovde(t, gunluk, gecmis, o); };
+      const oku = e => { const n = Number(e.target.value); return Number.isInteger(n) && n >= 1 && n <= 500 ? n : null; };
+      giris.oninput = e => {
+        const n = oku(e);
+        if (n === null) return;
+        gunluk = n;
+        govde.classList?.remove('ilk');
+        $('#ilr-gunluk-deger').textContent = String(n);
+        giris.style?.setProperty?.('--p', surguYeri(n));
+        ciz();
+        $('#ilr-bitis-tablo').innerHTML = bitisTablosu(t, n);
+      };
+      giris.onchange = e => { const n = oku(e); if (n !== null) { D.ayar.tahminYeniGunluk = n; ayarKaydet(); } };
+      const gunGoster = (svg, gun) => {
+        const g = Math.max(-o.geri, Math.min(o.ufuk, gun));
+        const gorulen = t.toplam - t.kalan, k = hiz => sayi.format(Math.min(t.toplam, Math.round(gorulen + hiz * g)));
+        const imlec = svg.querySelector('.ilr-yol-imlec'), x = o.x(g).toFixed(1);
+        imlec.setAttribute('x1', x); imlec.setAttribute('x2', x); imlec.setAttribute('visibility', 'visible');
+        const bilgi = g <= 0 ? `${sayi.format(gecmis(bugun() + g))} kart görmüştün`
+          : `${t.hiz ? `bu gidişle ${k(t.hiz)}, ` : ''}günde ${sayi.format(gunluk)} ile ${k(gunluk)} kart`;
+        svg.setAttribute('aria-valuenow', g);
+        svg.setAttribute('aria-valuetext', `${tarihYaz(g)}: ${bilgi}`);
+        $('#ilr-yol-bilgi').innerHTML = `<b>${tarihYaz(g)}</b> ${bilgi}`;
+      };
+      const goster = e => {
+        const svg = e.target.closest?.('.ilr-yol');
+        if (svg) gunGoster(svg, o.gun(e.clientX - svg.getBoundingClientRect().left));
+      };
+      govde.onkeydown = e => {
+        const svg = e.target.closest?.('.ilr-yol'), g = Number(svg?.getAttribute('aria-valuenow')) || 0;
+        const yeni = { ArrowRight: g + 1, ArrowUp: g + 1, ArrowLeft: g - 1, ArrowDown: g - 1, PageUp: g + 30, PageDown: g - 30, Home: -o.geri, End: o.ufuk }[e.key];
+        if (!svg || yeni === undefined) return;
+        e.preventDefault();
+        gunGoster(svg, yeni);
+      };
+      govde.onpointerdown = goster;
+      govde.onpointermove = goster;
+      govde.onpointerleave = e => {
+        if (e.pointerType === 'touch') return;
+        govde.querySelector('.ilr-yol-imlec')?.setAttribute('visibility', 'hidden');
+        if ($('#ilr-yol-bilgi')) $('#ilr-yol-bilgi').textContent = YOL_IPUCU;
+      };
+      if (typeof ResizeObserver === 'function') new ResizeObserver((_, gozcu) => {
+        // Ekrandan çıkınca boyut 0'a iner ve gözcü bir kez daha çağrılır; o anda bırakılır.
+        if (!govde.isConnected) { gozcu.disconnect(); return; }
+        const yeni = Math.floor(govde.clientWidth);
+        if (yeni > 0 && yeni !== en) { en = yeni; ciz(); }
+      }).observe(govde);
+    };
+    return { html, bagla };
+  }
+
+  // Genel durum halkası: koyu dilim olgun, açık dilim görülmüş ama henüz oturmamış kartlar.
+  function halka(g) {
+    const olgun = g.kart ? 100 * g.olgun / g.kart : 0, genc = g.kart ? 100 * (g.goruldu - g.olgun) / g.kart : 0;
+    const dilim = (oran, bas, sinif) => (oran > 0 ? `<circle class="${sinif}" cx="70" cy="70" r="58" pathLength="100" stroke-dasharray="${Math.max(0.6, oran - 0.5).toFixed(2)} 100" stroke-dashoffset="${(-bas).toFixed(2)}"/>` : '');
+    return `<svg class="ilr-halka" viewBox="0 0 140 140" role="img" aria-label="Kartların ${yuzde(g.goruldu, g.kart)} kadarı görüldü, ${yuzde(g.olgun, g.kart)} kadarı olgun">
+      <circle class="h-iz" cx="70" cy="70" r="58"/><g transform="rotate(-90 70 70)">${dilim(olgun, 0, 'h-olgun')}${dilim(genc, olgun, 'h-goruldu')}</g>
+      <text class="h-sayi" x="70" y="72">${yuzde(g.goruldu, g.kart)}</text><text class="h-alt" x="70" y="91">görüldü</text></svg>`;
+  }
+
+  // Dokununca ayrıntısını gösteren grafik parçası. Gruba tek sekmeyle girilir, içinde oklarla gezilir.
+  const parcaOzellik = (ad, bilgi, durak) => `role="button" tabindex="${durak ? 0 : -1}" aria-label="${esc(`${ad}: ${bilgi}`)}" data-bilgi="${esc(`${ad}|${bilgi}`)}"`;
+
+  const sureYaz = dk => (dk >= 60 ? `${Math.floor(dk / 60)} sa ${dk % 60} dk` : `${dk} dk`);
 
   function zayifKonular(kartlar) {
     const b = bugun(), konular = new Map(), harita = new Map(kartlar.map(k => [k.id, k]));
@@ -191,69 +349,7 @@ const ilerlemeEkran = (() => {
   }
 
 
-  function stilleriYukle() {
-    if (document.getElementById('ilerleme-stilleri')) return;
-    const stil = document.createElement('style');
-    stil.id = 'ilerleme-stilleri';
-    stil.textContent = `
-      #ilerleme-sayfasi h1{font-size:1.625rem;margin:0 0 6px;letter-spacing:-.025em;line-height:1.18}
-      @media(max-width:600px){#ilerleme-sayfasi h1{font-size:1.425rem}}
-      #ilerleme-sayfasi p{margin:.5em 0}
-      .ilr-ozet{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7.5rem),1fr));gap:10px;margin:14px 0}
-      .ilr-ozet div{background:var(--panel-2);border:1px solid var(--line);border-radius:var(--radius);padding:11px 13px}
-      .ilr-ozet b{display:block;font-size:1.45em;font-variant-numeric:tabular-nums;line-height:1.2}
-      .ilr-seviye-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:12px;margin-top:8px}
-      .ilr-seviye-kart{background:var(--panel-2);border:1px solid var(--line);border-radius:var(--radius);padding:13px 15px;display:grid;gap:8px;box-shadow:var(--shadow-sm)}
-      .ilr-seviye-baslik{display:flex;justify-content:space-between;align-items:baseline}
-      .ilr-seviye-baslik b{font-size:1.25em}
-      .ilr-seviye-yuzde{font-weight:700;font-size:1.15em;color:var(--acc);font-variant-numeric:tabular-nums}
-      .ilr-grup>summary{cursor:pointer;padding:10px 6px;margin:0 -6px;font-weight:600;border-radius:var(--radius-sm);transition:background-color .14s}
-      .ilr-grup>summary:hover,.ilr-unite summary:hover{background:var(--panel-2)}
-      .ilr-grup>summary:focus-visible,.ilr-unite summary:focus-visible,.ilr-gunluk input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-      .ilr-unite{border-top:1px solid var(--line)}
-      .ilr-unite summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding:10px 6px;margin:0 -6px;border-radius:var(--radius-sm);list-style-position:inside;transition:background-color .14s}
-      .ilr-ad{flex:1 1 16rem;min-width:0;font-weight:500}
-      .ilr-sayi{flex-basis:100%;padding-left:1.2em;font-variant-numeric:tabular-nums}
-      .ilr-durum,.ilr-kart{font-size:12px;border-radius:99px;padding:2px 9px;background:var(--bg-subtle);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
-      .d-devam,.k-ogren{background:var(--warn-bg);border-color:var(--warn-border);color:var(--warn)}
-      .d-tamam,.k-genc{background:var(--acc-soft);border-color:color-mix(in srgb,var(--acc) 26%,var(--line));color:var(--acc)}
-      .d-pekisti,.k-olgun{background:var(--ok-bg);border-color:var(--ok-border);color:var(--ok)}
-      .ilr-ic{padding:0 0 14px 1.2em;display:grid;gap:10px}
-      .ilr-kurallar{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-      .ilr-kurallar li{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)}
-      .ilr-kurallar li:last-child{border-bottom:0}
-      .ilr-gunluk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin:12px 0}
-      .ilr-gunluk input{width:6.5rem;font-size:16px;font-variant-numeric:tabular-nums;border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--panel-2);color:inherit;padding:7px 10px;min-height:44px}
-      .ilr-bitis{width:100%;font-variant-numeric:tabular-nums}
-      .ilr-bitis :is(th,td){text-align:left;vertical-align:top}
-      .ilr-bitis :is(th,td)>span{display:block;font-weight:400}
-      .ilr-aktivite{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;align-items:end;height:126px;margin:14px 0 8px;padding-top:16px}
-      .ilr-akt-sutun{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:var(--muted);min-width:0}
-      .ilr-akt-yigin{width:76%;display:flex;flex-direction:column;justify-content:flex-end;border-radius:4px 4px 0 0;overflow:hidden;min-height:2px;background:var(--bg-subtle)}
-      .ilr-akt-yigin i{display:block;width:100%}
-      .ilr-akt-sayi{font-size:11px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;margin-bottom:2px}
-      .ilr-akt-etiket{flex-shrink:0;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-      .ilr-donut-kapsam{display:grid;grid-template-columns:130px 1fr;gap:18px;align-items:center;margin:10px 0 16px}
-      .ilr-donut{width:130px;height:130px;display:block}
-      .ilr-donut-ana{font-size:18px;font-weight:700;fill:var(--ink);font-variant-numeric:tabular-nums}
-      .ilr-donut-alt{font-size:11px;fill:var(--muted)}
-      .ilr-donut-liste{display:grid;gap:6px}
-      .ilr-donut-satir{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;font-variant-numeric:tabular-nums}
-      .ilr-tur-liste{display:grid;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
-      .ilr-tur-satir{display:grid;gap:4px}
-      .ilr-hata-cubuk{height:7px;background:var(--bg-subtle);border-radius:99px;overflow:hidden;margin-top:4px;width:100%}
-      .ilr-hata-cubuk i{display:block;height:100%;background:var(--bad);border-radius:99px}
-      @media(max-width:480px){
-        .ilr-donut-kapsam{grid-template-columns:1fr;justify-items:center}
-        .ilr-donut-liste{width:100%}
-        .ilr-akt-etiket{font-size:9px}
-      }
-    `;
-    document.head.append(stil);
-  }
-
   const f = function ilerlemeEkran(secenek = {}) {
-    stilleriYukle();
     const olcumler = D.uniteler.map(u => ({ u, o: uniteOlc(u), sv: seviye(u.no) }));
     const kartli = olcumler.filter(x => x.o.toplam);
     const genel = topla(kartli.filter(x => x.sv));
@@ -266,45 +362,45 @@ const ilerlemeEkran = (() => {
     const aktMax = Math.max(1, ...aktivite.map(x => x.toplam));
     const metrik = calismaMetrikleri(D.kayitlar, 30);
 
-    const aktiviteHtml = `<section class="panel">
+    const calisilan = aktivite.filter(g => g.toplam).length;
+    const aktToplam = aktivite.reduce((a, g) => a + g.toplam, 0);
+    const aktEn = aktivite.findLastIndex(g => g.toplam && g.toplam === aktMax);
+    const aktiviteHtml = `<section class="panel yarim">
       <h2>Son 14 gün</h2>
-      <div class="ilr-ozet">
-        <div><b>${sayi.format(metrik.yanitlananTekrar)}</b><span class="small muted">son 30 gün yanıt${metrik.toplamTekrar > metrik.yanitlananTekrar ? ` (+${sayi.format(metrik.toplamTekrar - metrik.yanitlananTekrar)} eleme)` : ''}</span></div>
-        <div><b>${metrik.yanitDogrulukOrani === null ? '—' : yuzde(metrik.yanitDogrulukOrani, 1)}</b><span class="small muted">yanıt doğruluk oranı</span></div>
-        <div><b>${metrik.toplamDakika ? metrik.toplamDakika + ' dk' : '—'}</b><span class="small muted">son 30 gün süre</span></div>
-        <div><b>${metrik.ortSaniye ? sayi.format(metrik.ortSaniye) + ' sn' : '—'}</b><span class="small muted">kart başına süre</span></div>
-      </div>
-      <div class="ilr-aktivite" role="img" aria-label="Son 14 günlük çalışma aktivitesi grafiği">
-        ${aktivite.map(g => {
-          const boy = g.toplam ? Math.max(6, Math.round(66 * g.toplam / aktMax)) : 2;
-          const dogruOran = g.toplam ? (100 * g.dogru / g.toplam).toFixed(1) : 0;
-          const zorOran = g.toplam ? (100 * g.zor / g.toplam).toFixed(1) : 0;
-          return `<div class="ilr-akt-sutun" title="${g.tarih}: ${g.toplam} cevap (${g.dogru} iyi/doğru, ${g.zor} tekrar/zor)">
-            <span class="ilr-akt-sayi">${g.toplam || ''}</span>
-            <div class="ilr-akt-yigin" style="height:${boy}%">
-              ${g.zor ? `<i style="height:${zorOran}%;background:var(--warn)"></i>` : ''}
-              ${g.dogru ? `<i style="height:${dogruOran}%;background:var(--ok)"></i>` : ''}
+      <p class="ilr-bilgi" aria-live="polite">${aktToplam ? `<b>${calisilan} gün</b> çalıştın, ${sayi.format(aktToplam)} yanıt verdin.` : 'Çalıştığın günler burada sütun olarak görünecek.'}</p>
+      <div class="ilr-aktivite" role="group" aria-label="Son 14 günün yanıtları">
+        ${aktivite.map((g, i) => {
+          const yaz = g.toplam && (i === aktEn || i === aktivite.length - 1);
+          const bilgi = g.toplam ? `${sayi.format(g.toplam)} yanıt, ${sayi.format(g.zor)} tanesi tekrar veya zor` : 'çalışma yok';
+          return `<div class="ilr-akt-sutun" ${parcaOzellik(`${tarihYaz(g.gun - bugun(), 'long', '')} ${GUN_UZUN[new Date(gunBasi(g.gun)).getDay()]}`, bilgi, i === aktivite.length - 1)}>
+            ${yaz ? `<span class="ilr-akt-sayi">${sayi.format(g.toplam)}</span>` : ''}
+            <div class="ilr-akt-yigin" style="height:${g.toplam ? Math.max(5, 100 * g.toplam / aktMax).toFixed(1) : 0}%">
+              ${g.zor ? `<i class="r-zor" style="flex-grow:${g.zor}"></i>` : ''}${g.dogru ? `<i class="r-iyi" style="flex-grow:${g.dogru}"></i>` : ''}
             </div>
-            <span class="ilr-akt-etiket">${esc(g.etiket)}</span>
+            <span class="ilr-akt-etiket">${i === aktivite.length - 1 ? 'Bugün' : i === aktivite.length - 2 ? '' : +g.tarih.slice(0, 2)}</span>
           </div>`;
         }).join('')}
       </div>
-      <div class="legend">
-        <span><i class="dot" style="background:var(--ok)"></i>İyi / Kolay / Biliyorum</span>
-        <span><i class="dot" style="background:var(--warn)"></i>Tekrar / Zor</span>
-        ${metrik.biliyorumSayisi ? `<span>· Toplam <b>${sayi.format(metrik.biliyorumSayisi)}</b> kart „zaten biliyorum“ olarak geçildi</span>` : ''}
-      </div>
+      <div class="legend"><span><i class="dot r-iyi"></i>İyi, kolay veya biliyorum</span><span><i class="dot r-zor"></i>Tekrar veya zor</span></div>
+      <h3>Son 30 gün</h3>
+      <dl class="ilr-sayilar">
+        <div><dt>Yanıt</dt><dd>${sayi.format(metrik.yanitlananTekrar)}</dd></div>
+        <div><dt>Doğruluk</dt><dd>${metrik.yanitDogrulukOrani === null ? '—' : yuzde(metrik.yanitDogrulukOrani, 1)}</dd></div>
+        <div><dt>Süre</dt><dd>${metrik.toplamDakika ? sureYaz(metrik.toplamDakika) : '—'}</dd></div>
+        <div><dt>Kart başına</dt><dd>${metrik.ortSaniye ? sayi.format(metrik.ortSaniye) + ' sn' : '—'}</dd></div>
+      </dl>
+      ${metrik.biliyorumSayisi ? `<p class="small muted">Şimdiye kadar ${sayi.format(metrik.biliyorumSayisi)} kartı “zaten biliyorum” diye geçtin.</p>` : ''}
     </section>`;
 
-    const seviyeHtml = `<div class="ilr-seviye-izgara">${SEVIYELER.map(sv => {
-      const t = topla(kartli.filter(x => x.sv === sv));
+    const seviyeHtml = `<p class="ilr-bilgi" aria-live="polite">Her kutu bir ünite. Adını görmek için dokun.</p>${SEVIYELER.map(sv => {
+      const liste = kartli.filter(x => x.sv === sv), t = topla(liste);
       if (!t.unite) return '';
-      return `<div class="ilr-seviye-kart">
-        <div class="ilr-seviye-baslik"><b>${sv}</b><span class="ilr-seviye-yuzde">${yuzde(t.goruldu, t.kart)}</span></div>
-        ${cubuk(t, sv + ' ilerlemesi')}
-        <div class="small muted">${t.tamam}/${t.unite} ünite tamam · ${t.pekisti} pekişti · ${sayi.format(t.olgun)}/${sayi.format(t.kart)} olgun</div>
+      const oran = (a, b) => (100 * a / b).toFixed(1) + '%';
+      return `<div class="ilr-seviye">
+        <div class="ilr-seviye-baslik"><h3>${sv}</h3><span class="small muted">${t.tamam}/${t.unite} ünite tamam${t.pekisti ? `, ${t.pekisti} pekişti` : ''}</span><b>${yuzde(t.goruldu, t.kart)}</b></div>
+        <div class="ilr-harita" role="group" aria-label="${sv} üniteleri">${liste.map(({ u, o }, i) => `<div class="ilr-hucre${siradaki?.u === u ? ' siradaki' : ''}" style="--o:${oran(o.olgun, o.toplam)};--g:${oran(o.goruldu, o.toplam)}" ${parcaOzellik(u.baslik, `${o.goruldu}/${o.toplam} kart görüldü, ${o.olgun} olgun`, i === 0)}><i></i><span>${u.no}</span></div>`).join('')}</div>
       </div>`;
-    }).join('')}</div>`;
+    }).join('')}`;
 
     const pm = globalThis.planlayiciMotor;
     const yerelDepo = typeof localStorage !== 'undefined' ? localStorage : null;
@@ -429,31 +525,36 @@ const ilerlemeEkran = (() => {
       </details>
     </section>` : '';
 
-    $('#app').innerHTML = `<div id="ilerleme-sayfasi">
+    const appEl = $('#app'), bitis = bitisBolumu(Math.max(260, (appEl.clientWidth || 374) - 50));
+    appEl.innerHTML = `<div id="ilerleme-sayfasi">
       <section class="panel">
         <h1 class="ekran-baslik" style="margin-bottom:8px">İlerleme</h1>
         <h2>Genel durum</h2>
-        <p>${siradaki ? `Sıradaki ünite: <b>${esc(siradaki.u.baslik)}</b> · ${siradaki.o.goruldu}/${siradaki.o.toplam} kart görüldü`
-          : '<b>Aktif ünitelerdeki bütün kartları gördün.</b>'}</p>
-        <div class="ilr-ozet">
-          <div><b>${genel.tamam}/${genel.unite}</b><span class="small muted">ünite tamamlandı</span></div>
-          <div><b>${genel.pekisti}</b><span class="small muted">ünite pekişti</span></div>
-          <div><b>${yuzde(genel.goruldu, genel.kart)}</b><span class="small muted">kart görüldü</span></div>
-          <div><b>${yuzde(genel.olgun, genel.kart)}</b><span class="small muted">kart olgun</span></div>
+        <div class="ilr-genel-satir"><div class="ilr-genel">
+          ${halka(genel)}
+          <dl class="ilr-dokum">
+            <div><dt><i class="dot r-iyi"></i>Olgun</dt><dd>${sayi.format(genel.olgun)}</dd></div>
+            <div><dt><i class="dot r-goruldu"></i>Görüldü, pekişiyor</dt><dd>${sayi.format(genel.goruldu - genel.olgun)}</dd></div>
+            <div><dt><i class="dot r-yeni"></i>Henüz görülmedi</dt><dd>${sayi.format(genel.kart - genel.goruldu)}</dd></div>
+            <div><dt>Tamamlanan ünite</dt><dd>${genel.tamam}/${genel.unite}</dd></div>
+          </dl>
         </div>
-        ${cubuk(genel, 'Genel ilerleme')}
-        <div class="legend"><span><i class="dot" style="background:var(--ok)"></i>Olgun</span><span><i class="dot" style="background:var(--acc);opacity:.55"></i>Görüldü</span><span><i class="dot" style="background:var(--chip)"></i>Görülmedi</span></div>
+        ${siradaki ? `<div class="ilr-siradaki"><p><span>Sıradaki ünite</span><b>${esc(siradaki.u.baslik)}</b></p>
+          <div class="prog" role="progressbar" aria-label="Sıradaki ünitede görülen kart" aria-valuemin="0" aria-valuemax="${siradaki.o.toplam}" aria-valuenow="${siradaki.o.goruldu}"><i class="r-iyi" style="width:${(100 * siradaki.o.goruldu / siradaki.o.toplam).toFixed(1)}%"></i></div>
+          <span class="small muted">${siradaki.o.goruldu}/${siradaki.o.toplam} kart görüldü</span></div>`
+          : '<p><b>Aktif ünitelerdeki bütün kartları gördün.</b></p>'}
+        </div>
       </section>
-      ${bitisHtml()}
+      ${bitis.html}
       ${aktiviteHtml}
-      <section class="panel"><h2>Seviyeler</h2>${seviyeHtml}</section>
-      ${zayif.length ? `<section class="panel"><h2>Zorlandığın konular</h2>
+      <section class="panel yarim"><h2>Seviyeler</h2>${seviyeHtml}</section>
+      ${zayif.length ? `<section class="panel yarim"><h2>Zorlandığın konular</h2>
         <p class="small muted">Son ${SON_GUN} günde Tekrar veya Zor puanı verdiğin konular.</p>
-        <ul class="ilr-zayif">${zayif.map((z, i) => `<li><span>${esc(z.ad)} <span class="small muted">· ${z.hata}/${z.toplam}</span></span>
+        <ul class="ilr-konular">${zayif.map((z, i) => `<li><div><b>${esc(z.ad)}</b><div class="ilr-hata-cubuk" aria-hidden="true"><i style="width:${(100 * z.hata / z.toplam).toFixed(1)}%"></i></div><span class="small muted">${z.toplam} yanıtta ${z.hata} hata</span></div>
           <button class="btn small" data-zayif="${i}">${z.sorular.length} soru çöz</button></li>`).join('')}</ul></section>` : ''}
-      ${suluk.length ? `<section class="panel"><h2>Takıldığın kartlar</h2>
+      ${suluk.length ? `<section class="panel yarim"><h2>Takıldığın kartlar</h2>
         <p class="small muted">4 ya da daha fazla kez unuttuğun kartlar.</p>
-        <ul class="ilr-zayif">${suluk.slice(0, 10).map((k, i) => `<li><span>${esc(uniteEtiketi(k.unite))} · ${esc(k.baslik || TUR_AD[k.tur])} <span class="small muted">· ${D.durum.get(k.id).unutma} kez unutuldu</span></span>
+        <ul class="ilr-konular">${suluk.slice(0, 10).map((k, i) => `<li><div><b>${esc(uniteEtiketi(k.unite))} · ${esc(k.baslik || TUR_AD[k.tur])}</b><span class="small muted">${D.durum.get(k.id).unutma} kez unutuldu</span></div>
           <span class="row"><button class="btn small" data-suluk-konu="${i}">Konu</button> <button class="btn small" data-suluk="${i}">5 soru</button></span></li>`).join('')}</ul></section>` : ''}
       ${raporHtml}
       ${sinavHtml}
@@ -506,13 +607,7 @@ const ilerlemeEkran = (() => {
         : esc(kaynakNotu);
     };
 
-    const gunlukGiris = $('#ilr-gunluk');
-    if (gunlukGiris) gunlukGiris.onchange = e => {
-      const n = Number(e.target.value);
-      if (Number.isInteger(n) && n >= 1 && n <= 500) { D.ayar.tahminYeniGunluk = n; ayarKaydet(); }
-      ilerlemeEkran();
-      $('#ilr-gunluk')?.focus({ preventScroll: true });
-    };
+    bitis.bagla();
 
     const sayfa = $('#ilerleme-sayfasi');
     const snvForm = snv ? $('#sinav-kayit-form') : null;
@@ -561,7 +656,24 @@ const ilerlemeEkran = (() => {
       try { $('#sinav-performans-bolumu')?.scrollIntoView?.({ behavior: 'smooth', block: 'start' }); } catch {}
     }
 
+    sayfa.addEventListener('keydown', e => {
+      const parca = e.target.closest?.('[data-bilgi]');
+      if (!parca) return;
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); parca.click(); return; }
+      const hedef = e.key === 'ArrowRight' ? parca.nextElementSibling : e.key === 'ArrowLeft' ? parca.previousElementSibling : null;
+      if (!hedef) return;
+      e.preventDefault();
+      parca.tabIndex = -1; hedef.tabIndex = 0; hedef.focus(); hedef.click();
+    });
     sayfa.addEventListener('click', e => {
+      const parca = e.target.closest('[data-bilgi]');
+      if (parca) {
+        const bolum = parca.closest('section'), [ad, bilgi] = parca.dataset.bilgi.split('|');
+        bolum.querySelectorAll('.secili').forEach(x => x.classList.remove('secili'));
+        parca.classList.add('secili');
+        bolum.querySelector('.ilr-bilgi').innerHTML = `<b>${esc(ad)}</b> ${esc(bilgi)}`;
+        return;
+      }
       const b = e.target.closest('button'); if (!b) return;
       if (b.dataset.raporPratik) raporAdimBaslat();
       else if (b.dataset.raporAtla) {
@@ -638,7 +750,7 @@ const ilerlemeEkran = (() => {
       }
     });
   };
-  f.yardimci = { seviye, sulukKartlar, konuSorulari, siradakiUnite, gunlukAktivite, calismaMetrikleri, bitisTahmini };
+  f.yardimci = { seviye, sulukKartlar, konuSorulari, siradakiUnite, gunlukAktivite, calismaMetrikleri, bitisTahmini, gorulmeGecmisi, yolOlcegi };
   return f;
 })();
 globalThis.ilerlemeEkran = ilerlemeEkran;
