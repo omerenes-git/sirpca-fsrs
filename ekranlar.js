@@ -694,6 +694,7 @@ function anaEkran() {
   <section class="panel bugun-panel" aria-labelledby="bugun-baslik">
     <div class="row spread"><h1 class="ekran-baslik" id="bugun-baslik">Bugün</h1>${sr ? `<span class="seri-rozet">${sr} günlük seri</span>` : ''}</div>
     ${sessizSeritHtml}
+    ${globalThis.kocIcerik?.oneriHtml() || ''}
     <div class="bugun-hedef">
       <div class="halka" style="--p:${oran.toFixed(3)}" role="img" aria-label="Bugünkü hedefin yüzde ${yuzde} kadarı tamam"><span>%${yuzde}</span></div>
       <div class="bugun-bilgi">
@@ -804,6 +805,7 @@ function anaEkran() {
   $('#bugun-yokla')?.addEventListener('click', () => globalThis.kelimeYoklama?.baslat?.(yoklamaUnite.id));
   $('#bugun-sniper')?.addEventListener('click', () => st?.sniperDrillBaslat?.(dna.enBuyukKacak.id, 'ana'));
   $('#bugun-sniper-kapat')?.addEventListener('click', () => { bugunSeritKapat('sniper'); anaEkran(); });
+  globalThis.kocIcerik?.oneriBagla($('#app'), () => anaEkran());
   $('#bugun-koc-ac')?.addEventListener('click', () => ekranGoster('studyo', { sekme: 'dna' }));
   $('#bugun-koc-kapat')?.addEventListener('click', () => { bugunSeritKapat('koc'); anaEkran(); });
   document.querySelectorAll('[data-hizli-studyo]').forEach(btn => {

@@ -876,3 +876,10 @@ span.an-r-bad:not(.an-kart),b.an-r-bad:not(.an-kart){background:none;border:0;co
   .koc-modal .panel{height:100dvh;max-height:100dvh;border-radius:0;border:0}
   .koc-modal .konu-govde{padding:14px 14px 0}
 }
+.koc-anahtar h3{margin:18px 0 0}
+.koc-serit details ul{margin:8px 0 0;padding-left:18px;display:grid;gap:4px;overflow-wrap:anywhere}
+.koc-serit summary{cursor:pointer;padding:6px 0}
+.koc-akis>.sniper-serit{flex-direction:column;align-items:stretch}
+.koc-konular{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.koc-konular li{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;overflow-wrap:anywhere}
+.koc-konular .btn{flex:none}

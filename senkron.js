@@ -219,6 +219,20 @@
     return ts;
   }
 
+  // Koçun konuları: konu bazında en yeni kayıt kalır; eşitlikte silme kazanır.
+  function kocKartBirlestir(...depolar) {
+    const out = {};
+    for (const depo of depolar) {
+      if (!depo || typeof depo !== 'object') continue;
+      for (const [id, k] of Object.entries(depo)) {
+        if (!/^[a-z0-9]{1,40}$/.test(id) || !k || !Number.isInteger(k.t)) continue;
+        const eski = Object.hasOwn(out, id) ? out[id] : null;
+        if (!eski || k.t > eski.t || (k.t === eski.t && k.sil)) out[id] = k;
+      }
+    }
+    return out;
+  }
+
   function damgaliAyarSec(ayar, ts) {
     const out = { _ts: ts };
     for (const k of SKALER_ALANLAR) {
@@ -226,6 +240,7 @@
     }
     if ((ts.pasif || 0) > 0 && Array.isArray(ayar.pasif)) out.pasif = [...ayar.pasif];
     if (ayar.ekYeni && Object.keys(ayar.ekYeni).length) out.ekYeni = { ...ayar.ekYeni };
+    if (ayar.kocKart && Object.keys(ayar.kocKart).length) out.kocKart = { ...ayar.kocKart };
     return out;
   }
 
@@ -270,6 +285,8 @@
       }
     }
     out.ekYeni = ek;
+    const kocKart = kocKartBirlestir(...docs.map(d => d?.kocKart));
+    if (Object.keys(kocKart).length) out.kocKart = kocKart;
     return { ayarlar: out, ts };
   }
 
@@ -513,7 +530,7 @@
           if (Array.isArray(diskAyar.pasif)) tsMap.pasif = 1;
           try { globalThis.localStorage?.setItem(AYAR_TS_ANAHTAR, JSON.stringify(tsMap)); } catch {}
         }
-        const yerelAyarDok = diskAyar && (Object.keys(tsMap).length > 0 || Object.keys(diskAyar.ekYeni || {}).length > 0)
+        const yerelAyarDok = diskAyar && (Object.keys(tsMap).length > 0 || Object.keys(diskAyar.ekYeni || {}).length > 0 || Object.keys(diskAyar.kocKart || {}).length > 0)
           ? damgaliAyarSec(diskAyar, tsMap) : null;
         if (yerelAyarDok) {
           yerelDosyalar.push({ yol: `ayarlar-${dev}.json`, icerik: JSON.stringify(yerelAyarDok, null, 1), birlestir: ayarJsonBirlestir });
@@ -775,6 +792,8 @@
       if (yeni.length) ps.ownEntries = [...ps.ownEntries, ...yeni];
       if (govde.ayarlariAl && y.ayarlar && typeof y.ayarlar === 'object') {
         const birlesik = { ...mevcutAyar, ...y.ayarlar };
+        const kocKart = kocKartBirlestir(mevcutAyar.kocKart, y.ayarlar.kocKart);
+        if (Object.keys(kocKart).length) birlesik.kocKart = kocKart;
         const ts = ayarFarkiDamgala(mevcutAyar, birlesik, aktifAyarTs);
         aktifAyar = birlesik;
         aktifAyarTs = ts;
@@ -916,7 +935,7 @@
     // Test yardımcıları
     _ic: {
       toBase64Utf8, fromBase64Utf8, satirlariBirlestir, geriAlmalariBirlestir,
-      ayarlariBirlestirVeTs, ayarFarkiDamgala, ayarJsonBirlestir, tekrarOnar,
+      ayarlariBirlestirVeTs, ayarFarkiDamgala, ayarJsonBirlestir, damgaliAyarSec, tekrarOnar,
       githubEsitleCekirdek,
       durumSifirla: (yeniMod = 'pwa') => {
         mod = yeniMod; yerelPc = ''; pwaDurum = bosPwaDurum();

@@ -1709,13 +1709,15 @@ function itirazKaydi(a) {
 async function itirazEt(a, btn) {
   btn.disabled = true;
   const kayit = itirazKaydi(a);
-  try { await api('/api/itiraz', kayit); }
+  // Koçun kartı depoda değil: ajana bildirilmez, yalnız bu cevap doğru sayılır.
+  const kocKarti = String(kayit.c).startsWith('hatalarim:koc:');
+  try { if (!kocKarti) await api('/api/itiraz', kayit); }
   catch { btn.disabled = false; return toast('Bildirim kaydedilemedi'); }
-  btn.textContent = 'Bildirildi ✓';
+  btn.textContent = kocKarti ? 'Doğru sayıldı ✓' : 'Bildirildi ✓';
   // İkinci cevaba itiraz ilk cevabı doğru yapmaz: puan sınırı ve istatistik ilk cevaba göre kalır.
   const ikinciye = Boolean(a.ikinci && !ikinciDogruMu(a));
   if (ikinciye) a.ikinciItiraz = true; else a.itiraz = true;
-  toast('Not alındı. Ajan inceleyip geçerliyse kabul edilen cevaplara ekleyecek.', 3500);
+  toast(kocKarti ? 'Bu cevap doğru sayıldı. Konu hatalıysa Ayarlar → Koç bölümünden kaldırabilirsin.' : 'Not alındı. Ajan inceleyip geçerliyse kabul edilen cevaplara ekleyecek.', 3500);
   if (D.oturum?.pratik) { if (!ikinciye) a.sonuc.kod = 'dogru'; return; }
   a.oneri = Math.min(3, puanSiniri(a).maks);
   document.querySelectorAll('.puan button').forEach(b => {
@@ -2786,6 +2788,7 @@ function oturumBitti() {
   $('#koc-oturum')?.addEventListener('click', () => globalThis.kocMotoru.ac('Bugünkü hatalarımın ortak nedenleri ne?'));
   $('#bitti-geri-al')?.addEventListener('click', bittiGeriAl);
   if (oneri) $('#oturum-pratik').onclick = () => pratikBaslat(oneri.sorular, oneri.baslik, 'ana');
+  void globalThis.kocIcerik?.duzenliBak();
 }
 
 // ------------------------------------------------------------ sessiz mod & klavye & tema
@@ -2998,6 +3001,7 @@ async function basla() {
       kayitlariYukle(yeniKayitlar);
       if (D.ekran !== 'studyo' && (manuel || D.ekran !== 'calis')) ekranGoster(D.ekran);
     }, D.ayar);
+    void globalThis.kocIcerik?.duzenliBak();
   } catch (e) {
     kayitHata = true;
     kayitDurumunuGoster();

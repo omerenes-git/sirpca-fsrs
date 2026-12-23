@@ -601,6 +601,7 @@ function durumuKur() {
   D.ogeBilinen = new Map();
   D.kayitlar.sort((a, b) => Date.parse(a.t) - Date.parse(b.t));
   otomatikHataKartlariniKur();
+  globalThis.kocIcerik?.kur();
   for (const l of D.kayitlar) kayitUygula(l);
 }
 function onizle(kart, g, simdi = Date.now()) {
