@@ -850,3 +850,29 @@ span.an-r-bad:not(.an-kart),b.an-r-bad:not(.an-kart){background:none;border:0;co
 .snv-form-izgara input,.snv-form-izgara select{width:100%;padding:8px 10px;border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--panel);color:var(--ink);font:inherit;font-size:14px}
 .snv-kayit-liste{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
 .snv-kayit-satir{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+
+/* Koç sohbeti */
+.koc-modal .panel{height:min(720px,calc(100dvh - 48px))}
+.koc-modal .konu-govde{flex:1;display:flex;flex-direction:column;padding-bottom:0}
+.koc-akis{flex:1;display:flex;flex-direction:column;gap:10px;padding-bottom:16px}
+.koc-balon{max-width:88%;padding:10px 14px;border-radius:14px;overflow-wrap:anywhere}
+.koc-balon.sen{align-self:flex-end;background:var(--acc-soft);white-space:pre-wrap}
+.koc-balon.koc{align-self:flex-start;background:var(--panel-2);border:1px solid var(--line)}
+.koc-balon>:first-child{margin-top:0}
+.koc-balon>:last-child{margin-bottom:0}
+.koc-hata{color:var(--bad);font-weight:600;margin:0}
+.koc-alt{position:sticky;bottom:0;background:var(--panel);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px))}
+.koc-oneriler{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.koc-yaz{display:flex;gap:8px;align-items:flex-end}
+.koc-yaz .giris{flex:1;min-width:0;font-size:16px;padding:10px 12px;resize:none;field-sizing:content;max-height:140px}
+.koc-uyari{margin:8px 0 0}
+.koc-anahtar{display:flex;flex-direction:column;gap:8px}
+.koc-anahtar p{margin:4px 0}
+.koc-anahtar a{color:var(--acc)}
+.koc-anahtar select{min-height:44px;padding:7px 10px;border:1px solid var(--line-strong);border-radius:var(--radius-sm);max-width:100%}
+.koc-anahtar .giris{font-size:16px;padding:10px 12px}
+@media (max-width:600px){
+  .koc-modal{padding:0}
+  .koc-modal .panel{height:100dvh;max-height:100dvh;border-radius:0;border:0}
+  .koc-modal .konu-govde{padding:14px 14px 0}
+}

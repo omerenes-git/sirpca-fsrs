@@ -1185,6 +1185,7 @@ function kartGoster(geri = null) {
   const girisUstHtml = ozMod ? '' : `<div class="giris-ust" id="giris-ust">
     ${tasUygun ? `<button type="button" class="btn small" id="mod-degis">${tasModu ? 'Klavyeyle yaz' : 'Kelime taşları'}</button>` : ''}
     <button type="button" class="btn small" id="ipucu-al" title="Kademeli ipucu (Alt+I)">İpucu</button>
+    ${globalThis.kocMotoru ? '<button type="button" class="btn small" id="koc-ipucu">Koça sor</button>' : ''}
     ${mikDestek ? '<button type="button" class="btn small mik-btn" id="mikrofon" title="Mikrofona Sırpça söyle">Mikrofon</button>' : ''}
   </div><div class="kademeli-ipucu" id="kademeli-ipucu" role="status" aria-live="polite" hidden></div>`;
   const tasHtml = tasUygun ? tasAlaniHtml(tasModu) : '';
@@ -1356,6 +1357,7 @@ function kartGoster(geri = null) {
     });
     if (o.aktif) { o.aktif.sonTasCikar = tasBag.sonTasCikar; o.aktif.tasTemizle = tasBag.temizle; }
   }
+  $('#koc-ipucu')?.addEventListener('click', () => globalThis.kocMotoru.ac());
   const ipucuBtn = $('#ipucu-al');
   if (ipucuBtn && CY) {
     ipucuBtn.onclick = () => {
@@ -1936,7 +1938,7 @@ function sonucuGoster(o, a, sesAc = true) {
       : a.ekPratik
         ? '<button class="btn" id="sonuc-biliyorum" type="button" title="Bu kartı olgun olarak kaydet">Zaten biliyorum</button>'
         : '');
-  const anaAksiyonlar = biliyorumSonucBtn +
+  const anaAksiyonlar = (globalThis.kocMotoru?.dugmeHtml(a) || '') + biliyorumSonucBtn +
     (hatali && !a.itiraz && !a.ikinciItiraz && !sanalSoru ? `<button class="btn" id="itiraz">${ikinciDogruMu(a) ? 'İlk cevabım da doğru' : 'Cevabım da doğru'}</button>` : '') +
     (yildizUygun ? yildizButonHtml(a.kart.id) : '');
   const digerAksiyonlar = (benzer ? '<button class="btn" id="benzer">Benzer soru</button>' : '') +
@@ -1979,6 +1981,8 @@ function sonucuGoster(o, a, sesAc = true) {
     !o?.benzer &&
     !a.ekPratik
   );
+  // Koç hazırken aynı işi yapan eski yerel sunucu düğmeleri gösterilmez.
+  const eskiYz = globalThis.yzMotoru?.etkinMi?.() && !globalThis.kocMotoru?.hazirMi();
   const hataKutuHtml = hataAciklama && !hataAtlandi
     ? `<div class="kisisel-hata-kutu" id="kisisel-hata-aciklama">
         <div class="kisisel-hata-baslik">
@@ -1989,14 +1993,14 @@ function sonucuGoster(o, a, sesAc = true) {
         ${destekKontrol?.erkenKarsilasma ? `<p class="kisa-destek-onizleme">Ön bilgi notu: ${esc(destekKontrol.erkenNot || destekKontrol.neden)}</p>` : ''}
         <div class="kisisel-hata-kontroller">
           ${destekSun ? '<button class="btn" id="kisa-destek-ac" type="button">Kısa destek (2–3 dk)</button>' : ''}
-          ${globalThis.yzMotoru?.etkinMi?.() ? '<button class="btn" id="yz-hata-acikla" type="button">YZ açıklaması al</button><button class="btn" id="yz-ek-alistirma" type="button">YZ geçici alıştırma</button>' : ''}
+          ${eskiYz ? '<button class="btn" id="yz-hata-acikla" type="button">YZ açıklaması al</button><button class="btn" id="yz-ek-alistirma" type="button">YZ geçici alıştırma</button>' : ''}
           ${konuSecenekleri.length ? `<label class="small muted">Sınıfı düzelt: <select id="kisisel-hata-konu" aria-label="Hata sınıfını düzelt">
             <option value="">Otomatik (${esc(hataAciklama.konuId || 'genel')})</option>
             ${konuSecenekleri.map(k => `<option value="${esc(k.id)}"${k.id === hataAciklama.konuId ? ' selected' : ''}>${esc(k.ad || k.baslik)} (${esc(k.seviye || '')})</option>`).join('')}
           </select></label>` : ''}
           ${hataAtlaAnahtar ? '<button class="btn" id="kisisel-hata-atla" type="button">Öneriyi atla</button>' : ''}
         </div>
-        ${globalThis.yzMotoru?.etkinMi?.() ? '<div id="yz-hata-cikti" class="small muted" style="margin-top:8px" role="status"></div>' : ''}
+        ${eskiYz ? '<div id="yz-hata-cikti" class="small muted" style="margin-top:8px" role="status"></div>' : ''}
       </div>`
     : '';
   $('#alt').outerHTML = `${sonucGovdesi(a)}
@@ -2066,6 +2070,7 @@ function sonucuGoster(o, a, sesAc = true) {
     $('#kisisel-hata-aciklama')?.remove();
     toast('Öneri geçici olarak atlandı');
   });
+  $('#koc-sor')?.addEventListener('click', () => globalThis.kocMotoru.ac());
   $('#sonraki')?.addEventListener('click', o.benzer ? benzerdenDon : a.ekPratik ? ekPratikAdimIlerle : pratikIlerle);
   // Tanıma kartında öz değerlendirme: serbest pratikte ve plandaki ek pratik (ör. zor liste) adımında.
   const ozIlerle = () => (a.ekPratik ? ekPratikAdimIlerle() : pratikIlerle());

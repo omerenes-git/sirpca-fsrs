@@ -414,6 +414,7 @@ function modalAc(baslik, govdeHtml, secenek = {}) {
   const kapat = () => {
     globalThis.animasyonOynatici?.temizle?.(m);
     m.remove();
+    secenek?.kapaninca?.();
     document.removeEventListener('keydown', esck, true);
     if (document.body?.style && !document.querySelector('.modal')) document.body.style.overflow = oncekiOverflow || '';
   };
@@ -1145,6 +1146,7 @@ function ayarEkran() {
         <option value="dark" ${temaSecim === 'dark' ? 'selected' : ''}>Koyu</option>
       </select></label>
   </div>
+  ${globalThis.kocMotoru?.ayarPaneliHtml() || ''}
   ${globalThis.senkron ? globalThis.senkron.ayarPaneliHtml() : ''}
   <div class="panel">
     <h2>Yedek indir / geri yükle</h2>
@@ -1283,6 +1285,7 @@ function ayarEkran() {
   yedekIslemleriniBagla();
   globalThis.sesMotoru?.ayarPaneliBagla?.(ayarEkran);
   globalThis.senkron?.ayarPaneliBagla?.(ayarEkran);
+  globalThis.kocMotoru?.ayarPaneliBagla(ayarEkran);
 }
 
 function yedekIslemleriniBagla() {
