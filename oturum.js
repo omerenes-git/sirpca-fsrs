@@ -1271,6 +1271,7 @@ function kartGoster(geri = null) {
     return void ($('#cik').onclick = oturumdanCik);
   }
   if (giris && geri?.girdiTaslak && !giris.value) giris.value = geri.girdiTaslak;
+  if (geri?.ilkDeneme) ikinciDenemeIste(geri);
   const soruEl = $('.soru');
   if (ipucuVar && soruEl?.addEventListener) {
     soruEl.addEventListener('mousedown', e => {
@@ -1443,11 +1444,40 @@ function onceDinleYaziGoster() {
   if (btn) btn.hidden = true;
 }
 
+function siraNotuBul(a, girdi, sonuc) {
+  const cySira = globalThis.cevapYardim;
+  if (!cySira?.siraNotu || sonuc.kod !== 'yanlis' || (a.kart?.tur !== 'kural' && a.kart?.tur !== 'kalip')
+    || a.oge?.tip !== 'cift' || /klitik|wackernagel|sıra|red reči/i.test(a.kart.baslik || '')) return null;
+  const soruTemiz = ipucuAyir(soruMetniTemizle(a.oge.soru)).metin;
+  const gSoz = cySira.sozcukler(girdi);
+  const sSoz = cySira.sozcukler(soruTemiz);
+  const soruAyni = gSoz.length === sSoz.length && gSoz.every((w, i) => w === sSoz[i]);
+  if (soruAyni) return null;
+  return cySira.siraNotu(girdi, (a.oge.cevaplar || [a.oge.cevap]).flatMap(c => varyantlar(c)));
+}
+
+// İlk yanlışta doğru cevap gösterilmez; yazılan yerinde kalır ve kullanıcı bir kez daha dener.
+function ikinciDenemeIste(a) {
+  const { girdi, sonuc, siraNotu } = a.ilkDeneme;
+  const neden = sonuc.kod === 'isaretEksik' ? 'Harf işaretlerine bak (č, ć, š, ž, đ).'
+    : siraNotu === 'sira' ? 'Sözcüklerin hepsi doğru, yalnız sıra farklı.'
+    : siraNotu === 'klitik' ? `Sözcüklerin hepsi doğru. <b lang="sr">${esc(globalThis.cevapYardim?.ilkKlitik?.(girdi) || 'sam')}</b> gibi kısa sözcüğün yerine dikkat et.`
+    : 'Tam olmadı.';
+  const kutu = $('#kademeli-ipucu');
+  if (kutu) {
+    kutu.innerHTML = `<span class="ikinci-deneme-neden">${neden}</span> Cevabını düzeltip bir daha dene.`;
+    kutu.hidden = false;
+  }
+  const goster = $('#bilmiyorum');
+  if (goster) goster.textContent = 'Cevabı göster';
+  if (!a.tasModu) $('#giris')?.focus({ preventScroll: true });
+}
+
 function cevapla(girdi) {
   kartMikTemizle();
   const o = D.oturum, a = o?.aktif; if (!a || a.cevaplandi || o?.duraklatildi) return;
   const ozModDeneme = a.oge.tip === 'tanima' || a.anlamaAsamasi;
-  if (!ozModDeneme && !a.esAnlamDenendi && a.kart?.tur === 'kelime' && globalThis.cevapYardim?.esanlamBul) {
+  if (!ozModDeneme && !a.esAnlamDenendi && !a.ilkDeneme && a.kart?.tur === 'kelime' && globalThis.cevapYardim?.esanlamBul) {
     const hamSonuc = denetle(a.oge, girdi);
     if (hamSonuc.kod === 'yanlis') {
       const es = globalThis.cevapYardim.esanlamBul(girdi, a.kart, D.sira, karsilastir);
@@ -1469,26 +1499,27 @@ function cevapla(girdi) {
       }
     }
   }
+  if (a.ilkDeneme && N(girdi) && N(girdi).toLowerCase() === N(a.ilkDeneme.girdi).toLowerCase()) return ikinciDenemeIste(a);
   if (a.onceDinle) onceDinleYaziGoster();
   a.cevaplandi = true; a.ms = Math.max(0, Date.now() - a.basla - (a.duraklatmaMs || 0));
   a.girdi = girdi ?? '';
   a.taslaCevaplandi = Boolean(a.tasModu && (a.tasSeciliSayisi || 0) > 0 && String(a.girdi).trim());
   const ozHedef = a.anlamaAsamasi ? a.oge.soru : a.oge.cevap;
   a.sonuc = (a.oge.tip === 'tanima' || a.anlamaAsamasi) ? { kod: 'oz', hedef: ozHedef, tam: ozHedef } : denetle(a.oge, girdi);
-  const cySira = globalThis.cevapYardim;
-  a.siraNotu = null;
-  if (cySira?.siraNotu && a.sonuc.kod === 'yanlis' && (a.kart?.tur === 'kural' || a.kart?.tur === 'kalip')
-    && a.oge?.tip === 'cift' && !/klitik|wackernagel|sıra|red reči/i.test(a.kart.baslik || '')) {
-    const soruTemiz = ipucuAyir(soruMetniTemizle(a.oge.soru)).metin;
-    const gSoz = cySira.sozcukler(girdi);
-    const sSoz = cySira.sozcukler(soruTemiz);
-    const soruAyni = gSoz.length === sSoz.length && gSoz.every((w, i) => w === sSoz[i]);
-    if (!soruAyni) {
-      const tumHedefler = (a.oge.cevaplar || [a.oge.cevap]).flatMap(c => varyantlar(c));
-      a.siraNotu = cySira.siraNotu(girdi, tumHedefler);
-    }
+  a.siraNotu = siraNotuBul(a, girdi, a.sonuc);
+  if (a.ilkDeneme) {
+    // Kayıt, puan sınırı ve istatistik ilk cevaba göre kalır; ikinci deneme yalnızca ekranda gösterilir.
+    if (a.sonuc.kod !== 'bos') a.ikinci = { girdi: a.girdi, sonuc: a.sonuc, siraNotu: a.siraNotu };
+    Object.assign(a, a.ilkDeneme);
+  } else if (!a.esAnlamDenendi && ['yanlis', 'isaretEksik'].includes(a.sonuc.kod)) {
+    a.ilkDeneme = {
+      girdi: a.girdi, sonuc: a.sonuc, siraNotu: a.siraNotu, ms: a.ms, taslaCevaplandi: a.taslaCevaplandi,
+      ipucuSeviye: a.ipucuSeviye || 0, kelimeIpucuAcildi: Boolean(a.kelimeIpucuAcildi),
+    };
+    a.cevaplandi = false;
+    return ikinciDenemeIste(a);
   }
-  a.oneri = ONERI[a.sonuc.kod];
+  a.oneri = a.ikinci ? Math.min(2, ONERI[a.ikinci.sonuc.kod]) : ONERI[a.sonuc.kod];
   const YMh = globalThis.yontemMotoru;
   if (YMh?.hizPuanOnerisi && !a.anlamaAsamasi && a.oge?.tip !== 'tanima' && a.kart?.tur !== 'dikte'
     && (a.aktifAdim?.adimTuru === 'hiz' || (D.ayar.hizOnerisi !== false && !a.ekPratik && !o.pratik && !o.benzer))) {
@@ -1656,12 +1687,21 @@ function kelimeTanit(kart, oge) {
   if (D.ayar.sesOto && sesVar()) seslendir(ilkCevap(oge), 0.95, { oto: true });
 }
 
+function ikinciDogruMu(a) {
+  return ['dogru', 'harf'].includes(a.ikinci?.sonuc.kod);
+}
+
+// Ekranda yanlış olarak duran cevap: ikinci deneme de tutmadıysa odur, yoksa ilk cevap.
+function yanlisGirdi(a) {
+  return a.ikinci && !ikinciDogruMu(a) ? a.ikinci.girdi : a.girdi;
+}
+
 // Otomatik kişisel hata kartındaki soru, asıl ünite dosyasındaki soruya itiraz olarak kaydedilir.
 function itirazKaydi(a) {
   const k = a.oge.kaynak;
   return { t: new Date().toISOString(), c: k?.kart || a.kart.id, i: k ? k.oge : a.oge.id,
     dosya: k?.dosya || a.kart.unite.dosya, satir: a.oge.satir || 0,
-    bolum: a.kart.baslik || TUR_AD[a.kart.tur], soru: a.oge.soru || a.oge.iskelet || '', girdi: a.girdi, beklenen: a.oge.cevap };
+    bolum: a.kart.baslik || TUR_AD[a.kart.tur], soru: a.oge.soru || a.oge.iskelet || '', girdi: yanlisGirdi(a), beklenen: a.oge.cevap };
 }
 
 async function itirazEt(a, btn) {
@@ -1670,16 +1710,18 @@ async function itirazEt(a, btn) {
   try { await api('/api/itiraz', kayit); }
   catch { btn.disabled = false; return toast('Bildirim kaydedilemedi'); }
   btn.textContent = 'Bildirildi ✓';
-  a.itiraz = true;
+  // İkinci cevaba itiraz ilk cevabı doğru yapmaz: puan sınırı ve istatistik ilk cevaba göre kalır.
+  const ikinciye = Boolean(a.ikinci && !ikinciDogruMu(a));
+  if (ikinciye) a.ikinciItiraz = true; else a.itiraz = true;
   toast('Not alındı. Ajan inceleyip geçerliyse kabul edilen cevaplara ekleyecek.', 3500);
-  if (D.oturum?.pratik) { a.sonuc.kod = 'dogru'; return; }
+  if (D.oturum?.pratik) { if (!ikinciye) a.sonuc.kod = 'dogru'; return; }
   a.oneri = Math.min(3, puanSiniri(a).maks);
   document.querySelectorAll('.puan button').forEach(b => {
     if (+b.dataset.g <= puanSiniri(a).maks) b.disabled = false;
     b.classList.toggle('oneri', +b.dataset.g === a.oneri);
   });
   const uyariEl = $('.bos-uyari');
-  if (uyariEl) { uyariEl.hidden = true; uyariEl.remove?.(); }
+  if (uyariEl && !ikinciye) { uyariEl.hidden = true; uyariEl.remove?.(); }
   $('.puan .oneri')?.focus({ preventScroll: true });
 }
 
@@ -1770,7 +1812,8 @@ function sonucBaslik(sonuc, girdi) {
 }
 
 function sonucGovdesi(a) {
-  const { girdi, sonuc, oge, kart } = a;
+  const { oge, kart } = a;
+  const { girdi, sonuc, siraNotu } = a.ikinci || a;
   const sinif = SONUC_YAZI[sonuc.kod][0];
   const tanima = oge.tip === 'tanima';
   const anlamaAsamasi = Boolean(a.anlamaAsamasi);
@@ -1809,9 +1852,10 @@ function sonucGovdesi(a) {
   return `
     <div class="sonuc ${sinif}" aria-live="polite">
       <div class="baslik">${sonucBaslik(sonuc, girdi)}</div>
-      ${a.siraNotu === 'sira' ? '<div class="not sira-notu">Sözcüklerin hepsi doğru, yalnız sıra farklı. Seninki de doğalsa <b>Cevabım da doğru</b> de.</div>' : a.siraNotu === 'klitik' ? `<div class="not sira-notu">Sözcüklerin hepsi doğru. <b>${esc(globalThis.cevapYardim?.ilkKlitik?.(girdi) || 'sam')}</b> gibi kısa sözcüğün yerine dikkat et: genelde ikinci sırada durur.</div>` : ''}
+      ${siraNotu === 'sira' ? '<div class="not sira-notu">Sözcüklerin hepsi doğru, yalnız sıra farklı. Seninki de doğalsa <b>Cevabım da doğru</b> de.</div>' : siraNotu === 'klitik' ? `<div class="not sira-notu">Sözcüklerin hepsi doğru. <b>${esc(globalThis.cevapYardim?.ilkKlitik?.(girdi) || 'sam')}</b> gibi kısa sözcüğün yerine dikkat et: genelde ikinci sırada durur.</div>` : ''}
       ${fark && basliktakiGirdi(sonuc, girdi) === null ? `<div class="senin">Senin cevabın <span lang="sr">${fark.senin}</span></div>` : ''}
       <div class="cevap"><span${ozMod ? '' : ' lang="sr"'}>${dogruHtml}</span> <button class="ses simge" id="ses" aria-label="Dinle" title="Dinle">${SES_SVG}</button></div>
+      ${ikinciDogruMu(a) ? `<div class="not">İkinci denemede buldun. İlk cevabın: <span lang="sr">${esc(a.girdi)}</span></div>` : ''}
       ${yazimNotu}
       ${notAcik ? notlar : ''}
       ${ornekHtml}
@@ -1862,11 +1906,12 @@ function sonucuGoster(o, a, sesAc = true) {
     : kilitSebep === 'tas' ? 'Kelime taşlarıyla cevaplandığı için Kolay kilitli'
     : '';
   const kilitUyariHtml = kilitSebep === 'bos' ? '<p class="bos-uyari">Boş cevaba yalnızca <b>Tekrar</b> veya <b>Zor</b> verilebilir.</p>'
+    : kilitSebep === 'yanlis' && ikinciDogruMu(a) ? '<p class="bos-uyari">İlk cevabın yanlıştı: en fazla <b>Zor</b> verilebilir.</p>'
     : kilitSebep === 'yanlis' ? '<p class="bos-uyari">Yanlış cevaba yalnızca <b>Tekrar</b> veya <b>Zor</b> verilebilir. Cevabın geçerliyse <b>Cevabım da doğru</b> de.</p>'
     : kilitSebep === 'ipucu' ? '<p class="bos-uyari">İpucu kullanıldığı için en fazla <b>Zor</b> verilebilir.</p>'
     : kilitSebep === 'tas' ? '<p class="bos-uyari">Kelime taşlarıyla cevaplandı: en fazla <b>İyi</b> verilebilir (Kolay için klavyeyle yaz).</p>'
     : '';
-  const gosterilen = sonuc.tam || oge.cevap;
+  const gosterilen = (a.ikinci?.sonuc || sonuc).tam || oge.cevap;
   const sesMetni = tanima ? oge.soru : a.anlamaAsamasi ? ilkCevap(oge) : oge.tip === 'dikte' ? dikteMetni(oge) : gosterilen;
   const benzer = o.benzer || o.pratik || a.ekPratik ? null : benzerSoruyuSec(a);
   const puanlama = !o.pratik && !o.benzer && !a.ekPratik;
@@ -1892,13 +1937,13 @@ function sonucuGoster(o, a, sesAc = true) {
         ? '<button class="btn" id="sonuc-biliyorum" type="button" title="Bu kartı olgun olarak kaydet">Zaten biliyorum</button>'
         : '');
   const anaAksiyonlar = biliyorumSonucBtn +
-    (hatali && !a.itiraz && !sanalSoru ? '<button class="btn" id="itiraz">Cevabım da doğru</button>' : '');
+    (hatali && !a.itiraz && !a.ikinciItiraz && !sanalSoru ? `<button class="btn" id="itiraz">${ikinciDogruMu(a) ? 'İlk cevabım da doğru' : 'Cevabım da doğru'}</button>` : '') +
+    (yildizUygun ? yildizButonHtml(a.kart.id) : '');
   const digerAksiyonlar = (benzer ? '<button class="btn" id="benzer">Benzer soru</button>' : '') +
-    (yildizUygun ? yildizButonHtml(a.kart.id) : '') +
     (puanlama && kuralSonuc ? '<button class="btn" id="sonuc-tum-konu" type="button" title="Bu kural konusundaki tüm egzersizleri olgun olarak kaydet">Tüm konuyu biliyorum</button>' : '');
   const bm = globalThis.beceriMotoru;
   const hataAciklama = D.ayar.kisiselProgram !== false && hatali && !a.itiraz && typeof a.girdi === 'string' && a.girdi.trim()
-    ? bm?.hataAcikla?.(a.girdi, a.oge?.cevap, a.kart, a.oge)
+    ? bm?.hataAcikla?.(yanlisGirdi(a), a.oge?.cevap, a.kart, a.oge)
     : null;
   if (hatali && !a.itiraz && hataAciklama?.konuId && o) {
     o.kisiselKonuHataSayisi = o.kisiselKonuHataSayisi || {};
@@ -1978,7 +2023,7 @@ function sonucuGoster(o, a, sesAc = true) {
       konuAd: bm?.konuBilgisi?.(hataAciklama?.konuId)?.ad || hataAciklama?.kural || '',
       hedefYapi: hataAciklama?.kural || bm?.konuBilgisi?.(hataAciklama?.konuId)?.ad || 'Sırpça gramer',
       soru: soruMetni,
-      girdi: typeof a.girdi === 'string' ? a.girdi : '',
+      girdi: typeof a.girdi === 'string' ? yanlisGirdi(a) : '',
       beklenen,
     };
     const sonucYz = await ym.istekYap(tur, yuk, () => {
@@ -2348,7 +2393,7 @@ function biliniyorKaydet(kart, oge, ms = 0) {
 }
 
 function yanlisSonrasiOnayGerekliMi(a, kart) {
-  return Boolean(a && a.cevaplandi && a.kart === kart && ['yanlis', 'bos', 'isaretEksik'].includes(a.sonuc?.kod) && !a.itiraz);
+  return Boolean(a && (a.cevaplandi || a.ilkDeneme) && a.kart === kart && ['yanlis', 'bos', 'isaretEksik'].includes(a.sonuc?.kod) && !a.itiraz);
 }
 
 function soruyuBiliyorum(hedefKart = null, hedefOge = null) {
