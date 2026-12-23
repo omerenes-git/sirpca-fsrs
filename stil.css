@@ -964,6 +964,8 @@ span.an-r-bad:not(.an-kart),b.an-r-bad:not(.an-kart){background:none;border:0;co
 .koc-balon.koc{align-self:flex-start;background:var(--panel-2);border:1px solid var(--line)}
 .koc-balon>:first-child{margin-top:0}
 .koc-balon>:last-child{margin-bottom:0}
+.koc-dinle{align-self:flex-start;margin-top:-4px}
+.koc-dinle.caliyor{border-color:var(--acc);color:var(--acc)}
 .koc-hata{color:var(--bad);font-weight:600;margin:0}
 .koc-alt{position:sticky;bottom:0;background:var(--panel);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px))}
 .koc-oneriler{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}

@@ -280,6 +280,128 @@
   });
   const yanitHtml = metin => md(latinYap(metin)); // md bütün metni kaçışlar
 
+  // --------------------------------------------------------------- dinleme
+  // Yanıtı Gemini'nin ses modeli okur (Türkçe ve Sırpça aynı seste); ses geldikçe çalınır.
+  // Cihazın kendi sesi kullanılmaz: tek ses iki dili birden okuyamaz, tablette Sırpçası olmayabilir.
+  const SES_MODELI = 'gemini-3.8-flash-lite-tts', SES_HZ = 24000;
+  let sesBaglami = null, okunan = null; // okunan: { m, durum, iptal, kaynaklar, sonraki, bitti }
+
+  const okunacakMetin = metin => latinYap(metin).replace(/[*`#]/g, '').replace(/_{2,}/g, ' boşluk, ')
+    .replace(/<([^<>]*)>/g, '$1, ').replace(/[<>|]/g, ' ').replace(/\s*(→|=>)\s*/g, ', ')
+    .split('\n').map(x => x.replace(/^\s*[-•]\s+/, '').replace(/\s+/g, ' ').replace(/ ,/g, ',').replace(/,(?: ?,)+/g, ',').trim())
+    .filter(Boolean).map((x, i, d) => (i < d.length - 1 && !/[.!?:;…,)]$/.test(x) ? `${x}.` : x)).join('\n');
+
+  const okumaDurumu = m => (okunan?.m === m ? okunan.durum : '');
+  const DINLE_AD = { '': 'Dinle', yukleniyor: 'Ses hazırlanıyor…', caliyor: 'Durdur' };
+  function dinleDugmeleriniYenile() {
+    acikPanel?.kok.querySelectorAll?.('[data-koc-dinle]').forEach(b => {
+      const durum = okumaDurumu(acikPanel.s.mesajlar[b.dataset.kocDinle]);
+      b.textContent = DINLE_AD[durum];
+      b.classList.toggle('caliyor', Boolean(durum));
+    });
+  }
+
+  function okumayiDurdur() {
+    const o = okunan;
+    if (!o) return;
+    okunan = null;
+    o.iptal.abort();
+    for (const k of o.kaynaklar) { k.onended = null; try { k.stop(); } catch {} }
+    dinleDugmeleriniYenile();
+  }
+
+  // Ses akışını okur; her tam örnekli PCM parçasını (16 bit, tek kanal) parcaGeldi'ye verir.
+  async function sesAkisi(metin, iptal, parcaGeldi) {
+    let zaman = null, gecikti = false, alindi = false, tam = false, artan = [], satir = '';
+    const kur = () => { clearTimeout(zaman); zaman = setTimeout(() => { gecikti = true; iptal.abort(); }, ZAMAN_ASIMI_MS); };
+    kur();
+    try {
+      const r = await fetch(TABAN + 'interactions', {
+        method: 'POST', signal: iptal.signal, referrerPolicy: 'no-referrer',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': ayarOku().anahtar },
+        body: JSON.stringify({
+          model: SES_MODELI, store: false, stream: true,
+          input: [{ type: 'user_input', content: [{ type: 'text', text: metin, annotations: [{ type: 'speech_metadata', style: 'warm, patient language teacher; Turkish explanation, Serbian words with native Serbian pronunciation' }] }] }],
+          response_format: { type: 'audio', mime_type: 'audio/l16', sample_rate: SES_HZ },
+          generation_config: { speech_config: [{ voice: 'Sulafat' }] },
+        }),
+      });
+      if (!r.ok) {
+        let govde = null;
+        try { govde = await r.json(); } catch {}
+        return { ok: false, hata: r.status === 404 ? 'Ses modeli bulunamadı; bu anahtarla dinleme açılamıyor.' : hataMetni(r.status, govde) };
+      }
+      const okuyucu = r.body.getReader(), cozucu = new TextDecoder();
+      for (;;) {
+        const { done, value } = await okuyucu.read();
+        if (done) break;
+        kur();
+        satir += cozucu.decode(value, { stream: true });
+        const satirlar = satir.split('\n');
+        satir = satirlar.pop();
+        for (const l of satirlar) {
+          if (!l.startsWith('data:')) continue;
+          let o = null;
+          try { o = JSON.parse(l.slice(5)); } catch { continue; }
+          if (o?.event_type === 'error') return { ok: false, hata: 'Ses alınamadı. Biraz sonra yeniden dene.' };
+          if (o?.event_type === 'interaction.completed') tam = o.interaction?.status === 'completed';
+          if (o?.event_type !== 'step.delta' || o.delta?.type !== 'audio' || !o.delta.data) continue;
+          const ham = atob(o.delta.data), bayt = new Uint8Array(artan.length + ham.length);
+          bayt.set(artan);
+          for (let i = 0; i < ham.length; i++) bayt[artan.length + i] = ham.charCodeAt(i);
+          const boy = bayt.length - bayt.length % 2;
+          artan = [...bayt.subarray(boy)];
+          if (boy) { alindi = true; parcaGeldi(bayt.subarray(0, boy)); }
+        }
+      }
+      return alindi ? { ok: true, tam } : { ok: false, hata: 'Ses alınamadı. Biraz sonra yeniden dene.' };
+    } catch {
+      return { ok: false, hata: gecikti ? 'Ses çok gecikti. Yeniden dene.' : 'Ses alınamadı. İnternetini kontrol edip yeniden dene.' };
+    } finally { clearTimeout(zaman); }
+  }
+
+  async function oku(m) {
+    const ayni = okunan?.m === m;
+    okumayiDurdur();
+    if (ayni) return;
+    if (globalThis.sessizModMu?.()) { toast('Sessiz mod açık. Dinlemek için üstteki hoparlör simgesine dokun.', 2800); return; }
+    const Baglam = globalThis.AudioContext;
+    if (!Baglam) { toast('Bu tarayıcı sesi çalamıyor.'); return; }
+    globalThis.sesMotoru?.durdur?.();
+    // Ses, dokunuş sırasında açılmalı; sonra açılırsa tarayıcı engeller.
+    sesBaglami ||= new Baglam({ sampleRate: SES_HZ });
+    sesBaglami.resume();
+    const o = okunan = { m, durum: 'yukleniyor', iptal: new AbortController(), kaynaklar: new Set(), sonraki: 0, bitti: false };
+    const cal = bayt => {
+      if (okunan !== o) return;
+      const veri = new DataView(bayt.buffer, bayt.byteOffset, bayt.byteLength);
+      const tampon = sesBaglami.createBuffer(1, bayt.byteLength / 2, SES_HZ), kanal = tampon.getChannelData(0);
+      for (let i = 0; i < kanal.length; i++) kanal[i] = veri.getInt16(i * 2, true) / 32768;
+      const k = sesBaglami.createBufferSource();
+      k.buffer = tampon;
+      k.connect(sesBaglami.destination);
+      k.onended = () => { o.kaynaklar.delete(k); if (o.bitti && !o.kaynaklar.size && okunan === o) okumayiDurdur(); };
+      o.kaynaklar.add(k);
+      o.sonraki = Math.max(o.sonraki, sesBaglami.currentTime + 0.1);
+      k.start(o.sonraki);
+      o.sonraki += tampon.duration;
+      if (o.durum !== 'caliyor') { o.durum = 'caliyor'; dinleDugmeleriniYenile(); }
+    };
+    dinleDugmeleriniYenile();
+    if (m.ses) m.ses.forEach(cal);
+    else {
+      const parcalar = [];
+      const r = await sesAkisi(okunacakMetin(m.metin), o.iptal, bayt => { parcalar.push(bayt); cal(bayt); });
+      if (okunan !== o) return;
+      if (!r.ok) { okumayiDurdur(); toast(r.hata, 5000); return; }
+      // Yarım kalan ses saklanmaz; sonraki dinlemede yeniden istenir.
+      if (r.tam) m.ses = parcalar;
+      else toast('Ses yarım kaldı. Tamamı için yeniden Dinle’ye bas.', 5000);
+    }
+    o.bitti = true;
+    if (!o.kaynaklar.size) okumayiDurdur();
+  }
+
   const SIMGE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8 8 0 0 1-8 8H4l2.2-2.9A8 8 0 1 1 21 12Z"/><path d="M10.6 9.6a2 2 0 1 1 2.7 1.9c-.6.2-1 .7-1 1.3"/><path d="M12.3 15.6v.01"/></svg>';
 
   function onerilerAl(a) {
@@ -299,7 +421,7 @@
       <select id="koc-model">${MODELLER.map(([id, ad]) => `<option value="${id}"${id === model ? ' selected' : ''}>${esc(ad)}</option>`).join('')}</select>
       <div class="row"><button class="btn primary" id="koc-kaydet" type="button">Kaydet ve dene</button>${anahtar ? '<button class="btn" id="koc-sil" type="button">Anahtarı sil</button>' : ''}</div>
       <p class="small muted" id="koc-anahtar-durum" role="status"></p>
-      <p class="small muted">Anahtar yalnız bu cihazda durur; eşitlemeye ve yedeğe girmez. Cihazı kullanan biri görebileceği için ayrı ve harcama sınırı düşük bir anahtar kullan. Koça sorduğunda soru, cevapların ve ünitenin konu anlatımı; genel sorularda ve kart hazırlarken son 30 günlük hata özetin Google’a gider; ücretsiz katmanda Google bunları ürünlerini geliştirmek için kullanabilir.</p>
+      <p class="small muted">Anahtar yalnız bu cihazda durur; eşitlemeye ve yedeğe girmez. Cihazı kullanan biri görebileceği için ayrı ve harcama sınırı düşük bir anahtar kullan. Koça sorduğunda soru, cevapların ve ünitenin konu anlatımı; genel sorularda ve kart hazırlarken son 30 günlük hata özetin, Dinle’ye basınca da o yanıt Google’a gider; ücretsiz katmanda Google bunları ürünlerini geliştirmek için kullanabilir.</p>
     </div>`;
   }
 
@@ -336,7 +458,8 @@
     const balon = (kim, ic) => `<div class="koc-balon ${kim}">${ic}</div>`;
     govde.innerHTML = `<div class="koc-akis" role="log" aria-live="polite">
         ${bos ? `<p class="small muted">${s.a ? (s.a.cevaplandi ? 'Soruyu ve cevabını görüyorum. Ne sormak istersin?' : 'Soruyu görüyorum. Cevabı söylemem ama ipucu veririm; bu, ipucu kullanmış sayılır.') : 'Son 30 günlük hatalarını görüyorum. Onları ya da Sırpçayla ilgili başka bir şeyi sor.'}</p>` : ''}
-        ${s.mesajlar.map(m => balon(m.kim, m.kim === 'koc' ? yanitHtml(m.metin) : esc(m.metin))
+        ${s.mesajlar.map((m, i) => balon(m.kim, m.kim === 'koc' ? yanitHtml(m.metin) : esc(m.metin))
+          + (m.kim === 'koc' ? `<button type="button" class="btn small koc-dinle${okumaDurumu(m) ? ' caliyor' : ''}" data-koc-dinle="${i}">${DINLE_AD[okumaDurumu(m)]}</button>` : '')
           + (m.oneriler ? globalThis.kocIcerik.oneriHtml(m.oneriler) : '')
           + (m.konu && !s.mesajlar.some(x => x.metin === oneriIstegi(m.konu)) ? `<div><button type="button" class="btn small" data-koc-konu="${esc(m.konu)}"${s.bekliyor ? ' disabled' : ''}>Bu konuda kart hazırla: ${esc(m.konu)}</button></div>` : '')).join('')}
         ${s.bekliyor ? balon('sen', esc(s.bekliyor)) + balon('koc', `<span class="muted">${esc(s.bekleyenIs)}</span>`) : ''}
@@ -352,6 +475,7 @@
     giris.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); sor(s, giris.value); } };
     $('#koc-gonder', govde).onclick = () => sor(s, giris.value);
     govde.querySelectorAll('[data-koc-oneri]').forEach(b => { b.onclick = () => sor(s, b.dataset.kocOneri, true); });
+    govde.querySelectorAll('[data-koc-dinle]').forEach(b => { b.onclick = () => oku(s.mesajlar[b.dataset.kocDinle]); });
     govde.querySelectorAll('[data-koc-konu]').forEach(b => { b.onclick = () => sor(s, oneriIstegi(b.dataset.kocKonu), true); });
     globalThis.kocIcerik?.oneriBagla(govde, (k, ekle) => {
       if (k) s.kartNotu = `${s.kartNotu || ''}[Önerdiğin "${k.b}" kartlarını ${ekle ? 'ekledim' : 'istemedim'}.]\n\n`;
@@ -384,6 +508,7 @@
     const a = soru ? null : aktifSoru(), s = sohbetAl(a), acilis = Date.now();
     const kok = modalAc('Koç', '', {
       kapaninca: () => {
+        okumayiDurdur();
         acikPanel = null;
         // Koçla geçen süre cevap süresine yazılmaz.
         if (a && !a.cevaplandi) a.duraklatmaMs = (a.duraklatmaMs || 0) + (Date.now() - acilis);
@@ -406,6 +531,6 @@
   const ustDugme = $('#koc-btn');
   if (ustDugme) { ustDugme.innerHTML = SIMGE; ustDugme.addEventListener('click', () => ac()); }
 
-  globalThis.kocMotoru = { ac, hazirMi, ayarOku, ayarYaz, baglamMetni, sohbetAl, gonder, yanitHtml, dugmeHtml, ayarPaneliHtml, ayarPaneliBagla, kartIstegiMi,
+  globalThis.kocMotoru = { ac, hazirMi, ayarOku, ayarYaz, baglamMetni, sohbetAl, gonder, yanitHtml, dugmeHtml, ayarPaneliHtml, ayarPaneliBagla, kartIstegiMi, oku, okumayiDurdur, okumaDurumu, okunacakMetin,
     arac: { hatalariTopla, gecmisMetni, jsonIste, latinYap } };
 })();
