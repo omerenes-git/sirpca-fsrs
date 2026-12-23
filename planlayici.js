@@ -237,7 +237,7 @@ globalThis.planlayiciMotor = (() => {
   // Tekrarlar bütçeyi doldursa bile her gün kulak ve ağız çalışsın: bütçenin %20'si
   // (en az 2 dk) dinlemeye veya konuşmaya ayrılır. ≤30 dk'da günden güne sırayla
   // dinleme/konuşma, 60 dk'da ikisi birden. Sessiz modda ses gerektirdiği için eklenmez.
-  function garantiDinlemeKonusmaSec({ sureButcesiDk, D, sessiz = false, tumYeni = [], tumVade = [], bugun = 0 } = {}) {
+  function garantiDinlemeKonusmaSec({ sureButcesiDk, D, sessiz = false, tumYeni = [], tumVade = [], bugun = 0, yapilan = null } = {}) {
     if (sessiz) return [];
     const okumaLib = globalThis.okumaKutuphanesi || null;
     const studyoLib = globalThis.studyoMotor || null;
@@ -272,7 +272,10 @@ globalThis.planlayiciMotor = (() => {
       const sira = Math.abs(Number(bugun) || 0) % 2 === 0 ? [dinleme, konusma] : [konusma, dinleme];
       gorevler = [sira[0](payMs) || sira[1](payMs)];
     }
-    return gorevler.filter(Boolean).map(g => ({
+    // Pay günlüktür: bugün yapılan görev sonraki oturumda yeniden istenmez.
+    const yapildi = sekme => Boolean(yapilan?.has?.(sekme));
+    if (gorevler.length === 1 && (yapildi('okuma') || yapildi('konusma'))) return [];
+    return gorevler.filter(g => g && !yapildi(g.sekme)).map(g => ({
       ...g,
       kart: null,
       oge: null,
@@ -294,6 +297,7 @@ globalThis.planlayiciMotor = (() => {
     sessiz = false,
     tumYeni = [],
     tumVade = [],
+    haricSekmeler = null,
   } = {}) {
     const okumaLib = globalThis.okumaKutuphanesi || null;
     const studyoLib = globalThis.studyoMotor || null;
@@ -452,7 +456,8 @@ globalThis.planlayiciMotor = (() => {
     const konusmaKapali = D?.ayar?.konusmaGorevi === false;
     let kalan = kalanMs;
     for (const a of adaylar) {
-      if (gorulenIds.has(a.id)) continue;
+      // Çıkarılacak görev süre ayrılmadan elenir; yoksa sığan başka görevi dışarıda bırakır.
+      if (gorulenIds.has(a.id) || haricSekmeler?.has?.(a.sekme)) continue;
       if (konusmaKapali && a.sekme === 'konusma') continue;
       if (a.tahminiMs > kalan) continue;
       gorulenIds.add(a.id);
@@ -470,6 +475,19 @@ globalThis.planlayiciMotor = (() => {
       kalan -= a.tahminiMs;
     }
     return secilenler;
+  }
+
+  // Bugün tekrarı da olan zor kelimenin alıştırması, tekrarından en az 4 adım sonraya alınır:
+  // önce puanlı hatırlama, araya başka kartlar, sonra yazarak üretim.
+  const ZOR_ARA = 4;
+  function zorAdimlariYerlestir(adimlar, tumVade) {
+    const vade = new Set(tumVade.map(k => k.id));
+    const tasinan = adimlar.filter(a => a.adimTuru === 'zor_kelime' && vade.has(a.kart.id));
+    for (const a of tasinan) adimlar.splice(adimlar.indexOf(a), 1);
+    for (const a of tasinan) {
+      const yer = adimlar.findIndex(x => x.adimTuru === 'tekrar' && x.kart.id === a.kart.id);
+      adimlar.splice(Math.min(yer + ZOR_ARA, adimlar.length), 0, a);
+    }
   }
 
   function gunlukPlanOlustur({
@@ -526,7 +544,7 @@ globalThis.planlayiciMotor = (() => {
       simdi,
     });
     const kalanYeniKota = kota.kalan;
-    const yogunGun = (tumVadeSureMs > butceMs * 0.75) || tumVade.length >= 25;
+    const yogunGun = (tumVadeSureMs > butceMs * 0.75) || tumVade.length >= 2.5 * sureButcesiDk;
     let efektifYeniLimit = kalanYeniKota;
     let yukAzaltildi = kota.yukAzaldi;
     if (yogunGun && kalanYeniKota > 0) {
@@ -541,7 +559,8 @@ globalThis.planlayiciMotor = (() => {
 
     const adimlar = [];
     const secilenKartIds = new Set();
-    const garantiAdimlar = garantiDinlemeKonusmaSec({ sureButcesiDk, D, sessiz, tumYeni, tumVade, bugun });
+    const studyoYapilan = new Set(aktifYerel.studyoGun?.gun === bugun ? aktifYerel.studyoGun.sekmeler : []);
+    const garantiAdimlar = garantiDinlemeKonusmaSec({ sureButcesiDk, D, sessiz, tumYeni, tumVade, bugun, yapilan: studyoYapilan });
     const garantiMs = garantiAdimlar.reduce((t, g) => t + g.tahminiMs, 0);
     // Pay en baştan harcanmış sayılır; kart adımları kalan bütçeye sığdırılır.
     let harcananMs = garantiMs;
@@ -571,11 +590,14 @@ globalThis.planlayiciMotor = (() => {
       }
     };
     const yontemRezerv = [];
+    const sigmayan = new Set();
+    let zorSec = null, zorAdet = 0;
     if (yontem && yontemPay && !Array.isArray(aktarimSorulari)) {
       const yy = yontemYardim || {};
       const ornekBul = yy.ornekBul || globalThis.calismaYardim?.ornekCumleBul;
       const ayristir = yy.ayristir || globalThis.boslukAyristir;
       const harici = new Set(tumVade.map(k => k.id));
+      zorAdet = yontemPay.zor ? yontem.zorAdimSayisi(yontemPay.zor, yontem.zorCalisilacaklar({ D }).length) : 0;
       const durumAdim = yontemPay.durum ? yontem.durumAdimiSec({ D, gun: bugun }) : null;
       yontemListeler = {
         ayirt: yontemPay.ayirt ? yontem.ayirtAdimlariSec({ D, simdi, adet: yontemPay.ayirt, gun: bugun }) : [],
@@ -583,7 +605,7 @@ globalThis.planlayiciMotor = (() => {
         dinle_anla: yontemPay.dinle && !sessiz ? yontem.dinleAnlaAdimlariSec({ D, simdi, adet: yontemPay.dinle, gun: bugun, haricKartIds: harici }) : [],
         hiz: yontemPay.hiz ? yontem.hizAdimlariSec({ D, simdi, adet: yontemPay.hiz, gun: bugun, haricKartIds: harici }) : [],
         durum: durumAdim ? [durumAdim] : [],
-        zor: yontemPay.zor ? yontem.zorKelimeAdimlariSec({ D, simdi, adet: yontemPay.zor, ornekBul, ayristir, gun: bugun, haricKartIds: harici, sessiz }) : [],
+        zor: [],
       };
       // Tekrarlar bütçeyi doldursa da yöntemler kaybolmasın: bütçenin ~%15'i en baştan ayrılır.
       const rezervSinir = harcananMs + Math.round(butceMs * 0.15);
@@ -594,8 +616,17 @@ globalThis.planlayiciMotor = (() => {
         yontemEkle(yontemRezerv, parca, rezervSinir);
         yontemListeler[tur].splice(0, once - parca.length);
       }
-      // Zor kelimeler için ayrı ~%10 rezerv.
-      const zorSinir = Math.min(butceMs, harcananMs + Math.round(butceMs * 0.10));
+      // Zor kelimeler için ayrı ~%10 rezerv; liste uzunsa ~%15.
+      const zorSinir = Math.min(butceMs, harcananMs + Math.round(butceMs * (zorAdet > yontemPay.zor ? 0.15 : 0.10)));
+      // Bugün vadesi gelen zor kelime de alınır; yoksa her gün unutulan kelime hiç alıştırma görmez.
+      // Tekrarı bu oturuma sığmayacak olan alınmaz: alıştırma tekrardan önce cevabı göstermesin.
+      let vadeMs = zorSinir;
+      for (const k of tumVade) {
+        vadeMs += sureGetir(k.tur);
+        if (vadeMs > butceMs) sigmayan.add(k.id);
+      }
+      zorSec = haric => (zorAdet ? yontem.zorKelimeAdimlariSec({ D, simdi, adet: zorAdet, ornekBul, ayristir, gun: bugun, haricKartIds: haric, sessiz }) : []);
+      yontemListeler.zor = zorSec(sigmayan);
       yontemEkle(yontemRezerv, yontemListeler.zor, zorSinir);
     }
 
@@ -621,6 +652,13 @@ globalThis.planlayiciMotor = (() => {
 
     const secilenVadeSayisi = adimlar.length;
     const kalanTekrar = Math.max(0, tumVade.length - secilenVadeSayisi);
+    // Ayrılan pay bütünüyle kullanılmayınca tekrarların hepsi sığabilir: başta elenen zor kelimeler
+    // yeni kartlardan önce kalan süreye alınır.
+    if (zorSec && sigmayan.size && kalanTekrar === 0) {
+      const alinan = yontemRezerv.filter(a => a.adimTuru === 'zor_kelime');
+      const ek = zorSec(new Set(alinan.map(a => a.kart.id))).filter(a => sigmayan.has(a.kart.id));
+      yontemEkle(yontemRezerv, ek.slice(0, Math.max(0, zorAdet - alinan.length)));
+    }
 
     const p7 = aktifProfil?.pencereler?.[7];
     const p30 = aktifProfil?.pencereler?.[30];
@@ -804,6 +842,8 @@ globalThis.planlayiciMotor = (() => {
     // Ayrılmış yöntem payı tekrarların arasına (ilk üçte birin sonuna) serpiştirilir.
     if (yontemRezerv.length) adimlar.splice(Math.ceil(adimlar.length / 3), 0, ...yontemRezerv);
 
+    zorAdimlariYerlestir(adimlar, tumVade);
+
     if (adimlar.length > 0 && kalanTekrar === 0 && (butceMs - harcananMs) >= 180000) {
       const studyoGorevler = studyoGorevleriSec({
         sureButcesiDk,
@@ -812,10 +852,9 @@ globalThis.planlayiciMotor = (() => {
         sessiz,
         tumYeni,
         tumVade,
+        haricSekmeler: new Set([...garantiAdimlar.map(g => g.sekme), ...studyoYapilan]),
       });
-      const garantiSekmeler = new Set(garantiAdimlar.map(g => g.sekme));
       for (const g of studyoGorevler) {
-        if (garantiSekmeler.has(g.sekme)) continue;
         if (harcananMs + g.tahminiMs > butceMs) break;
         adimlar.push(g);
         harcananMs += g.tahminiMs;

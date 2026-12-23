@@ -83,10 +83,11 @@ globalThis.yontemMotoru = (() => {
     if (sonuc === 'yardimli') return { t: simdi, n, g: 1 };
     return { t: simdi, n: 0, g: 0 };
   }
-  function ekDinlenenler(D, simdi = Date.now()) {
+  // azamiGun(kartId) verilirse o kartın dinlenmesi bu süreyi aşmaz.
+  function ekDinlenenler(D, simdi = Date.now(), azamiGun = null) {
     const kume = new Set();
     for (const [anahtar, v] of Object.entries(D?.ekPratikSon || {})) {
-      const gun = Number(v?.g) || 0;
+      const gun = Math.min(Number(v?.g) || 0, azamiGun ? azamiGun(anahtar.slice(0, anahtar.lastIndexOf('#'))) : Infinity);
       // Yarım gün pay: akşam çalışılan soru, süresi dolduğu gün sabah da gelebilsin.
       if (gun > 0 && simdi - Number(v.t) < (gun - 0.5) * GUN_MS) kume.add(anahtar);
     }
@@ -758,8 +759,9 @@ globalThis.yontemMotoru = (() => {
       const son3 = dizi.slice(-3);
       // "Zaten biliyorum" son sözse yıldızsız kelime listeden çıkar; sonra "Tekrar" alırsa geri döner.
       if (!yildizliMi && bilinenT.has(k.id) && !sirali.some(x => x.r === 1 && x.t > bilinenT.get(k.id))) continue;
-      if (!yildizliMi && son3.length === 3 && son3.every(r => r >= 3)) continue;
-      sonuc.push({ kart: k, st, yildizli: yildizliMi, unutma, birSayisi, puan: (yildizliMi ? 100 : 0) + unutma + birSayisi });
+      const sonUcIyi = son3.length === 3 && son3.every(r => r >= 3);
+      if (!yildizliMi && sonUcIyi) continue;
+      sonuc.push({ kart: k, st, yildizli: yildizliMi, sonUcIyi, unutma, birSayisi, puan: (yildizliMi ? 100 : 0) + unutma + birSayisi });
     }
     // Yıldızlılar önce; sonra en uzun süredir zor-listede çalışılmayan (hiç çalışılmayan en başta);
     // sonra en çok unutulan; eşitlikte FSRS'te en uzun süredir görülmeyen.
@@ -796,9 +798,23 @@ globalThis.yontemMotoru = (() => {
     return ogeler[n % ogeler.length];
   }
 
+  const zorAraGun = S => (S < 7 ? 1 : S < 21 ? 3 : 7);
+  // Alıştırılacaklar: "biliyorum" denenler ve öğrenilmiş yıldızlılar (S ≥ 21, son 3 tekrarı iyi) yer tutmaz.
+  // Sıra: sıradaki çalışma zamanı önce gelen önce; oturmamış kelime daha sık döner.
+  function zorCalisilacaklar({ D, yildizli = null, sonPratik = null } = {}) {
+    const sp = sonPratik ?? D?.zorSonPratik ?? null;
+    const sira = z => { const t = Number(sp?.[z.kart.id]) || 0; return t && t + zorAraGun(Number(z.st.S) || 0) * GUN_MS; };
+    return zorKelimeleriBul({ D, yildizli: yildizli ?? D?.ayar?.yildizKelime ?? [], sonPratik: sp })
+      .filter(z => !z.st.kapali && !(z.sonUcIyi && Number(z.st.S) >= 21))
+      .sort((a, b) => (Number(b.yildizli) - Number(a.yildizli)) || (sira(a) - sira(b)));
+  }
+  // Liste uzadıkça günlük pay en çok iki katına çıkar; her kelimeye birkaç günde bir sıra gelir.
+  const zorAdimSayisi = (pay, listeBoyu) => Math.min(pay * 2, Math.max(pay, Math.ceil(listeBoyu / 4)));
+
   function zorKelimeAdimlariSec({ D, adet = 3, ornekBul = null, ayristir = null, gun = 0, haricKartIds = null, yildizli = null, sonPratik = null, yildizOge = null, sessiz = false, simdi = Date.now() } = {}) {
-    const dinlenen = ekDinlenenler(D, simdi);
-    const liste = zorKelimeleriBul({ D, yildizli: yildizli ?? D?.ayar?.yildizKelime ?? [], sonPratik: sonPratik ?? D?.zorSonPratik ?? null });
+    // Oturmamış kelime (S < 7) doğru bilinse de ertesi gün yeniden sorulabilir.
+    const dinlenen = ekDinlenenler(D, simdi, id => ((Number(durumAl(D, id)?.S) || 0) < 7 ? 1 : Infinity));
+    const liste = zorCalisilacaklar({ D, yildizli, sonPratik });
     const sonuc = [];
     for (const [sira, z] of liste.entries()) {
       if (sonuc.length >= adet) break;
@@ -827,10 +843,11 @@ globalThis.yontemMotoru = (() => {
         adimTuru: 'zor_kelime',
         ekPratik: true,
         fsrsKayit: false,
-        uretim: true,
+        uretim: k.tur !== 'tanima',
         etiket,
         talimat: sanal
           ? `${neden} Boşluğa kelimenin bu cümleye uyan biçimini yaz.${sanal.anlam ? ` Anlamı: ${sanal.anlam}` : ''}`
+          : k.tur === 'tanima' ? `${neden} Acele etme: önce anlamını ve bir cümlede kullanımını hatırla, sonra göster.`
           : `${neden} Acele etme: önce sesini ve bir cümlede kullanımını hatırla, sonra Sırpçasını yaz.`,
       });
     }
@@ -905,6 +922,8 @@ globalThis.yontemMotoru = (() => {
   return {
     AYIRT_CIFTLERI,
     zorKelimeleriBul,
+    zorCalisilacaklar,
+    zorAdimSayisi,
     zorKelimeAdimlariSec,
     zorOgeSec,
     kelimePaketleriKur,

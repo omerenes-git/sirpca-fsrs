@@ -325,6 +325,7 @@ globalThis.beceriMotoru = (() => {
       destekGecmisi: [],
       yarimOturum: null,
       hataKalicilik: {},
+      studyoGun: null, // { gun, sekmeler }: bugün yapılan Stüdyo görevleri
     };
   }
 
@@ -446,6 +447,9 @@ globalThis.beceriMotoru = (() => {
         if (kayit) temiz.hataKalicilik[anahtar] = kayit;
       }
     }
+    if (Number.isFinite(ham.studyoGun?.gun) && Array.isArray(ham.studyoGun.sekmeler)) {
+      temiz.studyoGun = { gun: ham.studyoGun.gun, sekmeler: ham.studyoGun.sekmeler.filter(x => typeof x === 'string').slice(0, 10) };
+    }
     return temiz;
   }
 
@@ -491,6 +495,16 @@ globalThis.beceriMotoru = (() => {
     if (!hedef) return temiz;
     try { hedef.setItem(YEREL_DURUM_ANAHTAR, JSON.stringify(temiz)); } catch {}
     return temiz;
+  }
+
+  function studyoYapilanlar(gun = gunNoYerel(Date.now()), depo = null) {
+    const s = yerelDurumOku(depo).studyoGun;
+    return new Set(s?.gun === gun ? s.sekmeler : []);
+  }
+  function studyoYapildiYaz(sekme, gun = gunNoYerel(Date.now()), depo = null) {
+    const d = yerelDurumOku(depo);
+    d.studyoGun = { gun, sekmeler: [...studyoYapilanlar(gun, depo).add(sekme)] };
+    return yerelDurumYaz(d, depo);
   }
 
   function kayitOgeDegeri(k) {
@@ -1592,6 +1606,8 @@ globalThis.beceriMotoru = (() => {
     gunKisaEtiketi,
     yerelDurumOku,
     yerelDurumYaz,
+    studyoYapilanlar,
+    studyoYapildiYaz,
     yerelDurumTemizle,
     yerelDurumBirlestir,
     kayitOgeDegeri,

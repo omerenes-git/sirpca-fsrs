@@ -565,13 +565,10 @@ function anaEkran() {
       ${yoklamaUnite ? `<button class="btn pratik-btn" id="bugun-yokla">${IKON.kitap}<span>${esc(uniteEtiketi(yoklamaUnite))} kelimelerini yokla · 1 dk</span></button>` : ''}`;
   const st = globalThis.studyoMotor;
   const dna = st ? st.hataDnaAnaliz(D.kayitlar, D.kartlar) : null;
-  const koc = st ? st.koclukAnalizi(D.kayitlar, D.ayar, D.durum) : null;
-  const ilkKoc = koc?.oneriler?.find(x => x.oncelik === 'yuksek' || x.id === 'dikte-ac' || x.id === 'mezuniyet-ac') || null;
   const araDurumu = araDurumuAnaliz(D.kayitlar, vadesiGelenler(), D.durum);
   const donusGoster = bugunSeritGorunurMu('donus', araDurumu.oner);
   const ayarOneriGoster = bugunSeritGorunurMu('ayar', ayarOnerisiGoster);
   const sniperGoster = bugunSeritGorunurMu('sniper', Boolean(dna?.enBuyukKacak));
-  const kocGoster = bugunSeritGorunurMu('koc', Boolean(ilkKoc && (!ayarOnerisiGoster || ilkKoc.oncelik === 'yuksek')));
   const donusHtml = donusGoster ? `<div class="sniper-serit donus-serit" id="donus-serit" role="region" aria-label="Aradan Dönüş">
     <div class="sniper-serit-metin">
       <b>${araDurumu.araGun >= 3 ? `${araDurumu.araGun} gün aradan sonra hoş geldin` : 'Biriken tekrarları yumuşakça erit'}</b>
@@ -590,16 +587,6 @@ function anaEkran() {
     <div class="sniper-serit-islem">
       <button class="btn primary small" id="bugun-sniper" type="button">5 dk hata çalışması</button>
       <button class="serit-kapat" id="bugun-sniper-kapat" type="button" aria-label="Hata çalışması önerisini bugün için kapat" title="Bugün için kapat">×</button>
-    </div>
-  </div>` : '';
-  const kocSeritHtml = kocGoster ? `<div class="sniper-serit koc-serit" role="region" aria-label="Kişisel Koç Önerisi">
-    <div class="sniper-serit-metin">
-      <b>Koç Önerisi: ${esc(ilkKoc.baslik)}</b>
-      <span class="small muted">${esc(ilkKoc.aciklama)} · FSRS kalibrasyonu ${koc.fsrsIlerleme.mevcut}/1.000 tekrar</span>
-    </div>
-    <div class="sniper-serit-islem">
-      <button class="btn primary-soft small" id="bugun-koc-ac" type="button">Koç Panelini Aç</button>
-      <button class="serit-kapat" id="bugun-koc-kapat" type="button" aria-label="Koç önerisini bugün için kapat" title="Bugün için kapat">×</button>
     </div>
   </div>` : '';
   const sessizSeritHtml = sessiz ? `<div class="sessiz-serit" role="region" aria-label="Sessiz çalışma modu">
@@ -680,7 +667,7 @@ function anaEkran() {
     ? `<button class="btn" id="basla" type="button">Yeni oturum</button>`
     : '';
   const ikincilDugmelerHtml = `<div class="row">${ikincilBaslaHtml}${(vade + yeni) > 0 ? `<button class="btn" id="isinma-basla" type="button">Hızlı Isınma (${Math.min(10, vade + yeni)} kart)</button><button class="btn" id="tam-oturum">Tüm bugünkü kartlar</button>` : ''}${!sessiz && bekDikte.vade.length > 0 && (vade + yeni) > bekDikte.vade.length ? `<button class="btn" id="dikte-oturum" type="button">Sadece dikteler (${bekDikte.vade.length})</button>` : ''}</div>`;
-  const onerilerListesi = [ayarOneriKutu, donusHtml, sniperHtml, kocSeritHtml].filter(Boolean);
+  const onerilerListesi = [ayarOneriKutu, donusHtml, sniperHtml].filter(Boolean);
   const gerekceBlok = kisiselAcik
     ? `<div class="row" style="align-items:center;gap:8px"><p class="small kisisel-gerekce" id="kisisel-gerekce">${esc(plan.gerekce)}</p>${plan.oneriAnahtar ? '<button class="btn small" id="kisisel-oneri-atla" type="button">Öneriyi atla</button>' : ''}</div>`
     : (yukAzaldi ? `<p class="small yuk-uyari">${yukMesaji}</p>` : '');
@@ -806,8 +793,6 @@ function anaEkran() {
   $('#bugun-sniper')?.addEventListener('click', () => st?.sniperDrillBaslat?.(dna.enBuyukKacak.id, 'ana'));
   $('#bugun-sniper-kapat')?.addEventListener('click', () => { bugunSeritKapat('sniper'); anaEkran(); });
   globalThis.kocIcerik?.oneriBagla($('#app'), () => anaEkran());
-  $('#bugun-koc-ac')?.addEventListener('click', () => ekranGoster('studyo', { sekme: 'dna' }));
-  $('#bugun-koc-kapat')?.addEventListener('click', () => { bugunSeritKapat('koc'); anaEkran(); });
   document.querySelectorAll('[data-hizli-studyo]').forEach(btn => {
     btn.onclick = () => ekranGoster('studyo', { sekme: btn.dataset.hizliStudyo });
   });
@@ -965,7 +950,7 @@ function zorlandiklarimiCalis() {
   const sp = id => Number(D.zorSonPratik?.[id]) || 0;
   const yildizli = (Array.isArray(D.ayar.yildizKelime) ? D.ayar.yildizKelime : [])
     .map(id => D.kartlar.get(id))
-    .filter(kart => kart && !pasifMi(kart) && kart.ogeler?.length
+    .filter(kart => kart && !pasifMi(kart) && kart.ogeler?.length && !D.durum.get(kart.id)?.kapali
       && !(kart.tur === 'dikte' && (sessizModMu() || D.ayar.dikte !== true || !sesVar())))
     .sort((x, y) => sp(x.id) - sp(y.id));
   for (const kart of yildizli) {

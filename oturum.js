@@ -428,6 +428,7 @@ function planStudyoDonusIsle({ tamamlandi = true } = {}) {
   D.planStudyoDonus = null;
   D.oturum = o;
   if (tamamlandi && o.planli && o.kuyruk?.length) {
+    if (donus.sekme) globalThis.beceriMotoru?.studyoYapildiYaz?.(donus.sekme);
     o.yapilan++;
     o.kuyruk.shift();
     if (Array.isArray(o.planAdimlar)) o.planAdimlar.shift();
@@ -491,6 +492,7 @@ function studyoAdimGoster(adim) {
   $('#studyo-adim-tamam').onclick = () => {
     if (!o.planli || o.aktif?.ilerlendi) return;
     o.aktif.ilerlendi = true;
+    if (adim.sekme) globalThis.beceriMotoru?.studyoYapildiYaz?.(adim.sekme);
     o.yapilan++;
     o.kuyruk.shift();
     if (Array.isArray(o.planAdimlar)) o.planAdimlar.shift();
@@ -2004,7 +2006,7 @@ function sonucuGoster(o, a, sesAc = true) {
         <div class="kisisel-hata-kontroller">
           ${destekSun ? '<button class="btn" id="kisa-destek-ac" type="button">Kısa destek (2–3 dk)</button>' : ''}
           ${eskiYz ? '<button class="btn" id="yz-hata-acikla" type="button">YZ açıklaması al</button><button class="btn" id="yz-ek-alistirma" type="button">YZ geçici alıştırma</button>' : ''}
-          ${konuSecenekleri.length ? `<label class="small muted">Sınıfı düzelt: <select id="kisisel-hata-konu" aria-label="Hata sınıfını düzelt">
+          ${konuSecenekleri.length && !globalThis.kocMotoru?.hazirMi() ? `<label class="small muted">Sınıfı düzelt: <select id="kisisel-hata-konu" aria-label="Hata sınıfını düzelt">
             <option value="">Otomatik (${esc(hataAciklama.konuId || 'genel')})</option>
             ${konuSecenekleri.map(k => `<option value="${esc(k.id)}"${k.id === hataAciklama.konuId ? ' selected' : ''}>${esc(k.ad || k.baslik)} (${esc(k.seviye || '')})</option>`).join('')}
           </select></label>` : ''}
