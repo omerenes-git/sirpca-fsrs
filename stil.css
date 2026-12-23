@@ -79,10 +79,6 @@ p{text-wrap:pretty}
 .ilr-ozet{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0 14px}
 .ilr-ozet>div{background:var(--panel-2);border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px}
 .ilr-ozet b{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums}
-.ilr-secim{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 14px;margin:10px 0 14px}
-.ilr-secim label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
-.ilr-secim select,.ilr-secim input{width:100%;padding:8px 10px;border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--panel-2)}
-.ilr-tahmin{background:var(--acc-soft);border:1px solid color-mix(in srgb,var(--acc) 26%,var(--line));border-radius:var(--radius);padding:12px 14px;font-size:14.5px}
 .ilr-zayif{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
 .ilr-zayif li{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--panel-2)}
 .ilr-hata-cubuk{height:7px;background:var(--bg-subtle);border-radius:99px;overflow:hidden;margin-top:6px}

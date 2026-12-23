@@ -5,7 +5,7 @@
 const ilerlemeEkran = (() => {
   const SEVIYELER = ['A1', 'A2', 'B1'];
   const PEKISME_ORANI = 0.8;
-  const MIN_GUN = 7, SON_GUN = 14, BAKILAN_GUN = 42;
+  const SON_GUN = 14;
   const sayi = new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 1 });
   const GUN_KISA = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
 
@@ -105,35 +105,57 @@ const ilerlemeEkran = (() => {
     };
   }
 
-  function yeniKartHizi(hedefKartlar) {
-    const hedef = new Set(hedefKartlar.map(k => k.id)), b = bugun();
-    const gunler = new Map(), ilk = new Set();
-    const olaylar = D.kayitlar.map(l => ({ c: l.c, ok: l.ok, t: Date.parse(l.t) })).filter(x => Number.isFinite(x.t)).sort((a, b) => a.t - b.t);
-    for (const { c, ok, t } of olaylar) {
-      if (ok === 'oge_biliyorum') continue;
-      const g = gunNo(t);
-      if (g > b) continue;
-      if (ok !== 'biliyorum' && g > b - BAKILAN_GUN && !gunler.has(g)) gunler.set(g, 0);
-      if (ilk.has(c)) continue;
-      ilk.add(c);
-      if (ok !== 'biliyorum' && gunler.has(g) && hedef.has(c)) gunler.set(g, gunler.get(g) + 1);
+  // Son 14 tam günde (boş günler dahil) günde ortalama kaç yeni müfredat kartı görüldü.
+  // Bugün bitmediği için yalnız çalışmaya bugün başlandıysa sayılır.
+  function yeniKartHizi(kartlar) {
+    const hedef = new Set(kartlar.map(k => k.id)), b = bugun(), ilk = new Map();
+    let basla = Infinity;
+    for (const l of D.kayitlar) {
+      const g = gunNo(Date.parse(l.t));
+      if (l.ok === 'oge_biliyorum' || !Number.isFinite(g) || g > b) continue;
+      if (l.ok !== 'biliyorum') basla = Math.min(basla, g);
+      if (hedef.has(l.c) && !(ilk.get(l.c)?.g <= g)) ilk.set(l.c, { g, bil: l.ok === 'biliyorum' });
     }
-    return [...gunler.values()].slice(-SON_GUN);
+    if (basla === Infinity) return { hiz: 0, gunSayisi: 0 };
+    const son = basla === b ? b : b - 1, gunSayisi = Math.min(SON_GUN, son - basla + 1);
+    const yeni = [...ilk.values()].filter(x => !x.bil && x.g <= son && x.g > son - gunSayisi).length;
+    return { hiz: yeni / gunSayisi, gunSayisi };
   }
 
-  function ceyrek(s, oran) {
-    const i = (s.length - 1) * oran, a = Math.floor(i), u = Math.ceil(i);
-    return s[a] + (s[u] - s[a]) * (i - a);
+  // Seviyeler sırayla biter: her satır önceki seviyelerin kalanını da kapsar.
+  function bitisTahmini(gunluk) {
+    const kartlar = D.sira.filter(k => seviye(k.unite?.no) && !pasifMi(k));
+    const { hiz, gunSayisi } = yeniKartHizi(kartlar);
+    const gun = (kalan, h) => (h > 0 ? Math.ceil(kalan / h) : null);
+    let kalan = 0;
+    const satirlar = SEVIYELER.map(sv => {
+      const liste = kartlar.filter(k => seviye(k.unite.no) === sv);
+      const buSeviye = liste.filter(k => kartDurumu(k) === 'yeni').length;
+      kalan += buSeviye;
+      return { sv, toplam: liste.length, buSeviye, kalan, gidisat: gun(kalan, hiz), senaryo: gun(kalan, gunluk) };
+    }).filter(x => x.toplam);
+    return { toplam: kartlar.length, kalan, hiz, gunSayisi, satirlar };
   }
 
-  function tahminSatiri(kalan, hizlar) {
-    if (!kalan || hizlar.length < MIN_GUN) return '';
-    const s = [...hizlar].sort((a, b) => a - b);
-    const hizli = ceyrek(s, .75), yavas = ceyrek(s, .25);
-    if (!hizli || !yavas) return '';
-    const alt = Math.ceil(kalan / hizli), ust = Math.ceil(kalan / yavas);
-    if (!alt || !ust || ust / alt > 3) return '';
-    return `<p class="small muted">Mevcut hızla yaklaşık <b>${sayi.format(alt)}${ust !== alt ? '–' + sayi.format(ust) : ''} çalışma günü</b>.</p>`;
+  function bitisHtml() {
+    const kayitli = D.ayar.tahminYeniGunluk;
+    const gunluk = Number.isInteger(kayitli) && kayitli >= 1 && kayitli <= 500 ? kayitli : 40;
+    const t = bitisTahmini(gunluk);
+    if (!t.toplam) return '';
+    if (!t.kalan) return '<section class="panel"><h2>Müfredatın bitişi</h2><p><b>Müfredattaki bütün kartları gördün.</b> Artık tekrarlarla pekiştiriyorsun.</p></section>';
+    const tarih = g => new Date(gunBasi(bugun() + g)).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', year: 'numeric' });
+    const hucre = (g, kalan) => (!kalan ? 'Bitti' : g === null ? '—' : `<b>${sayi.format(g)} gün</b><span class="small muted">${g > 3650 ? '10 yıldan çok' : tarih(g)}</span>`);
+    const sinir = D.ayar.yeniLimit;
+    return `<section class="panel" id="ilr-bitis">
+      <h2>Müfredatın bitişi</h2>
+      <p><b>${sayi.format(t.kalan)}</b> kart kaldı; ${sayi.format(t.toplam)} karttan ${sayi.format(t.toplam - t.kalan)} tanesini gördün.</p>
+      <p>${t.hiz ? `Son ${t.gunSayisi} günün ortalaması: günde <b>${sayi.format(t.hiz)}</b> yeni kart.${t.gunSayisi < 7 ? ' Henüz az gün var, tahmin kabadır.' : ''}`
+        : t.gunSayisi ? `Son ${t.gunSayisi} günde yeni kart görmedin; bu gidişle bitiş tarihi çıkmıyor.` : 'Çalışmaya başlayınca kendi hızına göre tahmin burada görünecek.'}</p>
+      <div class="ilr-gunluk"><label for="ilr-gunluk">Günde kaç yeni kart görsem?</label><input id="ilr-gunluk" type="number" min="1" max="500" inputmode="numeric" value="${gunluk}"></div>
+      <table class="ilr-bitis"><thead><tr><th scope="col">Seviye</th><th scope="col">Bu gidişle</th><th scope="col">Günde ${sayi.format(gunluk)} kartla</th></tr></thead>
+        <tbody>${t.satirlar.map(x => `<tr><th scope="row">${x.sv}<span class="small muted">${x.buSeviye ? `${sayi.format(x.buSeviye)} kart` : 'hepsi görüldü'}</span></th><td>${hucre(x.gidisat, x.kalan)}</td><td>${hucre(x.senaryo, x.kalan)}</td></tr>`).join('')}</tbody></table>
+      <p class="small muted">Bütün yeni kartları ilk kez görme tarihidir; tekrarlar bundan sonra da sürer.${sinir < gunluk ? ` Günlük yeni kart sınırın şu an ${sayi.format(sinir)}; günde ${sayi.format(gunluk)} kart için Ayarlar’dan yükseltmen gerekir.` : ''}</p>
+    </section>`;
   }
 
   function zayifKonular(kartlar) {
@@ -187,7 +209,7 @@ const ilerlemeEkran = (() => {
       .ilr-seviye-yuzde{font-weight:700;font-size:1.15em;color:var(--acc);font-variant-numeric:tabular-nums}
       .ilr-grup>summary{cursor:pointer;padding:10px 6px;margin:0 -6px;font-weight:600;border-radius:var(--radius-sm);transition:background-color .14s}
       .ilr-grup>summary:hover,.ilr-unite summary:hover{background:var(--panel-2)}
-      .ilr-grup>summary:focus-visible,.ilr-unite summary:focus-visible,.ilr-secim select:focus-visible,.ilr-secim input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+      .ilr-grup>summary:focus-visible,.ilr-unite summary:focus-visible,.ilr-gunluk input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
       .ilr-unite{border-top:1px solid var(--line)}
       .ilr-unite summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding:10px 6px;margin:0 -6px;border-radius:var(--radius-sm);list-style-position:inside;transition:background-color .14s}
       .ilr-ad{flex:1 1 16rem;min-width:0;font-weight:500}
@@ -200,10 +222,11 @@ const ilerlemeEkran = (() => {
       .ilr-kurallar{list-style:none;margin:0;padding:0;display:grid;gap:6px}
       .ilr-kurallar li{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)}
       .ilr-kurallar li:last-child{border-bottom:0}
-      .ilr-secim{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center}
-      .ilr-secim select,.ilr-secim input{border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--panel-2);color:inherit;padding:7px 10px;min-height:40px}
-      .ilr-secim input{width:6.5rem;font-variant-numeric:tabular-nums}
-      .ilr-tahmin{background:var(--panel-2);border:1px solid var(--line);padding:10px 13px;border-radius:var(--radius);margin-top:12px}
+      .ilr-gunluk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin:12px 0}
+      .ilr-gunluk input{width:6.5rem;font-size:16px;font-variant-numeric:tabular-nums;border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--panel-2);color:inherit;padding:7px 10px;min-height:44px}
+      .ilr-bitis{width:100%;font-variant-numeric:tabular-nums}
+      .ilr-bitis :is(th,td){text-align:left;vertical-align:top}
+      .ilr-bitis :is(th,td)>span{display:block;font-weight:400}
       .ilr-aktivite{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;align-items:end;height:126px;margin:14px 0 8px;padding-top:16px}
       .ilr-akt-sutun{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:var(--muted);min-width:0}
       .ilr-akt-yigin{width:76%;display:flex;flex-direction:column;justify-content:flex-end;border-radius:4px 4px 0 0;overflow:hidden;min-height:2px;background:var(--bg-subtle)}
@@ -225,23 +248,16 @@ const ilerlemeEkran = (() => {
         .ilr-donut-liste{width:100%}
         .ilr-akt-etiket{font-size:9px}
       }
-      @media(max-width:380px){.ilr-secim{grid-template-columns:1fr}}
     `;
     document.head.append(stil);
   }
 
   const f = function ilerlemeEkran(secenek = {}) {
     stilleriYukle();
-    const hedef = SEVIYELER.includes(D.ayar.ilerlemeHedefi) ? D.ayar.ilerlemeHedefi : 'B1';
-    const hedefSira = SEVIYELER.indexOf(hedef);
-
     const olcumler = D.uniteler.map(u => ({ u, o: uniteOlc(u), sv: seviye(u.no) }));
     const kartli = olcumler.filter(x => x.o.toplam);
     const genel = topla(kartli.filter(x => x.sv));
     const siradaki = siradakiUnite(kartli);
-    const hedefListe = kartli.filter(x => x.sv && !D.ayar.pasif.includes(x.u.id) && SEVIYELER.indexOf(x.sv) <= hedefSira);
-    const hedefT = topla(hedefListe);
-    const hedefKartlar = hedefListe.flatMap(x => x.u.kartlar);
     const aktifKartlar = D.sira.filter(k => !pasifMi(k));
     const zayif = zayifKonular(aktifKartlar);
     const suluk = sulukKartlar(aktifKartlar);
@@ -427,8 +443,8 @@ const ilerlemeEkran = (() => {
         </div>
         ${cubuk(genel, 'Genel ilerleme')}
         <div class="legend"><span><i class="dot" style="background:var(--ok)"></i>Olgun</span><span><i class="dot" style="background:var(--acc);opacity:.55"></i>Görüldü</span><span><i class="dot" style="background:var(--chip)"></i>Görülmedi</span></div>
-        ${tahminSatiri(hedefT.kart - hedefT.goruldu, yeniKartHizi(hedefKartlar))}
       </section>
+      ${bitisHtml()}
       ${aktiviteHtml}
       <section class="panel"><h2>Seviyeler</h2>${seviyeHtml}</section>
       ${zayif.length ? `<section class="panel"><h2>Zorlandığın konular</h2>
@@ -488,6 +504,14 @@ const ilerlemeEkran = (() => {
       ciktiEl.innerHTML = sonuc.veri
         ? `<b>${esc(kaynakNotu)}:</b> ${esc(sonuc.veri.ozet || '')}${sonuc.veri.odakOnerisi ? ` — <span>${esc(sonuc.veri.odakOnerisi)}</span>` : ''}`
         : esc(kaynakNotu);
+    };
+
+    const gunlukGiris = $('#ilr-gunluk');
+    if (gunlukGiris) gunlukGiris.onchange = e => {
+      const n = Number(e.target.value);
+      if (Number.isInteger(n) && n >= 1 && n <= 500) { D.ayar.tahminYeniGunluk = n; ayarKaydet(); }
+      ilerlemeEkran();
+      $('#ilr-gunluk')?.focus({ preventScroll: true });
     };
 
     const sayfa = $('#ilerleme-sayfasi');
@@ -614,7 +638,7 @@ const ilerlemeEkran = (() => {
       }
     });
   };
-  f.yardimci = { seviye, sulukKartlar, konuSorulari, siradakiUnite, gunlukAktivite, calismaMetrikleri, yeniKartHizi };
+  f.yardimci = { seviye, sulukKartlar, konuSorulari, siradakiUnite, gunlukAktivite, calismaMetrikleri, bitisTahmini };
   return f;
 })();
 globalThis.ilerlemeEkran = ilerlemeEkran;
