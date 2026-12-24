@@ -294,7 +294,7 @@ const ilerlemeEkran = (() => {
           </div>`;
         }).join('')}
       </div>
-      <div class="legend"><span><i class="dot r-iyi"></i>İyi, kolay veya biliyorum</span><span><i class="dot r-zor"></i>Tekrar veya zor</span></div>
+      <div class="legend"><span><i class="dot r-iyi"></i>İyi, kolay veya biliyorum</span><span><i class="dot r-zor"></i>Yanlış veya tekrar</span></div>
       <h3>Son 30 gün</h3>
       <dl class="ilr-sayilar">
         <div><dt>Yanıt</dt><dd>${sayi.format(metrik.yanitlananTekrar)}</dd></div>
@@ -303,6 +303,35 @@ const ilerlemeEkran = (() => {
         <div><dt>Kart başına</dt><dd>${metrik.ortSaniye ? sayi.format(metrik.ortSaniye) + ' sn' : '—'}</dd></div>
       </dl>
       ${metrik.biliyorumSayisi ? `<p class="small muted">Şimdiye kadar ${sayi.format(metrik.biliyorumSayisi)} kartı “zaten biliyorum” diye geçtin.</p>` : ''}
+      ${(() => {
+        const profil30 = (typeof kisiselProfilAl === 'function' ? kisiselProfilAl() : null)?.pencereler?.[30]?.beceriler || null;
+        const sira = [
+          ['tanima', 'Tanıma'],
+          ['hatirlama', 'Hatırlama'],
+          ['yazili_uretim', 'Üretim'],
+          ['dinleme', 'Dinleme'],
+          ['konusma_oz', 'Konuşma (öz)'],
+          ['aktarim', 'Aktarım'],
+        ];
+        const kartlarHtml = sira.map(([id, ad]) => {
+          const b = profil30?.[id] || null;
+          const ySay = Number.isFinite(Number(b?.yardimsiz)) ? Number(b.yardimsiz) : 0;
+          const dSay = Number.isFinite(Number(b?.destekli)) ? Number(b.destekli) : 0;
+          const ozSay = Number.isFinite(Number(b?.ozDegerlendirme)) ? Number(b.ozDegerlendirme) : 0;
+          const yuzdeMetin = ySay > 0 && Number.isFinite(Number(b?.yuzde))
+            ? `%${Math.round(Number(b.yuzde))} · ${ySay}`
+            : ozSay > 0
+              ? `Öz · ${ozSay}`
+              : '—';
+          const altParca = [];
+          if (ySay > 0) altParca.push(`yardımsız ${ySay}`);
+          if (dSay > 0) altParca.push(`destekli ${dSay}`);
+          if (ozSay > 0 && ySay > 0) altParca.push(`öz ${ozSay}`);
+          const alt = altParca.length ? altParca.join(' · ') : 'veri yok';
+          return `<div class="beceri-dagilim-kart"><span class="small muted">${esc(ad)}</span><b>${esc(yuzdeMetin)}</b><span class="small muted">${esc(alt)}</span></div>`;
+        }).join('');
+        return `<h3>Beceri dağılımı (30 gün)</h3><div class="beceri-dagilim" aria-label="6 beceri dağılımı">${kartlarHtml}</div>`;
+      })()}
     </section>`;
 
     const seviyeHtml = `<p class="ilr-bilgi" aria-live="polite">Her kutu bir ünite. Adını görmek için dokun.</p>${SEVIYELER.map(sv => {
@@ -634,14 +663,16 @@ const ilerlemeEkran = (() => {
       }
       else if (b.dataset.sinavSil) {
         const kId = b.dataset.sinavSil;
-        const kutu = document.querySelector?.(`[data-sinav-eylem="${kId}"]`);
+        const secId = globalThis.CSS?.escape ? CSS.escape(kId) : String(kId).replace(/["\\]/g, '\\$&');
+        const kutu = document.querySelector?.(`[data-sinav-eylem="${secId}"]`);
         if (kutu) {
           kutu.innerHTML = `<button type="button" class="btn small danger" data-sinav-sil-onay="${esc(kId)}">Silmeyi onayla</button><button type="button" class="btn small" data-sinav-sil-iptal="${esc(kId)}">Vazgeç</button>`;
         }
       }
       else if (b.dataset.sinavSilIptal) {
         const kId = b.dataset.sinavSilIptal;
-        const kutu = document.querySelector?.(`[data-sinav-eylem="${kId}"]`);
+        const secId = globalThis.CSS?.escape ? CSS.escape(kId) : String(kId).replace(/["\\]/g, '\\$&');
+        const kutu = document.querySelector?.(`[data-sinav-eylem="${secId}"]`);
         if (kutu) {
           kutu.innerHTML = `<button type="button" class="btn small" data-sinav-duzenle="${esc(kId)}">Düzenle</button><button type="button" class="btn small" data-sinav-sil="${esc(kId)}">Sil</button>`;
         }

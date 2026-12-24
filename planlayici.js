@@ -650,6 +650,24 @@ globalThis.planlayiciMotor = (() => {
       harcananMs += kartMs;
     }
 
+    // Ardışık kartların aynı konu veya üniteden gelmesini azaltan hafif karıştırma (interleaving).
+    if (adimlar.length >= 4) {
+      const kalanlar = adimlar.slice();
+      const sirali = [];
+      while (kalanlar.length) {
+        const onceki = sirali[sirali.length - 1];
+        const oncekiAnahtar = onceki ? (onceki.konuId || onceki.kart?.unite?.id || '') : '';
+        let secIdx = 0;
+        if (oncekiAnahtar) {
+          const farkliIdx = kalanlar.findIndex(x => (x.konuId || x.kart?.unite?.id || '') !== oncekiAnahtar);
+          if (farkliIdx > 0 && farkliIdx <= 4) secIdx = farkliIdx;
+        }
+        sirali.push(kalanlar.splice(secIdx, 1)[0]);
+      }
+      adimlar.length = 0;
+      adimlar.push(...sirali);
+    }
+
     const secilenVadeSayisi = adimlar.length;
     const kalanTekrar = Math.max(0, tumVade.length - secilenVadeSayisi);
     // Ayrılan pay bütünüyle kullanılmayınca tekrarların hepsi sığabilir: başta elenen zor kelimeler
@@ -669,14 +687,15 @@ globalThis.planlayiciMotor = (() => {
     // Ek pratikte yakında doğru bilinen sorular destek ve aktarımda da hemen yinelenmez.
     const ekDinlenen = ym()?.ekDinlenenler?.(D, simdi) || new Set();
 
-    if (kalanTekrar === 0 && (butceMs - harcananMs) >= 45000 && oneriKonu && motor?.kisaDestekPlaniHazirla) {
+    if (kalanTekrar <= 30 && (butceMs - harcananMs) >= 45000 && oneriKonu && motor?.kisaDestekPlaniHazirla) {
       const destekAtlandi = motor.oneriAtlandiMi?.(`konu:${oneriKonu.id}`, bugun, 7, aktifYerel) ||
         motor.oneriAtlandiMi?.(`plan:${oneriKonu.id}`, bugun, 7, aktifYerel);
       if (!destekAtlandi) {
+        const destekAdet = kalanTekrar > 0 ? 1 : (sureButcesiDk >= 30 ? 4 : 2);
         const destekPlan = motor.kisaDestekPlaniHazirla({
           hedefKonuId: oneriKonu.id,
           D,
-          adet: sureButcesiDk >= 30 ? 4 : 2,
+          adet: destekAdet,
           haricOgeler: ekDinlenen,
         });
         const soruMs = sureGetir('kural');
@@ -759,14 +778,14 @@ globalThis.planlayiciMotor = (() => {
     const kalanMs = butceMs - harcananMs;
     const eklenenKalicilikKeys = new Set();
     let kalicilikBilgi = { kontroller: [], yetersizler: [] };
-    if (kalanTekrar === 0 && kalanMs >= 30000 && !Array.isArray(aktarimSorulari)) {
+    if (kalanTekrar <= 30 && kalanMs >= 30000 && !Array.isArray(aktarimSorulari)) {
       kalicilikBilgi = vadesiGelenHataKontrolleri({
         D,
         kayitlar,
         yerelDurum: aktifYerel,
         depo,
         simdi,
-        adet: sureButcesiDk >= 30 ? 3 : 2,
+        adet: kalanTekrar > 0 ? 1 : (sureButcesiDk >= 30 ? 3 : 2),
       });
       const kalicilikMs = sureGetir('aktarim');
       for (const k of kalicilikBilgi.kontroller || []) {
@@ -979,24 +998,47 @@ globalThis.planlayiciMotor = (() => {
     };
   }
 
+  const PERFEKAT_ISIM_DISLA = new Set([
+    'škola', 'školu', 'stola', 'kafa', 'posao', 'sto', 'selo', 'pivo', 'hleb', 'soba',
+    'kuća', 'ulica', 'cena', 'hrana', 'voda', 'riba', 'knjiga', 'torba', 'firma', 'tema',
+    'pismo', 'mesto', 'jutro', 'veče', 'ime', 'mleko', 'meso', 'vino', 'selo', 'dete', 'more',
+    'nebo', 'kolo', 'delo', 'čelo', 'telo', 'pravo', 'drvo', 'zdravo', 'dobro', 'malo', 'vrlo',
+    'bilo', 'leto', 'tako', 'lako', 'jako', 'svakako', 'odlično', 'naravno', 'stvarno', 'posebno',
+    'porodica', 'prodavnica', 'bolnica', 'stanica', 'granica', 'kuhinja', 'kancelarija', 'majica',
+    'mali', 'veliki', 'novi', 'stari', 'isti', 'drugi', 'prvi', 'treći', 'svaki', 'koji',
+  ]);
+  function unicodeKelimeler(metin) {
+    return new Set(kelimelereBol(metin));
+  }
+
   function kisiZamirTespiti(metin) {
-    const k = String(metin || '').toLowerCase();
+    const w = unicodeKelimeler(metin);
     const bulunan = new Set();
-    if (/\b(ja|sam|nisam|ću|bih|me|mi|mene|meni|moj\w*)\b/.test(k)) bulunan.add('1sg');
-    if (/\b(ti|si|nisi|ćeš|bi|te|ti|tebe|tebi|tvoj\w*)\b/.test(k)) bulunan.add('2sg');
-    if (/\b(on|ona|ono|je|nije|ga|mu|joj|njegov\w*|njen\w*)\b/.test(k)) bulunan.add('3sg');
-    if (/\b(mi|smo|nismo|ćemo|bismo|nas|nam|nama|naš\w*)\b/.test(k)) bulunan.add('1pl');
-    if (/\b(vi|ste|niste|ćete|biste|vas|vam|vama|vaš\w*)\b/.test(k)) bulunan.add('2pl');
-    if (/\b(oni|one|su|nisu|će|ih|im|njima|njihov\w*)\b/.test(k)) bulunan.add('3pl');
+    const varMi = (...k) => k.some(x => w.has(x));
+    if (varMi('ja', 'sam', 'nisam', 'ću', 'bih', 'me', 'mi', 'mene', 'meni') || [...w].some(x => x.startsWith('moj'))) bulunan.add('1sg');
+    if (varMi('ti', 'si', 'nisi', 'ćeš', 'bi', 'te', 'tebe', 'tebi') || [...w].some(x => x.startsWith('tvoj'))) bulunan.add('2sg');
+    if (varMi('on', 'ona', 'ono', 'je', 'nije', 'ga', 'mu', 'joj') || [...w].some(x => x.startsWith('njegov') || x.startsWith('njen'))) bulunan.add('3sg');
+    if (varMi('mi', 'smo', 'nismo', 'ćemo', 'bismo', 'nas', 'nam', 'nama') || [...w].some(x => x.startsWith('naš'))) bulunan.add('1pl');
+    if (varMi('vi', 'ste', 'niste', 'ćete', 'biste', 'vas', 'vam', 'vama') || [...w].some(x => x.startsWith('vaš'))) bulunan.add('2pl');
+    if (varMi('oni', 'one', 'su', 'nisu', 'će', 'ih', 'im', 'njima') || [...w].some(x => x.startsWith('njihov'))) bulunan.add('3pl');
     return bulunan;
   }
 
   function zamanYapiTespiti(metin) {
-    const k = String(metin || '').toLowerCase();
+    const w = unicodeKelimeler(metin);
+    const liste = [...w];
     const bulunan = new Set();
-    if (/\b(bih|bi|bismo|biste)\b/.test(k)) bulunan.add('potencijal');
-    if (/\b(ću|ćeš|će|ćemo|ćete|hoću|neću|\w+ću|\w+ćeš|\w+će|\w+ćemo|\w+ćete)\b/.test(k)) bulunan.add('futur');
-    if (/\b(bio|bila|bilo|bili|bile|\w+(?:ao|la|lo|li|le))\b/.test(k)) bulunan.add('perfekat');
+    if (['bih', 'bi', 'bismo', 'biste'].some(x => w.has(x))) bulunan.add('potencijal');
+    if (['ću', 'ćeš', 'će', 'ćemo', 'ćete', 'hoću', 'neću', 'nećeš', 'neće', 'nećemo', 'nećete'].some(x => w.has(x))
+      || liste.some(x => x.length >= 4 && /(ću|ćeš|će|ćemo|ćete)$/.test(x))) {
+      bulunan.add('futur');
+    }
+    const yardimciVar = ['sam', 'si', 'je', 'smo', 'ste', 'su', 'nisam', 'nisi', 'nije', 'nismo', 'niste', 'nisu'].some(x => w.has(x));
+    const ortacVar = liste.some(x => !PERFEKAT_ISIM_DISLA.has(x) && (
+      ['bio', 'bila', 'bilo', 'bili', 'bile'].includes(x)
+      || (yardimciVar && x.length >= 4 && /(ao|la|lo|li|le)$/.test(x))
+    ));
+    if (ortacVar) bulunan.add('perfekat');
     if (!bulunan.size) bulunan.add('prezent');
     return bulunan;
   }
@@ -1024,14 +1066,21 @@ globalThis.planlayiciMotor = (() => {
     if (!kalipAnahtar || typeof kalipAnahtar !== 'string') return null;
     if (kalipAnahtar.startsWith('olumsuz:')) return kalipAnahtar.includes('neć') ? 'futur_i' : 'biti_klitik';
     if (kalipAnahtar.startsWith('klitik:')) return 'biti_klitik';
+    if (kalipAnahtar.startsWith('zamir:')) return 'boli_treba_modal';
+    if (kalipAnahtar.startsWith('arac:')) return 'instrumental_arac';
+    if (kalipAnahtar.startsWith('yon:')) return kalipAnahtar.includes('iz') ? 'genitiv_edat' : 'akuzativ_nesne';
+    if (kalipAnahtar.startsWith('futur:')) return 'futur_i';
+    if (kalipAnahtar.startsWith('perfekat:')) return 'perfekat';
+    if (kalipAnahtar.startsWith('vid:')) return 'fiil_gorunusu';
     if (kalipAnahtar.startsWith('sozdizimi:')) return 'baglaclar_soylem';
     if (kalipAnahtar.startsWith('cinsiyet:')) return 'cinsiyet_iyelik';
     if (kalipAnahtar.startsWith('yazim:')) return 'alfabe_yazim';
     if (kalipAnahtar.startsWith('konu:')) return kalipAnahtar.slice(5);
     if (kalipAnahtar.startsWith('edat:')) {
       const edat = kalipAnahtar.slice(5);
+      if (motor?.DATIV_EDAT?.has?.(edat)) return edat === 'prema' ? 'dolayli_anlatim' : 'lokativ_yer';
       if (motor?.GENITIV_EDAT?.has?.(edat)) return 'genitiv_edat';
-      if (motor?.LOKATIV_DATIV_EDAT?.has?.(edat)) return 'lokativ_yer';
+      if (motor?.LOKATIV_EDAT?.has?.(edat) || motor?.LOKATIV_DATIV_EDAT?.has?.(edat)) return 'lokativ_yer';
       if (motor?.INSTRUMENTAL_EDAT?.has?.(edat)) return 'instrumental_arac';
       if (motor?.AKUZATIV_EDAT?.has?.(edat)) return 'akuzativ_nesne';
     }
@@ -1088,8 +1137,12 @@ globalThis.planlayiciMotor = (() => {
 
     if (kalipAnahtar.startsWith('edat:')) {
       const edat = kalipAnahtar.slice(5);
-      if (!tamKelimeler.includes(edat)) return false;
-      if (boslukMu) return boslukKelimeler.includes(edat) || boslukKelimeler.length > 0;
+      const edatIdx = tamKelimeler.indexOf(edat);
+      if (edatIdx < 0) return false;
+      if (boslukMu) {
+        const sonraki = tamKelimeler[edatIdx + 1] || '';
+        return boslukKelimeler.includes(edat) || (sonraki && boslukKelimeler.includes(sonraki));
+      }
       return true;
     }
 
@@ -1194,7 +1247,7 @@ globalThis.planlayiciMotor = (() => {
     }
 
     const adaylar = havuz.filter(({ kart, oge }) => {
-      if (!kart || !oge || !oge.soru || !oge.cevap) return false;
+      if (!kart || !oge || !(oge.soru || oge.iskelet) || !oge.cevap) return false;
       const key = `${kart.id}#${oge.id}`;
       if (son7Gorulen.has(key) || haricSet.has(key)) return false;
       // "Bu soruyu biliyorum" ile havuzdan çıkarılan soru aktarım/kalıcılıkta da gelmez.
@@ -1694,30 +1747,34 @@ globalThis.planlayiciMotor = (() => {
     };
   }
 
-  function aktarimHedefYapiUygunMu(girdi, beklenen, { konuId = null } = {}) {
-    const motor = bm();
-    const temelSonuc = motor?.cevapKarsilastir
-      ? motor.cevapKarsilastir(girdi, beklenen)
-      : { dogru: String(girdi || '').trim().toLowerCase() === String(beklenen || '').trim().toLowerCase(), kod: 'yanlis' };
-    if (!temelSonuc.dogru) {
-      return { uygun: false, kazanildi: false, neden: 'İstenen biçimle eşleşmiyor.', kod: temelSonuc.kod };
+  function aktarimHedefYapiUygunMu(girdi, beklenen, { konuId = null, temelDogrulandi = false } = {}) {
+    if (!temelDogrulandi) {
+      const motor = bm();
+      const temelSonuc = motor?.cevapKarsilastir
+        ? motor.cevapKarsilastir(girdi, beklenen)
+        : { dogru: String(girdi || '').trim().toLowerCase() === String(beklenen || '').trim().toLowerCase(), kod: 'yanlis' };
+      if (!temelSonuc.dogru) {
+        return { uygun: false, kazanildi: false, neden: 'İstenen biçimle eşleşmiyor.', kod: temelSonuc.kod };
+      }
     }
-    const g = String(girdi || '').toLowerCase();
-    const b = String(beklenen || '').toLowerCase();
+    const gSet = unicodeKelimeler(girdi);
+    const bSet = unicodeKelimeler(beklenen);
+    const gList = [...gSet];
+    const bList = [...bSet];
 
-    if (konuId === 'potencijal_kosul' &&
-      /\b(bih|bi|bismo|biste)\b/.test(b) &&
-      !/\b(bih|bi|bismo|biste)\b/.test(g)) {
+    const potVar = s => ['bih', 'bi', 'bismo', 'biste'].some(x => s.has(x));
+    if (konuId === 'potencijal_kosul' && potVar(bSet) && !potVar(gSet)) {
       return { uygun: false, kazanildi: false, neden: 'Potencijal (bih/bi) hedef yapısı atlanmış.', kod: 'hedef_yapi_eksik' };
     }
-    if (konuId === 'futur_i' &&
-      (/\b(ću|ćeš|će|ćemo|ćete|neću|nećeš|neće|nećemo|nećete)\b/.test(b) || /\w+ć(u|eš|e|emo|ete)\b/.test(b)) &&
-      !(/\b(ću|ćeš|će|ćemo|ćete|neću|nećeš|neće|nećemo|nećete)\b/.test(g) || /\w+ć(u|eš|e|emo|ete)\b/.test(g))) {
+    const futSet = new Set(['ću', 'ćeš', 'će', 'ćemo', 'ćete', 'neću', 'nećeš', 'neće', 'nećemo', 'nećete']);
+    const futVar = (s, l) => l.some(x => futSet.has(x) || (x.length >= 4 && /(ću|ćeš|će|ćemo|ćete)$/.test(x)));
+    if (konuId === 'futur_i' && futVar(bSet, bList) && !futVar(gSet, gList)) {
       return { uygun: false, kazanildi: false, neden: 'Gelecek zaman (Futur I) hedef yapısı kullanılmamış.', kod: 'hedef_yapi_eksik' };
     }
-    if (konuId === 'pasif_yapi' &&
-      /\b(je|su|biva|biće|bio|bila)\s+\w+(?:n|na|no|ni|t|ta|to|ti)\b/.test(b) &&
-      !/\b(je|su|biva|biće|bio|bila|se)\b/.test(g)) {
+    const pasYardim = ['je', 'su', 'biva', 'biće', 'bio', 'bila'];
+    const pasOrtacB = bList.some(x => x.length >= 4 && /(n|na|no|ni|t|ta|to|ti)$/.test(x) && !PERFEKAT_ISIM_DISLA.has(x));
+    const pasVarG = pasYardim.some(x => gSet.has(x)) || gSet.has('se');
+    if (konuId === 'pasif_yapi' && pasYardim.some(x => bSet.has(x)) && pasOrtacB && !pasVarG) {
       return { uygun: false, kazanildi: false, neden: 'Edilgen (Pasiv) hedef yapısı atlanmış.', kod: 'hedef_yapi_eksik' };
     }
     return { uygun: true, kazanildi: true, neden: '', kod: 'dogru' };
@@ -1740,6 +1797,10 @@ globalThis.planlayiciMotor = (() => {
     'Dorćol’da kiralık daire',
     'İş görüşmesi',
     'Tuna kıyısında tartışma',
+    'GSP tramvay ve ulaşım',
+    'Sabah fırını (Pekara)',
+    'Eczanede (Apoteka)',
+    'Cetinjska’da arkadaşlarla akşam',
   ];
 
   function hikayeKimlikAl(d) {

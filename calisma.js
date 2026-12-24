@@ -550,14 +550,14 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
   function girisModuOku() {
     try {
       const d = globalThis.localStorage?.getItem(GIRIS_MODU_ANAHTAR);
-      return GECERLI_MODLAR.has(d) ? d : 'tas';
+      return GECERLI_MODLAR.has(d) ? d : 'mezuniyet';
     } catch {
-      return 'tas';
+      return 'mezuniyet';
     }
   }
 
   function girisModuYaz(deger) {
-    const temiz = GECERLI_MODLAR.has(deger) ? deger : 'tas';
+    const temiz = GECERLI_MODLAR.has(deger) ? deger : 'mezuniyet';
     try { globalThis.localStorage?.setItem(GIRIS_MODU_ANAHTAR, temiz); } catch {}
     return temiz;
   }
@@ -593,9 +593,11 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     return metinTemizle(oge.cevaplar?.[0] || oge.cevap || '');
   }
 
-  function tasUygunMu(kart, oge) {
+  function tasUygunMu(kart, oge, secenek = {}) {
     if (!kart || !oge) return false;
+    if (secenek?.tasZorunluKapali === true) return false;
     if (kart.tur === 'tanima' || oge.tip === 'tanima') return false;
+    if (kart.tur === 'dikte' || oge.tip === 'dikte') return false;
     return tokenlaraBol(kanonikCevap(oge)).length > 0;
   }
 
@@ -603,20 +605,20 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     const st = durumHaritasi?.get?.(kart?.id);
     const S = Number.isFinite(st?.S) ? st.S : 0;
     const tekrar = st?.tekrar || 0;
-    if (!st || S < 7) {
-      return { kademe: 'temel', S, tekrar, etiket: 'Temel · Taşlar', sonrakiGun: 7 };
+    if (!st || tekrar === 0 || S < 2) {
+      return { kademe: 'temel', S, tekrar, etiket: 'Temel · Taşlar', sonrakiGun: 2 };
     }
-    if (S < 21) {
-      return { kademe: 'orta', S, tekrar, etiket: `Gelişiyor (S: ${Math.round(S)}g) · Zorlu taşlar`, sonrakiGun: 21 };
+    if (S < 6) {
+      return { kademe: 'orta', S, tekrar, etiket: `Gelişiyor (S: ${Math.round(S)}g) · Klavye + taş isteğe bağlı`, sonrakiGun: 6 };
     }
     return { kademe: 'olgun', S, tekrar, etiket: `Mezun (S: ${Math.round(S)}g) · Sıfırdan üretim`, sonrakiGun: null };
   }
 
-  function karttaTasAcikMi(kart, oge, durumHaritasi) {
-    if (!tasUygunMu(kart, oge)) return false;
+  function karttaTasAcikMi(kart, oge, durumHaritasi, secenek = {}) {
+    if (!tasUygunMu(kart, oge, secenek)) return false;
     const mod = girisModuOku();
     if (mod === 'tas') return true;
-    if (mod === 'mezuniyet') return zorlukKademesi(kart, durumHaritasi).kademe !== 'olgun';
+    if (mod === 'mezuniyet') return zorlukKademesi(kart, durumHaritasi).kademe === 'temel';
     if (mod === 'kademeli') return (durumHaritasi?.get?.(kart.id)?.tekrar || 0) < 2;
     return false;
   }
@@ -831,9 +833,30 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
       }
     }
 
+    const OZEL_ADLAR = new Set([
+      'beograd', 'beograda', 'beogradu', 'beogradom', 'srbija', 'srbije', 'srbiji', 'srbiju',
+      'turska', 'turske', 'turskoj', 'tursku', 'istanbul', 'istanbula', 'istanbulu',
+      'ankara', 'ankare', 'ankari', 'ankaru', 'izmir', 'izmira', 'izmiru',
+      'novi', 'sad', 'novog', 'sada', 'novom', 'sadu', 'niš', 'niša', 'nišu',
+      'kragujevac', 'subotica', 'zemun', 'zemuna', 'zemunu',
+      'dorćol', 'dorćola', 'dorćolu', 'skadarlija', 'skadarlije', 'skadarliji', 'skadarliju',
+      'kalemegdan', 'kalemegdana', 'kalemegdanu', 'kalenić', 'dunav', 'dunava', 'dunavu',
+      'sava', 'save', 'savi', 'savu', 'ada', 'ciganlija', 'ciganliju',
+      'marko', 'ana', 'milan', 'jelena', 'enes', 'nikola', 'miloš', 'petar', 'stefan',
+      'ivana', 'jovana', 'maja', 'sofija', 'tamaru', 'tamara', 'luka', 'nina', 'marija',
+      'nemačka', 'nemačke', 'nemačkoj', 'nemačku', 'italija', 'engleska', 'francuska',
+      'španija', 'rusija', 'austrija', 'mađarska', 'hrvatska', 'bosna', 'crna', 'gora', 'grčka',
+    ]);
+    const tasGorunum = (metin) => {
+      if (mod !== 'cumle' || !metin) return metin;
+      const lw = metin.toLowerCase();
+      if (OZEL_ADLAR.has(lw)) return metin;
+      if (/^[A-ZČĆŠŽĐ](?:[a-zčćšžđ]|$)/.test(metin)) return metin[0].toLowerCase() + metin.slice(1);
+      return metin;
+    };
     const tum = [
-      ...tokenlar.map((metin, idx) => ({ id: `t${idx}`, metin, celdirici: false })),
-      ...celdiriciler.map((metin, idx) => ({ id: `c${idx}`, metin, celdirici: true })),
+      ...tokenlar.map((metin, idx) => ({ id: `t${idx}`, metin: tasGorunum(metin, idx === 0), celdirici: false })),
+      ...celdiriciler.map((metin, idx) => ({ id: `c${idx}`, metin: tasGorunum(metin, false), celdirici: true })),
     ];
 
     let s = fnvYerel(`${kart?.id || ''}:${oge?.id || ''}:${tohum}:${tokenlar.join(' ')}`) || 1;
@@ -845,11 +868,36 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     return { mod, hedefSayisi: tokenlar.length, taslar: tum, zor };
   }
 
-  function ipucuMetni(oge, seviye = 1) {
+  function ipucuMetni(oge, seviye = 1, kart = null) {
     const hedef = kanonikCevap(oge);
     if (!hedef) return '';
     const sev = seviye >= 2 ? 2 : 1;
     const kelimeler = hedef.split(/\s+/).filter(Boolean);
+    if (sev === 1) {
+      if (kart?.tur === 'kural') {
+        const hatir = Array.isArray(kart.hatirlatma) && kart.hatirlatma[0]
+          ? String(kart.hatirlatma[0]).replace(/\*\*/g, '').replace(/\*/g, '').trim()
+          : '';
+        const ipucuNot = oge?.not ? String(oge.not).trim() : '';
+        if (hatir && !hatir.toLowerCase().includes(hedef.toLowerCase())) {
+          return `${kelimeler.length} sözcük · Kural: ${hatir.slice(0, 90)}${hatir.length > 90 ? '…' : ''}`;
+        }
+        if (ipucuNot && !ipucuNot.toLowerCase().includes(hedef.toLowerCase())) {
+          return `${kelimeler.length} sözcük · Yapı: ${ipucuNot.slice(0, 80)}${ipucuNot.length > 80 ? '…' : ''}`;
+        }
+        return `Yapı ipucu: ${kelimeler.length} sözcük${oge?.tip === 'bosluk' ? ' (boşluğu çekimle)' : ''}`;
+      }
+      if (kart?.tur === 'kelime') {
+        const bilgi = kelimeBilgiAyristir(oge);
+        if (bilgi.cins) {
+          const ad = bilgi.cins === 'eril' ? 'eril' : bilgi.cins === 'disil' ? 'dişil' : 'nötr';
+          return `${ad} (${bilgi.zamir})${bilgi.cogul ? ' · çoğulu var' : ''}`;
+        }
+        if (bilgi.gorunus) return `Fiil görünüşü: ${bilgi.gorunus.split(' ')[0]}`;
+        const w = kelimeler[0] || hedef;
+        return w.slice(0, w.length <= 3 ? 1 : 2) + '…';
+      }
+    }
     if (kelimeler.length <= 1) {
       const w = kelimeler[0] || hedef;
       if (sev === 1) return w.slice(0, w.length <= 3 ? 1 : 2) + '…';
@@ -985,31 +1033,106 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     )).join('');
   }
 
-  function ornekCumleBul(kart, oge) {
+  function kelimeBilgiAyristir(oge) {
+    const not = String(oge?.not || '').trim();
+    const cevap = String(oge?.cevaplar?.[0] || oge?.cevap || '').trim();
+    const cinsBilgi = ORTAK && typeof globalThis.cinsiyetBelirle === 'function'
+      ? globalThis.cinsiyetBelirle(not)
+      : null;
+    let cins = cinsBilgi?.cins || null;
+    let zamir = cinsBilgi?.zamir || null;
+    let cinsSinif = cinsBilgi?.sinif || null;
+    if (!cins && not && typeof globalThis.cinsiyetBelirle !== 'function' && !/yalnız\s+çoğul|çoğul\s+biçim|sadece\s+çoğul|\b(eril|dişil|nötr)\s+çoğul\b|^çoğul\b|^sıfat(?!\p{L})|zamir/iu.test(not)) {
+      const eril = /(?:^|[^\p{L}])eril(?=$|[^\p{L}])/iu.test(not);
+      const disil = /(?:^|[^\p{L}])dişil(?=$|[^\p{L}])/iu.test(not);
+      const notr = /(?:^|[^\p{L}])nötr(?=$|[^\p{L}])/iu.test(not);
+      if ((eril ? 1 : 0) + (disil ? 1 : 0) + (notr ? 1 : 0) === 1) {
+        cins = eril ? 'eril' : disil ? 'disil' : 'notr';
+        zamir = eril ? 'moj' : disil ? 'moja' : 'moje';
+        cinsSinif = eril ? 'art-der' : disil ? 'art-die' : 'art-das';
+      }
+    }
+    const cogulM = not.match(/çoğul(?:\s*biçim)?\s*:\s*([^;]+)/i);
+    const cogul = cogulM ? cogulM[1].trim() : (/yalnız\s+çoğul|sadece\s+çoğul/i.test(not) ? 'yalnız çoğul' : '');
+    const cekimParcalar = [];
+    for (const m of not.matchAll(/\b(Gen|Genitiv|Lok|Lokativ|Ins|Instrumental|Aku|Akuzativ|Dat|Dativ|Vok|Vokativ|G|L|I|A|D|nesne|yön|konum|köken|zamanda)\s*:\s*([^;]+)/gi)) {
+      cekimParcalar.push(`${m[1]}: ${m[2].trim()}`);
+    }
+    const cekim = cekimParcalar.join(' · ');
+    let gorunus = '';
+    if (/(?:^|[^\p{L}])(?:nesvršeni\s*(?:\/|\bi\b)\s*svršeni|svršeni\s*(?:\/|\bi\b)\s*nesvršeni|bitmemiş\s*\/\s*bitmiş|dvovidski)(?=$|[^\p{L}])/iu.test(not)) {
+      gorunus = 'dvovidski (iki görünüşlü)';
+    } else {
+      const karsitYok = not.replace(/(?:nesvršeni|svršeni|bitmemiş|bitmiş)\s*:\s*[^;)]+/giu, '');
+      const nesM = not.match(/(?:nesvršeni|bitmemiş)\s*:\s*([^;()]+)/iu);
+      const svM = not.match(/(?:^|[^\p{L}])(?:svršeni|bitmiş)\s*:\s*([^;()]+)/iu);
+      const basNesv = /(?:^|[^\p{L}])(?:nesvršeni|bitmemiş)(?=$|[^\p{L}])/iu.test(karsitYok);
+      const basSv = /(?:^|[^\p{L}])(?:svršeni|bitmiş)(?=$|[^\p{L}])/iu.test(karsitYok);
+      if (basNesv && basSv) {
+        gorunus = 'dvovidski (iki görünüşlü)';
+      } else if (basNesv || (!basSv && svM)) {
+        gorunus = svM ? `nesvršeni ↔ ${svM[1].trim()}` : 'nesvršeni (süreç)';
+      } else if (basSv || (!basNesv && nesM)) {
+        gorunus = nesM ? `svršeni ↔ ${nesM[1].trim()}` : 'svršeni (bitmiş)';
+      }
+    }
+    const telaffuzM = not.match(/vurgu\s*:\s*([^;]+)/i);
+    const telaffuz = telaffuzM ? telaffuzM[1].trim() : '';
+    const cekimSimdiM = not.match(/\b(ja\s+[\p{L}\s]+?)(?=[;()]|$)/iu);
+    const cekimIpucu = cekim || (cekimSimdiM && cevap.endsWith('ti') ? cekimSimdiM[1].trim() : '');
+    return { cins, zamir, cinsSinif, cogul, cekim: cekimIpucu, gorunus, telaffuz, diger: not };
+  }
+
+  function ornekCumleBul(kart, oge, secenek = {}) {
     if (!kart || kart.tur !== 'kelime' || !oge) return null;
     const kelime = cekirdekKelimeCikar(oge);
     const kayitli = baglamHaritasi.get(kart.id);
-    if (kayitli) {
-      return { cumle: kayitli.cumle, anlam: kayitli.anlam, esdizim: kayitli.esdizim || '', kelime, kaynak: 'baglam' };
-    }
-    if (!ornekDizini.size || !kelime || kelime.length < 2) return null;
-    let adaylar = ornekDizini.get(kelime.toLowerCase());
-    if (!adaylar?.length) adaylar = cekimAdaylariBul(kelime);
-    if (!adaylar?.length) return null;
+    const varyasyonIndeks = Math.max(0, Number(secenek?.varyasyonIndeks) || 0);
     const hedefTemiz = metinTemizle(oge.cevap).toLowerCase();
     const uNo = Number.isInteger(kart.unite?.no) ? kart.unite.no : null;
-    const suz = adaylar.filter(a => a.cumle.toLowerCase() !== hedefTemiz);
-    if (!suz.length) return null;
-    const skor = a => {
-      let s = 0;
-      if (uNo !== null && a.uniteNo === uNo) s -= 100;
-      else if (uNo !== null && a.uniteNo !== null && a.uniteNo >= 0 && a.uniteNo < uNo) s -= 40;
-      if (!a.anlam) s += 15;
-      s += Math.abs(a.uzunluk - 6);
-      return s;
+    const korpusAdaylari = () => {
+      if (!ornekDizini.size || !kelime || kelime.length < 2) return [];
+      let adaylar = ornekDizini.get(kelime.toLowerCase());
+      if (!adaylar?.length) adaylar = cekimAdaylariBul(kelime);
+      if (!adaylar?.length) return [];
+      const suz = adaylar.filter(a => a.cumle.toLowerCase() !== hedefTemiz);
+      const skor = a => {
+        let s = 0;
+        if (uNo !== null && a.uniteNo === uNo) s -= 100;
+        else if (uNo !== null && a.uniteNo !== null && a.uniteNo >= 0 && a.uniteNo < uNo) s -= 40;
+        if (!a.anlam) s += 15;
+        s += Math.abs(a.uzunluk - 6);
+        return s;
+      };
+      const tekil = [];
+      const gorulen = new Set();
+      if (kayitli?.cumle) gorulen.add(kayitli.cumle.toLowerCase());
+      for (const a of suz.slice().sort((x, y) => skor(x) - skor(y))) {
+        const key = a.cumle.toLowerCase();
+        if (gorulen.has(key)) continue;
+        gorulen.add(key);
+        tekil.push(a);
+      }
+      return tekil;
     };
-    const enIyi = suz.slice().sort((a, b) => skor(a) - skor(b))[0];
-    return enIyi ? { cumle: enIyi.cumle, anlam: enIyi.anlam, esdizim: '', kelime, kaynak: 'korpus' } : null;
+    if (kayitli && varyasyonIndeks === 0) {
+      return { cumle: kayitli.cumle, anlam: kayitli.anlam, esdizim: kayitli.esdizim || '', kelime, kaynak: 'baglam' };
+    }
+    if (kayitli && varyasyonIndeks > 0) {
+      const ek = korpusAdaylari().filter(a => Boolean(a.anlam));
+      if (ek.length > 0) {
+        const havuz = [
+          { cumle: kayitli.cumle, anlam: kayitli.anlam, esdizim: kayitli.esdizim || '', kelime, kaynak: 'baglam' },
+          ...ek.slice(0, 4).map(a => ({ cumle: a.cumle, anlam: a.anlam, esdizim: kayitli.esdizim || '', kelime, kaynak: 'korpus' })),
+        ];
+        return havuz[varyasyonIndeks % havuz.length];
+      }
+      return { cumle: kayitli.cumle, anlam: kayitli.anlam, esdizim: kayitli.esdizim || '', kelime, kaynak: 'baglam' };
+    }
+    const ek = korpusAdaylari();
+    if (!ek.length) return null;
+    const secilen = ek[varyasyonIndeks % Math.min(ek.length, 4)];
+    return secilen ? { cumle: secilen.cumle, anlam: secilen.anlam, esdizim: '', kelime, kaynak: 'korpus' } : null;
   }
 
   function kelimeAsamasi(kart, durumHaritasi, ayar) {
@@ -1092,6 +1215,7 @@ r radi putova igra svira vodi ima pripremi osta poseti vide bi odmara gleda pada
     baglamVurgulaHtml,
     ornekCumleIndeksiKur,
     ornekCumleBul,
+    kelimeBilgiAyristir,
     kelimeAsamasi,
     sesleYazmaDestegi,
     onceDinleAcikMi,

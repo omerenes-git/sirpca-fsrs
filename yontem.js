@@ -36,6 +36,11 @@ globalThis.yontemMotoru = (() => {
     { a: /^Dönüşlü İyelik Zamiri/, b: /^Onun — njegov/, etiket: 'svoj (kendi) mi, njegov/njen (başkasının) mı?' },
     { a: /^Vurgulu ve Kısa Zamirler/, b: /^Hat Sorunları ve Zamir Klitikleri/, etiket: 'Tam zamir (mene/njega) mi, kısa klitik (me/ga) mi?' },
     { a: /^Genitiv Çoğul/, b: /^Sayıdan Sonra İsim ve Yaş Uyumu/, etiket: 'Genitiv çoğul mu, 1 / 2–4 uyumu mu?' },
+    { a: /^Fiil görünüşü/, b: /^Eğitim fiillerinde görünüş/, etiket: 'Bitmemiş (nesvršeni) mi, bitmiş (svršeni) mi?' },
+    { a: /^Dönüşlü Fiiller/, b: /^biti Fiili/, etiket: 'Klitik sırası: se mi, sam/si/je mi?' },
+    { a: /^imati \/ nemati ve Canlı Nesne/, b: /^Akuzativ \(Tekil/, etiket: 'Canlı eril (-a) mı, cansız Akuzativ mi?' },
+    { a: /^İleri Yer Edatları \+ Genitiv/, b: /^Yer, Yön ve Kaynak/, etiket: 'Genitiv yer edatı mı, u/na + Lokativ/Akuzativ mi?' },
+    { a: /^Relativ zamirler/, b: /^Karmaşık relatif zamirler/, etiket: 'koji/koja/koje: yalın mı, edatlı çekim mi?' },
   ];
   const KARMA_BASLIK = /Karma|Sentez|Bütünle|Hata Filtresi|Hata Düzeltme|Final|Tuzak|sık hata|Sık Tuzak|hatası/i;
 

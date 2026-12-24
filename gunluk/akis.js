@@ -95,17 +95,36 @@ function goster(ad, html) {
   window.scrollTo(0, 0);
 }
 
+function beceriOlayiEkle(olay) {
+  try {
+    const anahtar = 'sirpca-beceri-olaylari-v1';
+    const ham = JSON.parse(oku(anahtar) || '[]');
+    const liste = Array.isArray(ham) ? ham : [];
+    liste.push({
+      t: Date.now(),
+      beceri: olay.beceri,
+      ok: olay.ok ? 'dogru' : 'yanlis',
+      y: olay.y || 'yok',
+      konuId: null,
+      kaynak: olay.kaynak || 'hikaye',
+    });
+    yaz(anahtar, JSON.stringify(liste.slice(-500)));
+  } catch {}
+}
+
 function ana() {
   const tekrar = tur ? null : vade(d);
   const basla = tekrar === null ? 'Hikâyeye başla' : kart[tekrar].tur + ' · Hatırla';
   const bekleyen = dersler.filter((_, n) => vade(n) !== null).length;
+  const toplam = no(dersler.length - 1);
   goster('ana', `<section class="hero photo">
     <div class="intro">
-      <div class="label"><b>${ders.seviye}</b> Hikâye ${no(d)} / 08</div>
+      <div class="label"><b>${ders.seviye}</b> Hikâye ${no(d)} / ${toplam}</div>
       <h1>${ders.ad}</h1>
       <p class="amac">${ders.hedef}</p>
       <p class="konu">${ders.konu} · 5 kısa adım</p>
       ${ileri(basla)}
+      ${ders.diyalog?.length ? ' ' + btn('diyalog-btn', '3 turluk diyalog', 'text') : ''}
     </div>
     <div class="postal"><span>${ders.yer}</span></div>
     <div class="location">⌖ &nbsp; ${ders.yer} &nbsp; · &nbsp; Belgrad</div>
@@ -118,6 +137,7 @@ function ana() {
     oturum = [];
     soru(hedef ?? 0);
   };
+  if ($('#diyalog-btn')) $('#diyalog-btn').onclick = () => diyalogAc(0);
   if ($('#due')) $('#due').onclick = hikayeler;
 }
 
@@ -220,7 +240,7 @@ function soru(n, yeniden = false) {
       ${btn('yes', 'Söyleyebildim', 'primary')} ${btn('no', 'Zorlandım', 'text')}</div>${btn('skip', 'Atla', 'text')}`;
   } else {
     alan += `<form><input aria-label="Sırpça cevabın" lang="sr" placeholder="Sırpça yaz…" required maxlength="280" autocomplete="off" autocapitalize="sentences" spellcheck="false">
-    <div class="keys">${[...'čćšžđ'].map(a => `<button type="button" data-key>${a}</button>`).join('')}</div>
+    <div class="keys">${[...'čćšžđČĆŠŽĐ'].map(a => `<button type="button" data-key>${a}</button>`).join('')}</div>
     ${btn('check', 'Kontrol et →', 'primary')}</form>${btn('hint', 'İpucu al', 'text')}<p hidden id="tip">${ders.kural}</p>`;
   }
   cerceve(k.tur + (i === 0 ? ' · ' + ders.kisi : ''), `<h2>${k.soru}</h2>${alan}`, 'soru');
@@ -252,35 +272,53 @@ function soru(n, yeniden = false) {
   }
 }
 
+function isaretHaric(s) {
+  return String(s || '')
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/č|ć/g, 'c')
+    .replace(/š/g, 's')
+    .replace(/ž/g, 'z')
+    .replace(/đ/g, 'dj')
+    .replace(/[.,!?]+$/g, '')
+    .replace(/,/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 function cevap(a, ok = dogru(kart[i], a)) {
   if (ekran !== 'soru') return;
   if (tur) return turGoster(2);
-  sonuc = { i, d, g: gun(), a, ok, ipucu: ipucu || (i === 0 && !dinlendi) };
+  const yalnizIsaret = !ok && i >= 4 && kart[i].cevap.some(c => isaretHaric(c) === isaretHaric(a));
+  sonuc = { i, d, g: gun(), a, ok, ipucu: ipucu || (i === 0 && !dinlendi), isaret: yalnizIsaret };
   log.push(sonuc);
   oturum.push(sonuc);
   yaz(key, JSON.stringify(log));
+  if (i === 0) beceriOlayiEkle({ beceri: 'dinleme', ok, y: sonuc.ipucu ? 'ipucu' : 'yok', kaynak: 'hikaye' });
+  if (i === 3) beceriOlayiEkle({ beceri: 'konusma_oz', ok, y: 'oz', kaynak: 'hikaye' });
   duzelt();
 }
 
 function duzelt() {
-  const { ok, a } = sonuc, k = kart[i];
+  const { ok, a, isaret } = sonuc, k = kart[i];
   const aciklama = i < 2 ? k.metin
     : i === 2 ? `${ders.adlik} (eril: moj · dişil: moja · nötr: moje)`
-    : i === 3 ? 'Bu adımda puanını kendin verdin.' : ders.kural;
+    : i === 3 ? 'Bu adımda puanını kendin verdin.'
+    : isaret ? 'Kelime ve sıra doğru! Yalnızca Sırpça işaretli harfleri (č/ć/š/ž/đ) kontrol edip bir daha deneyebilirsin.'
+    : ders.kural;
   const yanit = ok && i >= 4 ? esc(a) : k.cevap[0];
   const kelimeler = a.toLowerCase().replace(/[.,!?]/g, '').split(/\s+/);
-  const isaretli = !ok && i >= 4 ? yanit.split(' ').map(w =>
+  const isaretli = !ok && !isaret && i >= 4 ? yanit.split(' ').map(w =>
     kelimeler.includes(w.toLowerCase().replace(/[.,!?]/g, '')) ? w : '<mark>' + w + '</mark>'
   ).join(' ') : yanit;
-  const baslik = i === 3 ? 'Öz değerlendirme' : ok ? 'Doğru cevap' : i >= 4 ? 'Örnekle karşılaştır' : 'Bir daha bakalım';
+  const baslik = i === 3 ? 'Öz değerlendirme' : ok ? 'Doğru cevap' : isaret ? 'İşaretli harflere bak' : i >= 4 ? 'Örnekle karşılaştır' : 'Bir daha bakalım';
   cerceve(k.tur, `<h2>${baslik}</h2>
     ${!ok ? `<p class="wrong">Senin yanıtın · ${esc(a)}</p>` : ''}
-    <blockquote lang="sr">${isaretli}</blockquote>
-    <p>${aciklama}</p>
+    ${isaret ? `<p>${aciklama}</p>` : `<blockquote lang="sr">${isaretli}</blockquote><p>${aciklama}</p>`}
     ${ileri(i >= 4 ? 'Kuralı incele' : 'Devam et')}
     ${!ok ? btn('retry', 'Tekrar dene', 'text') : ''}
     ${i >= 4 && i < 7 && !ok && !tur ? btn('extra', 'Başka cümle dene', 'text') : ''}
-    ${i >= 4 && !ok ? '<small>Yalnızca kayıtlı kalıplar otomatik tanınır. Farklı bir cümle de doğru olabilir.</small>' : ''}`, 'duzelt');
+    ${i >= 4 && !ok && !isaret ? '<small>Yalnızca kayıtlı kalıplar otomatik tanınır. Farklı bir cümle de doğru olabilir.</small>' : ''}`, 'duzelt');
   $('#next').onclick = () => (tur ? turGoster(3) : i >= 4 ? kural() : soru(i + 1));
   if ($('#extra')) $('#extra').onclick = () => soru(7);
   if ($('#retry')) $('#retry').onclick = () => (tur ? turGoster(1) : soru(i, true));
@@ -292,6 +330,7 @@ function kural() {
     ${btn('swap', '⇄ &nbsp; Sırayı değiştir', 'text')}<p>${ders.kural}</p>
     ${ileri('Günü tamamla')}`, 'kural');
   const words = $('#words');
+  const vurguluSozler = new Set((ders.vurgu || []).map(idx => String(ders.ornek[0]?.[idx] || '').toLowerCase()));
   let pos = 0;
   function diz() {
     const once = [...words.children].map(el => [el.textContent.toLowerCase(), el.getBoundingClientRect()]);
@@ -299,7 +338,7 @@ function kural() {
     ders.ornek[pos].forEach((a, j) => {
       const el = document.createElement('span');
       el.textContent = j === 0 ? a[0].toUpperCase() + a.slice(1) : a;
-      if (ders.vurgu.includes(j)) el.className = 'accent';
+      if (vurguluSozler.has(String(a || '').toLowerCase())) el.className = 'accent';
       words.append(el);
     });
     if (!once.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -329,15 +368,48 @@ function ozet() {
     <p>${ilk.length ? ilk.filter(x => x.ok).length + ' / ' + ilk.length + ' ilk denemede doğru' : 'Yardımsız ölçüm yok'}</p>
     <blockquote lang="sr">${esc(sonuc.ok ? sonuc.a : kart[i].cevap[0])}</blockquote>
     ${!tur && !sonuc.ok ? '<small>Örnek yanıt</small>' : ''}
-    <p>${hedefMetni}</p>${ileri('Hikâyelere dön')}${tur ? '' : btn('details', 'Defterim', 'text')}`, 'ozet');
+    <p>${hedefMetni}</p>${ileri('Hikâyelere dön')}${ders.diyalog?.length && !tur ? btn('diyalog-btn', '3 turluk diyalog', 'text') : ''}${tur ? '' : btn('details', 'Defterim', 'text')}`, 'ozet');
   $('#next').onclick = () => (tur ? turGoster(0) : ana());
+  if ($('#diyalog-btn')) $('#diyalog-btn').onclick = () => diyalogAc(0);
   if ($('#details')) $('#details').onclick = defter;
+}
+
+function diyalogAc(turIdx = 0, secilenYanit = null) {
+  const turlar = ders?.diyalog || [];
+  if (!turlar.length) return;
+  if (turIdx >= turlar.length) {
+    if (!tur) beceriOlayiEkle({ beceri: 'konusma_oz', ok: true, y: 'oz', kaynak: 'hikaye_diyalog' });
+    panel(`${ders.ad} · Diyalog Tamamlandı`, `<p>3 turluk Belgrad konuşma pratiğini bitirdin.</p><button class="primary" id="diy-kapat">Kapat</button>`);
+    $('#diy-kapat').onclick = () => $('dialog').close();
+    return;
+  }
+  const adim = turlar[turIdx];
+  const secenekHtml = secilenYanit === null
+    ? `<div class="answers">${adim.secenek.map((s, si) => `<button type="button" data-diy-sec="${si}" lang="sr">${esc(s.sr)}</button>`).join('')}</div>`
+    : `<p class="wrong" style="color:inherit" lang="sr"><b>Sen:</b> ${esc(adim.secenek[secilenYanit].sr)}</p>
+       <blockquote lang="sr">${esc(adim.secenek[secilenYanit].yanit)}</blockquote>
+       <button type="button" class="text" id="diy-yanit-dinle">▶ Yanıtı dinle</button>
+       <button type="button" class="primary" id="diy-ileri">${turIdx + 1 < turlar.length ? 'Sonraki tur →' : 'Bitir'}</button>`;
+  panel(`${ders.ad} · Tur ${turIdx + 1}/${turlar.length}`, `<p class="label">${esc(ders.kisi)} · ${esc(ders.yer)}</p>
+    <blockquote lang="sr">${esc(adim.kisi)}</blockquote>
+    <button type="button" class="text" id="diy-dinle">▶ Dinle</button>
+    ${secenekHtml}`);
+  $('#diy-dinle').onclick = () => ses(adim.kisi);
+  if (secilenYanit === null) {
+    document.querySelectorAll('[data-diy-sec]').forEach(b => {
+      b.onclick = () => diyalogAc(turIdx, Number(b.dataset.diySec));
+    });
+  } else {
+    $('#diy-yanit-dinle').onclick = () => ses(adim.secenek[secilenYanit].yanit);
+    $('#diy-ileri').onclick = () => diyalogAc(turIdx + 1, null);
+  }
 }
 
 function panel(ad, html) {
   kayitDurdur();
   $('#dialogContent').innerHTML = `<h2 id="title">${ad}</h2>${html}`;
-  $('dialog').showModal();
+  const dlg = $('dialog');
+  if (!dlg.open) dlg.showModal();
 }
 
 function hikayeler() {

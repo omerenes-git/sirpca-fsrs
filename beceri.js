@@ -268,6 +268,7 @@ globalThis.beceriMotoru = (() => {
   }
 
   const YEREL_DURUM_ANAHTAR = 'sirpca-kisisel-durum-v1';
+  const BECERI_OLAY_ANAHTAR = 'sirpca-beceri-olaylari-v1';
   const KANIT_ESIK = { minOrnek: 5, minFarkliOge: 3, minGun: 2 };
   const PENCERELER = [7, 30, 90];
   const AY_KISA = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
@@ -279,7 +280,9 @@ globalThis.beceriMotoru = (() => {
     'se', 'me', 'te', 'ga', 'mu', 'joj', 'nas', 'vas', 'ih', 'im', 'nam', 'vam', 'mi', 'ti',
   ]);
   const GENITIV_EDAT = new Set(['od', 'do', 'iz', 'sa', 's', 'kod', 'bez', 'preko', 'oko', 'pored', 'blizu', 'ispred', 'iza', 'pre', 'posle', 'tokom', 'zbog', 'umesto', 'ispod', 'iznad', 'između']);
-  const LOKATIV_DATIV_EDAT = new Set(['u', 'na', 'o', 'po', 'pri', 'prema', 'ka', 'k', 'uprkos']);
+  const DATIV_EDAT = new Set(['ka', 'k', 'prema', 'uprkos']);
+  const LOKATIV_EDAT = new Set(['u', 'na', 'o', 'po', 'pri']);
+  const LOKATIV_DATIV_EDAT = new Set([...LOKATIV_EDAT, ...DATIV_EDAT]);
   const INSTRUMENTAL_EDAT = new Set(['sa', 's', 'pred', 'nad', 'pod', 'među']);
   const AKUZATIV_EDAT = new Set(['za', 'kroz', 'niz', 'uz']);
   const BAGLAC_KUME = new Set(['jer', 'zato', 'što', 'ako', 'kad', 'kada', 'dok', 'iako', 'mada', 'da', 'pošto', 'čim', 'ukoliko']);
@@ -287,6 +290,26 @@ globalThis.beceriMotoru = (() => {
     ['ne sam', 'nisam'], ['ne si', 'nisi'], ['ne je', 'nije'], ['ne smo', 'nismo'], ['ne ste', 'niste'], ['ne su', 'nisu'],
     ['ne imam', 'nemam'], ['ne imaš', 'nemaš'], ['ne ima', 'nema'], ['ne imamo', 'nemamo'], ['ne imate', 'nemate'], ['ne imaju', 'nemaju'],
     ['ne ću', 'neću'], ['ne ćeš', 'nećeš'], ['ne će', 'neće'], ['ne ćemo', 'nećemo'], ['ne ćete', 'nećete'],
+  ]);
+  const HAREKET_FIILLERI = new Set([
+    'idem', 'ideš', 'ide', 'idemo', 'idete', 'idu', 'ići', 'išao', 'išla', 'išli',
+    'putujem', 'putuješ', 'putuje', 'putujemo', 'putujete', 'putuju', 'putovati',
+    'dolazim', 'dolaziš', 'dolazi', 'dolazimo', 'dolazite', 'dolaze', 'doći', 'došao', 'došla',
+    'odlazim', 'odlaziš', 'odlazi', 'odlazimo', 'odlazite', 'odlaze', 'otići', 'otišao', 'otišla',
+    'stižem', 'stižeš', 'stiže', 'stići', 'stigao', 'stigla',
+    'stavi', 'stavim', 'stavljam', 'ulazim', 'ući', 'izlazim', 'izaći', 'vraćam', 'vratiti',
+  ]);
+  const VID_CIFTLERI = [
+    ['učiti', 'naučiti'], ['učim', 'naučim'], ['kupovati', 'kupiti'], ['kupujem', 'kupim'],
+    ['čitati', 'pročitati'], ['čitam', 'pročitam'], ['pisati', 'napisati'], ['pišem', 'napišem'],
+    ['raditi', 'uraditi'], ['radim', 'uradim'], ['dolaziti', 'doći'], ['dolazim', 'dođem'],
+    ['davati', 'dati'], ['uzimati', 'uzeti'], ['plaćati', 'platiti'], ['praviti', 'napraviti'],
+    ['piti', 'popiti'], ['jesti', 'pojesti'], ['slati', 'poslati'], ['spremati', 'spremiti'],
+  ];
+  const ARAC_KELIMELERI = new Set([
+    'autobusom', 'tramvajem', 'vozom', 'taksijem', 'kolima', 'autom', 'automobilom',
+    'avionom', 'biciklom', 'metroom', 'brodom', 'karticom', 'gotovinom', 'kešom',
+    'telefonom', 'mejlom', 'olovkom', 'nožem', 'viljuškom', 'kašikom',
   ]);
 
   function gunNoYerel(t) {
@@ -512,6 +535,47 @@ globalThis.beceriMotoru = (() => {
     return yerelDurumYaz(d, depo);
   }
 
+  function beceriOlaylariOku(depo = null) {
+    const hedef = depoAl(depo);
+    if (!hedef) return [];
+    try {
+      const ham = JSON.parse(hedef.getItem(BECERI_OLAY_ANAHTAR) || '[]');
+      if (!Array.isArray(ham)) return [];
+      return ham.filter(x => x && typeof x === 'object' && BECERI_TURLERI.includes(x.beceri) && Number.isFinite(Number(x.t)));
+    } catch {
+      return [];
+    }
+  }
+
+  let beceriOlaySurum = 0;
+
+  function beceriOlaySurumu() {
+    return beceriOlaySurum;
+  }
+
+  function beceriOlayiKaydet(olay, depo = null) {
+    if (!olay || typeof olay !== 'object' || !BECERI_TURLERI.includes(olay.beceri)) return null;
+    const hedef = depoAl(depo);
+    if (!hedef) return null;
+    const liste = beceriOlaylariOku(hedef);
+    const tMs = Number.isFinite(Number(olay.t)) ? Math.floor(Number(olay.t)) : Date.now();
+    const ok = typeof olay.ok === 'string' && olay.ok ? olay.ok : 'dogru';
+    const y = ['yok', 'ipucu', 'tas', 'oz', 'cozum'].includes(olay.y) ? olay.y : 'yok';
+    const kayit = {
+      t: tMs,
+      beceri: olay.beceri,
+      ok,
+      y,
+      konuId: typeof olay.konuId === 'string' && olay.konuId ? olay.konuId.slice(0, 60) : null,
+      kaynak: typeof olay.kaynak === 'string' && olay.kaynak ? olay.kaynak.slice(0, 40) : 'pratik',
+    };
+    liste.push(kayit);
+    const kirpilmis = liste.slice(-500);
+    try { hedef.setItem(BECERI_OLAY_ANAHTAR, JSON.stringify(kirpilmis)); } catch {}
+    beceriOlaySurum++;
+    return kayit;
+  }
+
   function kayitOgeDegeri(k) {
     if (k && k.i !== undefined && k.i !== null && k.i !== '') return String(k.i);
     if (k && k.oge !== undefined && k.oge !== null && k.oge !== '') return String(k.oge);
@@ -617,6 +681,9 @@ globalThis.beceriMotoru = (() => {
   }
 
   function alternatifleriAyir(hedef) {
+    if (Array.isArray(hedef)) {
+      return hedef.flatMap(x => alternatifleriAyir(x)).filter(Boolean);
+    }
     if (typeof hedef !== 'string' || !hedef.trim()) return [];
     const parca = hedef.split('|').map(x => x.trim()).filter(Boolean);
     return parca.map(s => s.replace(/\(([^)]+)\)/g, '$1').replace(/\s+/g, ' ').trim());
@@ -632,7 +699,7 @@ globalThis.beceriMotoru = (() => {
 
   function enYakinHedefiSec(girdi, hedef) {
     const altlar = alternatifleriAyir(hedef);
-    if (!altlar.length) return String(hedef || '');
+    if (!altlar.length) return Array.isArray(hedef) ? String(hedef[0] || '') : String(hedef || '');
     if (altlar.length === 1) return altlar[0];
     const gSet = new Set(metinKelimeleri(girdi).map(x => x.toLowerCase()));
     let enIyi = altlar[0];
@@ -680,12 +747,45 @@ globalThis.beceriMotoru = (() => {
     return /^(moj|moja|moje|mog|mom|moju|mojoj|moji|tvoj|tvoja|tvoje|tvog|tvom|tvoju|njegov|njegova|njegovo|njen|njena|njeno|naš|naša|naše|vaš|vaša|vaše|ovaj|ova|ovo|ovog|ovom|ovu|taj|ta|to|tog|tom|tu|onaj|ona|ono|koji|koja|koje|kojeg|kojem|koju|svaki|svaka|svako)$/i.test(w);
   }
 
+  function nominatifZamirMi(sozler, idx, dSozler) {
+    const w = (sozler[idx] || '').toLowerCase();
+    if (idx !== 0 || (w !== 'mi' && w !== 'ti')) return false;
+    if ((dSozler[0] || '').toLowerCase() === w) return true;
+    const sonraki = (sozler[1] || '').toLowerCase();
+    if (w === 'mi' && ['smo', 'nismo', 'ćemo', 'nećemo', 'bismo', 'se', 'idemo', 'radimo', 'učimo', 'živimo'].includes(sonraki)) return true;
+    if (w === 'ti' && ['si', 'nisi', 'ćeš', 'nećeš', 'bi', 'se', 'ideš', 'radiš', 'učiš', 'živiš'].includes(sonraki)) return true;
+    return false;
+  }
+
+  function karsilastirmaEkle(sonuc) {
+    if (!sonuc || sonuc.karsilastirmaOrnek) return sonuc;
+    const a = sonuc.kalipAnahtar || '';
+    if (a.startsWith('olumsuz:neć')) sonuc.karsilastirmaOrnek = 'ću raditi ↔ neću raditi (ne + ću birleşir)';
+    else if (a.startsWith('olumsuz:nem')) sonuc.karsilastirmaOrnek = 'imam vremena ↔ nemam vremena (ne + imam → nemam)';
+    else if (a.startsWith('olumsuz:')) sonuc.karsilastirmaOrnek = 'Ja sam student. ↔ Ja nisam student. (ne + sam → nisam)';
+    else if (a.startsWith('klitik:')) sonuc.karsilastirmaOrnek = 'Student sam. / Ja sam student. (sam/si/je/se 2. konumda durur)';
+    else if (a.startsWith('zamir:')) sonuc.karsilastirmaOrnek = 'Boli me glava. (Akuzativ: me/te/ga) ↔ Treba mi voda. (Dativ: mi/ti/mu)';
+    else if (a.startsWith('yon:') || a === 'edat:u' || a === 'edat:na' || a === 'edat:iz') sonuc.karsilastirmaOrnek = 'u Beogradu (nerede? Lokativ) ↔ u Beograd (nereye? Akuzativ) ↔ iz Beograda (nereden? Genitiv)';
+    else if (a.startsWith('arac:') || a === 'edat:sa' || a === 'edat:s') sonuc.karsilastirmaOrnek = 'autobusom / karticom (araç: sa YOK) ↔ sa prijateljem (birliktelik) ↔ sa stola (üzerinden: Genitiv)';
+    else if (a.startsWith('edat:bez') || a.startsWith('edat:od') || a.startsWith('edat:kod')) sonuc.karsilastirmaOrnek = 'bez šećera (Genitiv) ↔ sa mlekom (Instrumental)';
+    else if (a.startsWith('edat:prema') || a.startsWith('edat:ka') || a.startsWith('edat:k')) sonuc.karsilastirmaOrnek = 'prema stanici / ka centru (Dativ)';
+    else if (a.startsWith('cinsiyet:')) sonuc.karsilastirmaOrnek = 'moj brat (eril) · moja kafa (dişil) · moje pivo (nötr)';
+    else if (a.startsWith('perfekat:cinsiyet')) sonuc.karsilastirmaOrnek = 'Ja sam radio (eril) ↔ Ja sam radila (dişil) ↔ Dete je spavalo (nötr)';
+    else if (a.startsWith('futur:')) sonuc.karsilastirmaOrnek = 'raditi → radiću (bitişik) ↔ ići → ići ću (ayrı)';
+    else if (a.startsWith('vid:')) sonuc.karsilastirmaOrnek = 'učim (süreç: nesvršeni) ↔ naučim (sonuç: svršeni)';
+    else if (a === 'yazim:c_cc') sonuc.karsilastirmaOrnek = 'č (sert, Türkçedeki ç): čaj · ć (yumuşak): kuća, noć';
+    else if (a === 'yazim:dz_dj') sonuc.karsilastirmaOrnek = 'dž (sert, Türkçedeki c): džep · đ (yumuşak): đak, hvala puno / viđamo se';
+    else if (a.startsWith('yazim:isaret')) sonuc.karsilastirmaOrnek = 'kuća (ev) ≠ kuca (tıklar/köpek) · šuma (orman) ≠ suma (toplam)';
+    return sonuc;
+  }
+
   function hataAcikla(girdi, hedef, kart = null, oge = null, secenek = {}) {
     const hamGirdiHam = typeof girdi === 'string' ? girdi.trim() : '';
-    if (!hamGirdiHam || !hedef) return null;
+    const hedefVar = Array.isArray(hedef) ? hedef.some(x => String(x || '').trim()) : Boolean(hedef);
+    if (!hamGirdiHam || !hedefVar) return null;
     const tekBoslukTam = (oge?.tip === 'bosluk' && Array.isArray(oge.parcalar) && oge.parcalar.length === 3
       && typeof oge.parcalar[0] === 'string' && typeof oge.parcalar[2] === 'string'
-      && metinKelimeleri(hamGirdiHam).length < metinKelimeleri(String(oge.cevap || hedef)).length - 1
+      && metinKelimeleri(hamGirdiHam).length < metinKelimeleri(String(oge.cevap || enYakinHedefiSec(hamGirdiHam, hedef))).length - 1
       && (!oge.parcalar[0].trim() || !hamGirdiHam.toLowerCase().startsWith(oge.parcalar[0].trim().toLowerCase())))
       ? `${oge.parcalar[0]}${hamGirdiHam}${oge.parcalar[2]}`.replace(/\s+/g, ' ').trim()
       : hamGirdiHam;
@@ -697,10 +797,12 @@ globalThis.beceriMotoru = (() => {
     const konuInfo = esleme.konuId ? konuBilgisi(esleme.konuId) : null;
     const fark = ikiMetinFarkParcasi(hamGirdi, seciliHedef);
     const { gKelime, dKelime } = fark;
+    const gAlt = gKelime.map(x => x.toLowerCase());
+    const dAlt = dKelime.map(x => x.toLowerCase());
     let sonuc = null;
 
     // 1. Birleşik olumsuzluk kontrolü (ne sam -> nisam, ne imam -> nemam, ne ću -> neću)
-    const gKucukStr = gKelime.map(x => x.toLowerCase()).join(' ');
+    const gKucukStr = gAlt.join(' ');
     for (const [ayri, birlesik] of BIRLESIK_OLUMSUZ_HARITA.entries()) {
       if (gKucukStr.includes(ayri) && seciliHedef.toLowerCase().includes(birlesik)) {
         sonuc = {
@@ -718,11 +820,11 @@ globalThis.beceriMotoru = (() => {
       }
     }
 
-    // 2. Wackernagel klitik sırası veya söz dizimi
+    // 2. Wackernagel klitik sırası veya söz dizimi (nominatif mi/ti hariç)
     if (!sonuc && gKelime.length >= 2) {
-      const ilkG = gKelime[0]?.toLowerCase() || '';
-      const ilkD = dKelime[0]?.toLowerCase() || '';
-      if (KLITIK_ZAMIR_KUME.has(ilkG) && !KLITIK_ZAMIR_KUME.has(ilkD)) {
+      const ilkG = gAlt[0] || '';
+      const ilkD = dAlt[0] || '';
+      if (KLITIK_ZAMIR_KUME.has(ilkG) && !nominatifZamirMi(gAlt, 0, dAlt) && !KLITIK_ZAMIR_KUME.has(ilkD)) {
         sonuc = {
           konuId: 'biti_klitik',
           kalipAnahtar: `klitik:cumle_basi:${ilkG}`,
@@ -737,10 +839,10 @@ globalThis.beceriMotoru = (() => {
       }
     }
     if (!sonuc && gKelime.length >= 2 && gKelime.length === dKelime.length) {
-      const gSirali = [...gKelime].map(x => x.toLowerCase()).sort().join('|');
-      const dSirali = [...dKelime].map(x => x.toLowerCase()).sort().join('|');
+      const gSirali = [...gAlt].sort().join('|');
+      const dSirali = [...dAlt].sort().join('|');
       if (gSirali === dSirali) {
-        const klitikVar = dKelime.some(w => KLITIK_ZAMIR_KUME.has(w.toLowerCase()));
+        const klitikVar = dAlt.some((w, idx) => KLITIK_ZAMIR_KUME.has(w) && !nominatifZamirMi(dAlt, idx, dAlt));
         sonuc = {
           konuId: klitikVar ? 'biti_klitik' : (esleme.konuId || 'baglaclar_soylem'),
           kalipAnahtar: klitikVar ? 'klitik:wackernagel_sira' : 'sozdizimi:kelime_sirasi',
@@ -757,23 +859,122 @@ globalThis.beceriMotoru = (() => {
       }
     }
 
-    // 3. Edat + padež uyumu
+    // 2b. Akuzativ ↔ Dativ kısa zamir karışımı (me/mi, te/ti, ga/mu)
+    if (!sonuc && gKelime.length === dKelime.length) {
+      const ciftler = [['me', 'mi'], ['mi', 'me'], ['te', 'ti'], ['ti', 'te'], ['ga', 'mu'], ['mu', 'ga']];
+      for (let i = 0; i < gAlt.length; i++) {
+        if (gAlt[i] === dAlt[i]) continue;
+        if (ciftler.some(([x, y]) => x === gAlt[i] && y === dAlt[i]) && !nominatifZamirMi(gAlt, i, dAlt)) {
+          const dativMi = ['mi', 'ti', 'mu'].includes(dAlt[i]);
+          sonuc = {
+            konuId: esleme.konuId || 'boli_treba_modal',
+            kalipAnahtar: `zamir:${gAlt[i]}_${dAlt[i]}`,
+            genelEksikCikarilmaz: false,
+            yanlisParca: gKelime[i],
+            dogruParca: dKelime[i],
+            kural: dativMi ? 'Dativ kısa zamir (mi / ti / mu)' : 'Akuzativ kısa zamir (me / te / ga)',
+            neden: `Bu yapıda "${gKelime[i]}" yerine ${dativMi ? 'Dativ (-e/-a)' : 'Akuzativ (-i)'} kısa zamiri "${dKelime[i]}" gerekir.`,
+            baslik: 'Zamir klitik hâli (Akuzativ / Dativ)',
+            kaynak: 'kural_analizi',
+          };
+          break;
+        }
+      }
+    }
+
+    // 2c. Yalın Instrumental araç/ödeme hatası (sa autobusom → autobusom, sa karticom → karticom)
+    if (!sonuc) {
+      for (let i = 0; i < gAlt.length - 1; i++) {
+        if ((gAlt[i] === 'sa' || gAlt[i] === 's') && ARAC_KELIMELERI.has(gAlt[i + 1]) && dAlt.includes(gAlt[i + 1]) && !dAlt.includes('sa') && !dAlt.includes('s')) {
+          sonuc = {
+            konuId: 'instrumental_arac',
+            kalipAnahtar: 'arac:yalin_instrumental',
+            genelEksikCikarilmaz: false,
+            yanlisParca: `${gKelime[i]} ${gKelime[i + 1]}`,
+            dogruParca: gKelime[i + 1],
+            kural: 'Araç ve ödeme aracı: "sa" kullanılmaz',
+            neden: `Ulaşım ve ödeme araçlarıyla Sırpçada "sa" gelmez; yalnız Instrumental eki kullanılır ("${gKelime[i + 1]}").`,
+            baslik: 'Yalın Instrumental (araç)',
+            kaynak: 'kural_analizi',
+          };
+          break;
+        }
+      }
+    }
+
+    // 2d. Hareket vs konum edatı karışımı (u ↔ iz, u Beograd ↔ u Beogradu)
+    if (!sonuc) {
+      const hedefHareket = dAlt.some(w => HAREKET_FIILLERI.has(w));
+      for (let i = 0; i < dAlt.length - 1; i++) {
+        if (dAlt[i] === 'iz' && (gAlt[i] === 'u' || gAlt[i] === 'od')) {
+          sonuc = {
+            konuId: 'genitiv_edat',
+            kalipAnahtar: 'yon:kaynak_iz',
+            genelEksikCikarilmaz: false,
+            yanlisParca: `${gKelime[i]} ${gKelime[i + 1] || ''}`.trim(),
+            dogruParca: `${dKelime[i]} ${dKelime[i + 1]}`,
+            kural: 'Kaynak bildirirken: iz + Genitiv',
+            neden: `Bir yerden/ülkeden çıkış bildirirken "${gKelime[i]}" yerine "iz + Genitiv" kullanılır ("${dKelime[i]} ${dKelime[i + 1]}").`,
+            baslik: 'Konum / yön / kaynak edatı',
+            kaynak: 'kural_analizi',
+          };
+          break;
+        }
+        if ((dAlt[i] === 'u' || dAlt[i] === 'na') && gAlt[i] === dAlt[i] && gAlt[i + 1] && gAlt[i + 1] !== dAlt[i + 1]) {
+          const isStaticLoc = !hedefHareket && /(u|i|e|oj|om|em)$/.test(dAlt[i + 1]);
+          const halAd = hedefHareket ? 'Akuzativ (yön)' : isStaticLoc ? 'Lokativ (konum)' : 'Lokativ / Akuzativ';
+          sonuc = {
+            konuId: hedefHareket ? 'akuzativ_nesne' : 'lokativ_yer',
+            kalipAnahtar: hedefHareket ? `yon:${dAlt[i]}_aku` : `edat:${dAlt[i]}`,
+            genelEksikCikarilmaz: false,
+            yanlisParca: `${gKelime[i]} ${gKelime[i + 1]}`,
+            dogruParca: `${dKelime[i]} ${dKelime[i + 1]}`,
+            kural: `${dKelime[i]} + ${halAd}`,
+            neden: hedefHareket
+              ? `Hareket/yönelme fiiliyle "${dKelime[i]}" edatı Akuzativ alır: "${gKelime[i]} ${gKelime[i + 1]}" yerine "${dKelime[i]} ${dKelime[i + 1]}".`
+              : `Durum/konum bildirirken "${dKelime[i]}" edatı Lokativ alır: "${gKelime[i]} ${gKelime[i + 1]}" yerine "${dKelime[i]} ${dKelime[i + 1]}".`,
+            baslik: hedefHareket ? 'Yönelme (Akuzativ)' : 'Konum (Lokativ)',
+            kaynak: 'kural_analizi',
+          };
+          break;
+        }
+      }
+    }
+
+    // 3. Edat + padež uyumu (sa/s Instrumental vs Genitiv, DATIV_EDAT, LOKATIV_EDAT ayrımı)
     if (!sonuc) {
       for (let i = 0; i < dKelime.length; i++) {
-        const edat = dKelime[i].toLowerCase();
+        const edat = dAlt[i];
         if (!GENITIV_EDAT.has(edat) && !LOKATIV_DATIV_EDAT.has(edat) && !INSTRUMENTAL_EDAT.has(edat) && !AKUZATIV_EDAT.has(edat)) continue;
-        const gAday = gKelime[i]?.toLowerCase() || '';
+        const gAday = gAlt[i] || '';
         const dSonraki = dKelime[i + 1] || '';
         const gSonraki = gKelime[i + 1] || '';
         if (gAday === edat && dSonraki && gSonraki && dSonraki.toLowerCase() !== gSonraki.toLowerCase()) {
-          const edatKonu = GENITIV_EDAT.has(edat)
-            ? 'genitiv_edat'
-            : LOKATIV_DATIV_EDAT.has(edat)
-              ? 'lokativ_yer'
-              : INSTRUMENTAL_EDAT.has(edat)
-                ? 'instrumental_arac'
-                : 'akuzativ_nesne';
-          const halAd = edatKonu === 'genitiv_edat' ? 'Genitiv' : edatKonu === 'lokativ_yer' ? 'Lokativ / Akuzativ' : edatKonu === 'instrumental_arac' ? 'Instrumental' : 'Akuzativ';
+          let edatKonu = 'genitiv_edat';
+          let halAd = 'Genitiv';
+          if (edat === 'sa' || edat === 's') {
+            const dsLow = dSonraki.toLowerCase();
+            if (/(om|em|im|ju|ima|ama)$/.test(dsLow)) {
+              edatKonu = 'instrumental_arac';
+              halAd = 'Instrumental';
+            } else {
+              edatKonu = 'genitiv_edat';
+              halAd = 'Genitiv (yüzeyden / -den)';
+            }
+          } else if (DATIV_EDAT.has(edat)) {
+            edatKonu = edat === 'prema' ? 'dolayli_anlatim' : (esleme.konuId || 'lokativ_yer');
+            halAd = 'Dativ';
+          } else if (LOKATIV_EDAT.has(edat)) {
+            const hareket = dAlt.some(w => HAREKET_FIILLERI.has(w));
+            edatKonu = hareket ? 'akuzativ_nesne' : 'lokativ_yer';
+            halAd = hareket ? 'Akuzativ (yön)' : 'Lokativ (konum)';
+          } else if (INSTRUMENTAL_EDAT.has(edat)) {
+            edatKonu = 'instrumental_arac';
+            halAd = 'Instrumental';
+          } else if (AKUZATIV_EDAT.has(edat)) {
+            edatKonu = 'akuzativ_nesne';
+            halAd = 'Akuzativ';
+          }
           const yanlisParca = `${gKelime[i]} ${gSonraki}`;
           const dogruParca = `${dKelime[i]} ${dSonraki}`;
           sonuc = {
@@ -792,8 +993,82 @@ globalThis.beceriMotoru = (() => {
       }
     }
 
+    // 3b. Perfekat cinsiyet uyumu (-o / -la / -lo / -li / -le; došao/došla dâhil)
+    if (!sonuc && gKelime.length === dKelime.length) {
+      const pRx = /(o|la|lo|li|le)$/;
+      for (let i = 0; i < gAlt.length; i++) {
+        if (gAlt[i] === dAlt[i]) continue;
+        if (pRx.test(gAlt[i]) && pRx.test(dAlt[i]) && gAlt[i].length >= 3 && dAlt[i].length >= 3) {
+          const kokG = gAlt[i].replace(pRx, '');
+          const kokD = dAlt[i].replace(pRx, '');
+          const aDusmesi = (gAlt[i].endsWith('ao') && kokG.slice(0, -1) === kokD)
+            || (dAlt[i].endsWith('ao') && kokD.slice(0, -1) === kokG);
+          if ((kokG === kokD || aDusmesi) && Math.min(kokG.length, kokD.length) >= 2) {
+            sonuc = {
+              konuId: esleme.konuId || 'perfekat',
+              kalipAnahtar: 'perfekat:cinsiyet',
+              genelEksikCikarilmaz: false,
+              yanlisParca: gKelime[i],
+              dogruParca: dKelime[i],
+              kural: 'Perfekat ortaç cinsiyet/sayı uyumu',
+              neden: `Özne cinsiyeti veya sayısına göre geçmiş zaman ortacı değişir: "${gKelime[i]}" yerine "${dKelime[i]}" olmalı.`,
+              baslik: 'Perfekat cinsiyet uyumu',
+              kaynak: 'kural_analizi',
+            };
+            break;
+          }
+        }
+      }
+    }
+
+    // 3c. Futur I yazımı (-ti bitişik radiću vs -ći ayrı ići ću)
+    if (!sonuc) {
+      const futBitisikG = gAlt.find(w => /(tiću|tićeš|tiće|tićemo|tićete|ćiću|ćićeš|ćiće|ćićemo|ćićete)$/.test(w));
+      if (futBitisikG) {
+        const ciBitisik = /ćić/.test(futBitisikG);
+        sonuc = {
+          konuId: 'futur_i',
+          kalipAnahtar: ciBitisik ? 'futur:ci_ayri' : 'futur:ti_bitisik',
+          genelEksikCikarilmaz: false,
+          yanlisParca: futBitisikG,
+          dogruParca: fark.dogruParca,
+          kural: ciBitisik ? 'Futur I: -ći fiilleri ayrı yazılır' : 'Futur I: -ti fiillerinde -ti düşer ve bitişir',
+          neden: ciBitisik
+            ? `"-ći" ile biten fiillerde (ići, doći) yardımcı fiil ayrı yazılır: "${seciliHedef}".`
+            : `"-ti" ile biten fiillerde "-ti" düşer ve ek doğrudan köke bitişir (ör. raditi → radiću).`,
+          baslik: 'Futur I yazım kuralı',
+          kaynak: 'kural_analizi',
+        };
+      }
+    }
+
+    // 3d. Fiil görünüşü (vid) karışımı
+    if (!sonuc) {
+      for (const [nes, sv] of VID_CIFTLERI) {
+        if ((gAlt.includes(nes) && dAlt.includes(sv)) || (gAlt.includes(sv) && dAlt.includes(nes))) {
+          const dogruOlan = dAlt.includes(sv) ? sv : nes;
+          const yanlisOlan = dogruOlan === sv ? nes : sv;
+          sonuc = {
+            konuId: esleme.konuId || 'fiil_gorunusu',
+            kalipAnahtar: `vid:${nes}_${sv}`,
+            genelEksikCikarilmaz: false,
+            yanlisParca: yanlisOlan,
+            dogruParca: dogruOlan,
+            kural: 'Fiil görünüşü (nesvršeni ↔ svršeni)',
+            neden: `Bu bağlamda "${yanlisOlan}" yerine ${dogruOlan === sv ? 'bitmiş/tek seferlik (svršeni)' : 'süreç/tekrar (nesvršeni)'} biçimi olan "${dogruOlan}" kullanılmalı.`,
+            baslik: 'Fiil görünüşü (vid)',
+            kaynak: 'kural_analizi',
+          };
+          break;
+        }
+      }
+    }
+
     // 4. İsim cinsiyeti / iyelik / sıfat belirleyici uyumu (moj/moja/moje)
-    const cinsiyetUyarisi = globalThis.calismaYardim?.cinsiyetHatasiMi?.(hamGirdi, seciliHedef) || false;
+    const karsilastirFn = typeof globalThis.karsilastir === 'function'
+      ? globalThis.karsilastir
+      : (a, b) => (String(a || '').trim().toLowerCase() === String(b || '').trim().toLowerCase() ? 'dogru' : 'yanlis');
+    const cinsiyetUyarisi = globalThis.calismaYardim?.cinsiyetHatasiMi?.(hamGirdi, seciliHedef, karsilastirFn) || false;
     if (!sonuc && (cinsiyetUyarisi || (gKelime.length === dKelime.length && gKelime.some((w, i) => belirleyiciCiftiMi(w) && belirleyiciCiftiMi(dKelime[i]) && w.toLowerCase() !== dKelime[i].toLowerCase())))) {
       const idx = gKelime.findIndex((w, i) => belirleyiciCiftiMi(w) && belirleyiciCiftiMi(dKelime[i] || '') && w.toLowerCase() !== dKelime[i].toLowerCase());
       if (idx >= 0) {
@@ -815,20 +1090,29 @@ globalThis.beceriMotoru = (() => {
       }
     }
 
-    // 5. İşaretli harfler (č/ć/š/ž/đ) ve büyük/küçük harf
+    // 5. İşaretli harfler (č/ć/š/ž/đ) — č/ć ve dž/đ özel tespiti dahil — ve büyük/küçük harf
     if (!sonuc && asciiKatla(hamGirdi) === asciiKatla(seciliHedef)) {
       const sadeceBuyukKucuk = hamGirdi.toLowerCase() === seciliHedef.toLowerCase();
+      const gl = hamGirdi.toLowerCase(), dl = seciliHedef.toLowerCase();
+      const cKarisik = !sadeceBuyukKucuk && ((gl.includes('č') && dl.includes('ć')) || (gl.includes('ć') && dl.includes('č')));
+      const dzKarisik = !sadeceBuyukKucuk && ((gl.includes('dž') && dl.includes('đ')) || (gl.includes('đ') && dl.includes('dž')) || (gl.includes('dj') && dl.includes('đ')));
       sonuc = {
         konuId: esleme.konuId || 'alfabe_yazim',
-        kalipAnahtar: sadeceBuyukKucuk ? 'yazim:buyuk_harf' : 'yazim:isaret',
+        kalipAnahtar: sadeceBuyukKucuk ? 'yazim:buyuk_harf' : cKarisik ? 'yazim:c_cc' : dzKarisik ? 'yazim:dz_dj' : 'yazim:isaret',
         genelEksikCikarilmaz: true,
         yanlisParca: fark.yanlisParca,
         dogruParca: fark.dogruParca,
-        kural: sadeceBuyukKucuk ? 'Özel ad ve cümle başı büyük harfle yazılır' : 'Sırpça işaretli harfler (č/ć/š/ž/đ) anlamı değiştirir',
+        kural: sadeceBuyukKucuk
+          ? 'Özel ad ve cümle başı büyük harfle yazılır'
+          : cKarisik ? 'č / ć ayrımı' : dzKarisik ? 'dž / đ ayrımı' : 'Sırpça işaretli harfler (č/ć/š/ž/đ) anlamı değiştirir',
         neden: sadeceBuyukKucuk
           ? `Büyük/küçük harf farkı var: "${fark.yanlisParca}" yerine "${fark.dogruParca}" yazılmalı.`
-          : `İşaretli harf (č/ć/š/ž/đ) eksik veya farklı: "${fark.yanlisParca}" yerine "${fark.dogruParca}" yazılmalı.`,
-        baslik: sadeceBuyukKucuk ? 'Büyük/küçük harf' : 'İşaretli harf (č/ć/š/ž/đ)',
+          : cKarisik
+            ? `Sert č ile yumuşak ć karışmış: "${fark.yanlisParca}" yerine "${fark.dogruParca}".`
+            : dzKarisik
+              ? `Sert dž ile yumuşak đ karışmış: "${fark.yanlisParca}" yerine "${fark.dogruParca}".`
+              : `İşaretli harf (č/ć/š/ž/đ) eksik veya farklı: "${fark.yanlisParca}" yerine "${fark.dogruParca}" yazılmalı.`,
+        baslik: sadeceBuyukKucuk ? 'Büyük/küçük harf' : cKarisik ? 'č / ć ayrımı' : dzKarisik ? 'dž / đ ayrımı' : 'İşaretli harf (č/ć/š/ž/đ)',
         kaynak: 'yazim_analizi',
       };
     }
@@ -855,8 +1139,36 @@ globalThis.beceriMotoru = (() => {
       sonuc.konuId = secenek.duzeltilmisKonuId;
       sonuc.duzeltildi = true;
     }
+    karsilastirmaEkle(sonuc);
     sonuc.aciklama = sonuc.neden;
     return sonuc;
+  }
+
+  // Closure ile iç hataAcikla çağırır; dışarıdan mock'lanan beceriMotoru.hataAcikla tetiklenmez ve doğru cevap asla sızdırılmaz.
+  function ikinciDenemeYonlendirmesi(girdi, hedefler, kart = null, oge = null, sonucKod = '') {
+    if (sonucKod === 'isaretEksik') {
+      return 'Harf işaretlerine bak (č, ć, š, ž, đ).';
+    }
+    if (sonucKod === 'isaret') {
+      return 'İşaretli harflerde küçük bir karışıklık var (č ↔ ć veya dž ↔ đ).';
+    }
+    const analiz = hataAcikla(girdi, hedefler, kart, oge);
+    if (!analiz) return '';
+    const a = analiz.kalipAnahtar || '';
+    if (a.startsWith('olumsuz:')) return 'Olumsuz yardımcı fiilin birleşik yazımına dikkat et.';
+    if (a.startsWith('klitik:')) return 'Kısa klitik sözcüğün (sam/si/je/se/će…) cümledeki sırasını kontrol et.';
+    if (a.startsWith('zamir:')) return 'Kısa zamir hâline bak: -i (Akuzativ) mi, -e (Dativ) mi?';
+    if (a.startsWith('arac:')) return 'Ulaşım veya ödeme aracında edat gerekip gerekmediğine bak.';
+    if (a.startsWith('yon:')) return 'Hareket/yönelme mi, konum mu, çıkış mı? Edat ve hâl ekini kontrol et.';
+    if (a.startsWith('edat:')) return 'Edattan sonraki ismin hâl ekine (padež) dikkat et.';
+    if (a.startsWith('perfekat:cinsiyet')) return 'Özne cinsiyeti/sayısına göre geçmiş zaman ortacını kontrol et.';
+    if (a.startsWith('futur:')) return 'Fiilin -ti mi -ći mi bittiğine göre bitişik/ayrı yazımı kontrol et.';
+    if (a.startsWith('vid:')) return 'Süreç mi yoksa tamamlanmış tek eylem mi? Fiil görünüşünü gözden geçir.';
+    if (a.startsWith('cinsiyet:')) return 'Belirleyici/iyelik zamirini ismin cinsiyetine göre kontrol et.';
+    if (a === 'yazim:c_cc') return 'Sert č ile yumuşak ć ayrımına dikkat et.';
+    if (a === 'yazim:dz_dj') return 'Sert dž ile yumuşak đ ayrımına dikkat et.';
+    if (a.startsWith('yazim:isaret')) return 'Harf işaretlerine bak (č, ć, š, ž, đ).';
+    return '';
   }
 
   function bosKova(id, etiket, ek = {}) {
@@ -1034,7 +1346,7 @@ globalThis.beceriMotoru = (() => {
     return ogeMap;
   }
 
-  function tekPencereAnalizi({ normKayitlar, baslangicGun, bitisGun, kartHaritasi, ogeHaritasi, yerelDurum, bugun }) {
+  function tekPencereAnalizi({ normKayitlar, baslangicGun, bitisGun, kartHaritasi, ogeHaritasi, yerelDurum, bugun, beceriOlaylari = null }) {
     const genel = bosKova('genel', 'Genel');
     const beceriler = {};
     for (const tur of BECERI_TURLERI) {
@@ -1151,6 +1463,30 @@ globalThis.beceriMotoru = (() => {
       }
     }
 
+    if (Array.isArray(beceriOlaylari)) {
+      for (const o of beceriOlaylari) {
+        const g = gunNoYerel(o.t);
+        if (g === null || g < baslangicGun || g > bitisGun) continue;
+        const bk = beceriler[o.beceri] || (beceriler[o.beceri] = bosKova(o.beceri, BECERI_ETIKET[o.beceri] || o.beceri));
+        const okTam = o.ok === 'dogru' || o.ok === 'evet';
+        const okYakin = o.ok === 'isaretEksik' || o.ok === 'isaret' || o.ok === 'yakin';
+        const yKova = o.y === 'oz' || o.ok === 'oz' ? 'ozDegerlendirme'
+          : o.y === 'cozum' || o.ok === 'bos' ? 'cozumGosterimi'
+          : (o.y === 'ipucu' || o.y === 'tas') ? 'destekli'
+          : 'yardimsiz';
+        bk.toplamIlkDeneme++;
+        bk[yKova]++;
+        if (yKova === 'yardimsiz') {
+          bk._ogeler.add(`olay:${o.kaynak}:${o.t}`);
+          bk._gunler.add(g);
+          bk._sonuclar.push(okTam);
+          if (okTam) bk.yardimsizDogru++;
+          else if (okYakin) bk.yardimsizYakin++;
+          else bk.yardimsizYanlis++;
+        }
+      }
+    }
+
     const beceriSonuc = {};
     for (const [id, kv] of Object.entries(beceriler)) {
       beceriSonuc[id] = kovaSonuclandir(kv, bugun, yerelDurum);
@@ -1212,6 +1548,7 @@ globalThis.beceriMotoru = (() => {
     kartlar = null,
     durum = null,
     hikayeKayitlar = null,
+    beceriOlaylari = null,
     simdi = Date.now(),
     iptalIdler = null,
     yerelDurum = null,
@@ -1219,6 +1556,7 @@ globalThis.beceriMotoru = (() => {
   } = {}) {
     const bugun = gunNoYerel(simdi) ?? gunNoYerel(Date.now());
     const aktifYerelDurum = yerelDurum ? yerelDurumTemizle(yerelDurum) : yerelDurumOku();
+    const aktifOlaylar = Array.isArray(beceriOlaylari) ? beceriOlaylari : beceriOlaylariOku();
     const normKayitlar = kayitlariNormalizeEt(kayitlar, iptalIdler);
     const kartHaritasi = kartHaritasiKur(kartlar, durum);
     const ogeHaritasi = kartOgeleriniHazirla(kartHaritasi);
@@ -1233,6 +1571,7 @@ globalThis.beceriMotoru = (() => {
         ogeHaritasi,
         yerelDurum: aktifYerelDurum,
         bugun,
+        beceriOlaylari: aktifOlaylar,
       });
     }
 
@@ -1246,6 +1585,7 @@ globalThis.beceriMotoru = (() => {
         ogeHaritasi,
         yerelDurum: aktifYerelDurum,
         bugun,
+        beceriOlaylari: aktifOlaylar,
       });
     }
 
@@ -1440,7 +1780,8 @@ globalThis.beceriMotoru = (() => {
     if (!kaynakKonu || !D) return null;
     const adaylar = konuIcinOgeler(kaynakKonu, D, { pasifDahil: false })
       .filter(({ kart, oge }) => {
-        if (!oge || !oge.soru || !oge.cevap) return false;
+        const soruMetni = oge?.soru || oge?.iskelet || '';
+        if (!oge || !soruMetni || !oge.cevap) return false;
         const k = `${kart.id}#${oge.id}`;
         if (haricKey && k === haricKey) return false;
         return true;
@@ -1448,8 +1789,10 @@ globalThis.beceriMotoru = (() => {
     if (!adaylar.length) return null;
 
     adaylar.sort((a, b) => {
-      const aSkor = (a.oge.soru.length + a.oge.cevap.length) + (a.oge.cevap.includes('|') ? 40 : 0);
-      const bSkor = (b.oge.soru.length + b.oge.cevap.length) + (b.oge.cevap.includes('|') ? 40 : 0);
+      const aSoru = a.oge.soru || a.oge.iskelet || '';
+      const bSoru = b.oge.soru || b.oge.iskelet || '';
+      const aSkor = (aSoru.length + a.oge.cevap.length) + (a.oge.cevap.includes('|') ? 40 : 0);
+      const bSkor = (bSoru.length + b.oge.cevap.length) + (b.oge.cevap.includes('|') ? 40 : 0);
       return aSkor - bSkor;
     });
     const secilen = adaylar[0];
@@ -1460,7 +1803,7 @@ globalThis.beceriMotoru = (() => {
       kart: secilen.kart,
       oge: secilen.oge,
       anahtar: `${secilen.kart.id}#${secilen.oge.id}`,
-      soruMetni: secilen.oge.soru,
+      soruMetni: secilen.oge.soru || secilen.oge.iskelet,
       beklenen: secilen.oge.cevap,
     };
   }
@@ -1475,7 +1818,7 @@ globalThis.beceriMotoru = (() => {
       if (typeof u.ilkAdim === 'string') {
         metin = htmlDuzMetin(u.ilkAdim);
       } else if (typeof u.ilkAdim === 'object') {
-        const parcalar = [u.ilkAdim.baslik, u.ilkAdim.kural, u.ilkAdim.ornek, u.ilkAdim.ceviri, u.ilkAdim.aciklama]
+        const parcalar = [u.ilkAdim.hedef, u.ilkAdim.kural, u.ilkAdim.ornek, u.ilkAdim.anlam]
           .filter(Boolean)
           .map(x => htmlDuzMetin(x));
         metin = parcalar.join(' — ');
@@ -1513,7 +1856,7 @@ globalThis.beceriMotoru = (() => {
     }
 
     const adaylar = konuIcinOgeler(secilenKonuId, D, { pasifDahil: false })
-      .filter(({ kart, oge }) => oge?.soru && oge?.cevap && !haricSet.has(`${kart.id}#${oge.id}`)
+      .filter(({ kart, oge }) => (oge?.soru || oge?.iskelet) && oge?.cevap && !haricSet.has(`${kart.id}#${oge.id}`)
         // "Bu soruyu biliyorum" ile havuzdan çıkarılan soru ek pratikte de gelmez.
         && !D?.ogeBilinen?.get?.(kart.id)?.has?.(oge.id) && !D?.durum?.get?.(kart.id)?.kapali);
 
@@ -1589,10 +1932,13 @@ globalThis.beceriMotoru = (() => {
     BECERI_TURLERI,
     BECERI_ETIKET,
     YEREL_DURUM_ANAHTAR,
+    BECERI_OLAY_ANAHTAR,
     KANIT_ESIK,
     PENCERELER,
     KLITIK_ZAMIR_KUME,
     GENITIV_EDAT,
+    DATIV_EDAT,
+    LOKATIV_EDAT,
     LOKATIV_DATIV_EDAT,
     INSTRUMENTAL_EDAT,
     AKUZATIV_EDAT,
@@ -1613,6 +1959,9 @@ globalThis.beceriMotoru = (() => {
     yerelDurumYaz,
     studyoYapilanlar,
     studyoYapildiYaz,
+    beceriOlaylariOku,
+    beceriOlayiKaydet,
+    beceriOlaySurumu,
     yerelDurumTemizle,
     yerelDurumBirlestir,
     yerelDurumGeriYukle,
@@ -1622,6 +1971,7 @@ globalThis.beceriMotoru = (() => {
     oneriAtla,
     oneriAtlandiMi,
     hataAcikla,
+    ikinciDenemeYonlendirmesi,
     profilOlustur,
     cevapKarsilastir,
     onKosulKontroluGerekliMi,

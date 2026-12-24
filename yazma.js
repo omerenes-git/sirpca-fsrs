@@ -82,6 +82,15 @@ const yazmaEkran = (() => {
   const TASLAK = 'sirpca-yazi-taslak';
   const SINAV_SN = 30 * 60;
   const kelimeSay = s => (String(s || '').match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu) || []).length;
+  const yaziImzasi = metin => String(metin || '').replace(/\s+/g, ' ').trim();
+  function yaziOlayiHazirla(metin, oncekiImza = '') {
+    const imza = yaziImzasi(metin);
+    if (kelimeSay(imza) < 20 || !imza || imza === oncekiImza) return null;
+    return {
+      imza,
+      olay: { beceri: 'yazili_uretim', ok: 'oz', y: 'oz', konuId: null, kaynak: 'yazma_studyo' },
+    };
+  }
   const taslakOku = () => { try { return JSON.parse(localStorage.getItem(TASLAK) || 'null'); } catch { return null; } };
   const taslakYaz = v => { try { v ? localStorage.setItem(TASLAK, JSON.stringify(v)) : localStorage.removeItem(TASLAK); } catch {} };
   const sureBicim = sn => `${String(Math.floor(sn / 60)).padStart(2, '0')}:${String(sn % 60).padStart(2, '0')}`;
@@ -173,8 +182,11 @@ const yazmaEkran = (() => {
           <div class="prog" style="margin-bottom:10px" role="progressbar" aria-label="Kelime hedefi" aria-valuemin="0" aria-valuemax="120" aria-valuenow="0" id="yz-prog"><i id="yz-prog-i" style="width:0%;background:var(--acc)"></i></div>
           <textarea id="yz-yazi" class="giris yz-alan" rows="11" lang="sr" spellcheck="false" autocapitalize="sentences" placeholder="U ovom tekstu želim da govorim o temi…"></textarea>
           <div class="umlaut" id="yz-umlaut">${['č', 'ć', 'š', 'ž', 'đ', 'Č', 'Ć', 'Š', 'Ž', 'Đ'].map(c => `<button tabindex="-1" type="button" data-c="${c}">${c}</button>`).join('')}</div>
+          <p class="small warn-txt" id="yz-tr-uyari" role="status" hidden></p>
           <div class="row spread">
-            <div class="row">
+            <div class="row" style="flex-wrap:wrap">
+              <button class="btn small" type="button" id="yz-dinle">${typeof SES_SVG === 'string' ? SES_SVG : ''} Dinle</button>
+              <button class="btn small" type="button" id="yz-koc">Koçla değerlendir</button>
               <button class="btn small" type="button" id="yz-indir">.md indir</button>
               <button class="btn small" type="button" id="yz-kopyala">Kopyala</button>
               <button class="btn small" type="button" id="yz-b1-defter">Sınav Defterine Git</button>
@@ -197,6 +209,7 @@ const yazmaEkran = (() => {
 
     const secim = $('#yz-gorev', kapsayici), alan = $('#yz-yazi', kapsayici), serbest = $('#yz-serbest', kapsayici);
     const sayac = $('#yz-sayac', kapsayici), durum = $('#yz-durum', kapsayici);
+    const trUyari = $('#yz-tr-uyari', kapsayici);
     const progEl = $('#yz-prog', kapsayici), progI = $('#yz-prog-i', kapsayici);
     const rmListe = $('#yz-rm-liste', kapsayici), rmSkor = $('#yz-rm-skor', kapsayici);
     const timerEl = $('#yz-timer', kapsayici), timerBtn = $('#yz-timer-btn', kapsayici), timerKutu = $('#yz-timer-kutu', kapsayici);
@@ -232,7 +245,9 @@ const yazmaEkran = (() => {
     const hedefKelimeBul = () => {
       const g = gorevler[secim.value];
       const m = g?.metin.match(/(\d{2,3})\s*(?:kelime|reči)/i)?.[1];
-      return m ? Math.max(50, Number(m)) : 120;
+      if (m) return Math.max(30, Number(m));
+      const sev = g?.unite ? (typeof uniteSeviyesi === 'function' ? uniteSeviyesi(g.unite) : 'B1') : 'B1';
+      return sev === 'A1' ? 40 : sev === 'A2' ? 80 : 120;
     };
 
     const gorevGoster = () => {
@@ -286,6 +301,13 @@ const yazmaEkran = (() => {
       sayac.classList?.toggle('tamam', n >= hedef);
       if (progEl) { progEl.setAttribute('aria-valuemax', String(hedef)); progEl.setAttribute('aria-valuenow', String(n)); }
       if (progI) { progI.style.width = yuzde + '%'; progI.style.background = n >= hedef ? 'var(--ok)' : 'var(--acc)'; }
+      if (trUyari) {
+        const trHarfler = [...new Set(alan.value.match(/[ıİğĞşŞöÖüÜ]/g) || [])];
+        trUyari.hidden = trHarfler.length === 0;
+        if (trHarfler.length) {
+          trUyari.textContent = `Türkçe harf algılandı (${trHarfler.join(', ')}). Sırpça Latin için č, ć, š, ž, đ kullan.`;
+        }
+      }
       redemittelGuncelle();
     };
 
@@ -315,6 +337,22 @@ const yazmaEkran = (() => {
       };
     });
 
+    $('#yz-dinle', kapsayici)?.addEventListener('click', () => {
+      const metin = alan.value.trim();
+      if (!metin) return toast('Önce metnini yaz.');
+      globalThis.sesMotoru?.seslendir?.(metin, 0.92);
+    });
+
+    $('#yz-koc', kapsayici)?.addEventListener('click', () => {
+      const metin = alan.value.trim();
+      if (kelimeSay(metin) < 5) return toast('Değerlendirme için en az 5 kelime yaz.');
+      const g = gorevler[secim.value];
+      const baslik = g ? g.baslik : (serbest.value.trim() || 'Serbest yazı');
+      const istek = `Aşağıdaki Sırpça yazımı (${baslik}) değerlendir: gramer, klitik sırası, hâller ve doğallık açısından düzelt.\n\n${metin.slice(0, 750)}`;
+      if (globalThis.kocMotoru?.ac) globalThis.kocMotoru.ac(istek);
+      else toast('Koç modülü yüklenemedi.');
+    });
+
     $('#yz-kopyala', kapsayici).onclick = async () => {
       const metin = alan.value.trim();
       if (!metin) return toast('Önce metnini yaz.');
@@ -330,9 +368,11 @@ const yazmaEkran = (() => {
       globalThis.ekranGoster?.('ilerleme', { sinavModul: 'pisanje' });
     });
 
+    let sonOlayImza = '';
     $('#yz-indir', kapsayici).onclick = () => {
       const metin = alan.value.trim();
-      if (kelimeSay(metin) < 5) { durum.textContent = 'İndirmek için en az 5 kelime yaz.'; return; }
+      const kSay = kelimeSay(metin);
+      if (kSay < 5) { durum.textContent = 'İndirmek için en az 5 kelime yaz.'; return; }
       const g = gorevler[secim.value];
       const baslik = g ? g.baslik : (serbest.value.trim() || 'Serbest B1 Yazısı');
       const belge = mdBelgeUret(baslik, g ? g.metin : '', g ? g.unite.id : '', metin);
@@ -343,6 +383,11 @@ const yazmaEkran = (() => {
       a.download = `${tarih}-yazi.md`;
       a.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
+      const kayit = yaziOlayiHazirla(metin, sonOlayImza);
+      if (kayit) {
+        sonOlayImza = kayit.imza;
+        globalThis.beceriMotoru?.beceriOlayiKaydet?.(kayit.olay);
+      }
       durum.textContent = 'Markdown dosyası indirildi. Düzeltme için yazilar/ klasörüne ekleyebilirsin.';
     };
 
@@ -350,7 +395,8 @@ const yazmaEkran = (() => {
     if (kaydetBtn) {
       kaydetBtn.onclick = async () => {
         const metin = alan.value.trim();
-        if (kelimeSay(metin) < 5) { durum.textContent = 'Kaydetmek için en az 5 kelime yaz.'; return; }
+        const kSay = kelimeSay(metin);
+        if (kSay < 5) { durum.textContent = 'Kaydetmek için en az 5 kelime yaz.'; return; }
         const g = gorevler[secim.value];
         const govde = {
           baslik: g ? g.baslik : (serbest.value.trim() || 'Serbest yazı'),
@@ -362,6 +408,11 @@ const yazmaEkran = (() => {
         durum.textContent = 'Kaydediliyor…';
         try {
           const r = await api('/api/yazi', govde);
+          const kayit = yaziOlayiHazirla(metin, sonOlayImza);
+          if (kayit) {
+            sonOlayImza = kayit.imza;
+            globalThis.beceriMotoru?.beceriOlayiKaydet?.(kayit.olay);
+          }
           taslakYaz(null);
           alan.value = ''; sayacGuncelle();
           durum.innerHTML = `Kaydedildi: <code>yazilar/${esc(r.ad)}</code>. Düzeltme için ajanına “yazılarımı düzelt” diyebilirsin.`;
@@ -377,11 +428,12 @@ const yazmaEkran = (() => {
 
   f.sayacDurdur = sayacDurdur;
   f.kelimeSay = kelimeSay;
+  f.yaziOlayiHazirla = yaziOlayiHazirla;
   f.redemittelKontrol = redemittelKontrol;
   f.REDEMITTEL_GRUPLARI = REDEMITTEL_GRUPLARI;
   return f;
 })();
 globalThis.yazmaEkran = yazmaEkran;
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { yazmaEkran, gorevAnahtari, taslakGorevIndeksi, redemittelKontrol, REDEMITTEL_GRUPLARI };
+  module.exports = { yazmaEkran, gorevAnahtari, taslakGorevIndeksi, redemittelKontrol, REDEMITTEL_GRUPLARI, yaziOlayiHazirla: yazmaEkran.yaziOlayiHazirla };
 }

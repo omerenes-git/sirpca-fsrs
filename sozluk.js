@@ -148,7 +148,7 @@ globalThis.kelimeIpucu = (() => {
     ['njegov / njen', 'onun'],
     ['naš / naša / naše', 'bizim'],
     ['vaš / vaša / vaše', 'sizin'],
-    ['sebe / se', 'kendini, kendini'],
+    ['sebe / se', 'kendini, kendisini'],
     ['šta / što', 'ne'],
     ['kako', 'nasıl'],
     ['koliko', 'ne kadar, kaç'],

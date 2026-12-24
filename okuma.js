@@ -16,7 +16,7 @@ globalThis.okumaKutuphanesi = (() => {
       altBaslik: 'Günlük rutin, saatler ve temel şimdiki zaman',
       cumleler: [
         'Zdravo, zovem se Marko i živim već dve godine u Beogradu.',
-        'Moj stan nije veoma velik, ali je svetao i ima mali balkon.',
+        'Moj stan nije mnogo velik, ali je svetao i ima mali balkon.',
         'Od ponedeljka do petka ustajem u sedam sati.',
         'Prvo se kratko tuširam, a zatim kuvam domaću kafu i jedem sir i hleb za doručak.',
         'U osam sati izlazim iz zgrade i idem tramvajem dvadeset minuta do posla.',
@@ -98,10 +98,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Emir kupuje dva kilograma jagoda.',
+          soru: 'Emir kupuje pola kilograma jagoda i dva kilograma krompira.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Emir yarım kilo çilek (pola kilograma jagoda) ve iki kilo patates alıyor.',
+          dogru: 0,
+          aciklama: 'Metinde “Emir uzima pola kilograma jagoda i dva kilograma krompira” deniyor.',
         },
         {
           tip: 'mc',
@@ -200,7 +200,7 @@ globalThis.okumaKutuphanesi = (() => {
         'Trećeg dana našla je dvosoban stan u mirnoj ulici na Dorćolu.',
         'Zgrada je stara, ali je stan potpuno renoviran i ima čistu kuhinju.',
         'Vlasnik stana je odmah pokazao ugovor i objasnio troškove za vodu i grejanje.',
-        'Jelena se uselila u petak uz pomoć dvoje prijatelja i jednim malim kombijem.',
+        'Jelena se uselila u petak uz pomoć dvoje prijatelja i malog kombija.',
         'Sada ujutru za deset minuta stiže peške do kancelarije i veoma je zadovoljna.',
         'Naučila je da je strpljenje najvažnije kada čovek traži dobar stan.',
       ],
@@ -215,10 +215,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Jelena je iznajmila drugi stan zato što je bio najjeftiniji.',
+          soru: 'Jelena je našla dvosoban stan u mirnoj ulici na Dorćolu.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'İkinci dairenin kirası bütçesi için fazla yüksekti; üçüncü gün Dorćol’daki daireyi tuttu.',
+          dogru: 0,
+          aciklama: 'Metinde “Trećeg dana našla je dvosoban stan u mirnoj ulici na Dorćolu” deniyor.',
         },
         {
           tip: 'mc',
@@ -261,7 +261,7 @@ globalThis.okumaKutuphanesi = (() => {
         'Doktorka ga je pažljivo pregledala i pitala koliko dugo kašlje.',
         'Objasnila mu je da nije ozbiljna infekcija, nego obična prehlada.',
         '„Pićete mnogo toplog čaja, odmaraćete se tri dana i uzimaćete ovaj lek posle jela“, rekla je.',
-        'Stefan će svratiti u apoteku na putu do kuće da kupi recept i vitamine.',
+        'Stefan će svratiti u apoteku na putu do kuće da podigne lek na recept i kupi vitamine.',
         'Takođe će javiti šefu da sutra neće doći na sastanak.',
         'Nada se da će se do petka potpuno oporaviti i vratiti u normalan ritam.',
         'Obećao je sebi da će zimi uvek nositi topliji šal.',
@@ -339,10 +339,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Autor smatra da je vazduh na planini Tari zagađeniji nego u Beogradu.',
+          soru: 'Vazduh na planini Tari je mnogo čistiji i svežiji nego u centru Beograda.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Metinde dağ havasının Belgrad merkezinden çok daha temiz ve taze olduğu vurgulanıyor.',
+          dogru: 0,
+          aciklama: 'Metinde dağ havasının Belgrad merkezinden çok daha temiz ve taze olduğu açıkça söyleniyor.',
         },
         {
           tip: 'mc',
@@ -463,10 +463,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Širenje pešačkih zona šteti malim lokalnim radnjama prema tekstu.',
+          soru: 'Širenje pešačkih zona pomaže i malim lokalnim radnjama.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Metinde bu önlemlerin daha çok yaya geçmesi sayesinde yerel dükkânlara da katkı sağladığı belirtiliyor.',
+          dogru: 0,
+          aciklama: 'Metinde bu önlemlerin daha fazla yaya geçtiği için yerel dükkânlara da yardımcı olduğu belirtiliyor.',
         },
         {
           tip: 'mc',
@@ -565,8 +565,8 @@ globalThis.okumaKutuphanesi = (() => {
       altBaslik: 'Tanışma, biti fiili, iz + Genitiv ve aile kelimeleri',
       cumleler: [
         'Dobar dan! Ja sam Enes i dolazim iz Turske.',
-        'Zdravo, ja sam Milica. Drago mi je da se upoznamo.',
-        'Oprostite, odakle ste vi tačno?',
+        'Dobar dan, ja sam Milica. Drago mi je što smo se upoznali.',
+        'Izvinite, odakle ste vi tačno?',
         'Iz Istanbula sam, ali sada živim i radim u Beogradu.',
         'Govorite li već malo srpski?',
         'Učim samo dva meseca, pa još ne govorim brzo.',
@@ -587,10 +587,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Enes živi u Beogradu sam bez porodice.',
+          soru: 'Enes živi u Beogradu sa suprugom.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Enes eşiyle birlikte Belgrad\'da yaşadığını söylüyor (“Ovde sam sa suprugom”).',
+          dogru: 0,
+          aciklama: 'Enes “Ovde sam sa suprugom” diyerek eşiyle birlikte Belgrad’da yaşadığını söylüyor.',
         },
         {
           tip: 'mc',
@@ -644,7 +644,7 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Posle ručka Enes i Petar oboje idu u biblioteku.',
+          soru: 'Posle ručka autor i Petar obojica idu u biblioteku.',
           secenekler: ['Tačno', 'Netačno'],
           dogru: 1,
           aciklama: 'Petar okumak için eve gidiyor, anlatıcı ise kütüphaneye gidiyor.',
@@ -702,10 +702,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Kupatilo se nalazi na terasi pored ulaznih vrata.',
+          soru: 'Kupatilo se nalazi između kuhinje i spavaće sobe.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Banyo mutfak ile yatak odasının arasında bulunuyor (“između kuhinje i spavaće sobe”).',
+          dogru: 0,
+          aciklama: 'Metinde banyonun mutfak ile yatak odasının arasında olduğu söyleniyor.',
         },
         {
           tip: 'mc',
@@ -738,7 +738,7 @@ globalThis.okumaKutuphanesi = (() => {
       altBaslik: 'Yiyecekler, miktar Genitivi, kibar sipariş (bih) ve ödeme',
       cumleler: [
         'Dobro veče! Imate li slobodan sto za dvoje pored prozora?',
-        'Dobro veče! Naravno, izvolite sesti ovde. Evo jelovnika.',
+        'Dobro veče! Naravno, izvolite, sedite ovde. Evo jelovnika.',
         'Hvala lepo. Ja bih za početak toplu teleću čorbu.',
         'A ja bih želeo šopsku salatu bez luka i malo hleba.',
         'Šta biste želeli kao glavno jelo?',
@@ -803,7 +803,7 @@ globalThis.okumaKutuphanesi = (() => {
         'Pogledajte ovu tamnoplavu jaknu. Veoma je topla i moderna.',
         'Sviđa mi se boja. Mogu li da je probam?',
         'Naravno, kabina za presvlačenje je levo iza ogledala.',
-        'Jakna je lepa, ali mi je ovaj broj malo mali.',
+        'Jakna je lepa, ali mi je ovaj broj malo tesan.',
         'Odmah ću doneti veći broj iz magacina.',
         'Hvala, ova mi sada savršeno odgovara! Koliko košta?',
         'Ove nedelje je na popustu i košta sedam hiljada dinara.',
@@ -821,10 +821,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Prva jakna je kupcu bila prevelika.',
+          soru: 'Tamnoplava jakna je ove nedelje na popustu.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'İlk beden küçük geldi (“ovaj broj malo mali”), daha büyüğü getirildi.',
+          dogru: 0,
+          aciklama: 'Metinde “Ove nedelje je na popustu i košta sedam hiljada dinara” deniyor.',
         },
         {
           tip: 'mc',
@@ -935,10 +935,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'U Srbiji je zima toplija od leta.',
+          soru: 'U Srbiji je leto toplije i sunčanije od zime.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Kış soğuk ve karlıdır; yaz ise daha sıcak ve güneşlidir.',
+          dogru: 0,
+          aciklama: 'Metinde yazın daha sıcak ve güneşli, kışın ise soğuk ve karlı olduğu anlatılıyor.',
         },
         {
           tip: 'mc',
@@ -1000,7 +1000,7 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'mc',
           etiket: 'Çoktan Seçmeli',
-          soru: 'Čime se bave dvoje kolega vikendom?',
+          soru: 'Čime se bavi dvoje kolega vikendom?',
           secenekler: ['Biciklizmom', 'Pevanjem', 'Lovom'],
           dogru: 0,
           aciklama: '“da se dvoje kolega vikendom bavi biciklizmom.”',
@@ -1029,7 +1029,7 @@ globalThis.okumaKutuphanesi = (() => {
       cumleler: [
         'Prošlog vikenda dvoje mojih prijatelja i ja putovali smo vozom u Suboticu.',
         'Pre polaska smo onlajn rezervisali mali apartman u centru grada.',
-        'Čim smo stigli, prijavili smo se i ostavili naš lagani prtljag.',
+        'Čim smo stigli, prijavili smo se i ostavili svoj lagani prtljag.',
         'Oboje su prvi put videli poznatu Gradsku kuću i šarene ulice.',
         'Turistički vodič nam je pokazao znamenitosti i ispričao istoriju grada.',
         'Kasnije smo ručali u restoranu gde je konobar bio veoma ljubazan.',
@@ -1049,10 +1049,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Putnici su putovali u Suboticu svojim automobilom.',
+          soru: 'Putnici su putovali u Suboticu vozom.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Trenle seyahat ettiler (“putovali smo vozom”).',
+          dogru: 0,
+          aciklama: 'Metinde “putovali smo vozom u Suboticu” deniyor.',
         },
         {
           tip: 'mc',
@@ -1163,10 +1163,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Na početku večeri u sobi je svetlo bilo upaljeno.',
+          soru: 'Sestra je za rođendan napravila čokoladnu tortu.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Anlatıcı eve geldiğinde ışık kapalıydı (“svetlo je bilo ugašeno”).',
+          dogru: 0,
+          aciklama: 'Metinde “Moja sestra je napravila čokoladnu tortu” deniyor.',
         },
         {
           tip: 'mc',
@@ -1281,10 +1281,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Gost nije proverio daljinski upravljač pre nego što je pozvao.',
+          soru: 'Gost je već zamenio baterije u daljinskom upravljaču.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Kumandayı kontrol edip pilleri değiştirdiğini söylüyor.',
+          dogru: 0,
+          aciklama: 'Metinde “Jesam, zamenio sam baterije” deniyor.',
         },
         {
           tip: 'mc',
@@ -1369,7 +1369,7 @@ globalThis.okumaKutuphanesi = (() => {
       id: 'b1-najam-ugovor',
       seviye: 'B1',
       uniteAralik: [25, 26],
-      tur: 'Praktični vodič',
+      tur: 'Pratik Rehber',
       baslik: 'Na šta obratiti pažnju pre potpisivanja ugovora o stanu',
       altBaslik: 'Sözleşme, kiracı hakları, edilgen yapılar ve B1 bağlaçları',
       cumleler: [
@@ -1395,10 +1395,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Tekst preporučuje da se oslonimo isključivo na usmeni dogovor.',
+          soru: 'Pismeni ugovor o zakupu štiti obe strane.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Yazılı belgenin her iki tarafı da koruduğu vurgulanıyor (“pismeni dokument uvek štiti obe strane”).',
+          dogru: 0,
+          aciklama: 'Metinde “pismeni dokument uvek štiti obe strane” deniyor.',
         },
         {
           tip: 'mc',
@@ -1513,10 +1513,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'U Beogradu poziv na kafu obično traje najviše pet minuta.',
+          soru: 'Poziv na kafu u Srbiji često znači otvoren razgovor koji traje duže od sata.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Bu davetin bir saatten fazla sürebilen bir sohbet çağrısı olduğu anlatılıyor.',
+          dogru: 0,
+          aciklama: 'Metinde bu davetin bir saatten fazla sürebilen bir sohbet olduğu vurgulanıyor.',
         },
         {
           tip: 'mc',
@@ -1606,7 +1606,7 @@ globalThis.okumaKutuphanesi = (() => {
       altBaslik: 'Sürdürülebilirlik, neden-sonuç bağlaçları ve tartışma dili',
       cumleler: [
         'U savremenom društvu navikli smo da pokvarene predmete brzo zamenimo novima.',
-        'Kada prestanu da rade stari fen, stolica ili cipele, retko se setimo majstora u komšiluku.',
+        'Kada se pokvari stari fen ili oštete stolica i cipele, retko se setimo majstora u komšiluku.',
         'Ipak, sve više građana shvata da takav pristup šteti i kućnom budžetu i životnoj sredini.',
         'Osim toga, popravka kvalitetnog predmeta često produžava njegov vek za više godina.',
         'U pojedinim evropskim gradovima postoje čak i radionice u kojima ljudi zajedno popravljaju aparate.',
@@ -1627,10 +1627,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Tekst tvrdi da popravka starih predmeta uvek šteti kućnom budžetu.',
+          soru: 'Popravka kvalitetnog predmeta često produžava njegov vek za više godina.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'Aksine, sürekli yenisini almanın hem bütçeye hem çevreye zarar verdiği söyleniyor.',
+          dogru: 0,
+          aciklama: 'Metinde “popravka kvalitetnog predmeta često produžava njegov vek za više godina” deniyor.',
         },
         {
           tip: 'mc',
@@ -1667,7 +1667,7 @@ globalThis.okumaKutuphanesi = (() => {
       altBaslik: 'Ulaşım, argümantasyon, dolaylı ifade ve karşıtlık bağlaçları',
       cumleler: [
         'Dok su avioni decenijama važili za jedino praktično rešenje za duža putovanja, železnica ponovo dobija na značaju.',
-        'Putnici ističu da stanice vozova obično leže u samom centru grada, što štedi dosta vremena.',
+        'Putnici ističu da se železničke stanice obično nalaze u samom centru grada, što štedi dosta vremena.',
         'Osim toga, u vozu nema dugih bezbednosnih kontrola niti strogih ograničenja za prtljag.',
         'Mnogi zaposleni koriste vožnju da završe hitan posao, pročitaju knjigu ili prosto odmore oči.',
         'S ekološkog gledišta, železnica proizvodi znatno manje štetnih gasova nego kratki letovi.',
@@ -1749,10 +1749,10 @@ globalThis.okumaKutuphanesi = (() => {
         {
           tip: 'rf',
           etiket: 'Tačno / Netačno',
-          soru: 'Tekst tvrdi da je pamćenje najveća prepreka odraslih učenika.',
+          soru: 'Najveća prepreka odraslih učenika obično je strah od pravljenja grešaka.',
           secenekler: ['Tačno', 'Netačno'],
-          dogru: 1,
-          aciklama: 'En büyük engelin hafıza değil hata yapma korkusu olduğu söyleniyor.',
+          dogru: 0,
+          aciklama: 'Metinde en büyük engelin hafıza değil başkalarının önünde hata yapma korkusu olduğu belirtiliyor.',
         },
         {
           tip: 'mc',
@@ -1789,8 +1789,11 @@ globalThis.okumaKutuphanesi = (() => {
   function uniteIcinParca(uniteNo) {
     const no = Number.isInteger(uniteNo) ? uniteNo : Number(uniteNo);
     if (!Number.isFinite(no) || no < 0) return PARCALAR[0];
-    return PARCALAR.find(p => no >= p.uniteAralik[0] && no <= p.uniteAralik[1])
-      || PARCALAR[PARCALAR.length - 1];
+    const seviye = no <= 12 ? 'A1' : no <= 24 ? 'A2' : 'B1';
+    const bas = no <= 12 ? 0 : no <= 24 ? 13 : 25;
+    const havuz = PARCALAR.filter(p => p.seviye === seviye);
+    if (!havuz.length) return PARCALAR[no % PARCALAR.length];
+    return havuz[(no - bas) % havuz.length];
   }
 
   function skorlariOku() {

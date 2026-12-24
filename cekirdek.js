@@ -55,8 +55,8 @@ function fsrsAgirlikUygula() {
 
 // ------------------------------------------------------------ durum
 const VARSAYILAN_AYAR = {
-  yeniLimit: 20, hedef: 0.9, sesOto: false, yeniSira: 'kural-once',
-  pasif: [], ekYeni: {}, dikte: false, onceGoster: true, kuralTur: true,
+  yeniLimit: 20, hedef: 0.9, sesOto: true, yeniSira: 'kural-once',
+  pasif: [], ekYeni: {}, dikte: false, onceGoster: true, onceDinle: true, konusmaGorevi: true, kuralTur: true,
   yukKoruma: true, ciftAsama: false, kisiselProgram: true,
   yontemAdimlari: true, hizOnerisi: true, yildizKelime: [],
 };
@@ -326,6 +326,19 @@ function lev(a, b) {
   return d[m][n];
 }
 const KRITIK_CEKIM = new Set(['boli', 'bole', 'treba', 'trebaju', 'sam', 'smo', 'ste', 'imam', 'imas', 'ima', 'imaš']);
+const ANLAM_CIFTLERI = new Set([
+  'odlazim|dolazim', 'dolazim|odlazim', 'odlazi|dolazi', 'dolazi|odlazi',
+  'ostati|ustati', 'ustati|ostati', 'ostajem|ustajem', 'ustajem|ostajem',
+  'poslati|postati', 'postati|poslati',
+  'plaćati|plakati', 'plakati|plaćati', 'placati|plakati', 'plakati|placati',
+  'vratiti|pratiti', 'pratiti|vratiti',
+  'napisati|zapisati', 'zapisati|napisati',
+  'učiti|naučiti', 'naučiti|učiti', 'kupiti|kupovati', 'kupovati|kupiti',
+  'raditi|uraditi', 'uraditi|raditi', 'čitati|pročitati', 'pročitati|čitati',
+  'pisati|napisati', 'napisati|pisati', 'dati|znati', 'znati|dati',
+  'imati|uzimati', 'uzimati|imati',
+]);
+const FIIL_ONEK_RX = /^(od|do|na|za|po|pro|iz|pre|pri|u|o)/;
 function yazimHatasiMi(a, b) {
   const x = a.split(' '), y = b.split(' ');
   if (x.length !== y.length) return false;
@@ -336,6 +349,8 @@ function yazimHatasiMi(a, b) {
     const p = x[i], q = y[i];
     if (q.length < 6 || Math.abs(p.length - q.length) > 1 || lev(p, q) > 1) return false;
     if (KRITIK_CEKIM.has(p) || KRITIK_CEKIM.has(q)) return false;
+    if (ANLAM_CIFTLERI.has(`${p}|${q}`)) return false;
+    if (p.slice(0, 2) !== q.slice(0, 2) && (FIIL_ONEK_RX.test(p) || FIIL_ONEK_RX.test(q))) return false;
     if (/^.*(?:ći|ci)(?:ću|ćeš|će|ćemo|ćete)$/i.test(p)) return false;
     let ortak = 0; while (ortak < p.length && p[ortak] === q[ortak]) ortak++;
     if (ortak >= q.length - 2) return false;
@@ -383,11 +398,33 @@ const OZEL_YERLER = new Set([
   'Nemačka', 'Nemačke', 'Nemačkoj', 'Nemačku',
   'Italija', 'Italije', 'Italiji', 'Italiju',
   'Engleska', 'Engleske', 'Engleskoj', 'Englesku',
-  'Beograd', 'Beograda', 'Beogradu',
+  'Beograd', 'Beograda', 'Beogradu', 'Beogradom',
   'Istanbul', 'Istanbula', 'Istanbulu',
-  'Novi', 'Sad', 'Novom', 'Sadu',
+  'Ankara', 'Ankare', 'Ankari', 'Ankaru',
+  'Izmir', 'Izmira', 'Izmiru',
+  'Novi', 'Sad', 'Novog', 'Sada', 'Novom', 'Sadu',
+  'Niš', 'Niša', 'Nišu', 'Kragujevac', 'Kragujevca', 'Kragujevcu',
+  'Subotica', 'Subotice', 'Subotici', 'Suboticu',
+  'Zemun', 'Zemuna', 'Zemunu',
+  'Dorćol', 'Dorćola', 'Dorćolu',
+  'Skadarlija', 'Skadarlije', 'Skadarliji', 'Skadarliju',
+  'Kalemegdan', 'Kalemegdana', 'Kalemegdanu',
+  'Dunav', 'Dunava', 'Dunavu', 'Sava', 'Save', 'Savi', 'Savu',
+  'Crna', 'Gora', 'Crne', 'Gore', 'Crnoj', 'Gori', 'Crnu', 'Goru',
+  'Bosna', 'Bosne', 'Bosni', 'Bosnu',
+  'Hrvatska', 'Hrvatske', 'Hrvatskoj', 'Hrvatsku',
+  'Makedonija', 'Makedonije', 'Makedoniji', 'Makedoniju',
+  'Grčka', 'Grčke', 'Grčkoj', 'Grčku',
+  'Francuska', 'Francuske', 'Francuskoj', 'Francusku',
+  'Španija', 'Španije', 'Španiji', 'Španiju',
+  'Rusija', 'Rusije', 'Rusiji', 'Rusiju',
+  'Austrija', 'Austrije', 'Austriji', 'Austriju',
+  'Mađarska', 'Mađarske', 'Mađarskoj', 'Mađarsku',
 ]);
-const DIL_ADLARI = new Set(['srpski', 'turski', 'engleski', 'nemački']);
+const DIL_ADLARI = new Set([
+  'srpski', 'turski', 'engleski', 'nemački',
+  'francuski', 'italijanski', 'španski', 'ruski', 'grčki', 'arapski',
+]);
 function yazimHatirlatmasiMi(girdi, hedef, oge) {
   const a = N(girdi), b = N(hedef);
   if (!a || !b || a === b) return false;

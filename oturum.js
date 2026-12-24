@@ -193,11 +193,52 @@ function ogeSec(kart) {
   )[0] || havuz[0];
 }
 
-function pratikBaslat(kuyruk, baslik, donus) {
+function pratikBaslat(kuyruk, baslik, donus, ekPratik = null) {
   if (!kuyruk.length) return;
   sonBitenOturum = null;
-  D.oturum = { kuyruk, toplam: kuyruk.length, yapilan: 0, dogru: 0, basla: Date.now(), pratik: { baslik, donus, hatalar: new Map() } };
+  D.oturum = { kuyruk, toplam: kuyruk.length, yapilan: 0, dogru: 0, basla: Date.now(), pratik: { baslik, donus, hatalar: new Map(), ...(ekPratik || {}) } };
   ekranGoster('calis');
+}
+
+function uniteKontrolBaslat(unite) {
+  if (!unite || !Array.isArray(unite.kartlar)) return false;
+  const uygun = unite.kartlar.filter(k => k && k.tur !== 'tanima' && k.tur !== 'dikte' && Array.isArray(k.ogeler) && k.ogeler.length);
+  if (!uygun.length) { toast?.('Bu ünitede kontrol sorusu bulunamadı.'); return false; }
+  const kar = arr => [...arr].sort(() => Math.random() - 0.5);
+  const kural = kar(uygun.filter(k => k.tur === 'kural'));
+  const kalip = kar(uygun.filter(k => k.tur === 'kalip'));
+  const kelime = kar(uygun.filter(k => k.tur === 'kelime'));
+  const secilen = [];
+  const havuzlar = [kural, kalip, kelime];
+  const hedefAdet = Math.min(8, Math.max(6, uygun.reduce((a, k) => a + k.ogeler.length, 0)));
+  let turIdx = 0;
+  while (secilen.length < hedefAdet && havuzlar.some(h => h.length)) {
+    const h = havuzlar[turIdx % havuzlar.length];
+    turIdx++;
+    if (!h.length) continue;
+    const kart = h.shift();
+    const oge = kart.ogeler[Math.floor(Math.random() * kart.ogeler.length)];
+    secilen.push({ kart, oge });
+  }
+  if (secilen.length < Math.min(6, uygun.reduce((a, k) => a + k.ogeler.length, 0))) {
+    const kullanilan = new Set(secilen.map(s => `${s.kart.id}:${s.oge.id}`));
+    for (const k of kar(uygun)) {
+      for (const o of k.ogeler) {
+        if (secilen.length >= 6) break;
+        const anahtar = `${k.id}:${o.id}`;
+        if (!kullanilan.has(anahtar)) { kullanilan.add(anahtar); secilen.push({ kart: k, oge: o }); }
+      }
+      if (secilen.length >= 6) break;
+    }
+  }
+  const gorev = unite.yazmaGorevleri?.[0]?.baslik
+    || unite.ilkAdim?.soru
+    || 'Bu ünitenin hedefini ipucusuz 2–3 Sırpça cümleyle yüksek sesle kur.';
+  pratikBaslat(secilen, `${unite.baslik} · Ünite Sonu Kontrolü`, 'unite', {
+    adimTuru: 'unite_kontrol',
+    uniteKontrol: { uniteId: unite.id, baslik: unite.baslik, gorev },
+  });
+  return true;
 }
 
 function yarimOturumKaydet(oturum = D.oturum) {
@@ -624,6 +665,7 @@ function dinleAnlaSec(adim, i) {
   a.sonuc = { kod: i === v.dogruIndeks ? 'dogru' : 'yanlis' };
   // Yazıyı görerek seçmek dinleme ölçümüne katılmaz.
   if (a.yaziGoruldu) a.olcumDisi = true;
+  else globalThis.beceriMotoru?.beceriOlayiKaydet?.({ beceri: 'dinleme', ok: a.sonuc.kod, y: 'yok', konuId: null, kaynak: 'dinle_anla' });
   dinleAnlaAdimGoster(adim);
 }
 
@@ -648,11 +690,21 @@ function durumAdimGoster(adim) {
     <p class="talimat">${esc(g.senaryo)}</p>
     <ol class="durum-hedefler">${hedefHtml}</ol>
     <textarea id="durum-metin" class="giris" lang="sr" rows="4" maxlength="600" spellcheck="false" placeholder="Sırpça cümlelerin…"${a.cevaplandi ? ' disabled' : ''}>${esc(a.metin || '')}</textarea>
-    ${a.cevaplandi ? degerHtml : `<div class="row"><button class="btn primary" id="durum-kontrol" type="button">Kontrol et</button><button class="btn" id="durum-atla" type="button">Bu görevi atla</button></div>`}`);
+    ${a.cevaplandi ? degerHtml : `<div class="umlaut" aria-label="Sırpça özel harfler">${[...'čćšžđČĆŠŽĐ'].map(h => `<button type="button" data-durum-harf="${h}">${h}</button>`).join('')}</div><div class="row"><button class="btn primary" id="durum-kontrol" type="button">Kontrol et</button><button class="btn" id="durum-atla" type="button">Bu görevi atla</button></div>`}`);
   if (!devam) return;
   const alan = $('#durum-metin');
   if (alan && !a.cevaplandi) {
     alan.addEventListener('input', () => { a.metin = alan.value; });
+    document.querySelectorAll?.('[data-durum-harf]')?.forEach?.(btn => {
+      btn.addEventListener('click', () => {
+        const pos = alan.selectionStart ?? alan.value.length;
+        const son = alan.selectionEnd ?? pos;
+        alan.value = alan.value.slice(0, pos) + btn.dataset.durumHarf + alan.value.slice(son);
+        a.metin = alan.value;
+        alan.focus?.();
+        try { alan.setSelectionRange?.(pos + 1, pos + 1); } catch {}
+      });
+    });
     alan.focus?.({ preventScroll: true });
   }
   $('#durum-kontrol')?.addEventListener('click', () => {
@@ -663,6 +715,7 @@ function durumAdimGoster(adim) {
     a.ms = Math.max(0, Date.now() - a.basla - (a.duraklatmaMs || 0));
     a.degerlendirme = globalThis.yontemMotoru?.durumMetniDegerlendir?.(metin, g.hedefler) || { hedefler: [], kullanilan: 0, cumleSayisi: 0 };
     a.sonuc = { kod: a.degerlendirme.kullanilan >= Math.min(2, g.hedefler.length) ? 'dogru' : 'yanlis' };
+    globalThis.beceriMotoru?.beceriOlayiKaydet?.({ beceri: 'yazili_uretim', ok: a.sonuc.kod, y: 'yok', konuId: null, kaynak: 'durum' });
     durumAdimGoster(adim);
   });
   $('#durum-atla')?.addEventListener('click', () => {
@@ -951,6 +1004,7 @@ function eslestirSec(adim, taraf, idx) {
         a.olcumDisi = true;
         a.ms = Math.max(0, Date.now() - a.basla - (a.duraklatmaMs || 0));
         a.sonuc = { kod: a.hata ? 'yanlis' : 'dogru' };
+        globalThis.beceriMotoru?.beceriOlayiKaydet?.({ beceri: 'tanima', ok: a.sonuc.kod, y: 'yok', konuId: null, kaynak: 'eslestir' });
       }
     }
   } else {
@@ -1013,7 +1067,7 @@ function cinsiyetKartGoster() {
       ${yildizButonHtml(s.kart.id, true)}
     </div>
     <div class="soru" lang="sr"><span class="bos">___</span> ${esc(s.isim)}</div>
-    <p class="small muted" style="margin-top:0">${esc(s.anlam)}${s.oge.not ? ` · ${esc(s.oge.not)}` : ''}</p>
+    <p class="small muted" style="margin-top:0">${esc(s.anlam)}</p>
     <div class="artikel-secim" id="alt">
       <button type="button" data-cins="moj"><span class="art art-der">moj</span> <kbd>1</kbd></button>
       <button type="button" data-cins="moja"><span class="art art-die">moja</span> <kbd>2</kbd></button>
@@ -1034,6 +1088,7 @@ function cinsiyetCevapla(secim) {
   const s = a.soru;
   const dogru = secim === s.zamir;
   a.sonuc = { kod: dogru ? 'dogru' : 'yanlis', hedef: s.tam, tam: s.tam };
+  globalThis.beceriMotoru?.beceriOlayiKaydet?.({ beceri: 'hatirlama', ok: a.sonuc.kod, y: 'yok', konuId: 'cinsiyet_iyelik', kaynak: 'cinsiyet' });
   $('#alt').outerHTML = `
     <div class="sonuc ${dogru ? 'ok' : 'bad'}" aria-live="polite">
       <div class="baslik">${dogru ? 'Doğru' : `Yanlış — <span class="yazdin" lang="sr">${esc(secim)}</span> seçtin`}</div>
@@ -1156,7 +1211,8 @@ function kartGoster(geri = null) {
   const onceDinleYaziAcik = Boolean(geri?.cevaplandi || geri?.yaziAcik);
   const sesler = dikte ? (window.speechSynthesis?.getVoices?.() || []) : [];
   const sirpcaSesYok = dikte && (globalThis.sesMotoru ? !globalThis.sesMotoru.sirpcaSesHazirMi() : (sesler.length === 0 || !sirpcaSes));
-  const ipuclu = !dikte && !ozMod ? globalThis.kelimeIpucu?.soruHtml?.(kart, oge, esc) : null;
+  const tasZorunluKapali = ['kalicilik', 'aktarim', 'unite_kontrol'].includes(aktifPlanAdim?.adimTuru || o.pratik?.adimTuru);
+  const ipuclu = !dikte && !ozMod && !tasZorunluKapali ? globalThis.kelimeIpucu?.soruHtml?.(kart, oge, esc) : null;
   const ipucuVar = Boolean(ipuclu?.ipucuVar);
   const yonYazi = ozMod ? (onceDinle ? 'Önce dinle · anlamını aklından söyle, sonra göster' : 'Anlamını aklından söyle, sonra göster')
     : dikte ? 'Dinle ve duyduğun Sırpça cümleyi yaz'
@@ -1183,19 +1239,19 @@ function kartGoster(geri = null) {
     : ozMod && onceDinle ? `<div class="dinle-satir" id="once-dinle-satir"${geri?.cevaplandi ? ' hidden' : ''}><button class="btn" id="once-dinle" type="button" title="Tekrar dinle">${SES_SVG} Tekrar dinle</button><button class="btn" id="yazi-goster" type="button"${onceDinleYaziAcik ? ' hidden' : ''}>Yazıyı göster</button></div><span id="once-dinle-metin"${onceDinleYaziAcik ? '' : ' hidden'}><span lang="sr">${cinsiyetRenklendir(ozSoruMetin, oge.not)}</span> <button class="ses simge" id="ses-soru" aria-label="Dinle" title="Dinle">${SES_SVG}</button>${ozDigerHtml}</span>`
     : ozMod ? `<span lang="sr">${cinsiyetRenklendir(ozSoruMetin, oge.not)}</span> <button class="ses simge" id="ses-soru" aria-label="Dinle" title="Dinle">${SES_SVG}</button>${ozDigerHtml}`
     : (ipuclu ? ipuclu.html : soruHtml(oge));
-  const tasUygun = !ozMod && Boolean(CY?.tasUygunMu?.(kart, oge));
-  const girisModu = CY?.girisModuOku?.() || 'tas';
+  const tasUygun = !ozMod && !tasZorunluKapali && Boolean(CY?.tasUygunMu?.(kart, oge, { tasZorunluKapali }));
+  const girisModu = CY?.girisModuOku?.() || 'mezuniyet';
   const kademe = CY?.zorlukKademesi?.(kart, D.durum) || null;
   const zorTas = girisModu === 'mezuniyet' && kademe?.kademe === 'orta';
-  let tasModu = tasUygun && Boolean(CY.karttaTasAcikMi(kart, oge, D.durum));
-  o.aktif = geri || { kart, oge, basla: Date.now(), cevaplandi: false, ipucuSeviye: 0, tasModu, tasSeciliSayisi: 0, taslaCevaplandi: false, anlamaAsamasi, onceDinle, duraklatmaMs: 0, ekPratik: ekPratikAdim, aktifAdim: aktifPlanAdim };
+  let tasModu = tasUygun && Boolean(CY.karttaTasAcikMi(kart, oge, D.durum, { tasZorunluKapali }));
+  o.aktif = geri || { kart, oge, basla: Date.now(), cevaplandi: false, ipucuSeviye: 0, tasModu, tasSeciliSayisi: 0, taslaCevaplandi: false, anlamaAsamasi, onceDinle, duraklatmaMs: 0, ekPratik: ekPratikAdim, aktifAdim: aktifPlanAdim, tasZorunluKapali };
   const hedefZamirVar = /^(moj|moja|moje)\s+/i.test((oge?.cevaplar?.[0] || oge?.cevap || '').trim());
   const isimCinsHizli = !ozMod && kart.tur === 'kelime' && hedefZamirVar ? CY?.isimCinsiyeti?.(oge) : null;
   const mikDestek = !ozMod && !dikte && Boolean(CY?.sesleYazmaDestegi?.());
   const girisUstHtml = ozMod ? '' : `<div class="giris-ust" id="giris-ust">
     ${tasUygun ? `<button type="button" class="btn small" id="mod-degis">${tasModu ? 'Klavyeyle yaz' : 'Kelime taşları'}</button>` : ''}
-    <button type="button" class="btn small" id="ipucu-al" title="Kademeli ipucu (Alt+I)">İpucu</button>
-    ${globalThis.kocMotoru ? '<button type="button" class="btn small" id="koc-ipucu">Koça sor</button>' : ''}
+    ${tasZorunluKapali ? '<span class="chip">İpucusuz kontrol</span>' : '<button type="button" class="btn small" id="ipucu-al" title="Kademeli ipucu (Alt+I)">İpucu</button>'}
+    ${!tasZorunluKapali && globalThis.kocMotoru ? '<button type="button" class="btn small" id="koc-ipucu">Koça sor</button>' : ''}
     ${mikDestek ? '<button type="button" class="btn small mik-btn" id="mikrofon" title="Mikrofona Sırpça söyle">Mikrofon</button>' : ''}
   </div><div class="kademeli-ipucu" id="kademeli-ipucu" role="status" aria-live="polite" hidden></div>`;
   const tasHtml = tasUygun ? tasAlaniHtml(tasModu) : '';
@@ -1300,8 +1356,13 @@ function kartGoster(geri = null) {
       btn.setAttribute?.('aria-expanded', 'true');
       const kutu = $('#kelime-ipucu-kutu');
       if (kutu) {
-        kutu.innerHTML = `<span class="ipucu-kutu-metin"><span class="muted">${esc(btn.dataset.kelime || btn.textContent || '')}</span><span class="muted">→</span><span class="ipucu-de" lang="sr">${esc(btn.dataset.ipucu || '')}</span></span><button type="button" class="ipucu-kapat" aria-label="İpucunu kapat" title="Kapat (Esc)">×</button>`;
+        const ipucuMetin = btn.dataset.ipucu || '';
+        const eslesenKart = (D.sira || []).find(k => (k.tur === 'kelime' || k.tur === 'tanima') && ((k.ogeler?.[0]?.cevaplar || []).some(c => N(c).toLowerCase() === N(ipucuMetin).toLowerCase()) || N(k.ogeler?.[0]?.soru || '').toLowerCase() === N(ipucuMetin).toLowerCase()));
+        const ipucuNot = eslesenKart?.ogeler?.[0]?.not || '';
+        const ipucuHtml = ipucuNot ? cinsiyetRenklendir(ipucuMetin, ipucuNot) : esc(ipucuMetin);
+        kutu.innerHTML = `<span class="ipucu-kutu-metin"><span class="muted">${esc(btn.dataset.kelime || btn.textContent || '')}</span><span class="muted">→</span><span class="ipucu-de" lang="sr">${ipucuHtml}</span><button type="button" class="ses simge" id="ipucu-ses-btn" aria-label="Dinle" title="Dinle">${SES_SVG}</button></span><button type="button" class="ipucu-kapat" aria-label="İpucunu kapat" title="Kapat (Esc)">×</button>`;
         kutu.hidden = false;
+        kutu.querySelector?.('#ipucu-ses-btn')?.addEventListener('click', ev => { ev.stopPropagation?.(); seslendir(ipucuMetin); });
         kutu.querySelector?.('.ipucu-kapat')?.addEventListener('click', kelimeIpucuKapat);
       }
     });
@@ -1376,7 +1437,7 @@ function kartGoster(geri = null) {
       a.ipucuSeviye = Math.min(2, (a.ipucuSeviye || 0) + 1);
       const kutu = $('#kademeli-ipucu');
       if (kutu) {
-        kutu.innerHTML = `<span class="muted">İpucu ${a.ipucuSeviye}/2:</span> <b lang="sr">${esc(CY.ipucuMetni(oge, a.ipucuSeviye))}</b>`;
+        kutu.innerHTML = `<span class="muted">İpucu ${a.ipucuSeviye}/2:</span> <b lang="sr">${esc(CY.ipucuMetni(oge, a.ipucuSeviye, kart))}</b>`;
         kutu.hidden = false;
       }
       if (a.ipucuSeviye >= 2) ipucuBtn.disabled = true;
@@ -1419,7 +1480,8 @@ function kartGoster(geri = null) {
       };
       rec.onresult = ev => {
         if (aktifTanima !== rec || o.aktif?.cevaplandi) return;
-        const yazi = ev?.results?.[0]?.[0]?.transcript || '';
+        const ham = ev?.results?.[0]?.[0]?.transcript || '';
+        const yazi = globalThis.ortak?.latinYap ? globalThis.ortak.latinYap(ham) : ham;
         if (yazi) {
           if (o.aktif?.tasModu) $('#mod-degis')?.click?.();
           giris.value = yazi;
@@ -1459,8 +1521,8 @@ function onceDinleYaziGoster() {
 function siraNotuBul(a, girdi, sonuc) {
   const cySira = globalThis.cevapYardim;
   if (!cySira?.siraNotu || sonuc.kod !== 'yanlis' || (a.kart?.tur !== 'kural' && a.kart?.tur !== 'kalip')
-    || a.oge?.tip !== 'cift' || /klitik|wackernagel|sıra|red reči/i.test(a.kart.baslik || '')) return null;
-  const soruTemiz = ipucuAyir(soruMetniTemizle(a.oge.soru)).metin;
+    || a.oge?.tip !== 'cift') return null;
+  const soruTemiz = ipucuAyir(soruMetniTemizle(a.oge.soru)).govde;
   const gSoz = cySira.sozcukler(girdi);
   const sSoz = cySira.sozcukler(soruTemiz);
   const soruAyni = gSoz.length === sSoz.length && gSoz.every((w, i) => w === sSoz[i]);
@@ -1471,9 +1533,14 @@ function siraNotuBul(a, girdi, sonuc) {
 // İlk yanlışta doğru cevap gösterilmez; yazılan yerinde kalır ve kullanıcı bir kez daha dener.
 function ikinciDenemeIste(a) {
   const { girdi, sonuc, siraNotu } = a.ilkDeneme;
+  const ozelYon = (!siraNotu && !a.hedefYapiNotu)
+    ? (globalThis.beceriMotoru?.ikinciDenemeYonlendirmesi?.(girdi, a.oge?.cevaplar || a.oge?.cevap, a.kart, a.oge, sonuc.kod) || '')
+    : '';
   const neden = sonuc.kod === 'isaretEksik' ? 'Harf işaretlerine bak (č, ć, š, ž, đ).'
     : siraNotu === 'sira' ? 'Sözcüklerin hepsi doğru, yalnız sıra farklı.'
     : siraNotu === 'klitik' ? `Sözcüklerin hepsi doğru. <b lang="sr">${esc(globalThis.cevapYardim?.ilkKlitik?.(girdi) || 'sam')}</b> gibi kısa sözcüğün yerine dikkat et.`
+    : a.hedefYapiNotu ? esc(a.hedefYapiNotu)
+    : ozelYon ? esc(ozelYon)
     : 'Tam olmadı.';
   const kutu = $('#kademeli-ipucu');
   if (kutu) {
@@ -1482,6 +1549,7 @@ function ikinciDenemeIste(a) {
   }
   const goster = $('#bilmiyorum');
   if (goster) goster.textContent = 'Cevabı göster';
+  if (a.oge?.tip === 'dikte') seslendir(dikteMetni(a.oge), 0.7);
   if (!a.tasModu) $('#giris')?.focus({ preventScroll: true });
 }
 
@@ -1518,14 +1586,23 @@ function cevapla(girdi) {
   a.taslaCevaplandi = Boolean(a.tasModu && (a.tasSeciliSayisi || 0) > 0 && String(a.girdi).trim());
   const ozHedef = a.anlamaAsamasi ? a.oge.soru : a.oge.cevap;
   a.sonuc = (a.oge.tip === 'tanima' || a.anlamaAsamasi) ? { kod: 'oz', hedef: ozHedef, tam: ozHedef } : denetle(a.oge, girdi);
+  a.hedefYapiNotu = null;
+  if ((a.aktifAdim?.adimTuru === 'aktarim' || a.aktifAdim?.adimTuru === 'kalicilik') && a.sonuc?.kod === 'dogru') {
+    const kontrolGirdi = a.sonuc?.tam || girdi;
+    const hedefKontrol = globalThis.planlayiciMotor?.aktarimHedefYapiUygunMu?.(kontrolGirdi, a.oge?.cevaplar || a.oge?.cevap, { konuId: a.aktifAdim.konuId, temelDogrulandi: true });
+    if (hedefKontrol && hedefKontrol.uygun === false) {
+      a.hedefYapiNotu = hedefKontrol.neden || 'Hedef gramer yapısını kullan.';
+      a.sonuc = { ...a.sonuc, kod: 'yanlis' };
+    }
+  }
   a.siraNotu = siraNotuBul(a, girdi, a.sonuc);
   if (a.ilkDeneme) {
     // Kayıt, puan sınırı ve istatistik ilk cevaba göre kalır; ikinci deneme yalnızca ekranda gösterilir.
     if (a.sonuc.kod !== 'bos') a.ikinci = { girdi: a.girdi, sonuc: a.sonuc, siraNotu: a.siraNotu };
     Object.assign(a, a.ilkDeneme);
-  } else if (!a.esAnlamDenendi && ['yanlis', 'isaretEksik'].includes(a.sonuc.kod)) {
+  } else if (!a.esAnlamDenendi && ['yanlis', 'isaretEksik', 'isaret'].includes(a.sonuc.kod)) {
     a.ilkDeneme = {
-      girdi: a.girdi, sonuc: a.sonuc, siraNotu: a.siraNotu, ms: a.ms, taslaCevaplandi: a.taslaCevaplandi,
+      girdi: a.girdi, sonuc: a.sonuc, siraNotu: a.siraNotu, hedefYapiNotu: a.hedefYapiNotu, ms: a.ms, taslaCevaplandi: a.taslaCevaplandi,
       ipucuSeviye: a.ipucuSeviye || 0, kelimeIpucuAcildi: Boolean(a.kelimeIpucuAcildi),
     };
     a.cevaplandi = false;
@@ -1552,6 +1629,23 @@ function kuralTanit(kart, oge) {
   (o.tanitimOrnekleri ||= new Map()).set(kart.id, ornekIdler);
   turGorulduEkle(kart.id, ornekIdler);
   const altKonu = globalThis.animasyonOynatici?.altKonuBul?.(kart.unite.id, { kuralBaslik: kart.baslik, oge }) || null;
+  const anlamaCift = ornekler.length >= 2 && N(ornekler[0].cevap) !== N(ornekler[1].cevap) ? [ornekler[0], ornekler[1]] : null;
+  const anlamaTers = anlamaCift ? (([...String(kart.id || '')].reduce((s, ch) => s + ch.charCodeAt(0), 0) % 2) === 1) : false;
+  const anlamaSec = anlamaCift
+    ? (anlamaTers
+      ? [{ metin: anlamaCift[1].cevap, dogru: false }, { metin: anlamaCift[0].cevap, dogru: true }]
+      : [{ metin: anlamaCift[0].cevap, dogru: true }, { metin: anlamaCift[1].cevap, dogru: false }])
+    : [];
+  const anlamaHtml = anlamaCift
+    ? `<div class="kural-hizli-kontrol" id="kural-hizli-kontrol">
+        <div class="small muted"><b>Hızlı anlama kontrolü</b> (isteğe bağlı)</div>
+        <div class="small" style="margin:4px 0 8px">${soruHtml(anlamaCift[0])}</div>
+        <div class="row">
+          ${anlamaSec.map((sec, idx) => `<button type="button" class="btn small" data-anlama-sec="${idx}" lang="sr">${esc(sec.metin)}</button>`).join('')}
+        </div>
+        <p class="small muted" id="kural-hizli-sonuc" role="status" hidden></p>
+      </div>`
+    : '';
   $('#app').innerHTML = `
   <div class="topline"><button class="btn small" id="cik" title="Esc">Çık</button>${o.geriAl && !o.pratik ? '<button class="btn small" id="geri-al" type="button" title="Son kartı geri al (Ctrl+Z)">' + IKON.geriAl + ' Geri al</button>' : ''}<span class="small muted">Yeni konu tanıtımı</span></div>
   <div class="panel kart">
@@ -1568,6 +1662,7 @@ function kuralTanit(kart, oge) {
     <ol class="ornekler">${ornekler.map(x => `<li><div>${soruHtml(x)}</div>
       <div class="ornek-cevap">→ <b lang="sr">${esc(x.cevap)}</b> <button class="ses simge" data-ses="${esc(x.cevap)}" aria-label="Dinle" title="Dinle">${SES_SVG}</button></div>
       ${x.not ? `<div class="small muted">${esc(x.not)}</div>` : ''}</li>`).join('')}</ol>` : ''}
+    ${anlamaHtml}
     <div class="row">
       <button class="btn primary" id="tanitim-basla">Soruya geç <kbd>Enter</kbd></button>
       <button class="btn" id="tanitim-biliyorum" type="button" title="Bu kural konusundaki tüm egzersizleri olgun olarak kaydet">Tüm konuyu biliyorum</button>
@@ -1578,6 +1673,19 @@ function kuralTanit(kart, oge) {
   $('#konu')?.addEventListener('click', () => konuAc(kart.unite, { kuralBaslik: kart.baslik, oge }));
   $('#tanitim-biliyorum').onclick = () => zatenBiliyorum(kart, oge, { tumKonu: true });
   document.querySelectorAll('[data-ses]').forEach(b => b.onclick = () => seslendir(b.dataset.ses));
+  document.querySelectorAll('[data-anlama-sec]').forEach(b => {
+    b.onclick = () => {
+      const sec = anlamaSec[Number(b.dataset.anlamaSec)];
+      const cikti = $('#kural-hizli-sonuc');
+      if (!sec || !cikti) return;
+      document.querySelectorAll('[data-anlama-sec]').forEach(x => x.classList.remove('ok-sec', 'bad-sec'));
+      b.classList.add(sec.dogru ? 'ok-sec' : 'bad-sec');
+      cikti.hidden = false;
+      cikti.innerHTML = sec.dogru
+        ? `Doğru! ${anlamaCift[0].not ? esc(anlamaCift[0].not) : 'Hazırsan soruya geç.'}`
+        : `Tekrar bak: doğru eşleşme <b lang="sr">${esc(anlamaCift[0].cevap)}</b>.`;
+    };
+  });
   const basla = $('#tanitim-basla');
   basla.onclick = () => { o.tanitildi.add(kart.id); if (o.planli) yarimOturumKaydet(o); window.scrollTo(0, 0); kartGoster(); };
   basla.focus({ preventScroll: true });
@@ -1597,6 +1705,23 @@ function ornekBaglamHtml(ornek, sesBtnId, esBtnId) {
   return `<div class="ornek-baglam">${esHtml}<div class="ornek-satir"><span lang="sr">${vurgulu}</span> <button class="ses simge" id="${sesBtnId}" type="button" data-ses-metin="${esc(ornek.cumle)}" aria-label="Dinle" title="Dinle">${SES_SVG}</button></div>${ornek.anlam ? `<div class="small muted">${esc(ornek.anlam)}</div>` : ''}</div>`;
 }
 
+function kelimeMorfolojiHtml(oge, kompakt = false) {
+  const CY = globalThis.calismaYardim;
+  const bilgi = CY?.kelimeBilgiAyristir?.(oge);
+  if (!bilgi) return '';
+  const parcalar = [];
+  if (bilgi.cins) {
+    const ad = bilgi.cins === 'eril' ? 'eril' : bilgi.cins === 'disil' ? 'dişil' : 'nötr';
+    parcalar.push(`<span class="morfo-cip art ${esc(bilgi.cinsSinif || '')}">${esc(ad)} · ${esc(bilgi.zamir)}</span>`);
+  }
+  if (bilgi.cogul) parcalar.push(`<span class="morfo-cip">Çoğul: <b lang="sr">${esc(bilgi.cogul)}</b></span>`);
+  if (bilgi.cekim) parcalar.push(`<span class="morfo-cip" lang="sr">${esc(bilgi.cekim)}</span>`);
+  if (bilgi.gorunus) parcalar.push(`<span class="morfo-cip">Vid: <b lang="sr">${esc(bilgi.gorunus)}</b></span>`);
+  if (!kompakt && bilgi.telaffuz) parcalar.push(`<span class="morfo-cip">Vurgu: ${esc(bilgi.telaffuz)}</span>`);
+  if (!parcalar.length) return '';
+  return `<div class="morfoloji-serit${kompakt ? ' kompakt' : ''}">${parcalar.join('')}</div>`;
+}
+
 function kelimeTanit(kart, oge) {
   const o = D.oturum;
   o.aktif = null;
@@ -1606,6 +1731,7 @@ function kelimeTanit(kart, oge) {
   const tasModu = tasUygun && Boolean(CY?.karttaTasAcikMi?.(kart, oge, D.durum));
   const ornek = kart.tur === 'kelime' ? CY?.ornekCumleBul?.(kart, oge) : null;
   const ornekHtml = ornekBaglamHtml(ornek, 'ses-tanit-ornek', 'ses-tanit-esdizim');
+  const morfoHtml = kart.tur === 'kelime' ? kelimeMorfolojiHtml(oge, false) : '';
   const tanitGirisUst = tasUygun ? `<div class="giris-ust" id="giris-ust"><button type="button" class="btn small" id="mod-degis">${tasModu ? 'Klavyeyle yaz' : 'Kelime taşları'}</button></div>` : '';
   const tanitTasHtml = tasUygun ? tasAlaniHtml(tasModu) : '';
   $('#app').innerHTML = `
@@ -1622,6 +1748,7 @@ function kelimeTanit(kart, oge) {
     <div class="tanitim-baslik"><b lang="sr">${cinsiyetRenklendir(ilkCevap(oge), oge.not)}</b> <button class="ses simge" id="ses-tanit" aria-label="Dinle" title="Dinle">${SES_SVG}</button></div>
     ${digerCevaplar(oge).length ? `<div class="small muted">ya da: <span lang="sr">${digerCevaplar(oge).map(esc).join(' · ')}</span></div>` : ''}
     <div>${esc(oge.soru)}</div>
+    ${morfoHtml}
     ${oge.not ? `<div class="small muted">${esc(oge.not)}</div>` : ''}
     ${ornekHtml}
     <p class="small muted">Bir kez yaz. Asıl soru birkaç kart sonra gelecek; puanı o zaman verilir.</p>
@@ -1659,8 +1786,13 @@ function kelimeTanit(kart, oge) {
     kartGoster();
   };
   const dene = () => {
-    if (['dogru', 'harf', 'isaret', 'isaretEksik'].includes(denetle(oge, giris.value).kod)) return devam();
-    $('#tanit-durum').textContent = N(giris.value) ? 'Tam olarak bu değil. Yukarıdaki yazılışa bakıp tekrar dene ya da Geç.' : 'Önce yaz ya da Geç.';
+    const kod = denetle(oge, giris.value).kod;
+    if (['dogru', 'harf'].includes(kod)) return devam();
+    if (kod === 'isaret' || kod === 'isaretEksik') {
+      $('#tanit-durum').textContent = 'Harf işaretlerine dikkat et (č, ć, š, ž, đ) — yukarıdaki tuşları kullanıp tekrar yaz ya da Geç.';
+    } else {
+      $('#tanit-durum').textContent = N(giris.value) ? 'Tam olarak bu değil. Yukarıdaki yazılışa bakıp tekrar dene ya da Geç.' : 'Önce yaz ya da Geç.';
+    }
     if (!o.tanitTas?.tasModuAl?.()) giris.focus();
   };
   if (tasUygun) {
@@ -1852,14 +1984,19 @@ function sonucGovdesi(a) {
     : `<div class="not">Kelime doğru, ama cinsiyet zamiri eksik — doğrusu <span class="art ${cinsSinif}">${esc(cinsHata.beklenen)}</span> (${cinsAd}).</div>`) : '';
   const asamaNotHtml = anlamaAsamasi
     ? '<div class="not">Aşama 1/2 (Anlama) · Bu kelime S ≥ 7 güne ulaşınca otomatik Türkçe → Sırpça üretime geçer.</div>' : '';
+  const hedefYapiHtml = a.hedefYapiNotu
+    ? `<div class="not">${esc(a.hedefYapiNotu)}</div>` : '';
   const notlar = (sonuc.kod === 'isaretEksik' ? '<div class="not">Sırpça harf işaretleri anlamı ya da biçimi değiştirir (kuća ≠ kuca, čovek ≠ covek, šuma ≠ suma).</div>' : '') +
+    hedefYapiHtml +
     cinsNotHtml +
     asamaNotHtml +
     (oge.not ? `<div class="not">${esc(oge.not)}</div>` : '');
-  const ornekCumle = kart?.tur === 'kelime' ? globalThis.calismaYardim?.ornekCumleBul?.(kart, oge) : null;
+  const ornekCumle = kart?.tur === 'kelime' ? globalThis.calismaYardim?.ornekCumleBul?.(kart, oge, { varyasyonIndeks: D.durum.get(kart.id)?.tekrar || 0 }) : null;
   const ornekHtml = ornekBaglamHtml(ornekCumle, 'ses-ornek', 'ses-esdizim');
+  const morfoKompakt = kart?.tur === 'kelime' ? kelimeMorfolojiHtml(oge, true) : '';
   const kalanHatir = kuralVar ? hatirlatma.slice(1) : hatirlatma;
   const ayrinti = (notAcik ? '' : notlar) +
+    (sonuc.kod === 'dogru' ? morfoKompakt : '') +
     (kalanHatir.length ? `<div class="hatir">${kalanHatir.join('<br>')}</div>` : '') +
     (digerleri.length && oge.tip !== 'bosluk' ? `<div class="alts">Diğer kabul edilenler <span lang="sr">${digerleri.map(esc).join(' · ')}</span></div>` : '') +
     (oge.tip === 'dikte' ? `<div class="alts">Anlamı: ${esc(oge.soru)}</div>` : '');
@@ -1871,6 +2008,7 @@ function sonucGovdesi(a) {
       <div class="cevap"><span${ozMod ? '' : ' lang="sr"'}>${dogruHtml}</span> <button class="ses simge" id="ses" aria-label="Dinle" title="Dinle">${SES_SVG}</button></div>
       ${ikinciDogruMu(a) ? `<div class="not">İkinci denemede buldun. İlk cevabın: <span lang="sr">${esc(a.girdi)}</span></div>` : ''}
       ${yazimNotu}
+      ${sonuc.kod !== 'dogru' && morfoKompakt ? morfoKompakt : ''}
       ${notAcik ? notlar : ''}
       ${ornekHtml}
     </div>
@@ -1971,12 +2109,22 @@ function sonucuGoster(o, a, sesAc = true) {
     (puanlama && kuralSonuc ? '<button class="btn" id="sonuc-tum-konu" type="button" title="Bu kural konusundaki tüm egzersizleri olgun olarak kaydet">Tüm konuyu biliyorum</button>' : '');
   const bm = globalThis.beceriMotoru;
   const hataAciklama = D.ayar.kisiselProgram !== false && hatali && !a.itiraz && typeof a.girdi === 'string' && a.girdi.trim()
-    ? bm?.hataAcikla?.(yanlisGirdi(a), a.oge?.cevap, a.kart, a.oge)
+    ? bm?.hataAcikla?.(yanlisGirdi(a), a.oge?.cevaplar || a.oge?.cevap, a.kart, a.oge)
     : null;
   if (hatali && !a.itiraz && hataAciklama?.konuId && o) {
     o.kisiselKonuHataSayisi = o.kisiselKonuHataSayisi || {};
     o.kisiselKonuHataSayisi[hataAciklama.konuId] = (o.kisiselKonuHataSayisi[hataAciklama.konuId] || 0) + 1;
   }
+  const ayniBeceriSoru = (!o?.benzer && !o?.pratik && !a.ekPratik && hataAciklama?.konuId)
+    ? (benzer
+      ? { kart: a.kart, oge: benzer }
+      : bm?.ayirtEtmeSorusuSec?.({
+          hedefKonuId: hataAciklama.konuId,
+          onKosulKonuId: hataAciklama.konuId,
+          D,
+          haricKey: a.kart?.id ? `${a.kart.id}#${a.oge?.id ?? '0'}` : null,
+        }))
+    : null;
   const hataAtlaAnahtar = hataAciklama?.kalipAnahtar
     ? `kalip:${hataAciklama.kalipAnahtar}`
     : hataAciklama?.konuId
@@ -2016,14 +2164,16 @@ function sonucuGoster(o, a, sesAc = true) {
           <span class="kisisel-hata-fark">${esc(hataAciklama.yanlisParca)} &rarr; ${esc(hataAciklama.dogruParca)}</span>
         </div>
         <p class="small">${esc(hataAciklama.neden)}</p>
+        ${hataAciklama.karsilastirmaOrnek ? `<p class="kisisel-hata-ornek small"><b>Karşılaştır:</b> ${esc(hataAciklama.karsilastirmaOrnek)}</p>` : ''}
         ${destekKontrol?.erkenKarsilasma ? `<p class="kisa-destek-onizleme">Ön bilgi notu: ${esc(destekKontrol.erkenNot || destekKontrol.neden)}</p>` : ''}
         <div class="kisisel-hata-kontroller">
+          ${ayniBeceriSoru ? '<button class="btn" id="ayni-beceri-dene" type="button">Aynı beceriyi başka soruyla dene</button>' : ''}
           ${destekSun ? '<button class="btn" id="kisa-destek-ac" type="button">Kısa destek (2–3 dk)</button>' : ''}
           ${eskiYz ? '<button class="btn" id="yz-hata-acikla" type="button">YZ açıklaması al</button><button class="btn" id="yz-ek-alistirma" type="button">YZ geçici alıştırma</button>' : ''}
-          ${konuSecenekleri.length && !globalThis.kocMotoru?.hazirMi() ? `<label class="small muted">Sınıfı düzelt: <select id="kisisel-hata-konu" aria-label="Hata sınıfını düzelt">
+          ${konuSecenekleri.length && !globalThis.kocMotoru?.hazirMi() ? `<details class="kisisel-hata-ayar"><summary>Sınıfı düzelt</summary><label class="small muted">Sınıfı düzelt: <select id="kisisel-hata-konu" aria-label="Hata sınıfını düzelt">
             <option value="">Otomatik (${esc(hataAciklama.konuId || 'genel')})</option>
             ${konuSecenekleri.map(k => `<option value="${esc(k.id)}"${k.id === hataAciklama.konuId ? ' selected' : ''}>${esc(k.ad || k.baslik)} (${esc(k.seviye || '')})</option>`).join('')}
-          </select></label>` : ''}
+          </select></label></details>` : ''}
           ${hataAtlaAnahtar ? '<button class="btn" id="kisisel-hata-atla" type="button">Öneriyi atla</button>' : ''}
         </div>
         ${eskiYz ? '<div id="yz-hata-cikti" class="small muted" style="margin-top:8px" role="status"></div>' : ''}
@@ -2035,6 +2185,13 @@ function sonucuGoster(o, a, sesAc = true) {
     ${anaAksiyonlar ? `<div class="kart-aksiyonlar row">${anaAksiyonlar}</div>` : ''}
     ${digerAksiyonlar ? `<details class="sonuc-diger"><summary>Diğer</summary><div class="row sonuc-diger-ic">${digerAksiyonlar}</div></details>` : ''}
     ${hataKutuHtml}`;
+  $('#ayni-beceri-dene')?.addEventListener('click', () => {
+    if (!ayniBeceriSoru?.kart || !ayniBeceriSoru?.oge) return;
+    a.benzerYapildi = true;
+    o.benzer = { ana: a, soru: { kart: ayniBeceriSoru.kart, oge: ayniBeceriSoru.oge } };
+    window.scrollTo(0, 0);
+    kartGoster();
+  });
   $('#kisa-destek-ac')?.addEventListener('click', () => kisaDestekBaslat(a, destekKontrol));
   const yzIstekCalistir = async tur => {
     const ciktiEl = $('#yz-hata-cikti');
@@ -2088,6 +2245,7 @@ function sonucuGoster(o, a, sesAc = true) {
   $('#kisisel-hata-konu')?.addEventListener('change', e => {
     const yeniKonu = e.target.value;
     if (!yeniKonu || !bm?.hataSinifDuzelt) return;
+    a.secilenHataKonu = yeniKonu;
     bm.hataSinifDuzelt({ id: a.kayitId, t: Date.now(), c: a.kart.id, i: a.oge?.id }, yeniKonu);
     toast('Hata sınıfı güncellendi');
   });
@@ -2135,13 +2293,19 @@ function kisiselProfilAl(zorla = false) {
   const atlamaSayi = Object.keys(durumYerel.atlananOneriler || {}).length;
   const simdi = Date.now();
   const bugunNo = bm.gunNoYerel?.(simdi) ?? 0;
-  const imza = `${D.kayitlar.length}:${D.sira.length}:${bugunNo}:${duzeltmeSayi}:${atlamaSayi}`;
-  if (!zorla && _kisiselProfilOnbellek.imza === imza && _kisiselProfilOnbellek.profil) {
-    return _kisiselProfilOnbellek.profil;
-  }
+  const olaySurum = bm.beceriOlaySurumu?.() ?? 0;
+  const beceriOlaylar = bm.beceriOlaylariOku?.() || [];
+  const sonOlayT = beceriOlaylar.length ? (beceriOlaylar[beceriOlaylar.length - 1]?.t ?? 0) : 0;
   const hikayeKayitlar = (() => {
     try { return JSON.parse(localStorage.getItem('sirpca-hikaye-defteri-v1') || '[]'); } catch { return []; }
   })();
+  const hikayeSayi = Array.isArray(hikayeKayitlar) ? hikayeKayitlar.length : 0;
+  const sonH = hikayeSayi ? hikayeKayitlar[hikayeSayi - 1] : null;
+  const sonHikaye = sonH ? `${sonH.d}|${sonH.t ?? sonH.g ?? ''}|${sonH.i ?? ''}|${sonH.ok ?? ''}` : '';
+  const imza = `${D.kayitlar.length}:${D.sira.length}:${bugunNo}:${duzeltmeSayi}:${atlamaSayi}:${olaySurum}:${beceriOlaylar.length}:${sonOlayT}:${hikayeSayi}:${sonHikaye}`;
+  if (!zorla && _kisiselProfilOnbellek.imza === imza && _kisiselProfilOnbellek.profil) {
+    return _kisiselProfilOnbellek.profil;
+  }
   const profil = bm.profilOlustur({
     kayitlar: D.kayitlar,
     durum: D,
@@ -2211,7 +2375,7 @@ function kisaDestekBaslat(asilAktif, kontrol) {
       const s = durum.ayirtSoru;
       $('#app').innerHTML = `<div class="panel kisa-destek" id="kisa-destek-kutu" data-adim="ayirt">
         <div class="row" style="justify-content:space-between;align-items:center">
-          <span class="badge">Kısa kontrol (ön koşul)</span>
+          <span class="chip">Kısa kontrol (ön koşul)</span>
           <button class="btn" id="destek-asil-don" type="button">Asıl göreve dön</button>
         </div>
         <p class="small muted">Bu hızlı soru, temel adımın mı yoksa yeni kuralın mı destekleneceğini seçer. FSRS kaydını değiştirmez.</p>
@@ -2227,13 +2391,29 @@ function kisaDestekBaslat(asilAktif, kontrol) {
           <div class="row" style="margin-top:10px">
             <input class="giris" id="destek-girdi" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="sr" placeholder="Sırpçasını yaz…" style="flex:1;min-width:200px">
             <button class="btn primary" id="destek-kontrol-btn" type="button">Kontrol et <kbd>Enter</kbd></button>
-          </div>`}
+          </div>
+          <div class="umlaut" aria-label="Sırpça özel harfler">${[...'čćšžđČĆŠŽĐ'].map(h => `<button type="button" data-destek-harf="${h}">${h}</button>`).join('')}</div>`}
       </div>`;
       $('#destek-asil-don')?.addEventListener('click', asilGoreveDon);
       const girdiEl = $('#destek-girdi');
+      document.querySelectorAll?.('[data-destek-harf]')?.forEach?.(btn => {
+        btn.addEventListener('click', () => {
+          if (!girdiEl) return;
+          const pos = girdiEl.selectionStart ?? girdiEl.value.length;
+          const son = girdiEl.selectionEnd ?? pos;
+          girdiEl.value = girdiEl.value.slice(0, pos) + btn.dataset.destekHarf + girdiEl.value.slice(son);
+          girdiEl.focus?.();
+          try { girdiEl.setSelectionRange?.(pos + 1, pos + 1); } catch {}
+        });
+      });
       girdiEl?.focus();
       const gonder = () => {
-        const res = bm.cevapKarsilastir(girdiEl?.value || '', s.beklenen);
+        let res = bm.cevapKarsilastir(girdiEl?.value || '', s.oge?.cevaplar || s.beklenen);
+        if (s.oge?.tip === 'bosluk' && !res?.dogru) {
+          const d = denetle(s.oge, girdiEl?.value || '');
+          if (['dogru', 'harf'].includes(d.kod)) res = { ...res, dogru: true, yakin: false };
+          else if (['isaretEksik', 'isaret'].includes(d.kod)) res = { ...res, dogru: false, yakin: true };
+        }
         durum.yanitlandi = true;
         durum.sonuc = res;
         durum.plan = bm.kisaDestekPlaniHazirla({
@@ -2275,7 +2455,7 @@ function kisaDestekBaslat(asilAktif, kontrol) {
         <div class="row" style="margin-top:12px">
           <button class="btn primary" id="destek-bitir-don" type="button">Asıl göreve dön <kbd>Enter</kbd></button>
         </div>` : `
-        <div class="kisa-destek-soru">${esc(curr.oge.soru)}</div>
+        <div class="kisa-destek-soru"${curr.oge.tip === 'bosluk' ? ' lang="sr"' : ''}>${esc(curr.oge.soru || curr.oge.iskelet || '')}</div>
         ${durum.yanitlandi ? `
           <div class="kisa-destek-sonuc ${durum.sonuc?.dogru ? 'ok' : 'bad'}">
             <b>${durum.sonuc?.dogru ? 'Doğru' : durum.sonuc?.yakin ? 'Neredeyse doğru (č/ć/š/ž/đ)' : 'Doğru biçim aşağıda'}</b>
@@ -2287,15 +2467,31 @@ function kisaDestekBaslat(asilAktif, kontrol) {
           <div class="row" style="margin-top:10px">
             <input class="giris" id="destek-girdi" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="sr" placeholder="Cevabı yaz…" style="flex:1;min-width:200px">
             <button class="btn primary" id="destek-kontrol-btn" type="button">Kontrol et <kbd>Enter</kbd></button>
-          </div>`}`}
+          </div>
+          <div class="umlaut" aria-label="Sırpça özel harfler">${[...'čćšžđČĆŠŽĐ'].map(h => `<button type="button" data-destek-harf="${h}">${h}</button>`).join('')}</div>`}`}
     </div>`;
     $('#destek-asil-don')?.addEventListener('click', asilGoreveDon);
     $('#destek-bitir-don')?.addEventListener('click', asilGoreveDon);
     $('#destek-bitir-don')?.focus();
     const gEl = $('#destek-girdi');
+    document.querySelectorAll?.('[data-destek-harf]')?.forEach?.(btn => {
+      btn.addEventListener('click', () => {
+        if (!gEl) return;
+        const pos = gEl.selectionStart ?? gEl.value.length;
+        const son = gEl.selectionEnd ?? pos;
+        gEl.value = gEl.value.slice(0, pos) + btn.dataset.destekHarf + gEl.value.slice(son);
+        gEl.focus?.();
+        try { gEl.setSelectionRange?.(pos + 1, pos + 1); } catch {}
+      });
+    });
     gEl?.focus();
     const yanitla = () => {
-      const r = bm.cevapKarsilastir(gEl?.value || '', curr.oge.cevaplar || curr.oge.cevap);
+      let r = bm.cevapKarsilastir(gEl?.value || '', curr.oge.cevaplar || curr.oge.cevap);
+      if (curr.oge.tip === 'bosluk' && !r?.dogru) {
+        const d = denetle(curr.oge, gEl?.value || '');
+        if (['dogru', 'harf'].includes(d.kod)) r = { ...r, dogru: true, yakin: false };
+        else if (['isaretEksik', 'isaret'].includes(d.kod)) r = { ...r, dogru: false, yakin: true };
+      }
       durum.yanitlandi = true;
       durum.sonuc = r;
       if (r.dogru) durum.dogruSayisi++;
@@ -2327,6 +2523,16 @@ function ekPratikSonucIsle(o, a) {
     o.gorulenIlkOge?.add?.(ilkAnahtar);
     o.yardimsizIlkToplam = (o.yardimsizIlkToplam || 0) + 1;
     if (a.sonuc?.kod === 'dogru') o.yardimsizIlkDogru = (o.yardimsizIlkDogru || 0) + 1;
+  }
+  if (a.aktifAdim?.adimTuru === 'aktarim' || a.aktifAdim?.adimTuru === 'kalicilik') {
+    const oKod = kod === 'dogru' ? 'dogru' : (['isaretEksik', 'isaret'].includes(kod) ? kod : 'yanlis');
+    globalThis.beceriMotoru?.beceriOlayiKaydet?.({
+      beceri: 'aktarim',
+      ok: oKod,
+      y: yardimsizMi ? 'yok' : (a.taslaCevaplandi ? 'tas' : 'ipucu'),
+      konuId: a.aktifAdim?.konuId || null,
+      kaynak: a.aktifAdim.adimTuru,
+    });
   }
   if (a.aktifAdim?.adimTuru === 'kalicilik' && a.aktifAdim.kalipAnahtar && globalThis.planlayiciMotor?.hataKalicilikSonucKaydet) {
     const sonucKod = a.sonuc?.kod === 'dogru' ? (yardimsizMi ? 'yardimsiz_dogru' : 'ipucuyla_dogru') : 'yanlis';
@@ -2444,7 +2650,7 @@ function soruyuBiliyorum(hedefKart = null, hedefOge = null) {
   const oge = hedefOge || a?.oge || o.benzer?.soru?.oge || o.secilen?.oge || ogeSec(kart);
   const kalanSayi = kalanOgeler(kart, true).filter(x => x.id !== oge.id).length;
   if (yanlisSonrasiOnayGerekliMi(a, kart) && typeof window.confirm === 'function') {
-    if (!window.confirm('Cevabı göremeden üretemedin. Yine de bu soruyu „biliyorum“ olarak havuzdan çıkarmak istiyor musun?')) return;
+    if (!window.confirm('Cevabı göremeden üretemedin. Yine de bu soruyu “biliyorum” olarak havuzdan çıkarmak istiyor musun?')) return;
   }
   if (a) a.puanlandi = true;
   o.uzat = false;
@@ -2528,11 +2734,11 @@ function zatenBiliyorum(hedefKart = null, hedefOge = null, secenek = {}) {
   if (hedefKart && !o.kuyruk.includes(kart)) return;
   if (yanlisSonrasiOnayGerekliMi(a, kart) && typeof window.confirm === 'function') {
     if (!window.confirm(kart.tur === 'kural'
-      ? `Cevabı göremeden üretemedin. „${kart.baslik}“ kural konusundaki tüm egzersizler (${kart.ogeler?.length || 0} soru) 1 yıl sonrasına ertelenecek. Emin misin?`
-      : 'Cevabı göremeden üretemedin. Yine de bu kartı „zaten biliyorum“ (1 yıl sonrasına) olarak kaydetmek istediğine emin misin?')) return;
+      ? `Cevabı göremeden üretemedin. “${kart.baslik}” kural konusundaki tüm egzersizler (${kart.ogeler?.length || 0} soru) 1 yıl sonrasına ertelenecek. Emin misin?`
+      : 'Cevabı göremeden üretemedin. Yine de bu kartı “zaten biliyorum” (1 yıl sonrasına) olarak kaydetmek istediğine emin misin?')) return;
   } else if (kart.tur === 'kural' && typeof window.confirm === 'function') {
     const sayi = kart.ogeler?.length || 0;
-    if (!window.confirm(`„${kart.baslik}“ kural konusundaki tüm egzersizler (${sayi} soru) 1 yıl sonrasına ertelenecek. Emin misin?`)) return;
+    if (!window.confirm(`“${kart.baslik}” kural konusundaki tüm egzersizler (${sayi} soru) 1 yıl sonrasına ertelenecek. Emin misin?`)) return;
   }
   if (a && a.kart === kart) a.puanlandi = true;
   o.uzat = false;
@@ -2572,7 +2778,7 @@ function zatenBiliyorum(hedefKart = null, hedefOge = null, secenek = {}) {
     o.toplam = o.yapilan + o.kuyruk.length;
     yarimOturumKaydet(o);
   }
-  toast(ikizKaydedildi ? 'Kart ve dikte/kalıp ikizi „zaten biliyorum“ olarak kaydedildi' : 'Kart „zaten biliyorum“ olarak kaydedildi');
+  toast(ikizKaydedildi ? 'Kart ve dikte/kalıp ikizi “zaten biliyorum” olarak kaydedildi' : 'Kart “zaten biliyorum” olarak kaydedildi');
   window.scrollTo(0, 0);
   kartGoster();
 }
@@ -2582,7 +2788,7 @@ function puanla(g) {
   const { maks: maksPuan, sebep: kilitSebep } = puanSiniri(a);
   if (g > maksPuan) {
     const mesaj = kilitSebep === 'bos' ? 'Boş cevaba İyi veya Kolay verilemez. Biliyorsan cevabı yazıp kontrol et.'
-      : kilitSebep === 'yanlis' ? 'Yanlış cevaba İyi veya Kolay verilemez. Cevabın doğruysa „Cevabım da doğru“ düğmesini kullan.'
+      : kilitSebep === 'yanlis' ? 'Yanlış cevaba İyi veya Kolay verilemez. Cevabın doğruysa “Cevabım da doğru” düğmesini kullan.'
       : kilitSebep === 'ipucu' ? 'İpucu kullanıldığı için en fazla Zor verilebilir.'
       : 'Kelime taşlarıyla cevaplandığı için Kolay verilemez.';
     return toast(mesaj, 3500);
@@ -2599,6 +2805,8 @@ function puanla(g) {
     eklenenIdler: [],
   };
   const kayit = kayitOlustur(a, g, simdiMs);
+  a.kayitId = kayit.id;
+  if (a.secilenHataKonu) globalThis.beceriMotoru?.hataSinifDuzelt?.(kayit, a.secilenHataKonu);
   o.geriAl.eklenenIdler.push(kayit.id);
   D.kayitlar.push(kayit);
   kayitUygula(kayit);
@@ -2759,15 +2967,37 @@ function oturumBitti() {
   if (o?.pratik) {
     const konular = [...o.pratik.hatalar].sort((a, b) => b[1] - a[1]).slice(0, 3);
     const yuzde = o.yapilan ? Math.round(100 * o.dogru / o.yapilan) : 0;
+    const uk = o.pratik.uniteKontrol;
+    let ukHtml = '';
+    if (uk) {
+      const oran = o.yapilan ? o.dogru / o.yapilan : 0;
+      const gecti = o.yapilan > 0 && oran >= 0.75;
+      try {
+        const ham = JSON.parse(globalThis.localStorage?.getItem?.('sirpca-unite-kontrol-v1') || '{}');
+        const mevcut = ham && typeof ham === 'object' ? ham : {};
+        mevcut[uk.uniteId] = { gecti, dogru: o.dogru, toplam: o.yapilan, tarih: new Date().toISOString() };
+        globalThis.localStorage?.setItem?.('sirpca-unite-kontrol-v1', JSON.stringify(mevcut));
+      } catch {}
+      globalThis.beceriMotoru?.beceriOlayiKaydet?.({
+        beceri: 'aktarim',
+        ok: gecti ? 'dogru' : 'yanlis',
+        y: 'yok',
+        konuId: null,
+        kaynak: 'unite_kontrol',
+      });
+      ukHtml = `<p class="small" style="margin:8px 0"><span class="chip ${gecti ? 'tamam' : ''}">${gecti ? 'Ünite kontrolü geçildi ✓' : 'Hedef %75 — tekrar deneyebilirsin'}</span></p>
+        <div class="kisa-destek-ilk" style="text-align:left"><b>İletişim görevi:</b> ${esc(uk.gorev)}</div>`;
+    }
     $('#app').innerHTML = `<div class="panel bitti">
       <h1 class="ekran-baslik">${esc(o.pratik.baslik)}</h1>
       <div class="bitti-ozet">
         <div><b>${o.dogru} / ${o.yapilan}</b><span>doğru cevap</span></div>
         <div><b>%${yuzde}</b><span>başarı oranı</span></div>
       </div>
+      ${ukHtml}
       ${konular.length ? `<p class="small muted">Yeniden bakabileceğin konular<br>${konular.map(([konu]) => esc(konu)).join('<br>')}</p>` : ''}
       <div class="row" style="justify-content:center">
-        ${o.pratik.donus !== 'ana' ? `<button class="btn" id="pratik-tekrar">${o.pratik.donus === 'ilerleme' ? 'İlerlemeye dön' : o.pratik.donus === 'studyo' ? 'Stüdyoya dön' : 'Konu seçimine dön'}</button>` : ''}
+        ${o.pratik.donus !== 'ana' ? `<button class="btn" id="pratik-tekrar">${o.pratik.donus === 'ilerleme' ? 'İlerlemeye dön' : o.pratik.donus === 'studyo' ? 'Stüdyoya dön' : o.pratik.donus === 'unite' ? 'Ünitelere dön' : 'Konu seçimine dön'}</button>` : ''}
         <button class="btn primary" id="ana">Bugün’e dön</button>
       </div>
     </div>`;
@@ -2882,6 +3112,7 @@ function sessizModAyarla(acik, secenek = {}) {
 }
 globalThis.varyantlar = varyantlar;
 globalThis.karsilastir = karsilastir;
+globalThis.uniteKontrolBaslat = uniteKontrolBaslat;
 globalThis.toast = toast;
 globalThis.sessizModMu = sessizModMu;
 globalThis.sessizModAyarla = sessizModAyarla;

@@ -1,10 +1,25 @@
 {
   "surum": 1,
   "kartlar": {
+    "unite-00:k:16zmpic": {
+      "c": "Čitam kratak srpski tekst svako jutro.",
+      "tr": "Her sabah kısa bir Sırpça metin okurum.",
+      "es": "čitati tekst"
+    },
+    "unite-00:k:1q51aep": {
+      "c": "To je netačno, pokušaj ponovo.",
+      "tr": "Bu yanlış, yeniden dene.",
+      "es": "netačno napisano"
+    },
     "unite-00:k:23982i": {
       "c": "Svaka greška pomaže da bolje naučimo pravilo.",
       "tr": "Her hata kuralı daha iyi öğrenmeye yardımcı olur.",
       "es": "napraviti grešku"
+    },
+    "unite-00:k:39j2ti": {
+      "c": "Odgovor je potpuno tačan i tačno napisan.",
+      "tr": "Cevap tamamen doğru ve doğru biçimde yazılmış.",
+      "es": "tačno tako"
     },
     "unite-00:k:bawlpy": {
       "c": "Pogledajte ovaj primer pre nego što odgovorite.",
@@ -21,10 +36,30 @@
       "tr": "Bu kısa alıştırma güne başlamak için harika.",
       "es": "uraditi vežbu"
     },
+    "unite-00:k:q6mjw": {
+      "c": "Nisam čuo dobro, recite ponovo.",
+      "tr": "İyi duymadım, tekrar söyleyin.",
+      "es": "pokušati ponovo"
+    },
     "unite-00:k:teaycn": {
       "c": "Ova srpska reč ima pet slova.",
       "tr": "Bu Sırpça kelimenin beş harfi var.",
       "es": "nova reč / naučiti reč"
+    },
+    "unite-00:k:ucd4c6": {
+      "c": "Ljudi u Beogradu često hodaju brzo.",
+      "tr": "Belgrad’daki insanlar sık sık hızlı yürür.",
+      "es": "govoriti brzo"
+    },
+    "unite-00:k:w2qj8p": {
+      "c": "Molim vas, govorite polako dok učim.",
+      "tr": "Lütfen ben öğrenirken yavaş konuşun.",
+      "es": "govoriti polako"
+    },
+    "unite-00:k:z24gai": {
+      "c": "Svako slovo ima jedan jasan glas u govoru.",
+      "tr": "Her harfin konuşmada tek bir net sesi vardır.",
+      "es": "tih / jak glas"
     },
     "unite-01:k:10w7o48": {
       "c": "Turska je prelepa zemlja sa bogatom istorijom.",
@@ -36,15 +71,70 @@
       "tr": "Benim adım Enes ve İstanbul’dan geliyorum.",
       "es": "ime i prezime"
     },
+    "unite-01:k:11sz3tl": {
+      "c": "Italija je blizu i tamo je hrana odlična.",
+      "tr": "İtalya yakın ve orada yemekler harika.",
+      "es": "u Italiji"
+    },
+    "unite-01:k:154qx4h": {
+      "c": "Nastavnica nam svake nedelje daje novu vežbu.",
+      "tr": "Kadın öğretmenimiz bize her hafta yeni bir alıştırma verir.",
+      "es": "dobra nastavnica"
+    },
+    "unite-01:k:17jmw5t": {
+      "c": "Beograd leži na ušću Save u Dunav.",
+      "tr": "Belgrad, Sava’nın Tuna’ya döküldüğü yerde kuruludur.",
+      "es": "u Beogradu"
+    },
     "unite-01:k:18a8ie1": {
       "c": "Beograd je veliki grad na dve reke.",
       "tr": "Belgrad iki nehir üzerinde kurulu büyük bir şehirdir.",
       "es": "glavni grad / centar grada"
     },
+    "unite-01:k:19w4lv3": {
+      "c": "To je jedna važna stvar koju treba zapamtiti.",
+      "tr": "Bu, akılda tutulması gereken önemli bir şey.",
+      "es": "važna stvar"
+    },
+    "unite-01:k:1ber98p": {
+      "c": "Nije lako učiti novi jezik, ali je veoma zabavno.",
+      "tr": "Yeni bir dil öğrenmek kolay değil ama çok eğlenceli.",
+      "es": "učiti jezik"
+    },
+    "unite-01:k:1ejgzoj": {
+      "c": "Ona uči srpski i govori veoma dobro.",
+      "tr": "O Sırpça öğreniyor ve çok iyi konuşuyor.",
+      "es": "ona je"
+    },
     "unite-01:k:1ekur60": {
       "c": "Imam još jedno kratko pitanje za profesora.",
       "tr": "Profesöre bir kısa sorum daha var.",
       "es": "postaviti pitanje"
+    },
+    "unite-01:k:1f1xbr1": {
+      "c": "Odakle si i koliko dugo živiš ovde?",
+      "tr": "Nerelisin ve ne zamandır burada yaşıyorsun?",
+      "es": "odakle si"
+    },
+    "unite-01:k:1f5reaj": {
+      "c": "Važno je biti strpljiv dok učiš novi jezik.",
+      "tr": "Yeni bir dil öğrenirken sabırlı olmak önemlidir.",
+      "es": "biti kod kuće"
+    },
+    "unite-01:k:1f69yy7": {
+      "c": "Moj stari drug iz detinjstva živi u Nišu.",
+      "tr": "Çocukluktan eski arkadaşım Niš’te yaşıyor.",
+      "es": "stari drug"
+    },
+    "unite-01:k:1fsdnfx": {
+      "c": "Hvala na pitanju, danas sam veoma dobro.",
+      "tr": "Sorduğun için sağ ol, bugün çok iyiyim.",
+      "es": "dobro sam"
+    },
+    "unite-01:k:1ifbfe5": {
+      "c": "Ovo je moje mesto, ono je slobodno.",
+      "tr": "Burası benim yerim, orası boş.",
+      "es": "ono je"
     },
     "unite-01:k:1jvff2j": {
       "c": "Padala je kiša, pa opet nosim kišobran.",
@@ -71,6 +161,21 @@
       "tr": "Ben bankada çalışıyorum, kardeşim ise Belgrad'da okuyor.",
       "es": "..., a ..."
     },
+    "unite-01:k:1ru880": {
+      "c": "Sada mnogo bolje razumem kad ljudi govore sporo.",
+      "tr": "İnsanlar yavaş konuştuğunda artık çok daha iyi anlıyorum.",
+      "es": "razumeti pitanje"
+    },
+    "unite-01:k:1skcoj6": {
+      "c": "Naš nastavnik uvek jasno objašnjava gramatiku.",
+      "tr": "Öğretmenimiz dil bilgisini her zaman açıkça anlatır.",
+      "es": "nastavnik srpskog"
+    },
+    "unite-01:k:1tdi2ry": {
+      "c": "Govorim samo malo srpski, ali učim brzo.",
+      "tr": "Sadece biraz Sırpça konuşuyorum ama hızlı öğreniyorum.",
+      "es": "samo malo"
+    },
     "unite-01:k:1thtbr8": {
       "c": "Pijem kafu i čitam jutarnje novine.",
       "tr": "Kahve içiyorum ve sabah gazetesini okuyorum.",
@@ -80,6 +185,51 @@
       "c": "Moj prijatelj takođe živi u centru grada.",
       "tr": "Arkadaşım da şehir merkezinde yaşıyor.",
       "es": "takođe želim"
+    },
+    "unite-01:k:1v77xyr": {
+      "c": "Večeras ćemo dugo pričati uz kafu.",
+      "tr": "Bu akşam kahve eşliğinde uzun uzun sohbet edeceğiz.",
+      "es": "pričati sa prijateljem"
+    },
+    "unite-01:k:1x3j4": {
+      "c": "Marko je student prve godine na fakultetu.",
+      "tr": "Marko fakültede birinci sınıf öğrencisidir.",
+      "es": "dobar student"
+    },
+    "unite-01:k:1y3ejj1": {
+      "c": "Svakog dana učim srpski uz kratke dijaloge.",
+      "tr": "Her gün kısa diyaloglarla Sırpça öğreniyorum.",
+      "es": "govoriti srpski"
+    },
+    "unite-01:k:2njbcd": {
+      "c": "Ti učiš srpski, a isto tako i moj brat.",
+      "tr": "Sen Sırpça öğreniyorsun, kardeşim de aynı şekilde.",
+      "es": "isto tako"
+    },
+    "unite-01:k:2vwrs6": {
+      "c": "Ova lekcija je jako korisna za početnike.",
+      "tr": "Bu ders yeni başlayanlar için çok yararlı.",
+      "es": "jako dobro"
+    },
+    "unite-01:k:4mhkge": {
+      "c": "Volim da govorim sa ljudima na ulici.",
+      "tr": "Sokaktaki insanlarla konuşmayı severim.",
+      "es": "govoriti srpski"
+    },
+    "unite-01:k:6156uh": {
+      "c": "Engleska ima mnogo starih univerziteta.",
+      "tr": "İngiltere’de birçok eski üniversite vardır.",
+      "es": "u Engleskoj"
+    },
+    "unite-01:k:7dv58d": {
+      "c": "Nemačka je poznata po čistim vozovima.",
+      "tr": "Almanya temiz trenleriyle tanınır.",
+      "es": "iz Nemačke"
+    },
+    "unite-01:k:8920e9": {
+      "c": "Mnogi mladi u Srbiji govore engleski veoma dobro.",
+      "tr": "Sırbistan’daki pek çok genç İngilizceyi çok iyi konuşur.",
+      "es": "učiti engleski"
     },
     "unite-01:k:8hj2kr": {
       "c": "Zbogom, prijatelju, vidimo se sledeće godine!",
@@ -91,10 +241,50 @@
       "tr": "Yarın sana bununla ilgili tüm gerçeği söyleyeceğim.",
       "es": "kazati istinu"
     },
+    "unite-01:k:ageljf": {
+      "c": "Milica je studentkinja iz Novog Sada.",
+      "tr": "Milica Novi Sad’dan bir üniversite öğrencisidir.",
+      "es": "mlada studentkinja"
+    },
+    "unite-01:k:bbak4z": {
+      "c": "Kako se kaže ova reč na srpskom?",
+      "tr": "Bu kelime Sırpçada nasıl söylenir?",
+      "es": "kako si"
+    },
     "unite-01:k:d5c6vr": {
       "c": "Kakav film želiš da gledamo večeras?",
       "tr": "Bu akşam nasıl bir film izlemek istiyorsun?",
       "es": "kakav dan"
+    },
+    "unite-01:k:ds8sln": {
+      "c": "Šta želiš da piješ u ovom kafiću?",
+      "tr": "Bu kafede ne içmek istersin?",
+      "es": "šta radiš"
+    },
+    "unite-01:k:gmr3ws": {
+      "c": "Srbija je zemlja sa lepim gradovima i rekama.",
+      "tr": "Sırbistan güzel şehirleri ve nehirleri olan bir ülkedir.",
+      "es": "u Srbiji"
+    },
+    "unite-01:k:gq77j4": {
+      "c": "Vi ste uvek veoma ljubazni prema nama.",
+      "tr": "Siz bize karşı her zaman çok naziksiniz.",
+      "es": "vi ste"
+    },
+    "unite-01:k:hj04ef": {
+      "c": "Istanbul je ogroman grad između dva kontinenta.",
+      "tr": "İstanbul iki kıta arasında devasa bir şehirdir.",
+      "es": "iz Istanbula"
+    },
+    "unite-01:k:htzbb2": {
+      "c": "Ti si moj dobar prijatelj iz škole.",
+      "tr": "Sen okuldan iyi arkadaşımsın.",
+      "es": "ti si"
+    },
+    "unite-01:k:idmulb": {
+      "c": "Ko dolazi večeras kod nas na večeru?",
+      "tr": "Bu akşam bize akşam yemeğine kim geliyor?",
+      "es": "ko je to"
     },
     "unite-01:k:jra9cj": {
       "c": "Sreo sam starog poznanika na autobuskoj stanici.",
@@ -116,15 +306,75 @@
       "tr": "Kız arkadaşım Ana bugün Belgrad'a geliyor.",
       "es": "najbolja drugarica"
     },
+    "unite-01:k:og4p5i": {
+      "c": "Da, potpuno sam spreman za novi čas.",
+      "tr": "Evet, yeni ders için tamamen hazırım.",
+      "es": "da, naravno"
+    },
+    "unite-01:k:oh4ncs": {
+      "c": "Ne znam tačan odgovor, ali ću proveriti.",
+      "tr": "Kesin cevabı bilmiyorum ama kontrol edeceğim.",
+      "es": "ne znam"
+    },
+    "unite-01:k:pkre0z": {
+      "c": "Mi smo studenti i učimo zajedno.",
+      "tr": "Biz öğrenciyiz ve birlikte çalışıyoruz.",
+      "es": "mi smo"
+    },
     "unite-01:k:qi9pf2": {
       "c": "Oprostite, gde se nalazi najbliža apoteka?",
       "tr": "Affedersiniz, en yakın eczane nerede?",
       "es": "oprostite na smetnji"
     },
+    "unite-01:k:qtrbxv": {
+      "c": "Oni su iz Turske i žive u Novom Sadu.",
+      "tr": "Onlar Türkiyeli ve Novi Sad’da yaşıyorlar.",
+      "es": "oni su"
+    },
+    "unite-01:k:qyxx3k": {
+      "c": "On živi u Beogradu i radi kao inženjer.",
+      "tr": "O Belgrad’da yaşıyor ve mühendis olarak çalışıyor.",
+      "es": "on je"
+    },
+    "unite-01:k:reju2m": {
+      "c": "Živeli za naš novi početak u Beogradu!",
+      "tr": "Belgrad’daki yeni başlangıcımıza şerefe!",
+      "es": "živeli, prijatelju"
+    },
+    "unite-01:k:u19b84": {
+      "c": "Ja sam Enes i učim srpski jezik.",
+      "tr": "Ben Enes ve Sırpça öğreniyorum.",
+      "es": "ja sam"
+    },
+    "unite-01:k:ut0xed": {
+      "c": "Turska ima prelepu obalu i bogatu kuhinju.",
+      "tr": "Türkiye çok güzel bir kıyıya ve zengin mutfağa sahiptir.",
+      "es": "iz Turske"
+    },
     "unite-01:k:vytm3r": {
       "c": "Dobrodošao u naš novi dom u Beogradu!",
       "tr": "Belgrad'daki yeni evimize hoş geldin!",
       "es": "dobrodošao kući"
+    },
+    "unite-01:k:w1ed6y": {
+      "c": "Slobodno me pitaj ako nešto nije jasno.",
+      "tr": "Bir şey açık değilse bana rahatça sor.",
+      "es": "pitati za pomoć"
+    },
+    "unite-01:k:x0xqy5": {
+      "c": "Moj maternji jezik je turski.",
+      "tr": "Ana dilim Türkçedir.",
+      "es": "turski jezik"
+    },
+    "unite-02:k:1072129": {
+      "c": "Naš komšija je veoma ljubazan i tih čovek.",
+      "tr": "Komşumuz çok nazik ve sakin bir adam.",
+      "es": "dobar komšija"
+    },
+    "unite-02:k:108k3zw": {
+      "c": "Oboje dece voli da pliva leti.",
+      "tr": "İki çocuk da yazın yüzmeyi sever.",
+      "es": "oboje dece"
     },
     "unite-02:k:10fti3p": {
       "c": "Beba mirno spava u svojoj sobi.",
@@ -135,6 +385,11 @@
       "c": "Jedan momak čeka ispred ulaza zgrade.",
       "tr": "Bir delikanlı binanın girişinde bekliyor.",
       "es": "fin momak"
+    },
+    "unite-02:k:1210eit": {
+      "c": "Svako dete voli da se igra u parku.",
+      "tr": "Her çocuk parkta oynamayı sever.",
+      "es": "malo dete"
     },
     "unite-02:k:15pmw39": {
       "c": "Lako je zaljubiti se u stari deo Beograda.",
@@ -151,6 +406,21 @@
       "tr": "Kadın şahit yeni evli çifte güzel bir hediye hazırladı.",
       "es": "naša kuma"
     },
+    "unite-02:k:1912xzr": {
+      "c": "Njihov stan je na trećem spratu.",
+      "tr": "Onların dairesi üçüncü katta.",
+      "es": "njihov stan"
+    },
+    "unite-02:k:19ep66l": {
+      "c": "Danas nemam mnogo slobodnog vremena.",
+      "tr": "Bugün fazla boş vaktim yok.",
+      "es": "nemati vremena"
+    },
+    "unite-02:k:19r6eqx": {
+      "c": "Moj deda voli da šeta pored reke.",
+      "tr": "Dedem nehir kenarında yürümeyi sever.",
+      "es": "moj deda"
+    },
     "unite-02:k:1a56qvn": {
       "c": "Njen suprug radi kao arhitekta u Novom Sadu.",
       "tr": "Eşi Novi Sad'da mimar olarak çalışıyor.",
@@ -166,15 +436,65 @@
       "tr": "On yıllık evlilikten sonra boşanmak kolay değil.",
       "es": "razvesti se od"
     },
+    "unite-02:k:1e5m40v": {
+      "c": "Moj brat je još mlad i studira u Beogradu.",
+      "tr": "Erkek kardeşim hâlâ genç ve Belgrad’da okuyor.",
+      "es": "mlad čovek"
+    },
+    "unite-02:k:1eamudj": {
+      "c": "Naš grad ima mnogo lepih parkova.",
+      "tr": "Bizim şehrimizde çok güzel parklar var.",
+      "es": "naš grad"
+    },
     "unite-02:k:1f0fayr": {
       "c": "Imam mlađu sestru koja studira u Novom Sadu.",
       "tr": "Novi Sad’da okuyan küçük bir kız kardeşim var.",
       "es": "starija / mlađa sestra"
     },
+    "unite-02:k:1fmbmiy": {
+      "c": "U centru postoji jedan mali tihi kafić.",
+      "tr": "Merkezde küçük ve sakin bir kafe var.",
+      "es": "mali korak"
+    },
     "unite-02:k:1h4b2t2": {
       "c": "Njegova supruga predaje engleski u osnovnoj školi.",
       "tr": "Eşi ilkokulda İngilizce öğretiyor.",
       "es": "buduća supruga"
+    },
+    "unite-02:k:1hpvm55": {
+      "c": "Mama uvek pravi najbolju supu nedeljom.",
+      "tr": "Annem pazar günleri hep en iyi çorbayı yapar.",
+      "es": "moja mama"
+    },
+    "unite-02:k:1khraf6": {
+      "c": "Danas je veoma lep i sunčan dan.",
+      "tr": "Bugün çok güzel ve güneşli bir gün.",
+      "es": "lep dan"
+    },
+    "unite-02:k:1l3rz35": {
+      "c": "Ovaj restoran služi domaću hranu.",
+      "tr": "Bu restoran ev yemekleri sunar.",
+      "es": "ovaj dan"
+    },
+    "unite-02:k:1l8r0vl": {
+      "c": "Moj stariji brat živi u Nemačkoj.",
+      "tr": "Büyük erkek kardeşim Almanya’da yaşıyor.",
+      "es": "stariji brat"
+    },
+    "unite-02:k:1mf2yfo": {
+      "c": "Ovo je njen kaput i njena torba.",
+      "tr": "Bu onun paltosu ve onun çantası.",
+      "es": "njena torba"
+    },
+    "unite-02:k:1oco8q3": {
+      "c": "Njen muž radi u jednoj banci u centru.",
+      "tr": "Onun kocası merkezdeki bir bankada çalışıyor.",
+      "es": "muž i žena"
+    },
+    "unite-02:k:1q5gps0": {
+      "c": "Imamo velik stan sa dva balkona.",
+      "tr": "İki balkonlu büyük bir dairemiz var.",
+      "es": "veliki grad"
     },
     "unite-02:k:1q7cpcd": {
       "c": "Njihov sin ide u osnovnu školu.",
@@ -190,6 +510,11 @@
       "c": "Moj unuk kreće u prvi razred ove jeseni.",
       "tr": "Erkek torunum bu sonbahar birinci sınıfa başlıyor.",
       "es": "mali unuk"
+    },
+    "unite-02:k:1x1ytnw": {
+      "c": "Moj kolega je oženjen i ima dvoje dece.",
+      "tr": "İş arkadaşım evli ve iki çocuğu var.",
+      "es": "biti oženjen"
     },
     "unite-02:k:1xcpykd": {
       "c": "Naša ćerka uči dva strana jezika.",
@@ -221,6 +546,11 @@
       "tr": "Kayınpederim bizi hafta sonu dağa davet etti.",
       "es": "tast i tašta"
     },
+    "unite-02:k:3ycr6d": {
+      "c": "Moj tata pije crnu kafu svako jutro.",
+      "tr": "Babam her sabah sade kahve içer.",
+      "es": "moj tata"
+    },
     "unite-02:k:4f0lxs": {
       "c": "Ne budi budala, uzmi jaknu jer je hladno!",
       "tr": "Aptallık etme, hava soğuk, ceketini al!",
@@ -230,6 +560,16 @@
       "c": "Ujna radi kao medicinska sestra u domu zdravlja.",
       "tr": "Yengem (dayı karısı) sağlık ocağında hemşire olarak çalışıyor.",
       "es": "ujak i ujna"
+    },
+    "unite-02:k:57iz1y": {
+      "c": "Svakog jutra idemo istim autobusom na posao.",
+      "tr": "Her sabah işe aynı otobüsle gideriz.",
+      "es": "isti problem"
+    },
+    "unite-02:k:79f8rj": {
+      "c": "Hvala na pomoći, vaš savet je koristan.",
+      "tr": "Yardım için teşekkürler, tavsiyeniz yararlı.",
+      "es": "vaš odgovor"
     },
     "unite-02:k:7pzctq": {
       "c": "Umio je lice hladnom vodom rano ujutru.",
@@ -271,6 +611,11 @@
       "tr": "Bu, tüm restorandaki tek boş masa.",
       "es": "jedini sin"
     },
+    "unite-02:k:d91wnz": {
+      "c": "U starom gradu ulice su uske i mirne.",
+      "tr": "Eski şehirde sokaklar dar ve sakindir.",
+      "es": "stari prijatelj"
+    },
     "unite-02:k:drpbyk": {
       "c": "Svake nedelje idem kod bake na ručak.",
       "tr": "Her pazar büyükanneme öğle yemeğine giderim.",
@@ -291,10 +636,25 @@
       "tr": "O genç kız kafede kitap okuyor.",
       "es": "mlada devojka"
     },
+    "unite-02:k:ftut9l": {
+      "c": "Komšinica nam često donosi sveže jabuke.",
+      "tr": "Kadın komşumuz bize sık sık taze elma getirir.",
+      "es": "ljubazna komšinica"
+    },
+    "unite-02:k:gy9o0t": {
+      "c": "Moja prijateljica Ana dolazi sutra u posetu.",
+      "tr": "Arkadaşım Ana yarın ziyarete geliyor.",
+      "es": "dobra prijateljica"
+    },
     "unite-02:k:h48udt": {
       "c": "Moja baba pravi najbolju pitu na svetu.",
       "tr": "Büyükannem dünyanın en iyi böreğini yapıyor.",
       "es": "baka / baba i deda"
+    },
+    "unite-02:k:k35rqd": {
+      "c": "Ta žena je profesorka u našoj školi.",
+      "tr": "O kadın bizim okulumuzda öğretmen.",
+      "es": "mlada žena"
     },
     "unite-02:k:lboyef": {
       "c": "Venčanje moje sestre biće u subotu popodne.",
@@ -316,6 +676,11 @@
       "tr": "En iyi arkadaşım düğünde nikâh şahidimiz olacak.",
       "es": "kum na venčanju"
     },
+    "unite-02:k:nq531c": {
+      "c": "Moji roditelji žive blizu mora u Turskoj.",
+      "tr": "Ebeveynlerim Türkiye’de deniz kenarında yaşıyor.",
+      "es": "moji roditelji"
+    },
     "unite-02:k:o3xvtv": {
       "c": "Moj svekar voli da igra šah posle večere.",
       "tr": "Kayınpederim akşam yemeğinden sonra satranç oynamayı sever.",
@@ -335,6 +700,16 @@
       "c": "Moj stariji brat radi kao lekar u bolnici.",
       "tr": "Ağabeyim hastanede doktor olarak çalışıyor.",
       "es": "stariji / mlađi brat"
+    },
+    "unite-02:k:sosyh6": {
+      "c": "To je njegov telefon na stolu.",
+      "tr": "Masadaki onun telefonu.",
+      "es": "njegov posao"
+    },
+    "unite-02:k:tax4ne": {
+      "c": "Da li je ovo tvoja nova knjiga?",
+      "tr": "Bu senin yeni kitabın mı?",
+      "es": "tvoj prijatelj"
     },
     "unite-02:k:tp12x": {
       "c": "Njen verenik radi u jednoj beogradskoj firmi.",
@@ -361,40 +736,145 @@
       "tr": "Nişanlısı Niş'te tıp okuyor.",
       "es": "moja verenica"
     },
+    "unite-02:k:x289mx": {
+      "c": "Moja mlađa sestra ide u srednju školu.",
+      "tr": "Küçük kız kardeşim liseye gidiyor.",
+      "es": "mlađa sestra"
+    },
+    "unite-02:k:x9ih6p": {
+      "c": "Ovo je moj stan i moja omiljena soba.",
+      "tr": "Burası benim dairem ve en sevdiğim odam.",
+      "es": "moj brat"
+    },
     "unite-02:k:yg0lw4": {
       "c": "Moja porodica živi u mirnom delu grada.",
       "tr": "Ailem şehrin sakin bir bölgesinde yaşıyor.",
       "es": "velika / mala porodica"
+    },
+    "unite-03:k:12k3cs4": {
+      "c": "Svaki dan učim u šest sati uveče.",
+      "tr": "Her gün akşam saat altıda çalışırım.",
+      "es": "šest meseci"
+    },
+    "unite-03:k:12ndzs1": {
+      "c": "U utorak imam čas srpskog jezika uveče.",
+      "tr": "Salı akşamı Sırpça dersim var.",
+      "es": "u utorak"
+    },
+    "unite-03:k:130szoh": {
+      "c": "Na trgu je bilo više od stotina ljudi.",
+      "tr": "Meydanda yüzlerce insan vardı.",
+      "es": "stotina ljudi"
+    },
+    "unite-03:k:150b1pa": {
+      "c": "Juče sam ceo dan radio kod kuće.",
+      "tr": "Dün bütün gün evde çalıştım.",
+      "es": "juče uveče"
     },
     "unite-03:k:156zz1n": {
       "c": "Oktobar ima lepe zlatne boje u parku.",
       "tr": "Ekimde parkta güzel altın renkler olur.",
       "es": "krajem oktobra"
     },
+    "unite-03:k:15k591u": {
+      "c": "Stanica je deset minuta peške odavde.",
+      "tr": "Durak buradan yürüyerek on dakika.",
+      "es": "deset minuta"
+    },
     "unite-03:k:15kypp2": {
       "c": "Do aerodroma ima još sedamdeset kilometara.",
       "tr": "Havalimanına daha yetmiş kilometre var.",
       "es": "sedamdeset godina"
+    },
+    "unite-03:k:16bd6as": {
+      "c": "Za ovu knjigu dovoljna je jedna hiljada dinara.",
+      "tr": "Bu kitap için bin dinar yeterli.",
+      "es": "hiljadu dinara"
+    },
+    "unite-03:k:17be7z2": {
+      "c": "Na stolu su tri nove knjige.",
+      "tr": "Masada üç yeni kitap var.",
+      "es": "tri dana"
     },
     "unite-03:k:18e9mat": {
       "c": "Naš tramvaj stiže za tačno trinaest minuta.",
       "tr": "Tramvayımız tam on üç dakika içinde geliyor.",
       "es": "trinaest sati"
     },
+    "unite-03:k:1a0zbe8": {
+      "c": "U ponedeljak počinje nova radna nedelja.",
+      "tr": "Pazartesi günü yeni iş haftası başlıyor.",
+      "es": "u ponedeljak"
+    },
     "unite-03:k:1c9nke0": {
       "c": "Februar je najkraći mesec u celoj godini.",
       "tr": "Şubat tüm yılın en kısa ayıdır.",
       "es": "u februaru"
+    },
+    "unite-03:k:1cqd9oh": {
+      "c": "Nedelja ima sedam dana od ponedeljka do nedelje.",
+      "tr": "Bir hafta pazartesiden pazara yedi gündür.",
+      "es": "sedam dana"
+    },
+    "unite-03:k:1ds5lkd": {
+      "c": "U sobi postoje četiri stolice oko stola.",
+      "tr": "Odada masanın etrafında dört sandalye var.",
+      "es": "četiri osobe"
+    },
+    "unite-03:k:1eset76": {
+      "c": "Petak je moj omiljeni dan u nedelji.",
+      "tr": "Cuma haftanın en sevdiğim günüdür.",
+      "es": "u petak"
+    },
+    "unite-03:k:1gtfyqr": {
+      "c": "Sada nemam vremena, ali mogu kasnije.",
+      "tr": "Şimdi vaktim yok ama daha sonra yapabilirim.",
+      "es": "odmah sada"
+    },
+    "unite-03:k:1gyw3ha": {
+      "c": "Imamo sastanak u jedanaest sati pre podne.",
+      "tr": "Öğleden önce saat on birde toplantımız var.",
+      "es": "u jedanaest sati"
+    },
+    "unite-03:k:1h2sx5j": {
+      "c": "Karta za koncert košta sto dinara manje.",
+      "tr": "Konser bileti yüz dinar daha az tutuyor.",
+      "es": "sto dinara"
+    },
+    "unite-03:k:1inj9qo": {
+      "c": "Sreda je sredina nedelje i tada radim od kuće.",
+      "tr": "Çarşamba haftanın ortası ve o gün evden çalışıyorum.",
+      "es": "u sredu"
+    },
+    "unite-03:k:1ksh670": {
+      "c": "Imam slobodan termin sutra u deset sati.",
+      "tr": "Yarın saat onda boş bir randevu saatim var.",
+      "es": "slobodan termin"
+    },
+    "unite-03:k:1n35aog": {
+      "c": "Moj stan je na drugom spratu zgrade.",
+      "tr": "Dairem binanın ikinci katında.",
+      "es": "drugi sprat"
     },
     "unite-03:k:1nep8t3": {
       "c": "Imam sastanak za jedan sat u centru.",
       "tr": "Bir saat sonra merkezde toplantım var.",
       "es": "za jedan sat / tačno u sat"
     },
+    "unite-03:k:1nl7jy5": {
+      "c": "U subotu ujutru idem na pijacu Kalenić.",
+      "tr": "Cumartesi sabahı Kalenić pazarına gidiyorum.",
+      "es": "u subotu"
+    },
     "unite-03:k:1q2ts7w": {
       "c": "Jul je najtopliji mesec na moru.",
       "tr": "Temmuz denizde en sıcak aydır.",
       "es": "sredinom jula"
+    },
+    "unite-03:k:1qaaqni": {
+      "c": "Ovo je treći put da posećujem Kalemegdan.",
+      "tr": "Kalemegdan’ı üçüncü kez ziyaret ediyorum.",
+      "es": "treći put"
     },
     "unite-03:k:1qmszlu": {
       "c": "Jun je vreme kada studenti polažu ispite.",
@@ -416,10 +896,35 @@
       "tr": "Mayıs genellikle sıcak ve güneşli bir aydır.",
       "es": "Prvi maj"
     },
+    "unite-03:k:1ry7i3x": {
+      "c": "Mart donosi toplije dane i više sunca.",
+      "tr": "Mart ayı daha sıcak günler ve daha çok güneş getirir.",
+      "es": "u martu"
+    },
+    "unite-03:k:1s3an93": {
+      "c": "Svakog jutra trčim trideset minuta u parku.",
+      "tr": "Her sabah parkta otuz dakika koşarım.",
+      "es": "trideset minuta"
+    },
+    "unite-03:k:1sgh6oa": {
+      "c": "Juče je padao sneg ceo dan u gradu.",
+      "tr": "Dün şehirde bütün gün kar yağdı.",
+      "es": "ceo dan"
+    },
     "unite-03:k:1soljne": {
       "c": "Moja baka ima osamdeset godina i odlično se oseća.",
       "tr": "Büyükannem seksen yaşında ve kendini harika hissediyor.",
       "es": "osamdeset procenata"
+    },
+    "unite-03:k:1tuf02w": {
+      "c": "Svaki dan vežbam govor dvadeset minuta.",
+      "tr": "Her gün yirmi dakika konuşma çalışıyorum.",
+      "es": "lep dan"
+    },
+    "unite-03:k:1tzetz1": {
+      "c": "Prodavnica radi do devet sati uveče.",
+      "tr": "Mağaza akşam saat dokuza kadar açık.",
+      "es": "devet sati"
     },
     "unite-03:k:1uz0260": {
       "c": "Moj mlađi brat sada ima osamnaest godina.",
@@ -431,10 +936,25 @@
       "tr": "Nisanda Belgrad'ın dört bir yanındaki parklar çiçek açar.",
       "es": "u aprilu"
     },
+    "unite-03:k:1vw8zcz": {
+      "c": "Imam samo jedan slobodan sat pre ručka.",
+      "tr": "Öğle yemeğinden önce sadece bir boş saatim var.",
+      "es": "jedan dan"
+    },
     "unite-03:k:1vz0ely": {
       "c": "Autobus stiže za pet minuta na stanicu.",
       "tr": "Otobüs beş dakika içinde durağa varıyor.",
       "es": "za pet minuta"
+    },
+    "unite-03:k:1w9tavc": {
+      "c": "Danas je sunčano i toplo za šetnju.",
+      "tr": "Bugün yürüyüş için güneşli ve ılık.",
+      "es": "danas ujutru"
+    },
+    "unite-03:k:1xyzmsa": {
+      "c": "Naručio sam dva čaja i jednu vodu.",
+      "tr": "İki çay ve bir su sipariş ettim.",
+      "es": "dva puta"
     },
     "unite-03:k:1ymf100": {
       "c": "Sledeće nedelje putujemo na kratak odmor.",
@@ -446,20 +966,90 @@
       "tr": "İlk karşılaşmamızdan bu yana tam bir on yıl geçti.",
       "es": "cela decenija"
     },
+    "unite-03:k:27oqr0": {
+      "c": "U sobi je bilo četrnaest studenata na času.",
+      "tr": "Derste odada on dört öğrenci vardı.",
+      "es": "četrnaest dana"
+    },
+    "unite-03:k:3zmv23": {
+      "c": "Do aerodroma treba oko dvadeset minuta autom.",
+      "tr": "Havalimanına arabayla yaklaşık yirmi dakika sürer.",
+      "es": "dvadeset dinara"
+    },
     "unite-03:k:467xaa": {
       "c": "Decembar je hladan, ali grad lepo sija.",
       "tr": "Aralık soğuktur ama şehir güzelce ışıldar.",
       "es": "u decembru"
+    },
+    "unite-03:k:4fcll1": {
+      "c": "Čekam autobus već petnaest minuta na stanici.",
+      "tr": "Durakta on beş dakikadır otobüs bekliyorum.",
+      "es": "petnaest minuta"
+    },
+    "unite-03:k:51uaeb": {
+      "c": "Kada počinje tvoj čas srpskog jezika?",
+      "tr": "Sırpça dersin ne zaman başlıyor?",
+      "es": "kada počinje"
     },
     "unite-03:k:5ir6qo": {
       "c": "Put do centra traje otprilike dvadeset minuta.",
       "tr": "Merkeze yolculuk yaklaşık yirmi dakika sürüyor.",
       "es": "otprilike pola sata"
     },
+    "unite-03:k:68lh5k": {
+      "c": "Ovaj džemper je na popustu za devedeset evra.",
+      "tr": "Bu kazak indirimde doksan avro.",
+      "es": "devedeset posto"
+    },
     "unite-03:k:6isexo": {
       "c": "Septembar donosi početak nove školske godine.",
       "tr": "Eylül yeni eğitim yılının başlangıcını getirir.",
       "es": "u septembru"
+    },
+    "unite-03:k:8i7vhe": {
+      "c": "Uvek imam vreme za dobru knjigu uveče.",
+      "tr": "Akşamları iyi bir kitap için her zaman vaktim vardır.",
+      "es": "slobodno vreme"
+    },
+    "unite-03:k:8v49o6": {
+      "c": "Čas traje četrdeset pet minuta bez pauze.",
+      "tr": "Ders molasız kırk beş dakika sürer.",
+      "es": "četrdeset minuta"
+    },
+    "unite-03:k:95r4x2": {
+      "c": "Koji autobus ide direktno do centra grada?",
+      "tr": "Şehir merkezine doğrudan hangi otobüs gider?",
+      "es": "koji dan"
+    },
+    "unite-03:k:9e8vgt": {
+      "c": "U avgustu mnogi ljudi putuju na more.",
+      "tr": "Ağustos ayında pek çok insan denize tatile gider.",
+      "es": "u avgustu"
+    },
+    "unite-03:k:cfnsbj": {
+      "c": "U četvrtak idemo na večeru sa prijateljima.",
+      "tr": "Perşembe günü arkadaşlarla akşam yemeğine gidiyoruz.",
+      "es": "u četvrtak"
+    },
+    "unite-03:k:h2jks6": {
+      "c": "Sutra ujutru putujem vozom u Novi Sad.",
+      "tr": "Yarın sabah trenle Novi Sad’a gidiyorum.",
+      "es": "sutra ujutru"
+    },
+    "unite-03:k:h4mw8x": {
+      "c": "Godina ima dvanaest meseci i četiri godišnja doba.",
+      "tr": "Bir yılın on iki ayı ve dört mevsimi vardır.",
+      "es": "dvanaest meseci"
+    },
+    "unite-03:k:ibx8u4": {
+      "c": "Moj telefon je stalno na stolu pored mene.",
+      "tr": "Telefonum sürekli yanımda masanın üstünde.",
+      "es": "mobilni telefon"
+    },
+    "unite-03:k:jzhx8d": {
+      "c": "Sastanak počinje tačno u osam ujutru.",
+      "tr": "Toplantı tam sabah sekizde başlıyor.",
+      "es": "u osam sati"
     },
     "unite-03:k:kryhhz": {
       "c": "Ovaj kaput košta pedeset evra na sniženju.",
@@ -471,10 +1061,40 @@
       "tr": "Haziran Belgrad'da en sevdiğim aydır.",
       "es": "omiljeni mesec"
     },
+    "unite-03:k:l1gs3c": {
+      "c": "Jedna kafa košta dvesta dinara u centru.",
+      "tr": "Merkezde bir kahve iki yüz dinar tutuyor.",
+      "es": "dvesta dinara"
+    },
     "unite-03:k:leg3aw": {
       "c": "Na polici stoji devetnaest novih knjiga.",
       "tr": "Rafta on dokuz yeni kitap duruyor.",
       "es": "devetnaest minuta"
+    },
+    "unite-03:k:m2h9p7": {
+      "c": "Novembar je obično hladan i kišovit mesec.",
+      "tr": "Kasım genellikle soğuk ve yağışlı bir aydır.",
+      "es": "u novembru"
+    },
+    "unite-03:k:mbrqx8": {
+      "c": "Da li znate njegov novi broj telefona?",
+      "tr": "Onun yeni telefon numarasını biliyor musunuz?",
+      "es": "broj telefona"
+    },
+    "unite-03:k:mfd7vw": {
+      "c": "Ovo je moj prvi mesec života u Srbiji.",
+      "tr": "Bu benim Sırbistan’daki ilk ayım.",
+      "es": "prvi put"
+    },
+    "unite-03:k:mfm27q": {
+      "c": "U januaru često pada sneg u Beogradu.",
+      "tr": "Ocak ayında Belgrad’da sık sık kar yağar.",
+      "es": "u januaru"
+    },
+    "unite-03:k:ooirjc": {
+      "c": "Knjiga ima oko trista stranica i čita se lako.",
+      "tr": "Kitap yaklaşık üç yüz sayfa ve kolay okunuyor.",
+      "es": "trista grama"
     },
     "unite-03:k:oot5go": {
       "c": "Požuri, da ne stignemo prekasno na voz!",
@@ -490,6 +1110,26 @@
       "c": "Uzeću duplo jaču kafu bez šećera.",
       "tr": "Şekersiz iki kat daha sert bir kahve alacağım.",
       "es": "duplo više"
+    },
+    "unite-03:k:soj3bu": {
+      "c": "Koliko košta povratna karta do Niša?",
+      "tr": "Niš’e gidiş-dönüş bileti ne kadar?",
+      "es": "koliko košta"
+    },
+    "unite-03:k:t7rh4u": {
+      "c": "Ostajem u Beogradu pet dana ove nedelje.",
+      "tr": "Bu hafta Belgrad’da beş gün kalıyorum.",
+      "es": "pet minuta"
+    },
+    "unite-03:k:tz2atv": {
+      "c": "Napolju je sada nula stepeni i hladno je.",
+      "tr": "Dışarısı şimdi sıfır derece ve soğuk.",
+      "es": "nula stepeni"
+    },
+    "unite-03:k:ub8jm8": {
+      "c": "Jedan sat ima tačno šezdeset minuta.",
+      "tr": "Bir saat tam altmış dakikadır.",
+      "es": "šezdeset minuta"
     },
     "unite-03:k:wfwcdv": {
       "c": "Sastanak počinje u šesnaest časova u sali dva.",
@@ -516,20 +1156,70 @@
       "tr": "Öğle yemeğinden önce elleri sabunla iyi yıkamak gerekir.",
       "es": "oprati ruke"
     },
+    "unite-04:k:10ephlu": {
+      "c": "Posle dugog dana odmaram se na balkonu.",
+      "tr": "Uzun bir günden sonra balkonda dinlenirim.",
+      "es": "odmarati se kod kuće"
+    },
+    "unite-04:k:11fiwcc": {
+      "c": "Rano ujutru retko gledam televiziju kod kuće.",
+      "tr": "Sabah erken evde nadiren televizyon izlerim.",
+      "es": "gledati televiziju"
+    },
     "unite-04:k:13fnqmk": {
       "c": "Umorno izgledaš danas, da li si dobro spavao?",
       "tr": "Bugün yorgun görünüyorsun, iyi uyudun mu?",
       "es": "dobro izgledati"
+    },
+    "unite-04:k:13uzyan": {
+      "c": "Petkom uveče često izlazim sa prijateljima.",
+      "tr": "Cuma akşamları sık sık arkadaşlarla dışarı çıkarım.",
+      "es": "izlaziti iz kuće"
+    },
+    "unite-04:k:140bpo6": {
+      "c": "Noću u našoj ulici je veoma tiho.",
+      "tr": "Geceleyin sokağımız çok sessizdir.",
+      "es": "kasno noću"
     },
     "unite-04:k:14ym0iq": {
       "c": "Molim te, pogledaj ovaj tekst na ekranu.",
       "tr": "Lütfen ekrandaki bu metne bir bak.",
       "es": "pogledati film"
     },
+    "unite-04:k:152e8e2": {
+      "c": "Moj radni dan počinje tačno u devet.",
+      "tr": "İş günüm tam dokuzda başlar.",
+      "es": "počinjati na vreme"
+    },
+    "unite-04:k:1591ei8": {
+      "c": "Vreme je lepo, možemo ići na posao peške.",
+      "tr": "Hava güzel, işe yürüyerek gidebiliriz.",
+      "es": "ići na posao"
+    },
+    "unite-04:k:15v6keb": {
+      "c": "Želite li čaj ili crnu kafu?",
+      "tr": "Çay mı yoksa sade kahve mi istersiniz?",
+      "es": "ili jedno ili drugo"
+    },
+    "unite-04:k:15z75a8": {
+      "c": "Mislim da je ova knjiga veoma zanimljiva.",
+      "tr": "Bence bu kitap çok ilginç.",
+      "es": "misliti o nečemu"
+    },
     "unite-04:k:16ype4o": {
       "c": "Volim da hodam pored reke posle ručka.",
       "tr": "Öğle yemeğinden sonra nehir kenarında yürümeyi severim.",
       "es": "hodati polako"
+    },
+    "unite-04:k:17k13r3": {
+      "c": "Posle treninga je dobro prati se toplom vodom.",
+      "tr": "Antrenmandan sonra ılık suyla yıkanmak iyidir.",
+      "es": "prati se hladnom vodom"
+    },
+    "unite-04:k:19cknkt": {
+      "c": "Važno je redovno pisati kratke rečenice na srpskom.",
+      "tr": "Düzenli olarak Sırpça kısa cümleler yazmak önemlidir.",
+      "es": "pisati poruku"
     },
     "unite-04:k:1a4czlj": {
       "c": "Nije lako stajati u redu ceo sat.",
@@ -541,6 +1231,21 @@
       "tr": "Yarın iş yüzünden erken uyanmam gerekiyor.",
       "es": "probuditi se rano"
     },
+    "unite-04:k:1bcktdd": {
+      "c": "Obično ručam oko dva sata sa kolegama.",
+      "tr": "Genellikle saat iki civarı iş arkadaşlarımla öğle yemeği yerim.",
+      "es": "ručati kod kuće"
+    },
+    "unite-04:k:1bv674n": {
+      "c": "Učim srpski zato što živim u Beogradu.",
+      "tr": "Belgrad’da yaşadığım için Sırpça öğreniyorum.",
+      "es": "zato što"
+    },
+    "unite-04:k:1c3uiyh": {
+      "c": "Uveče ponekad gledam film bez titlova.",
+      "tr": "Akşamları bazen altyazısız film izlerim.",
+      "es": "gledati film"
+    },
     "unite-04:k:1da7nhv": {
       "c": "Svako jutro odlazim na posao u osam sati.",
       "tr": "Her sabah saat sekizde işe gidiyorum.",
@@ -551,15 +1256,40 @@
       "tr": "Bana istasyona giden yolu gösterebilir misin?",
       "es": "pokazati put"
     },
+    "unite-04:k:1ed052c": {
+      "c": "Nikad ne pijem hladnu kafu ujutru.",
+      "tr": "Sabahları asla soğuk kahve içmem.",
+      "es": "nikad ne"
+    },
+    "unite-04:k:1fm3wrs": {
+      "c": "Dok šetam, često slušam srpski podkast.",
+      "tr": "Yürürken sık sık Sırpça podcast dinlerim.",
+      "es": "slušati muziku"
+    },
     "unite-04:k:1g8n87k": {
       "c": "Pre posla obično doručkujem kod kuće.",
       "tr": "İşten önce genellikle evde kahvaltı yaparım.",
       "es": "doručkovati na miru"
     },
+    "unite-04:k:1gmmqyo": {
+      "c": "Svaki zadatak završavam pre kraja dana.",
+      "tr": "Her görevi gün bitmeden önce bitiririm.",
+      "es": "završavati posao"
+    },
+    "unite-04:k:1ho5sey": {
+      "c": "Ona je uvek tačna i nikada ne kasni.",
+      "tr": "O her zaman dakik ve asla geç kalmaz.",
+      "es": "uvek spreman"
+    },
     "unite-04:k:1ikjkdd": {
       "c": "Večeras ćemo izaći u grad sa kolegama.",
       "tr": "Bu akşam iş arkadaşlarıyla şehre çıkacağız.",
       "es": "izaći napolje"
+    },
+    "unite-04:k:1io8tse": {
+      "c": "Popodne često idem u kratku šetnju pored reke.",
+      "tr": "Öğleden sonra sık sık nehir kenarında kısa yürüyüşe çıkarım.",
+      "es": "kasno popodne"
     },
     "unite-04:k:1iyizxr": {
       "c": "Kada će prestati ova hladna jesenja kiša?",
@@ -571,10 +1301,30 @@
       "tr": "Başı ağrıyor, bu yüzden şimdi odada uzanıyor.",
       "es": "ležati u krevetu"
     },
+    "unite-04:k:1jnskbd": {
+      "c": "Svaki čovek treba da uči nešto novo.",
+      "tr": "Her insan yeni bir şey öğrenmeli.",
+      "es": "svaki dan"
+    },
+    "unite-04:k:1ko8sv2": {
+      "c": "Retko jedemo kasno uveče pre spavanja.",
+      "tr": "Uyumadan önce akşam geç saatte nadiren yeriz.",
+      "es": "veoma retko"
+    },
+    "unite-04:k:1liup4c": {
+      "c": "Svako jutro se budim bez budilnika u sedam.",
+      "tr": "Her sabah çalar saat olmadan yedide uyanırım.",
+      "es": "buditi se rano"
+    },
     "unite-04:k:1lvifmv": {
       "c": "Vikendom volim da spavam sat vremena duže.",
       "tr": "Hafta sonları bir saat daha fazla uyumayı severim.",
       "es": "spavati mirno"
+    },
+    "unite-04:k:1nq9o7r": {
+      "c": "Svako jutro pijem čašu vode pre kafe.",
+      "tr": "Her sabah kahveden önce bir bardak su içerim.",
+      "es": "dobro jutro"
     },
     "unite-04:k:1pdq5w2": {
       "c": "Pre putovanja ću spremiti sve dokumente.",
@@ -586,6 +1336,31 @@
       "tr": "Bu akşam sıcak sebze çorbası yapacağım.",
       "es": "napraviti plan"
     },
+    "unite-04:k:1qb5yol": {
+      "c": "Autobus dolazi za pet minuta na stanicu.",
+      "tr": "Otobüs beş dakika içinde durağa geliyor.",
+      "es": "dolaziti na vreme"
+    },
+    "unite-04:k:1qgxx7w": {
+      "c": "Porodica uvek večera zajedno u osam sati.",
+      "tr": "Aile her zaman saat sekizde birlikte akşam yemeği yer.",
+      "es": "večerati zajedno"
+    },
+    "unite-04:k:1sbdag2": {
+      "c": "Vikendom volim da spavam malo duže.",
+      "tr": "Hafta sonları biraz daha uzun uyumayı severim.",
+      "es": "svakim vikendom"
+    },
+    "unite-04:k:1t4rzjc": {
+      "c": "Nedeljom rado pravim domaću supu za porodicu.",
+      "tr": "Pazarları ailem için severek ev çorbası yaparım.",
+      "es": "praviti pauzu"
+    },
+    "unite-04:k:1tfzmru": {
+      "c": "Bilo je to jedno mirno i toplo veče.",
+      "tr": "Sakin ve ılık bir akşamdı.",
+      "es": "dobro veče"
+    },
     "unite-04:k:1u620df": {
       "c": "Pre spavanja uvek čitam nekoliko stranica knjige.",
       "tr": "Uyumadan önce her zaman kitaptan birkaç sayfa okurum.",
@@ -595,6 +1370,11 @@
       "c": "Moram da ustanem u šest sati svako jutro.",
       "tr": "Her sabah saat altıda kalkmam gerekiyor.",
       "es": "rano ustati"
+    },
+    "unite-04:k:1xdm3jp": {
+      "c": "Često pijemo čaj zajedno posle posla.",
+      "tr": "İşten sonra sık sık birlikte çay içeriz.",
+      "es": "vrlo često"
     },
     "unite-04:k:1xi79vv": {
       "c": "Uvek prelazim ulicu na pešačkom prelazu.",
@@ -616,6 +1396,11 @@
       "tr": "Hafta içi günlerinde erken, saat yedi civarı kalkarım.",
       "es": "ustajati rano"
     },
+    "unite-04:k:4h9v63": {
+      "c": "Pijem kafu, ali bez šećera i mleka.",
+      "tr": "Kahve içiyorum ama şekersiz ve sütsüz.",
+      "es": "mali ali dobar"
+    },
     "unite-04:k:4lzsah": {
       "c": "Ako popijem kasnu kafu, ne mogu da zaspim.",
       "tr": "Geç kahve içersem uykuya dalamam.",
@@ -625,6 +1410,16 @@
       "c": "Sutra ćemo očistiti ceo stan zajedno.",
       "tr": "Yarın tüm daireyi birlikte temizleyeceğiz.",
       "es": "očistiti sobu"
+    },
+    "unite-04:k:7csv5y": {
+      "c": "Mirna muzika mi pomaže dok radim.",
+      "tr": "Sakin müzik çalışırken bana yardımcı olur.",
+      "es": "slušati muziku"
+    },
+    "unite-04:k:7me1rh": {
+      "c": "Obično ustajem u sedam sati radnim danima.",
+      "tr": "İş günlerinde genellikle saat yedide kalkarım.",
+      "es": "kao obično"
     },
     "unite-04:k:7t6fi9": {
       "c": "Neću piti kafu kasno uveče jer ne mogu da zaspim.",
@@ -641,10 +1436,60 @@
       "tr": "Otobüs terminaline yola çıkma zamanı.",
       "es": "krenuti na put"
     },
+    "unite-04:k:bh2f0l": {
+      "c": "Moj prijatelj studira prava na fakultetu.",
+      "tr": "Arkadaşım fakültede hukuk okuyor.",
+      "es": "biti na fakultetu"
+    },
+    "unite-04:k:el39nn": {
+      "c": "Molim te, stavi ključeve na mali sto.",
+      "tr": "Lütfen anahtarları küçük masanın üstüne koy.",
+      "es": "staviti na sto"
+    },
     "unite-04:k:eu35sq": {
       "c": "Večeras moram rano leći jer sutra rano ustajem.",
       "tr": "Bu akşam erken yatmalıyım çünkü yarın erken kalkıyorum.",
       "es": "leći rano"
+    },
+    "unite-04:k:f9s1eh": {
+      "c": "Gde se nalazi najbliža apoteka u ovom kraju?",
+      "tr": "Bu bölgede en yakın eczane nerede?",
+      "es": "gde si"
+    },
+    "unite-04:k:f9ympa": {
+      "c": "Deca se brzo oblače pre odlaska u školu.",
+      "tr": "Çocuklar okula gitmeden önce hızla giyinir.",
+      "es": "oblačiti se toplo"
+    },
+    "unite-04:k:g6p2jz": {
+      "c": "Subotom volim da kuvam turska jela.",
+      "tr": "Cumartesi günleri Türk yemekleri pişirmeyi severim.",
+      "es": "kuvati večeru"
+    },
+    "unite-04:k:gb6kya": {
+      "c": "Zdravo je jesti svežu salatu uz svaki obrok.",
+      "tr": "Her öğünün yanında taze salata yemek sağlıklıdır.",
+      "es": "jesti zdrav doručak"
+    },
+    "unite-04:k:gh0985": {
+      "c": "Ova škola jezika je blizu centra grada.",
+      "tr": "Bu dil okulu şehir merkezine yakın.",
+      "es": "ići u školu"
+    },
+    "unite-04:k:h1o4sq": {
+      "c": "Ujutru se brzo tuširam toplom vodom.",
+      "tr": "Sabahları sıcak suyla hızlıca duş alırım.",
+      "es": "tuširati se ujutru"
+    },
+    "unite-04:k:h6g1ux": {
+      "c": "Svake nedelje čitam jednu novu knjigu.",
+      "tr": "Her hafta yeni bir kitap okurum.",
+      "es": "čitati knjigu"
+    },
+    "unite-04:k:hnhrev": {
+      "c": "Ponekad zaboravim kišobran kada pada kiša.",
+      "tr": "Bazen yağmur yağdığında şemsiyeyi unuturum.",
+      "es": "ponekad uveče"
     },
     "unite-04:k:hoz5b3": {
       "c": "Autobus će stizati na vreme ako nema gužve.",
@@ -655,6 +1500,21 @@
       "c": "Sutra ćeš znati tačan odgovor na pitanje.",
       "tr": "Yarın sorunun tam cevabını bileceksin.",
       "es": "znati odgovor"
+    },
+    "unite-04:k:pdtk41": {
+      "c": "Svaki dan se vraćam kući oko pet sati.",
+      "tr": "Her gün saat beş civarı eve dönerim.",
+      "es": "vraćati se kući"
+    },
+    "unite-04:k:pvhuwh": {
+      "c": "Sedim pored prozora i čitam novine.",
+      "tr": "Pencerenin yanında oturup gazete okuyorum.",
+      "es": "sedeti kod kuće"
+    },
+    "unite-04:k:qmq705": {
+      "c": "Imam veoma zanimljiv posao u jednoj IT firmi.",
+      "tr": "Bir bilişim şirketinde çok ilginç bir işim var.",
+      "es": "ići na posao"
     },
     "unite-04:k:rdseh2": {
       "c": "Već tri godine živimo u blizini parka.",
@@ -721,15 +1581,40 @@
       "tr": "Lütfen uyumaya giderken lambayı söndür.",
       "es": "ugasiti lampu"
     },
+    "unite-05:k:199804h": {
+      "c": "Malo dvorište je odmah iza naše kuće.",
+      "tr": "Küçük avlu evimizin hemen arkasında.",
+      "es": "iza zgrade"
+    },
     "unite-05:k:19o2bem": {
       "c": "Pržim jaja i papriku u novom tiganju.",
       "tr": "Yeni tavada yumurta ve biber kızartıyorum.",
       "es": "vruć tiganj"
     },
+    "unite-05:k:1bdfs49": {
+      "c": "Slika visi na zidu iznad kreveta.",
+      "tr": "Tablo yatağın üstündeki duvarda asılı.",
+      "es": "iznad kreveta"
+    },
+    "unite-05:k:1bleu9q": {
+      "c": "Gde je moj ključ od stana?",
+      "tr": "Dairemin anahtarı nerede?",
+      "es": "ključ od stana"
+    },
+    "unite-05:k:1byke3s": {
+      "c": "Skrenite desno kod semafora i videćete park.",
+      "tr": "Trafik ışığında sağa dönün, parkı göreceksiniz.",
+      "es": "skrenuti desno"
+    },
     "unite-05:k:1df8ty5": {
       "c": "Drvena ograda okružuje ceo naš mali vrt.",
       "tr": "Ahşap çit tüm küçük bahçemizi çevreliyor.",
       "es": "visoka ograda"
+    },
+    "unite-05:k:1e7aqqv": {
+      "c": "Naša spavaća soba gleda na mirno dvorište.",
+      "tr": "Yatak odamız sakin bir avluya bakıyor.",
+      "es": "velika spavaća soba"
     },
     "unite-05:k:1eksf7": {
       "c": "Na visokom plafonu svetli moderna lampa.",
@@ -746,6 +1631,11 @@
       "tr": "Bu büyük ahşap masa odanın ortasında duruyor.",
       "es": "radni sto"
     },
+    "unite-05:k:1hchxyo": {
+      "c": "Supa se kuva na novom šporetu u kuhinji.",
+      "tr": "Çorba mutfaktaki yeni ocakta pişiyor.",
+      "es": "električni šporet"
+    },
     "unite-05:k:1ia09ru": {
       "c": "Cipele stoje u hodniku odmah pored vrata.",
       "tr": "Ayakkabılar koridorda kapının hemen yanında duruyor.",
@@ -756,10 +1646,30 @@
       "tr": "Temiz hava açık pencereden içeri giriyor.",
       "es": "kroz park"
     },
+    "unite-05:k:1jr9vkv": {
+      "c": "Deca se svakog popodneva igraju u dvorištu.",
+      "tr": "Çocuklar her öğleden sonra avluda oynuyor.",
+      "es": "zeleno dvorište"
+    },
     "unite-05:k:1jt70t3": {
       "c": "Uvek namestim krevet čim se probudim.",
       "tr": "Uyanır uyanmaz yatağımı hep toplarım.",
       "es": "namestiti krevet"
+    },
+    "unite-05:k:1k5uak": {
+      "c": "Naš balkon je mali, ali veoma sunčan.",
+      "tr": "Balkonumuz küçük ama çok güneşli.",
+      "es": "mali balkon"
+    },
+    "unite-05:k:1k6tem3": {
+      "c": "Svakog jutra otvaram prozor za svež vazduh.",
+      "tr": "Her sabah taze hava için pencereyi açarım.",
+      "es": "pored prozora"
+    },
+    "unite-05:k:1klv4k5": {
+      "c": "Zapisao sam tvoju novu adresu na papir.",
+      "tr": "Yeni adresini kâğıda yazdım.",
+      "es": "tačna adresa"
     },
     "unite-05:k:1lbbwgu": {
       "c": "Pre spavanja uvek isključim računar i televizor.",
@@ -770,6 +1680,16 @@
       "c": "Selidba u veći stan je trajala dva dana.",
       "tr": "Daha büyük daireye taşınma iki gün sürdü.",
       "es": "teška selidba"
+    },
+    "unite-05:k:1m6zsw0": {
+      "c": "Ova stara zgrada ima veoma visoke plafone.",
+      "tr": "Bu eski binanın çok yüksek tavanları var.",
+      "es": "visoka zgrada"
+    },
+    "unite-05:k:1nzjtkn": {
+      "c": "Kafić se nalazi pored velikog gradskog parka.",
+      "tr": "Kafe büyük şehir parkının yanında bulunuyor.",
+      "es": "pored prozora"
     },
     "unite-05:k:1o7egex": {
       "c": "Čujem zvono na vratima, neko je stigao.",
@@ -791,20 +1711,40 @@
       "tr": "Dairemiz aydınlık ve küçük bir balkonu var.",
       "es": "iznajmiti stan"
     },
+    "unite-05:k:1pkthb6": {
+      "c": "Moj krevet je udoban i stoji pored zida.",
+      "tr": "Yatağım rahat ve duvarın yanında duruyor.",
+      "es": "ići u krevet"
+    },
     "unite-05:k:1prqkkv": {
       "c": "U dnevnoj sobi imamo mekani vuneni tepih.",
       "tr": "Oturma odasında yumuşak yün bir halımız var.",
       "es": "veliki tepih"
+    },
+    "unite-05:k:1pzcq6c": {
+      "c": "Dnevna soba je veoma svetla tokom celog dana.",
+      "tr": "Oturma odası bütün gün çok aydınlık.",
+      "es": "svetla dnevna soba"
     },
     "unite-05:k:1qfvekh": {
       "c": "Podgrejao sam večeru za minut u mikrotalasnoj.",
       "tr": "Akşam yemeğini mikrodalgada bir dakikada ısıttım.",
       "es": "nova mikrotalasna"
     },
+    "unite-05:k:1s0xw07": {
+      "c": "Sve moje knjige stoje uredno na polici.",
+      "tr": "Bütün kitaplarım düzenli olarak rafta duruyor.",
+      "es": "polica za knjige"
+    },
     "unite-05:k:1uef2dc": {
       "c": "Pored prozora stoji jedna udobna stolica.",
       "tr": "Pencerenin yanında rahat bir sandalye duruyor.",
       "es": "udobna stolica"
+    },
+    "unite-05:k:1v10jhv": {
+      "c": "Stanica tramvaja je veoma blizu naše kuće.",
+      "tr": "Tramvay durağı evimize çok yakın.",
+      "es": "blizu centra"
     },
     "unite-05:k:1veq05u": {
       "c": "Veliki lonac stoji na šporetu u kuhinji.",
@@ -815,6 +1755,11 @@
       "c": "Uključi grejanje, soba je dosta hladna.",
       "tr": "Isıtmayı aç, oda oldukça soğuk.",
       "es": "uključiti svetlo"
+    },
+    "unite-05:k:1w8c6l6": {
+      "c": "Večeras nigde ne idem, ostajem kod kuće.",
+      "tr": "Bu akşam hiçbir yere gitmiyorum, evde kalıyorum.",
+      "es": "nigde ne"
     },
     "unite-05:k:1wi9p8z": {
       "c": "Upali svetlo u hodniku da bolje vidimo.",
@@ -831,6 +1776,16 @@
       "tr": "Ev sahibi çok dürüst ve her zaman yardım eder.",
       "es": "naš stanodavac"
     },
+    "unite-05:k:2c2rgq": {
+      "c": "Apoteka je odmah iza ugla, levo.",
+      "tr": "Eczane hemen köşeyi dönünce solda.",
+      "es": "u apoteci"
+    },
+    "unite-05:k:2i08yb": {
+      "c": "Aerodrom nije daleko od centra grada.",
+      "tr": "Havalimanı şehir merkezinden uzak değil.",
+      "es": "daleko od kuće"
+    },
     "unite-05:k:2khywa": {
       "c": "Svaki stanar poštuje kućni red u zgradi.",
       "tr": "Her kiracı binadaki ev kurallarına uyar.",
@@ -840,6 +1795,11 @@
       "c": "Donesi još jedan tanjir i čašu za gosta.",
       "tr": "Misafir için bir tabak ve bir bardak daha getir.",
       "es": "dubok tanjir"
+    },
+    "unite-05:k:4hnogq": {
+      "c": "Moj brat živi tamo već tri godine.",
+      "tr": "Kardeşim üç yıldır orada yaşıyor.",
+      "es": "tamo daleko"
     },
     "unite-05:k:5ap6jl": {
       "c": "Zatvori prozor jer napolju duva jak vetar.",
@@ -851,15 +1811,40 @@
       "tr": "Patates pişti bile, onu fırından çıkarıyorum.",
       "es": "u rerni"
     },
+    "unite-05:k:5vtzkj": {
+      "c": "Naš novi stan je veoma svetao i topao.",
+      "tr": "Yeni dairemiz çok aydınlık ve sıcak.",
+      "es": "svetla soba"
+    },
     "unite-05:k:5xpwb0": {
       "c": "Ovaj novi usisivač radi veoma tiho i dobro.",
       "tr": "Bu yeni elektrikli süpürge çok sessiz ve iyi çalışıyor.",
       "es": "uključiti usisivač"
     },
+    "unite-05:k:7bnojs": {
+      "c": "Kupatilo je čisto i nalazi se pored sobe.",
+      "tr": "Banyo temiz ve odanın yanında.",
+      "es": "u kupatilu"
+    },
     "unite-05:k:8sill8": {
       "c": "Ovaj oštar nož je idealan za hleb.",
       "tr": "Bu keskin bıçak ekmek için ideal.",
       "es": "oštar nož"
+    },
+    "unite-05:k:a7bzty": {
+      "c": "Ova prodavnica radi svaki dan do devet.",
+      "tr": "Bu dükkân her gün dokuza kadar açık.",
+      "es": "u prodavnici"
+    },
+    "unite-05:k:ceesdy": {
+      "c": "Čekam te ispred ulaza u zgradu.",
+      "tr": "Seni bina girişinin önünde bekliyorum.",
+      "es": "ispred kuće"
+    },
+    "unite-05:k:cly2jl": {
+      "c": "Apoteka se nalazi odmah levo posle raskrsnice.",
+      "tr": "Eczane kavşaktan hemen sonra solda bulunuyor.",
+      "es": "skrenuti levo"
     },
     "unite-05:k:d90zdc": {
       "c": "Bicikl i zimske gume držimo u podrumu.",
@@ -871,20 +1856,55 @@
       "tr": "Dikkat et, ütü masanın üzerinde hâlâ sıcak!",
       "es": "vruća pegla"
     },
+    "unite-05:k:dhbift": {
+      "c": "Živimo na četvrtom spratu bez lifta.",
+      "tr": "Asansörsüz dördüncü katta yaşıyoruz.",
+      "es": "na prvom spratu"
+    },
+    "unite-05:k:duhfww": {
+      "c": "Izvinite, gde se nalazi toalet u restoranu?",
+      "tr": "Affedersiniz, restoranda tuvalet nerede?",
+      "es": "otići u toalet"
+    },
+    "unite-05:k:fe6qpw": {
+      "c": "Mleko i jogurt su uvek u frižideru.",
+      "tr": "Süt ve yoğurt her zaman buzdolabındadır.",
+      "es": "otvoriti frižider"
+    },
+    "unite-05:k:gcvder": {
+      "c": "Ovde je veoma mirno i lepo za rad.",
+      "tr": "Burası çalışmak için çok sakin ve güzel.",
+      "es": "ovde sam"
+    },
     "unite-05:k:go51ld": {
       "c": "Stepenište u našoj zgradi je uvek čisto.",
       "tr": "Binamızdaki merdiven boşluğu her zaman temizdir.",
       "es": "čisto stepenište"
+    },
+    "unite-05:k:j19ytg": {
+      "c": "Zimski kaput je u velikom belom ormaru.",
+      "tr": "Kışlık palto büyük beyaz dolapta.",
+      "es": "stari ormar"
     },
     "unite-05:k:j781kc": {
       "c": "Pazi, pod je mokar jer sam ga upravo oprao.",
       "tr": "Dikkat et, yeni sildiğim için yer ıslak.",
       "es": "na podu"
     },
+    "unite-05:k:ji1tpq": {
+      "c": "Stara lampa daje toplo svetlo u sobi.",
+      "tr": "Eski lamba odada sıcak bir ışık veriyor.",
+      "es": "stona lampa"
+    },
     "unite-05:k:khc6pd": {
       "c": "U kuhinji imamo veliki drveni sto.",
       "tr": "Mutfakta büyük ahşap bir masamız var.",
       "es": "moderna kuhinja"
+    },
+    "unite-05:k:m69hii": {
+      "c": "Vreme je lepo, hajde da izađemo napolje.",
+      "tr": "Hava güzel, hadi dışarı çıkalım.",
+      "es": "izaći napolje"
     },
     "unite-05:k:new30l": {
       "c": "Kirija se plaća svakog prvog u mesecu.",
@@ -901,10 +1921,35 @@
       "tr": "Kapıyı açmak için yeşil düğmeye bas.",
       "es": "pritisnuti dugme"
     },
+    "unite-05:k:o76glu": {
+      "c": "Sto stoji tačno između prozora i police.",
+      "tr": "Masa tam pencere ile raf arasında duruyor.",
+      "es": "između nas"
+    },
     "unite-05:k:ooljoo": {
       "c": "U našoj bašti rastu paradajz i sveže cveće.",
       "tr": "Bahçemizde domates ve taze çiçekler yetişiyor.",
       "es": "raditi u bašti"
+    },
+    "unite-05:k:oyz26v": {
+      "c": "Ova ulica je duga i puna lepih kafića.",
+      "tr": "Bu cadde uzun ve güzel kafelerle dolu.",
+      "es": "mirna ulica"
+    },
+    "unite-05:k:p0ho93": {
+      "c": "Moram da sredim sobu pre dolaska gostiju.",
+      "tr": "Misafirler gelmeden önce odayı toparlamam lazım.",
+      "es": "srediti sobu"
+    },
+    "unite-05:k:rlkfy1": {
+      "c": "Nedeljom ujutru idemo u park na šetnju.",
+      "tr": "Pazar sabahları yürüyüş için parka gideriz.",
+      "es": "u parku"
+    },
+    "unite-05:k:tjtuik": {
+      "c": "Mačka spava mirno ispod drvenog stola.",
+      "tr": "Kedi ahşap masanın altında sakin sakin uyuyor.",
+      "es": "ispod stola"
     },
     "unite-05:k:tluy9e": {
       "c": "Sladoled i voće čuvamo u zamrzivaču.",
@@ -921,6 +1966,11 @@
       "tr": "Kâğıdı masanın altındaki küçük çöp kovasına at.",
       "es": "kanta za smeće"
     },
+    "unite-05:k:ykjscn": {
+      "c": "Molim te, zatvori vrata jer je hladno.",
+      "tr": "Lütfen kapıyı kapat çünkü soğuk.",
+      "es": "otvoriti vrata"
+    },
     "unite-05:k:ymke4j": {
       "c": "Za toplu čorbu potrebna mi je velika kašika.",
       "tr": "Sıcak çorba için büyük bir kaşığa ihtiyacım var.",
@@ -935,6 +1985,11 @@
       "c": "Za rođendan smo kupili veliku čokoladnu tortu.",
       "tr": "Doğum günü için büyük bir çikolatalı pasta aldık.",
       "es": "parče torte"
+    },
+    "unite-07:k:14hzvls": {
+      "c": "Leti je domaći paradajz najbolji za salatu.",
+      "tr": "Yazın yerli domates salata için en iyisidir.",
+      "es": "svež paradajz"
     },
     "unite-07:k:14iao44": {
       "c": "Na kraju ću dodati još malo bibera i soli.",
@@ -951,20 +2006,55 @@
       "tr": "Ara öğün olarak genelde elma veya yoğurt alırım.",
       "es": "laka užina"
     },
+    "unite-07:k:16omobv": {
+      "c": "Večera je gotova, hajdemo svi za sto.",
+      "tr": "Akşam yemeği hazır, hadi herkes masaya.",
+      "es": "lagana večera"
+    },
     "unite-07:k:16xvo50": {
       "c": "U junu kupujemo sveže crvene trešnje na pijaci.",
       "tr": "Haziranda pazarda taze kırmızı kiraz alırız.",
       "es": "slatka trešnja"
+    },
+    "unite-07:k:16y2t2": {
+      "c": "Veoma volim da šetam centrom Beograda uveče.",
+      "tr": "Akşamları Belgrad merkezinde yürümeyi çok severim.",
+      "es": "voleti muziku"
+    },
+    "unite-07:k:17e6nib": {
+      "c": "Uveče rado pijem topao čaj sa limunom.",
+      "tr": "Akşamları severek limonlu sıcak çay içerim.",
+      "es": "šolja čaja"
+    },
+    "unite-07:k:18e82ll": {
+      "c": "Za ručak smo spremili pečeno meso i salatu.",
+      "tr": "Öğle yemeği için fırınlanmış et ve salata hazırladık.",
+      "es": "sveže meso"
+    },
+    "unite-07:k:19qsga8": {
+      "c": "Kupio sam dve flaše mineralne vode za put.",
+      "tr": "Yolculuk için iki şişe maden suyu aldım.",
+      "es": "flaša vode"
     },
     "unite-07:k:1c1jql6": {
       "c": "Ovaj limun je veoma kiseo, ali je zdrav.",
       "tr": "Bu limon çok ekşi ama sağlıklı.",
       "es": "kiseo ukus"
     },
+    "unite-07:k:1f1emwe": {
+      "c": "Ovaj kolač sa jabukama je izuzetno ukusan.",
+      "tr": "Bu elmalı pasta olağanüstü lezzetli.",
+      "es": "veoma ukusan"
+    },
     "unite-07:k:1ifntx5": {
       "c": "Domaći beli sir je odličan za doručak.",
       "tr": "Ev yapımı beyaz peynir kahvaltı için harikadır.",
       "es": "parče sira"
+    },
+    "unite-07:k:1jakrcg": {
+      "c": "Zimi jedemo više kuvano povrće i supe.",
+      "tr": "Kışın daha çok haşlanmış sebze ve çorba yeriz.",
+      "es": "sveže povrće"
     },
     "unite-07:k:1lg41b9": {
       "c": "Ja ću seckati luk i šargarepu za čorbu.",
@@ -976,15 +2066,45 @@
       "tr": "Affedersiniz, bize yemek menüsünü getirebilir misiniz?",
       "es": "pogledati jelovnik"
     },
+    "unite-07:k:1mifnz5": {
+      "c": "Za doručak sam napravio sendvič sa sirom.",
+      "tr": "Kahvaltı için peynirli sandviç yaptım.",
+      "es": "svež sendvič"
+    },
     "unite-07:k:1mlxthy": {
       "c": "Baka će sutra peći hleb u toploj rerni.",
       "tr": "Büyükanne yarın sıcak fırında ekmek pişirecek.",
       "es": "peći hleb"
     },
+    "unite-07:k:1mqazsb": {
+      "c": "U ovom restoranu je porcija uvek veoma velika.",
+      "tr": "Bu restoranda porsiyon her zaman çok büyüktür.",
+      "es": "velika porcija"
+    },
+    "unite-07:k:1njl1qc": {
+      "c": "Izvinite, možete li da nam donesete račun?",
+      "tr": "Affedersiniz, bize hesabı getirebilir misiniz?",
+      "es": "platiti račun"
+    },
+    "unite-07:k:1ocvsr4": {
+      "c": "Za užinu često uzmem jednu bananu.",
+      "tr": "Ara öğünde sık sık bir muz alırım.",
+      "es": "zrela banana"
+    },
     "unite-07:k:1oi3i25": {
       "c": "Hladna dinja je savršena za vruć letnji dan.",
       "tr": "Soğuk kavun sıcak yaz günü için mükemmeldir.",
       "es": "zrela dinja"
+    },
+    "unite-07:k:1q2nyk6": {
+      "c": "Na stolu stoji mala šoljica za tursku kafu.",
+      "tr": "Masada küçük bir Türk kahvesi fincanı duruyor.",
+      "es": "šoljica kafe"
+    },
+    "unite-07:k:1qdtc45": {
+      "c": "Želim još jednu kafu pre nego što krenemo.",
+      "tr": "Yola çıkmadan önce bir kahve daha istiyorum.",
+      "es": "još jednom"
     },
     "unite-07:k:1qk3t7n": {
       "c": "Uz popodnevni čaj uvek pojedem jedan keks.",
@@ -996,15 +2116,30 @@
       "tr": "Kız kardeşim en çok bitter çikolata sever.",
       "es": "crna čokolada"
     },
+    "unite-07:k:1r1k110": {
+      "c": "Možete li mi doneti jedan sok od narandže?",
+      "tr": "Bana bir portakal suyu getirebilir misiniz?",
+      "es": "sok od jabuke"
+    },
     "unite-07:k:1rl51st": {
       "c": "Polako sipaj toplo mleko u šolju kafe.",
       "tr": "Sıcak sütü fincandaki kahveye yavaşça dök.",
       "es": "sipati vodu"
     },
+    "unite-07:k:1rmju7t": {
+      "c": "Petkom rado jedemo svežu ribu sa limunom.",
+      "tr": "Cumaları limonlu taze balığı severek yeriz.",
+      "es": "sveža riba"
+    },
     "unite-07:k:1u9fbzh": {
       "c": "Dodao sam ulje i jabukovo sirće u salatu.",
       "tr": "Salataya yağ ve elma sirkesi ekledim.",
       "es": "jabukovo sirće"
+    },
+    "unite-07:k:1x67b80": {
+      "c": "Doručak je najvažniji obrok u toku dana.",
+      "tr": "Kahvaltı gün boyunca en önemli öğündür.",
+      "es": "zdrav doručak"
     },
     "unite-07:k:1x685ii": {
       "c": "Kupio sam svež hleb u pekari na uglu.",
@@ -1021,6 +2156,11 @@
       "tr": "Sosun yanmaması için sürekli karıştırmalısın.",
       "es": "mešati supu"
     },
+    "unite-07:k:buyl0d": {
+      "c": "Molim vas, još jedna čaša hladne vode.",
+      "tr": "Lütfen bir bardak daha soğuk su.",
+      "es": "čaša vode"
+    },
     "unite-07:k:corabv": {
       "c": "Sutra ću hteti da odspavam malo duže.",
       "tr": "Yarın biraz daha uzun uyumak isteyeceğim.",
@@ -1035,6 +2175,11 @@
       "c": "U salatu stavljam svež paradajz i krastavac.",
       "tr": "Salataya taze domates ve salatalık koyarım.",
       "es": "svež krastavac"
+    },
+    "unite-07:k:d8rnba": {
+      "c": "Imamo dosta vremena do polaska voza.",
+      "tr": "Trenin kalkışına kadar oldukça vaktimiz var.",
+      "es": "dosta vremena"
     },
     "unite-07:k:dxb2yd": {
       "c": "Leti često jedemo sladoled u Knez Mihailovoj.",
@@ -1076,15 +2221,50 @@
       "tr": "Lütfen bir bardak soğuk su rica ediyorum.",
       "es": "čaša vode"
     },
+    "unite-07:k:ksxzgr": {
+      "c": "Ručak kod bake je uvek ukusan i obilan.",
+      "tr": "Büyükannedeki öğle yemeği her zaman lezzetli ve boldur.",
+      "es": "vreme za ručak"
+    },
     "unite-07:k:m3plcz": {
       "c": "Uz meso smo naručili pečeni krompir.",
       "tr": "Etin yanında fırınlanmış patates sipariş ettik.",
       "es": "pečeni krompir"
     },
+    "unite-07:k:nwpn0t": {
+      "c": "Danas imam mnogo posla u kancelariji.",
+      "tr": "Bugün ofiste çok işim var.",
+      "es": "mnogo ljudi"
+    },
+    "unite-07:k:o4onlm": {
+      "c": "Topla supa od povrća prija kad je hladno.",
+      "tr": "Hava soğukken sıcak sebze çorbası iyi gelir.",
+      "es": "pileća supa"
+    },
+    "unite-07:k:ottrq6": {
+      "c": "Svako jutro kupujem sveže voće na pijaci.",
+      "tr": "Her sabah pazardan taze meyve alırım.",
+      "es": "sveže voće"
+    },
+    "unite-07:k:si7cr7": {
+      "c": "Uvek pijem tursku kafu bez šećera.",
+      "tr": "Türk kahvesini her zaman şekersiz içerim.",
+      "es": "bez šećera"
+    },
+    "unite-07:k:ttu60b": {
+      "c": "Piletina sa povrćem je lagan i zdrav obrok.",
+      "tr": "Sebzeli tavuk hafif ve sağlıklı bir öğündür.",
+      "es": "pečena piletina"
+    },
     "unite-07:k:uqw5pr": {
       "c": "Veoma sam žedan, daj mi čašu hladne vode.",
       "tr": "Çok susadım, bana bir bardak soğuk su ver.",
       "es": "biti žedan"
+    },
+    "unite-07:k:v2o7zk": {
+      "c": "Veoma sam gladan jer još nisam ručao.",
+      "tr": "Çok açım çünkü henüz öğle yemeği yemedim.",
+      "es": "biti gladan"
     },
     "unite-07:k:wca5ag": {
       "c": "Naš pekar svako jutro pravi vruć hleb.",
@@ -1101,6 +2281,16 @@
       "tr": "Çorbanın yanında sadece küçük bir dilim ekmek istiyorum.",
       "es": "parče pice"
     },
+    "unite-07:k:xxm5ep": {
+      "c": "Uz ručak uvek naručimo svežu zelenu salatu.",
+      "tr": "Öğle yemeğinin yanında hep taze yeşil salata sipariş ederiz.",
+      "es": "sezonska salata"
+    },
+    "unite-07:k:zfx6u9": {
+      "c": "Ova crvena jabuka je veoma slatka i sveža.",
+      "tr": "Bu kırmızı elma çok tatlı ve taze.",
+      "es": "crvena jabuka"
+    },
     "unite-08:k:10ayxxn": {
       "c": "Na ruci nosi jednostavan srebrni prsten.",
       "tr": "Elinde sade gümüş bir yüzük taşıyor.",
@@ -1116,25 +2306,55 @@
       "tr": "İşten sonra meyve almak için süpermarkete uğruyorum.",
       "es": "otići u supermarket"
     },
+    "unite-08:k:1ab6zcc": {
+      "c": "Ujutru često uzimam svežu kafu za poneti.",
+      "tr": "Sabahları sık sık al-götür taze kahve alırım.",
+      "es": "uzimati lek"
+    },
     "unite-08:k:1b0ju0q": {
       "c": "Pažljivo biram sveže voće na lokalnoj pijaci.",
       "tr": "Yerel pazarda taze meyveyi özenle seçiyorum.",
       "es": "birati poklon"
+    },
+    "unite-08:k:1bsc7ka": {
+      "c": "U maloj pekari primaju samo gotovinu.",
+      "tr": "Küçük fırında sadece nakit kabul ediyorlar.",
+      "es": "plaćati gotovinom"
     },
     "unite-08:k:1byjftr": {
       "c": "Moram da nabavim nove zimske cipele ove nedelje.",
       "tr": "Bu hafta yeni kışlık ayakkabı edinmem gerek.",
       "es": "nabaviti materijal"
     },
+    "unite-08:k:1d3p7ir": {
+      "c": "Ovaj hleb košta osamdeset dinara u pekari.",
+      "tr": "Bu ekmek fırında seksen dinar tutuyor.",
+      "es": "srpski dinar"
+    },
+    "unite-08:k:1e0xhww": {
+      "c": "Danas sve jakne imaju veliki popust.",
+      "tr": "Bugün bütün ceketlerde büyük indirim var.",
+      "es": "veliki popust"
+    },
     "unite-08:k:1ezyygk": {
       "c": "Gotov novac je uvek koristan na maloj pijaci.",
       "tr": "Nakit para küçük pazarda her zaman kullanışlıdır.",
       "es": "gotov novac"
     },
+    "unite-08:k:1fsni82": {
+      "c": "Doneo sam mali poklon za tvoju porodicu.",
+      "tr": "Ailen için küçük bir hediye getirdim.",
+      "es": "kupiti poklon"
+    },
     "unite-08:k:1fzomxh": {
       "c": "Kupio sam mali suvenir iz Beograda za majku.",
       "tr": "Annem için Belgrad'dan küçük bir hediyelik eşya aldım.",
       "es": "lep suvenir"
+    },
+    "unite-08:k:1g3wvxe": {
+      "c": "Koliko košta ova karta do Novog Sada?",
+      "tr": "Novi Sad’a giden bu bilet ne kadar tutuyor?",
+      "es": "mnogo koštati"
     },
     "unite-08:k:1hu3v6r": {
       "c": "Ovo je poseban poklon za moj dvadeseti rođendan.",
@@ -1161,6 +2381,31 @@
       "tr": "Cumartesi pazar alışverişi en sevdiğim alışkanlığım.",
       "es": "velika kupovina"
     },
+    "unite-08:k:1la1ehq": {
+      "c": "Za razgovor za posao oblačim čistu košulju.",
+      "tr": "İş görüşmesi için temiz bir gömlek giyiyorum.",
+      "es": "bela košulja"
+    },
+    "unite-08:k:1lnmeai": {
+      "c": "Nebo je danas čisto i potpuno plavo.",
+      "tr": "Gökyüzü bugün berrak ve tamamen mavi.",
+      "es": "plava jakna"
+    },
+    "unite-08:k:1midh29": {
+      "c": "Moje nove cipele su odlične za dugu šetnju.",
+      "tr": "Yeni ayakkabılarım uzun yürüyüş için harika.",
+      "es": "kožne cipele"
+    },
+    "unite-08:k:1ntkfqq": {
+      "c": "Kupio sam belu pamučnu majicu za leto.",
+      "tr": "Yaz için beyaz pamuklu tişört aldım.",
+      "es": "kratka majica"
+    },
+    "unite-08:k:1prgj3u": {
+      "c": "Crvena haljina stoji u izlogu pored ulaza.",
+      "tr": "Kırmızı elbise girişin yanındaki vitrinde duruyor.",
+      "es": "letnja haljina"
+    },
     "unite-08:k:1qld0ox": {
       "c": "Ujutru u pekari ima mnogo stalnih mušterija.",
       "tr": "Sabahları fırında çok sayıda müdavim müşteri olur.",
@@ -1171,10 +2416,25 @@
       "tr": "Cumartesi sabahları pazardan taze sebze alırız.",
       "es": "na pijaci"
     },
+    "unite-08:k:1u1mlan": {
+      "c": "Zelen čaj je veoma popularan i zdrav.",
+      "tr": "Yeşil çay çok popüler ve sağlıklıdır.",
+      "es": "zeleni park"
+    },
+    "unite-08:k:1u3viiw": {
+      "c": "Želim da naučim srpski tečno i prirodno.",
+      "tr": "Sırpçayı akıcı ve doğal öğrenmek istiyorum.",
+      "es": "želeti nešto"
+    },
     "unite-08:k:1u402dm": {
       "c": "Kupio sam jednostavan crn sako za posao.",
       "tr": "İş için sade siyah bir ceket aldım.",
       "es": "crn kaput"
+    },
+    "unite-08:k:1uhdgmf": {
+      "c": "Koja je tvoja omiljena boja za zimu?",
+      "tr": "Kış için en sevdiğin renk hangisi?",
+      "es": "plava boja"
     },
     "unite-08:k:1uohufs": {
       "c": "Kupio je tamnoplavo odelo za važan sastanak.",
@@ -1185,6 +2445,21 @@
       "c": "Hoću da iznajmim bicikl na dva sata.",
       "tr": "İki saatliğine bisiklet kiralamak istiyorum.",
       "es": "iznajmiti auto"
+    },
+    "unite-08:k:1vio4at": {
+      "c": "Na pijaci je povrće mnogo jeftinije i sveže.",
+      "tr": "Pazarda sebze çok daha ucuz ve taze.",
+      "es": "jeftin restoran"
+    },
+    "unite-08:k:1vkxm8s": {
+      "c": "Imate li ovu košulju u drugoj veličini?",
+      "tr": "Bu gömleğin başka bedeninde var mı?",
+      "es": "velika veličina"
+    },
+    "unite-08:k:2rczt9": {
+      "c": "Majica košta dvadeset evra na sniženju.",
+      "tr": "Tişört indirimde yirmi avro tutuyor.",
+      "es": "plaćati u evrima"
     },
     "unite-08:k:3e674o": {
       "c": "Taj žut kišobran se vidi i po jakoj kiši.",
@@ -1201,15 +2476,55 @@
       "tr": "Taze ürünler her pazartesi dükkâna gelir.",
       "es": "kvalitetna roba"
     },
+    "unite-08:k:4o6tgx": {
+      "c": "Na stolu je crven cvet iz bašte.",
+      "tr": "Masada bahçeden kırmızı bir çiçek var.",
+      "es": "crvena jabuka"
+    },
+    "unite-08:k:55csoe": {
+      "c": "Mogu li da platim račun karticom?",
+      "tr": "Hesabı kartla ödeyebilir miyim?",
+      "es": "platiti karticom"
+    },
+    "unite-08:k:5vkfgv": {
+      "c": "Ove crne pantalone su mi veoma udobne.",
+      "tr": "Bu siyah pantolon bana çok rahat.",
+      "es": "duge pantalone"
+    },
+    "unite-08:k:60agb1": {
+      "c": "Verujem da ću sutra moći da ti pomognem.",
+      "tr": "Yarın sana yardım edebileceğime inanıyorum.",
+      "es": "moći pomoći"
+    },
     "unite-08:k:7hu5ps": {
       "c": "Nadam se da nisam izgubio svoj kožni novčanik.",
       "tr": "Umarım deri cüzdanımı kaybetmemişimdir.",
       "es": "prazan novčanik"
     },
+    "unite-08:k:9vqezq": {
+      "c": "Mogu li da probam ovu jaknu tamo?",
+      "tr": "Şu ceketi deneyebilir miyim?",
+      "es": "probati odeću"
+    },
     "unite-08:k:ap11yd": {
       "c": "Možete platiti karticom na drugoj kasi.",
       "tr": "İkinci kasada kartla ödeme yapabilirsiniz.",
       "es": "platiti na kasi"
+    },
+    "unite-08:k:b2dmop": {
+      "c": "Ona nosi lepu plavu suknju na poslu.",
+      "tr": "O işte güzel mavi bir etek giyiyor.",
+      "es": "duga suknja"
+    },
+    "unite-08:k:b8n4ej": {
+      "c": "Uvek plaćam račune preko interneta.",
+      "tr": "Faturaları her zaman internetten öderim.",
+      "es": "plaćati karticom"
+    },
+    "unite-08:k:bomd5c": {
+      "c": "Ova kafa je ove nedelje na akciji.",
+      "tr": "Bu kahve bu hafta kampanyada.",
+      "es": "biti na akciji"
     },
     "unite-08:k:bt2z2j": {
       "c": "Ova mala radnja na uglu radi do ponoći.",
@@ -1221,10 +2536,30 @@
       "tr": "Bu ceketin fiyatı bu hafta oldukça uygun.",
       "es": "povoljna cena"
     },
+    "unite-08:k:h13of1": {
+      "c": "Hvala, evo vaš kusur i račun.",
+      "tr": "Teşekkürler, işte para üstünüz ve fişiniz.",
+      "es": "zadržati kusur"
+    },
     "unite-08:k:i19qim": {
       "c": "Napravio sam spisak za kupovinu pre odlaska.",
       "tr": "Gitmeden önce bir alışveriş listesi hazırladım.",
       "es": "spisak za kupovinu"
+    },
+    "unite-08:k:kg2j1a": {
+      "c": "Ovaj hotel u centru je suviše skup za nas.",
+      "tr": "Merkezdeki bu otel bizim için fazla pahalı.",
+      "es": "skup stan"
+    },
+    "unite-08:k:kweemg": {
+      "c": "Danas je vetrovito, ponesi toplu jaknu.",
+      "tr": "Bugün rüzgârlı, sıcak bir ceket al.",
+      "es": "zimska jakna"
+    },
+    "unite-08:k:mz4bub": {
+      "c": "Vikendom je ovaj tržni centar pun ljudi.",
+      "tr": "Hafta sonları bu alışveriş merkezi insanlarla dolu.",
+      "es": "veliki tržni centar"
     },
     "unite-08:k:naunzq": {
       "c": "Devojčica uvek spava sa svojom malom lutkom.",
@@ -1261,25 +2596,95 @@
       "tr": "Tüketici her zaman fiyata ve tarihe bakmalıdır.",
       "es": "pravo potrošača"
     },
+    "unite-08:k:unf5xx": {
+      "c": "U ovoj knjižari imaju sjajan izbor knjiga.",
+      "tr": "Bu kitapçıda harika bir kitap çeşidi var.",
+      "es": "veliki izbor"
+    },
+    "unite-08:k:xclq6a": {
+      "c": "Obično kupujem hleb i mleko ujutru.",
+      "tr": "Genellikle sabahları ekmek ve süt alırım.",
+      "es": "kupovati hranu"
+    },
     "unite-09:k:103u320": {
       "c": "Brzi voz za Novi Sad polazi u devet sati.",
       "tr": "Novi Sad hızlı treni saat dokuzda kalkıyor.",
       "es": "putovati vozom"
+    },
+    "unite-09:k:10cb2rm": {
+      "c": "Kupio sam kartu za večernji voz onlajn.",
+      "tr": "Akşam treni için çevrim içi bilet aldım.",
+      "es": "kupiti kartu"
+    },
+    "unite-09:k:10cpvr7": {
+      "c": "Leti često idem na posao biciklom.",
+      "tr": "Yazın işe sık sık bisikletle giderim.",
+      "es": "voziti bicikl"
     },
     "unite-09:k:10to41m": {
       "c": "Na granici smo čekali skoro pola sata.",
       "tr": "Sınırda neredeyse yarım saat bekledik.",
       "es": "preći granicu"
     },
+    "unite-09:k:112c1i4": {
+      "c": "Na sledećoj raskrsnici skrenite desno.",
+      "tr": "Bir sonraki kavşakta sağa dönün.",
+      "es": "velika raskrsnica"
+    },
+    "unite-09:k:13iqrfu": {
+      "c": "Sledeći autobus stiže za samo tri minuta.",
+      "tr": "Sonraki otobüs sadece üç dakika içinde geliyor.",
+      "es": "sledeći dan"
+    },
     "unite-09:k:13jjnzx": {
       "c": "Svaki pešak treba da čeka zeleno svetlo.",
       "tr": "Her yaya yeşil ışığı beklemelidir.",
       "es": "pešački prelaz"
     },
+    "unite-09:k:14ku3yu": {
+      "c": "Ovaj moj auto je mali ali štedljiv.",
+      "tr": "Benim bu arabam küçük ama ekonomik.",
+      "es": "novi auto"
+    },
+    "unite-09:k:15fc7kp": {
+      "c": "Molim vas, gde je izlaz ka ulici?",
+      "tr": "Lütfen, sokağa çıkış nerede?",
+      "es": "izlaz za nuždu"
+    },
+    "unite-09:k:15nglt8": {
+      "c": "Trg Republike je poznato mesto susreta u Beogradu.",
+      "tr": "Cumhuriyet Meydanı Belgrad’da ünlü bir buluşma yeridir.",
+      "es": "na trgu"
+    },
     "unite-09:k:16n2ed8": {
       "c": "Železnička stanica je pet minuta peške odavde.",
       "tr": "Tren istasyonu buradan yürüyerek beş dakika.",
       "es": "autobuska / železnička stanica"
+    },
+    "unite-09:k:16vrhzt": {
+      "c": "Samo idite pravo još dve stotine metara.",
+      "tr": "Sadece iki yüz metre daha dümdüz gidin.",
+      "es": "ići pravo"
+    },
+    "unite-09:k:17lvoqg": {
+      "c": "Kola su parkirana ispred zgrade desno.",
+      "tr": "Araba binanın önünde sağda park edilmiş.",
+      "es": "ići kolima"
+    },
+    "unite-09:k:19mpsnp": {
+      "c": "Blizu je, možemo bez problema da idemo peške.",
+      "tr": "Yakın, sorunsuz yürüyerek gidebiliriz.",
+      "es": "ići peške"
+    },
+    "unite-09:k:1aw2m8q": {
+      "c": "Naš let kreće sa beogradskog aerodroma u podne.",
+      "tr": "Uçuşumuz öğlen Belgrad havalimanından kalkıyor.",
+      "es": "ići na aerodrom"
+    },
+    "unite-09:k:1clj4od": {
+      "c": "Voz za Novi Sad polazi sa drugog perona.",
+      "tr": "Novi Sad treni ikinci perondan kalkıyor.",
+      "es": "na peronu"
     },
     "unite-09:k:1d0rqe6": {
       "c": "Kuda ide ovaj autobus posle glavnog trga?",
@@ -1295,6 +2700,11 @@
       "c": "U mnogim velikim gradovima metro je najbrži prevoz.",
       "tr": "Birçok büyük şehirde metro en hızlı ulaşımdır.",
       "es": "ići metroom"
+    },
+    "unite-09:k:1hbf7qp": {
+      "c": "Peške ćemo do Kalemegdana stići za deset minuta.",
+      "tr": "Yürüyerek Kalemegdan’a on dakikada ulaşırız.",
+      "es": "stići na vreme"
     },
     "unite-09:k:1ivuttb": {
       "c": "Benzin je ponovo poskupeo ove nedelje.",
@@ -1316,10 +2726,20 @@
       "tr": "Anahtarı unuttum, geri dönmem gerek.",
       "es": "vratiti se nazad"
     },
+    "unite-09:k:1m9r3x": {
+      "c": "Putujemo na more našim novim automobilom.",
+      "tr": "Yeni otomobilimizle denize gidiyoruz.",
+      "es": "voziti automobil"
+    },
     "unite-09:k:1mgulao": {
       "c": "Let avionom traje oko sat i po.",
       "tr": "Uçak yolculuğu yaklaşık bir buçuk saat sürüyor.",
       "es": "putovati avionom"
+    },
+    "unite-09:k:1pghdv4": {
+      "c": "Ova mapa grada mi mnogo pomaže u šetnji.",
+      "tr": "Bu şehir haritası yürüyüşte bana çok yardımcı oluyor.",
+      "es": "mapa grada"
     },
     "unite-09:k:1rs0t6a": {
       "c": "Stari crveni tramvaj prolazi pored našeg stana.",
@@ -1336,6 +2756,16 @@
       "tr": "Sokağın o güneşli köşesinde güzel küçük bir fırın var.",
       "es": "sunčani ugao"
     },
+    "unite-09:k:1wz2jjg": {
+      "c": "Kod banke treba da skrenete u prvu ulicu levo.",
+      "tr": "Bankanın yanında soldaki ilk sokağa dönmeniz gerek.",
+      "es": "skrenuti levo"
+    },
+    "unite-09:k:1xqeur6": {
+      "c": "Tramvaj prelazi preko starog mosta na Savi.",
+      "tr": "Tramvay Sava üzerindeki eski köprüden geçiyor.",
+      "es": "preći most"
+    },
     "unite-09:k:1yhgg0s": {
       "c": "Ovaj pravac vodi direktno do železničke stanice.",
       "tr": "Bu yön doğrudan tren istasyonuna gider.",
@@ -1345,6 +2775,16 @@
       "c": "Ja sam protiv takve brze odluke bez plana.",
       "tr": "Plansız böyle hızlı bir karara karşıyım.",
       "es": "biti protiv"
+    },
+    "unite-09:k:3rv3lb": {
+      "c": "Glavni ulaz u muzej je sa leve strane.",
+      "tr": "Müzenin ana girişi sol tarafta.",
+      "es": "glavni ulaz"
+    },
+    "unite-09:k:6rzzi8": {
+      "c": "Ana će sutra doći u Beograd jutarnjim vozom.",
+      "tr": "Ana yarın sabah treniyle Belgrad’a gelecek.",
+      "es": "doći na vreme"
     },
     "unite-09:k:706trc": {
       "c": "Gradski autobus staje tačno ispred naše zgrade.",
@@ -1356,15 +2796,30 @@
       "tr": "Tren dağın altındaki uzun tünelden geçiyor.",
       "es": "kroz tunel"
     },
+    "unite-09:k:8k1lud": {
+      "c": "Jedna povratna karta do Niša je jeftinija.",
+      "tr": "Niš’e gidiş-dönüş bileti daha ucuzdur.",
+      "es": "povratna karta"
+    },
     "unite-09:k:8w4y4": {
       "c": "Nakon posla idem pravo kući na večeru.",
       "tr": "İşten sonra doğrudan eve akşam yemeğine gidiyorum.",
       "es": "nakon ručka"
     },
+    "unite-09:k:b8rc8h": {
+      "c": "Autobus polazi tačno na svakih deset minuta.",
+      "tr": "Otobüs tam her on dakikada bir kalkıyor.",
+      "es": "voz polazi"
+    },
     "unite-09:k:bnvzgf": {
       "c": "Kada pada jaka kiša, često uzimam taksi.",
       "tr": "Şiddetli yağmur yağdığında sık sık taksi tutarım.",
       "es": "pozvati taksi"
+    },
+    "unite-09:k:cr6hw9": {
+      "c": "Mnogo volim da putujem vozom kroz Srbiju.",
+      "tr": "Sırbistan boyunca trenle seyahat etmeyi çok severim.",
+      "es": "putovati svetom"
     },
     "unite-09:k:dtfz8u": {
       "c": "Leti volimo da vozimo čamac po mirnoj reci.",
@@ -1390,6 +2845,11 @@
       "c": "Nisam video saobraćajni znak na ulazu u ulicu.",
       "tr": "Sokağın girişindeki trafik tabelasını görmedim.",
       "es": "saobraćajni znak"
+    },
+    "unite-09:k:k2cg9q": {
+      "c": "Čekamo zeleno svetlo na semaforu.",
+      "tr": "Trafik ışığında yeşil ışığı bekliyoruz.",
+      "es": "kod semafora"
     },
     "unite-09:k:lz5ex7": {
       "c": "Do pekare ima samo nekoliko koraka odavde.",
@@ -1421,6 +2881,11 @@
       "tr": "Tren kalkmadan önce doğru vagona binmeliyiz.",
       "es": "ući unutra"
     },
+    "unite-09:k:nzpd32": {
+      "c": "Veliki brod polako plovi niz Dunav.",
+      "tr": "Büyük bir gemi Tuna boyunca yavaşça ilerliyor.",
+      "es": "putovati brodom"
+    },
     "unite-09:k:ooc7ro": {
       "c": "Putujem autobusom bez presedanja direktno do Niša.",
       "tr": "Aktarmasız doğrudan Niş'e otobüsle gidiyorum.",
@@ -1440,6 +2905,11 @@
       "c": "Svi su došli na sastanak osim Petra.",
       "tr": "Petar dışında herkes toplantıya geldi.",
       "es": "osim mene"
+    },
+    "unite-09:k:t9acby": {
+      "c": "Želim ti srećan i miran put kući.",
+      "tr": "Sana eve hayırlı ve sakin bir yolculuk dilerim.",
+      "es": "srećan put"
     },
     "unite-09:k:tybev6": {
       "c": "Veliki kamion sporo ide uz strmo brdo.",
@@ -1486,10 +2956,25 @@
       "tr": "Sıcak fırına elinle dokunma!",
       "es": "dodirnuti ekran"
     },
+    "unite-10:k:123zrd7": {
+      "c": "Danas se osećam mnogo bolje nego juče.",
+      "tr": "Bugün kendimi düne göre çok daha iyi hissediyorum.",
+      "es": "osećati se dobro"
+    },
     "unite-10:k:124vjh3": {
       "c": "U proleće često kijam zbog cvetanja drveća.",
       "tr": "İlkbaharda ağaçların çiçek açması yüzünden sık hapşırırım.",
       "es": "stalno kijati"
+    },
+    "unite-10:k:135uxwz": {
+      "c": "Sutra rano moram da završim ovaj izveštaj.",
+      "tr": "Yarın erken bu raporu bitirmem gerekiyor.",
+      "es": "moram da idem"
+    },
+    "unite-10:k:13ac1e5": {
+      "c": "Sutra ujutru imam pregled kod zubara.",
+      "tr": "Yarın sabah diş hekiminde muayenem var.",
+      "es": "ići kod zubara"
     },
     "unite-10:k:14x0git": {
       "c": "Zbog jake zubobolje odmah idem kod zubara.",
@@ -1500,6 +2985,11 @@
       "c": "Moja kosa je mokra od jake kiše.",
       "tr": "Saçım şiddetli yağmurdan ıslandı.",
       "es": "duga kosa"
+    },
+    "unite-10:k:15jc8ny": {
+      "c": "Boli me zub, moram što pre kod zubara.",
+      "tr": "Dişim ağrıyor, bir an önce diş hekimine gitmeliyim.",
+      "es": "prati zube"
     },
     "unite-10:k:15pqimx": {
       "c": "Dobar komšija će uvek pomagati starijim ljudima.",
@@ -1516,6 +3006,16 @@
       "tr": "Süt güçlü ve sağlıklı kemikler için önemlidir.",
       "es": "slomljena kost"
     },
+    "unite-10:k:19k64ao": {
+      "c": "Levo oko me malo boli od jutros.",
+      "tr": "Bu sabahtan beri sol gözüm biraz ağrıyor.",
+      "es": "zatvoriti oči"
+    },
+    "unite-10:k:1a874xh": {
+      "c": "Rana na ruci mora pažljivo da se očisti.",
+      "tr": "Eldeki yaranın dikkatlice temizlenmesi gerekir.",
+      "es": "čista rana"
+    },
     "unite-10:k:1cf580m": {
       "c": "Zimi je koža suva zbog hladnog vetra.",
       "tr": "Kışın soğuk rüzgâr yüzünden cilt kurudur.",
@@ -1525,6 +3025,11 @@
       "c": "Doktor je stavio čist zavoj na ranu.",
       "tr": "Doktor yaraya temiz bir sargı sardı.",
       "es": "staviti zavoj"
+    },
+    "unite-10:k:1fkdcy": {
+      "c": "Posle teškog ručka malo me boli stomak.",
+      "tr": "Ağır öğle yemeğinden sonra biraz midem ağrıyor.",
+      "es": "boli me stomak"
     },
     "unite-10:k:1g199wo": {
       "c": "Svež planinski vazduh čuva naša pluća.",
@@ -1541,6 +3046,11 @@
       "tr": "Kışın şehirde birçok insan gribe yakalanır.",
       "es": "dobiti grip"
     },
+    "unite-10:k:1iikect": {
+      "c": "Pijem topao čaj sa medom jer me boli grlo.",
+      "tr": "Boğazım ağrıdığı için ballı sıcak çay içiyorum.",
+      "es": "boli me grlo"
+    },
     "unite-10:k:1iopo27": {
       "c": "Plivanje jača celo telo bez velikog napora.",
       "tr": "Yüzme büyük zorlanma olmadan tüm vücudu güçlendirir.",
@@ -1550,6 +3060,16 @@
       "c": "Osećam se dosta slab jer danas nisam jeo.",
       "tr": "Bugün yemek yemediğim için oldukça halsizim.",
       "es": "slab imunitet"
+    },
+    "unite-10:k:1kgdvi4": {
+      "c": "U apoteci sam kupio sirup protiv kašlja.",
+      "tr": "Eczaneden öksürük şurubu aldım.",
+      "es": "uzeti sirup"
+    },
+    "unite-10:k:1lpixnk": {
+      "c": "Od stresa me često boli glava uveče.",
+      "tr": "Stresten akşamları sık sık başım ağrır.",
+      "es": "boli me glava"
     },
     "unite-10:k:1ls5arv": {
       "c": "Jesam li spreman za sutrašnji težak ispit?",
@@ -1571,6 +3091,11 @@
       "tr": "Bu küçük kesik için bana bir yara bandı ver.",
       "es": "zalepiti flaster"
     },
+    "unite-10:k:1ovm4a1": {
+      "c": "Moj prijatelj je bolestan i danas ostaje kod kuće.",
+      "tr": "Arkadaşım hasta ve bugün evde kalıyor.",
+      "es": "biti bolestan"
+    },
     "unite-10:k:1pf3qs8": {
       "c": "Posekao sam prst dok sam seckao paradajz.",
       "tr": "Domates doğrarken parmağımı kestim.",
@@ -1581,6 +3106,26 @@
       "tr": "Elindeki sakatlık yüzünden tenis oynayamıyor.",
       "es": "laka povreda"
     },
+    "unite-10:k:1rsvu95": {
+      "c": "Imam visoku temperaturu od sinoć i umoran sam.",
+      "tr": "Dün geceden beri yüksek ateşim var ve yorgunum.",
+      "es": "visoka temperatura"
+    },
+    "unite-10:k:1s2uctm": {
+      "c": "Doktor mi je rekao da pijem dosta tečnosti.",
+      "tr": "Doktor bana bol sıvı içmemi söyledi.",
+      "es": "ići kod doktora"
+    },
+    "unite-10:k:1s8gguu": {
+      "c": "Ne spavam dobro i zato izgledam loše.",
+      "tr": "İyi uyumuyorum ve bu yüzden kötü görünüyorum.",
+      "es": "osećati se loše"
+    },
+    "unite-10:k:1tzmt6c": {
+      "c": "Zakazao sam lekarski pregled za petak u podne.",
+      "tr": "Cuma öğlen için doktor muayenesi randevusu aldım.",
+      "es": "opšti pregled"
+    },
     "unite-10:k:1vicm8q": {
       "c": "Udahni duboko, svež vazduh i miran dah pomažu.",
       "tr": "Derin nefes al, temiz hava ve sakin bir nefes yardımcı olur.",
@@ -1590,6 +3135,11 @@
       "c": "Dobro zdravlje je najvažnije za miran život.",
       "tr": "İyi sağlık huzurlu bir yaşam için en önemlisidir.",
       "es": "čuvati zdravlje"
+    },
+    "unite-10:k:1x6jjs": {
+      "c": "Ovaj lek se izdaje samo na recept.",
+      "tr": "Bu ilaç sadece reçeteyle verilir.",
+      "es": "na recept"
     },
     "unite-10:k:1xfjpjj": {
       "c": "Moja komšinica je trudna i očekuje devojčicu.",
@@ -1611,6 +3161,21 @@
       "tr": "Yeni şehir hastanesi geçen ay açıldı.",
       "es": "u bolnici"
     },
+    "unite-10:k:36c2s4": {
+      "c": "Ako ti treba pomoć, samo mi javi.",
+      "tr": "Yardıma ihtiyacın olursa bana haber vermen yeter.",
+      "es": "treba mi pomoć"
+    },
+    "unite-10:k:3jjei0": {
+      "c": "Svež vazduh i san pomažu da ostanemo zdravi.",
+      "tr": "Taze hava ve uyku sağlıklı kalmamıza yardım eder.",
+      "es": "zdrav život"
+    },
+    "unite-10:k:3p0yy2": {
+      "c": "Kada me boli glava, uvek popijem čašu vode.",
+      "tr": "Başım ağrıdığında hep bir bardak su içerim.",
+      "es": "boli me glava"
+    },
     "unite-10:k:41t5iy": {
       "c": "Pazi na stepenice da ne uganeš nogu.",
       "tr": "Ayağını burkmamak için merdivenlere dikkat et.",
@@ -1630,6 +3195,11 @@
       "c": "Mogu da osetim jak miris sveže kafe.",
       "tr": "Taze kahvenin güçlü kokusunu hissedebiliyorum.",
       "es": "osetiti bol"
+    },
+    "unite-10:k:7dkdvh": {
+      "c": "Hvala vam od srca na brzoj pomoći.",
+      "tr": "Hızlı yardımınız için yürekten teşekkür ederim.",
+      "es": "tražiti pomoć"
     },
     "unite-10:k:8uo2rl": {
       "c": "Moj pas je star i skoro slep na jedno oko.",
@@ -1651,6 +3221,11 @@
       "tr": "İlkbaharda tüm bahçe güzelce çiçek kokacak.",
       "es": "lepo mirisati"
     },
+    "unite-10:k:bbnrdh": {
+      "c": "Ovaj suv kašalj mi ne da da spavam noću.",
+      "tr": "Bu kuru öksürük gece uyumama izin vermiyor.",
+      "es": "jak kašalj"
+    },
     "unite-10:k:e8fqde": {
       "c": "Imam blagu prehladu i pijem topao čaj s medom.",
       "tr": "Hafif soğuk algınlığım var ve ballı sıcak çay içiyorum.",
@@ -1665,6 +3240,21 @@
       "c": "Redovno hodanje je veoma dobro za zdravo srce.",
       "tr": "Düzenli yürüyüş sağlıklı bir kalp için çok iyidir.",
       "es": "zdravo srce"
+    },
+    "unite-10:k:g0dxc": {
+      "c": "Posle dugog sedenja bole me leđa.",
+      "tr": "Uzun süre oturduktan sonra sırtım ağrıyor.",
+      "es": "bole me leđa"
+    },
+    "unite-10:k:hn7ap2": {
+      "c": "U proleće imam jaku alergiju na polen.",
+      "tr": "İlkbaharda polene karşı güçlü alerjim olur.",
+      "es": "imati alergiju"
+    },
+    "unite-10:k:j4fyjg": {
+      "c": "Hladno je, stavi šal oko vrata.",
+      "tr": "Hava soğuk, boynuna atkı sar.",
+      "es": "boli me vrat"
     },
     "unite-10:k:kmkyav": {
       "c": "Medicinska sestra je izmerila temperaturu pacijentu.",
@@ -1681,15 +3271,35 @@
       "tr": "Çok gülmekten gözlerinde yaşlar vardı.",
       "es": "suze radosnice"
     },
+    "unite-10:k:r1n3rt": {
+      "c": "Veoma sam umoran posle naporne radne nedelje.",
+      "tr": "Yorucu bir iş haftasından sonra çok yorgunum.",
+      "es": "biti umoran"
+    },
     "unite-10:k:sd9bw4": {
       "c": "Na sreću, niko nije povređen u toj nesreći.",
       "tr": "Neyse ki o kazada kimse yaralanmadı.",
       "es": "saobraćajna nesreća"
     },
+    "unite-10:k:sysz1x": {
+      "c": "Nažalost, alergičan sam na orahe i kikiriki.",
+      "tr": "Ne yazık ki cevize ve yer fıstığına alerjim var.",
+      "es": "alergičan na"
+    },
+    "unite-10:k:tpq2ju": {
+      "c": "Danas pored reke duva veoma jak vetar.",
+      "tr": "Bugün nehir kenarında çok sert bir rüzgâr esiyor.",
+      "es": "jak vetar"
+    },
     "unite-10:k:tt1ys0": {
       "c": "Zimi koristim kremu jer su mi usne suve.",
       "tr": "Kışın dudaklarım kuru olduğu için krem kullanırım.",
       "es": "suve usne"
+    },
+    "unite-10:k:vmq6lc": {
+      "c": "Posle posla hoću malo da se odmorim.",
+      "tr": "İşten sonra biraz dinlenmek istiyorum.",
+      "es": "odmoriti se malo"
     },
     "unite-10:k:wkm28r": {
       "c": "Pij dosta čaja i vode ako imaš proliv.",
@@ -1721,6 +3331,21 @@
       "tr": "Arabaya biner binmez emniyet kemerinizi takın.",
       "es": "sigurnosni pojas"
     },
+    "unite-11:k:14ldnxu": {
+      "c": "Stavio sam svoj zimski kaput u ormar.",
+      "tr": "Kışlık paltomu dolaba koydum.",
+      "es": "crni kaput"
+    },
+    "unite-11:k:156ig58": {
+      "c": "Zimi u planinama često pada gust sneg.",
+      "tr": "Kışın dağlarda sık sık yoğun kar yağar.",
+      "es": "pada sneg"
+    },
+    "unite-11:k:16d6iiv": {
+      "c": "Laku noć, lepo spavaj i vidimo se sutra.",
+      "tr": "İyi geceler, tatlı uykular ve yarın görüşürüz.",
+      "es": "laku noć"
+    },
     "unite-11:k:16jd363": {
       "c": "Po vremenskoj prognozi sutra će biti toplo.",
       "tr": "Hava tahminine göre yarın sıcak olacak.",
@@ -1730,6 +3355,21 @@
       "c": "Danas je oblačan dan, ali nema kiše.",
       "tr": "Bugün bulutlu bir gün ama yağmur yok.",
       "es": "oblačno vreme"
+    },
+    "unite-11:k:18a8ie1": {
+      "c": "Posle oluje je kratko padao i sitan grad.",
+      "tr": "Fırtınadan sonra kısa süre ince dolu da yağdı.",
+      "es": "pada grad"
+    },
+    "unite-11:k:190yoj6": {
+      "c": "Danas je mnogo toplije nego pre tri dana.",
+      "tr": "Bugün üç gün öncesine göre çok daha sıcak.",
+      "es": "sve toplije"
+    },
+    "unite-11:k:193jdj7": {
+      "c": "Sutra nas čeka vedar i sunčan vikend.",
+      "tr": "Yarın bizi açık ve güneşli bir hafta sonu bekliyor.",
+      "es": "sunčan dan"
     },
     "unite-11:k:19hjank": {
       "c": "Mogu da skinem mokar kaput u hodniku.",
@@ -1741,10 +3381,35 @@
       "tr": "Kafedeki masa çalışmak için biraz alçak.",
       "es": "nizak čovek"
     },
+    "unite-11:k:1c5g3mk": {
+      "c": "Ponesi kišobran jer je dan veoma kišovit.",
+      "tr": "Şemsiye al çünkü gün çok yağışlı.",
+      "es": "kišovit dan"
+    },
+    "unite-11:k:1czhsex": {
+      "c": "Za sneg su najbolje visoke tople čizme.",
+      "tr": "Kar için en iyisi yüksek sıcak çizmelerdir.",
+      "es": "kožne čizme"
+    },
+    "unite-11:k:1ecf87k": {
+      "c": "Uveče postaje hladnije, zatvori prozor.",
+      "tr": "Akşamları daha soğuk oluyor, pencereyi kapat.",
+      "es": "postaje hladnije"
+    },
+    "unite-11:k:1eoi93s": {
+      "c": "Obuci ovaj topao džemper za šetnju.",
+      "tr": "Yürüyüş için bu sıcak kazağı giy.",
+      "es": "topao dan"
+    },
     "unite-11:k:1ev3vaz": {
       "c": "Vazduh je vlažan posle duge letnje kiše.",
       "tr": "Uzun yaz yağmurundan sonra hava nemli.",
       "es": "vlažan vazduh"
+    },
+    "unite-11:k:1fr6gku": {
+      "c": "Nosim lagan kaput jer nije mnogo hladno.",
+      "tr": "Çok soğuk olmadığı için hafif bir palto giyiyorum.",
+      "es": "lagana večera"
     },
     "unite-11:k:1ikkigl": {
       "c": "Danas je prijatno, oko plus petnaest stepeni.",
@@ -1756,10 +3421,25 @@
       "tr": "Şemsiyeni yanına al çünkü bu akşam şiddetli yağmur yağıyor.",
       "es": "pada kiša"
     },
+    "unite-11:k:1jit601": {
+      "c": "Pazi, supa je još uvek veoma vruća.",
+      "tr": "Dikkat et, çorba hâlâ çok sıcak.",
+      "es": "vruć čaj"
+    },
     "unite-11:k:1jkshw9": {
       "c": "Najzad je suv asfalt posle cele nedelje kiše.",
       "tr": "Bir haftalık yağmurdan sonra sonunda asfalt kuru.",
       "es": "suv peškir"
+    },
+    "unite-11:k:1jq5n03": {
+      "c": "Ovaj hleb je već tvrd, kupimo svež.",
+      "tr": "Bu ekmek bayatlamış/sertleşmiş, taze alalım.",
+      "es": "tvrd orah"
+    },
+    "unite-11:k:1lgnnrq": {
+      "c": "Ova zima je hladnija nego prošla godina.",
+      "tr": "Bu kış geçen yıldan daha soğuk.",
+      "es": "hladna zima"
     },
     "unite-11:k:1mmchdk": {
       "c": "Uveče obučem udoban duks kad gledam film.",
@@ -1786,25 +3466,85 @@
       "tr": "Sabahları Sava nehrinin üzerinde yoğun sis var.",
       "es": "gusta magla"
     },
+    "unite-11:k:1ta9nf3": {
+      "c": "Konačno sija sunce posle tri kišna dana.",
+      "tr": "Üç yağışlı günden sonra nihayet güneş parlıyor.",
+      "es": "sija sunce"
+    },
+    "unite-11:k:1tlks52": {
+      "c": "Uvek imam mali kišobran u torbi.",
+      "tr": "Çantamda her zaman küçük bir şemsiye taşırım.",
+      "es": "poneti kišobran"
+    },
     "unite-11:k:1u3vs5o": {
       "c": "Kupio joj je tanku srebrnu ogrlicu za poklon.",
       "tr": "Ona hediye olarak ince gümüş bir kolye aldı.",
       "es": "zlatna ogrlica"
+    },
+    "unite-11:k:1v8quj4": {
+      "c": "Danas je dvadeset i pet stepeni u Beogradu.",
+      "tr": "Bugün Belgrad’da sıcaklık yirmi beş derece.",
+      "es": "pet stepeni"
+    },
+    "unite-11:k:1vmbqd6": {
+      "c": "U novembru je ovde često vetrovito i hladno.",
+      "tr": "Kasımda burası sık sık rüzgârlı ve soğuk olur.",
+      "es": "vetrovito vreme"
+    },
+    "unite-11:k:1vvf8wv": {
+      "c": "Ujutru je vazduh svež i prijatan za trčanje.",
+      "tr": "Sabahları hava koşu için serin ve ferah.",
+      "es": "svež vazduh"
+    },
+    "unite-11:k:1wsz7ov": {
+      "c": "Noću će temperatura pasti na minus dva.",
+      "tr": "Gece sıcaklık eksi ikiye düşecek.",
+      "es": "minus pet"
+    },
+    "unite-11:k:1ycde0d": {
+      "c": "Zimi uvek nosim kapu i tople čizme.",
+      "tr": "Kışın her zaman bere ve sıcak çizme giyerim.",
+      "es": "nositi kaput"
     },
     "unite-11:k:1yk7ktl": {
       "c": "Ovaj širok bulevar ima puno drveća.",
       "tr": "Bu geniş bulvarın çok sayıda ağacı var.",
       "es": "širok put"
     },
+    "unite-11:k:2yqy5a": {
+      "c": "Proleće je moje omiljeno godišnje doba.",
+      "tr": "İlkbahar benim en sevdiğim mevsimdir.",
+      "es": "sva godišnja doba"
+    },
+    "unite-11:k:7biscp": {
+      "c": "Moj kaput je mokar od jake kiše.",
+      "tr": "Paltom şiddetli yağmurdan ıslak.",
+      "es": "mokar kišobran"
+    },
     "unite-11:k:8i7vhe": {
       "c": "Vreme u proleće može da se promeni za sat vremena.",
       "tr": "İlkbaharda hava bir saat içinde değişebilir.",
       "es": "lepo / loše vreme"
     },
+    "unite-11:k:8rfp16": {
+      "c": "Vreme je danas gore nego juče ujutru.",
+      "tr": "Hava bugün dün sabaha göre daha kötü.",
+      "es": "sve gore"
+    },
     "unite-11:k:9q3o80": {
       "c": "Veliki sivi oblak zaklonio je sunce.",
       "tr": "Büyük gri bulut güneşi kapattı.",
       "es": "tamni oblaci"
+    },
+    "unite-11:k:bjrhz7": {
+      "c": "U proleće cvetaju parkovi širom grada.",
+      "tr": "İlkbaharda şehrin dört bir yanında parklar çiçek açar.",
+      "es": "u proleće"
+    },
+    "unite-11:k:cm4djj": {
+      "c": "Leto u Srbiji može da bude veoma toplo.",
+      "tr": "Sırbistan’da yaz çok sıcak olabilir.",
+      "es": "toplo leto"
     },
     "unite-11:k:ddi8ub": {
       "c": "Hladan vetar duva sa reke celo popodne.",
@@ -1816,15 +3556,35 @@
       "tr": "Bugün güneş parlıyor ve tek bir bulut bile yok.",
       "es": "sija sunce"
     },
+    "unite-11:k:ebl4sm": {
+      "c": "U jesen lišće u parku menja boju.",
+      "tr": "Sonbaharda parktaki yapraklar renk değiştirir.",
+      "es": "u jesen"
+    },
+    "unite-11:k:frqfvk": {
+      "c": "Ovaj vuneni džemper je veoma mekan i topao.",
+      "tr": "Bu yün kazak çok yumuşak ve sıcak.",
+      "es": "topli džemper"
+    },
     "unite-11:k:g9nlbg": {
       "c": "Moj mačak je brz i prilično mršav.",
       "tr": "Kedim hızlı ve oldukça zayıf.",
       "es": "mršav čovek"
     },
+    "unite-11:k:hcm5hy": {
+      "c": "Zaboravio sam kapu kod kuće po hladnoći.",
+      "tr": "Soğukta beremi evde unuttum.",
+      "es": "zimska kapa"
+    },
     "unite-11:k:jhlas9": {
       "c": "Nosim bele patike kada idem u šetnju.",
       "tr": "Yürüyüşe giderken beyaz spor ayakkabı giyerim.",
       "es": "nove patike"
+    },
+    "unite-11:k:jyikbu": {
+      "c": "Beograd je veći nego Novi Sad.",
+      "tr": "Belgrad, Novi Sad’dan daha büyüktür.",
+      "es": "veći nego"
     },
     "unite-11:k:l1tzlm": {
       "c": "Plave farmerke su mi najudobnije za svaki dan.",
@@ -1846,6 +3606,11 @@
       "tr": "Dağ için hep sıcak yün çorap paketlerim.",
       "es": "tople čarape"
     },
+    "unite-11:k:sufb0v": {
+      "c": "Jutros je nebo bilo sivo i puno oblaka.",
+      "tr": "Bu sabah gökyüzü gri ve bulutluydu.",
+      "es": "plavo nebo"
+    },
     "unite-11:k:tsgimj": {
       "c": "Kupili smo veoma mekan jastuk za spavanje.",
       "tr": "Uyumak için çok yumuşak bir yastık aldık.",
@@ -1861,6 +3626,21 @@
       "tr": "Hastanedeki her çalışan temiz üniforma giyer.",
       "es": "radna uniforma"
     },
+    "unite-11:k:vi5in6": {
+      "c": "Ceo dan napolju polako pada kiša.",
+      "tr": "Bütün gün dışarıda yavaş yavaş yağmur yağıyor.",
+      "es": "pada kiša"
+    },
+    "unite-11:k:wy4arn": {
+      "c": "Svakim danom govorim srpski sve bolje.",
+      "tr": "Her geçen gün Sırpçayı giderek daha iyi konuşuyorum.",
+      "es": "mnogo bolje"
+    },
+    "unite-11:k:ybmuhc": {
+      "c": "Danas pored Dunava duva jak hladan vetar.",
+      "tr": "Bugün Tuna kenarında sert soğuk rüzgâr esiyor.",
+      "es": "duva vetar"
+    },
     "unite-11:k:ynrd5b": {
       "c": "Sutra ću obući toplu jaknu jer pada sneg.",
       "tr": "Yarın kar yağdığı için sıcak ceket giyeceğim.",
@@ -1871,15 +3651,35 @@
       "tr": "İş arkadaşım sunum konusunda bana yardımcı oldu.",
       "es": "raditi sa kolegama"
     },
+    "unite-13:k:14bv1ot": {
+      "c": "Firma mu je ponudila dobar ugovor i fleksibilno vreme.",
+      "tr": "Şirket ona iyi bir sözleşme ve esnek saatler teklif etti.",
+      "es": "ponuditi pomoć"
+    },
     "unite-13:k:14srig7": {
       "c": "Stari seljak svako jutro zaliva svoju veliku baštu.",
       "tr": "Yaşlı köylü her sabah büyük bahçesini sular.",
       "es": "vredan seljak"
     },
+    "unite-13:k:15icyua": {
+      "c": "Od jutra pripremam materijal za predavanje.",
+      "tr": "Sabahtan beri sunum/ders materyalini hazırlıyorum.",
+      "es": "pripremati prezentaciju"
+    },
     "unite-13:k:15zkkf7": {
       "c": "Završili smo novi projekat pre roka.",
       "tr": "Yeni projeyi son tarihten önce tamamladık.",
       "es": "završiti projekat"
+    },
+    "unite-13:k:17fwwg1": {
+      "c": "Ljubazan konobar nam je preporučio domaće jelo.",
+      "tr": "Nazik garson bize ev yemeğini tavsiye etti.",
+      "es": "ljubazan konobar"
+    },
+    "unite-13:k:17tag2": {
+      "c": "Prošle godine sam se zaposlio u ovoj firmi.",
+      "tr": "Geçen yıl bu şirkette işe girdim.",
+      "es": "zaposliti se brzo"
     },
     "unite-13:k:18wklwa": {
       "c": "Naša kancelarija se nalazi na četvrtom spratu.",
@@ -1891,10 +3691,30 @@
       "tr": "Maalesef zaman yüzünden bu teklifi reddetmek zorundayım.",
       "es": "odbiti ponudu"
     },
+    "unite-13:k:19e42mg": {
+      "c": "Moj prijatelj radi kao programer u Beogradu.",
+      "tr": "Arkadaşım Belgrad’da yazılımcı olarak çalışıyor.",
+      "es": "iskusan programer"
+    },
+    "unite-13:k:19orp10": {
+      "c": "Novinar je postavio tri pitanja na konferenciji.",
+      "tr": "Gazeteci konferansta üç soru sordu.",
+      "es": "poznati novinar"
+    },
+    "unite-13:k:1bllzrc": {
+      "c": "Njena profesija zahteva stalno učenje novih veština.",
+      "tr": "Onun mesleği sürekli yeni beceriler öğrenmeyi gerektirir.",
+      "es": "izabrati profesiju"
+    },
     "unite-13:k:1cgrhac": {
       "c": "Ovaj direktor će predstavljati firmu na sajmu.",
       "tr": "Bu müdür şirketi fuarda temsil edecek.",
       "es": "predstavljati firmu"
+    },
+    "unite-13:k:1dxybv8": {
+      "c": "Ovaj projekat je veliki ali lep izazov.",
+      "tr": "Bu proje büyük ama güzel bir meydan okuma.",
+      "es": "novi izazov"
     },
     "unite-13:k:1eypx2f": {
       "c": "Njegova struka je veoma tražena u Beogradu.",
@@ -1916,10 +3736,20 @@
       "tr": "Küçük ekibimiz önemli bir projeyi başarıyla bitiriyor.",
       "es": "raditi u timu"
     },
+    "unite-13:k:1id1s7t": {
+      "c": "Sastanak sa timom počinje u deset časova.",
+      "tr": "Ekiple toplantı saat onda başlıyor.",
+      "es": "zakazati sastanak"
+    },
     "unite-13:k:1kst923": {
       "c": "Sutra ću primiti zvaničan odgovor od direktora.",
       "tr": "Yarın müdürden resmî yanıtı alacağım.",
       "es": "primiti poruku"
+    },
+    "unite-13:k:1kvqb7z": {
+      "c": "Plata se isplaćuje svakog prvog u mesecu.",
+      "tr": "Maaş her ayın birinde ödenir.",
+      "es": "mesečna plata"
     },
     "unite-13:k:1lv4n46": {
       "c": "On je veoma odgovoran i tačan kolega.",
@@ -1936,10 +3766,25 @@
       "tr": "Maaşların gecikmesi nedeniyle işçiler grev ilan etti.",
       "es": "opšti štrajk"
     },
+    "unite-13:k:1ntgyfq": {
+      "c": "Ove nedelje sam dva puta radio prekovremeno.",
+      "tr": "Bu hafta iki kez fazla mesai yaptım.",
+      "es": "raditi prekovremeno"
+    },
+    "unite-13:k:1nvpyuo": {
+      "c": "U sredu imam važan intervju za novi posao.",
+      "tr": "Çarşamba günü yeni bir iş için önemli mülakatım var.",
+      "es": "intervju za posao"
+    },
     "unite-13:k:1ny2ers": {
       "c": "Za ovu poziciju potrebna je visoka kvalifikacija.",
       "tr": "Bu pozisyon için yüksek yeterlilik gerekiyor.",
       "es": "stručna kvalifikacija"
+    },
+    "unite-13:k:1o58sfe": {
+      "c": "Već pet godina se bavim dizajnom i muzikom.",
+      "tr": "Beş yıldır tasarım ve müzikle uğraşıyorum.",
+      "es": "baviti se sportom"
     },
     "unite-13:k:1odkp39": {
       "c": "Majstor je doneo sav potreban alat za popravku.",
@@ -1960,6 +3805,31 @@
       "c": "Pozvali smo dobrog majstora da popravi vrata.",
       "tr": "Kapıyı tamir etmesi için iyi bir usta çağırdık.",
       "es": "dobar majstor"
+    },
+    "unite-13:k:1sbzeo": {
+      "c": "Naša grupa na kursu ima samo šest studenata.",
+      "tr": "Kurstaki grubumuzda sadece altı öğrenci var.",
+      "es": "mala grupa"
+    },
+    "unite-13:k:1ssmnmd": {
+      "c": "Potpisao sam ugovor za novi stan u petak.",
+      "tr": "Cuma günü yeni daire için sözleşme imzaladım.",
+      "es": "potpisati ugovor"
+    },
+    "unite-13:k:1t3faqt": {
+      "c": "Spremam kratku prezentaciju za našeg klijenta.",
+      "tr": "Müşterimiz için kısa bir sunum hazırlıyorum.",
+      "es": "održati prezentaciju"
+    },
+    "unite-13:k:1u47cle": {
+      "c": "Ana uspešno vodi mali tim od pet ljudi.",
+      "tr": "Ana beş kişilik küçük bir ekibi başarıyla yönetiyor.",
+      "es": "voditi tim"
+    },
+    "unite-13:k:1uaoct3": {
+      "c": "Planiram da posetim Novi Sad ovog vikenda.",
+      "tr": "Bu hafta sonu Novi Sad’ı ziyaret etmeyi planlıyorum.",
+      "es": "planirati put"
     },
     "unite-13:k:1x00isk": {
       "c": "Na internetu sam video zanimljiv konkurs za programera.",
@@ -1996,6 +3866,16 @@
       "tr": "Her iş adayı özgeçmiş göndermek zorundadır.",
       "es": "dobar kandidat"
     },
+    "unite-13:k:9174xw": {
+      "c": "Novinarka piše tekst o životu u gradu.",
+      "tr": "Kadın gazeteci şehirdeki yaşam hakkında bir yazı yazıyor.",
+      "es": "mlada novinarka"
+    },
+    "unite-13:k:92prnd": {
+      "c": "Direktor firme danas drži važan sastanak.",
+      "tr": "Şirket müdürü bugün önemli bir toplantı yapıyor.",
+      "es": "direktor firme"
+    },
     "unite-13:k:b9p9ft": {
       "c": "Pre potpisivanja ugovora pozvali smo advokata.",
       "tr": "Sözleşmeyi imzalamadan önce avukata danıştık.",
@@ -2016,10 +3896,30 @@
       "tr": "Tamirci arabamızdaki arızayı hızlıca buldu.",
       "es": "auto mehaničar"
     },
+    "unite-13:k:czd3ql": {
+      "c": "Moja koleginica govori i srpski i nemački.",
+      "tr": "Kadın iş arkadaşım hem Sırpça hem Almanca konuşuyor.",
+      "es": "draga koleginica"
+    },
+    "unite-13:k:dc05xb": {
+      "c": "Krajnji rok za projekat je sledeći ponedeljak.",
+      "tr": "Proje için son teslim tarihi gelecek pazartesi.",
+      "es": "kratak rok"
+    },
     "unite-13:k:feuxrw": {
       "c": "Poznati arhitekta je nacrtao plan ove biblioteke.",
       "tr": "Ünlü mimar bu kütüphanenin planını çizdi.",
       "es": "mlad arhitekta"
+    },
+    "unite-13:k:foo35j": {
+      "c": "Naš šef uvek daje jasne i kratke zadatke.",
+      "tr": "Patronumuz her zaman net ve kısa görevler verir.",
+      "es": "dobar šef"
+    },
+    "unite-13:k:g7ffex": {
+      "c": "Naša firma stalno razvija nove digitalne usluge.",
+      "tr": "Şirketimiz sürekli yeni dijital hizmetler geliştiriyor.",
+      "es": "razvijati projekat"
     },
     "unite-13:k:h5hi4f": {
       "c": "Moj poslodavac poštuje slobodno vreme svih zaposlenih.",
@@ -2036,10 +3936,35 @@
       "tr": "Teknik servis her gün akşam sekize kadar çalışıyor.",
       "es": "javna služba"
     },
+    "unite-13:k:jg99o1": {
+      "c": "Život u drugoj zemlji je dragoceno iskustvo.",
+      "tr": "Başka bir ülkede yaşamak değerli bir deneyimdir.",
+      "es": "radno iskustvo"
+    },
     "unite-13:k:mbe3qu": {
       "c": "Stolar je napravio lep drveni sto za kuhinju.",
       "tr": "Marangoz mutfak için güzel bir ahşap masa yaptı.",
       "es": "vešt stolar"
+    },
+    "unite-13:k:pvjfdg": {
+      "c": "Svaki zaposleni dobija godišnji odmor leti.",
+      "tr": "Her çalışan yazın yıllık izin alır.",
+      "es": "novi zaposleni"
+    },
+    "unite-13:k:qrf6f0": {
+      "c": "Posle dva sata rada uvek uzmem kratku pauzu.",
+      "tr": "İki saat çalışmadan sonra hep kısa bir mola veririm.",
+      "es": "napraviti pauzu"
+    },
+    "unite-13:k:qtl3xa": {
+      "c": "U formularu treba da upišete svoje zanimanje.",
+      "tr": "Formda mesleğinizi yazmanız gerekiyor.",
+      "es": "moje zanimanje"
+    },
+    "unite-13:k:r0usfv": {
+      "c": "Poslao sam pismeni zahtev putem mejla juče.",
+      "tr": "Dün e-postayla yazılı talep gönderdim.",
+      "es": "podneti zahtev"
     },
     "unite-13:k:r4kft": {
       "c": "Fotograf je napravio odlične slike sa venčanja.",
@@ -2061,10 +3986,30 @@
       "tr": "Bu hafta ekibimiz önemli bir konferans düzenliyor.",
       "es": "organizovati sastanak"
     },
+    "unite-13:k:tvxqzs": {
+      "c": "Ona je talentovana programerka u domaćem timu.",
+      "tr": "O yerli bir ekipte yetenekli bir kadın yazılımcı.",
+      "es": "mlada programerka"
+    },
+    "unite-13:k:wifz4g": {
+      "c": "Ova mašina za veš radi veoma tiho.",
+      "tr": "Bu çamaşır makinesi çok sessiz çalışıyor.",
+      "es": "mašina za veš"
+    },
+    "unite-13:k:x5bm17": {
+      "c": "Trenutno sam zaposlen u jednoj međunarodnoj firmi.",
+      "tr": "Şu anda uluslararası bir şirkette çalışıyorum.",
+      "es": "biti zaposlen"
+    },
     "unite-13:k:x8bfa8": {
       "c": "Ljubazna konobarica nam je donela kafu i kolač.",
       "tr": "Nazik kadın garson bize kahve ve tatlı getirdi.",
       "es": "pitati konobaricu"
+    },
+    "unite-13:k:xet9go": {
+      "c": "Inženjer je proverio nacrt pre početka gradnje.",
+      "tr": "Mühendis inşaat başlamadan önce planı kontrol etti.",
+      "es": "građevinski inženjer"
     },
     "unite-13:k:yfbr7v": {
       "c": "Vlasnik ovog kafića uvek lično pozdravlja goste.",
@@ -2086,15 +4031,40 @@
       "tr": "Bu çalışkan çiftçi pazarda taze peynir satıyor.",
       "es": "lokalni farmer"
     },
+    "unite-14:k:103avyt": {
+      "c": "Predavanje o istoriji Beograda je bilo veoma zanimljivo.",
+      "tr": "Belgrad tarihiyle ilgili ders çok ilginçti.",
+      "es": "zanimljiv film"
+    },
+    "unite-14:k:11o047c": {
+      "c": "Večeras idemo u bioskop da gledamo novi film.",
+      "tr": "Bu akşam yeni film izlemek için sinemaya gidiyoruz.",
+      "es": "ići u bioskop"
+    },
     "unite-14:k:13ayrva": {
       "c": "U subotu uveče pravimo malu žurku za društvo.",
       "tr": "Cumartesi akşamı arkadaş grubu için küçük bir parti veriyoruz.",
       "es": "dobra žurka"
     },
+    "unite-14:k:147w56r": {
+      "c": "Violina ima veoma topao i nežan zvuk.",
+      "tr": "Kemanın çok sıcak ve yumuşak bir sesi vardır.",
+      "es": "svirati violinu"
+    },
     "unite-14:k:15hdj8z": {
       "c": "Plesanje je odličan način da upoznaš nove ljude.",
       "tr": "Dans etmek yeni insanlarla tanışmanın harika bir yoludur.",
       "es": "škola plesanja"
+    },
+    "unite-14:k:16rlzkb": {
+      "c": "Naša mala ekipa igra zajedno već dve godine.",
+      "tr": "Küçük takımımız iki yıldır birlikte oynuyor.",
+      "es": "dobra ekipa"
+    },
+    "unite-14:k:16ubj1s": {
+      "c": "Uvek sam želeo da naučim neki novi instrument.",
+      "tr": "Her zaman yeni bir müzik aleti öğrenmek istemişimdir.",
+      "es": "svirati instrument"
     },
     "unite-14:k:17irjkp": {
       "c": "Uskoro ćeš dobro poznavati ceo ovaj grad.",
@@ -2106,10 +4076,25 @@
       "tr": "Yeni kulüpte bize sıcak bir karşılama yaptılar.",
       "es": "topla dobrodošlica"
     },
+    "unite-14:k:184uhmo": {
+      "c": "Dok slušam muziku, često crtam u blokčetu.",
+      "tr": "Müzik dinlerken sık sık deftere çizerim.",
+      "es": "crtati olovkom"
+    },
+    "unite-14:k:189d4pt": {
+      "c": "Posle posla tri puta nedeljno idem u teretanu.",
+      "tr": "İşten sonra haftada üç kez spor salonuna giderim.",
+      "es": "ići u teretanu"
+    },
     "unite-14:k:18jp2d": {
       "c": "Upisao sam se u lokalni sportski klub ove jeseni.",
       "tr": "Bu sonbahar yerel spor kulübüne kaydoldum.",
       "es": "sportski klub"
+    },
+    "unite-14:k:18vv2r3": {
+      "c": "Taj dugačak sastanak je bio prilično dosadan.",
+      "tr": "O uzun toplantı oldukça sıkıcıydı.",
+      "es": "dosadan dan"
     },
     "unite-14:k:19w7f54": {
       "c": "Želimo da proslavimo tvoj uspeh uz dobru večeru.",
@@ -2126,10 +4111,25 @@
       "tr": "Binamızın yanına yeni bir çocuk oyun alanı yaptılar.",
       "es": "dečje igralište"
     },
+    "unite-14:k:1dn4yqj": {
+      "c": "Ovaj srpski film je dobio odlične ocene publike.",
+      "tr": "Bu Sırp filmi izleyicilerden harika puanlar aldı.",
+      "es": "gledati film"
+    },
     "unite-14:k:1dqu2i8": {
       "c": "Ovo je moj omiljeni kafić u celom kraju.",
       "tr": "Bu tüm semtteki en sevdiğim kafe.",
       "es": "omiljeni film"
+    },
+    "unite-14:k:1g942gy": {
+      "c": "Vikendom rano ujutru trčim po parku.",
+      "tr": "Hafta sonları sabah erken parkta koşarım.",
+      "es": "trčati u parku"
+    },
+    "unite-14:k:1gpuzmu": {
+      "c": "Ujutru radim jogu dvadeset minuta kod kuće.",
+      "tr": "Sabahları evde yirmi dakika yoga yaparım.",
+      "es": "raditi jogu"
     },
     "unite-14:k:1huydv2": {
       "c": "On uživa u pevanju starih narodnih pesama.",
@@ -2151,6 +4151,11 @@
       "tr": "Turnuvanın kazananı büyük bir kupa ve diploma aldı.",
       "es": "pobednik meča"
     },
+    "unite-14:k:1kd4g5f": {
+      "c": "Čitanje pred spavanje me uvek brzo opusti.",
+      "tr": "Uyumadan önce okumak beni hep hızla rahatlatır.",
+      "es": "čitanje knjiga"
+    },
     "unite-14:k:1ldy33p": {
       "c": "Moj omiljeni hobi u slobodno vreme je fotografija.",
       "tr": "Boş zamanımdaki en sevdiğim hobi fotoğrafçılıktır.",
@@ -2161,6 +4166,16 @@
       "tr": "Koşucu bu pistte eski rekoru kırdı.",
       "es": "novi rekord"
     },
+    "unite-14:k:1nublb0": {
+      "c": "Leti često igramo tenis u obližnjem parku.",
+      "tr": "Yazın sık sık yakındaki parkta tenis oynarız.",
+      "es": "igrati tenis"
+    },
+    "unite-14:k:1oxs3iu": {
+      "c": "Subotnje druženje sa prijateljima mi uvek puni baterije.",
+      "tr": "Cumartesi arkadaşlarla vakit geçirmek bana hep enerji verir.",
+      "es": "lepo druženje"
+    },
     "unite-14:k:1pf1omv": {
       "c": "Mlada glumica je dobila nagradu za najbolju ulogu.",
       "tr": "Genç kadın oyuncu en iyi rol ödülünü aldı.",
@@ -2170,6 +4185,31 @@
       "c": "Ova tema će sigurno zanimati sve nove polaznike.",
       "tr": "Bu konu kesinlikle tüm yeni katılımcıların ilgisini çekecek.",
       "es": "zanimati nekoga"
+    },
+    "unite-14:k:1rce2x5": {
+      "c": "Ova pesma me uvek podseti na detinjstvo.",
+      "tr": "Bu şarkı bana hep çocukluğumu hatırlatır.",
+      "es": "srećno detinjstvo"
+    },
+    "unite-14:k:1rmse0p": {
+      "c": "U subotu idemo na koncert u Sava centru.",
+      "tr": "Cumartesi günü Sava Center’da konsere gidiyoruz.",
+      "es": "otići na koncert"
+    },
+    "unite-14:k:1srzren": {
+      "c": "Kao dete sam često igrao košarku sa drugovima.",
+      "tr": "Çocukken sık sık arkadaşlarla basketbol oynardım.",
+      "es": "igrati igru"
+    },
+    "unite-14:k:1tx205e": {
+      "c": "Crtanje u svesci pomaže mi da se smirim.",
+      "tr": "Deftere çizim yapmak sakinleşmeme yardım eder.",
+      "es": "čas crtanja"
+    },
+    "unite-14:k:1u4tt8z": {
+      "c": "Da li si slobodan sutra popodne za kafu?",
+      "tr": "Yarın öğleden sonra kahve için müsait misin?",
+      "es": "slobodan dan"
     },
     "unite-14:k:1wm7zum": {
       "c": "U slobodno vreme rado čitam romane i šetam.",
@@ -2186,6 +4226,11 @@
       "tr": "Büyük stadyum maç başlamadan önce doluydu.",
       "es": "gradski stadion"
     },
+    "unite-14:k:1yq0u75": {
+      "c": "Uveče gledamo jednu kratku epizodu ove serije.",
+      "tr": "Akşamları bu dizinin kısa bir bölümünü izliyoruz.",
+      "es": "omiljena serija"
+    },
     "unite-14:k:2b6jz2": {
       "c": "Zapravo sam želeo da ostanem kod kuće večeras.",
       "tr": "Aslında bu akşam evde kalmak istiyordum.",
@@ -2201,6 +4246,11 @@
       "tr": "Koşu grubumuza katılabilir misin?",
       "es": "pridružiti se timu"
     },
+    "unite-14:k:7sw59b": {
+      "c": "Leti često nosimo gitaru na Adu Ciganliju.",
+      "tr": "Yazın sık sık Ada Ciganlija’ya gitar götürürüz.",
+      "es": "svirati gitaru"
+    },
     "unite-14:k:7xhggq": {
       "c": "Naše dugo prijateljstvo traje još od srednje škole.",
       "tr": "Uzun arkadaşlığımız liseden beri sürüyor.",
@@ -2211,20 +4261,45 @@
       "tr": "Herkes onun kısa şakasına güldü.",
       "es": "dobra šala"
     },
+    "unite-14:k:8qzcw8": {
+      "c": "Plivanje je odličan sport za leđa i zdravlje.",
+      "tr": "Yüzme sırt ve sağlık için harika bir spordur.",
+      "es": "ići na plivanje"
+    },
     "unite-14:k:8taxwu": {
       "c": "Baka voli da slika pejzaže u slobodno vreme.",
       "tr": "Büyükanne boş zamanlarında manzara resmi yapmayı sever.",
       "es": "slikati prirodu"
+    },
+    "unite-14:k:awqd2o": {
+      "c": "Igrali smo jednu društvenu igru do ponoći.",
+      "tr": "Gece yarısına kadar bir kutu oyunu oynadık.",
+      "es": "društvena igra"
     },
     "unite-14:k:b00wrq": {
       "c": "Poneo sam novu kameru da snimim ceo koncert.",
       "tr": "Tüm konseri çekmek için yeni kameramı aldım.",
       "es": "digitalna kamera"
     },
+    "unite-14:k:ciax5o": {
+      "c": "Volim da pevam dok kuvam u kuhinji.",
+      "tr": "Mutfakta yemek pişirirken şarkı söylemeyi severim.",
+      "es": "pevati pesmu"
+    },
     "unite-14:k:d4s4q5": {
       "c": "Bavim se sportom tri puta nedeljno posle posla.",
       "tr": "İşten sonra haftada üç kez spor yapıyorum.",
       "es": "baviti se sportom"
+    },
+    "unite-14:k:dxyi1i": {
+      "c": "Priroda u okolini grada je mirna i zelena.",
+      "tr": "Şehir çevresindeki doğa sakin ve yeşildir.",
+      "es": "u prirodi"
+    },
+    "unite-14:k:e6y2x6": {
+      "c": "Pozorište na trgu ima odlične predstave ove sezone.",
+      "tr": "Meydandaki tiyatroda bu sezon harika oyunlar var.",
+      "es": "ići u pozorište"
     },
     "unite-14:k:ecblus": {
       "c": "Poznati glumac je igrao glavnu ulogu u predstavi.",
@@ -2236,15 +4311,35 @@
       "tr": "Kardeşim aile öğle yemeği sırasında şaka yapmayı sever.",
       "es": "šaliti se sa nekim"
     },
+    "unite-14:k:fgz9i5": {
+      "c": "Ova fotografija Beograda je nastala u zalazak sunca.",
+      "tr": "Belgrad’ın bu fotoğrafı gün batımında çekildi.",
+      "es": "napraviti fotografiju"
+    },
+    "unite-14:k:g2lf7u": {
+      "c": "Leti skoro svaki dan plivam u moru.",
+      "tr": "Yazın neredeyse her gün denizde yüzerim.",
+      "es": "plivati u bazenu"
+    },
     "unite-14:k:gby69o": {
       "c": "Gledali smo veoma smešan film sinoć u bioskopu.",
       "tr": "Dün gece sinemada çok komik bir film izledik.",
       "es": "smešan vic"
     },
+    "unite-14:k:httlmg": {
+      "c": "Kratka šetnja pored reke pomaže posle posla.",
+      "tr": "İşten sonra nehir kenarında kısa yürüyüş iyi gelir.",
+      "es": "duga šetnja"
+    },
     "unite-14:k:idxgp": {
       "c": "Naša ekipa želi da pobedi u poslednjem kolu.",
       "tr": "Takımımız son turda kazanmak istiyor.",
       "es": "pobediti na meču"
+    },
+    "unite-14:k:ij8jyd": {
+      "c": "Košarka je veoma popularan sport u celoj Srbiji.",
+      "tr": "Basketbol tüm Sırbistan’da çok popüler bir spordur.",
+      "es": "igrati košarku"
     },
     "unite-14:k:j9ck2g": {
       "c": "Niko ne voli da izgubi ključ pre izlaska.",
@@ -2261,15 +4356,30 @@
       "tr": "Ormanın bu bölümünde av kesinlikle yasaktır.",
       "es": "ići u lov"
     },
+    "unite-14:k:nvy9vl": {
+      "c": "Moj prijatelj odlično svira gitaru i klavir.",
+      "tr": "Arkadaşım gitar ve piyanoyu harika çalıyor.",
+      "es": "svirati gitaru"
+    },
     "unite-14:k:o8ed0a": {
       "c": "Iskusni lovac dobro poznaje sve staze na planini.",
       "tr": "Deneyimli avcı dağdaki tüm patikaları iyi tanır.",
       "es": "stari lovac"
     },
+    "unite-14:k:oe3arv": {
+      "c": "Moj brat svakog vikenda igra fudbal sa društvom.",
+      "tr": "Kardeşim her hafta sonu arkadaşlarıyla futbol oynar.",
+      "es": "igrati fudbal"
+    },
     "unite-14:k:qw427m": {
       "c": "Svakog leta idemo da planinarimo na Zlatibor.",
       "tr": "Her yaz Zlatibor'a dağ yürüyüşü yapmaya gideriz.",
       "es": "planinariti vikendom"
+    },
+    "unite-14:k:sjt81m": {
+      "c": "Moja sestra uči da svira klavir u školi.",
+      "tr": "Kız kardeşim okulda piyano çalmayı öğreniyor.",
+      "es": "svirati klavir"
     },
     "unite-14:k:sxbkm4": {
       "c": "Moja sestra pohađa večernji kurs slikanja.",
@@ -2311,25 +4421,60 @@
       "tr": "Ev yemekleri pişirmek beni her zaman güzelce rahatlatır.",
       "es": "kurs kuvanja"
     },
+    "unite-14:k:z7tg7e": {
+      "c": "Izvini, danas sam veoma zauzet celog dana.",
+      "tr": "Üzgünüm, bugün bütün gün çok meşgulüm.",
+      "es": "biti zauzet"
+    },
+    "unite-15:k:115ghre": {
+      "c": "Šetali smo oko malog jezera ujutru.",
+      "tr": "Sabah küçük gölün etrafında yürüdük.",
+      "es": "čisto jezero"
+    },
+    "unite-15:k:12czmrt": {
+      "c": "Recepcija radi non-stop tokom cele noći.",
+      "tr": "Resepsiyon gece boyunca aralıksız açık.",
+      "es": "na recepciji"
+    },
     "unite-15:k:12ne1ce": {
       "c": "Naša gošća iz Turske prvi put posećuje Beograd.",
       "tr": "Türkiye'den gelen kadın misafirimiz Belgrad'ı ilk kez ziyaret ediyor.",
       "es": "draga gošća"
+    },
+    "unite-15:k:12x4f0d": {
+      "c": "Treba da popunim kratak formular na šalteru.",
+      "tr": "Gişede kısa bir form doldurmam gerekiyor.",
+      "es": "popuniti formular"
     },
     "unite-15:k:130adzk": {
       "c": "Planiramo letnji odmor na obali mora.",
       "tr": "Deniz kıyısında yaz tatili planlıyoruz.",
       "es": "otići na odmor"
     },
+    "unite-15:k:13rr7er": {
+      "c": "U nedelju idemo na jednodnevni izlet do Fruške gore.",
+      "tr": "Pazar günü Fruška Gora’ya günübirlik geziye gidiyoruz.",
+      "es": "ići na izlet"
+    },
     "unite-15:k:144qcto": {
       "c": "Zelena livada iza sela puna je poljskog cveća.",
       "tr": "Köyün arkasındaki yeşil çayır kır çiçekleriyle doludur.",
       "es": "cvetna livada"
     },
+    "unite-15:k:15g9l5d": {
+      "c": "Prvi put putujem u inostranstvo potpuno sam.",
+      "tr": "İlk kez yurt dışına tamamen tek başıma seyahat ediyorum.",
+      "es": "putovati u inostranstvo"
+    },
     "unite-15:k:197f3tk": {
       "c": "Vojvodina je ravna severna pokrajina u Srbiji.",
       "tr": "Voyvodina Sırbistan'da düz bir kuzey özerk bölgesidir.",
       "es": "severna pokrajina"
+    },
+    "unite-15:k:1a6scux": {
+      "c": "Ova mirna plaža je udaljena pet minuta peške.",
+      "tr": "Bu sakin plaj yürüyerek beş dakika uzaklıkta.",
+      "es": "peščana plaža"
     },
     "unite-15:k:1c1g3d": {
       "c": "Ovaj poznati spomenik stoji na sredini glavnog trga.",
@@ -2361,10 +4506,35 @@
       "tr": "El bagajım ağır değil ve koltuğun üstüne kolayca sığar.",
       "es": "ručni prtljag"
     },
+    "unite-15:k:1ey7tdi": {
+      "c": "Odjava iz hotela je do jedanaest sati pre podne.",
+      "tr": "Otelden çıkış öğleden önce saat on bire kadardır.",
+      "es": "vreme odjave"
+    },
     "unite-15:k:1fx1wgz": {
       "c": "Jedina slobodna utičnica je odmah pored kreveta.",
       "tr": "Tek boş priz yatağın hemen yanında.",
       "es": "pored utičnice"
+    },
+    "unite-15:k:1gi3il8": {
+      "c": "Sutra želimo da posetimo muzej Nikole Tesle.",
+      "tr": "Yarın Nikola Tesla Müzesi’ni ziyaret etmek istiyoruz.",
+      "es": "posetiti grad"
+    },
+    "unite-15:k:1gx7y09": {
+      "c": "Koja je lozinka za bežični internet ovde?",
+      "tr": "Buradaki kablosuz internetin şifresi nedir?",
+      "es": "uneti lozinku"
+    },
+    "unite-15:k:1igjozx": {
+      "c": "Koliko dugo ćete boraviti u našoj zemlji?",
+      "tr": "Ülkemizde ne kadar süre konaklayacaksınız?",
+      "es": "boraviti u hotelu"
+    },
+    "unite-15:k:1ixft6o": {
+      "c": "Reka Sava protiče pored samog centra grada.",
+      "tr": "Sava nehri tam şehir merkezinin yanından akar.",
+      "es": "pored reke"
     },
     "unite-15:k:1jbfnzh": {
       "c": "Sunce svako jutro polako izlazi na istoku.",
@@ -2396,10 +4566,25 @@
       "tr": "Belgrad'a dönüşümüz pazar akşamı için planlandı.",
       "es": "srećan povratak"
     },
+    "unite-15:k:1nqo0jw": {
+      "c": "Odavde se jasno vidi ceo stari grad.",
+      "tr": "Buradan bütün eski şehir açıkça görünüyor.",
+      "es": "videti prijatelja"
+    },
     "unite-15:k:1o4uxii": {
       "c": "Na planini smo posetili stari i mirni manastir.",
       "tr": "Dağda eski ve sakin bir manastırı ziyaret ettik.",
       "es": "posetiti manastir"
+    },
+    "unite-15:k:1o5addd": {
+      "c": "Imam potvrđenu rezervaciju na svoje ime.",
+      "tr": "Kendi adıma onaylı bir rezervasyonum var.",
+      "es": "napraviti rezervaciju"
+    },
+    "unite-15:k:1qy5547": {
+      "c": "Molim vas, pokažite pasoš na kontroli.",
+      "tr": "Lütfen kontrolde pasaportunuzu gösterin.",
+      "es": "poneti pasoš"
     },
     "unite-15:k:1rjv0ac": {
       "c": "Naš vodič odlično priča istoriju starog Beograda.",
@@ -2410,6 +4595,11 @@
       "c": "Na vrhu planine stoji stari kameni zamak.",
       "tr": "Dağın zirvesinde eski taş bir şato duruyor.",
       "es": "srednjovekovni zamak"
+    },
+    "unite-15:k:1sgpk2o": {
+      "c": "Ove godine idemo na more u avgustu.",
+      "tr": "Bu yıl ağustos ayında denize tatile gidiyoruz.",
+      "es": "ići na more"
     },
     "unite-15:k:1t4peul": {
       "c": "Ceo jug Srbije je poznat po dobroj hrani.",
@@ -2466,6 +4656,11 @@
       "tr": "Her misafir resepsiyonda bir şehir haritası alır.",
       "es": "počasni gost"
     },
+    "unite-15:k:337mk4": {
+      "c": "Planina Zlatibor je prelepa i leti i zimi.",
+      "tr": "Zlatibor dağı hem yazın hem kışın çok güzeldir.",
+      "es": "visoka planina"
+    },
     "unite-15:k:4nh0er": {
       "c": "Sutra ću odvesti prijatelje na aerodrom rano ujutru.",
       "tr": "Yarın sabah erken arkadaşları havalimanına götüreceğim.",
@@ -2480,6 +4675,11 @@
       "c": "Beogradska tvrđava nudi najlepši pogled na reku.",
       "tr": "Belgrad Kalesi nehre en güzel manzarayı sunar.",
       "es": "stara tvrđava"
+    },
+    "unite-15:k:8kpo": {
+      "c": "Potreban mi je ovaj dokument za prijavu boravka.",
+      "tr": "İkamet kaydı için bu belgeye ihtiyacım var.",
+      "es": "važan dokument"
     },
     "unite-15:k:8pta6i": {
       "c": "Pronašli smo čist i povoljan smeštaj blizu centra.",
@@ -2496,10 +4696,25 @@
       "tr": "Bu akşam nehir kenarındaki restoranda masa ayırtacağız.",
       "es": "rezervisati hotel"
     },
+    "unite-15:k:br7lv7": {
+      "c": "Moramo da se odjavimo iz sobe pre podneva.",
+      "tr": "Öğleden önce odadan çıkış yapmamız gerekiyor.",
+      "es": "odjaviti se na vreme"
+    },
+    "unite-15:k:cyqeol": {
+      "c": "Molim vas da popunite ova dva polja ovde.",
+      "tr": "Lütfen buradaki şu iki alanı doldurun.",
+      "es": "popuniti formular"
+    },
     "unite-15:k:dzxirz": {
       "c": "Moramo da se prijavimo na recepciji pre tri sata.",
       "tr": "Saat üçten önce resepsiyonda kayıt olmalıyız.",
       "es": "prijaviti se u hotel"
+    },
+    "unite-15:k:ek0yrt": {
+      "c": "Rezervisali smo tri noćenja u centru grada.",
+      "tr": "Şehir merkezinde üç geceleme ayırttık.",
+      "es": "jedno noćenje"
     },
     "unite-15:k:ewysps": {
       "c": "Zaboravio sam punjač za telefon u apartmanu.",
@@ -2561,10 +4776,25 @@
       "tr": "Her tarihî görülecek yerin kısa bir açıklama tabelası vardır.",
       "es": "poznata znamenitost"
     },
+    "unite-15:k:oo5hum": {
+      "c": "Leti često idemo brodom na malo ostrvo.",
+      "tr": "Yazın sık sık tekneyle küçük adaya gideriz.",
+      "es": "na ostrvu"
+    },
     "unite-15:k:pak2mk": {
       "c": "Stara kamena crkva stoji na sredini malog trga.",
       "tr": "Eski taş kilise küçük meydanın ortasında duruyor.",
       "es": "mala crkva"
+    },
+    "unite-15:k:pcjoss": {
+      "c": "Moja baka živi u jednom mirnom selu.",
+      "tr": "Büyükannem sakin bir köyde yaşıyor.",
+      "es": "malo selo"
+    },
+    "unite-15:k:rsm0ly": {
+      "c": "Pronašli smo čist i jeftin hostel blizu centra.",
+      "tr": "Merkez yakınında temiz ve ucuz bir hostel bulduk.",
+      "es": "mali hostel"
     },
     "unite-15:k:s324cb": {
       "c": "Iznajmili smo udoban apartman blizu plaže.",
@@ -2575,6 +4805,11 @@
       "c": "Morate potpisati ugovor na recepciji pri dolasku.",
       "tr": "Varışta resepsiyonda sözleşmeyi imzalamanız gerekiyor.",
       "es": "potpisati dokument"
+    },
+    "unite-15:k:t6hhj": {
+      "c": "Planiramo da ostanemo u Beogradu dve nedelje.",
+      "tr": "Belgrad’da iki hafta kalmayı planlıyoruz.",
+      "es": "ostati kod kuće"
     },
     "unite-15:k:u0wnsc": {
       "c": "Molim vas da potvrdite termin letenja mejlom.",
@@ -2591,30 +4826,110 @@
       "tr": "Bu dağlık bölge temiz havasıyla tanınır.",
       "es": "turistički region"
     },
+    "unite-15:k:vbkvoc": {
+      "c": "U kupatilu ima i šampon i tečni sapun.",
+      "tr": "Banyoda hem şampuan hem sıvı sabun var.",
+      "es": "tečni sapun"
+    },
     "unite-15:k:vub2v4": {
       "c": "Konobar je bio veoma ljubazan prema svim gostima.",
       "tr": "Garson tüm misafirlere karşı çok nazikti.",
       "es": "ljubazan osmeh"
+    },
+    "unite-15:k:wndbd": {
+      "c": "U sobi nas čekaju čisti beli peškiri.",
+      "tr": "Odada bizi temiz beyaz havlular bekliyor.",
+      "es": "čist peškir"
+    },
+    "unite-15:k:yny4vi": {
+      "c": "Ovaj strani jezik je zanimljiv i melodičan.",
+      "tr": "Bu yabancı dil ilginç ve melodik.",
+      "es": "strani jezik"
     },
     "unite-15:k:yu2gnx": {
       "c": "Rezervisali smo miran hotel u centru grada.",
       "tr": "Şehir merkezinde sakin bir otel rezerve ettik.",
       "es": "rezervisati hotel"
     },
+    "unite-15:k:zwyaxb": {
+      "c": "Ulaz u park je potpuno besplatan za sve.",
+      "tr": "Parka giriş herkes için tamamen ücretsizdir.",
+      "es": "besplatan ulaz"
+    },
+    "unite-16:k:105ksis": {
+      "c": "Ovaj lagani obrok je idealan za večeru.",
+      "tr": "Bu hafif öğün akşam yemeği için idealdir.",
+      "es": "glavni obrok"
+    },
+    "unite-16:k:164hqzk": {
+      "c": "Da li je napojnica uključena u ovaj račun?",
+      "tr": "Bahşiş bu hesaba dahil mi?",
+      "es": "ostaviti napojnicu"
+    },
+    "unite-16:k:16pgvb6": {
+      "c": "Možete li da nam donesete još jednu čašu vode?",
+      "tr": "Bize bir bardak daha su getirebilir misiniz?",
+      "es": "doneti račun"
+    },
     "unite-16:k:17cqpjc": {
       "c": "Izvinjavam se, ali moje jelo je stiglo hladno.",
       "tr": "Özür dilerim ama yemeğim soğuk geldi.",
       "es": "izvinjavati se gostu"
+    },
+    "unite-16:k:1a2ghh9": {
+      "c": "Želite li gaziranu ili običnu vodu?",
+      "tr": "Gazlı mı yoksa sade su mu istersiniz?",
+      "es": "gazirana voda"
+    },
+    "unite-16:k:1da36lc": {
+      "c": "Kao prilog možete da izaberete pirinač ili krompir.",
+      "tr": "Garnitür olarak pilav ya da patates seçebilirsiniz.",
+      "es": "prilog uz meso"
+    },
+    "unite-16:k:1gx85": {
+      "c": "U ovom kolaču ima puno mlevenih oraha.",
+      "tr": "Bu pastada bolca çekilmiş ceviz var.",
+      "es": "domaći orah"
+    },
+    "unite-16:k:1ib54e7": {
+      "c": "Uz ribu se često pije hladno belo vino.",
+      "tr": "Balığın yanında sık sık soğuk beyaz şarap içilir.",
+      "es": "čaša vina"
+    },
+    "unite-16:k:1jsac32": {
+      "c": "Na moru najviše volimo svežu morsku hranu.",
+      "tr": "Deniz kenarında en çok taze deniz ürünlerini severiz.",
+      "es": "sveža morska hrana"
+    },
+    "unite-16:k:1kl5nm0": {
+      "c": "Naručili smo dve pice i salatu za sto.",
+      "tr": "Masa için iki pizza ve salata sipariş ettik.",
+      "es": "naručiti hranu"
+    },
+    "unite-16:k:1lw8xzy": {
+      "c": "Pečen krompir odlično ide uz ovu salatu.",
+      "tr": "Fırınlanmış patates bu salatanın yanına çok yakışır.",
+      "es": "pečeno meso"
     },
     "unite-16:k:1o0u76f": {
       "c": "Moj prijatelj je vegetarijanac i ne jede meso.",
       "tr": "Arkadaşım vejetaryen ve et yemiyor.",
       "es": "jelo za vegetarijance"
     },
+    "unite-16:k:1p6isvu": {
+      "c": "Pogled sa Kalemegdana uveče je predivan.",
+      "tr": "Akşamları Kalemegdan’dan manzara harikadır.",
+      "es": "predivan pogled"
+    },
     "unite-16:k:1pnu2qr": {
       "c": "Naša koleginica je vegetarijanka već pet godina.",
       "tr": "İş arkadaşımız beş yıldır vejetaryen.",
       "es": "jelo za vegetarijanke"
+    },
+    "unite-16:k:1px99ah": {
+      "c": "Našli smo lep miran kafić u sporednoj ulici.",
+      "tr": "Ara sokakta güzel ve sakin bir kafe bulduk.",
+      "es": "sedeti u kafiću"
     },
     "unite-16:k:1q9yhq5": {
       "c": "Sutra ću ti dati recept za ovu čorbu.",
@@ -2626,20 +4941,70 @@
       "tr": "Burada iyi hizmet için hep küçük bir bahşiş bırakırız.",
       "es": "ostavljati bakšiš"
     },
+    "unite-16:k:1qs0jef": {
+      "c": "Ovo je odličan restoran sa domaćom atmosferom.",
+      "tr": "Bu ev atmosferine sahip mükemmel bir restoran.",
+      "es": "odličan izbor"
+    },
+    "unite-16:k:1t3lf9u": {
+      "c": "Za početak ću uzeti jednu domaću kafu.",
+      "tr": "Başlangıç için bir Türk kahvesi alacağım.",
+      "es": "uzeti račun"
+    },
+    "unite-16:k:1wodta2": {
+      "c": "Ostavili smo dobar bakšiš jer je usluga bila sjajna.",
+      "tr": "Hizmet harika olduğu için iyi bahşiş bıraktık.",
+      "es": "ostaviti bakšiš"
+    },
+    "unite-16:k:1xfucrw": {
+      "c": "Ova topla teleća čorba je veoma ukusna.",
+      "tr": "Bu sıcak dana çorbası çok lezzetli.",
+      "es": "teleća čorba"
+    },
+    "unite-16:k:1yig3o9": {
+      "c": "Posle posla su popili po jedno pivo.",
+      "tr": "İşten sonra birer bira içtiler.",
+      "es": "hladno pivo"
+    },
     "unite-16:k:3rcqyg": {
       "c": "Ovaj blagi začin daje supi divan miris.",
       "tr": "Bu hafif baharat çorbaya harika bir koku verir.",
       "es": "ljuti začin"
+    },
+    "unite-16:k:6mdvy8": {
+      "c": "Možete li da naplatite sve zajedno na jedan račun?",
+      "tr": "Hepsini tek hesapta birlikte alabilir misiniz?",
+      "es": "raditi zajedno"
+    },
+    "unite-16:k:a6crry": {
+      "c": "Pečena jagnjetina je poznati specijalitet ovde.",
+      "tr": "Fırınlanmış kuzu eti burada meşhur bir spesiyalitedir.",
+      "es": "pečena jagnjetina"
+    },
+    "unite-16:k:bkd9t2": {
+      "c": "Za predjelo smo naručili domaći sir i pršutu.",
+      "tr": "Başlangıç için ev yapımı peynir ve kurutulmuş et sipariş ettik.",
+      "es": "toplo predjelo"
     },
     "unite-16:k:e50lcl": {
       "c": "U ovom restoranu gosti će rado naručivati domaća jela.",
       "tr": "Bu restoranda misafirler memnuniyetle ev yemekleri sipariş edecektir.",
       "es": "naručivati hranu"
     },
+    "unite-16:k:ecj8lt": {
+      "c": "Za dezert ćemo uzeti palačinke sa orasima.",
+      "tr": "Tatlı olarak cevizli krep alacağız.",
+      "es": "sladak desert"
+    },
     "unite-16:k:hdqje4": {
       "c": "Preporučujem vam domaći specijalitet kuće.",
       "tr": "Size evin geleneksel spesiyalitesini öneriyorum.",
       "es": "specijalitet kuće"
+    },
+    "unite-16:k:hh62jp": {
+      "c": "Volim umereno začinjenu hranu, ali ne preljutu.",
+      "tr": "Orta baharatlı yemekleri severim ama çok acı değil.",
+      "es": "začinjeno jelo"
     },
     "unite-16:k:hvg72i": {
       "c": "U toplu limunadu ne stavljam led kada me boli grlo.",
@@ -2651,20 +5016,70 @@
       "tr": "Garson bize her zaman taze mevsim salatasını tavsiye edecektir.",
       "es": "preporučivati jelo"
     },
+    "unite-16:k:l54q8u": {
+      "c": "Deca uvek rado jedu hrskavi pomfrit.",
+      "tr": "Çocuklar çıtır patates kızartmasını hep severek yer.",
+      "es": "porcija pomfrita"
+    },
+    "unite-16:k:oyftfa": {
+      "c": "Uvek uzimam negaziranu vodu uz kafu.",
+      "tr": "Kahvenin yanında hep gazsız su alırım.",
+      "es": "negazirana voda"
+    },
+    "unite-16:k:qeeyzk": {
+      "c": "Imate li hleb koji ne sadrži gluten?",
+      "tr": "Glüten içermeyen ekmeğiniz var mı?",
+      "es": "bez glutena"
+    },
     "unite-16:k:qp8rnt": {
       "c": "Ovaj restoran je poznat po tradicionalnoj hrani.",
       "tr": "Bu restoran geleneksel yemekleriyle ünlüdür.",
       "es": "rezervisati sto u restoranu"
+    },
+    "unite-16:k:rb4lp6": {
+      "c": "Kao glavno jelo uzeću piletinu sa povrćem.",
+      "tr": "Ana yemek olarak sebzeli tavuk alacağım.",
+      "es": "glavno jelo"
+    },
+    "unite-16:k:wx2yct": {
+      "c": "Ova supa je malo suviše slana za moj ukus.",
+      "tr": "Bu çorba benim damak tadım için biraz fazla tuzlu.",
+      "es": "slan sir"
+    },
+    "unite-16:k:yf9g07": {
+      "c": "Da li možemo da platimo odvojeno, svako za sebe?",
+      "tr": "Ayrı ayrı, herkes kendisi ödeyebilir mi?",
+      "es": "platiti odvojeno"
     },
     "unite-16:k:yxihba": {
       "c": "Izvinite, možete li da nam donesete meni?",
       "tr": "Affedersiniz, bize menüyü getirebilir misiniz?",
       "es": "pogledati meni"
     },
+    "unite-17:k:121muw8": {
+      "c": "Možemo li da pomerimo sastanak za četvrtak?",
+      "tr": "Toplantıyı perşembeye kaydırabilir miyiz?",
+      "es": "pomeriti termin"
+    },
     "unite-17:k:12ubx6g": {
       "c": "Molim vas da me prebacite na tehničku podršku.",
       "tr": "Lütfen beni teknik desteğe aktarın.",
       "es": "prebaciti poziv"
+    },
+    "unite-17:k:14zb3ms": {
+      "c": "Na putu kroz šumu nije bilo mobilne mreže.",
+      "tr": "Ormandan geçen yolda mobil şebeke yoktu.",
+      "es": "nema mreže"
+    },
+    "unite-17:k:16oqdm": {
+      "c": "Ostavite vaš broj telefona na ovom formularu.",
+      "tr": "Bu forma telefon numaranızı bırakın.",
+      "es": "ostaviti broj telefona"
+    },
+    "unite-17:k:187mcc6": {
+      "c": "Bolje je da razgovaramo o tome uživo uz kafu.",
+      "tr": "Bunun hakkında kahve eşliğinde yüz yüze konuşmamız daha iyi.",
+      "es": "videti se uživo"
     },
     "unite-17:k:18cd3pq": {
       "c": "Mogu li obrisati ove stare poruke iz telefona?",
@@ -2676,6 +5091,11 @@
       "tr": "Toplantıdan önce sana kısa bir mesaj gönderdim.",
       "es": "poslati poruku"
     },
+    "unite-17:k:197ilkx": {
+      "c": "Sutra ujutru ću vam poslati detaljan mejl.",
+      "tr": "Yarın sabah size ayrıntılı bir e-posta göndereceğim.",
+      "es": "poslati mejl"
+    },
     "unite-17:k:1cwezbw": {
       "c": "Večeras ću nazvati roditelje da čujem kako su.",
       "tr": "Bu akşam ebeveynlerimi nasıl olduklarını duymak için arayacağım.",
@@ -2685,6 +5105,41 @@
       "c": "Moj telefon je prazan, moram da ga napunim.",
       "tr": "Telefonumun şarjı bitmiş, şarj etmem gerek.",
       "es": "prazan ekran"
+    },
+    "unite-17:k:1eyi9ni": {
+      "c": "Ostanite na liniji još samo jedan trenutak.",
+      "tr": "Bir an daha hatta kalın lütfen.",
+      "es": "na liniji"
+    },
+    "unite-17:k:1gkp1xl": {
+      "c": "U liftu je signal veoma slab i puca.",
+      "tr": "Asansörde sinyal çok zayıf ve kopuyor.",
+      "es": "slab signal"
+    },
+    "unite-17:k:1gsfc1": {
+      "c": "Izvinite, veza se stalno prekida na ovom mestu.",
+      "tr": "Affedersiniz, bu noktada hat sürekli kesiliyor.",
+      "es": "loša veza"
+    },
+    "unite-17:k:1hjz4b8": {
+      "c": "Molim vas, sačekajte minut dok proverim sistem.",
+      "tr": "Sistemi kontrol ederken lütfen bir dakika bekleyin.",
+      "es": "sačekati trenutak"
+    },
+    "unite-17:k:1ijhfkg": {
+      "c": "U kancelariji još uvek koristimo fiksni telefon.",
+      "tr": "Ofiste hâlâ sabit telefon kullanıyoruz.",
+      "es": "zvati na fiksni telefon"
+    },
+    "unite-17:k:1ix7kag": {
+      "c": "Izgleda da ste okrenuli pogrešan broj.",
+      "tr": "Görünüşe göre yanlış numarayı çevirdiniz.",
+      "es": "pogrešan broj"
+    },
+    "unite-17:k:1mksjpv": {
+      "c": "Ostanimo u kontaktu i posle završetka kursa.",
+      "tr": "Kurs bittikten sonra da iletişimde kalalım.",
+      "es": "biti u kontaktu"
     },
     "unite-17:k:1n3izer": {
       "c": "U ovom kafiću postoji brz bežični internet.",
@@ -2696,6 +5151,11 @@
       "tr": "Yolculuktaki tüm fotoğrafları tek bir klasöre koydum.",
       "es": "novi folder"
     },
+    "unite-17:k:1ottih6": {
+      "c": "Ako ne mogu da se javim, pošalji mi SMS.",
+      "tr": "Açamazsam bana kısa mesaj gönder.",
+      "es": "poslati SMS"
+    },
     "unite-17:k:1pgx0ew": {
       "c": "Odmah ću zapisati tvoj novi broj telefona.",
       "tr": "Yeni telefon numaranı hemen not alacağım.",
@@ -2705,6 +5165,16 @@
       "c": "Sutra ću ti preneti sve važne informacije sa sastanka.",
       "tr": "Yarın toplantıdaki tüm önemli bilgileri sana ileteceğim.",
       "es": "preneti poruku"
+    },
+    "unite-17:k:1vdthqf": {
+      "c": "Gospođa Jović je trenutno na sastanku.",
+      "tr": "Bayan Jović şu anda toplantıda.",
+      "es": "poštovana gospođo"
+    },
+    "unite-17:k:1x8cyzy": {
+      "c": "Opet se prekida veza, nazvaću vas ponovo.",
+      "tr": "Hat yine kesiliyor, sizi tekrar arayacağım.",
+      "es": "prekidati se veza"
     },
     "unite-17:k:1xuof3w": {
       "c": "Ostavio sam kratak i pozitivan komentar ispod teksta.",
@@ -2721,10 +5191,20 @@
       "tr": "Profilindeki yeni gönderinin çok beğenisi var.",
       "es": "podeliti objavu"
     },
+    "unite-17:k:2wpfus": {
+      "c": "Možete li da mi objasnite ovo pravilo još jednom?",
+      "tr": "Bu kuralı bana bir kez daha açıklayabilir misiniz?",
+      "es": "objasniti jasno"
+    },
     "unite-17:k:37aw86": {
       "c": "Preporučujem da redovno ažurirate sistem na telefonu.",
       "tr": "Telefondaki sistemi düzenli güncellemenizi öneririm.",
       "es": "ažurirati aplikaciju"
+    },
+    "unite-17:k:5wynld": {
+      "c": "Poziv je prešao na glasovnu poštu posle zvona.",
+      "tr": "Çağrı zil çaldıktan sonra sesli mesaja düştü.",
+      "es": "ostaviti glasovnu poštu"
     },
     "unite-17:k:87q7gw": {
       "c": "U tišini sobe ćemo dobro čuti svaku reč.",
@@ -2736,15 +5216,40 @@
       "tr": "Trenin tam olarak ne zaman geleceğini öğrenmek istiyorum.",
       "es": "saznati istinu"
     },
+    "unite-17:k:8zfvrt": {
+      "c": "Poslaću vam sve potrebne informacije za pola sata.",
+      "tr": "Gerekli tüm bilgileri yarım saat içinde göndereceğim.",
+      "es": "poslati poruku"
+    },
+    "unite-17:k:anw88i": {
+      "c": "Sutra u dva imamo konferencijski poziv sa timom.",
+      "tr": "Yarın saat ikide ekiple konferans görüşmemiz var.",
+      "es": "konferencijski poziv"
+    },
     "unite-17:k:bpmhyl": {
       "c": "Moram da pretražim ovu reč u online rečniku.",
       "tr": "Bu kelimeyi çevrimiçi sözlükte aramam gerek.",
       "es": "pretražiti internet"
     },
+    "unite-17:k:cmdrzg": {
+      "c": "Pozvaću te odmah čim završim sastanak.",
+      "tr": "Toplantıyı bitirir bitirmez seni arayacağım.",
+      "es": "pozvati telefonom"
+    },
     "unite-17:k:cpko8d": {
       "c": "Prvo sam pročitao kratko uputstvo za novi telefon.",
       "tr": "Önce yeni telefonun kısa kullanım kılavuzunu okudum.",
       "es": "uputstvo za upotrebu"
+    },
+    "unite-17:k:d8cvyi": {
+      "c": "Možete li da ostavite poruku za kolegu?",
+      "tr": "İş arkadaşı için bir mesaj bırakabilir misiniz?",
+      "es": "ostaviti poruku"
+    },
+    "unite-17:k:e7nse6": {
+      "c": "Imam jedan propušteni poziv od direktora.",
+      "tr": "Müdürden bir cevapsız çağrım var.",
+      "es": "propušteni poziv"
     },
     "unite-17:k:ef784b": {
       "c": "Moram da se zahvalim kolegi na brzoj pomoći.",
@@ -2761,10 +5266,25 @@
       "tr": "İnternette hızlı arama doğru cevabı hemen bulur.",
       "es": "glasovna pretraga"
     },
+    "unite-17:k:heob9b": {
+      "c": "Naš telefonski razgovor je trajao dvadeset minuta.",
+      "tr": "Telefon görüşmemiz yirmi dakika sürdü.",
+      "es": "kratak razgovor"
+    },
+    "unite-17:k:i6fyf6": {
+      "c": "Javi mi se kad stigneš kući bezbedno.",
+      "tr": "Eve sağ salim vardığında bana haber ver.",
+      "es": "javiti se na telefon"
+    },
     "unite-17:k:ink1m1": {
       "c": "Imate jedan propušteni poziv od direktora.",
       "tr": "Müdürden bir cevapsız aramanız var.",
       "es": "propušteni poziv"
+    },
+    "unite-17:k:jyiuit": {
+      "c": "Odgovoriću na vaš mejl pre kraja dana.",
+      "tr": "E-postanıza gün bitmeden cevap vereceğim.",
+      "es": "odgovoriti na poruku"
     },
     "unite-17:k:jyq62p": {
       "c": "Nemoj zaboraviti da sačuvaš dokument pre zatvaranja.",
@@ -2775,6 +5295,11 @@
       "c": "Uveče često gledam dokumentarni kanal o prirodi.",
       "tr": "Akşamları sık sık doğa belgesel kanalını izlerim.",
       "es": "promeniti kanal"
+    },
+    "unite-17:k:o4r5k0": {
+      "c": "Gospodin Petrović će biti slobodan za deset minuta.",
+      "tr": "Bay Petrović on dakika sonra müsait olacak.",
+      "es": "poštovani gospodine"
     },
     "unite-17:k:oyc56q": {
       "c": "Danas sam dobio novu SIM karticu za telefon.",
@@ -2791,10 +5316,20 @@
       "tr": "Ofisteki yazıcıda şu an yeterli kâğıt yok.",
       "es": "novi štampač"
     },
+    "unite-17:k:qll5gp": {
+      "c": "Možete li da govorite malo glasnije, ne čujem dobro?",
+      "tr": "Biraz daha yüksek sesle konuşabilir misiniz, iyi duyamıyorum?",
+      "es": "govoriti glasno"
+    },
     "unite-17:k:qq034h": {
       "c": "Sutra ću instalirati novu aplikaciju za učenje jezika.",
       "tr": "Yarın yeni dil öğrenme uygulamasını kuracağım.",
       "es": "instalirati program"
+    },
+    "unite-17:k:sc2p8y": {
+      "c": "Ostavila sam kratku belešku na tvom stolu.",
+      "tr": "Masanın üstüne kısa bir not bıraktım.",
+      "es": "zapisati belešku"
     },
     "unite-17:k:vs5wji": {
       "c": "Moja nova šifra je duga i veoma sigurna.",
@@ -2810,6 +5345,11 @@
       "c": "Ovaj mladi kanal ima već hiljadu vernih pratilaca.",
       "tr": "Bu genç kanalın şimdiden bin sadık takipçisi var.",
       "es": "novi pratilac"
+    },
+    "unite-19:k:122tuln": {
+      "c": "Nemoj da se plašiš grešaka dok vežbaš govor.",
+      "tr": "Konuşma çalışırken hata yapmaktan çekinme.",
+      "es": "plašiti se mraka"
     },
     "unite-19:k:15vhkal": {
       "c": "Proveli smo romantičan vikend na malom jezeru.",
@@ -2851,6 +5391,11 @@
       "tr": "Satıcı yeni misafirlere karşı kaba davrandı.",
       "es": "neljubazan ton"
     },
+    "unite-19:k:1bdhzzz": {
+      "c": "Ne brini se, sve će se uskoro rešiti.",
+      "tr": "Endişelenme, her şey yakında çözülecek.",
+      "es": "brinuti se za"
+    },
     "unite-19:k:1bfs5lq": {
       "c": "Nije lepo biti ljubomoran na tuđi uspeh.",
       "tr": "Başkasının başarısını kıskanmak güzel değil.",
@@ -2881,6 +5426,11 @@
       "tr": "Müşteri uzun bekleme yüzünden memnuniyetsizdi.",
       "es": "biti nezadovoljan"
     },
+    "unite-19:k:1eu82jo": {
+      "c": "Ranije sam se bojao da govorim pred grupom.",
+      "tr": "Eskiden bir grubun önünde konuşmaktan korkardım.",
+      "es": "bojati se greške"
+    },
     "unite-19:k:1gh7zfr": {
       "c": "Uvek postoji nova nada za bolje sutra.",
       "tr": "Daha iyi bir yarın için her zaman yeni bir umut vardır.",
@@ -2900,6 +5450,11 @@
       "c": "Radujem se našem susretu sledeće subote.",
       "tr": "Gelecek cumartesiki buluşmamıza seviniyorum.",
       "es": "radovati se nečemu"
+    },
+    "unite-19:k:1hmhe4q": {
+      "c": "Moj zadatak je gotov, sada mogu na pauzu.",
+      "tr": "Görevim bitti, şimdi molaya çıkabilirim.",
+      "es": "biti gotov"
     },
     "unite-19:k:1hsb2ew": {
       "c": "Topao zagrljaj majke odmah smiri malo dete.",
@@ -2931,10 +5486,20 @@
       "tr": "Önemsiz ayrıntılar yüzünden tartışmak istemiyorum.",
       "es": "svađati se sa"
     },
+    "unite-19:k:1mfdpzw": {
+      "c": "Dugo je grlila svoju majku na aerodromu.",
+      "tr": "Havalimanında annesine uzun uzun sarıldı.",
+      "es": "toplo grliti"
+    },
     "unite-19:k:1mmuiak": {
       "c": "Moj mačak je veoma lenj tokom hladne zime.",
       "tr": "Kedim soğuk kış boyunca çok tembeldir.",
       "es": "lenj dan"
+    },
+    "unite-19:k:1ncgmha": {
+      "c": "Ostajem kod kuće jer imam mnogo obaveza.",
+      "tr": "Çok işim olduğu için evde kalıyorum.",
+      "es": "jer imam vremena"
     },
     "unite-19:k:1o147iz": {
       "c": "Zdravlje i dobri prijatelji su najveća sreća.",
@@ -2951,6 +5516,11 @@
       "tr": "Her düşman saygıyla arkadaş olabilir.",
       "es": "stari neprijatelj"
     },
+    "unite-19:k:1rjpftd": {
+      "c": "Normalno je imati mali strah pre prvog govora.",
+      "tr": "İlk konuşmadan önce biraz korkmak normaldir.",
+      "es": "strah od"
+    },
     "unite-19:k:1s79uaj": {
       "c": "Izgledao je zbunjen kada je čuo neočekivano pitanje.",
       "tr": "Beklenmedik soruyu duyunca şaşkın göründü.",
@@ -2965,6 +5535,11 @@
       "c": "Najveća briga roditelja je zdravlje njihove dece.",
       "tr": "Ebeveynlerin en büyük endişesi çocuklarının sağlığıdır.",
       "es": "bez brige"
+    },
+    "unite-19:k:1tqfd7b": {
+      "c": "Veoma mi nedostaje turski čaj i more.",
+      "tr": "Türk çayını ve denizi çok özlüyorum.",
+      "es": "nedostaje mi"
     },
     "unite-19:k:1u1ae3q": {
       "c": "Nemoj biti nestrpljiv, autobus stiže za dva minuta.",
@@ -3005,6 +5580,11 @@
       "c": "On je veliki ljubavnik klasične muzike i opere.",
       "tr": "O klasik müzik ve operanın büyük bir tutkunudur.",
       "es": "pravi ljubavnik"
+    },
+    "unite-19:k:1y4sufl": {
+      "c": "Mnogi ljudi osećaju nelagodnost na velikoj visini.",
+      "tr": "Birçok insan yüksek yerlerde rahatsızlık hisseder.",
+      "es": "strah od visine"
     },
     "unite-19:k:1ym54b8": {
       "c": "Bio sam prijatno iznenađen tvojim brzim odgovorom.",
@@ -3070,6 +5650,11 @@
       "c": "Cenim tvoj iskren odgovor na ovo važno pitanje.",
       "tr": "Bu önemli soruya verdiğin içten cevaba değer veriyorum.",
       "es": "iskren prijatelj"
+    },
+    "unite-19:k:fj8b": {
+      "c": "Izvinio se odmah zbog kašnjenja na sastanak.",
+      "tr": "Toplantıya geç kaldığı için hemen özür diledi.",
+      "es": "izviniti se zbog"
     },
     "unite-19:k:fzzmqj": {
       "c": "Loš koncert je bio veliko razočaranje za publiku.",
@@ -3151,6 +5736,11 @@
       "tr": "Şarkıda memlekete duyulan sessiz bir keder hissediliyor.",
       "es": "duboka žalost"
     },
+    "unite-19:k:q8jqsi": {
+      "c": "Sledeće nedelje polažem važan ispit iz jezika.",
+      "tr": "Gelecek hafta önemli bir dil sınavına giriyorum.",
+      "es": "položiti ispit"
+    },
     "unite-19:k:qjnrhm": {
       "c": "Dobar odnos sa kolegama čini posao lakšim.",
       "tr": "İş arkadaşlarıyla iyi ilişki işi kolaylaştırır.",
@@ -3201,6 +5791,11 @@
       "tr": "Bu filmde her duygu çok içten görünüyor.",
       "es": "jaka emocija"
     },
+    "unite-19:k:uqesgi": {
+      "c": "Zimi već u pet sati napolju pada mrak.",
+      "tr": "Kışın saat beşte bile dışarıda karanlık çöker.",
+      "es": "u mraku"
+    },
     "unite-19:k:wlkbfy": {
       "c": "Nemoj da se ljutiš zbog jedne sitne greške.",
       "tr": "Küçük bir hata yüzünden kızma.",
@@ -3211,10 +5806,25 @@
       "tr": "Eski Novi Sad'ı görünce çok heyecanlandım.",
       "es": "biti oduševljen"
     },
+    "unite-19:k:xywue3": {
+      "c": "Sutra slavimo bratov rođendan sa celom porodicom.",
+      "tr": "Yarın tüm aileyle kardeşimin doğum gününü kutluyoruz.",
+      "es": "slaviti rođendan"
+    },
     "unite-19:k:y5i6xb": {
       "c": "Posle obilnog ručka sam potpuno sit i zadovoljan.",
       "tr": "Doyurucu öğle yemeğinden sonra tamamen tok ve memnunum.",
       "es": "biti sit"
+    },
+    "unite-19:k:za3125": {
+      "c": "Veoma sam ponosan na svoj napredak u srpskom.",
+      "tr": "Sırpçadaki ilerlememden dolayı çok gururluyum.",
+      "es": "ponosan na"
+    },
+    "unite-20:k:112x2jw": {
+      "c": "Nedavno sam se preselio u novi stan na Dorćolu.",
+      "tr": "Geçenlerde Dorćol’da yeni bir daireye taşındım.",
+      "es": "nedavno smo"
     },
     "unite-20:k:1146kej": {
       "c": "Na ovom putovanju smo doživeli mnogo lepih trenutaka.",
@@ -3225,6 +5835,11 @@
       "c": "Odlučili su da raskinu ugovor na kraju meseca.",
       "tr": "Ay sonunda sözleşmeyi feshetmeye karar verdiler.",
       "es": "raskinuti vezu"
+    },
+    "unite-20:k:13qc9a1": {
+      "c": "Već sam završio sve vežbe za danas.",
+      "tr": "Bugünkü bütün alıştırmaları çoktan bitirdim.",
+      "es": "već gotovo"
     },
     "unite-20:k:15376y4": {
       "c": "Prekjuče smo posetili Muzej Nikole Tesle u Beogradu.",
@@ -3246,20 +5861,45 @@
       "tr": "Dedem Niş yakınında küçük bir köyde doğdu.",
       "es": "roditi se u"
     },
+    "unite-20:k:1bbvrsb": {
+      "c": "Na ulici sam slučajno sreo starog profesora.",
+      "tr": "Sokakta tesadüfen eski öğretmenle karşılaştım.",
+      "es": "sresti prijatelja"
+    },
     "unite-20:k:1bja8zj": {
       "c": "To se dogodilo veoma davno, pre dvadeset godina.",
       "tr": "Bu çok eskiden, yirmi yıl önce oldu.",
       "es": "tako davno"
+    },
+    "unite-20:k:1c47g37": {
+      "c": "Na kraju filma svi su bili iznenađeni.",
+      "tr": "Filmin sonunda herkes şaşırmıştı.",
+      "es": "na kraju"
     },
     "unite-20:k:1dwo5zv": {
       "c": "Sahrana je održana u tišini na gradskom groblju.",
       "tr": "Cenaze töreni şehir mezarlığında sessizce yapıldı.",
       "es": "otići na sahranu"
     },
+    "unite-20:k:1eddz47": {
+      "c": "Završio sam čas, onda sam otišao kući.",
+      "tr": "Dersi bitirdim, sonra eve gittim.",
+      "es": "i onda"
+    },
+    "unite-20:k:1flz72z": {
+      "c": "Tek sam juče shvatio ovo važno pravilo.",
+      "tr": "Bu önemli kuralı daha dün anladım.",
+      "es": "tek sada"
+    },
     "unite-20:k:1gcsuys": {
       "c": "Njegova rođaka će se udati sledećeg leta.",
       "tr": "Kuzeni gelecek yaz evlenecek.",
       "es": "udati se za"
+    },
+    "unite-20:k:1jl2mpw": {
+      "c": "Prvo popijemo kafu, pa onda idemo na pijacu.",
+      "tr": "Önce kahve içeriz, sonra pazara gideriz.",
+      "es": "prvo i prvo"
     },
     "unite-20:k:1k6udif": {
       "c": "Razvod je uvek težak period za celu porodicu.",
@@ -3286,6 +5926,11 @@
       "tr": "Öteden beri Sırpça öğrenmek istemişimdir.",
       "es": "oduvek sam voleo"
     },
+    "unite-20:k:1pylhfm": {
+      "c": "Otišli smo na večeru, a zatim u šetnju.",
+      "tr": "Akşam yemeğine, ardından yürüyüşe gittik.",
+      "es": "a zatim"
+    },
     "unite-20:k:1q4h7rb": {
       "c": "Proslavili smo rođenje malog sina u porodici.",
       "tr": "Ailede küçük oğlun doğumunu kutladık.",
@@ -3295,6 +5940,11 @@
       "c": "U prošlosti su ljudi pisali mnogo više pisama.",
       "tr": "Geçmişte insanlar çok daha fazla mektup yazardı.",
       "es": "u prošlosti"
+    },
+    "unite-20:k:1tx60gx": {
+      "c": "Posle studija je postao odličan inženjer.",
+      "tr": "Üniversiteden sonra mükemmel bir mühendis oldu.",
+      "es": "postati prijatelj"
     },
     "unite-20:k:1w6uxgs": {
       "c": "Teško je napustiti grad u kojem si odrastao.",
@@ -3310,6 +5960,11 @@
       "c": "Moram odneti ove stare knjige u biblioteku.",
       "tr": "Bu eski kitapları kütüphaneye götürmeliyim.",
       "es": "odneti pismo"
+    },
+    "unite-20:k:1yss87t": {
+      "c": "Juče sam uspešno završio ceo projekat.",
+      "tr": "Dün bütün projeyi başarıyla bitirdim.",
+      "es": "završiti posao"
     },
     "unite-20:k:ai1t5k": {
       "c": "Nekada je u ovoj ulici bila mala pekara.",
@@ -3336,6 +5991,11 @@
       "tr": "Bu yer çocukluktan güzel bir anı uyandırıyor.",
       "es": "lepo sećanje"
     },
+    "unite-20:k:eur8ot": {
+      "c": "Kurs je počeo tačno pre dve nedelje.",
+      "tr": "Kurs tam iki hafta önce başladı.",
+      "es": "početi na vreme"
+    },
     "unite-20:k:fqerey": {
       "c": "Ne znam šta će se dogoditi sutra na sastanku.",
       "tr": "Yarın toplantıda ne olacağını bilmiyorum.",
@@ -3356,6 +6016,11 @@
       "tr": "Bu semtte sürekli ilginç olaylar oluyor.",
       "es": "šta se dešava"
     },
+    "unite-20:k:im6c5v": {
+      "c": "Sinoć smo dugo razgovarali u jednom kafiću.",
+      "tr": "Dün gece bir kafede uzun süre sohbet ettik.",
+      "es": "kasno sinoć"
+    },
     "unite-20:k:jkvc6": {
       "c": "Odavno nisam video svog starog druga iz škole.",
       "tr": "Okuldan eski arkadaşımı uzun zamandır görmedim.",
@@ -3365,6 +6030,21 @@
       "c": "Taj događaj je promenio moj pogled na život.",
       "tr": "O olay hayata bakış açımı değiştirdi.",
       "es": "važan događaj"
+    },
+    "unite-20:k:lzqs3m": {
+      "c": "Upravo sam stigao kući sa posla.",
+      "tr": "İşten az önce eve vardım.",
+      "es": "upravo sada"
+    },
+    "unite-20:k:olzr1f": {
+      "c": "Njegova poseta Beogradu je bila kratka ali lepa.",
+      "tr": "Onun Belgrad ziyareti kısa ama güzeldi.",
+      "es": "doći u posetu"
+    },
+    "unite-20:k:r5ybvu": {
+      "c": "Dobro se sećam našeg prvog dana u Srbiji.",
+      "tr": "Sırbistan’daki ilk günümüzü iyi hatırlıyorum.",
+      "es": "sećati se dobro"
     },
     "unite-20:k:rerhw5": {
       "c": "Moj omiljeni šal može lako da nestane u gužvi.",
@@ -3391,6 +6071,11 @@
       "tr": "Yakında yeni bir kursa yazılma niyetim var.",
       "es": "imati nameru da"
     },
+    "unite-21:k:10yjmi4": {
+      "c": "Uskoro počinjem da čitam prvu knjigu na srpskom.",
+      "tr": "Yakında Sırpça ilk kitabımı okumaya başlıyorum.",
+      "es": "veoma uskoro"
+    },
     "unite-21:k:10znetp": {
       "c": "Nije moguće naučiti ceo jezik za jedan mesec.",
       "tr": "Tüm dili bir ayda öğrenmek mümkün değil.",
@@ -3411,6 +6096,21 @@
       "tr": "Bu yeni bir şey öğrenmek için iyi bir şans.",
       "es": "dobra šansa"
     },
+    "unite-21:k:14c9biq": {
+      "c": "Planiramo da pokrenemo mali projekat na jesen.",
+      "tr": "Sonbaharda küçük bir proje başlatmayı planlıyoruz.",
+      "es": "pokrenuti projekat"
+    },
+    "unite-21:k:151pfs": {
+      "c": "Večeras ćemo spremiti večeru kod kuće.",
+      "tr": "Bu akşam evde akşam yemeği hazırlayacağız.",
+      "es": "kasno večeras"
+    },
+    "unite-21:k:1bt34y9": {
+      "c": "Na izlet ću povesti i svog mlađeg brata.",
+      "tr": "Geziye küçük kardeşimi de yanımda götüreceğim.",
+      "es": "povesti prijatelja"
+    },
     "unite-21:k:1g18zg3": {
       "c": "Noćas će padati slab sneg širom Srbije.",
       "tr": "Bu gece Sırbistan genelinde hafif kar yağacak.",
@@ -3430,6 +6130,21 @@
       "c": "Zapisao sam datum ispita u zidni kalendar.",
       "tr": "Sınav tarihini duvar takvimine not aldım.",
       "es": "pogledati u kalendar"
+    },
+    "unite-21:k:1lfa4lf": {
+      "c": "Ova mala promena je znatno poboljšala raspored.",
+      "tr": "Bu küçük değişiklik programı oldukça iyileştirdi.",
+      "es": "velika promena"
+    },
+    "unite-21:k:1llr7e0": {
+      "c": "Čekam prijatelja ispred pozorišta već deset minuta.",
+      "tr": "On dakikadır tiyatronun önünde arkadaşımı bekliyorum.",
+      "es": "čekati autobus"
+    },
+    "unite-21:k:1mmzdre": {
+      "c": "Javiću ti se kasnije kada završim obaveze.",
+      "tr": "İşlerimi bitirdiğimde sana daha sonra dönerim.",
+      "es": "vidimo se kasnije"
     },
     "unite-21:k:1nscwwf": {
       "c": "Ovo lepo iskustvo ću zauvek pamtiti.",
@@ -3456,6 +6171,16 @@
       "tr": "Büyük hayalim tüm Balkanlar'ı gezmek.",
       "es": "imati san"
     },
+    "unite-21:k:1tduunh": {
+      "c": "Prekosutra putujem na kratak poslovni put.",
+      "tr": "Öbür gün kısa bir iş seyahatine çıkıyorum.",
+      "es": "dan prekosutra"
+    },
+    "unite-21:k:1u1u0iw": {
+      "c": "Odlučili smo da upišemo napredni kurs jezika.",
+      "tr": "İleri seviye dil kursuna yazılmaya karar verdik.",
+      "es": "odlučiti da"
+    },
     "unite-21:k:1v48iof": {
       "c": "Moj radni raspored ove nedelje je veoma pun.",
       "tr": "Bu haftaki çalışma programım çok yoğun.",
@@ -3465,6 +6190,11 @@
       "c": "Možemo se naći, recimo, u pet sati kod parka.",
       "tr": "Diyelim ki saat beşte parkın yanında buluşabiliriz.",
       "es": "recimo sutra"
+    },
+    "unite-21:k:1xmydoa": {
+      "c": "Sigurno ćeš uspeti ako vežbaš svaki dan.",
+      "tr": "Her gün pratik yaparsan kesinlikle başarırsın.",
+      "es": "sasvim sigurno"
     },
     "unite-21:k:4rvcem": {
       "c": "Definitivno dolazimo u Beograd sledećeg meseca.",
@@ -3491,20 +6221,75 @@
       "tr": "Gelecekte uluslararası projelerde çalışmak istiyorum.",
       "es": "u budućnosti"
     },
+    "unite-21:k:9fds7l": {
+      "c": "Naš dogovor važi i za sledeću nedelju.",
+      "tr": "Anlaşmamız gelecek hafta için de geçerli.",
+      "es": "postići dogovor"
+    },
+    "unite-21:k:bhzcui": {
+      "c": "Možda ćemo za vikend otići na planinu.",
+      "tr": "Belki hafta sonu dağa gideriz.",
+      "es": "možda sutra"
+    },
+    "unite-21:k:cfnw5p": {
+      "c": "Nameravam da ostanem ovde još dve godine.",
+      "tr": "Burada iki yıl daha kalmaya niyetleniyorum.",
+      "es": "nameravati da"
+    },
+    "unite-21:k:cz8v1g": {
+      "c": "Nadam se da ćemo se uskoro ponovo videti.",
+      "tr": "Umarım yakında yeniden görüşürüz.",
+      "es": "nadati se da"
+    },
+    "unite-21:k:ed9fj3": {
+      "c": "Već danima razmišljam o toj novoj ponudi.",
+      "tr": "Günlerdir o yeni teklif üzerine düşünüyorum.",
+      "es": "razmišljati o"
+    },
+    "unite-21:k:gyy879": {
+      "c": "Dogovorićemo se sutra za tačno vreme polaska.",
+      "tr": "Yarın kesin kalkış saati konusunda anlaşacağız.",
+      "es": "dogovoriti se oko"
+    },
     "unite-21:k:hvfqyu": {
       "c": "Moram poneti pasoš i kišobran na ovaj put.",
       "tr": "Bu yolculuğa pasaport ve şemsiye almalıyım.",
       "es": "poneti sa sobom"
+    },
+    "unite-21:k:mhso6h": {
+      "c": "Siguran sam da ćeš uspeti na ovom ispitu.",
+      "tr": "Bu sınavda başaracağına eminim.",
+      "es": "uspeti u nečemu"
     },
     "unite-21:k:r9nkmx": {
       "c": "Mogu da pretpostavim zašto si stigao kasno.",
       "tr": "Neden geç kaldığını tahmin edebilirim.",
       "es": "pretpostaviti odgovor"
     },
+    "unite-21:k:raccvi": {
+      "c": "U ovom gradu postoji mnogo tihih knjižara.",
+      "tr": "Bu şehirde çok sayıda sessiz kitapçı vardır.",
+      "es": "postoji razlog"
+    },
+    "unite-21:k:v22qdc": {
+      "c": "Danas sam došao malo ranije nego obično.",
+      "tr": "Bugün her zamankinden biraz daha erken geldim.",
+      "es": "malo ranije"
+    },
+    "unite-21:k:vly62d": {
+      "c": "Verovatno će pasti kiša kasno popodne.",
+      "tr": "Muhtemelen öğleden sonra geç saatte yağmur yağacak.",
+      "es": "vrlo verovatno"
+    },
     "unite-21:k:y8x8h5": {
       "c": "Svakako me pozovi čim stigneš kući večeras.",
       "tr": "Bu akşam eve varır varmaz mutlaka beni ara.",
       "es": "svakako dolazim"
+    },
+    "unite-21:k:ykr7h7": {
+      "c": "Već dugo sanjam o putovanju vozom kroz Evropu.",
+      "tr": "Uzun zamandır Avrupa boyunca tren yolculuğu hayali kuruyorum.",
+      "es": "sanjati o nečemu"
     },
     "unite-21:k:yx3xkj": {
       "c": "Svaka obaveza zahteva dobru organizaciju vremena.",
@@ -3515,6 +6300,11 @@
       "c": "Uz redovan rad možeš ostvariti svaki važan cilj.",
       "tr": "Düzenli çalışmayla her önemli hedefi gerçekleştirebilirsin.",
       "es": "ostvariti san"
+    },
+    "unite-21:k:zeqvbz": {
+      "c": "Nažalost, sutra ne mogu da dođem na sastanak.",
+      "tr": "Ne yazık ki yarın toplantıya gelemiyorum.",
+      "es": "nažalost ne"
     },
     "unite-22:k:104bbdx": {
       "c": "Policija je uspela da zaustavi brzi automobil.",
@@ -3530,6 +6320,36 @@
       "c": "To je stari ružan zid koji treba uskoro okrečiti.",
       "tr": "Bu yakında boyanması gereken eski çirkin bir duvar.",
       "es": "ružan san"
+    },
+    "unite-22:k:16p7ldg": {
+      "c": "Želim da se žalim na slabu internet vezu.",
+      "tr": "Zayıf internet bağlantısından şikâyet etmek istiyorum.",
+      "es": "žaliti se na"
+    },
+    "unite-22:k:192v7y": {
+      "c": "Uz dužno poštovanje, želim da proverite račun.",
+      "tr": "Tüm saygımla, hesabı kontrol etmenizi istiyorum.",
+      "es": "uz dužno poštovanje"
+    },
+    "unite-22:k:1ajool4": {
+      "c": "Sutra ću vratiti knjigu u gradsku biblioteku.",
+      "tr": "Yarın kitabı şehir kütüphanesine iade edeceğim.",
+      "es": "vratiti novac"
+    },
+    "unite-22:k:1b5t3vz": {
+      "c": "Majstor će brzo popraviti ovu pokvarenu lampu.",
+      "tr": "Usta bu bozuk lambayı hızla tamir edecek.",
+      "es": "popraviti kvar"
+    },
+    "unite-22:k:1d57dii": {
+      "c": "Čekanje u redu je trajalo skoro sat vremena.",
+      "tr": "Sırada bekleme neredeyse bir saat sürdü.",
+      "es": "dugo čekanje"
+    },
+    "unite-22:k:1fsmhpx": {
+      "c": "Tražio sam povrat robe u istoj prodavnici.",
+      "tr": "Aynı mağazada ürün iadesi istedim.",
+      "es": "povraćaj novca"
     },
     "unite-22:k:1gp23mk": {
       "c": "Imam problem sa ekranom na ovom novom laptopu.",
@@ -3566,6 +6386,11 @@
       "tr": "Kaybolan daire anahtarını hızla bulmalıyız.",
       "es": "pronaći rešenje"
     },
+    "unite-22:k:1m6gfg1": {
+      "c": "Stolica pored prozora je bila slomljena juče.",
+      "tr": "Pencere yanındaki sandalye dün kırıktı.",
+      "es": "slomljen ekran"
+    },
     "unite-22:k:1o7co8o": {
       "c": "U letnjim mesecima klima-uređaj radi svaki dan.",
       "tr": "Yaz aylarında klima cihazı her gün çalışır.",
@@ -3586,6 +6411,11 @@
       "tr": "Her kullanıcı kısa kuralları okumalıdır.",
       "es": "novi korisnik"
     },
+    "unite-22:k:1ptpr7s": {
+      "c": "Da li mogu da zamenim ovu majicu za veću?",
+      "tr": "Bu tişörtü daha büyüğüyle değiştirebilir miyim?",
+      "es": "zameniti proizvod"
+    },
     "unite-22:k:1qgagkb": {
       "c": "Izvini zbog malog nereda u mojoj radnoj sobi.",
       "tr": "Çalışma odamdaki küçük dağınıklık için kusura bakma.",
@@ -3595,6 +6425,21 @@
       "c": "Loš kabl može da pokvari ceo stari računar.",
       "tr": "Kötü kablo tüm eski bilgisayarı bozabilir.",
       "es": "pokvariti aparat"
+    },
+    "unite-22:k:1tc2elw": {
+      "c": "Voz iz Niša danas kasni petnaest minuta.",
+      "tr": "Niš treni bugün on beş dakika gecikiyor.",
+      "es": "kasniti na posao"
+    },
+    "unite-22:k:1yaniuc": {
+      "c": "Ozbiljno razmišljam da upišem kurs govora.",
+      "tr": "Konuşma kursuna yazılmayı ciddi olarak düşünüyorum.",
+      "es": "shvatiti ozbiljno"
+    },
+    "unite-22:k:4bmiso": {
+      "c": "Kakva šteta što niste mogli da dođete sinoć!",
+      "tr": "Dün gece gelemediğiniz ne yazık!",
+      "es": "velika šteta"
     },
     "unite-22:k:54gl0c": {
       "c": "Pazi da lopta ne razbije prozor u prizemlju.",
@@ -3611,25 +6456,70 @@
       "tr": "Dün sabah mağazada iade/değişim talebinde bulundum.",
       "es": "podneti reklamaciju"
     },
+    "unite-22:k:803dc7": {
+      "c": "Menadžer restorana je ljubazno rešio naš problem.",
+      "tr": "Restoran müdürü sorunumuzu nazikçe çözdü.",
+      "es": "razgovarati sa menadžerom"
+    },
+    "unite-22:k:8m09hd": {
+      "c": "Tehničar će doći sutra da popravi grejanje.",
+      "tr": "Teknisyen ısıtmayı tamir etmek için yarın gelecek.",
+      "es": "pozvati tehničara"
+    },
+    "unite-22:k:941a4j": {
+      "c": "Osoblje u hotelu je bilo veoma predusretljivo.",
+      "tr": "Oteldeki personel çok yardımseverdi.",
+      "es": "ljubazno osoblje"
+    },
     "unite-22:k:96hzxy": {
       "c": "Ovaj lift je trenutno neispravan i ne radi.",
       "tr": "Bu asansör şu an arızalı ve çalışmıyor.",
       "es": "neispravan uređaj"
+    },
+    "unite-22:k:ayc5kb": {
+      "c": "Moja porudžbina kasni već dvadeset minuta.",
+      "tr": "Siparişim yirmi dakikadır gecikiyor.",
+      "es": "pogrešna porudžbina"
     },
     "unite-22:k:az9sw9": {
       "c": "Ovaj hodnik je dosta mračan bez lampe.",
       "tr": "Bu koridor lambasız oldukça karanlık.",
       "es": "mračan prolaz"
     },
+    "unite-22:k:b3t1ns": {
+      "c": "Stolnjak je prljav, molimo vas da ga zamenite.",
+      "tr": "Masa örtüsü kirli, lütfen değiştirin.",
+      "es": "prljav sto"
+    },
     "unite-22:k:bma3gc": {
       "c": "Ovaj novi uređaj ima mali tehnički defekt.",
       "tr": "Bu yeni cihazda küçük bir teknik kusur var.",
       "es": "fabrički defekt"
     },
+    "unite-22:k:c4n5pn": {
+      "c": "Nadamo se da se ovaj kvar neće ponoviti.",
+      "tr": "Umarız bu arıza tekrarlanmaz.",
+      "es": "ponoviti se greška"
+    },
+    "unite-22:k:cz1lob": {
+      "c": "Ovaj punjač je pokvaren i ne puni telefon.",
+      "tr": "Bu şarj aleti bozuk ve telefonu şarj etmiyor.",
+      "es": "pokvaren uređaj"
+    },
+    "unite-22:k:e0uh7x": {
+      "c": "Kvalitet ove odeće je zaista veoma visok.",
+      "tr": "Bu giysilerin kalitesi gerçekten çok yüksek.",
+      "es": "visok kvalitet"
+    },
     "unite-22:k:fjec60": {
       "c": "Jaka buka napolju mi veoma smeta dok učim.",
       "tr": "Dışarıdaki yüksek gürültü çalışırken beni çok rahatsız ediyor.",
       "es": "smetati nekome"
+    },
+    "unite-22:k:h8pehy": {
+      "c": "Paket je stigao oštećen posle dugog transporta.",
+      "tr": "Paket uzun taşımadan sonra hasarlı ulaştı.",
+      "es": "oštećena ambalaža"
     },
     "unite-22:k:hzbobd": {
       "c": "Pokvarena riba počinje brzo da smrdi u kuhinji.",
@@ -3640,6 +6530,11 @@
       "c": "Niko nije kriv za ovaj mali nesporazum.",
       "tr": "Bu küçük yanlış anlaşılma için kimse suçlu değil.",
       "es": "biti kriv"
+    },
+    "unite-22:k:j7dskg": {
+      "c": "Velika buka sa ulice mi smeta dok učim.",
+      "tr": "Sokaktan gelen yüksek gürültü çalışırken rahatsız ediyor.",
+      "es": "praviti buku"
     },
     "unite-22:k:nk6gxc": {
       "c": "Moram da upozorim prijatelje na klizav put.",
@@ -3666,10 +6561,25 @@
       "tr": "Lütfen önce cümlemi bitirmeme izin ver.",
       "es": "pustiti unutra"
     },
+    "unite-22:k:qdcr23": {
+      "c": "Takvo ponašanje je potpuno neprihvatljivo za nas.",
+      "tr": "Böyle bir davranış bizim için tamamen kabul edilemez.",
+      "es": "neprihvatljiv uslov"
+    },
+    "unite-22:k:qxi4ci": {
+      "c": "Moj kompjuter se ponovo ugasio usred posla.",
+      "tr": "Bilgisayarım işin ortasında yeniden kapandı.",
+      "es": "novi kompjuter"
+    },
     "unite-22:k:rncnsl": {
       "c": "Siguran sam da ćemo brzo rešiti ovaj problem.",
       "tr": "Bu sorunu hızlıca çözeceğimizden eminim.",
       "es": "rešiti problem"
+    },
+    "unite-22:k:s6cubq": {
+      "c": "Svaki klijent zaslužuje brzu i jasnu podršku.",
+      "tr": "Her müşteri hızlı ve net desteği hak eder.",
+      "es": "zadovoljan klijent"
     },
     "unite-22:k:tgnypv": {
       "c": "Uveče ne volim suviše glasan zvuk televizora.",
@@ -3680,6 +6590,11 @@
       "c": "Gost je imao opravdan prigovor na hladnu sobu.",
       "tr": "Misafirin soğuk odaya yönelik haklı bir itirazı vardı.",
       "es": "uložiti prigovor"
+    },
+    "unite-23:k:10cvold": {
+      "c": "Morali smo da odložimo izlet zbog jake kiše.",
+      "tr": "Şiddetli yağmur yüzünden geziyi ertelemek zorunda kaldık.",
+      "es": "odložiti sastanak"
     },
     "unite-23:k:117tnqz": {
       "c": "Ovo je savršen dan za izlet pored reke.",
@@ -3720,6 +6635,11 @@
       "c": "Ionako sam planirao da sutra idem u centar.",
       "tr": "Zaten yarın merkeze gitmeyi planlamıştım.",
       "es": "ionako sam tu"
+    },
+    "unite-23:k:1c7y1n": {
+      "c": "Napolju je klizavo, čuvaj se dok hodaš.",
+      "tr": "Dışarısı kaygan, yürürken kendine dikkat et.",
+      "es": "čuvati se zime"
     },
     "unite-23:k:1e825yq": {
       "c": "Mislim da ovaj novi uslov nije sasvim fer.",
@@ -3766,6 +6686,11 @@
       "tr": "Nazik kahve davetini memnuniyetle kabul edeceğim.",
       "es": "prihvatiti poziv"
     },
+    "unite-23:k:1ti97uy": {
+      "c": "To je odlična ideja, hajde da probamo odmah.",
+      "tr": "Bu harika bir fikir, hadi hemen deneyelim.",
+      "es": "dobra ideja"
+    },
     "unite-23:k:1tz64tr": {
       "c": "Mogu da ti preporučim odličan restoran u Zemunu.",
       "tr": "Sana Zemun'da harika bir restoran önerebilirim.",
@@ -3776,10 +6701,25 @@
       "tr": "İş görüşmesi öncesi verdiğin faydalı tavsiye için teşekkürler.",
       "es": "dati / poslušati savet"
     },
+    "unite-23:k:1vins9x": {
+      "c": "Trebalo bi dobro da razmisliš pre potpisa.",
+      "tr": "İmzadan önce iyice düşünmen gerekir.",
+      "es": "razmisliti dobro"
+    },
+    "unite-23:k:1vwuptd": {
+      "c": "Vredi pokušati još jednom pre nego što odustaneš.",
+      "tr": "Vazgeçmeden önce bir kez daha denemeye değer.",
+      "es": "pokušati ponovo"
+    },
     "unite-23:k:1y39mar": {
       "c": "Pre polaska moram da proverim sva dokumenta.",
       "tr": "Yola çıkmadan önce tüm belgeleri kontrol etmeliyim.",
       "es": "proveriti račun"
+    },
+    "unite-23:k:1ycxooh": {
+      "c": "Ponekad moraš da rizikuješ da bi napredovao.",
+      "tr": "İlerlemek için bazen risk almak gerekir.",
+      "es": "rizikovati mnogo"
     },
     "unite-23:k:2ha5wx": {
       "c": "Svejedno mi je da li idemo autobusom ili peške.",
@@ -3811,6 +6751,16 @@
       "tr": "Yoğun siste sürerken temkinli ol.",
       "es": "oprezan vozač"
     },
+    "unite-23:k:6pzm72": {
+      "c": "Dobili smo veoma povoljnu ponudu za letovanje.",
+      "tr": "Yaz tatili için çok uygun bir teklif aldık.",
+      "es": "prihvatiti ponudu"
+    },
+    "unite-23:k:8akcao": {
+      "c": "Svaki minut učenja zaista vredi dugoročno.",
+      "tr": "Öğrenmenin her dakikası uzun vadede gerçekten değer.",
+      "es": "vredi probati"
+    },
     "unite-23:k:eehmt6": {
       "c": "Večeras bih radije ostao kod kuće nego izašao.",
       "tr": "Bu akşam çıkmaktansa evde kalmayı tercih ederdim.",
@@ -3840,6 +6790,16 @@
       "c": "Ne brini, brzo ćeš se snaći u novom gradu.",
       "tr": "Merak etme, yeni şehirde hızlıca başının çaresine bakarsın.",
       "es": "snaći se lako"
+    },
+    "unite-23:k:vhrzbx": {
+      "c": "Budi pažljiv dok prelaziš ovu prometnu ulicu.",
+      "tr": "Bu işlek caddeyi geçerken dikkatli ol.",
+      "es": "pažljiv vozač"
+    },
+    "unite-23:k:znx63p": {
+      "c": "Preseljenje je bila teška ali ispravna odluka.",
+      "tr": "Taşınmak zor ama doğru bir karardı.",
+      "es": "doneti odluku"
     },
     "unite-25:k:12jcmvf": {
       "c": "Posle dve godine truda dobio je unapređenje.",

@@ -24,8 +24,49 @@ globalThis.cevapYardim = (() => {
     return true;
   }
 
+  const EDATLAR = new Set([
+    'u', 'na', 'iz', 'od', 'do', 'sa', 's', 'za', 'po', 'o', 'pri', 'pred', 'pod', 'nad',
+    'kod', 'bez', 'kroz', 'uz', 'niz', 'preko', 'oko', 'pored', 'blizu', 'ispred', 'iza',
+    'pre', 'posle', 'tokom', 'zbog', 'umesto', 'ispod', 'iznad', 'između', 'ka', 'k', 'prema',
+  ]);
+  const BELIRLEYICILER = new Set([
+    'moj', 'moja', 'moje', 'mog', 'mom', 'moju', 'mojoj', 'moji',
+    'tvoj', 'tvoja', 'tvoje', 'tvog', 'tvom', 'tvoju', 'tvojoj', 'tvoji',
+    'njegov', 'njegova', 'njegovo', 'njen', 'njena', 'njeno',
+    'naš', 'naša', 'naše', 'vaš', 'vaša', 'vaše', 'njihov', 'njihova', 'njihovo',
+    'ovaj', 'ova', 'ovo', 'ovog', 'ovom', 'ovu', 'taj', 'ta', 'to', 'tog', 'tom', 'tu',
+    'onaj', 'ona', 'ono', 'svaki', 'svaka', 'svako', 'svoj', 'svoja', 'svoje',
+  ]);
+  const MI_FIIL_KUME = new Set(['smo', 'nismo', 'ćemo', 'nećemo', 'bismo', 'se', 'me', 'te', 'ga', 'joj', 'im', 'ih']);
+  const TI_FIIL_KUME = new Set(['si', 'nisi', 'ćeš', 'nećeš', 'bi', 'se', 'me', 'ga', 'mu', 'joj', 'nam', 'im', 'ih']);
+  const DATIV_YAPILARI = new Set(['treba', 'trebaju', 'sviđa', 'sviđaju', 'daj', 'kaži', 'reci', 'pomozi', 'piši', 'javi', 'odgovori']);
+
+  function klitikMiPoz(sozler, idx, hedefSozler = null) {
+    const w = sozler?.[idx];
+    if (!w || !KLITIKLER.has(w)) return false;
+    if (idx === 0 && (w === 'mi' || w === 'ti')) {
+      const sonraki = sozler[1] || '';
+      if (w === 'mi' && MI_FIIL_KUME.has(sonraki)) return false;
+      if (w === 'ti' && TI_FIIL_KUME.has(sonraki)) return false;
+      if (hedefSozler && hedefSozler[0] === w) return false;
+      if (!DATIV_YAPILARI.has(sonraki) && sonraki && !['je', 'su', 'nisam', 'nije', 'nisu'].includes(sonraki)) return false;
+    }
+    return true;
+  }
+
+  function ilkBirimSonu(sozler) {
+    if (!Array.isArray(sozler) || sozler.length < 2) return 1;
+    const ilk = sozler[0];
+    if ((EDATLAR.has(ilk) || BELIRLEYICILER.has(ilk)) && !KLITIKLER.has(sozler[1])) {
+      return 2;
+    }
+    return 1;
+  }
+
   function ilkKlitik(girdi) {
-    return sozcukler(girdi).find(w => KLITIKLER.has(w)) || 'sam';
+    const s = sozcukler(girdi);
+    for (let i = 0; i < s.length; i++) if (klitikMiPoz(s, i)) return s[i];
+    return 'sam';
   }
 
   function siraNotu(girdi, hedefler) {
@@ -44,26 +85,26 @@ globalThis.cevapYardim = (() => {
     }
     if (!anagramlar.length) return null;
 
-    const gKlitik = [];
-    let gIlk = -1;
-    for (let i = 0; i < g.length; i++) {
-      if (KLITIKLER.has(g[i])) {
-        if (gIlk === -1) gIlk = i;
-        gKlitik.push(g[i]);
-      }
-    }
-
+    const gIlkBirim = ilkBirimSonu(g);
     for (const h of anagramlar) {
+      const gKlitik = [];
+      let gIlk = -1;
+      for (let i = 0; i < g.length; i++) {
+        if (klitikMiPoz(g, i, h)) {
+          if (gIlk === -1) gIlk = i;
+          gKlitik.push(g[i]);
+        }
+      }
       const hKlitik = [];
       let hIlk = -1;
       for (let i = 0; i < h.length; i++) {
-        if (KLITIKLER.has(h[i])) {
+        if (klitikMiPoz(h, i, h)) {
           if (hIlk === -1) hIlk = i;
           hKlitik.push(h[i]);
         }
       }
       if (!hKlitik.length) return 'sira';
-      if (ayniDizi(gKlitik, hKlitik) && (gIlk === 1 || gIlk === hIlk)) return 'sira';
+      if (ayniDizi(gKlitik, hKlitik) && (gIlk === gIlkBirim || gIlk === hIlk)) return 'sira';
     }
     return 'klitik';
   }
@@ -96,5 +137,5 @@ globalThis.cevapYardim = (() => {
     return null;
   }
 
-  return { siraNotu, ilkKlitik, sozcukler, esanlamBul };
+  return { siraNotu, ilkKlitik, sozcukler, esanlamBul, klitikMiPoz, ilkBirimSonu };
 })();

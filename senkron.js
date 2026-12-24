@@ -22,8 +22,8 @@
   ];
 
   const VARSAYILAN_AYAR = {
-    yeniLimit: 20, hedef: 0.9, sesOto: false, yeniSira: 'kural-once',
-    pasif: [], ekYeni: {}, dikte: false, onceGoster: true, kuralTur: true, yukKoruma: true,
+    yeniLimit: 20, hedef: 0.9, sesOto: true, yeniSira: 'kural-once',
+    pasif: [], ekYeni: {}, dikte: false, onceGoster: true, onceDinle: true, konusmaGorevi: true, kuralTur: true, yukKoruma: true,
   };
 
   let mod = 'yerel'; // 'yerel' | 'pwa'

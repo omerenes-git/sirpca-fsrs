@@ -80,12 +80,35 @@ globalThis.ortak = (() => {
     return { adim, aralik, R };
   }
 
+  const KIRIL_HARF = {
+    а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', ђ: 'đ', е: 'e', ж: 'ž', з: 'z', и: 'i',
+    ј: 'j', к: 'k', л: 'l', љ: 'lj', м: 'm', н: 'n', њ: 'nj', о: 'o', п: 'p', р: 'r',
+    с: 's', т: 't', ћ: 'ć', у: 'u', ф: 'f', х: 'h', ц: 'c', ч: 'č', џ: 'dž', ш: 'š',
+  };
+  function latinYap(metin) {
+    const s = String(metin ?? '');
+    return s.replace(/[\u0400-\u04ff]/g, (h, idx) => {
+      const k = h.toLowerCase();
+      const l = KIRIL_HARF[k];
+      if (!l) return h;
+      if (h === k) return l;
+      if (l.length > 1) {
+        const once = s[idx - 1] || '';
+        const sonra = s[idx + 1] || '';
+        const komsuBuyuk = (/[А-ЯЂЈЉЊЋЏ]/.test(sonra)) || (/[А-ЯЂЈЉЊЋЏ]/.test(once) && !/[а-яђјљњћџ]/.test(sonra));
+        return komsuBuyuk ? l.toUpperCase() : l[0].toUpperCase() + l.slice(1);
+      }
+      return l.toUpperCase();
+    });
+  }
+
   return {
     basariliMi,
     esc,
     clamp,
     karistir,
     isaretsiz,
+    latinYap,
     soruMetniTemizle,
     yukCarpani,
     ilkDogruOrani,
