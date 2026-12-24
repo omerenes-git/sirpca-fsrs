@@ -254,6 +254,7 @@
     const iz = (olay, ek) => { try { secenek.izle?.({ olay, ek: ek || '', ms: Date.now() - t0, adim: 'H', lang: 'sr', ses: 'Hazır ses' }); } catch {} };
     const a = oynaticiAl();
     if (!a) return false;
+    konusmaSustur();
     let yedekte = false;
     const yedegeGec = (neden) => {
       if (yedekte || sira !== konusmaSira || secenek._bittiBildirildi) return;
@@ -309,24 +310,32 @@
     try { secenek.onBitti(sonuc); } catch {}
   }
 
-  function durdur() {
-    konusmaSira++;
+  // Yeni istek gelince çalan kaydı hemen sustur; tarayıcı konuşmasını tarayiciCal kendi sırasıyla iptal eder.
+  function oynaticiSustur() {
+    try {
+      if (!oynatici) return;
+      oynatici.onended = null;
+      oynatici.onerror = null;
+      if (!oynatici.paused) {
+        oynatici.pause();
+        oynatici.currentTime = 0;
+      }
+    } catch {}
+  }
+
+  function konusmaSustur() {
     zamanlayicilariTemizle();
     aktifKonusma = null;
     try {
       const synth = globalThis.speechSynthesis;
       if (synth && (synth.speaking || synth.pending)) synth.cancel();
     } catch {}
-    try {
-      if (oynatici) {
-        oynatici.onended = null;
-        oynatici.onerror = null;
-        if (!oynatici.paused) {
-          oynatici.pause();
-          oynatici.currentTime = 0;
-        }
-      }
-    } catch {}
+  }
+
+  function durdur() {
+    konusmaSira++;
+    konusmaSustur();
+    oynaticiSustur();
   }
 
   // Deneme sırası: seçilen ses → yerel Sırpça ses → hr-HR → sr-RS (sesi sistem seçsin) → dil belirtmeden.
@@ -382,8 +391,9 @@
     // Bu deneme çalışmadı: sıradaki sese geç; hepsi tükendiyse başarısızlığı bildir.
     const sonrakiniDene = (neden) => {
       if (!gecerliMi()) return;
+      // Son denemede de iptal et: başarısız bildirilen metin sonradan okunmasın.
+      try { synth.cancel(); } catch {}
       if (!sonAdimMi) {
-        try { synth.cancel(); } catch {}
         secenek.adim = adim + 1;
         const t = setTimeout(() => {
           konusmaZamanlayici = null;
@@ -486,6 +496,7 @@
     }
     const sira = ++konusmaSira;
     const sec = { ...secenek, sira, _bittiBildirildi: false };
+    oynaticiSustur();
     if (!sec.oto) oynaticiKilitAc();
     const t = tercihOku();
     const etkinHiz = hiz !== undefined && hiz !== null ? hiz : t.hiz;

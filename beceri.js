@@ -460,7 +460,8 @@ globalThis.beceriMotoru = (() => {
       ...a,
       hataDuzeltmeler: { ...a.hataDuzeltmeler, ...b.hataDuzeltmeler },
       atlananOneriler: { ...a.atlananOneriler, ...b.atlananOneriler },
-      destekGecmisi: [...a.destekGecmisi, ...b.destekGecmisi].slice(-30),
+      // Aynı yedek yeniden yüklenirse kayıtlar çoğalmasın.
+      destekGecmisi: [...new Map([...a.destekGecmisi, ...b.destekGecmisi].map(x => [JSON.stringify(x), x])).values()].slice(-30),
       hataKalicilik: { ...a.hataKalicilik },
     };
     for (const [k, tkB] of Object.entries(b.hataKalicilik || {})) {
@@ -495,6 +496,10 @@ globalThis.beceriMotoru = (() => {
     if (!hedef) return temiz;
     try { hedef.setItem(YEREL_DURUM_ANAHTAR, JSON.stringify(temiz)); } catch {}
     return temiz;
+  }
+
+  function yerelDurumGeriYukle(disari, depo = null) {
+    return yerelDurumYaz(yerelDurumBirlestir(yerelDurumOku(depo), disari), depo);
   }
 
   function studyoYapilanlar(gun = gunNoYerel(Date.now()), depo = null) {
@@ -1286,7 +1291,7 @@ globalThis.beceriMotoru = (() => {
       .replace(/\s+/g, ' ')
       .trim();
     const gTemiz = temizle(ham);
-    const altlar = String(beklenen || '').split('|').map(x => x.trim()).filter(Boolean);
+    const altlar = (Array.isArray(beklenen) ? beklenen : String(beklenen || '').split('|')).map(x => x.trim()).filter(Boolean);
     const adaylar = [];
     for (const alt of altlar) {
       adaylar.push(temizle(alt.replace(/\(([^)]+)\)/g, '$1')));
@@ -1610,6 +1615,7 @@ globalThis.beceriMotoru = (() => {
     studyoYapildiYaz,
     yerelDurumTemizle,
     yerelDurumBirlestir,
+    yerelDurumGeriYukle,
     kayitOgeDegeri,
     kayitlariNormalizeEt,
     hataSinifDuzelt,

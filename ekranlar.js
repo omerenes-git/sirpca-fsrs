@@ -1346,8 +1346,8 @@ function yedekIslemleriniBagla() {
       const sonuc = await api('/api/yedek', { yedek, ayarlariAl });
       const yerelDepo = typeof localStorage !== 'undefined' ? localStorage : null;
       let ekMesaj = '';
-      if (yedek.yerelEkler?.yerelDurum && globalThis.beceriMotoru?.yerelDurumBirlestir) {
-        globalThis.beceriMotoru.yerelDurumBirlestir(yedek.yerelEkler.yerelDurum, yerelDepo);
+      if (yedek.yerelEkler?.yerelDurum && globalThis.beceriMotoru?.yerelDurumGeriYukle) {
+        globalThis.beceriMotoru.yerelDurumGeriYukle(yedek.yerelEkler.yerelDurum, yerelDepo);
       }
       if (yedek.yerelEkler?.sinavPerformans && globalThis.sinavPerformans?.yedekBirlestir) {
         const snvSonuc = globalThis.sinavPerformans.yedekBirlestir(yedek.yerelEkler.sinavPerformans, yerelDepo);
