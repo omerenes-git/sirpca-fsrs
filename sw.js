@@ -1,8 +1,8 @@
 // Otomatik üretildi — Sırpça FSRS PWA Service Worker
 const CACHE_PREFIX = "sirpca-pwa-";
-const CACHE_NAME = CACHE_PREFIX + "183910253559";
+const CACHE_NAME = CACHE_PREFIX + "bf65c86c18e2";
 const MEDYA_CACHE = "sirpca-medya-v1";
-const ASSETS = ["./", "./index.html", "./icerik.json", "./stil.css", "./ortak.js", "./cekirdek.js", "./ekranlar.js", "./oturum.js", "./ses.js", "./animasyon.js", "./gramer_lab.js", "./alt-konular.json", "./baglam.json", "./beceri-haritasi.json", "./beceri.js", "./yontem.js", "./planlayici.js", "./sinav_performans.js", "./yz.js", "./koc.js", "./koc_icerik.js", "./sozluk.js", "./calisma.js", "./cevap.js", "./yoklama.js", "./okuma.js", "./yazma.js", "./studyo.js", "./ilerleme.js", "./senkron.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./gunluk/akis.js", "./gunluk/ders.html", "./gunluk/dersler.js", "./gunluk/stil.css"];
+const ASSETS = ["./", "./index.html", "./icerik.json", "./stil.css", "./ortak.js", "./cekirdek.js", "./ekranlar.js", "./oturum.js", "./ses.js", "./animasyon.js", "./gramer_lab.js", "./alt-konular.json", "./baglam.json", "./beceri-haritasi.json", "./beceri.js", "./yontem.js", "./planlayici.js", "./sinav_performans.js", "./yz.js", "./koc.js", "./koc_icerik.js", "./sozluk.js", "./calisma.js", "./cevap.js", "./yoklama.js", "./okuma.js", "./yazma.js", "./studyo.js", "./ilerleme.js", "./senkron.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./gunluk/akis.js", "./gunluk/ders.html", "./gunluk/dersler.js", "./gunluk/stil.css"];
 
 async function medyaYaniti(req, url) {
   const tamIstek = new Request(url.origin + url.pathname);
