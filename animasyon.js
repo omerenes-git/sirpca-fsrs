@@ -740,8 +740,16 @@
     } catch {}
   }
 
+  // Okunacak Sırpça: Türkçe ya da "✗ yanlış" parantez notu ve baştaki ✓/✗ işareti seslendirilmez.
+  function sirpcaMetni(metin) {
+    return String(metin || '')
+      .replace(/\s*\([^)]*[✗ıİğĞşŞçÇöÖüÜ][^)]*\)/g, '')
+      .replace(/^[✓✗\s]+/, '')
+      .trim();
+  }
+
   function sirpcaOku(metin) {
-    const temiz = String(metin || '').trim();
+    const temiz = sirpcaMetni(metin);
     if (!temiz) return;
     if (typeof globalThis.sesMotoru?.seslendir === 'function') globalThis.sesMotoru.seslendir(temiz, 0.95, { zorla: true });
     else if (typeof globalThis.seslendir === 'function') globalThis.seslendir(temiz, 0.95, { zorla: true });
@@ -749,7 +757,7 @@
 
   function seslenebilirYap(el, srMetin, etiket) {
     if (!el || !srMetin) return el;
-    const temiz = String(srMetin).replace(/^[✓✗\s]+/, '').trim();
+    const temiz = sirpcaMetni(srMetin);
     if (!temiz || temiz === '—') return el;
     el.dataset.sr = temiz;
     el.setAttribute?.('lang', 'sr');
@@ -2450,6 +2458,7 @@
     MEDYA_CACHE,
     SABLONLAR,
     OYUNCAKLAR,
+    sirpcaMetni,
     altKatalogHazirla,
     altKatalogEnjekteEt,
     altKonular,

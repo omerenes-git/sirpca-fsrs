@@ -169,7 +169,7 @@ function sesSec() {
 }
 if ('speechSynthesis' in window) { sesSec(); speechSynthesis.onvoiceschanged = sesSec; }
 function sesMetniTemizle(metin) {
-  let s = alternatifler(String(metin ?? '').replace(/[{}]/g, '')).shift() || '';
+  let s = alternatifler(String(metin ?? '').replace(/^\s*(?:Erkek|Kadın) konuşmacı:\s*/, '').replace(/[{}]/g, '')).shift() || '';
   s = s.replace(/\s*\([^()]*\)\s*$/, '');
   if (s.includes('/') || /[()]/.test(s)) {
     const temiz = varyantlar(s).find(v => !v.includes('/') && !/[()]/.test(v));
