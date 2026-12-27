@@ -248,12 +248,14 @@ const ilerlemeEkran = (() => {
 
   function konuSorulari(kart, adet = 5) {
     const kaynak = kart.tur === 'kural' ? [kart] : kart.unite.kartlar.filter(c => c.tur === kart.tur);
-    return kaynak.filter(k => !D.durum.get(k.id)?.kapali).flatMap(k => k.ogeler.filter(oge => !D.ogeBilinen.get(k.id)?.has(oge.id)).map(oge => ({ kart: k, oge, son: D.durum.get(k.id)?.ogeSon?.[oge.id] ?? -Infinity })))
+    return kaynak.filter(k => !D.durum.get(k.id)?.kapali).flatMap(k => k.ogeler.filter(oge => !D.ogeBilinen.get(k.id)?.has(oge.id) && !globalThis.ertelemeMotoru?.ogeErtelendiMi(D, k, oge)).map(oge => ({ kart: k, oge, son: D.durum.get(k.id)?.ogeSon?.[oge.id] ?? -Infinity })))
       .sort((a, b) => a.son - b.son).slice(0, adet);
   }
 
   function siradakiUnite(olcumler = D.uniteler.map(u => ({ u, o: uniteOlc(u), sv: seviye(u.no) }))) {
-    return olcumler.find(x => x.o.toplam && x.sv && !D.ayar.pasif.includes(x.u.id) && x.o.goruldu < x.o.toplam);
+    return olcumler.find(x => x.o.toplam && x.sv && !D.ayar.pasif.includes(x.u.id) && x.o.goruldu < x.o.toplam
+      // Yalnız sonraya bırakılan kartları kalan ünite sıradaki sayılmaz.
+      && x.u.kartlar.some(k => !D.durum.has(k.id) && !globalThis.ertelemeMotoru?.kartErtelendiMi(D, k)));
   }
 
   function sulukKartlar(kartlar, esik = 4) {

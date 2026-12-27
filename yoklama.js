@@ -22,7 +22,8 @@ globalThis.kelimeYoklama = (() => {
   }
 
   function yeniKelimeler(unite, durum) {
-    return (unite?.kartlar || []).filter(k => k.tur === 'kelime' && !durum?.has?.(k.id));
+    return (unite?.kartlar || []).filter(k => k.tur === 'kelime' && !durum?.has?.(k.id)
+      && !globalThis.ertelemeMotoru?.kartErtelendiMi(globalThis.D, k));
   }
 
   function uygunUnite(uniteler, durum, pasif = []) {

@@ -97,7 +97,7 @@ globalThis.planlayiciMotor = (() => {
     const sessiz = sessizAcikMi(D);
     const liste = [];
     for (const k of D?.sira || []) {
-      if (!k || pasifSet.has(k.unite?.id)) continue;
+      if (!k || pasifSet.has(k.unite?.id) || globalThis.ertelemeMotoru?.kartErtelendiMi(D, k)) continue;
       if ((sessiz || D?.ayar?.dikte !== true) && k.tur === 'dikte') continue;
       const d = kartDurumuAl(D, k.id);
       if (!d || d.son === undefined) continue;
@@ -121,12 +121,12 @@ globalThis.planlayiciMotor = (() => {
     const sessiz = sessizAcikMi(D);
     const liste = [];
     for (const k of D?.sira || []) {
-      if (!k || pasifSet.has(k.unite?.id)) continue;
+      if (!k || pasifSet.has(k.unite?.id) || globalThis.ertelemeMotoru?.kartErtelendiMi(D, k)) continue;
       if ((sessiz || D?.ayar?.dikte !== true) && k.tur === 'dikte') continue;
       const d = kartDurumuAl(D, k.id);
       if (!d || d.son === undefined) liste.push(k);
     }
-    return liste;
+    return globalThis.ertelemeMotoru?.yeniSirala(D, liste) || liste;
   }
 
   function bugunYeniSayisi(kayitlar, bugun, D) {
@@ -1252,6 +1252,7 @@ globalThis.planlayiciMotor = (() => {
       if (son7Gorulen.has(key) || haricSet.has(key)) return false;
       // "Bu soruyu biliyorum" ile havuzdan çıkarılan soru aktarım/kalıcılıkta da gelmez.
       if (D?.ogeBilinen?.get?.(kart.id)?.has?.(oge.id) || D?.durum?.get?.(kart.id)?.kapali) return false;
+      if (globalThis.ertelemeMotoru?.ogeErtelendiMi(D, kart, oge)) return false;
       if (kalipAnahtar && !hedefKalipOgeUygunMu(kart, oge, kalipAnahtar, motor)) return false;
       return true;
     });

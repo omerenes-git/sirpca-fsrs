@@ -38,7 +38,7 @@ function kartSessizUygun(k, secenek = {}) {
 }
 function vadesiGelenler(pay = 15 * DK, secenek = {}) {
   const sinir = Date.now() + pay;
-  return D.sira.filter(k => !pasifMi(k) && kartSessizUygun(k, secenek) && D.durum.has(k.id) && D.durum.get(k.id).vade <= sinir)
+  return D.sira.filter(k => !calisilmazMi(k) && kartSessizUygun(k, secenek) && D.durum.has(k.id) && D.durum.get(k.id).vade <= sinir)
     .sort((a, b) => D.durum.get(a.id).vade - D.durum.get(b.id).vade);
 }
 function kuralOnceSec(liste, adet, gunlukLimit, bugunTurSayilari = {}) {
@@ -82,7 +82,9 @@ function kuralOnceSec(liste, adet, gunlukLimit, bugunTurSayilari = {}) {
   return secilen;
 }
 function yeniler(adet, secenek = {}) {
-  let liste = D.sira.filter(k => !pasifMi(k) && kartSessizUygun(k, secenek) && !D.durum.has(k.id));
+  let liste = D.sira.filter(k => !calisilmazMi(k) && kartSessizUygun(k, secenek) && !D.durum.has(k.id));
+  if (D.ayar.yeniSira === 'karisik') liste = liste.slice().sort((a, b) => fnv(a.id) < fnv(b.id) ? -1 : 1);
+  liste = globalThis.ertelemeMotoru?.yeniSirala(D, liste) || liste;
   if (D.ayar.yeniSira === 'kural-once') {
     const sayilar = { kural: 0, kalip: 0 }, b = bugun();
     for (const k of D.sira) {
@@ -91,7 +93,6 @@ function yeniler(adet, secenek = {}) {
     }
     return kuralOnceSec(liste, adet, D.ayar.yeniLimit, sayilar);
   }
-  if (D.ayar.yeniSira === 'karisik') liste = liste.slice().sort((a, b) => fnv(a.id) < fnv(b.id) ? -1 : 1);
   return liste.slice(0, adet);
 }
 
@@ -651,7 +652,7 @@ function ekranGoster(ad, secenek = {}) {
   D.ekran = ad;
   const sekme = ad === 'calis'
     ? (D.oturum?.pratik?.donus === 'ilerleme' ? 'ilerleme' : D.oturum?.pratik?.donus === 'studyo' ? 'studyo' : 'ana')
-    : ad === 'odak' ? 'ana' : ad;
+    : ad === 'odak' || ad === 'ertelenen' ? 'ana' : ad;
   const odak = ad === 'calis';
   $('header')?.classList?.toggle('odak-modu', odak);
   document.body?.classList?.toggle('calisma-ekrani', odak);
@@ -662,7 +663,7 @@ function ekranGoster(ad, secenek = {}) {
     else b.removeAttribute('aria-current');
   });
   window.scrollTo(0, 0);
-  ({ ana: anaEkran, uniteler: uniteEkran, ayarlar: ayarEkran, odak: odakEkran, calis: kartGoster,
+  ({ ana: anaEkran, uniteler: uniteEkran, ayarlar: ayarEkran, odak: odakEkran, ertelenen: ertelenenEkran, calis: kartGoster,
      ilerleme: () => ilerlemeEkran(secenek || {}),
      studyo: () => globalThis.studyoMotor?.studyoEkran?.(secenek?.sekme || null, secenek) })[ad]?.();
 }
@@ -718,8 +719,10 @@ function anaEkran() {
   const bekDikte = bekleyenDikteler();
   const ayarOnerisiGoster = D.ayar.yeniSira === 'sirali' || D.ayar.yeniLimit > 50 || D.ayar.hedef < 0.9 || (!sessiz && D.ayar.sesOto === false);
   const yoklamaUnite = globalThis.kelimeYoklama?.uygunUnite?.(D.uniteler, D.durum, D.ayar.pasif) || null;
+  const ertelenenSayi = globalThis.ertelemeMotoru?.liste(D).length || 0;
   const pratikDugmeleri = `<button class="btn pratik-btn" id="odak-sec">${IKON.hedef}<span>Konu seç</span></button>
       <button class="btn pratik-btn" id="zorlandiklarim">${IKON.zor}<span>Zorlandıklarım</span></button>
+      ${ertelenenSayi ? `<button class="btn pratik-btn" id="ertelediklerim">${IKON.kitap}<span>Ertelediklerim (${ertelenenSayi})</span></button>` : ''}
       <button class="btn pratik-btn" id="cinsiyet-pratik">${IKON.artikel}<span>Cinsiyet pratiği (moj / moja / moje)</span></button>
       ${yoklamaUnite ? `<button class="btn pratik-btn" id="bugun-yokla">${IKON.kitap}<span>${esc(uniteEtiketi(yoklamaUnite))} kelimelerini yokla · 1 dk</span></button>` : ''}`;
   const st = globalThis.studyoMotor;
@@ -958,6 +961,7 @@ function anaEkran() {
   $('#dun-pratik')?.addEventListener('click', () => pratikBaslat(zorSorular, dun.zorKonu.ad, 'ana'));
   $('#odak-sec').onclick = () => ekranGoster('odak');
   $('#zorlandiklarim').onclick = zorlandiklarimiCalis;
+  $('#ertelediklerim')?.addEventListener('click', () => ekranGoster('ertelenen'));
   $('#cinsiyet-pratik').onclick = () => cinsiyetPratikBaslat('ana');
   $('#ekyeni')?.addEventListener('click', () => {
     D.ayar.ekYeni = { [bugun()]: (D.ayar.ekYeni?.[bugun()] || 0) + 10 };
@@ -972,7 +976,7 @@ let uniteFiltreSeviye = 'tumu', uniteAramaMetni = '';
 function cinsiyetSorulariSec(adet = 15) {
   const havuz = [];
   for (const kart of D.sira) {
-    if (pasifMi(kart) || (kart.tur !== 'kelime' && kart.tur !== 'tanima')) continue;
+    if (calisilmazMi(kart) || (kart.tur !== 'kelime' && kart.tur !== 'tanima')) continue;
     const oge = kart.ogeler[0];
     if (!oge) continue;
     const info = cinsiyetBelirle(oge.not);
@@ -1005,9 +1009,10 @@ function srOdakSorulari(kategori, adet = 15) {
   if (!rx) return [];
   const sorular = [];
   for (const kart of D.sira) {
-    if (pasifMi(kart) || kart.tur === 'dikte') continue;
+    if (calisilmazMi(kart) || kart.tur === 'dikte') continue;
     const baslikEs = rx.test(kart.baslik || '') || rx.test(kart.unite?.baslik || '');
     for (const oge of kart.ogeler) {
+      if (globalThis.ertelemeMotoru?.ogeErtelendiMi(D, kart, oge)) continue;
       const ogeMetin = `${oge.soru || ''} ${oge.cevap || ''} ${oge.not || ''}`;
       if (baslikEs || rx.test(ogeMetin)) {
         sorular.push({ kart, oge });
@@ -1103,13 +1108,45 @@ function odakEkran() {
   konulariGoster();
 }
 
+// "Daha sonra öğren" denen kelimeler: istenince çalışılır ya da listeden çıkarılır.
+const ERTELENEN_LIMIT = 10;
+function ertelenenEkran() {
+  const liste = globalThis.ertelemeMotoru?.liste(D) || [];
+  const satir = ({ kart, adet, genis }) => {
+    const oge = kart.ogeler[0], tanima = kart.tur === 'tanima';
+    const bilgi = genis ? 'Cümleleri gelmeye devam ediyor' : adet ? `${adet} bağlı soru da bekliyor` : '';
+    return `<li class="ertelenen-satir">
+      <div class="ertelenen-metin"><b lang="sr">${esc(tanima ? oge.soru : ilkCevap(oge))}</b> <span>${esc(tanima ? oge.cevap : oge.soru)}</span>
+        <div class="small muted">${esc(uniteEtiketi(kart.unite))}${bilgi ? ` · ${bilgi}` : ''}</div></div>
+      <div class="ertelenen-islem"><button class="btn small" type="button" data-ertelenen-calis="${esc(kart.id)}">Çalış</button>
+        <button class="btn small" type="button" data-ertelenen-cikar="${esc(kart.id)}">Listeden çıkar</button></div>
+    </li>`;
+  };
+  $('#app').innerHTML = `<div class="panel">
+    <h1 class="ekran-baslik" style="margin-bottom:6px">Ertelediklerim</h1>
+    ${liste.length ? `<p class="small muted">Öteki yeni kelimeler bitince kendiliğinden gelirler. İstersen şimdi çalış: cevapladığın kelime normal tekrara girer ve bu listeden düşer.</p>
+    <div class="row"><button class="btn primary" id="ertelenen-basla" type="button">${liste.length > ERTELENEN_LIMIT ? `İlk ${ERTELENEN_LIMIT} kelimeyi çalış` : liste.length > 1 ? `${liste.length} kelimeyi çalış` : 'Şimdi çalış'}</button><button class="btn" id="ertelenen-geri" type="button">Geri</button></div>
+    <ul class="ertelenen-liste">${liste.map(satir).join('')}</ul>`
+    : '<p class="muted">Ertelediğin kelime yok. Bir kelime çıkınca “Daha sonra öğren” dersen burada görünür.</p><div class="row"><button class="btn" id="ertelenen-geri" type="button">Geri</button></div>'}
+  </div>`;
+  $('#ertelenen-geri').onclick = () => ekranGoster('ana');
+  $('#ertelenen-basla')?.addEventListener('click', () => ertelenenleriCalis(liste.slice(0, ERTELENEN_LIMIT).map(x => x.kart)));
+  document.querySelectorAll('[data-ertelenen-calis]').forEach(b => { b.onclick = () => ertelenenleriCalis([D.kartlar.get(b.dataset.ertelenenCalis)]); });
+  document.querySelectorAll('[data-ertelenen-cikar]').forEach(b => {
+    b.onclick = () => {
+      if (globalThis.ertelemeMotoru.kaldir(D, b.dataset.ertelenenCikar)) { ayarKaydet(); toast('Listeden çıkarıldı; sırası gelince normal çalışmada çıkacak'); }
+      ertelenenEkran();
+    };
+  });
+}
+
 function zorlandiklarimiCalis() {
   const sorular = [], gorulen = new Set();
   // Önce "Zor listeme ekle" ile işaretlenenler (en uzun süredir çalışılmayan önce), sonra son puanı Tekrar/Zor olanlar.
   const sp = id => Number(D.zorSonPratik?.[id]) || 0;
   const yildizli = (Array.isArray(D.ayar.yildizKelime) ? D.ayar.yildizKelime : [])
     .map(id => D.kartlar.get(id))
-    .filter(kart => kart && !pasifMi(kart) && kart.ogeler?.length && !D.durum.get(kart.id)?.kapali
+    .filter(kart => kart && !calisilmazMi(kart) && kart.ogeler?.length && !D.durum.get(kart.id)?.kapali
       && !(kart.tur === 'dikte' && (sessizModMu() || D.ayar.dikte !== true || !sesVar())))
     .sort((x, y) => sp(x.id) - sp(y.id));
   for (const kart of yildizli) {
@@ -1125,8 +1162,9 @@ function zorlandiklarimiCalis() {
     if (gorulen.has(l.c)) continue;
     gorulen.add(l.c);
     const kart = D.kartlar.get(l.c);
-    if (!kart || pasifMi(kart) || l.r > 2) continue;
+    if (!kart || calisilmazMi(kart) || l.r > 2) continue;
     const oge = kart.ogeler.find(o => o.id === l.i) || kart.ogeler[0];
+    if (globalThis.ertelemeMotoru?.ogeErtelendiMi(D, kart, oge)) continue;
     sorular.push({ kart, oge });
   }
   if (sorular.length) return pratikBaslat(sorular, 'Zorlandıklarım', 'ana');

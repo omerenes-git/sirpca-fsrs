@@ -52,7 +52,7 @@ globalThis.yontemMotoru = (() => {
   }
 
   function pasifMi(D, kart) {
-    return (D?.ayar?.pasif || []).includes(kart?.unite?.id);
+    return (D?.ayar?.pasif || []).includes(kart?.unite?.id) || Boolean(globalThis.ertelemeMotoru?.kartErtelendiMi(D, kart));
   }
 
   // Gün içinde sabit, günden güne değişen sözde rastgele sayı (testlerde tekrarlanabilir).
@@ -142,7 +142,7 @@ globalThis.yontemMotoru = (() => {
     if (st?.kapali) return [];
     const bilinen = D?.ogeBilinen?.get?.(kart.id);
     return (kart.ogeler || [])
-      .filter(o => !bilinen?.has?.(o.id) && !dinlenen?.has?.(`${kart.id}#${o.id}`))
+      .filter(o => !bilinen?.has?.(o.id) && !dinlenen?.has?.(`${kart.id}#${o.id}`) && !globalThis.ertelemeMotoru?.ogeErtelendiMi(D, kart, o))
       .map((o, i) => ({ o, t: ogeSonGorulme(st, o.id), i }))
       .sort((x, y) => (x.t - y.t) || (x.i - y.i))
       .slice(0, adet)
@@ -263,7 +263,7 @@ globalThis.yontemMotoru = (() => {
       if (!oge) continue;
       let ornek = null;
       try { ornek = ornekBul(k, oge); } catch { ornek = null; }
-      if (!ornek?.cumle) continue;
+      if (!ornek?.cumle || globalThis.ertelemeMotoru?.metinErtelendiMi(D, ornek.cumle)) continue;
       const sanal = baglamOgesiYap({ kart: k, oge, ornek, kelime: ornek.kelime || '', ayristir });
       if (!sanal) continue;
       sonuc.push({
@@ -335,7 +335,7 @@ globalThis.yontemMotoru = (() => {
     const ogeler = (kart?.ogeler || []).filter(o => o && String(o.id) !== String(haricOgeId));
     if (ogeler.length < 2) return null;
     // Tanıtım örnekleri baştan alındığı için sondaki öğe seçilir.
-    return ogeler[ogeler.length - 1];
+    return ogeler.filter(o => !globalThis.ertelemeMotoru?.ogeErtelendiMi(globalThis.D, kart, o)).at(-1) || null;
   }
 
   function onTahminAdimi(kart, yeniOge) {
@@ -784,7 +784,7 @@ globalThis.yontemMotoru = (() => {
     // "Bu soruyu biliyorum" ile havuzdan çıkarılan egzersizler hiç seçilmez.
     const bilinen = D?.ogeBilinen?.get?.(kart?.id);
     const ogeler = (Array.isArray(kart?.ogeler) ? kart.ogeler : [])
-      .filter(o => !(bilinen?.has?.(o.id) || bilinen?.has?.(String(o.id))) && !dinlenen?.has?.(`${kart.id}#${o.id}`));
+      .filter(o => !(bilinen?.has?.(o.id) || bilinen?.has?.(String(o.id))) && !dinlenen?.has?.(`${kart.id}#${o.id}`) && !globalThis.ertelemeMotoru?.ogeErtelendiMi(D, kart, o));
     if (!ogeler.length) return null;
     if (ogeler.length === 1) return ogeler[0];
     const bul = id => (id == null ? null : ogeler.find(o => String(o.id) === String(id)) || null);
@@ -834,7 +834,7 @@ globalThis.yontemMotoru = (() => {
       if ((Number(gun) + sira) % 2 === 0 && k.tur === 'kelime' && typeof ornekBul === 'function' && typeof ayristir === 'function') {
         let ornek = null;
         try { ornek = ornekBul(k, oge); } catch { ornek = null; }
-        if (ornek?.cumle) sanal = baglamOgesiYap({ kart: k, oge, ornek, kelime: ornek.kelime || '', ayristir });
+        if (ornek?.cumle && !globalThis.ertelemeMotoru?.metinErtelendiMi(D, ornek.cumle)) sanal = baglamOgesiYap({ kart: k, oge, ornek, kelime: ornek.kelime || '', ayristir });
       }
       const kelimeMi = ZOR_TURLER.has(k.tur);
       const etiket = `${kelimeMi ? 'Zor kelime' : 'Zor listem'}${z.yildizli ? ' ★' : ''}`;

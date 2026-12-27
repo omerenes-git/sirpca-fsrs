@@ -165,6 +165,53 @@ function sesliAdimlariErtele(o, { bastakiniKoru = false } = {}) {
   return o.kuyruk.some(cikar) ? oturumAdimFiltrele(o, (k, i) => !cikar(k, i)) : 0;
 }
 
+// Sonraya bırakılan kelimeye bağlı adım: kelimenin kendisi, bağlı kalıbı, sabit sorusu ya da bağlam cümlesi.
+function adimErtelendiMi(kart, adim) {
+  const em = globalThis.ertelemeMotoru;
+  if (!em || !kart) return false;
+  if (em.kartErtelendiMi(D, kart)) return true;
+  if (!adim?.ekPratik) return false;
+  return adim.sanalOge ? em.metinErtelendiMi(D, adim.sanalOge.cevap) : em.ogeErtelendiMi(D, kart, adim.oge);
+}
+const eslestirCiftiUygunMu = c => !D.durum.get(c.kartId)?.biliyorum && !globalThis.ertelemeMotoru?.kartErtelendiMi(D, D.kartlar.get(c.kartId));
+
+function sonraOgrenUygunMu(kart, o = D.oturum) {
+  return Boolean(globalThis.ertelemeMotoru?.TURLER.has(kart?.tur) && o && !o.pratik && !o.benzer && !o.yoklama);
+}
+function sonraOgrenButonHtml(kart, id) {
+  return sonraOgrenUygunMu(kart) ? `<button class="btn" id="${id}" type="button" title="Bu kelimeyi ve bağlı cümlelerini sonraya bırak">Daha sonra öğren</button>` : '';
+}
+
+// Kelimeyi sonraya bırakır: tekrar kaydı yazılmaz, önceki ilerleme silinmez.
+function sonraOgren(kart) {
+  const o = D.oturum, em = globalThis.ertelemeMotoru;
+  if (!sonraOgrenUygunMu(kart, o) || o.aktif?.puanlandi) return;
+  const geriAl = { ...planliGeriAlAnlikAl(o), eklenenIdler: [], ertelenen: kart.id };
+  const bag = em.ertele(D, kart.id);
+  if (!bag) return;
+  ayarKaydet();
+  if (o.aktif) o.aktif.puanlandi = true;
+  o.geriAl = geriAl;
+  o.uzat = false;
+  o.secilen = null;
+  oturumAdimFiltrele(o, (k, i) => k?.id !== kart.id && !adimErtelendiMi(k, o.planAdimlar?.[i]));
+  const oge = kart.ogeler[0], ad = kart.tur === 'tanima' ? oge.soru : ilkCevap(oge);
+  toast(`“${ad}” sonraya bırakıldı${bag.genis ? '. Çok geçen bir kelime olduğu için cümleleri gelmeye devam edecek' : bag.adet ? ` · ${bag.adet} bağlı soru da bekleyecek` : ''}`, 4000);
+  window.scrollTo(0, 0);
+  if (!o.kuyruk.length && !o.yapilan) { D.oturum = null; return ekranGoster('ana'); }
+  kartGoster();
+}
+
+// Ertelenenleri istenince çalışma: normal öğrenmedir, cevap takvime yazılır ve kelime listeden düşer.
+function ertelenenleriCalis(kartlar) {
+  const kuyruk = kartlar.filter(Boolean);
+  if (!kuyruk.length) return ekranGoster('ana');
+  sonBitenOturum = null;
+  D.oturum = { kuyruk, toplam: kuyruk.length, yapilan: 0, basla: Date.now(), bitis: null,
+    ilkCevaplar: new Map(), sonOge: {}, aktif: null, tanitildi: new Set(), secilen: null };
+  ekranGoster('calis');
+}
+
 function dikteyiErtele() {
   const o = D.oturum;
   if (!o || o.pratik || o.yoklama) return;
@@ -180,9 +227,12 @@ function dikteyiErtele() {
 function kalanOgeler(kart, ham = false) {
   const elenen = D.ogeBilinen.get(kart?.id);
   const ogeler = kart?.ogeler || [];
-  if (!elenen?.size) return ogeler;
-  const kalan = ogeler.filter(o => !elenen.has(o.id));
-  return ham || kalan.length ? kalan : ogeler;
+  const kalan = elenen?.size ? ogeler.filter(o => !elenen.has(o.id)) : ogeler;
+  // Ham sayım konuyu kapatmaya karar verir: sonraya bırakılan soru bilinmiş sayılmaz.
+  if (ham) return kalan;
+  const em = globalThis.ertelemeMotoru;
+  const simdilik = em && kart?.tur === 'kural' ? kalan.filter(o => !em.ogeErtelendiMi(D, kart, o)) : kalan;
+  return simdilik.length ? simdilik : kalan.length ? kalan : ogeler;
 }
 
 function ogeSec(kart) {
@@ -433,6 +483,13 @@ function yarimOturumuSurdur(yarim) {
   }
   if (!adimlar.length) return yarimOturumTemizle();
   const sureDk = yarim.sureDk || 10;
+  // Plan yarımken (başka oturumda ya da cihazda) sonraya bırakılan kelimeler sorulmaz.
+  for (let i = adimlar.length - 1; i >= 0; i--) if (adimErtelendiMi(adimlar[i].kart, adimlar[i])) adimlar.splice(i, 1);
+  if (!adimlar.length) {
+    yarimOturumKaydet({ planli: true, planAdimlar: [] });
+    toast('Yarım kalan çalışmada yalnız ertelediğin kelimeler vardı');
+    return ekranGoster('ana');
+  }
   planliOturumBaslat({
     surum: 1,
     gun: yarim.gun,
@@ -651,8 +708,9 @@ function dinleAnlaAdimGoster(adim) {
     ${yaziAcik ? `<p class="soru" lang="sr">${esc(v.sr)}</p>` : ''}
     <div class="dinle-secenekler" role="group" aria-label="Anlam seçenekleri">${seceneklerHtml}</div>
     ${sonucHtml}
-    <div class="row"><button class="btn" id="biliyorum" type="button" title="${adim.kart.tur === 'kural' ? 'Yalnız bu soruyu havuzdan çıkar' : 'Bu kartı olgun olarak kaydet'} (Alt+B)">${adim.kart.tur === 'kural' ? 'Bu soruyu biliyorum' : 'Zaten biliyorum'}</button></div>`);
+    <div class="row"><button class="btn" id="biliyorum" type="button" title="${adim.kart.tur === 'kural' ? 'Yalnız bu soruyu havuzdan çıkar' : 'Bu kartı olgun olarak kaydet'} (Alt+B)">${adim.kart.tur === 'kural' ? 'Bu soruyu biliyorum' : 'Zaten biliyorum'}</button>${sonraOgrenButonHtml(adim.kart, 'sonra-ogren')}</div>`);
   if (!devam) return;
+  $('#sonra-ogren')?.addEventListener('click', () => sonraOgren(adim.kart));
   $('#biliyorum').onclick = () => (adim.kart.tur === 'kural' ? soruyuBiliyorum(adim.kart, adim.oge) : zatenBiliyorum(adim.kart, adim.oge));
   const sr = v.sr;
   $('#dinle').onclick = () => seslendir(sr, 0.95, { zorla: true });
@@ -902,7 +960,7 @@ function eslestirAdimGoster(adim) {
     yanlisCift: null,
     sesFallback: false,
   });
-  const ciftler = (v.ciftler || []).filter(c => !D.durum.get(c.kartId)?.biliyorum);
+  const ciftler = (v.ciftler || []).filter(eslestirCiftiUygunMu);
   if (ciftler.length < 2) {
     a.cevaplandi = true;
     a.olcumDisi = true;
@@ -970,7 +1028,7 @@ function eslestirSec(adim, taraf, idx) {
   const o = D.oturum, a = o?.aktif;
   if (!a || a.cevaplandi || a.aktifAdim?.id !== adim.id || o.duraklatildi) return;
   const v = adim.yontemVeri || {};
-  const ciftler = (v.ciftler || []).filter(c => !D.durum.get(c.kartId)?.biliyorum);
+  const ciftler = (v.ciftler || []).filter(eslestirCiftiUygunMu);
   if (idx < 0 || idx >= ciftler.length) return;
   if (taraf === 'sr' && a.eslesen.some(e => e.srIdx === idx)) return;
   if (taraf === 'tr' && a.eslesen.some(e => e.trIdx === idx)) return;
@@ -1290,11 +1348,11 @@ function kartGoster(geri = null) {
       : '<button class="btn" id="biliyorum" type="button" title="Bu kartı olgun olarak kaydet (Alt+B)">Zaten biliyorum</button>')
     : '';
   const altHtml = ozMod
-    ? `<div id="alt" class="row"><button class="btn primary" id="goster">Anlamını göster <kbd>Enter</kbd></button>${biliyorumBtn}</div>`
+    ? `<div id="alt" class="row"><button class="btn primary" id="goster">Anlamını göster <kbd>Enter</kbd></button>${biliyorumBtn}${sonraOgrenButonHtml(kart, 'sonra-ogren')}</div>`
     : `<div id="alt" class="row">
       <button class="btn primary" id="kontrol">Kontrol et <kbd>Enter</kbd></button>
       <button class="btn" id="bilmiyorum">Bilmiyorum</button>
-      ${biliyorumBtn}
+      ${biliyorumBtn}${sonraOgrenButonHtml(kart, 'sonra-ogren')}
     </div>`;
   const toplam = Math.max(o.toplam, o.yapilan + o.kuyruk.length);
   const oran = Math.min(100, 100 * o.yapilan / toplam);
@@ -1391,6 +1449,7 @@ function kartGoster(geri = null) {
   $('#tur-gec')?.addEventListener('click', kuralTuruBitir);
   $('#geri-al')?.addEventListener('click', sonKaydiGeriAl);
   $('#konu')?.addEventListener('click', () => konuAc(kart.unite, kart.tur === 'kural' ? { kuralBaslik: kart.baslik, oge } : {}));
+  $('#sonra-ogren')?.addEventListener('click', () => sonraOgren(kart));
   $('#biliyorum')?.addEventListener('click', () => (kart.tur === 'kural' ? soruyuBiliyorum(kart, oge) : zatenBiliyorum(kart, oge)));
   if (ozMod) {
     $('#goster').onclick = () => cevapla(null);
@@ -1781,6 +1840,7 @@ function kelimeTanit(kart, oge) {
       <button class="btn primary" id="tanit-tamam">Devam <kbd>Enter</kbd></button>
       <button class="btn" id="tanit-gec">Geç</button>
       <button class="btn" id="tanit-biliyorum" type="button" title="Bu kartı olgun olarak kaydet">Zaten biliyorum</button>
+      ${sonraOgrenButonHtml(kart, 'tanit-sonra')}
     </div>
   </div>`;
   const giris = $('#giris');
@@ -1843,6 +1903,7 @@ function kelimeTanit(kart, oge) {
   });
   $('#tanit-tamam').onclick = dene;
   $('#tanit-gec').onclick = devam;
+  $('#tanit-sonra')?.addEventListener('click', () => sonraOgren(kart));
   $('#tanit-biliyorum').onclick = () => zatenBiliyorum(kart, oge);
   giris.addEventListener('keydown', e => {
     if (e.key === 'Enter' && !e.repeat && !e.isComposing) { e.preventDefault(); e.stopPropagation(); dene(); }
@@ -2122,7 +2183,7 @@ function sonucuGoster(o, a, sesAc = true) {
       : a.ekPratik
         ? '<button class="btn" id="sonuc-biliyorum" type="button" title="Bu kartı olgun olarak kaydet">Zaten biliyorum</button>'
         : '');
-  const anaAksiyonlar = (globalThis.kocMotoru?.dugmeHtml(a) || '') + biliyorumSonucBtn +
+  const anaAksiyonlar = (globalThis.kocMotoru?.dugmeHtml(a) || '') + biliyorumSonucBtn + sonraOgrenButonHtml(a.kart, 'sonuc-sonra') +
     (hatali && !a.itiraz && !a.ikinciItiraz && !sanalSoru ? `<button class="btn" id="itiraz">${ikinciDogruMu(a) ? 'İlk cevabım da doğru' : 'Cevabım da doğru'}</button>` : '') +
     (yildizUygun ? yildizButonHtml(a.kart.id) : '');
   const digerAksiyonlar = (benzer ? '<button class="btn" id="benzer">Benzer soru</button>' : '') +
@@ -2281,6 +2342,7 @@ function sonucuGoster(o, a, sesAc = true) {
   $('#bildim')?.addEventListener('click', () => { a.sonuc.kod = 'dogru'; ozIlerle(); });
   $('#bilemedim')?.addEventListener('click', () => { a.sonuc.kod = 'yanlis'; ozIlerle(); });
   $('#itiraz')?.addEventListener('click', e => itirazEt(a, e.currentTarget));
+  $('#sonuc-sonra')?.addEventListener('click', () => sonraOgren(a.kart));
   $('#sonuc-biliyorum')?.addEventListener('click', () => (kuralSonuc ? soruyuBiliyorum(a.kart, a.oge) : zatenBiliyorum(a.kart, a.oge)));
   $('#sonuc-tum-konu')?.addEventListener('click', () => zatenBiliyorum(a.kart, a.oge, { tumKonu: true }));
   $('#yildiz')?.addEventListener('click', e => yildizDegistir(a.kart.id, e.currentTarget, a.oge?.id));
@@ -2907,6 +2969,7 @@ function sonKaydiGeriAl() {
   // Yöntem adımları aynı adımda etkin durumu yeniden kullanır; geri alınan adım temiz başlasın.
   if (o.aktif?.ekPratik) o.aktif = null;
   ekPratikOncesiniYukle(g.ekPratikOnce);
+  if (g.ertelenen && globalThis.ertelemeMotoru?.kaldir(D, g.ertelenen)) ayarKaydet();
   if (g.yildizOnce?.length) {
     D.ayar.yildizKelime = [...new Set([...(D.ayar.yildizKelime || []), ...g.yildizOnce.map(x => x.id)])];
     for (const x of g.yildizOnce) if (x.ogeId != null) yildizOgeKaydet(x.id, x.ogeId);
@@ -2944,7 +3007,8 @@ function oturumOnerisi(cevaplar) {
   if (!konu) return null;
   const k = konu.kart;
   const kartlar = k.tur === 'kural' ? [k] : k.unite.kartlar.filter(c => c.tur === k.tur);
-  const havuz = kartlar.flatMap(kart => kart.ogeler.map(oge => ({ kart, oge })));
+  const havuz = kartlar.flatMap(kart => (globalThis.ertelemeMotoru?.acikOgeler(D, kart) || kart.ogeler).map(oge => ({ kart, oge })));
+  if (!havuz.length) return null;
   const sorular = havuz.filter(s => !konu.yanlislar.has(s.oge)).concat(havuz.filter(s => konu.yanlislar.has(s.oge))).slice(0, 5);
   return { baslik: `${uniteEtiketi(k.unite)} · ${k.baslik || TUR_AD[k.tur]}`, sorular };
 }

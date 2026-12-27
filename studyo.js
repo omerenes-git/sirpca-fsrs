@@ -185,6 +185,9 @@ globalThis.studyoMotor = (() => {
     };
   }
 
+  // "Daha sonra öğren" denen kelimelere bağlı sorular stüdyoda da beklemede kalır.
+  const acikOgeler = kart => globalThis.ertelemeMotoru?.acikOgeler(globalThis.D, kart) || kart?.ogeler || [];
+
   function sniperDrillSorulari(katId, dna, aktifKartlar, adet = 12) {
     const secilen = [];
     const gorulen = new Set();
@@ -202,7 +205,7 @@ globalThis.studyoMotor = (() => {
     for (const cid of kat?.kartIdler || []) {
       const k = aktifHarita.get(cid);
       if (!k || k.tur === 'tanima') continue;
-      for (const oge of k.ogeler || []) {
+      for (const oge of acikOgeler(k)) {
         ekle(k, oge);
         if (secilen.length >= Math.ceil(adet * 0.6)) break;
       }
@@ -223,16 +226,16 @@ globalThis.studyoMotor = (() => {
       if (katId === 'cinsiyet' && k.tur === 'kelime' && globalThis.calismaYardim?.isimCinsiyeti?.(k.ogeler?.[0])) {
         havuz.push({ kart: k, oge: k.ogeler[0] });
       } else if (katId === 'isaret') {
-        for (const oge of k.ogeler || []) {
+        for (const oge of acikOgeler(k)) {
           if (/[čćšžđČĆŠŽĐ]/.test(oge.cevap || '')) havuz.push({ kart: k, oge });
         }
       } else if (rx) {
         const b = `${k.baslik || ''} ${k.unite?.baslik || ''}`;
         if (k.tur === 'kural' && rx.test(b)) {
-          for (const oge of k.ogeler || []) havuz.push({ kart: k, oge });
+          for (const oge of acikOgeler(k)) havuz.push({ kart: k, oge });
         }
       } else {
-        for (const oge of k.ogeler || []) havuz.push({ kart: k, oge });
+        for (const oge of acikOgeler(k)) havuz.push({ kart: k, oge });
       }
     }
     for (let i = havuz.length - 1; i > 0; i--) {
@@ -355,7 +358,7 @@ globalThis.studyoMotor = (() => {
       const goruldu = durumHaritasi?.has?.(kart.id) ? 1 : 0;
       const uNo = Number.isInteger(kart.unite?.no) ? kart.unite.no : null;
       const seviyeUyum = hedefSv && uniteSeviyesi(uNo) === hedefSv ? 1 : 0;
-      for (const oge of kart.ogeler || []) {
+      for (const oge of acikOgeler(kart)) {
         const sr = String(oge.cevaplar?.[0] || oge.cevap || '').replace(/\s*\([^()]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
         if (!sr || sr.includes(' / ') || /…|\.\.\./.test(sr)) continue;
         const kelimeler = temizKelimeler(sr);
@@ -399,8 +402,9 @@ globalThis.studyoMotor = (() => {
       const st = durumHaritasi?.get?.(kart.id);
       const S = st?.S || 0;
       const elenen = elenenHarita?.get?.(kart.id);
-      const adaylar = elenen?.size ? (kart.ogeler || []).filter(o => !elenen.has(o.id)) : (kart.ogeler || []);
-      const liste = adaylar.length ? adaylar : (kart.ogeler || []);
+      const acik = acikOgeler(kart);
+      const adaylar = elenen?.size ? acik.filter(o => !elenen.has(o.id)) : acik;
+      const liste = adaylar.length ? adaylar : acik;
       if (!liste.length) continue;
       const oge = liste[Math.floor(Math.random() * liste.length)];
       const uNo = Number.isInteger(kart.unite?.no) ? kart.unite.no : null;
@@ -1211,7 +1215,7 @@ globalThis.studyoMotor = (() => {
   }
 
   function konusmaModuluCiz(kutu) {
-    const aktifKartlar = D.sira.filter(k => !pasifMi(k));
+    const aktifKartlar = D.sira.filter(k => !calisilmazMi(k));
     const mikVar = Boolean(globalThis.calismaYardim?.sesleYazmaDestegi?.());
     const kayitDestek = sesKayitDestegi();
     let mod = 'golgeleme';
@@ -2255,7 +2259,7 @@ globalThis.studyoMotor = (() => {
 
   function sprintModuluCiz(kutu) {
     const sessiz = globalThis.sessizModMu?.();
-    const aktifKartlar = D.sira.filter(k => !pasifMi(k) && (!sessiz || k.tur !== 'dikte'));
+    const aktifKartlar = D.sira.filter(k => !calisilmazMi(k) && (!sessiz || k.tur !== 'dikte'));
     const paket = sprintHavuzuSec(aktifKartlar, D.durum, 35);
     const skorlar = sprintSkorlariOku();
 
@@ -2690,7 +2694,7 @@ globalThis.studyoMotor = (() => {
   }
 
   function dikteModuluCiz(kutu) {
-    const aktifKartlar = D.sira.filter(k => !pasifMi(k));
+    const aktifKartlar = D.sira.filter(k => !calisilmazMi(k));
     const havuz = konusmaHavuzuSec(aktifKartlar, D.durum, 16, 'golgeleme');
     let sira = 0, girdi = '', kontrol = null;
     const ozelHarfler = ['č', 'ć', 'š', 'ž', 'đ', 'Č', 'Ć', 'Š', 'Ž', 'Đ'];
@@ -2774,7 +2778,7 @@ globalThis.studyoMotor = (() => {
   }
 
   function sniperDrillBaslat(katId, donus = 'ana') {
-    const aktifKartlar = D.sira.filter(k => !pasifMi(k));
+    const aktifKartlar = D.sira.filter(k => !calisilmazMi(k));
     const dna = hataDnaAnaliz(D.kayitlar, D.kartlar);
     const sorular = sniperDrillSorulari(katId, dna, aktifKartlar, 12);
     if (!sorular.length) return toast('Bu hata kategorisi için aktif soru bulunamadı.');

@@ -1858,7 +1858,8 @@ globalThis.beceriMotoru = (() => {
     const adaylar = konuIcinOgeler(secilenKonuId, D, { pasifDahil: false })
       .filter(({ kart, oge }) => (oge?.soru || oge?.iskelet) && oge?.cevap && !haricSet.has(`${kart.id}#${oge.id}`)
         // "Bu soruyu biliyorum" ile havuzdan çıkarılan soru ek pratikte de gelmez.
-        && !D?.ogeBilinen?.get?.(kart.id)?.has?.(oge.id) && !D?.durum?.get?.(kart.id)?.kapali);
+        && !D?.ogeBilinen?.get?.(kart.id)?.has?.(oge.id) && !D?.durum?.get?.(kart.id)?.kapali
+        && !globalThis.ertelemeMotoru?.ogeErtelendiMi(D, kart, oge));
 
     const havuzGruplari = new Map();
     for (const a of adaylar) {

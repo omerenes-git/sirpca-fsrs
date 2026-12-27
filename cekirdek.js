@@ -71,6 +71,8 @@ const D = {
 };
 globalThis.D = D;
 const pasifMi = c => D.ayar.pasif.includes(c.unite.id);
+// "Daha sonra öğren" (erteleme.js): ilerleme sayıları ertelenenleri de kapsar, soru seçen her yer ise atlar.
+const calisilmazMi = c => pasifMi(c) || Boolean(globalThis.ertelemeMotoru?.kartErtelendiMi(D, c));
 function maksAralik() { return 3650; }
 function aralikGun(S) { return Math.min(maksAralik(), Math.max(1, Math.round(FSRS.aralik(S, D.ayar.hedef)))); }
 

@@ -235,6 +235,20 @@
     return out;
   }
 
+  // Sonraya bırakılan kelimeler: kart bazında en yeni karar kalır; eşitlikte çıkarma (eksi değer) kazanır.
+  function ertelenenBirlestir(...depolar) {
+    const out = {};
+    for (const depo of depolar) {
+      if (!depo || typeof depo !== 'object') continue;
+      for (const [id, t] of Object.entries(depo)) {
+        if (!Number.isInteger(t) || !t || id === '__proto__') continue;
+        const eski = Object.hasOwn(out, id) ? out[id] : 0;
+        if (Math.abs(t) > Math.abs(eski) || (Math.abs(t) === Math.abs(eski) && t < 0)) out[id] = t;
+      }
+    }
+    return out;
+  }
+
   function damgaliAyarSec(ayar, ts) {
     const out = { _ts: ts };
     for (const k of SKALER_ALANLAR) {
@@ -243,6 +257,7 @@
     if ((ts.pasif || 0) > 0 && Array.isArray(ayar.pasif)) out.pasif = [...ayar.pasif];
     if (ayar.ekYeni && Object.keys(ayar.ekYeni).length) out.ekYeni = { ...ayar.ekYeni };
     if (ayar.kocKart && Object.keys(ayar.kocKart).length) out.kocKart = { ...ayar.kocKart };
+    if (ayar.ertelenen && Object.keys(ayar.ertelenen).length) out.ertelenen = { ...ayar.ertelenen };
     return out;
   }
 
@@ -289,6 +304,8 @@
     out.ekYeni = ek;
     const kocKart = kocKartBirlestir(...docs.map(d => d?.kocKart));
     if (Object.keys(kocKart).length) out.kocKart = kocKart;
+    const ertelenen = ertelenenBirlestir(...docs.map(d => d?.ertelenen));
+    if (Object.keys(ertelenen).length) out.ertelenen = ertelenen;
     return { ayarlar: out, ts };
   }
 
@@ -532,7 +549,7 @@
           if (Array.isArray(diskAyar.pasif)) tsMap.pasif = 1;
           try { globalThis.localStorage?.setItem(AYAR_TS_ANAHTAR, JSON.stringify(tsMap)); } catch {}
         }
-        const yerelAyarDok = diskAyar && (Object.keys(tsMap).length > 0 || Object.keys(diskAyar.ekYeni || {}).length > 0 || Object.keys(diskAyar.kocKart || {}).length > 0)
+        const yerelAyarDok = diskAyar && (Object.keys(tsMap).length > 0 || Object.keys(diskAyar.ekYeni || {}).length > 0 || Object.keys(diskAyar.kocKart || {}).length > 0 || Object.keys(diskAyar.ertelenen || {}).length > 0)
           ? damgaliAyarSec(diskAyar, tsMap) : null;
         if (yerelAyarDok) {
           yerelDosyalar.push({ yol: `ayarlar-${dev}.json`, icerik: JSON.stringify(yerelAyarDok, null, 1), birlestir: ayarJsonBirlestir });
@@ -801,6 +818,8 @@
         const birlesik = { ...mevcutAyar, ...y.ayarlar };
         const kocKart = kocKartBirlestir(mevcutAyar.kocKart, y.ayarlar.kocKart);
         if (Object.keys(kocKart).length) birlesik.kocKart = kocKart;
+        const ertelenen = ertelenenBirlestir(mevcutAyar.ertelenen, y.ayarlar.ertelenen);
+        if (Object.keys(ertelenen).length) birlesik.ertelenen = ertelenen;
         const ts = ayarFarkiDamgala(mevcutAyar, birlesik, aktifAyarTs);
         aktifAyar = birlesik;
         aktifAyarTs = ts;
