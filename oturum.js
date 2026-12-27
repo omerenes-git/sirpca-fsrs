@@ -152,14 +152,27 @@ function oturumAdimFiltrele(o, kosulFn) {
   return once - o.kuyruk.length;
 }
 
+// Ses ya da mikrofon olmadan yapılamayan adım: dikte, dinleyip anlama, Stüdyo konuşması ve günlük dinleme payı.
+function sesGerektirirMi(kart, adim) {
+  return kart?.tur === 'dikte' || adim?.adimTuru === 'dinle_anla'
+    || (adim?.adimTuru === 'studyo' && (adim.sekme === 'konusma' || Boolean(adim.garanti)));
+}
+
+// Sessiz modda sorulamayacak adımları oturumdan çıkarır. Cevaplanmış baştaki adım yerinde kalır; ilerleyince kendi biter.
+function sesliAdimlariErtele(o, { bastakiniKoru = false } = {}) {
+  if (!o || !Array.isArray(o.kuyruk) || o.pratik || o.yoklama) return 0;
+  const cikar = (k, i) => !(bastakiniKoru && i === 0) && sesGerektirirMi(k, o.planAdimlar?.[i]);
+  return o.kuyruk.some(cikar) ? oturumAdimFiltrele(o, (k, i) => !cikar(k, i)) : 0;
+}
+
 function dikteyiErtele() {
   const o = D.oturum;
   if (!o || o.pratik || o.yoklama) return;
   sesDurdur();
-  const ertelenen = oturumAdimFiltrele(o, k => k?.tur !== 'dikte');
+  const ertelenen = sesliAdimlariErtele(o);
   o.secilen = null;
   sessizModAyarla(true, { sessizBildirim: true, oturumFiltrele: false, yenidenCiz: false });
-  toast(ertelenen > 1 ? `${ertelenen} dikte kartı ertelendi · Sessiz mod açıldı` : 'Dikte kartı ertelendi · Sessiz mod açıldı');
+  toast(ertelenen > 1 ? `${ertelenen} sesli adım ertelendi · Sessiz mod açıldı` : 'Dikte kartı ertelendi · Sessiz mod açıldı');
   if (!o.kuyruk.length && !o.yapilan) { D.oturum = null; return ekranGoster('ana'); }
   kartGoster();
 }
@@ -468,8 +481,9 @@ function planStudyoDonusIsle({ tamamlandi = true } = {}) {
   const o = donus.oturum;
   D.planStudyoDonus = null;
   D.oturum = o;
-  if (tamamlandi && o.planli && o.kuyruk?.length) {
-    if (donus.sekme) globalThis.beceriMotoru?.studyoYapildiYaz?.(donus.sekme);
+  if (tamamlandi && donus.sekme && o.planli) globalThis.beceriMotoru?.studyoYapildiYaz?.(donus.sekme);
+  // Stüdyodayken sessize geçildiyse bu adım zaten çıkarılmıştır; sıradaki kart yutulmaz.
+  if (tamamlandi && o.planli && o.kuyruk?.length && (!donus.adimId || o.planAdimlar?.[0]?.id === donus.adimId)) {
     o.yapilan++;
     o.kuyruk.shift();
     if (Array.isArray(o.planAdimlar)) o.planAdimlar.shift();
@@ -1184,6 +1198,12 @@ function kartGoster(geri = null) {
   const o = D.oturum;
   if (!o) return oturumBitti();
   if (o.yoklama) return globalThis.kelimeYoklama?.ciz?.();
+  // Sesliyken yarım kalan plan sürdürülünce ya da geri alınca sesli adımlar geri gelebilir.
+  if (!geri && !o.benzer && sessizModMu() && sesliAdimlariErtele(o) && !o.kuyruk.length && !o.yapilan) {
+    D.oturum = null;
+    toast('Kalan adımlar ses gerektiriyordu; sessiz modda ertelendi.');
+    return ekranGoster('ana');
+  }
   if (!o.benzer && !o.kuyruk.length) return oturumBitti();
   const sureDoldu = Boolean(!geri && !o.benzer && !o.uzat && !o.duraklatildi && o.bitis && o.yapilan && Date.now() >= o.bitis);
   if (sureDoldu && !o.planli) return oturumBitti();
@@ -3076,7 +3096,7 @@ function sessizDugmeGuncelle() {
   btn.classList?.toggle?.('on', acik);
   btn.setAttribute?.('aria-pressed', acik ? 'true' : 'false');
   btn.innerHTML = acik ? `${IKON.sesKapali}<span class="sessiz-yazi">Sessiz</span>` : IKON.sesAcik;
-  const etiket = acik ? 'Sessiz mod etkin (sesli moda geçmek için tıkla)' : 'Sessiz modu aç (otomatik ses ve dikteleri ertele)';
+  const etiket = acik ? 'Sessiz mod etkin (sesli moda geçmek için tıkla)' : 'Sessiz modu aç (sesleri kapat, dinleme sorularını ertele)';
   btn.title = etiket;
   btn.setAttribute?.('aria-label', etiket);
 }
@@ -3095,9 +3115,20 @@ function sessizModAyarla(acik, secenek = {}) {
         return;
       }
       if (!D.oturum.pratik && !D.oturum.yoklama) {
-        const simdikiDikte = D.oturum.aktif?.kart?.tur === 'dikte' && !D.oturum.aktif.cevaplandi;
-        ertelenen = oturumAdimFiltrele(D.oturum, k => k?.tur !== 'dikte');
-        if (simdikiDikte) { D.oturum.secilen = null; kartGoster(); }
+        const o = D.oturum, a = o.aktif, bas = o.kuyruk[0], basAdim = o.planAdimlar?.[0];
+        ertelenen = sesliAdimlariErtele(o, { bastakiniKoru: Boolean(o.benzer || a?.cevaplandi) });
+        // Sıradaki adım aynı kartı kullanabilir; bu yüzden plan adımı da karşılaştırılır.
+        if (o.kuyruk[0] !== bas || o.planAdimlar?.[0] !== basAdim) {
+          o.secilen = null;
+          if (D.ekran === 'calis') {
+            if (!o.kuyruk.length && !o.yapilan) { D.oturum = null; ekranGoster('ana'); }
+            else kartGoster();
+          }
+        } else if (D.ekran === 'calis' && !o.benzer && a && !a.cevaplandi) {
+          // Ekranda kalan soru yazıyı gizleyip sese dayanıyorsa yazısı açılır.
+          if (a.onceDinle) onceDinleYaziGoster();
+          else if (a.aktifAdim?.adimTuru === 'eslestir') kartGoster(a);
+        }
       }
     }
   } else {
@@ -3106,7 +3137,7 @@ function sessizModAyarla(acik, secenek = {}) {
   if ((D.ekran === 'ana' || D.ekran === 'studyo') && secenek.yenidenCiz !== false) ekranGoster(D.ekran);
   if (!secenek.sessizBildirim) {
     toast(yeni
-      ? (ertelenen > 0 ? `Sessiz mod açık — oturumdaki ${ertelenen} dikte ertelendi` : 'Sessiz mod açık — sesler kapalı, dikteler ertelendi')
+      ? (ertelenen > 0 ? `Sessiz mod açık — oturumdaki ${ertelenen} sesli adım ertelendi` : 'Sessiz mod açık — sesler kapalı, dinleme soruları ertelendi')
       : 'Sesli mod açık — seslendirme ve dikteler yeniden etkin');
   }
 }
